@@ -52,7 +52,8 @@ All file and directory names in this repository are ASCII-only.
 │   └── build_book.py     # Merges parts, applies page-break policy, compiles with xelatex, compresses PDF
 ├── styles/
 │   ├── zxsw.sty          # Custom book style (layout, fonts, chapter/page-break & copyright macros)
-│   └── zxsw_logo.pdf     # Emblem used on front-matter title pages
+│   ├── zxsw_logo.tex     # TikZ source of the emblem (compile with pdflatex to regenerate zxsw_logo.pdf)
+│   └── zxsw_logo.pdf     # Emblem used on front-matter title pages (compiled from zxsw_logo.tex)
 ├── .gitignore
 ├── books.json            # Series index (id, catalog_id, old_id, title, pages, ...)
 ├── original_scans.json   # Tracked mapping: new ID -> original Chinese scan filename, old_id, SHA-256
@@ -151,7 +152,7 @@ python3 scripts/build_book.py 1    # equivalent to 01
 | `23` | `171` | 凸图形 | 吴利生、庄亚栋 | `22` | 87 |
 | `24` | `172` | 三角恒等式及应用 | 张运筹 | `23` | 223 |
 | `25` | `173` | 三角不等式及应用 | 张运筹 | `24` | 191 |
-| `26` | `174` | 抽屉原则及其他 | 常庚哲 | `25` | 71 |
+| `26` | `174` | 抽屉原则及其他 | 常庚哲 | `25` | 86 |
 | `27` | `175` | 初等极值问题 | 程龙 | `26` | 198 |
 | `28` | `176` | 图论中的几个极值问题 | 管梅谷 | `27` | 220 |
 | `29` | `177` | 趣味的图论问题 | 单墫 | `28` | 182 |
@@ -181,7 +182,7 @@ Defects in the original scanned PDFs are far more numerous than a couple of isol
 
 - **Volumes with source-level body or preface text loss** (5): `01` (preface p. 1 scan image stream truncated), `04` (original printed page 3 lower half torn, ~10+ lines lost; also corrupted solid-black cover image on source PDF p. 1), `29` (printed page 115 missing from scan), `31` (final printed page 66 missing, replaced in the scan by an `原书缺页` notice page), and `44` (printed page 97 missing from scan). Missing text is left as noted ellipses/footnotes and never fabricated.
 - **Volumes whose source scan lacks front matter / copyright page** (5): `19`, `30`, `31`, `35` and `43` lack a title page and/or copyright page and contain no book-number/price data in the scan. Book `32`'s copyright block is printed at the end of its scan (source PDF p. 193) and has been recovered from there.
-- **Uniform copyright pages**: every volume uses a single copyright-page layout modeled on page 3 of book `01` (`\makezxswcopyrightpage`), with each volume's own imprint data placed on PDF page 3 immediately after the inner title page. Where the source copyright page is absent, known fields are given and missing items are explicitly marked as absent from the scan.
+- **Uniform title pages and copyright pages**: every volume's inner title page (`扉页`, PDF page 2) uses book `01`'s `\makezxswtitlepage` design, and every volume uses a single bottom-aligned copyright-page layout modeled on page 3 of book `01` (`\makezxswcopyrightpage`) with each volume's own imprint data on PDF page 3. Where the source copyright page is absent, known fields are given and missing items are explicitly marked as absent from the scan.
 - **Original page-number / date misprints without missing pages**: e.g. `11` misprints the page number of printed page 83 as `86` (text continuous), and `20` misprints `1989` as `1939` in the edition line (corrected to `1989`, with the original misprint recorded in `SOURCE_DEFECTS.md`). Original mathematical misprints are separately annotated in 258 `\zxswerrata` / footnote items across the books.
 
 ## Comparing with original PDFs locally

@@ -119,22 +119,7 @@
   \end{tikzpicture}%
 \end{titlepage}
 
-\begin{titlepage}
-  \thispagestyle{empty}%
-  \begin{tikzpicture}[remember picture,overlay]
-    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
-      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont] at (184.25,454)
-        {中\quad 学\quad 生\quad 文\quad 库};
-      \draw[zxswrule, line width=0.6pt] (39.7,438) -- (328.8,438);
-      \node[font=\zhsong\bfseries\fontsize{24bp}{32bp}\selectfont] at (184.25,388)
-        {反射和反演};
-      \node[font=\zhsong\fontsize{13bp}{20bp}\selectfont] at (184.25,350)
-        {严\quad 镇\quad 军};
-      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont] at (184.25,68)
-        {上海教育出版社};
-    \end{scope}
-  \end{tikzpicture}%
-\end{titlepage}
+\makezxswtitlepage{反射和反演}{严\quad 镇\quad 军}{上海教育出版社}
 
 \makezxswcopyrightpage{%
   credits={},
