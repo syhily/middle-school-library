@@ -40,31 +40,21 @@
 \definecolor{covercream}{HTML}{FDFEF4}
 
 % ---------------- 字体 ----------------
+\providecommand{\zxswfontdir}{./fonts/}
+\IfFileExists{./fonts/MiSans-Regular.ttf}{\renewcommand{\zxswfontdir}{./fonts/}}{\renewcommand{\zxswfontdir}{../../fonts/}}
+
 \setmainfont{texgyretermes-regular.otf}[BoldFont={texgyretermes-bold.otf},ItalicFont={texgyretermes-italic.otf},BoldItalicFont={texgyretermes-bolditalic.otf}]
-\setsansfont{lmsans10-regular.otf}[BoldFont={lmsans10-bold.otf},ItalicFont={lmsans10-oblique.otf}]
+\setsansfont{MiSans-Regular.ttf}[Path=\zxswfontdir,BoldFont={MiSans-Bold.ttf}]
 \setmonofont{lmmono10-regular.otf}
-\xeCJKsetup{AutoFallBack=true}
-\IfFontExistsTF{SimSun}{%
-\setCJKmainfont{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},ItalicFont={FandolKai-Regular.otf},FallBack={SimSun}]
-\setCJKsansfont{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={SimSun}]
-\newCJKfontfamily\heiti{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={SimSun}]
-\newCJKfontfamily\kaishu{FandolKai-Regular.otf}[BoldFont={FandolKai-Regular.otf},FallBack={SimSun}]
-\newCJKfontfamily\zhsong{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},FallBack={SimSun}]
-}{%
-\setCJKmainfont{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},ItalicFont={FandolKai-Regular.otf},FallBack={FandolSong-Regular.otf}]
-\setCJKsansfont{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={FandolSong-Regular.otf}]
-\newCJKfontfamily\heiti{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={FandolSong-Regular.otf}]
-\newCJKfontfamily\kaishu{FandolKai-Regular.otf}[BoldFont={FandolKai-Regular.otf},FallBack={FandolSong-Regular.otf}]
-\newCJKfontfamily\zhsong{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},FallBack={FandolSong-Regular.otf}]
-}
-\IfFontExistsTF{Source Han Serif CN}{\newfontfamily\zxswsymfont{Source Han Serif CN}}{%
-  \IfFontExistsTF{Noto Sans CJK SC}{\newfontfamily\zxswsymfont{Noto Sans CJK SC}}{\newfontfamily\zxswsymfont{DejaVuSans.ttf}}}
+\setCJKmainfont{SourceHanSerifCN-Regular.otf}[Path=\zxswfontdir,BoldFont={SourceHanSerifCN-Bold.otf},ItalicFont={SourceHanSerifCN-Regular.otf},BoldItalicFont={SourceHanSerifCN-Bold.otf}]
+\setCJKsansfont{MiSans-Regular.ttf}[Path=\zxswfontdir,BoldFont={MiSans-Bold.ttf}]
+\setCJKmonofont{MiSans-Regular.ttf}[Path=\zxswfontdir,BoldFont={MiSans-Bold.ttf}]
+\newCJKfontfamily\heiti{MiSans-Regular.ttf}[Path=\zxswfontdir,BoldFont={MiSans-Bold.ttf}]
+\newCJKfontfamily\kaishu{SourceHanSerifCN-Regular.otf}[Path=\zxswfontdir,BoldFont={SourceHanSerifCN-Bold.otf}]
+\newCJKfontfamily\zhsong{SourceHanSerifCN-Regular.otf}[Path=\zxswfontdir,BoldFont={SourceHanSerifCN-Bold.otf}]
+\newfontfamily\zxswsymfont{SourceHanSerifCN-Regular.otf}[Path=\zxswfontdir]
 
 
-\setCJKmonofont{FandolFang-Regular.otf}
-
-
-% Common math/circled symbols that OCR often leaves in text mode
 \newunicodechar{①}{\ensuremath{\text{\zxswsymfont ①}}}
 \newunicodechar{②}{\ensuremath{\text{\zxswsymfont ②}}}
 \newunicodechar{③}{\ensuremath{\text{\zxswsymfont ③}}}
@@ -288,6 +278,49 @@
   \end{tikzpicture}%
   \null\newpage
 }%
+
+\pgfkeys{
+  /zxswcp/.is family, /zxswcp,
+  credits/.store in=\zxswcpCreds, credits/.initial={},
+  title/.store in=\zxswcpTitle, title/.initial={},
+  subtitle/.store in=\zxswcpSub, subtitle/.initial={},
+  author/.store in=\zxswcpAuthor, author/.initial={},
+  pub/.store in=\zxswcpPub, pub/.initial={},
+  address/.store in=\zxswcpAddr, address/.initial={},
+  distprint/.store in=\zxswcpDist, distprint/.initial={},
+  specs/.store in=\zxswcpSpecs, specs/.initial={},
+  bottom/.store in=\zxswcpBottom, bottom/.initial={}
+}
+\newcommand{\makezxswcopyrightpage}[1]{%
+  \clearpage
+  \pgfkeys{/zxswcp/.cd, #1}%
+  \thispagestyle{empty}%
+  \begingroup
+  \pagestyle{empty}%
+  \setlength{\parindent}{0pt}%
+  \vbox to \textheight{\vfill
+  \begin{center}
+    \ifdefempty{\zxswcpCreds}{}{\vspace{2mm}{\heiti\fontsize{10bp}{15bp}\selectfont \zxswcpCreds\par}}%
+    \vspace{8mm}
+    {\heiti\bfseries\fontsize{11bp}{16bp}\selectfont \zxswcpTitle\par}%
+    \ifdefempty{\zxswcpSub}{}{\vspace{1.5mm}{\heiti\fontsize{10bp}{15bp}\selectfont \zxswcpSub\par}}%
+    \ifdefempty{\zxswcpAuthor}{}{\vspace{2mm}{\zhsong\fontsize{10.5bp}{15bp}\selectfont \zxswcpAuthor\par}}%
+    \vspace{3mm}
+    {\rule{0.96\textwidth}{1.2pt}}\par
+    \vspace{2.5mm}
+    \ifdefempty{\zxswcpPub}{}{\vspace{0.5mm}{\zhsong\fontsize{10bp}{15bp}\selectfont \zxswcpPub\par}}%
+    \ifdefempty{\zxswcpAddr}{}{\vspace{0.5mm}{\zhsong\fontsize{9bp}{14bp}\selectfont \zxswcpAddr\par}}%
+    \ifdefempty{\zxswcpDist}{}{\vspace{1.5mm}{\kaishu\fontsize{9.5bp}{14bp}\selectfont \zxswcpDist\par}}%
+    \ifdefempty{\zxswcpSpecs}{}{\vspace{1.5mm}{\fontsize{8.5bp}{13.5bp}\selectfont \zxswcpSpecs\par}}%
+    \vspace{2.5mm}
+    {\rule{0.96\textwidth}{1.2pt}}\par
+    \vspace{2.5mm}
+    \ifdefempty{\zxswcpBottom}{}{\vspace{0.5mm}{\heiti\fontsize{8.5bp}{13bp}\selectfont \zxswcpBottom\par}}%
+  \end{center}
+  \vfill}%
+  \endgroup
+  \clearpage
+}
 
 \newcommand{\zxswfrontmatter}{%
   \clearpage\pagenumbering{Roman}\setcounter{page}{1}\pagestyle{zxswplain}\zxswautotoctrue

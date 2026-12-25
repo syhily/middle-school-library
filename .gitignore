@@ -1,5 +1,12 @@
 /build/
 /output/
+/original_pdfs/
 .DS_Store
 __pycache__/
 *.pyc
+*.aux
+*.log
+*.toc
+*.out
+*.xdv
+*.synctex.gz

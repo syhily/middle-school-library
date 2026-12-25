@@ -1,0 +1,39 @@
+{
+  "book_id": "40",
+  "title": "谈谈怎样学好数学",
+  "old_scan_id": "39",
+  "original_scan_filename": "39、谈谈怎样学好数学 苏步青.pdf",
+  "local_original_pdf": "original_pdfs/40.pdf",
+  "sha256": "c668396dbbc06c86e8060bd160c5bb46cc2a5a9e06230e7e4ed511a3fc63142a",
+  "source_pdf_pages": 43,
+  "body_start_pdf_page": 8,
+  "toc_pdf_pages": [
+    7,
+    32
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 7
+    },
+    "part_01": {
+      "start_pdf_page": 8,
+      "end_pdf_page": 32
+    },
+    "part_02": {
+      "start_pdf_page": 33,
+      "end_pdf_page": 43
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0003_130_222.png": {
+      "source_pdf_page": 3,
+      "bbox_per_mille": [
+        130.3,
+        221.8,
+        888.4,
+        770.2
+      ]
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "book_id": "25",
+  "title": "三角不等式及应用",
+  "old_scan_id": "24",
+  "original_scan_filename": "24、三角不等式及应用 张运筹.pdf",
+  "local_original_pdf": "original_pdfs/25.pdf",
+  "sha256": "c7ded055d456b70ee8446c866a9c9f21e7ef35383a8de2d115e26fea09f7db34",
+  "source_pdf_pages": 149,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    11,
+    31
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 28
+    },
+    "part_02": {
+      "start_pdf_page": 29,
+      "end_pdf_page": 49
+    },
+    "part_03": {
+      "start_pdf_page": 50,
+      "end_pdf_page": 71
+    },
+    "part_04": {
+      "start_pdf_page": 72,
+      "end_pdf_page": 95
+    },
+    "part_05": {
+      "start_pdf_page": 96,
+      "end_pdf_page": 118
+    },
+    "part_06": {
+      "start_pdf_page": 119,
+      "end_pdf_page": 140
+    },
+    "part_07": {
+      "start_pdf_page": 141,
+      "end_pdf_page": 149
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0008_191_795.png": {
+      "source_pdf_page": 8,
+      "bbox_per_mille": [
+        190.8,
+        794.7,
+        923.0,
+        878.4
+      ]
+    },
+    "loc_p0016_616_165.png": {
+      "source_pdf_page": 16,
+      "bbox_per_mille": [
+        615.8,
+        165.0,
+        925.5,
+        385.8
+      ]
+    },
+    "loc_p0038_187_427.png": {
+      "source_pdf_page": 38,
+      "bbox_per_mille": [
+        187.3,
+        426.8,
+        882.3,
+        635.6
+      ]
+    },
+    "loc_p0119_133_531.png": {
+      "source_pdf_page": 119,
+      "bbox_per_mille": [
+        132.7,
+        530.7,
+        381.6,
+        705.5
+      ]
+    },
+    "loc_p0123_114_659.png": {
+      "source_pdf_page": 123,
+      "bbox_per_mille": [
+        114.0,
+        658.8,
+        409.8,
+        899.3
+      ]
+    },
+    "loc_p0125_140_470.png": {
+      "source_pdf_page": 125,
+      "bbox_per_mille": [
+        140.2,
+        469.9,
+        454.3,
+        677.4
+      ]
+    },
+    "loc_p0126_593_529.png": {
+      "source_pdf_page": 126,
+      "bbox_per_mille": [
+        592.9,
+        529.1,
+        898.7,
+        768.7
+      ]
+    },
+    "part01_p008_flow1.png": {
+      "source_pdf_page": null
+    },
+    "part01_p012_signs.png": {
+      "source_pdf_page": null
+    },
+    "part05_p102_fig3.png": {
+      "source_pdf_page": null
+    },
+    "part06_p121_fig5.png": {
+      "source_pdf_page": null
+    },
+    "part06_p121_fig6.png": {
+      "source_pdf_page": null
+    },
+    "part06_p122_fig7.png": {
+      "source_pdf_page": null
+    }
+  }
+}

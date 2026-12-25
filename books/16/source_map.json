@@ -1,0 +1,84 @@
+{
+  "book_id": "16",
+  "title": "递归数列",
+  "old_scan_id": "15",
+  "original_scan_filename": "15、递归数列 陈家声、徐惠芳.pdf",
+  "local_original_pdf": "original_pdfs/16.pdf",
+  "sha256": "dc9e6b756dbc2d712a8f6f7535aa3207242f051f03d247a56bfaf201af984f9b",
+  "source_pdf_pages": 153,
+  "body_start_pdf_page": 8,
+  "toc_pdf_pages": [
+    4,
+    6,
+    7,
+    10,
+    22,
+    31
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 7
+    },
+    "part_01": {
+      "start_pdf_page": 8,
+      "end_pdf_page": 30
+    },
+    "part_02": {
+      "start_pdf_page": 31,
+      "end_pdf_page": 56
+    },
+    "part_03": {
+      "start_pdf_page": 57,
+      "end_pdf_page": 73
+    },
+    "part_04": {
+      "start_pdf_page": 74,
+      "end_pdf_page": 97
+    },
+    "part_05": {
+      "start_pdf_page": 98,
+      "end_pdf_page": 116
+    },
+    "part_06": {
+      "start_pdf_page": 117,
+      "end_pdf_page": 139
+    },
+    "part_07": {
+      "start_pdf_page": 140,
+      "end_pdf_page": 153
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0013_134_615.png": {
+      "source_pdf_page": 13
+    },
+    "p0010_291_735.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        291,
+        735,
+        860,
+        834
+      ]
+    },
+    "p0013_125_137.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        125,
+        137,
+        806,
+        473
+      ]
+    },
+    "p0117_363_649.png": {
+      "source_pdf_page": 117,
+      "bbox_per_mille": [
+        363,
+        649,
+        831,
+        869
+      ]
+    }
+  }
+}

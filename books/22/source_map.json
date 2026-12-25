@@ -1,0 +1,57 @@
+{
+  "book_id": "22",
+  "title": "数学归纳法",
+  "old_scan_id": "21",
+  "original_scan_filename": "21、数学归纳法 华罗庚.pdf",
+  "local_original_pdf": "original_pdfs/22.pdf",
+  "sha256": "b3ba02fa7a2bdb7e650335600776490b2ea5f516d70d45a6e4b3193ae85334c6",
+  "source_pdf_pages": 61,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    7,
+    10,
+    12,
+    15,
+    16,
+    17,
+    23,
+    25,
+    27,
+    28,
+    31,
+    34,
+    39,
+    40,
+    42
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 29
+    },
+    "part_02": {
+      "start_pdf_page": 30,
+      "end_pdf_page": 47
+    },
+    "part_03": {
+      "start_pdf_page": 48,
+      "end_pdf_page": 61
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0035_110_398.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        109.6,
+        397.8,
+        981.5,
+        602.9
+      ]
+    }
+  }
+}

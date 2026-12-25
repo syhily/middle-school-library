@@ -1,0 +1,98 @@
+{
+  "book_id": "38",
+  "title": "模糊数学",
+  "old_scan_id": "37",
+  "original_scan_filename": "37、模糊数学 刘应明.pdf",
+  "local_original_pdf": "original_pdfs/38.pdf",
+  "sha256": "d78752963c85038c6cb36eb0153caecb5eeda6841418df8e23b833f5aec522cd",
+  "source_pdf_pages": 96,
+  "body_start_pdf_page": 11,
+  "toc_pdf_pages": [
+    9,
+    10,
+    25,
+    28,
+    31
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 10
+    },
+    "part_01": {
+      "start_pdf_page": 11,
+      "end_pdf_page": 36
+    },
+    "part_02": {
+      "start_pdf_page": 37,
+      "end_pdf_page": 61
+    },
+    "part_03": {
+      "start_pdf_page": 62,
+      "end_pdf_page": 84
+    },
+    "part_04": {
+      "start_pdf_page": 85,
+      "end_pdf_page": 96
+    }
+  },
+  "referenced_figures_source": {
+    "p0039_277_273.png": {
+      "source_pdf_page": 39,
+      "bbox_per_mille": [
+        277,
+        273,
+        870,
+        459
+      ]
+    },
+    "p0066_144_290.png": {
+      "source_pdf_page": 66,
+      "bbox_per_mille": [
+        144,
+        290,
+        865,
+        540
+      ]
+    },
+    "p0070_131_168.png": {
+      "source_pdf_page": 70,
+      "bbox_per_mille": [
+        131,
+        168,
+        519,
+        409
+      ]
+    },
+    "part01_p018_venn.png": {
+      "source_pdf_page": null
+    },
+    "part01_p019_map.png": {
+      "source_pdf_page": null
+    },
+    "part01_p020_grid.png": {
+      "source_pdf_page": null
+    },
+    "part01_p034_fig3.png": {
+      "source_pdf_page": null
+    },
+    "part02_p041_row1.png": {
+      "source_pdf_page": null
+    },
+    "part02_p041_row2.png": {
+      "source_pdf_page": null
+    },
+    "part02_p044_digits.png": {
+      "source_pdf_page": null
+    },
+    "part02_p051_fig9.png": {
+      "source_pdf_page": null
+    },
+    "part02_p056_graph.png": {
+      "source_pdf_page": null
+    },
+    "part03_p071_fig11.png": {
+      "source_pdf_page": null
+    }
+  }
+}

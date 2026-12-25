@@ -4,7 +4,7 @@ This repository contains a complete LaTeX re-typesetting of **48 volumes** of th
 
 The manuscripts were recovered from scanned PDFs using OCR (local OpenVINO PP-OCRv6 / RapidLayout plus MinerU cloud cross-checking) and parallel swarm proofreading against page images. Formulas, equation numbering, footnotes and figures were restored in LaTeX, and vector TikZ covers were drawn in the visual style of a reference re-typeset edition.
 
-Each book is formatted at **130 × 184 mm** trim size with Roman-numbered front matter, an auto-generated table of contents, hyperlinked PDF bookmarks, Arabic-numbered body pages, and cropped figures from the scans.
+Each book is formatted at **130 × 184 mm** trim size with Roman-numbered front matter, an auto-generated table of contents, hyperlinked PDF bookmarks, Arabic-numbered body pages, cropped figures from the scans, and page breaks before chapters and top-level sections.
 
 ## Publisher catalog (`CATALOG.md`)
 
@@ -40,34 +40,36 @@ All file and directory names in this repository are ASCII-only.
 │   ├── 01/               # Example: book 01 (思维的技巧, catalog serial 010, old scan ID 47)
 │   ├── 02/               # Example: book 02 (怎样列方程解应用题, catalog serial 150, old scan ID 01)
 │   │   ├── book.json     # Volume metadata (id, catalog_id, old_id, parts, typeset_pages)
+│   │   ├── source_map.json # Provenance: source PDF page ranges per part and per figure, SHA-256
 │   │   ├── tex/          # Proofread LaTeX parts (part_00.tex .. part_XX.tex)
 │   │   └── figures/      # Only the figures referenced by this volume's .tex files
 │   ├── ...
 │   └── 48/
+├── fonts/                # Bundled open/free fonts: MiSans (sans) and Source Han Serif CN (serif) + licenses
+├── original_pdfs/        # Local original scan PDFs (01.pdf..48.pdf, catalog.pdf) — git-ignored
+├── pipeline/             # Archived OCR / figure-cropping scripts and swarm proofreading guides
 ├── scripts/
-│   └── build_book.py     # Merges parts, compiles with xelatex, compresses PDF
+│   └── build_book.py     # Merges parts, applies page-break policy, compiles with xelatex, compresses PDF
 ├── styles/
-│   ├── zxsw.sty          # Custom book style (layout, fonts, macros, figures)
+│   ├── zxsw.sty          # Custom book style (layout, fonts, chapter/page-break & copyright macros)
 │   └── zxsw_logo.pdf     # Emblem used on front-matter title pages
 ├── .gitignore
 ├── books.json            # Series index (id, catalog_id, old_id, title, pages, ...)
+├── original_scans.json   # Tracked mapping: new ID -> original Chinese scan filename, old_id, SHA-256
 ├── CATALOG.md            # OCR-proofread publisher catalog + book renumbering mapping
+├── SOURCE_DEFECTS.md     # Complete catalogue of source-scan missing pages/chars and defects
 ├── LICENSE               # MIT License
 ├── Makefile              # Build entry point
 └── README.md
 ```
 
-Scanned source PDFs and OCR intermediate dumps are **not** included in this repository; everything needed to compile the books (`tex/` and `figures/`) is already committed.
+Scanned source PDFs and OCR intermediate dumps are **not** tracked in Git: `/original_pdfs/`, `/build/` and `/output/` (all built PDFs) are listed in `.gitignore`. Everything needed to compile the books from LaTeX sources (`tex/`, `figures/`, `styles/` and `fonts/`) is committed.
 
 ## Requirements
 
 - **Python 3.9+** — standard library only (`build_book.py` has no third-party Python dependencies).
-- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and packages included in a full TeX Live installation:
-  - `ctex` and `fandol` fonts
-  - `tex-gyre` (`texgyretermes`), `lm` (Latin Modern), `cm-unicode` (`cmunrm.otf`)
-  - `dejavu` (`DejaVuSans.ttf`, universal fallback for circled digits)
+- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and standard packages (`ctex` / `xeCJK` with `fontset=none`, `tex-gyre` (`texgyretermes*`), `lm` (Latin Modern), `newtxmath`, `tikz`, `etoolbox`, `needspace`, `titlesec`, etc.). **No system Chinese font package is required**: MiSans and Source Han Serif CN are bundled in `fonts/` (see [Fonts](#fonts-open--free-for-commercial-use)) and loaded by relative path.
 - **Ghostscript (`gs`)** — optional, used to compress grayscale figure images in output PDFs. Disable with `COMPRESS=0` if unavailable.
-- Optional CJK fallback fonts: SimSun (macOS/Windows) or Noto Sans CJK / Source Han Serif (Linux, e.g. `fonts-noto-cjk`). Without SimSun, the template falls back automatically to FandolSong.
 
 ## Building
 
@@ -113,9 +115,10 @@ python3 scripts/build_book.py 1    # equivalent to 01
 1. Reads the ordered part list from `books/<id>/book.json`.
 2. Sanitizes each part (strips stray document-level commands, namespaces user macros to avoid cross-part collisions).
 3. Normalizes heading levels and joins sentences/formulas split across adjacent parts.
-4. Generates a wrapper `main.tex`, links `figures/` and copies `zxsw.sty` into `build/<id>/`.
-5. Runs `xelatex` and checks `main.log` for errors, missing characters and large overfull boxes.
-6. Compresses with Ghostscript (unless disabled) into `output/<id>.pdf`.
+4. Inserts page breaks so that chapters (`\zxswchapter`), front-matter prefaces (`\zxswfrontsec`) and top-level sections (`\zxswsec` in single-level books, or Chinese-numeral main sections in part-based books) start on a fresh page. Sub-sections inside chapters and continuous short-item series (such as the 101 numbered items in book `32`, which run continuously in the source book) keep flowing text; a first section immediately following a short chapter introduction stays on the chapter's opening page to avoid nearly empty title-only pages.
+5. Generates a wrapper `main.tex`, links `figures/` and copies `zxsw.sty` into `build/<id>/`.
+6. Runs `xelatex` and checks `main.log` for errors, missing characters and large overfull boxes.
+7. Compresses with Ghostscript (unless disabled) into `output/<id>.pdf`.
 
 ## Series catalog
 
@@ -123,65 +126,79 @@ python3 scripts/build_book.py 1    # equivalent to 01
 
 | ID | Catalog serial | Title | Author | Original scan ID | Typeset pages |
 |----|----------------|-------|--------|------------------|---------------|
-| `01` | `010` | 思维的技巧 | 吴宣文 | `47` | 249 |
-| `02` | `150` | 怎样列方程解应用题 | 赵宪初 | `01` | 66 |
-| `03` | `151` | 面积关系帮你解题 | 张景中 | `02` | 145 |
-| `04` | `152` | 怎样用配方法解题 | 奚定华 | `03` | 129 |
-| `05` | `153` | 根与系数的关系及其应用 | 毛鸿翔编著 | `04` | 168 |
+| `01` | `010` | 思维的技巧 | 吴宣文 | `47` | 260 |
+| `02` | `150` | 怎样列方程解应用题 | 赵宪初 | `01` | 69 |
+| `03` | `151` | 面积关系帮你解题 | 张景中 | `02` | 149 |
+| `04` | `152` | 怎样用配方法解题 | 奚定华 | `03` | 132 |
+| `05` | `153` | 根与系数的关系及其应用 | 毛鸿翔编著 | `04` | 167 |
 | `06` | `154` | 怎样添辅助线 | 余振棠谢传芳 | `05` | 138 |
-| `07` | `155` | 圆和二次方程 | 马明 | `06` | 74 |
-| `08` | `156` | 几何作图不能问题 | 邱贤忠、沈宗华 | `07` | 65 |
-| `09` | `157` | 从勾股定理谈起 | 盛立人严镇军 | `08` | 108 |
-| `10` | `158` | 从√2谈起 | 张景中 | `09` | 146 |
-| `11` | `159` | 不等式 | 张弛 | `10` | 112 |
-| `12` | `160` | 不等式的证明 | 吴承鄫李绍宗 | `11` | 194 |
-| `13` | `161` | 奇数和偶数 | 常庚哲苏淳 | `12` | 104 |
-| `14` | `162` | 射影几何趣谈 | 冯克勤 | `13` | 187 |
-| `15` | `163` | 数学万花镜 | 史坦因豪斯 | `14` | 275 |
-| `16` | `164` | 递归数列 | 陈家声、徐惠芳 | `15` | 179 |
-| `17` | `165` | 从平面到空间 | 蒋声 | `16` | 144 |
+| `07` | `155` | 圆和二次方程 | 马明 | `06` | 77 |
+| `08` | `156` | 几何作图不能问题 | 邱贤忠、沈宗华 | `07` | 68 |
+| `09` | `157` | 从勾股定理谈起 | 盛立人严镇军 | `08` | 112 |
+| `10` | `158` | 从√2谈起 | 张景中 | `09` | 151 |
+| `11` | `159` | 不等式 | 张弛 | `10` | 113 |
+| `12` | `160` | 不等式的证明 | 吴承鄫李绍宗 | `11` | 197 |
+| `13` | `161` | 奇数和偶数 | 常庚哲苏淳 | `12` | 112 |
+| `14` | `162` | 射影几何趣谈 | 冯克勤 | `13` | 188 |
+| `15` | `163` | 数学万花镜 | 史坦因豪斯 | `14` | 281 |
+| `16` | `164` | 递归数列 | 陈家声、徐惠芳 | `15` | 181 |
+| `17` | `165` | 从平面到空间 | 蒋声 | `16` | 147 |
 | `18` | `166` | 平面向量和空间向量 | 吕学礼 | `17` | 172 |
-| `19` | `167` | 几何变换 | 蒋声 | `18` | 193 |
-| `20` | `168` | 一些不像“几何”的几何学 | 沈信耀 | `19` | 81 |
+| `19` | `167` | 几何变换 | 蒋声 | `18` | 195 |
+| `20` | `168` | 一些不像“几何”的几何学 | 沈信耀 | `19` | 83 |
 | `21` | `169` | 复合推理与真值表 | 戴月仙 | `20` | 175 |
-| `22` | `170` | 数学归纳法 | 华罗庚 | `21` | 73 |
+| `22` | `170` | 数学归纳法 | 华罗庚 | `21` | 76 |
 | `23` | `171` | 凸图形 | 吴利生、庄亚栋 | `22` | 87 |
-| `24` | `172` | 三角恒等式及应用 | 张运筹 | `23` | 219 |
-| `25` | `173` | 三角不等式及应用 | 张运筹 | `24` | 189 |
+| `24` | `172` | 三角恒等式及应用 | 张运筹 | `23` | 223 |
+| `25` | `173` | 三角不等式及应用 | 张运筹 | `24` | 191 |
 | `26` | `174` | 抽屉原则及其他 | 常庚哲 | `25` | 71 |
-| `27` | `175` | 初等极值问题 | 程龙 | `26` | 197 |
-| `28` | `176` | 图论中的几个极值问题 | 管梅谷 | `27` | 217 |
+| `27` | `175` | 初等极值问题 | 程龙 | `26` | 198 |
+| `28` | `176` | 图论中的几个极值问题 | 管梅谷 | `27` | 220 |
 | `29` | `177` | 趣味的图论问题 | 单墫 | `28` | 182 |
-| `30` | `178` | 矩阵对策初步 | 张盛开 | `29` | 78 |
-| `31` | `179` | 从单位根谈起 | 蒋声 | `30` | 95 |
-| `32` | `180` | 形形色色的曲线 | 蒋声 | `31` | 239 |
+| `30` | `178` | 矩阵对策初步 | 张盛开 | `29` | 81 |
+| `31` | `179` | 从单位根谈起 | 蒋声 | `30` | 100 |
+| `32` | `180` | 形形色色的曲线 | 蒋声 | `31` | 240 |
 | `33` | `181` | 反射和反演 | 严镇军 | `32` | 141 |
-| `34` | `182` | 极坐标与三角函数 | 陈福泰 | `33` | 187 |
-| `35` | `183` | 反证法 | 孙玉清 | `34` | 131 |
-| `36` | `184` | 棋盘上的数学 | 单墫、程龙 | `35` | 111 |
-| `37` | `185` | 谈谈数学中的无限 | 谷超豪 | `36` | 81 |
-| `38` | `186` | 模糊数学 | 刘应明 | `37` | 104 |
-| `39` | `187` | 人造卫星轨道的分析和计算 | 俞文鮆、陈守吉 | `38` | 89 |
-| `40` | `188` | 谈谈怎样学好数学 | 苏步青 | `39` | 42 |
-| `41` | `189` | 世界数学名题选 | 陆乃超、袁小明 | `40` | 336 |
-| `42` | — (not in catalog) | 生物数学趣谈 | 李金平、苏淳 | `41` | 107 |
-| `43` | — (not in catalog) | 漫话电子计算机 | 张根法 | `42` | 170 |
-| `44` | — (not in catalog) | 运动场上的数学 | 黄国勋、李炯生 | `43` | 110 |
-| `45` | — (not in catalog) | SOS：编码纵横谈 | 谈祥柏 | `44` | 152 |
-| `46` | — (not in catalog) | 数学探奇 | 米盖尔·德·古斯曼周克希译 | `45` | 230 |
-| `47` | — (not in catalog) | 三角形趣谈 | 杨世明 | `46` | 278 |
-| `48` | — (not in catalog) | 魔方 | 朱兆毅、沈庆海 | `48` | 134 |
+| `34` | `182` | 极坐标与三角函数 | 陈福泰 | `33` | 189 |
+| `35` | `183` | 反证法 | 孙玉清 | `34` | 133 |
+| `36` | `184` | 棋盘上的数学 | 单墫、程龙 | `35` | 115 |
+| `37` | `185` | 谈谈数学中的无限 | 谷超豪 | `36` | 86 |
+| `38` | `186` | 模糊数学 | 刘应明 | `37` | 106 |
+| `39` | `187` | 人造卫星轨道的分析和计算 | 俞文鮆、陈守吉 | `38` | 93 |
+| `40` | `188` | 谈谈怎样学好数学 | 苏步青 | `39` | 43 |
+| `41` | `189` | 世界数学名题选 | 陆乃超、袁小明 | `40` | 360 |
+| `42` | — (not in catalog) | 生物数学趣谈 | 李金平、苏淳 | `41` | 114 |
+| `43` | — (not in catalog) | 漫话电子计算机 | 张根法 | `42` | 172 |
+| `44` | — (not in catalog) | 运动场上的数学 | 黄国勋、李炯生 | `43` | 113 |
+| `45` | — (not in catalog) | SOS：编码纵横谈 | 谈祥柏 | `44` | 171 |
+| `46` | — (not in catalog) | 数学探奇 | 米盖尔·德·古斯曼周克希译 | `45` | 237 |
+| `47` | — (not in catalog) | 三角形趣谈 | 杨世明 | `46` | 281 |
+| `48` | — (not in catalog) | 魔方 | 朱兆毅、沈庆海 | `48` | 138 |
 
-## Notes on source scan defects
+## Source scan defects and missing text (`SOURCE_DEFECTS.md`)
 
-Two volumes have defects in the original scanned PDFs, reproduced faithfully with notes rather than fabricated text:
+Defects in the original scanned PDFs are far more numerous than a couple of isolated pages, so all 48 scans were audited page-by-page (dual OCR page-number tracking, full-page render/ink and MuPDF stream checks, and page-to-LaTeX text coverage). Full details, exact source PDF and printed page numbers, and handling notes are documented in **[`SOURCE_DEFECTS.md`](SOURCE_DEFECTS.md)**:
 
-- **44 — 运动场上的数学** (original scan ID `43`, not in catalog): printed page 97 is missing from the source scan (pagination jumps from 96 to 98).
-- **01 — 思维的技巧** (original scan ID `47`, catalog serial `010`): the first page of the preface has a truncated CCITT image stream in the source PDF leaving only the heading; surviving text is transcribed with an explanatory footnote.
+- **Volumes with source-level body or preface text loss** (5): `01` (preface p. 1 scan image stream truncated), `04` (original printed page 3 lower half torn, ~10+ lines lost; also corrupted solid-black cover image on source PDF p. 1), `29` (printed page 115 missing from scan), `31` (final printed page 66 missing, replaced in the scan by an `原书缺页` notice page), and `44` (printed page 97 missing from scan). Missing text is left as noted ellipses/footnotes and never fabricated.
+- **Volumes whose source scan lacks front matter / copyright page** (5): `19`, `30`, `31`, `35` and `43` lack a title page and/or copyright page and contain no book-number/price data in the scan. Book `32`'s copyright block is printed at the end of its scan (source PDF p. 193) and has been recovered from there.
+- **Uniform copyright pages**: every volume uses a single copyright-page layout modeled on page 3 of book `01` (`\makezxswcopyrightpage`), with each volume's own imprint data placed on PDF page 3 immediately after the inner title page. Where the source copyright page is absent, known fields are given and missing items are explicitly marked as absent from the scan.
+- **Original page-number / date misprints without missing pages**: e.g. `11` misprints the page number of printed page 83 as `86` (text continuous), and `20` misprints `1989` as `1939` in the edition line (corrected to `1989`, with the original misprint recorded in `SOURCE_DEFECTS.md`). Original mathematical misprints are separately annotated in 258 `\zxswerrata` / footnote items across the books.
+
+## Comparing with original PDFs locally
+
+For local side-by-side verification, the 48 original scan PDFs are placed at **`original_pdfs/01.pdf` … `original_pdfs/48.pdf`** (plus `original_pdfs/catalog.pdf` for the publisher catalog), numbered with the same new `ID` as `output/01.pdf` … `output/48.pdf` and `books/01/` … `books/48/`. `original_pdfs/` is git-ignored so the large binary scans never enter GitHub; `original_scans.json` (tracked) maps every `ID` to its original Chinese scan filename (`<old_id>、书名 作者.pdf`) and SHA-256. Each volume's `books/<ID>/source_map.json` maps LaTeX `part_XX.tex` page ranges and referenced figure files to exact pages of `original_pdfs/<ID>.pdf`.
+
+## Fonts (open / free for commercial use)
+
+- **Sans-serif / headings (`\sffamily`, `\heiti`)**: **MiSans** (`fonts/MiSans-Regular.ttf`, `MiSans-Bold.ttf`), © Xiaomi (Beijing Xiaomi Mobile Software Co., Ltd.), free for commercial use under the *MiSans Font Intellectual Property License Agreement* (see `fonts/LICENSE-MiSans.txt`). Attribution: **this project uses MiSans as its sans-serif font** (本项目使用了 MiSans 字体作为非衬线字体；font files are bundled unmodified).
+- **Serif / body CJK (`\rmfamily` CJK, `\zhsong`, `\kaishu`)**: **Source Han Serif CN / 思源宋体** (`fonts/SourceHanSerifCN-Regular.otf`, `SourceHanSerifCN-Bold.otf`), © Adobe, licensed under the **SIL Open Font License 1.1** (see `fonts/LICENSE-SourceHanSerif-OFL.txt`).
+- **Latin serif & math**: TeX Gyre Termes (`texgyretermes`, GUST open font license), Latin Modern Mono and `newtxmath` (LPPL) from standard TeX Live.
+- Fonts are loaded by explicit `Path` from `fonts/` (symlinked into `build/<id>/fonts/` during builds), so no system CJK fonts (SimSun/Fandol/Noto) are required — including in CI containers that lack Chinese font packages.
 
 Author and title names on covers and title pages follow each book's own printed title page. Where the publisher's catalog itself differs in small printed details (e.g. catalog serial 174 prints 《抽屉原则及其它》 while the book title page prints 《抽屉原则及其他》, catalog serial 166 prints 《平面向量与空间向量》 while the book title page prints 《平面向量和空间向量》), the book follows its own title page and `CATALOG.md` preserves the catalog's printed text.
 
 ## License and copyright
 
 - The build scripts, LaTeX style file (`styles/zxsw.sty`), Makefile and CI configuration are released under the **MIT License** (see `LICENSE`).
+- Bundled font files remain under their own licenses: MiSans under the MiSans Font License (`fonts/LICENSE-MiSans.txt`) and Source Han Serif CN under SIL OFL 1.1 (`fonts/LICENSE-SourceHanSerif-OFL.txt`); `LICENSE` (MIT) does not apply to the font binaries.
 - The re-typeset LaTeX manuscripts, TikZ covers and extracted figure assets are provided for research, preservation and study. The original texts, illustrations and intellectual property remain the copyright of their respective authors, translators and Shanghai Educational Publishing House. Please do not use this repository for unauthorized commercial distribution of copyrighted content.

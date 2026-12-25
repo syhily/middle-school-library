@@ -1,0 +1,641 @@
+{
+  "book_id": "17",
+  "title": "从平面到空间",
+  "old_scan_id": "16",
+  "original_scan_filename": "16、从平面到空间 蒋声.pdf",
+  "local_original_pdf": "original_pdfs/17.pdf",
+  "sha256": "5bb4f6895bfe48a0705037ee3f67b11ae3f7c7f99307e228dec796ba5fcd5594",
+  "source_pdf_pages": 112,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 29
+    },
+    "part_02": {
+      "start_pdf_page": 30,
+      "end_pdf_page": 52
+    },
+    "part_03": {
+      "start_pdf_page": 53,
+      "end_pdf_page": 72
+    },
+    "part_04": {
+      "start_pdf_page": 73,
+      "end_pdf_page": 102
+    },
+    "part_05": {
+      "start_pdf_page": 103,
+      "end_pdf_page": 112
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0038_576_219.png": {
+      "source_pdf_page": 38
+    },
+    "loc_p0039_519_680.png": {
+      "source_pdf_page": 39
+    },
+    "loc_p0044_632_609.png": {
+      "source_pdf_page": 44
+    },
+    "loc_p0076_625_637.png": {
+      "source_pdf_page": 76
+    },
+    "p0006_609_488.png": {
+      "source_pdf_page": 6,
+      "bbox_per_mille": [
+        609,
+        488,
+        863,
+        635
+      ]
+    },
+    "p0007_553_137.png": {
+      "source_pdf_page": 7,
+      "bbox_per_mille": [
+        553,
+        137,
+        800,
+        324
+      ]
+    },
+    "p0009_567_542.png": {
+      "source_pdf_page": 9,
+      "bbox_per_mille": [
+        567,
+        542,
+        839,
+        754
+      ]
+    },
+    "p0009_581_200.png": {
+      "source_pdf_page": 9,
+      "bbox_per_mille": [
+        581,
+        200,
+        837,
+        429
+      ]
+    },
+    "p0010_609_184.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        609,
+        184,
+        880,
+        397
+      ]
+    },
+    "p0010_623_659.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        623,
+        659,
+        883,
+        871
+      ]
+    },
+    "p0011_527_558.png": {
+      "source_pdf_page": 11,
+      "bbox_per_mille": [
+        527,
+        558,
+        806,
+        784
+      ]
+    },
+    "p0012_609_402.png": {
+      "source_pdf_page": 12,
+      "bbox_per_mille": [
+        609,
+        402,
+        875,
+        616
+      ]
+    },
+    "p0014_642_672.png": {
+      "source_pdf_page": 14,
+      "bbox_per_mille": [
+        642,
+        672,
+        878,
+        821
+      ]
+    },
+    "p0015_535_579.png": {
+      "source_pdf_page": 15,
+      "bbox_per_mille": [
+        535,
+        579,
+        790,
+        799
+      ]
+    },
+    "p0016_627_378.png": {
+      "source_pdf_page": 16,
+      "bbox_per_mille": [
+        627,
+        378,
+        855,
+        578
+      ]
+    },
+    "p0017_586_481.png": {
+      "source_pdf_page": 17,
+      "bbox_per_mille": [
+        586,
+        481,
+        819,
+        656
+      ]
+    },
+    "p0018_603_205.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        603,
+        205,
+        864,
+        417
+      ]
+    },
+    "p0019_580_231.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        580,
+        231,
+        813,
+        407
+      ]
+    },
+    "p0020_602_254.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        602,
+        254,
+        874,
+        486
+      ]
+    },
+    "p0024_600_220.png": {
+      "source_pdf_page": 24,
+      "bbox_per_mille": [
+        600,
+        220,
+        861,
+        438
+      ]
+    },
+    "p0024_623_656.png": {
+      "source_pdf_page": 24,
+      "bbox_per_mille": [
+        623,
+        656,
+        864,
+        841
+      ]
+    },
+    "p0026_588_247.png": {
+      "source_pdf_page": 26,
+      "bbox_per_mille": [
+        588,
+        247,
+        860,
+        410
+      ]
+    },
+    "p0027_573_540.png": {
+      "source_pdf_page": 27,
+      "bbox_per_mille": [
+        573,
+        540,
+        830,
+        692
+      ]
+    },
+    "p0031_548_699.png": {
+      "source_pdf_page": 31,
+      "bbox_per_mille": [
+        548,
+        699,
+        812,
+        879
+      ]
+    },
+    "p0031_562_338.png": {
+      "source_pdf_page": 31,
+      "bbox_per_mille": [
+        562,
+        338,
+        812,
+        498
+      ]
+    },
+    "p0033_569_166.png": {
+      "source_pdf_page": 33,
+      "bbox_per_mille": [
+        569,
+        166,
+        818,
+        361
+      ]
+    },
+    "p0034_238_153.png": {
+      "source_pdf_page": 34,
+      "bbox_per_mille": [
+        238,
+        153,
+        501,
+        313
+      ]
+    },
+    "p0034_555_148.png": {
+      "source_pdf_page": 34,
+      "bbox_per_mille": [
+        555,
+        148,
+        847,
+        318
+      ]
+    },
+    "p0035_580_572.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        580,
+        572,
+        830,
+        761
+      ]
+    },
+    "p0040_595_606.png": {
+      "source_pdf_page": 40,
+      "bbox_per_mille": [
+        595,
+        606,
+        886,
+        835
+      ]
+    },
+    "p0043_606_432.png": {
+      "source_pdf_page": 43,
+      "bbox_per_mille": [
+        606,
+        432,
+        831,
+        636
+      ]
+    },
+    "p0044_589_281.png": {
+      "source_pdf_page": 44,
+      "bbox_per_mille": [
+        589,
+        281,
+        883,
+        431
+      ]
+    },
+    "p0045_534_674.png": {
+      "source_pdf_page": 45,
+      "bbox_per_mille": [
+        534,
+        674,
+        834,
+        833
+      ]
+    },
+    "p0046_576_714.png": {
+      "source_pdf_page": 46,
+      "bbox_per_mille": [
+        576,
+        714,
+        880,
+        863
+      ]
+    },
+    "p0048_608_241.png": {
+      "source_pdf_page": 48,
+      "bbox_per_mille": [
+        608,
+        241,
+        863,
+        442
+      ]
+    },
+    "p0051_607_660.png": {
+      "source_pdf_page": 51,
+      "bbox_per_mille": [
+        607,
+        660,
+        844,
+        846
+      ]
+    },
+    "p0053_604_316.png": {
+      "source_pdf_page": 53,
+      "bbox_per_mille": [
+        604,
+        316,
+        842,
+        511
+      ]
+    },
+    "p0054_586_345.png": {
+      "source_pdf_page": 54,
+      "bbox_per_mille": [
+        586,
+        345,
+        861,
+        558
+      ]
+    },
+    "p0055_548_743.png": {
+      "source_pdf_page": 55,
+      "bbox_per_mille": [
+        548,
+        743,
+        811,
+        895
+      ]
+    },
+    "p0056_548_502.png": {
+      "source_pdf_page": 56,
+      "bbox_per_mille": [
+        548,
+        502,
+        759,
+        654
+      ]
+    },
+    "p0058_594_633.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        594,
+        633,
+        899,
+        852
+      ]
+    },
+    "p0058_642_330.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        642,
+        330,
+        891,
+        544
+      ]
+    },
+    "p0061_526_629.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        526,
+        629,
+        822,
+        858
+      ]
+    },
+    "p0069_523_690.png": {
+      "source_pdf_page": 69,
+      "bbox_per_mille": [
+        523,
+        690,
+        832,
+        824
+      ]
+    },
+    "p0071_522_572.png": {
+      "source_pdf_page": 71,
+      "bbox_per_mille": [
+        522,
+        572,
+        852,
+        749
+      ]
+    },
+    "p0071_612_284.png": {
+      "source_pdf_page": 71,
+      "bbox_per_mille": [
+        612,
+        284,
+        845,
+        413
+      ]
+    },
+    "p0072_608_481.png": {
+      "source_pdf_page": 72,
+      "bbox_per_mille": [
+        608,
+        481,
+        883,
+        680
+      ]
+    },
+    "p0073_563_211.png": {
+      "source_pdf_page": 73,
+      "bbox_per_mille": [
+        563,
+        211,
+        830,
+        391
+      ]
+    },
+    "p0075_604_320.png": {
+      "source_pdf_page": 75,
+      "bbox_per_mille": [
+        604,
+        320,
+        842,
+        516
+      ]
+    },
+    "p0078_604_329.png": {
+      "source_pdf_page": 78,
+      "bbox_per_mille": [
+        604,
+        329,
+        880,
+        531
+      ]
+    },
+    "p0080_604_214.png": {
+      "source_pdf_page": 80,
+      "bbox_per_mille": [
+        604,
+        214,
+        878,
+        414
+      ]
+    },
+    "p0081_558_479.png": {
+      "source_pdf_page": 81,
+      "bbox_per_mille": [
+        558,
+        479,
+        827,
+        674
+      ]
+    },
+    "p0082_613_428.png": {
+      "source_pdf_page": 82,
+      "bbox_per_mille": [
+        613,
+        428,
+        883,
+        623
+      ]
+    },
+    "p0083_565_189.png": {
+      "source_pdf_page": 83,
+      "bbox_per_mille": [
+        565,
+        189,
+        834,
+        384
+      ]
+    },
+    "p0083_571_557.png": {
+      "source_pdf_page": 83,
+      "bbox_per_mille": [
+        571,
+        557,
+        831,
+        758
+      ]
+    },
+    "p0088_654_744.png": {
+      "source_pdf_page": 88,
+      "bbox_per_mille": [
+        654,
+        744,
+        881,
+        828
+      ]
+    },
+    "p0089_546_211.png": {
+      "source_pdf_page": 89,
+      "bbox_per_mille": [
+        546,
+        211,
+        834,
+        348
+      ]
+    },
+    "p0089_597_595.png": {
+      "source_pdf_page": 89,
+      "bbox_per_mille": [
+        597,
+        595,
+        853,
+        709
+      ]
+    },
+    "p0090_622_225.png": {
+      "source_pdf_page": 90,
+      "bbox_per_mille": [
+        622,
+        225,
+        894,
+        381
+      ]
+    },
+    "p0090_675_754.png": {
+      "source_pdf_page": 90,
+      "bbox_per_mille": [
+        675,
+        754,
+        891,
+        831
+      ]
+    },
+    "p0091_191_311.png": {
+      "source_pdf_page": 91,
+      "bbox_per_mille": [
+        191,
+        311,
+        457,
+        418
+      ]
+    },
+    "p0091_526_304.png": {
+      "source_pdf_page": 91,
+      "bbox_per_mille": [
+        526,
+        304,
+        790,
+        423
+      ]
+    },
+    "p0091_604_606.png": {
+      "source_pdf_page": 91,
+      "bbox_per_mille": [
+        604,
+        606,
+        823,
+        731
+      ]
+    },
+    "p0092_570_650.png": {
+      "source_pdf_page": 92,
+      "bbox_per_mille": [
+        570,
+        650,
+        850,
+        795
+      ]
+    },
+    "p0093_603_275.png": {
+      "source_pdf_page": 93,
+      "bbox_per_mille": [
+        603,
+        275,
+        851,
+        399
+      ]
+    },
+    "p0096_588_203.png": {
+      "source_pdf_page": 96,
+      "bbox_per_mille": [
+        588,
+        203,
+        875,
+        438
+      ]
+    },
+    "p0108_614_629.png": {
+      "source_pdf_page": 108,
+      "bbox_per_mille": [
+        614,
+        629,
+        899,
+        797
+      ]
+    },
+    "p0109_619_731.png": {
+      "source_pdf_page": 109,
+      "bbox_per_mille": [
+        619,
+        731,
+        816,
+        889
+      ]
+    },
+    "part03_p057_f312.png": {
+      "source_pdf_page": null
+    },
+    "part04_p093_fig511.png": {
+      "source_pdf_page": null
+    },
+    "part04_p098_fig513.png": {
+      "source_pdf_page": null
+    },
+    "part04_p099_fig514.png": {
+      "source_pdf_page": null
+    }
+  }
+}

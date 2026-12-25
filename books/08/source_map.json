@@ -1,0 +1,182 @@
+{
+  "book_id": "08",
+  "title": "几何作图不能问题",
+  "old_scan_id": "07",
+  "original_scan_filename": "07、几何作图不能问题 邱贤忠、沈宗华.pdf",
+  "local_original_pdf": "original_pdfs/08.pdf",
+  "sha256": "1c25dc960b9c3d297165492ca628608510ffe1e4a72534ee00d429ab7e73621a",
+  "source_pdf_pages": 49,
+  "body_start_pdf_page": 5,
+  "toc_pdf_pages": [
+    4
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "part_01": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 23
+    },
+    "part_02": {
+      "start_pdf_page": 24,
+      "end_pdf_page": 49
+    }
+  },
+  "referenced_figures_source": {
+    "p0009_667_350.png": {
+      "source_pdf_page": 9,
+      "bbox_per_mille": [
+        667,
+        350,
+        853,
+        462
+      ]
+    },
+    "p0010_545_176.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        545,
+        176,
+        811,
+        270
+      ]
+    },
+    "p0019_603_558.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        603,
+        558,
+        853,
+        662
+      ]
+    },
+    "p0020_648_170.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        648,
+        170,
+        816,
+        292
+      ]
+    },
+    "p0021_585_609.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        585,
+        609,
+        837,
+        692
+      ]
+    },
+    "p0021_627_215.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        627,
+        215,
+        829,
+        303
+      ]
+    },
+    "p0022_659_180.png": {
+      "source_pdf_page": 22,
+      "bbox_per_mille": [
+        659,
+        180,
+        827,
+        301
+      ]
+    },
+    "part01_p011_fig3.png": {
+      "source_pdf_page": null
+    },
+    "part02_p24_fig10.png": {
+      "source_pdf_page": null
+    },
+    "part02_p24_fig11.png": {
+      "source_pdf_page": null
+    },
+    "part02_p24_fig9.png": {
+      "source_pdf_page": null
+    },
+    "part02_p25_fig12.png": {
+      "source_pdf_page": null
+    },
+    "part02_p26_fig13.png": {
+      "source_pdf_page": null
+    },
+    "part02_p27_fig14.png": {
+      "source_pdf_page": null
+    },
+    "part02_p28_fig15.png": {
+      "source_pdf_page": null
+    },
+    "part02_p29_fig16.png": {
+      "source_pdf_page": null
+    },
+    "part02_p29_fig17.png": {
+      "source_pdf_page": null
+    },
+    "part02_p31_fig18.png": {
+      "source_pdf_page": null
+    },
+    "part02_p32_fig19.png": {
+      "source_pdf_page": null
+    },
+    "part02_p33_fig20.png": {
+      "source_pdf_page": null
+    },
+    "part02_p34_fig21.png": {
+      "source_pdf_page": null
+    },
+    "part02_p34_fig22.png": {
+      "source_pdf_page": null
+    },
+    "part02_p35_fig23.png": {
+      "source_pdf_page": null
+    },
+    "part02_p36_fig24.png": {
+      "source_pdf_page": null
+    },
+    "part02_p38_fig25.png": {
+      "source_pdf_page": null
+    },
+    "part02_p38_fig26.png": {
+      "source_pdf_page": null
+    },
+    "part02_p39_fig27.png": {
+      "source_pdf_page": null
+    },
+    "part02_p40_fig28.png": {
+      "source_pdf_page": null
+    },
+    "part02_p41_fig29.png": {
+      "source_pdf_page": null
+    },
+    "part02_p44_fig30.png": {
+      "source_pdf_page": null
+    },
+    "part02_p45_fig31.png": {
+      "source_pdf_page": null
+    },
+    "part02_p45_fig32.png": {
+      "source_pdf_page": null
+    },
+    "part02_p46_q1.png": {
+      "source_pdf_page": null
+    },
+    "part02_p46_q6.png": {
+      "source_pdf_page": null
+    },
+    "part02_p47_q2.png": {
+      "source_pdf_page": null
+    },
+    "part02_p47_q3.png": {
+      "source_pdf_page": null
+    },
+    "part02_p47_q4.png": {
+      "source_pdf_page": null
+    }
+  }
+}

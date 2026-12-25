@@ -5,12 +5,14 @@ on:
     paths:
       - "Makefile"
       - "styles/**"
+      - "fonts/**"
       - "scripts/**"
       - "books/**"
   pull_request:
     paths:
       - "Makefile"
       - "styles/**"
+      - "fonts/**"
       - "scripts/**"
   workflow_dispatch:
     inputs:

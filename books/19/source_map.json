@@ -1,0 +1,504 @@
+{
+  "book_id": "19",
+  "title": "几何变换",
+  "old_scan_id": "18",
+  "original_scan_filename": "18、几何变换 蒋声.pdf",
+  "local_original_pdf": "original_pdfs/19.pdf",
+  "sha256": "548fa67fdcb057abcc9e8f1052ca8972941195e7bcb41e5802cc4230450558e2",
+  "source_pdf_pages": 141,
+  "body_start_pdf_page": 4,
+  "toc_pdf_pages": [
+    3
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 3
+    },
+    "part_01": {
+      "start_pdf_page": 4,
+      "end_pdf_page": 29
+    },
+    "part_02": {
+      "start_pdf_page": 30,
+      "end_pdf_page": 56
+    },
+    "part_03": {
+      "start_pdf_page": 57,
+      "end_pdf_page": 76
+    },
+    "part_04": {
+      "start_pdf_page": 77,
+      "end_pdf_page": 101
+    },
+    "part_05": {
+      "start_pdf_page": 102,
+      "end_pdf_page": 124
+    },
+    "part_06": {
+      "start_pdf_page": 125,
+      "end_pdf_page": 141
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0058_669_091.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        668.6,
+        90.7,
+        896.5,
+        182.3
+      ]
+    },
+    "loc_p0059_503_759.png": {
+      "source_pdf_page": 59,
+      "bbox_per_mille": [
+        503.1,
+        759.0,
+        826.2,
+        881.1
+      ]
+    },
+    "loc_p0059_592_365.png": {
+      "source_pdf_page": 59,
+      "bbox_per_mille": [
+        591.9,
+        364.9,
+        780.3,
+        500.1
+      ]
+    },
+    "loc_p0061_507_621.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        507.4,
+        620.8,
+        813.1,
+        800.3
+      ]
+    },
+    "loc_p0062_596_459.png": {
+      "source_pdf_page": 62,
+      "bbox_per_mille": [
+        595.9,
+        458.9,
+        917.1,
+        681.7
+      ]
+    },
+    "loc_p0064_610_130.png": {
+      "source_pdf_page": 64,
+      "bbox_per_mille": [
+        609.9,
+        129.8,
+        906.6,
+        278.3
+      ]
+    },
+    "loc_p0067_375_145.png": {
+      "source_pdf_page": 67,
+      "bbox_per_mille": [
+        374.8,
+        145.0,
+        816.5,
+        290.2
+      ]
+    },
+    "loc_p0067_568_550.png": {
+      "source_pdf_page": 67,
+      "bbox_per_mille": [
+        567.8,
+        550.3,
+        822.2,
+        697.9
+      ]
+    },
+    "loc_p0069_284_106.png": {
+      "source_pdf_page": 69,
+      "bbox_per_mille": [
+        283.8,
+        106.0,
+        626.7,
+        237.3
+      ]
+    },
+    "loc_p0071_430_173.png": {
+      "source_pdf_page": 71,
+      "bbox_per_mille": [
+        429.9,
+        172.9,
+        823.4,
+        352.0
+      ]
+    },
+    "loc_p0074_649_348.png": {
+      "source_pdf_page": 74,
+      "bbox_per_mille": [
+        648.9,
+        348.3,
+        913.2,
+        508.4
+      ]
+    },
+    "loc_p0074_671_759.png": {
+      "source_pdf_page": 74,
+      "bbox_per_mille": [
+        670.6,
+        758.8,
+        920.9,
+        880.1
+      ]
+    },
+    "loc_p0075_589_449.png": {
+      "source_pdf_page": 75,
+      "bbox_per_mille": [
+        589.1,
+        448.8,
+        825.8,
+        557.0
+      ]
+    },
+    "loc_p0076_587_425.png": {
+      "source_pdf_page": 76,
+      "bbox_per_mille": [
+        586.9,
+        425.4,
+        896.1,
+        534.1
+      ]
+    },
+    "loc_p0125_512_577.png": {
+      "source_pdf_page": 125,
+      "bbox_per_mille": [
+        511.8,
+        577.3,
+        794.1,
+        701.3
+      ]
+    },
+    "loc_p0132_665_314.png": {
+      "source_pdf_page": 132,
+      "bbox_per_mille": [
+        664.8,
+        314.3,
+        907.4,
+        484.1
+      ]
+    },
+    "loc_p0135_499_483.png": {
+      "source_pdf_page": 135,
+      "bbox_per_mille": [
+        499.2,
+        483.2,
+        814.0,
+        604.6
+      ]
+    },
+    "part01_fig1_1.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_10.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_11.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_2.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_3.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_4.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_5.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_6.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_7.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_8.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig1_9.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_1.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_10.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_11.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_12.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_13.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_14.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_15.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_16.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_2.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_3.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_4.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_5.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_6.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_7.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_8.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2_9.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_1.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_2.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_3.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_4.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_5.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_6.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_7.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_8.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3_9.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_3_10.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_1.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_2.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_3.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_4.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_5.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_6.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_7.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_8.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_4_9.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_1.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_10.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_11.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_12.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_13.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_14.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_15.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_2.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_3.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_4.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_5.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_6.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_7.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_8.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_5_9.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_1.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_2.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_3.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_4.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_5.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_6.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_7.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig_6_8.png": {
+      "source_pdf_page": null
+    },
+    "part03_p065_77.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig10_1.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig10_2.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_10.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_11.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_12.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_13.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_14.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_5.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_6.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_7.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_8.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig8_9.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_1.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_10.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_11.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_12.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_13.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_14.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_15.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_2.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_3.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_4.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_5.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_6.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_7.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_8.png": {
+      "source_pdf_page": null
+    },
+    "part04_fig9_9.png": {
+      "source_pdf_page": null
+    },
+    "part05_p106_fig10_3.png": {
+      "source_pdf_page": null
+    },
+    "part05_p106_fig10_4.png": {
+      "source_pdf_page": null
+    },
+    "part05_p109_fig10_5.png": {
+      "source_pdf_page": null
+    },
+    "part06_p130_fig62.png": {
+      "source_pdf_page": null
+    },
+    "part06_p133_fig82.png": {
+      "source_pdf_page": null
+    }
+  }
+}

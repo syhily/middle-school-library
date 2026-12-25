@@ -1,0 +1,167 @@
+{
+  "book_id": "37",
+  "title": "谈谈数学中的无限",
+  "old_scan_id": "36",
+  "original_scan_filename": "36、谈谈数学中的无限 谷超豪.pdf",
+  "local_original_pdf": "original_pdfs/37.pdf",
+  "sha256": "21ac7084e85772d87fa1a47c55007ef02e9ad9baaf6dfb6238c9b77a7e770272",
+  "source_pdf_pages": 86,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    8,
+    15,
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 27
+    },
+    "part_02": {
+      "start_pdf_page": 28,
+      "end_pdf_page": 49
+    },
+    "part_03": {
+      "start_pdf_page": 50,
+      "end_pdf_page": 71
+    },
+    "part_04": {
+      "start_pdf_page": 72,
+      "end_pdf_page": 86
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0073_203_335.png": {
+      "source_pdf_page": 73
+    },
+    "p0050_225_673.png": {
+      "source_pdf_page": 50,
+      "bbox_per_mille": [
+        225,
+        673,
+        798,
+        864
+      ]
+    },
+    "p0055_106_718.png": {
+      "source_pdf_page": 55,
+      "bbox_per_mille": [
+        106,
+        718,
+        393,
+        882
+      ]
+    },
+    "p0057_152_075.png": {
+      "source_pdf_page": 57,
+      "bbox_per_mille": [
+        152,
+        75,
+        871,
+        425
+      ]
+    },
+    "p0059_170_137.png": {
+      "source_pdf_page": 59,
+      "bbox_per_mille": [
+        170,
+        137,
+        826,
+        423
+      ]
+    },
+    "p0060_262_198.png": {
+      "source_pdf_page": 60,
+      "bbox_per_mille": [
+        262,
+        198,
+        771,
+        529
+      ]
+    },
+    "p0061_131_288.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        131,
+        288,
+        481,
+        484
+      ]
+    },
+    "p0061_567_279.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        567,
+        279,
+        838,
+        484
+      ]
+    },
+    "p0062_106_456.png": {
+      "source_pdf_page": 62,
+      "bbox_per_mille": [
+        106,
+        456,
+        881,
+        866
+      ]
+    },
+    "p0064_170_703.png": {
+      "source_pdf_page": 64,
+      "bbox_per_mille": [
+        170,
+        703,
+        804,
+        872
+      ]
+    },
+    "p0066_588_675.png": {
+      "source_pdf_page": 66,
+      "bbox_per_mille": [
+        588,
+        675,
+        902,
+        874
+      ]
+    },
+    "part01_p011_fig1.png": {
+      "source_pdf_page": null
+    },
+    "part01_p019_zhenuo.png": {
+      "source_pdf_page": null
+    },
+    "part03_p052_fig3a.png": {
+      "source_pdf_page": null
+    },
+    "part03_p053_fig3b.png": {
+      "source_pdf_page": null
+    },
+    "part03_p053_fig3c.png": {
+      "source_pdf_page": null
+    }
+  }
+}

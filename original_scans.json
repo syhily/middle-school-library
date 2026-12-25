@@ -1,0 +1,386 @@
+[
+  {
+    "id": "01",
+    "title": "思维的技巧",
+    "old_id": "47",
+    "original_filename": "47、思维的技巧 吴宣文.pdf",
+    "sha256": "484148e3151a77179364bb2d6ff1d33937528e527b9c4f7f9c1327ac8d89fece",
+    "bytes": 3883241
+  },
+  {
+    "id": "02",
+    "title": "怎样列方程解应用题",
+    "old_id": "01",
+    "original_filename": "01、怎样列方程解应用题 赵宪初.pdf",
+    "sha256": "2d4556d93b1483b7a4981273dc308ff8a3de8faa6902ce1fa182bb84ff6d2dac",
+    "bytes": 2801635
+  },
+  {
+    "id": "03",
+    "title": "面积关系帮你解题",
+    "old_id": "02",
+    "original_filename": "02、面积关系帮你解题 张景中.pdf",
+    "sha256": "7bb5050ad54759d10eeb9d43542ea79deb9d0f664110d0427c927a1355ec883e",
+    "bytes": 2464585
+  },
+  {
+    "id": "04",
+    "title": "怎样用配方法解题",
+    "old_id": "03",
+    "original_filename": "03、怎样用配方法解题 奚定华.pdf",
+    "sha256": "31865d8219f52564e41a4603bd06f6eb37648744b2209727821c1e247ff11647",
+    "bytes": 1008325
+  },
+  {
+    "id": "05",
+    "title": "根与系数的关系及其应用",
+    "old_id": "04",
+    "original_filename": "04、根与系数的关系及其应用 毛鸿翔.pdf",
+    "sha256": "14d94a31528c0769e328aacb9225334cdf85010a3284adb889817a7ebae66ce9",
+    "bytes": 2253014
+  },
+  {
+    "id": "06",
+    "title": "怎样添辅助线",
+    "old_id": "05",
+    "original_filename": "05、怎样添辅助线 余振棠、谢传芳.pdf",
+    "sha256": "63d1e8311f15fc7f579ec5cd3b246256d0bb9848b26dbbd8c857444e1f3ae042",
+    "bytes": 2406200
+  },
+  {
+    "id": "07",
+    "title": "圆和二次方程",
+    "old_id": "06",
+    "original_filename": "06、圆和二次方程 马明.pdf",
+    "sha256": "bf64c981e23717905ac9e707d358efc7d289ab59b853992aff2b6379dd1c1304",
+    "bytes": 3019366
+  },
+  {
+    "id": "08",
+    "title": "几何作图不能问题",
+    "old_id": "07",
+    "original_filename": "07、几何作图不能问题 邱贤忠、沈宗华.pdf",
+    "sha256": "1c25dc960b9c3d297165492ca628608510ffe1e4a72534ee00d429ab7e73621a",
+    "bytes": 1487917
+  },
+  {
+    "id": "09",
+    "title": "从勾股定理谈起",
+    "old_id": "08",
+    "original_filename": "08、从勾股定理谈起 盛立人、严镇军.pdf",
+    "sha256": "2e26ea5469e462b281861070bf318474ee8b681cec531b5d6ddb4143902772cb",
+    "bytes": 2271355
+  },
+  {
+    "id": "10",
+    "title": "从√2谈起",
+    "old_id": "09",
+    "original_filename": "09、从√2谈起 张景中.pdf",
+    "sha256": "a90c522c18dc7297bbacc5bd805f948d32d65a77d204d5ac4ece3c5046fcf493",
+    "bytes": 3057286
+  },
+  {
+    "id": "11",
+    "title": "不等式",
+    "old_id": "10",
+    "original_filename": "10、不等式 张驰.pdf",
+    "sha256": "758aa0cb1cc832de57674e0ccfe8dab76c211e1ca9272028b63348b228608cc6",
+    "bytes": 4545361
+  },
+  {
+    "id": "12",
+    "title": "不等式的证明",
+    "old_id": "11",
+    "original_filename": "11、不等式的证明 吴承鄫、李绍宗.pdf",
+    "sha256": "70e1a03d001097a3d2f07b40ba9f9f27fab326e25dc57ce9d733aeb788b3d38f",
+    "bytes": 2987791
+  },
+  {
+    "id": "13",
+    "title": "奇数和偶数",
+    "old_id": "12",
+    "original_filename": "12、奇数和偶数 常庚哲、苏淳.pdf",
+    "sha256": "09fa897708edaf5003a13c2e7a36be5255006567313c068f9073733e7f3d0a91",
+    "bytes": 2616921
+  },
+  {
+    "id": "14",
+    "title": "射影几何趣谈",
+    "old_id": "13",
+    "original_filename": "13、射影几何趣谈 冯克勤.pdf",
+    "sha256": "806fec3c050d54323ad629a57c9d0622d38b1a8990ccdc7a566e5309e69226ce",
+    "bytes": 5124492
+  },
+  {
+    "id": "15",
+    "title": "数学万花镜",
+    "old_id": "14",
+    "original_filename": "14、数学万花镜 史坦因豪斯.pdf",
+    "sha256": "3e9a38a2691e14177114c7732bad1af11e033cbdec292f9e9cb483cb2d4f1c57",
+    "bytes": 20758204
+  },
+  {
+    "id": "16",
+    "title": "递归数列",
+    "old_id": "15",
+    "original_filename": "15、递归数列 陈家声、徐惠芳.pdf",
+    "sha256": "dc9e6b756dbc2d712a8f6f7535aa3207242f051f03d247a56bfaf201af984f9b",
+    "bytes": 2633729
+  },
+  {
+    "id": "17",
+    "title": "从平面到空间",
+    "old_id": "16",
+    "original_filename": "16、从平面到空间 蒋声.pdf",
+    "sha256": "5bb4f6895bfe48a0705037ee3f67b11ae3f7c7f99307e228dec796ba5fcd5594",
+    "bytes": 2554373
+  },
+  {
+    "id": "18",
+    "title": "平面向量和空间向量",
+    "old_id": "17",
+    "original_filename": "17、平面向量和空间向量 吕学礼.pdf",
+    "sha256": "081f4fd3a83c090599e76e7b7ee4e1982be6cea633d8b79b285662b17c826304",
+    "bytes": 3206969
+  },
+  {
+    "id": "19",
+    "title": "几何变换",
+    "old_id": "18",
+    "original_filename": "18、几何变换 蒋声.pdf",
+    "sha256": "548fa67fdcb057abcc9e8f1052ca8972941195e7bcb41e5802cc4230450558e2",
+    "bytes": 3949210
+  },
+  {
+    "id": "20",
+    "title": "一些不像“几何”的几何学",
+    "old_id": "19",
+    "original_filename": "19、一些不像“几何”的几何学 沈信耀.pdf",
+    "sha256": "5e8d1728f23d98ff6f9a6ed26652b6b3c177b9c718bf167846d505478fff0812",
+    "bytes": 2497883
+  },
+  {
+    "id": "21",
+    "title": "复合推理与真值表",
+    "old_id": "20",
+    "original_filename": "20、复合推理与真值表 戴月仙.pdf",
+    "sha256": "f58e6e050babfb6187c0c93c8a64419fd771dca08c907841e0d21fa7b275044f",
+    "bytes": 4446373
+  },
+  {
+    "id": "22",
+    "title": "数学归纳法",
+    "old_id": "21",
+    "original_filename": "21、数学归纳法 华罗庚.pdf",
+    "sha256": "b3ba02fa7a2bdb7e650335600776490b2ea5f516d70d45a6e4b3193ae85334c6",
+    "bytes": 3125124
+  },
+  {
+    "id": "23",
+    "title": "凸图形",
+    "old_id": "22",
+    "original_filename": "22、凸图形 吴利生、庄亚栋.pdf",
+    "sha256": "ed28b6eaa8079ae6f9c6d6a180a4caafcf642d69ce01c285efab3af2ccc175e6",
+    "bytes": 1807017
+  },
+  {
+    "id": "24",
+    "title": "三角恒等式及应用",
+    "old_id": "23",
+    "original_filename": "23、三角恒等式及应用 张运筹.pdf",
+    "sha256": "ef2805d326a61e40200667680f35f6614700ff74ccf79a3884788e35bcaa19db",
+    "bytes": 2473555
+  },
+  {
+    "id": "25",
+    "title": "三角不等式及应用",
+    "old_id": "24",
+    "original_filename": "24、三角不等式及应用 张运筹.pdf",
+    "sha256": "c7ded055d456b70ee8446c866a9c9f21e7ef35383a8de2d115e26fea09f7db34",
+    "bytes": 2786333
+  },
+  {
+    "id": "26",
+    "title": "抽屉原则及其他",
+    "old_id": "25",
+    "original_filename": "25、抽屉原理及其他 常庚哲.pdf",
+    "sha256": "7a842d01e53ab5454e4573b481e2100e1cc2c2f978ef7e185bb688f44fc823c6",
+    "bytes": 907161
+  },
+  {
+    "id": "27",
+    "title": "初等极值问题",
+    "old_id": "26",
+    "original_filename": "26、初等极值问题 程龙.pdf",
+    "sha256": "508a4b92491709fe11b72e7d00c39183defbbefc131bb68f090fc6557150dee4",
+    "bytes": 4643916
+  },
+  {
+    "id": "28",
+    "title": "图论中的几个极值问题",
+    "old_id": "27",
+    "original_filename": "27、图论中的几个极值问题 管梅谷.pdf",
+    "sha256": "78ec3e636ca21d06f75d3d34ebe68cd405cacb483bde76752be0d5e239652136",
+    "bytes": 5071103
+  },
+  {
+    "id": "29",
+    "title": "趣味的图论问题",
+    "old_id": "28",
+    "original_filename": "28、趣味的图论问题 单墫.pdf",
+    "sha256": "0b2a2e82f6af2bc08f42db20baeb5b238eec3c32a313719a34b2d6de214c103d",
+    "bytes": 2023420
+  },
+  {
+    "id": "30",
+    "title": "矩阵对策初步",
+    "old_id": "29",
+    "original_filename": "29、矩阵对策初步 张盛开.pdf",
+    "sha256": "a0d713f4f7563ca84079cd206e4f0fe0c5ec7fbac4feb4e1e8acacf1703eff06",
+    "bytes": 613449
+  },
+  {
+    "id": "31",
+    "title": "从单位根谈起",
+    "old_id": "30",
+    "original_filename": "30、从单位根谈起 蒋声.pdf",
+    "sha256": "4c9ef1eb41a5cd3c305d9f1bedcd8222e102a70528f3c8c2e6d640459daee692",
+    "bytes": 954409
+  },
+  {
+    "id": "32",
+    "title": "形形色色的曲线",
+    "old_id": "31",
+    "original_filename": "31、形形色色的曲线 蒋声.pdf",
+    "sha256": "5d3d2d2d71e71c3cb694c70232bb2113c82abb43e3b0d038f65453c58ac45d18",
+    "bytes": 5642680
+  },
+  {
+    "id": "33",
+    "title": "反射和反演",
+    "old_id": "32",
+    "original_filename": "32、反射和反演 严镇军.pdf",
+    "sha256": "d7b177708d5e277d6b245d1215b5d34c3637dbe56f56dc9c3eea923562541bde",
+    "bytes": 2722631
+  },
+  {
+    "id": "34",
+    "title": "极坐标与三角函数",
+    "old_id": "33",
+    "original_filename": "33、极坐标与三角函数 陈福泰.pdf",
+    "sha256": "a5a7033843143ce40364c3ee3e752340cd4259abb878c8c33c578da809dcf617",
+    "bytes": 6367658
+  },
+  {
+    "id": "35",
+    "title": "反证法",
+    "old_id": "34",
+    "original_filename": "34、反证法 孙玉清.pdf",
+    "sha256": "98b89ab57ab67c7da645700845a1b4892778d398cc092dcbb11ca3296bbdceb7",
+    "bytes": 5675583
+  },
+  {
+    "id": "36",
+    "title": "棋盘上的数学",
+    "old_id": "35",
+    "original_filename": "35、棋盘上的数学 单墫、程龙.pdf",
+    "sha256": "135b0aa51be91f22583f6d519a59341d0ede8346c2340a53d32e6783ee83ff1e",
+    "bytes": 2783229
+  },
+  {
+    "id": "37",
+    "title": "谈谈数学中的无限",
+    "old_id": "36",
+    "original_filename": "36、谈谈数学中的无限 谷超豪.pdf",
+    "sha256": "21ac7084e85772d87fa1a47c55007ef02e9ad9baaf6dfb6238c9b77a7e770272",
+    "bytes": 2977244
+  },
+  {
+    "id": "38",
+    "title": "模糊数学",
+    "old_id": "37",
+    "original_filename": "37、模糊数学 刘应明.pdf",
+    "sha256": "d78752963c85038c6cb36eb0153caecb5eeda6841418df8e23b833f5aec522cd",
+    "bytes": 1301876
+  },
+  {
+    "id": "39",
+    "title": "人造卫星轨道的分析和计算",
+    "old_id": "38",
+    "original_filename": "38、人造卫星轨道的分析和计算 余文鮆.pdf",
+    "sha256": "27f6beb15193e60835ff6263aa1df3c8faaca82cb9a0564ad48bb5f728f818ee",
+    "bytes": 1934224
+  },
+  {
+    "id": "40",
+    "title": "谈谈怎样学好数学",
+    "old_id": "39",
+    "original_filename": "39、谈谈怎样学好数学 苏步青.pdf",
+    "sha256": "c668396dbbc06c86e8060bd160c5bb46cc2a5a9e06230e7e4ed511a3fc63142a",
+    "bytes": 1679878
+  },
+  {
+    "id": "41",
+    "title": "世界数学名题选",
+    "old_id": "40",
+    "original_filename": "40、世界数学名题选 陆乃超、袁小明.pdf",
+    "sha256": "1a5ad413e4e9877b5def697b1705495b6d6c44f9f6b7525ed2179b882a042634",
+    "bytes": 11992202
+  },
+  {
+    "id": "42",
+    "title": "生物数学趣谈",
+    "old_id": "41",
+    "original_filename": "41、生物数学趣谈 李金平、苏淳.pdf",
+    "sha256": "1b1dde0ef3849287f74ad6bcf2b12f939e74d5bc74ca6f0bc3bc9248f5bb53d0",
+    "bytes": 3858804
+  },
+  {
+    "id": "43",
+    "title": "漫话电子计算机",
+    "old_id": "42",
+    "original_filename": "42、漫话电子计算机 张根法.pdf",
+    "sha256": "33f26e57e714387927d10fa0b43b96ac7f059ffe7e683b16f765a9fa294f4f5f",
+    "bytes": 7972890
+  },
+  {
+    "id": "44",
+    "title": "运动场上的数学",
+    "old_id": "43",
+    "original_filename": "43、运动场上的数学 黄国勋、李炯生.pdf",
+    "sha256": "f7ddbd522664f800b00e0400846ae5d33c8779448fe72ef82ba4887748b50518",
+    "bytes": 3036469
+  },
+  {
+    "id": "45",
+    "title": "SOS：编码纵横谈",
+    "old_id": "44",
+    "original_filename": "44、SOS：编码纵横谈 谈祥柏.pdf",
+    "sha256": "23541516da7c54656725d7f09f0a553ce1b9a9a6e64d2395bd9889699aae2a8a",
+    "bytes": 4709098
+  },
+  {
+    "id": "46",
+    "title": "数学探奇",
+    "old_id": "45",
+    "original_filename": "45、数学探奇.pdf",
+    "sha256": "e136e3479acbd199b1147562a46f356a9fc5ff8c1ee2f5fd9f651cff70886693",
+    "bytes": 5934010
+  },
+  {
+    "id": "47",
+    "title": "三角形趣谈",
+    "old_id": "46",
+    "original_filename": "46、三角形趣谈 杨世明.pdf",
+    "sha256": "9e6831d9342b5aa3ca677f2605164078c363153e94b74c5da79f18cdccecf74a",
+    "bytes": 5535869
+  },
+  {
+    "id": "48",
+    "title": "魔方",
+    "old_id": "48",
+    "original_filename": "48、魔方 朱兆毅、沈庆海.pdf",
+    "sha256": "5d97ef0fc014aa492c8ecdb3c79e95cdaca3e35db5f25980d29d13de8117c301",
+    "bytes": 5638762
+  }
+]

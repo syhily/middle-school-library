@@ -169,12 +169,23 @@ def normalize_front_titlepage(s, warnings):
             mt = _re.search(r"\\begin\{tikzpicture\}(\[[^\]]*\])?(.*?)\\end\{tikzpicture\}", cov, _re.S)
             if mt:
                 inner = mt.group(2)
-                ms = _re.search(r"\\begin\{scope\}\[shift=\{\(current page\.south west\)\}[^\]]*\](.*?)\\end\{scope\}", inner, _re.S)
-                inner_body = ms.group(1) if ms else inner
+                opts = mt.group(1) or ""
+                mm_units = ("x=1mm" in opts) or ("x = 1mm" in opts)
+                unit_spec = "x=1mm,y=1mm" if mm_units else "x=1bp,y=1bp"
+                if "current page.south west" in inner:
+                    inner_body = inner
+                else:
+                    # Strip an outer manual offset scope such as shift={(-14mm,-168.5mm)} so
+                    # coordinates (0,0)-(130,184) are measured directly from the paper's south west.
+                    mopen = _re.match(r"\s*\\begin\{scope\}\[shift\s*=\s*\{\(\s*-[0-9.]+mm\s*,\s*-[0-9.]+mm\s*\)\}\]", inner)
+                    if mopen and inner.rstrip().endswith("\\end{scope}"):
+                        inner_body = inner[mopen.end():inner.rstrip().rfind("\\end{scope}")]
+                    else:
+                        inner_body = inner
                 safe_cov = (
                     "\\begin{titlepage}\n  \\thispagestyle{empty}%\n  \\null\n"
-                    "  \\begin{tikzpicture}[remember picture,overlay]\n"
-                    "    \\begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]\n"
+                    f"  \\begin{{tikzpicture}}[remember picture,overlay,{unit_spec}]\n"
+                    f"    \\begin{{scope}}[shift={{(current page.south west)}}]\n"
                     + inner_body +
                     "\n    \\end{scope}\n  \\end{tikzpicture}%\n  \\vspace*{\\fill}\n\\end{titlepage}"
                 )
@@ -324,6 +335,99 @@ def merge_book_tex(parts_data):
     return "\n".join(merged)
 
 
+HEADING_CMD_RE = re.compile(r"\\(zxswchapter|zxswsec|zxswfrontsec)\s*\{")
+CN_SEC_RE = re.compile(r"^\s*[一二三四五六七八九十]{1,3}[、\s]")
+NUM_SEC_RE = re.compile(r"^\s*\d+(?:\s*[.．]|\s+)(?![0-9])")
+
+
+def find_top_headings(text):
+    headings = []
+    for m in HEADING_CMD_RE.finditer(text):
+        i = m.end()
+        depth = 1
+        while i < len(text) and depth > 0:
+            ch = text[i]
+            if ch == "{" and text[i - 1] != "\\":
+                depth += 1
+            elif ch == "}" and text[i - 1] != "\\":
+                depth -= 1
+            i += 1
+        headings.append((m.start(), i, m.group(1), text[m.end():i - 1]))
+    return headings
+
+
+def plain_char_count(s):
+    s = re.sub(r"(?<!\\)%[^\n]*", "", s)
+    s = re.sub(r"\\[a-zA-Z]+\*?", " ", s)
+    return len(re.findall(r"[0-9A-Za-z一-鿿]", s))
+
+
+def enforce_page_breaks(text):
+    headings = find_top_headings(text)
+    if not headings:
+        return text, 0
+
+    def norm_title(t):
+        return re.sub(r"\\(?:q?quad|hspace\*?\{[^}]*\})", " ", t)
+
+    has_chapter = any(h[2] == "zxswchapter" for h in headings)
+    secs = [h for h in headings if h[2] == "zxswsec"]
+    cn_secs = sum(1 for h in secs if CN_SEC_RE.match(norm_title(h[3])))
+    num_secs = [h for h in secs if NUM_SEC_RE.match(norm_title(h[3]))]
+    num_lens = []
+    for h in num_secs:
+        nxt = next((g[0] for g in headings if g[0] > h[0]), len(text))
+        num_lens.append(plain_char_count(text[h[1]:nxt]))
+    num_median = sorted(num_lens)[len(num_lens) // 2] if num_lens else 0
+
+    out = []
+    cursor = 0
+    prev_h = None
+    breaks = 0
+    for h in headings:
+        start, end, kind, title = h
+        brk = False
+        if kind in ("zxswchapter", "zxswfrontsec"):
+            brk = True
+        elif kind == "zxswsec":
+            nt = norm_title(title)
+            is_cn = bool(CN_SEC_RE.match(nt))
+            is_num = bool(NUM_SEC_RE.match(nt))
+            if has_chapter:
+                brk = is_cn
+            elif is_num and num_secs and len(num_secs) >= 30 and num_median < 800:
+                brk = False
+            elif is_num and cn_secs >= 2:
+                brk = False
+            else:
+                brk = True
+
+        if brk:
+            before = text[cursor:start] if start >= cursor else text[:start]
+            tail_src = text[:start]
+            lines = [ln for ln in tail_src.splitlines() if ln.strip() and not ln.lstrip().startswith("%")]
+            last_line = lines[-1].strip() if lines else ""
+            already_broken = bool(re.search(r"\\(?:clearpage|newpage|zxswmainmatter|zxswfrontmatter|makezxswtoc)\s*$", last_line))
+            if not already_broken and kind != "zxswchapter" and prev_h is not None:
+                gap_plain = plain_char_count(text[prev_h[1]:start])
+                limit = 200 if prev_h[2] == "zxswchapter" else 100
+                if gap_plain < limit:
+                    brk = False
+            if brk:
+                insert_at = start
+                while insert_at > 0 and text[insert_at - 1] in " \t":
+                    insert_at -= 1
+                out.append(text[cursor:insert_at])
+                out.append("\\clearpage\n\n")
+                cursor = insert_at
+                breaks += 1
+
+        prev_h = h
+
+    out.append(text[cursor:])
+    return "".join(out), breaks
+
+
 GS_ARGS = [
     "gs", "-sDEVICE=pdfwrite", "-dCompatibilityLevel=1.5", "-dNOPAUSE", "-dQUIET", "-dBATCH",
     "-dAutoRotatePages=/None",
@@ -400,6 +504,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
                 break
 
     merged_text = merge_book_tex(parts_data)
+    merged_text, page_breaks = enforce_page_breaks(merged_text)
     (bbuild / "merged_body.tex").write_text(merged_text, encoding="utf-8")
 
     for fname in ("zxsw.sty", "zxsw_logo.pdf"):
@@ -412,6 +517,14 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
         else:
             fig_link.unlink()
     os.symlink(os.path.relpath(bdir / "figures", bbuild), fig_link)
+
+    fonts_link = bbuild / "fonts"
+    if fonts_link.is_symlink() or fonts_link.exists():
+        if fonts_link.is_dir() and not fonts_link.is_symlink():
+            shutil.rmtree(fonts_link)
+        else:
+            fonts_link.unlink()
+    os.symlink(os.path.relpath(ROOT / "fonts", bbuild), fonts_link)
 
     title = meta.get("title", f"Book {bid}")
     author = meta.get("author", "")
@@ -483,6 +596,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
         "missing_chars_sample": sorted(set(missing_chars))[:10],
         "big_overfull_25pt_count": len(big_over),
         "parts": len(parts_data),
+        "page_breaks_inserted": page_breaks,
         "elapsed_sec": round(time.time() - t0, 1),
     }
     (bbuild / "build_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

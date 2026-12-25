@@ -1,0 +1,140 @@
+{
+  "book_id": "21",
+  "title": "复合推理与真值表",
+  "old_scan_id": "20",
+  "original_scan_filename": "20、复合推理与真值表 戴月仙.pdf",
+  "local_original_pdf": "original_pdfs/21.pdf",
+  "sha256": "f58e6e050babfb6187c0c93c8a64419fd771dca08c907841e0d21fa7b275044f",
+  "source_pdf_pages": 158,
+  "body_start_pdf_page": 12,
+  "toc_pdf_pages": [
+    10,
+    11,
+    29,
+    30,
+    31,
+    34,
+    37,
+    38,
+    40,
+    41,
+    43
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 11
+    },
+    "part_01": {
+      "start_pdf_page": 12,
+      "end_pdf_page": 32
+    },
+    "part_02": {
+      "start_pdf_page": 33,
+      "end_pdf_page": 54
+    },
+    "part_03": {
+      "start_pdf_page": 55,
+      "end_pdf_page": 78
+    },
+    "part_04": {
+      "start_pdf_page": 79,
+      "end_pdf_page": 101
+    },
+    "part_05": {
+      "start_pdf_page": 102,
+      "end_pdf_page": 124
+    },
+    "part_06": {
+      "start_pdf_page": 125,
+      "end_pdf_page": 148
+    },
+    "part_07": {
+      "start_pdf_page": 149,
+      "end_pdf_page": 158
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0008_166_272.png": {
+      "source_pdf_page": 8,
+      "bbox_per_mille": [
+        166.0,
+        272.1,
+        501.8,
+        469.7
+      ]
+    },
+    "loc_p0018_185_421.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        185.4,
+        421.2,
+        484.3,
+        526.0
+      ]
+    },
+    "loc_p0018_591_160.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        591.3,
+        159.8,
+        843.5,
+        267.4
+      ]
+    },
+    "loc_p0027_117_531.png": {
+      "source_pdf_page": 27,
+      "bbox_per_mille": [
+        116.9,
+        530.8,
+        476.1,
+        765.1
+      ]
+    },
+    "part01_p016_ab.png": {
+      "source_pdf_page": null
+    },
+    "part01_p017_incl.png": {
+      "source_pdf_page": null
+    },
+    "part01_p017_inclby.png": {
+      "source_pdf_page": null
+    },
+    "part01_p019_contra.png": {
+      "source_pdf_page": null
+    },
+    "part01_p019_contrary.png": {
+      "source_pdf_page": null
+    },
+    "part01_p022_tree.png": {
+      "source_pdf_page": null
+    },
+    "part06_p131_tree1.png": {
+      "source_pdf_page": null
+    },
+    "part06_p131_tree2.png": {
+      "source_pdf_page": null
+    },
+    "part06_p132_tree.png": {
+      "source_pdf_page": null
+    },
+    "part06_p133_tree.png": {
+      "source_pdf_page": null
+    },
+    "part06_p134_tree.png": {
+      "source_pdf_page": null
+    },
+    "part06_p135_r14.png": {
+      "source_pdf_page": null
+    },
+    "part06_p136_ex1_tree.png": {
+      "source_pdf_page": null
+    },
+    "part06_p136_r67.png": {
+      "source_pdf_page": null
+    },
+    "part06_p137_ex2_tree.png": {
+      "source_pdf_page": null
+    }
+  }
+}

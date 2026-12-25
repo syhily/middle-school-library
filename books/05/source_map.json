@@ -1,0 +1,154 @@
+{
+  "book_id": "05",
+  "title": "根与系数的关系及其应用",
+  "old_scan_id": "04",
+  "original_scan_filename": "04、根与系数的关系及其应用 毛鸿翔.pdf",
+  "local_original_pdf": "original_pdfs/05.pdf",
+  "sha256": "14d94a31528c0769e328aacb9225334cdf85010a3284adb889817a7ebae66ce9",
+  "source_pdf_pages": 127,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    27
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 28
+    },
+    "part_02": {
+      "start_pdf_page": 29,
+      "end_pdf_page": 49
+    },
+    "part_03": {
+      "start_pdf_page": 50,
+      "end_pdf_page": 72
+    },
+    "part_04": {
+      "start_pdf_page": 73,
+      "end_pdf_page": 89
+    },
+    "part_05": {
+      "start_pdf_page": 90,
+      "end_pdf_page": 111
+    },
+    "part_06": {
+      "start_pdf_page": 112,
+      "end_pdf_page": 127
+    }
+  },
+  "referenced_figures_source": {
+    "p0019_173_249.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        173,
+        249,
+        434,
+        434
+      ]
+    },
+    "p0019_527_248.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        527,
+        248,
+        785,
+        434
+      ]
+    },
+    "p0020_204_351.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        204,
+        351,
+        480,
+        523
+      ]
+    },
+    "p0020_212_095.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        212,
+        95,
+        482,
+        279
+      ]
+    },
+    "p0020_533_092.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        533,
+        92,
+        786,
+        281
+      ]
+    },
+    "p0020_550_348.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        550,
+        348,
+        825,
+        527
+      ]
+    },
+    "p0047_116_096.png": {
+      "source_pdf_page": 47,
+      "bbox_per_mille": [
+        116,
+        96,
+        402,
+        270
+      ]
+    },
+    "p0055_093_561.png": {
+      "source_pdf_page": 55,
+      "bbox_per_mille": [
+        93,
+        561,
+        309,
+        785
+      ]
+    },
+    "p0064_167_374.png": {
+      "source_pdf_page": 64,
+      "bbox_per_mille": [
+        167,
+        374,
+        484,
+        568
+      ]
+    },
+    "p0064_538_384.png": {
+      "source_pdf_page": 64,
+      "bbox_per_mille": [
+        538,
+        384,
+        854,
+        573
+      ]
+    },
+    "p0065_086_173.png": {
+      "source_pdf_page": 65,
+      "bbox_per_mille": [
+        86,
+        173,
+        425,
+        365
+      ]
+    },
+    "p0097_096_586.png": {
+      "source_pdf_page": 97,
+      "bbox_per_mille": [
+        96,
+        586,
+        391,
+        714
+      ]
+    }
+  }
+}
