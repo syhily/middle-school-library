@@ -1,0 +1,537 @@
+% <<<PART_START>>> book=11 part=part_06 pdf=135-157
+5. 试证明，若
+\[f\left(\frac{p_{1}x_{1}+p_{2}x_{2}}{p_{1}+p_{2}}\right)\geqslant\frac{p_{1}f(x_{1})+p_{2}f(x_{2})}{p_{1}+p_{2}}\]
+（$p_{1}$、$p_{2}$ 为正数），则
+\[f\left(\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\right)\geqslant\frac{p_{1}f(x_{1})+p_{2}f(x_{2})+\cdots+p_{n}f(x_{n})}{p_{1}+p_{2}+\cdots+p_{n}}.\]
+
+\zxswsec{九、著名不等式介绍}
+
+在不等式的理论中，有许多著名的不等式. 其中一些不等式的发现，对不等式理论的发展以至于对数学许多分支的研究，都有着重要的作用，成为许多论证的基础和工具.
+
+我们在本书的最后部分，打算扼要地介绍几个著名的不等式、它们的证明、相互联系以及与我们前面所说的一些证明方法和不等式的关系，以便于读者进一步深入钻研不等式的理论.
+
+\zxswsub{1\quad 布尼亚柯夫斯基({\fontspec{cmunrm.otf}Буняковский})不等式}
+
+若 $a_{1}, a_{2}, \cdots, a_{n}$；$p_{1}, p_{2}, \cdots, p_{n}$ 都是正数，则
+\[\frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\geqslant\left(a_{1}^{p_{1}}a_{2}^{p_{2}}\cdots a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}.\]
+（只限于 $a_{1}=a_{2}=\cdots=a_{n}$ 时等号成立.）
+
+这是不等式理论中最著名的定理. 在第七节中，我们已对加权平均、幂平均和加权幂平均值讨论过.
+
+如令
+\[q_{i}=\frac{p_{i}}{p_{1}+p_{2}+\cdots+p_{n}}.\quad(i=1,2,\cdots,n)\]
+则上述不等式可写成另一种形式
+\[q_{1}a_{1}+q_{2}a_{2}+\cdots+q_{n}a_{n}\geqslant a_{1}^{q_{1}}a_{2}^{q_{2}}\cdots a_{n}^{q_{n}}.\]
+（其中 $q_{1}+q_{2}+\cdots+q_{n}=1$.）
+
+本定理的最简单情形为：
+\[a\alpha+b\beta\geqslant a^{\alpha}b^{\beta}.\quad(a>0,\ b>0,\ \alpha>0,\ \beta>0,\ \alpha+\beta=1)\]
+
+前面已举例应用过这个不等式，此处再举一例：
+
+若
+\[\begin{aligned}
+y_{1}&=a_{11}x_{1}+a_{12}x_{2}+\cdots+a_{1n}x_{n},\\
+y_{2}&=a_{21}x_{1}+a_{22}x_{2}+\cdots+a_{2n}x_{n},\\
+&\cdots\cdots\\
+y_{n}&=a_{n1}x_{1}+a_{n2}x_{2}+\cdots+a_{nn}x_{n}.
+\end{aligned}\]
+其中
+\[a_{ij}>0,\quad x_{i}>0,\]
+且
+\[a_{i1}+a_{i2}+\cdots+a_{in}=1,\]
+\[a_{1j}+a_{2j}+\cdots+a_{nj}=1.\quad(i,j=1,2,\cdots,n)\]
+则
+\[y_{1}\cdot y_{2}\cdot\cdots\cdot y_{n}\geqslant x_{1}\cdot x_{2}\cdot\cdots\cdot x_{n}.\]
+（schur 不等式）
+
+\textbf{证明}\quad 由布尼亚柯夫斯基不等式，有：
+\[\begin{aligned}
+y_{1}&=a_{11}x_{1}+a_{12}x_{2}+\cdots+a_{1n}x_{n}\geqslant x_{1}^{a_{11}}x_{2}^{a_{12}}\cdots x_{n}^{a_{1n}},\\
+y_{2}&=\zxswerrata{a_{21}x_{2}}{应为 $a_{21}x_{1}$}+a_{22}x_{2}+\cdots+a_{2n}x_{n}\geqslant x_{1}^{a_{21}}x_{2}^{a_{22}}\cdots x_{n}^{a_{2n}},\\
+&\cdots\cdots\\
+y_{n}&=\zxswerrata{a_{11}x_{1}}{应为 $a_{n1}x_{1}$}+a_{n2}x_{2}+\cdots+a_{nn}x_{n}\geqslant x_{1}^{a_{n1}}x_{2}^{a_{n2}}\cdots x_{n}^{a_{nn}}.
+\end{aligned}\]
+将上列各式相乘，得
+\[\begin{aligned}
+&y_{1}\cdot y_{2}\cdot\cdots\cdot y_{n}\\
+&\quad\geqslant x_{1}^{a_{11}+a_{21}+a_{31}+\cdots+a_{n1}}x_{2}^{a_{12}+a_{22}+\cdots+a_{n2}}\cdots x_{n}^{a_{1n}+a_{2n}+\cdots+a_{nn}}\\
+&\quad=x_{1}\cdot x_{2}\cdot\cdots\cdot x_{n}.
+\end{aligned}\]
+即
+\[y_{1}\cdot y_{2}\cdot\cdots\cdot y_{n}\geqslant x_{1}\cdot x_{2}\cdot\cdots\cdot x_{n}.\]
+
+\zxswsub{2\quad 柯西(\zxswerrata{couchy}{应为 Cauchy})不等式}
+
+若 $a_{i},b_{i}\ (i=1,2,\cdots,n)$ 都是实数，则
+\[\begin{aligned}
+&(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\\
+&\quad\leqslant(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}).
+\end{aligned}\]
+（只限于 $\dfrac{a_{1}}{b_{1}}=\dfrac{a_{2}}{b_{2}}=\cdots=\dfrac{a_{n}}{b_{n}}$ 时，等号成立）
+
+这一不等式在前面已利用二次函数的判别式证明过了，在这里，我们再利用加权幂平均不等式加以证明.
+
+虽然 $a_{i},b_{i}\ (i=1,2,\cdots,n)$ 是实数，它们可以取负值或零. 但和 $a_{i},b_{i}$ 都取正值相比较，在 $a_{i},b_{i}$ 中有负值时，不等式右边的值不变，而左边的值只会变小. $a_{i},b_{i}$ 中有零值时可作类似的分析比较. 故只需证在 $a_{i},b_{i}$ 都是正数时不等式成立就行了.
+
+\textbf{证明}\quad 据加权幂平均不等式，有
+\[\left(\frac{p_{1}x_{1}^{2}+p_{2}x_{2}^{2}+\cdots+p_{n}x_{n}^{2}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{2}}\geqslant\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}}.\]
+取
+\[\begin{aligned}
+&p_{1}=a_{1}^{2},\ p_{2}=a_{2}^{2},\ \cdots,\ p_{n}=a_{n}^{2};\\
+&x_{1}=\frac{b_{1}}{a_{1}},\quad x_{2}=\frac{b_{2}}{a_{2}},\quad\cdots,\quad x_{n}=\frac{b_{n}}{a_{n}},
+\end{aligned}\]
+代入，得
+\[\begin{aligned}
+&\left[\frac{a_{1}^{2}\cdot\dfrac{b_{1}^{2}}{a_{1}^{2}}+a_{2}^{2}\cdot\dfrac{b_{2}^{2}}{a_{2}^{2}}+\cdots+a_{n}^{2}\cdot\dfrac{b_{n}^{2}}{a_{n}^{2}}}{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}\right]^{\frac{1}{2}}\\
+&\quad\geqslant\frac{a_{1}^{2}\cdot\dfrac{b_{1}}{a_{1}}+a_{2}^{2}\cdot\dfrac{b_{2}}{a_{2}}+\cdots+a_{n}^{2}\cdot\dfrac{b_{n}}{a_{n}}}{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}.
+\end{aligned}\]
+即
+\[\left[\frac{b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}}{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}\right]^{\frac{1}{2}}\geqslant\frac{a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}}{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}.\]
+两边平方，再去分母，得
+\[\begin{aligned}
+&(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\\
+&\quad\geqslant(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2},
+\end{aligned}\]
+即 $(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\leqslant(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})$.
+
+柯西不等式可推广为更一般情形：
+\[\begin{aligned}
+&(a_{11}^{n}+a_{21}^{n}+\cdots+a_{m1}^{n})(a_{12}^{n}+a_{22}^{n}+\cdots+a_{m2}^{n})\cdots\\
+&\quad\cdot(a_{1n}^{n}+a_{2n}^{n}+\cdots+a_{mn}^{n})\\
+&\quad\geqslant(a_{11}a_{12}\cdots a_{1n}+a_{21}a_{22}\cdots a_{2n}+\cdots\\
+&\qquad+a_{m1}a_{m2}\cdots a_{mn})^{n}.
+\end{aligned}\]
+
+\textbf{证明}\quad 令
+\[\begin{aligned}
+&a_{11}^{n}+a_{21}^{n}+\cdots+a_{m1}^{n}=A_{1}^{n},\\
+&a_{12}^{n}+a_{22}^{n}+\cdots+a_{m2}^{n}=A_{2}^{n},\\
+&\cdots\cdots\\
+&a_{1n}^{n}+a_{2n}^{n}+\cdots+a_{mn}^{n}=A_{n}^{n}.
+\end{aligned}\]
+\[\therefore\quad\frac{a_{11}a_{12}\cdots a_{1n}}{A_{1}A_{2}\cdots A_{n}}\leqslant\frac{\dfrac{a_{11}^{n}}{A_{1}^{n}}+\dfrac{a_{12}^{n}}{A_{2}^{n}}+\cdots+\dfrac{a_{1n}^{n}}{A_{n}^{n}}}{n},\]
+（由 $G\leqslant A$ 得，下同）
+\[\frac{a_{21}a_{22}\cdots a_{2n}}{A_{1}A_{2}\cdots A_{n}}\leqslant\frac{\dfrac{a_{21}^{n}}{A_{1}^{n}}+\dfrac{a_{22}^{n}}{A_{2}^{n}}+\cdots+\dfrac{a_{2n}^{n}}{A_{n}^{n}}}{n},\]
+……
+\[\frac{a_{m1}a_{m2}\cdots a_{mn}}{A_{1}A_{2}\cdots A_{n}}\leqslant\frac{\dfrac{a_{m1}^{n}}{A_{1}^{n}}+\dfrac{a_{m2}^{n}}{A_{2}^{n}}+\cdots+\dfrac{a_{mn}^{n}}{A_{n}^{n}}}{n}.\]
+\[\therefore\quad\begin{aligned}
+&\frac{a_{11}a_{12}\cdots a_{1n}}{A_{1}A_{2}\cdots A_{n}}+\frac{a_{21}a_{22}\cdots a_{2n}}{A_{1}A_{2}\cdots A_{n}}+\cdots\\
+&\qquad+\frac{a_{m1}a_{m2}\cdots a_{mn}}{A_{1}A_{2}\cdots A_{n}}\\
+&\quad\leqslant\frac{1}{n}\left(\frac{a_{11}^{n}+a_{21}^{n}+\cdots+a_{m1}^{n}}{A_{1}^{n}}+\frac{a_{12}^{n}+a_{22}^{n}+\cdots+a_{m2}^{n}}{A_{2}^{n}}+\cdots\right.\\
+&\qquad\left.+\frac{a_{1n}^{n}+a_{2n}^{n}+\cdots+a_{mn}^{n}}{A_{n}^{n}}\right)\\
+&\quad=\frac{n}{n}=1.
+\end{aligned}\]
+\[\therefore\ A_{1}A_{2}\cdots A_{n}\geqslant a_{11}a_{12}\cdots a_{1n}+a_{21}a_{22}\cdots a_{2n}+\cdots+a_{m1}a_{m2}\cdots a_{mn}.\]
+\[\therefore\ \sqrt[n]{A_{1}^{n}}\cdot\sqrt[n]{A_{2}^{n}}\cdot\cdots\cdot\sqrt[n]{A_{n}^{n}}\]
+\[\geqslant a_{11}a_{12}\cdots a_{1n}+a_{21}a_{22}\cdots a_{2n}+\cdots+a_{m1}a_{m2}\cdots a_{mn}.\]
+\[\therefore\ \begin{aligned}
+&(a_{11}^{n}+a_{21}^{n}+\cdots+a_{m1}^{n})(a_{12}^{n}+a_{22}^{n}+\cdots+a_{m2}^{n})\cdots\\
+&\quad\cdot(a_{1n}^{n}+a_{2n}^{n}+\cdots+a_{mn}^{n})\\
+&\quad\geqslant(a_{11}a_{12}\cdots a_{1n}+a_{21}a_{22}\cdots a_{2n}+\cdots\\
+&\qquad+a_{m1}a_{m2}\cdots a_{mn})^{n}.
+\end{aligned}\]
+
+前面提到，这个不等式可以作为证明不等式的工具，由它推出其它的不等式，下面试举几例：
+
+\textbf{[例1]}\quad 若 $a_{1},a_{2},\cdots,a_{n}$ 是两两各不相同的正整数. 求证：$\dfrac{a_{1}}{1^{2}}+\dfrac{a_{2}}{2^{2}}+\cdots+\dfrac{a_{n}}{n^{2}}\geqslant 1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}.$
+
+\textbf{证明}\quad 据柯西不等式，有：
+\[(x_{1}^{2}+x_{2}^{2}+\cdots+x_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\geqslant(x_{1}b_{1}+x_{2}b_{2}+\cdots+x_{n}b_{n})^{2}.\]
+取
+\[x_{1}^{2}=\frac{a_{1}}{1^{2}},\quad x_{2}^{2}=\frac{a_{2}}{2^{2}},\quad\cdots,\quad x_{n}^{2}=\frac{a_{n}}{n^{2}}.\]
+\[b_{1}^{2}=\frac{1}{a_{1}},\quad b_{2}^{2}=\frac{1}{a_{2}},\quad\cdots,\quad b_{n}^{2}=\frac{1}{a_{n}}.\]
+则 $x_{1}b_{1}=1,\quad x_{2}b_{2}=\dfrac{1}{2},\quad\cdots,\quad x_{n}b_{n}=\dfrac{1}{n}.$
+
+得
+\[\begin{aligned}
+&\left(\frac{a_{1}}{1^{2}}+\frac{a_{2}}{2^{2}}+\cdots+\frac{a_{n}}{n^{2}}\right)\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}\right)\\
+&\quad\geqslant\left(1+\frac{1}{2}+\cdots+\frac{1}{n}\right)^{2}.
+\end{aligned}\]
+\[\therefore\ \begin{aligned}
+\frac{a_{1}}{1^{2}}+\frac{a_{2}}{2^{2}}+\cdots+\frac{a_{n}}{n^{2}}&\geqslant\frac{\left(1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}\right)^{2}}{\dfrac{1}{a_{1}}+\dfrac{1}{a_{2}}+\cdots+\dfrac{1}{a_{n}}}\\
+&=\left(1+\frac{1}{2}+\cdots+\frac{1}{n}\right)\cdot\frac{1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}}{\dfrac{1}{a_{1}}+\dfrac{1}{a_{2}}+\cdots+\dfrac{1}{a_{n}}}.
+\end{aligned}\]
+
+$\because$ $a_{1},a_{2},\cdots,a_{n}$ 是两两互不相同的正整数，而它们的编号是无关紧要的，不妨假定 $a_{1}<a_{2}<\cdots<a_{n}$.（如不是这样排列，只要将下标重新编排即可.）
+
+\[\therefore\ a_{1}\geqslant 1,\ a_{2}\geqslant 2,\ \cdots,\ a_{n}\geqslant n.\]
+\[\therefore\ \frac{1}{a_{1}}\leqslant 1,\quad\frac{1}{a_{2}}\leqslant\frac{1}{2},\quad\cdots,\quad\frac{1}{a_{n}}\leqslant\frac{1}{n}.\]
+\[\therefore\ \frac{1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}}{\dfrac{1}{a_{1}}+\dfrac{1}{a_{2}}+\cdots+\dfrac{1}{a_{n}}}\geqslant 1.\]
+由此得
+\[\begin{aligned}
+&\frac{a_{1}}{1^{2}}+\frac{a_{2}}{2^{2}}+\cdots+\frac{a_{n}}{n^{2}}\\
+&\quad\geqslant\left(1+\frac{1}{2}+\cdots+\frac{1}{n}\right)\cdot\frac{1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}}{\dfrac{1}{a_{1}}+\dfrac{1}{a_{2}}+\cdots+\dfrac{1}{a_{n}}}\\
+&\quad\geqslant 1+\frac{1}{2}+\cdots+\frac{1}{n}.
+\end{aligned}\]
+即 $\dfrac{a_{1}}{1^{2}}+\dfrac{a_{2}}{2^{2}}+\cdots+\dfrac{a_{n}}{n^{2}}\geqslant 1+\dfrac{1}{2}+\cdots+\dfrac{1}{n}.$
+
+\textbf{[例2]}\quad 若 $a_{i},b_{i}\ (i=1,2,\cdots,n)$ 都是实数. 则
+\[\begin{aligned}
+&\sqrt{(a_{1}-b_{1})^{2}+(a_{2}-b_{2})^{2}+\cdots+(a_{n}-b_{n})^{2}}\\
+&\quad\leqslant\sqrt{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}+\sqrt{b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}}.
+\end{aligned}\]
+
+\textbf{证明}\quad
+\[\begin{aligned}
+&(\sqrt{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}+\sqrt{b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}})^{2}\\
+&\quad=a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}+b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}\\
+&\qquad+2\sqrt{(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})}\\
+&\quad\geqslant a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}+b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}\\
+&\qquad+2\sqrt{(|a_{1}||b_{1}|+|a_{2}||b_{2}|+\cdots+|a_{n}||b_{n}|)^{2}}\\
+&\qquad\left(\because\ a_{i}^{2}=|a_{i}|^{2},\quad b_{i}^{2}=|b_{i}|^{2}\right)\\
+&\quad=a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}+b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}\\
+&\qquad+2(|a_{1}||b_{1}|+|a_{2}||b_{2}|+\cdots+|a_{n}||b_{n}|)\\
+&\quad\geqslant a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}+b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}\\
+&\qquad-2a_{1}b_{1}-2a_{2}b_{2}-\cdots-2a_{n}b_{n}\\
+&\quad=(a_{1}-b_{1})^{2}+(a_{2}-b_{2})^{2}+\cdots+(a_{n}-b_{n})^{2}.
+\end{aligned}\]
+
+这个不等式有它的几何意义（图 5），在 $n=2$ 时，$\sqrt{a_{1}^{2}+a_{2}^{2}}+\sqrt{b_{1}^{2}+b_{2}^{2}}$ 表示原点到两点 $(a_{1},a_{2})$、$(b_{1},b_{2})$ 的距离之和，而
+\[\sqrt{(a_{1}-b_{1})^{2}+(a_{2}-b_{2})^{2}}\]
+表示这两点间距离的. 所以不等式表示了不共线的三点的三角形两边之和大于第三边这一事实. 当 $n=3$ 时为空间的情形，而 $n>3$ 时，是这种关系的推广.
+
+\zxswfig{0.3}{figures/p0143_119_371.png}{图 5}
+
+柯西不等式中，若 $b_{i}=1\ (i=1,2,\cdots,n)$. 则有
+\[\frac{1}{n}(a_{1}+a_{2}+\cdots+a_{n})^{2}\leqslant a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}.\]
+
+\textbf{[例3]}\quad 设 $a_{1},a_{2},\cdots,a_{n}$ 为平面上面积为 $S$ 的凸 $n$ 边形的边长，则不等式
+\[a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}\geqslant 4S\cdot\tg\frac{\pi}{n}\]
+成立. 试证之.
+
+\textbf{证明}\quad 设 $a_{1}+a_{2}+\cdots+a_{n}=p$，当它为正 $n$ 边形时（$a_{i}=\dfrac{p}{n},\ i=1,2,\cdots,n$），面积
+\[A=n\cdot\frac{1}{2}\left(\frac{p}{n}\right)\frac{1}{2}\left(\frac{p}{n}\right)\ctg\frac{\pi}{n}=\frac{p^{2}}{4n\tg\frac{\pi}{n}}.\]
+\[\because\ \frac{p^{2}}{4n\tg\frac{\pi}{n}}\geqslant S,\]
+（周长一定的多边形中，以正多边形的面积最大）
+\[\therefore\ \frac{p^{2}}{n}\geqslant 4S\tg\frac{\pi}{n}.\]
+又 $\because$ $\dfrac{p^{2}}{n}=\dfrac{1}{n}(a_{1}+a_{2}+\cdots+a_{n})^{2}\leqslant a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}$,
+\[\therefore\ a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}\geqslant 4S\cdot\tg\frac{\pi}{n}.\]
+
+柯西不等式中的 $a_{i},b_{i}\ (i=1,2,\cdots,n)$，如果可以取复数，不等式成为：
+\[\begin{aligned}
+&|a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}|^{2}\\
+&\quad\leqslant(|a_{1}|^{2}+|a_{2}|^{2}+\cdots+|a_{n}|^{2})\cdot\\
+&\qquad(|b_{1}|^{2}+|b_{2}|^{2}+\cdots+|b_{n}|^{2}).
+\end{aligned}\]
+（这里 $|a_{i}|$、$|b_{i}|$ 等表示复数的模）
+
+这个不等式称为许瓦兹(\zxswerrata{schwavz}{应为 Schwarz})不等式，在分析中有较多的应用.
+
+\zxswsub{3\quad 霍尔德(Hölder)不等式}
+
+若字母均为实数，
+\[k>1,\quad\frac{1}{k}+\frac{1}{k'}=1,\]
+则
+\[\begin{aligned}
+&a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}\\
+&\quad\leqslant(a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k})^{\frac{1}{k}}\cdot\left(b_{1}^{k'}+b_{2}^{k'}+\cdots+b_{n}^{k'}\right)^{\frac{1}{k'}}.
+\end{aligned}\]
+（只限于 $\dfrac{a_{1}}{b_{1}}=\dfrac{a_{2}}{b_{2}}=\cdots=\dfrac{a_{n}}{b_{n}}$ 时，等号成立.）
+
+显然，柯西不等式是这个不等式中 $k=k'=2$ 的特殊情形，因此霍尔德不等式又是柯西不等式的进一步发展.
+
+霍尔德不等式推广为一般情形是下面的不等式：
+
+对 $m\cdot n$ 个数 $a_{11}, a_{12}, \cdots, a_{1n}$，$a_{21}, a_{22}, \cdots, a_{2n}$，$\cdots$，$a_{m1}, a_{m2}, \cdots, a_{mn}$ 来说，若 $k_{1},k_{2},\cdots,k_{m}$ 为正数，且
+\[k_{1}+k_{2}+\cdots+k_{m}=1.\]
+则
+\[\begin{aligned}
+&a_{11}^{k_{1}}a_{21}^{k_{2}}\cdots a_{m1}^{k_{m}}+a_{12}^{k_{1}}a_{22}^{k_{2}}\cdots a_{m2}^{k_{m}}+\cdots+a_{1n}^{k_{1}}a_{2n}^{k_{2}}\cdots a_{mn}^{k_{m}}\\
+&\quad\leqslant(a_{11}+a_{12}+\cdots+a_{1n})^{k_{1}}(a_{21}+a_{22}+\cdots+a_{2n})^{k_{2}}\cdots\\
+&\qquad(a_{m1}+a_{m2}+\cdots+a_{mn})^{k_{m}}.
+\end{aligned}\]
+（只限于集合 $\{a_{i1}\}$、$\{a_{i2}\}$、$\cdots$、$\{a_{in}\}$ 的对应元素都成比例时，等号成立.（$i=1,2,\cdots,m$））
+
+前面所说的霍尔德不等式是这个不等式中，
+\[m=2,\quad k_{1}=\frac{1}{k},\quad k_{2}=\frac{1}{k'}\]
+的特殊情形，这时取
+\[a_{i}=a_{1i}^{k_{1}},\quad b_{i}=a_{2i}^{k_{2}}.\quad(i=1,2,\cdots,n)\]
+它可由布尼亚柯夫斯基不等式证得.
+
+\textbf{证明}\quad 根据布尼亚柯夫斯基不等式，有
+\[a_{1}^{q_{1}}a_{2}^{q_{2}}\cdots a_{m}^{q_{m}}\leqslant q_{1}a_{1}+q_{2}a_{2}+\cdots+q_{m}a_{m}.\]
+\[(q_{1}+q_{2}+\cdots+q_{m}=1)\]
+令
+\[\begin{aligned}
+&a_{1}=\frac{a_{1j}}{a_{11}+a_{12}+\cdots+a_{1n}},\\
+&a_{2}=\frac{a_{2j}}{a_{21}+a_{22}+\cdots+a_{2n}},\\
+&\cdots,\\
+&a_{m}=\frac{a_{mj}}{a_{m1}+a_{m2}+\cdots+a_{mn}}\quad(j=1,2,\cdots,n).\\
+&q_{1}=k_{1},\quad q_{2}=k_{2},\quad\cdots,\quad q_{m}=k_{m}.
+\end{aligned}\]
+则有
+\[\begin{aligned}
+&\frac{a_{1j}^{k_{1}}}{(a_{11}+a_{12}+\cdots+a_{1n})^{k_{1}}}\cdot\frac{a_{2j}^{k_{2}}}{(a_{21}+a_{22}+\cdots+a_{2n})^{k_{2}}}\cdots\cdot\\
+&\quad\cdot\frac{a_{mj}^{k_{m}}}{(a_{m1}+a_{m2}+\cdots+a_{mn})^{k_{m}}}\\
+&\quad\leqslant\frac{k_{1}a_{1j}}{a_{11}+a_{12}+\cdots+a_{1n}}+\frac{k_{2}a_{2j}}{\zxswerrata{b_{21}}{应为 $a_{21}$}+a_{22}+\cdots+a_{2n}}+\cdots\\
+&\qquad+\frac{k_{m}a_{mj}}{a_{m1}+a_{m2}+\cdots+a_{mn}}\quad(j=1,2,\cdots,n),
+\end{aligned}\]
+将 $j=1,2,\cdots,n$ 的这 $n$ 个不等式相加，就有
+\[\begin{aligned}
+&\frac{\begin{aligned}[t]&a_{11}^{k_{1}}a_{21}^{k_{2}}\cdots a_{m1}^{k_{m}}+a_{12}^{k_{1}}a_{22}^{k_{2}}\cdots a_{m2}^{k_{m}}\\&\quad+\cdots+a_{1n}^{k_{1}}a_{2n}^{k_{2}}\cdots a_{mn}^{k_{m}}\end{aligned}}{\begin{aligned}[t]&(a_{11}+a_{12}+\cdots+a_{1n})^{k_{1}}(a_{21}+a_{22}+\cdots+a_{2n})^{k_{2}}\cdots\\&(a_{m1}+a_{m2}+\cdots+a_{mn})^{k_{m}}\end{aligned}}\\
+&\quad\leqslant\frac{k_{1}a_{11}+k_{1}a_{12}+\cdots+k_{1}a_{1n}}{a_{11}+a_{12}+\cdots+a_{1n}}\\
+&\qquad+\frac{k_{2}a_{21}+k_{2}a_{22}+\cdots+k_{2}a_{2n}}{a_{21}+a_{22}+\cdots+a_{2n}}+\cdots\\
+&\qquad+\frac{k_{m}a_{m1}+k_{m}a_{m2}+\cdots+k_{m}a_{mn}}{a_{m1}+a_{m2}+\cdots+a_{mn}}\\
+&\quad=k_{1}+k_{2}+\cdots+k_{m}=1.
+\end{aligned}\]
+\[\therefore\ \begin{aligned}
+&a_{11}^{k_{1}}a_{21}^{k_{2}}\cdots a_{m1}^{k_{m}}+a_{12}^{k_{1}}a_{22}^{k_{2}}\cdots a_{m2}^{k_{m}}+\cdots+a_{1n}^{k_{1}}a_{2n}^{k_{2}}\cdots a_{mn}^{k_{m}}\\
+&\quad\leqslant(a_{11}+a_{12}+\cdots+a_{1n})^{k_{1}}(a_{21}+a_{22}+\cdots+a_{2n})^{k_{2}}\\
+&\qquad\cdots(a_{m1}+a_{m2}+\cdots+a_{mn})^{k_{m}}.
+\end{aligned}\]
+
+本定理的简单情形为：
+\[a_{1}^{\alpha}b_{1}^{\beta}+a_{2}^{\alpha}b_{2}^{\beta}\leqslant(a_{1}+a_{2})^{\alpha}(b_{1}+b_{2})^{\beta}\quad(\alpha+\beta=1).\]
+（只限于 $\dfrac{a_{1}}{b_{1}}=\dfrac{a_{2}}{b_{2}}$ 时，等号成立.）
+
+利用霍尔德不等式可以解决一些比较复杂的不等式的证明.
+
+\textbf{[例4]}\quad $a_{i},b_{i}\ (i=1,2,\cdots,n)$ 为正数，$-1<m<0$，则
+\[\frac{a_{1}^{m+1}}{b_{1}^{m}}+\frac{a_{2}^{m+1}}{b_{2}^{m}}+\cdots+\frac{a_{n}^{m+1}}{b_{n}^{m}}\leqslant\frac{(a_{1}+a_{2}+\cdots+a_{n})^{m+1}}{(b_{1}+b_{2}+\cdots+b_{n})^{m}}.\]
+（只限于 $\dfrac{a_{1}}{b_{1}}=\dfrac{a_{2}}{b_{2}}=\cdots=\dfrac{a_{n}}{b_{n}}$ 时，等号成立.）
+
+\textbf{证明}\quad 根据霍尔德不等式有
+\[\begin{aligned}
+&x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{n}y_{n}\\
+&\quad\leqslant(x_{1}^{k}+x_{2}^{k}+\cdots+x_{n}^{k})^{\frac{1}{k}}\left(y_{1}^{k'}+y_{2}^{k'}+\cdots+y_{n}^{k'}\right)^{\frac{1}{k'}}.
+\end{aligned}\]
+其中 $k>1,\quad\dfrac{1}{k}+\dfrac{1}{k'}=1.$
+
+令 $x_{i}=a_{i}^{m+1},\quad y_{i}=b_{i}^{-m}\quad(i=1,2,\cdots,n),$
+\[k=\frac{1}{m+1}>1\ (\because\ -1<m<0),\quad k'=-\frac{1}{m}.\]
+（显然有 $\dfrac{1}{k}+\dfrac{1}{k'}=1$）
+
+则
+\[\begin{aligned}
+&a_{1}^{m+1}b_{1}^{-m}+a_{2}^{m+1}b_{2}^{-m}+\cdots+a_{n}^{m+1}b_{n}^{-m}\\
+&\quad\leqslant\left[(a_{1}^{m+1})^{\frac{1}{m+1}}+(a_{2}^{m+1})^{\frac{1}{m+1}}+\cdots+(a_{n}^{m+1})^{\frac{1}{m+1}}\right]^{m+1}\\
+&\qquad\cdot\left[(b_{1}^{-m})^{-\frac{1}{m}}+(b_{2}^{-m})^{-\frac{1}{m}}+\cdots+(b_{n}^{-m})^{-\frac{1}{m}}\right]^{-m}.
+\end{aligned}\]
+即
+\[\frac{a_{1}^{m+1}}{b_{1}^{m}}+\frac{a_{2}^{m+1}}{b_{2}^{m}}+\cdots+\frac{a_{n}^{m+1}}{b_{n}^{m}}\leqslant\frac{(a_{1}+a_{2}+\cdots+a_{n})^{m+1}}{(b_{1}+b_{2}+\cdots+b_{n})^{m}}.\]
+
+\zxswsub{4\quad 明可夫斯基(Minkowski)不等式}
+
+在介绍柯西不等式的应用中，举了一例：若 $a_{i},b_{i}$ 都是实数（$i=1,2,\cdots,n$），则
+\[\begin{aligned}
+&\sqrt{(a_{1}-b_{1})^{2}+(a_{2}-b_{2})^{2}+\cdots+(a_{n}-b_{n})^{2}}\\
+&\quad\leqslant\sqrt{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}+\sqrt{b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}}.
+\end{aligned}\]
+这个不等式是明可夫斯基不等式的一个特殊情形.
+
+一般形式的明可夫斯基不等式是：对于 $m$、$n$ 个实数 $a_{ij}\ (i=1,2,\cdots,m;\ j=1,2,\cdots,n)$ 和 $r>1$，有
+\[\begin{aligned}
+&\left[(a_{11}+a_{21}+\cdots+a_{m1})^{r}+(a_{12}+a_{22}+\cdots+a_{m2})^{r}+\cdots\right.\\
+&\qquad\left.+(a_{1n}+a_{2n}+\cdots+a_{mn})^{r}\right]^{\frac{1}{r}}\\
+&\quad\leqslant(a_{11}^{r}+a_{12}^{r}+\cdots+a_{1n}^{r})^{\frac{1}{r}}+(a_{21}^{r}+a_{22}^{r}+\cdots+a_{2n}^{r})^{\frac{1}{r}}\\
+&\qquad+\cdots+(a_{m1}^{r}+a_{m2}^{r}+\cdots+a_{mn}^{r})^{\frac{1}{r}}.
+\end{aligned}\]
+（只限于集合 $\{a_{i1}\}$、$\{a_{i2}\}$、$\cdots$、$\{a_{in}\}$ 的对应元素都成比例时，等号成立.（$i=1,2,\cdots,m$））
+
+注：当 $r<1$ 时，不等号方向相反.
+
+至于它的证明可以应用霍尔德不等式加以证明，由于过程比较繁，此处从略了.
+
+本定理的最简单情形：
+\[\begin{aligned}
+&\left\{(a_{1}+b_{1})^{r}+(a_{2}+b_{2})^{r}\right\}^{\frac{1}{r}}\\
+&\quad\leqslant(a_{1}^{r}+a_{2}^{r})^{\frac{1}{r}}+(b_{1}^{r}+b_{2}^{r})^{\frac{1}{r}}.\quad(r>1)
+\end{aligned}\]
+（当 $r<1$，不等式反向.）
+
+\zxswsub{5\quad 贝努利(Bernoulli)不等式}
+
+由二项式定理
+\[(1+x)^{n}=1+nx+c_{n}^{2}x^{2}+\cdots\]
+很容易得出：$x>0$、$n\in N$ 时，$(1+x)^{n}>1+nx$. 通常称这一不等式为贝努利不等式. 它的一般形式是
+
+（1）若 $x>0$、$r\in R$、$r>1$，则
+\[(1+x)^{r}>1+rx;\]
+（2）若 $x>0$、$r\in R$、$0<r<1$，则
+\[(1+x)^{r}<1+rx;\]
+（3）若 $x>0$、$r\in R$、$r<0$，则
+\[(1+x)^{r}>1+rx.\]
+
+下面给出它们的证明.
+
+（1）当 $r$ 为大于 $1$ 的有理数时，令
+\[r=\frac{n}{m},\]
+其中 $m,n\in N$、$n>m$. 不等式成为
+\[(1+x)^{\frac{n}{m}}>1+\frac{n}{m}x.\]
+它等价于不等式
+\[1+x>\left(1+\frac{n}{m}x\right)^{\frac{m}{n}},\]
+或表示为
+\[\sqrt[n]{\left(1+\frac{n}{m}x\right)^{m}}<1+x.\]
+它的左边是 $n$ 个数
+\[\underbrace{1+\frac{n}{m}x,\ 1+\frac{n}{m}x,\ \cdots,\ 1+\frac{n}{m}x}_{m\text{ 个}},\quad\underbrace{1,1,\ \cdots,\ 1}_{(n-m)\text{ 个}}\]
+的几何平均数，应用基本不等式 $G<A$ 得：（这时等号不会成立）
+\[\begin{aligned}
+&\sqrt[n]{\left(1+\frac{n}{m}x\right)^{m}}\\
+&\quad<\frac{\left(1+\frac{n}{m}x\right)+\left(1+\frac{n}{m}x\right)+\cdots+\left(1+\frac{n}{m}x\right)+1+1+\cdots+1}{n}\\
+&\quad=\frac{\overbrace{1+1+\cdots+1}^{n\text{ 个}}+\dfrac{n}{m}x\cdot m}{n}=\frac{n+nx}{n}=1+x.
+\end{aligned}\]
+\[\therefore\ (1+x)^{\frac{n}{m}}>1+\frac{n}{m}x.\]
+
+再借助于极限可知，当 $r$ 为大于 $1$ 的实数时，不等式仍成立.
+
+（2）利用前面介绍的布尼亚柯夫斯基不等式的最简情形：$a^{\alpha}b^{\beta}\leqslant a\alpha+b\beta$（其中 $a$、$b>0$，$\alpha$、$\beta>0$，$\alpha+\beta=1$），将 $\beta=1-\alpha$ 代入并加以变形，得
+\[a^{\alpha}\leqslant\left[a\alpha+b(1-\alpha)\right]b^{\alpha-1},\]
+即 $a^{\alpha}\leqslant a\alpha b^{\alpha-1}+b^{\alpha}-b\alpha\cdot b^{\alpha-1}$,
+\[a^{\alpha}\leqslant b^{\alpha}+\alpha\cdot b^{\alpha-1}(a-b).\]
+若令 $a=1+x,\quad b=1,\quad\alpha=r\ (0<r<1)$,
+则得 $(1+x)^{r}\leqslant 1+rx$.
+
+等号仅当 $a=b$，且 $\alpha=\beta$ 时成立，而这里 $a\neq b$.
+\[\therefore\ (1+x)^{r}<1+rx\text{ 成立 }(0<r<1).\]
+
+（3）对于 $r<0$ 的情形，令
+\[r'=-r>0.\]
+要证的不等式成为
+\[(1+x)^{-r'}>1-r'x.\]
+若 $r'>1$，可用数学归纳法先证 $r'=n\ (n\in N)$ 时不等式成立，再和前面相仿地逐步推广到 $r$ 是有理数、无理数的情形，这里从略.
+
+若 $0<r'<1$，则
+\[(1+x)^{-r'}=\frac{1}{(1+x)^{r'}}>\frac{1}{1+r'x}\]
+\[\left(\because\ (1+x)^{r'}<1+r'x\right).\]
+易证
+\[\frac{1}{1+r'x}>1-r'x.\]
+\[\therefore\ (1+x)^{r}=(1+x)^{-r'}>1-r'x=1+rx.\]
+
+利用贝努利不等式 $(1+x)^{n}>1+nx\ (n\in N)$，可以较方便地证明基本不等式 $G\leqslant A$，下面也作一介绍.
+
+先把贝努利不等式略为变形成（取 $x=\dfrac{b}{a}$ 即得）：
+\[(a+b)^{n}>a^{n}+n\cdot a^{n-1}\cdot b.\quad(a,b>0,\ n\in N,\ n>1)\]
+
+只需用普通的数学归纳法就可证明 $G\leqslant A$ 了：
+
+i）设 $n=2$ 时，从略.
+
+ii）设 $n=k$ 时，
+\[G_{k}\leqslant A_{k}\left(G_{k}=\sqrt[k]{a_{1}a_{2}\cdots a_{k}},\quad A_{k}=\frac{a_{1}+a_{2}+\cdots+a_{k}}{k}\right),\]
+则当 $n=k+1$ 时，不妨设 $k+1$ 个数 $a_{1}$、$a_{2}$、$\cdots$、$a_{k+1}$ 中最大的数为 $a_{k+1}$. 这样，显然 $a_{k+1}\geqslant A_{k}$（仅当 $k+1$ 个数都相等时等号成立），
+\[\therefore\ a_{k+1}-A_{k}\geqslant 0.\]
+\[\begin{aligned}
+A_{k+1}&=\frac{a_{1}+a_{2}+\cdots+a_{k}+a_{k+1}}{k+1}=\frac{k\cdot A_{k}+a_{k+1}}{k+1}.\\
+&=\frac{(k+1)A_{k}+a_{k+1}-A_{k}}{k+1}=A_{k}+\frac{a_{k+1}-A_{k}}{k+1}.
+\end{aligned}\]
+\[A_{k+1}^{k+1}=\left(A_{k}+\frac{a_{k+1}-A_{k}}{k+1}\right)^{k+1}\]
+（由贝努利不等式）
+\[\geqslant A_{k}^{k+1}+(k+1)\cdot A_{k}^{k}\cdot\frac{a_{k+1}-A_{k}}{k+1}\]
+（$a_{1}=a_{2}=\cdots=a_{k+1}$ 时等号成立）
+\[\begin{aligned}
+&=A_{k}^{k+1}+A_{k}^{k}\cdot a_{k+1}-A_{k}^{k+1}=A_{k}^{k}\cdot a_{k+1}\\
+&\geqslant G_{k}^{k}\cdot a_{k+1}=a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}\cdot a_{k+1}.
+\end{aligned}\]
+\[\therefore\ A_{k+1}\geqslant\sqrt[k+1]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k+1}}=G_{k+1}.\]
+
+注：证 $(1+x)^{n}>1+nx$ 时，不需用到基本不等式 $G\leqslant A$，所以这样证明 $G\leqslant A$，没有犯循环论证的错误.
+
+以上我们介绍了几个著名的不等式，从这简略的介绍中可看出，这些不等式在不等式证明的理论中确有很重要的地位. 以这几个不等式为基础可以形成一整套关于平均的各类不等式，还可发展到复数的有关情形. 而如果运用极限知识，结合函数的性质可发展成一些有关的积分不等式和函数不等式. 这些不等式的论证对初等数学中的不等式证明有一定的指导意义，并且使我们深刻地认识不等式证明的发展变化情形，以及各类不等式之间的相互关系，从而提高我们的证题能力. 限于篇幅，以上介绍比较粗浅，有志于研究这方面知识的读者，请参阅其它有关的书籍.
+
+\zxswsec{练习题解法提示}
+
+\zxswsub{练习题一}
+
+1. 按 $a$、$b$ 的正、负分别讨论.
+
+2. 证法错误，错在最后一步两边开方.
+
+3. 左边的不等式当 $0<x<1$ 时显然成立，而当 $-1<x<0$ 时，有 $1+x\leqslant\sqrt[n]{1+x}$，由 $0<1+x<1$ 可以证出；右边的不等式当 $-1<x<0$ 时显然成立，而当 $0<x<1$ 时，有 $\sqrt[n]{1+x}\leqslant 1+x$，由 $1+x>1$ 可以证出.
+
+4. 由 $2a^{2}+\dfrac{1}{8}c^{2}\geqslant 2\sqrt{2a^{2}\cdot\dfrac{1}{8}c^{2}}=|ac|$，$2b^{2}+\dfrac{1}{8}d^{2}\geqslant|bd|$ 即可证出.
+
+5. 由已知，$b\geqslant 0$、$c>0$、$d>0$，得
+\[\begin{aligned}
+|d-2|&=|\sqrt{c+2}-2|\\
+&=\left|\frac{c+2-4}{\sqrt{c+2}+2}\right|<\left|\frac{c-2}{2}\right|\\
+&=\frac{1}{2}|c-2|.
+\end{aligned}\]
+
+同理 $|c-2|<\dfrac{1}{2}|b-2|$,
+\[|b-2|\leqslant\frac{1}{2}|a-2|,\]
+\[\therefore\ |d-2|<\frac{1}{8}|a-2|.\]
+
+6. $\dfrac{a+b}{2}=PO,\quad\sqrt{ab}=PA,\quad\dfrac{2}{\dfrac{1}{a}+\dfrac{1}{b}}=PE.$
+
+\zxswsub{练习题二}
+
+1. 用基本不等式或比较法.
+
+2. 先用分析法，再用比较法.
+
+3. 用比较法：
+\[\begin{aligned}
+&\sin A+\sin B+\sin C-\sin(A+B+C)\\
+&\quad=2\sin\frac{A+B}{2}\cos\frac{A-B}{2}\\
+&\qquad+2\cos\frac{A+B+2C}{2}\sin\frac{-A-B}{2}\\
+&\quad=2\sin\frac{A+B}{2}\left[\cos\frac{A-B}{2}-\cos\frac{A+B+2C}{2}\right]\\
+&\quad=\cdots=4\sin\frac{A+B}{2}\sin\frac{B+C}{2}\sin\frac{A+C}{2}>0.
+\end{aligned}\]
+
+4. $\begin{aligned}[t]
+(ax+by)(ay+bx)&=(a^{2}+b^{2})xy+ab(x^{2}+y^{2})\\
+&\geqslant(a^{2}+b^{2})xy+2ab\cdot xy\\
+&=(a+b)^{2}xy=xy.
+\end{aligned}$
+
+5. $1+x+x^{2}+\cdots+x^{2n}$
+\[\begin{aligned}
+&=(1+x^{2n})+(x+x^{2n-1})+(x^{2}+x^{2n-2})+\cdots\\
+&\quad+(x^{n-1}+x^{n+1})+x^{n}.
+\end{aligned}\]
+再对每个括号用基本不等式.
+
+6. 由 $\pi=A+B+C$，得
+\[\begin{aligned}
+\text{原式}&\Leftrightarrow 2(aA+bB+cC)\leqslant(A+B+C)(a+b+c)\\
+&\leqslant 3(aA+bB+cC).
+\end{aligned}\]
+左半不等式 $\Leftrightarrow aA+bB+cC$
+\[\leqslant A(b+c)+B(a+c)+C(a+b).\]
+由 $a\leqslant b+c$、$b\leqslant a+c$、$c\leqslant a+b$，分别乘以 $A$、$B$、$C$ 相加即得.
+
+右半不等式 $\Leftrightarrow A(b+c)+B(a+c)+C(a+b)$
+\[\begin{aligned}
+&\leqslant 2(aA+bB+cC)\Leftrightarrow(Ab+Ba)\\
+&\quad+(Ac+Ca)+(Bc+Cb)\\
+&\leqslant 2(aA+bB+cC),
+\end{aligned}\]
+由比较法易证 $aA+bB\geqslant bA+aB,$
+\[aA+cC\geqslant aC+cA,\]
+\[bB+cC\geqslant bC+cB,\]
+相加即得.
+
+7. 右边不等式显然成立.
+
+左边不等式可用余弦定理代入后转为不等式
+\[ab+bc+ac\leqslant a^{2}+b^{2}+c^{2}.\]
+
+8. 用分析法.
+\[\text{原式}\Leftrightarrow(a\sec\theta-b\tg\theta)^{2}\geqslant a^{2}-b^{2},\]
+\[\Leftrightarrow(a\tg\theta-b\sec\theta)^{2}\geqslant 0\]
+
+9. 由 $a^{2}-2ab+c^{2}=0$，得
+\[2ab=a^{2}+c^{2}>0,\quad\therefore\ b>0.\]
+又由 $bc>a^{2}$ 知 $c>0$.
+由 $a^{2}-2ab+c^{2}=0$，得
+\[(a-b)^{2}=b^{2}-c^{2}.\]
+\[\therefore\ b^{2}-c^{2}\geqslant 0,\quad b\geqslant c.\]
+但 $b=c$ 不可能，否则 $a=b\Rightarrow bc=a^{2}$ 与已知矛盾.
+\[\therefore\ b>c\text{，再由 }bc>a^{2}\text{ 知 }b>a.\]
+最后，
+\[c^{2}-a^{2}=a^{2}-2a^{2}+c^{2}>a^{2}-2ab+c^{2}=0,\]
+\[\therefore\ c>a,\]
+\[\therefore\ b>c>a.\]
+
+10.（1）反证法. 设 $a>b$，取 $\varepsilon=\dfrac{a-b}{2}$，则有
+\[b+\varepsilon=b+\frac{a-b}{2}=\frac{a+b}{2}<\frac{a+a}{2}=a.\]
+它和已知的 $a\leqslant b+\varepsilon$ 矛盾，
+\[\therefore\ a\leqslant b.\]
+
+（2）反证法. 设 $\dfrac{1+y}{x}\geqslant 2$，且 $\dfrac{1+x}{y}\geqslant 2$，则
+\[1+y\geqslant 2x,\quad\text{且}\quad 1+x\geqslant 2y.\]
+相加，得 $2\geqslant x+y$，与已知 $x+y>2$ 矛盾.
+\[\therefore\ \frac{1+y}{x}<2\text{ 和 }\frac{1+x}{y}<2\text{ 中至少有一个成立.}\]
+
+% <<<PART_END>>>

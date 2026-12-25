@@ -1,0 +1,129 @@
+% PART_START_P1
+\definecolor{zxsw8navy}{HTML}{17324D}
+\definecolor{zxsw8cream}{HTML}{F6F0E0}
+\definecolor{zxsw8gold}{HTML}{E8B84B}
+\definecolor{zxsw8verm}{HTML}{C84B31}
+\definecolor{zxsw8vermb}{HTML}{B63E27}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxsw8navy] (0,0) rectangle (368.5,521.57);
+      \begin{scope}
+        \clip (0,0) rectangle (368.5,521.57);
+        \foreach \x in {0,20,...,380} {
+          \draw[zxsw8cream,line width=0.3pt,opacity=0.055] (\x,0) -- (\x,521.57);
+        }
+        \foreach \y in {0,20,...,540} {
+          \draw[zxsw8cream,line width=0.3pt,opacity=0.055] (0,\y) -- (368.5,\y);
+        }
+      \end{scope}
+
+      \draw[zxsw8gold,line width=0.9pt,opacity=0.85] (16,16) rectangle (352.5,505.57);
+      \draw[zxsw8gold,line width=0.35pt,opacity=0.55] (20,20) rectangle (348.5,501.57);
+
+      % 顶部丛书名与小菱形饰
+      \fill[zxsw8gold] (184.25,483) -- (190.25,477) -- (184.25,471) -- (178.25,477) -- cycle;
+      \node[text=zxsw8cream] at (184.25,455)
+        {\heiti\fontsize{11.5bp}{15bp}\selectfont 中\quad 学\quad 生\quad 文\quad 库};
+
+      % 书名与作者
+      \node[text=zxsw8cream] at (184.25,413)
+        {\zhsong\bfseries\fontsize{27bp}{33bp}\selectfont 从勾股定理谈起};
+      \draw[zxsw8gold,line width=1pt] (74,386) -- (294.5,386);
+      \draw[zxsw8gold,line width=0.35pt] (94,381.5) -- (274.5,381.5);
+      \node[text=zxsw8cream] at (184.25,360)
+        {\zhsong\fontsize{12bp}{16bp}\selectfont 盛立人\quad 严镇军};
+
+      % 赵爽弦图：外正方形边长 c=150，勾 a=90，股 b=120，中黄实边长 b-a=30
+      \coordinate (O8) at (184.25,232);
+      \coordinate (A8) at (109.25,157);
+      \coordinate (B8) at (259.25,157);
+      \coordinate (C8) at (259.25,307);
+      \coordinate (D8) at (109.25,307);
+      \coordinate (P8a) at (205.25,229);
+      \coordinate (P8b) at (187.25,253);
+      \coordinate (P8c) at (163.25,235);
+      \coordinate (P8d) at (181.25,211);
+
+      \draw[zxsw8gold,line width=0.65bp,opacity=0.7,dash pattern=on 2.5bp off 2.5bp]
+        (O8) circle (106.066);
+
+      \fill[zxsw8verm] (A8) -- (B8) -- (P8a) -- cycle;
+      \fill[zxsw8vermb] (B8) -- (C8) -- (P8b) -- cycle;
+      \fill[zxsw8verm] (C8) -- (D8) -- (P8c) -- cycle;
+      \fill[zxsw8vermb] (D8) -- (A8) -- (P8d) -- cycle;
+      \fill[zxsw8gold] (P8a) -- (P8b) -- (P8c) -- (P8d) -- cycle;
+
+      \draw[zxsw8navy,line width=1bp] (A8)--(B8)--(P8a)--cycle;
+      \draw[zxsw8navy,line width=1bp] (B8)--(C8)--(P8b)--cycle;
+      \draw[zxsw8navy,line width=1bp] (C8)--(D8)--(P8c)--cycle;
+      \draw[zxsw8navy,line width=1bp] (D8)--(A8)--(P8d)--cycle;
+      \draw[zxsw8navy,line width=1bp] (P8a)--(P8b)--(P8c)--(P8d)--cycle;
+      \draw[zxsw8cream,line width=1.1pt] (A8)--(B8)--(C8)--(D8)--cycle;
+
+      % 黄实小正方形内直角标记
+      \draw[zxsw8navy,line width=0.75bp] (202.25,233) -- (198.25,230) -- (201.25,226);
+
+      % 公式与印章意象
+      \node[text=zxsw8gold] at (168,103)
+        {\fontsize{16bp}{20bp}\selectfont $a^{2}+b^{2}=c^{2}$};
+      \node[text=zxsw8cream] at (168,79)
+        {\kaishu\fontsize{10.5bp}{14bp}\selectfont 勾三\quad 股四\quad 弦五};
+
+      \node[fill=zxsw8verm,minimum width=25bp,minimum height=25bp,inner sep=0pt] at (274,98)
+        {\zhsong\bfseries\fontsize{13bp}{13bp}\selectfont\color{zxsw8cream}弦};
+      \draw[zxsw8cream,line width=0.5bp] (264.5,88.5) rectangle (283.5,107.5);
+
+      \draw[zxsw8gold,line width=0.6pt] (144.25,61) -- (224.25,61);
+      \node[text=zxsw8cream] at (184.25,41)
+        {\heiti\fontsize{11.5bp}{15bp}\selectfont 上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \null
+\end{titlepage}
+
+{\makeatletter
+\patchcmd{\makezxswtitlepage}{\vspace*{22mm}}{\vspace*{10mm}}{}{\PackageWarning{zxsw08}{titlepage patch 1 failed}}%
+\patchcmd{\makezxswtitlepage}{\vspace{78mm}}{\vspace{32mm}}{}{\PackageWarning{zxsw08}{titlepage patch 2 failed}}%
+\makeatother
+\makezxswtitlepage{从勾股定理谈起}{盛立人\quad 严镇军}{上海教育出版社}%
+}
+
+% 版权页（原书 PDF p2）
+\thispagestyle{empty}
+\vspace*{26mm}
+\begin{center}
+  {\heiti\fontsize{11bp}{16bp}\selectfont 中学生文库\quad 从勾股定理谈起\par}
+  \vspace{3mm}
+  {\rule{96mm}{1.2pt}}\par
+  \vspace{5mm}
+  {\fontsize{9.5bp}{19bp}\selectfont
+    盛立人\quad 严镇军\quad 上海教育出版社出版\par
+    （上海永福路 123 号）\par
+    \vspace{3mm}
+    江苏南漕印刷厂印刷\quad 新华书店上海发行所发行\par
+    开本 $787\times 1092\ 1/32$\quad 印张 2.75\quad 字数 54,000\par
+    1985 年 2 月第 1 版\quad 1985 年 2 月第 1 次印刷\par
+    印数 1—25,500 本\par}
+  \vspace{5mm}
+  {\rule{96mm}{1.2pt}}\par
+  \vspace{5mm}
+  {\fontsize{9.5bp}{19bp}\selectfont 统一书号：7150$\cdot$3323\qquad 定价：0.29 元\par}
+\end{center}
+\clearpage
+
+% 版权页结束，重置罗马页码（兼容独立测试包装器已在片段前调用 \zxswfrontmatter 的情况）
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+本书从熟知的勾股定理出发，讨论了它在几何方面的简单推广和应用，并且导出了著名的勾股数公式，进而讨论了单位圆周上的有理点、整边三角形以及由勾股定理引伸出来的某些数论问题；然后又回到平面几何，详尽地讨论了一个有名的几何问题——平面图形的等组问题；最后简单地介绍了近代数学里著名的 Hilbert 第三问题。
+
+本书内容新颖，题材多样，特别注重数形结合，文字生动、浅显。书中还配有许多经过启发易于解决的难题，并附有解答概要，是一本中学生值得一读的课外读物。
+
+\makezxswtoc
+\zxswmainmatter
+
+% PART_END_P4

@@ -1,0 +1,119 @@
+% <<<PART_START>>> book=21 part=part_00 pdf=1-5
+\definecolor{zxswcovbgA}{HTML}{1D4B43}
+\definecolor{zxswcovpanelA}{HTML}{12342E}
+\definecolor{zxswcovgoldA}{HTML}{D9B26F}
+\definecolor{zxswcovcreamA}{HTML}{F6F1E1}
+\definecolor{zxswcovaccentA}{HTML}{E07A5F}
+
+% 封面（数学归纳法主题：多米诺递推 + 立方和恒等式；深松绿底呼应原书竖条纹封面）
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1mm,y=1mm]
+      \fill[zxswcovbgA] (0,0) rectangle (130,184);
+      % 呼应原书封面的竖条纹与斜向底边
+      \foreach \x in {9,12.5,...,121} {
+        \draw[zxswcovcreamA, opacity=0.14, line width=0.7pt]
+          (\x,175) -- (\x,{120+0.11*(\x-9)});
+      }
+      \draw[zxswcovgoldA, line width=0.9pt] (5,5) rectangle (125,179);
+      \draw[zxswcovgoldA, line width=0.35pt] (6.4,6.4) rectangle (123.6,177.6);
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11.5bp}{15bp}\selectfont, text=zxswcovgoldA] at (65,166.5)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldA, line width=0.7pt] (20,166.5) -- (31,166.5);
+      \draw[zxswcovgoldA, line width=0.7pt] (99,166.5) -- (110,166.5);
+
+      % 主题图版
+      \fill[zxswcovpanelA, rounded corners=2.2mm] (13,95) rectangle (117,152);
+      \draw[zxswcovgoldA, line width=0.6pt, rounded corners=1.8mm] (14.5,96.5) rectangle (115.5,150.5);
+
+      % 立方和恒等式（本书开篇例题）
+      \node[font=\fontsize{11bp}{14bp}\selectfont, text=zxswcovcreamA] at (65,142.5)
+        {$\displaystyle 1^{3}+2^{3}+3^{3}+\cdots+n^{3}=\left[\frac{1}{2}n(n+1)\right]^{2}$};
+
+      % 多米诺骨牌依次倾倒：第一块赤陶色象征奠基 $n=1$
+      \draw[zxswcovcreamA, line width=0.9pt] (22,106) -- (108,106);
+      \foreach \px/\ang/\col in {34/0/zxswcovaccentA, 46/20/zxswcovcreamA, 58/42/zxswcovcreamA, 70/63/zxswcovcreamA, 82/81/zxswcovcreamA} {
+        \begin{scope}[shift={(\px,106)}, rotate=-\ang]
+          \fill[\col, rounded corners=0.7mm] (-5,0) rectangle (0,18);
+          \draw[zxswcovpanelA, line width=0.45pt] (-4.4,9) -- (-0.6,9);
+          \fill[zxswcovpanelA] (-2.5,4.5) circle (0.55) (-2.5,13.5) circle (0.55);
+        \end{scope}
+      }
+      % 递推传递弧线箭头
+      \draw[zxswcovgoldA, line width=0.8pt, -{Stealth[length=4bp]}] (35,125.5) to[bend left=30] (46,125.5);
+      \draw[zxswcovgoldA, line width=0.8pt, -{Stealth[length=4bp]}] (48,126.5) to[bend left=30] (59,124.5);
+      \draw[zxswcovgoldA, line width=0.8pt, -{Stealth[length=4bp]}] (60,125.5) to[bend left=28] (71,120.5);
+      \draw[zxswcovgoldA, line width=0.8pt, -{Stealth[length=4bp]}] (72,121.5) to[bend left=25] (84,115.5);
+      \node[font=\fontsize{12bp}{14bp}\selectfont, text=zxswcovgoldA] at (102,110) {$\cdots$};
+
+      \node[font=\fontsize{8.5bp}{12bp}\selectfont, text=zxswcovgoldA] at (65,100)
+        {$1 \;\longrightarrow\; 2 \;\longrightarrow\; 3 \;\longrightarrow\; \cdots \;\longrightarrow\; k \;\longrightarrow\; k+1 \;\longrightarrow\; \cdots$};
+
+      % 书名与作者
+      \node[font=\zhsong\bfseries\fontsize{28bp}{34bp}\selectfont, text=zxswcovcreamA] at (65,75)
+        {数学归纳法};
+      \fill[zxswcovgoldA] (65,63) -- (66.4,61.6) -- (65,60.2) -- (63.6,61.6) -- cycle;
+      \draw[zxswcovgoldA, line width=0.7pt] (42,61.6) -- (60,61.6);
+      \draw[zxswcovgoldA, line width=0.7pt] (70,61.6) -- (88,61.6);
+
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovcreamA] at (65,47)
+        {华\quad 罗\quad 庚};
+      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont, text=zxswcovgoldA] at (65,17)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \null
+\end{titlepage}
+
+% 扉页（原书 PDF 第 2 页）
+\makezxswtitlepage{数学归纳法}{华\quad 罗\quad 庚}{上海教育出版社}
+
+% 版权页（原书 PDF 第 3 页）
+\clearpage
+\thispagestyle{empty}
+\begingroup
+\pagestyle{empty}%
+\vspace*{\fill}
+\begin{center}
+  {\heiti\fontsize{10.5bp}{15bp}\selectfont 中学生数学课外读物\par}
+  \vspace{2mm}
+  {\zhsong\bfseries\fontsize{11bp}{16bp}\selectfont 数\quad 学\quad 归\quad 纳\quad 法\par}
+  \vspace{1.5mm}
+  {\zhsong\fontsize{10bp}{14bp}\selectfont 华\quad 罗\quad 庚\par}
+  \vspace{3.5mm}
+  {\heiti\fontsize{10bp}{15bp}\selectfont 上海教育出版社出版\par}
+  {\zhsong\fontsize{8.5bp}{12.5bp}\selectfont （上海永福路123号）\par}
+  {\zhsong\fontsize{8.5bp}{12.5bp}\selectfont 上海市书刊出版业营业许可证出090号\par}
+  \vspace{2mm}
+  {\zhsong\fontsize{9bp}{14bp}\selectfont 上海市印刷三厂印刷\par}
+  {\zhsong\fontsize{9bp}{14bp}\selectfont 新华书店上海发行所发行\quad 各地新华书店经售\par}
+  \vspace{3.5mm}
+  {\fontsize{8.5bp}{13bp}\selectfont 开本：$787\times 1092$ $1/32$\quad 印张：$1\frac{7}{8}$\quad 字数：$39{,}000$\par}
+  {\fontsize{8.5bp}{13bp}\selectfont 1963年11月第1版\quad 1964年5月第3次印刷\par}
+  {\fontsize{8.5bp}{13bp}\selectfont 印数：$48{,}001$—$146{,}000$ 本\par}
+  \vspace{3.5mm}
+  {\heiti\fontsize{9.5bp}{15bp}\selectfont 统一书号：7150$\cdot$1457\par}
+  {\heiti\fontsize{9.5bp}{15bp}\selectfont 定价：（七）0.15元\par}
+\end{center}
+\vspace*{12mm}
+\endgroup
+
+\zxswfrontmatter
+
+% 编辑说明（原书 PDF 第 4 页）
+\zxswfrontsec{编\quad 辑\quad 说\quad 明}
+
+数学，在中学里是一门基本工具学科，通过这一学科的数学，必须使中学生掌握数学这个工具，为他们参加生产劳动和进一步学习打下扎实的基础。为了使中学生学好数学，除了必须用最大的努力提高数学质量以外，还需要各方面的配合。我们编辑这套“中学生数学课外读物”，目的就在于配合教学，使中学生更好地掌握基础知识，进一步提高基本技能，同时扩大他们的眼界，培养他们对数学的爱好，以帮助他们适应参加生产劳动和进一步学习的需要。
+
+这套读物的内容主要包括下列两个方面：一、就中学数学课程中的一些问题，介绍为深透理解这些问题所需要的基础知识，并提供一些必要的习题，以加强基本训练和提高运用知识解决实际问题的能力；二、就一些与中学数学有关的专题，介绍数学方法，逻辑知识，数学某些分支的概况，数学史方面的知识，等等。
+
+这套读物的编写还是一种新的尝试。无论在选题、要求、内容、体裁等方面是否能适合中学生的需要，希望教育工作者和读者对我们提出宝贵的意见，同时还希望数学工作者为中学生写出更多更好的数学课外读物，帮助我们做好这套读物的编辑工作。
+
+\zxswsignature{中学生数学课外读物编审委员会\\1963年8月}
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>

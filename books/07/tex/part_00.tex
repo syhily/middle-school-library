@@ -1,0 +1,87 @@
+% PART_START_P1
+\definecolor{zxswsixBg}{HTML}{3F6A62}
+\definecolor{zxswsixDark}{HTML}{264740}
+\definecolor{zxswsixPanel}{HTML}{2B4F48}
+\definecolor{zxswsixCream}{HTML}{F5F2E7}
+\definecolor{zxswsixAccent}{HTML}{EBCB7E}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxswsixBg] (0,0) rectangle (368.5,521.57);
+      \begin{scope}[opacity=0.09,draw=zxswsixCream,line width=0.7bp]
+        \foreach \r in {30,48,66,84,102,120} {\draw (368.5,521.57) circle (\r);}
+        \foreach \r in {40,62,84,106,128} {\draw (0,0) circle (\r);}
+        \draw[domain=0:150,samples=60] plot (\x,{0.0045*(\x-75)*(\x-75)+30});
+      \end{scope}
+
+      \node[text=zxswsixCream,font=\heiti\fontsize{11bp}{14bp}\selectfont] at (184.25,483) {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswsixCream,line width=0.6bp] (50,483) -- (119,483);
+      \draw[zxswsixCream,line width=0.6bp] (249.5,483) -- (318.5,483);
+
+      \fill[zxswsixPanel,rounded corners=12bp] (64.25,212) rectangle (304.25,436);
+      \draw[zxswsixDark,rounded corners=12bp,line width=1.2bp] (64.25,212) rectangle (304.25,436);
+      \draw[zxswsixCream,opacity=0.35,rounded corners=9bp,line width=0.5bp] (69.25,217) rectangle (299.25,431);
+
+      \begin{scope}[shift={(184.25,334)},scale=1.2]
+        \draw[zxswsixCream,line width=0.7bp,-{Stealth[length=4bp,width=3.5bp]}] (-54,0) -- (57,0);
+        \draw[zxswsixCream,line width=0.7bp,-{Stealth[length=4bp,width=3.5bp]}] (0,-28) -- (0,66);
+        \node[text=zxswsixCream,font=\fontsize{9bp}{11bp}\selectfont,anchor=west] at (57.5,0) {$x$};
+        \node[text=zxswsixCream,font=\fontsize{9bp}{11bp}\selectfont,anchor=south] at (0,66.5) {$y$};
+        \node[text=zxswsixCream,font=\fontsize{8bp}{10bp}\selectfont,anchor=north east] at (-1.2,-1.5) {$O$};
+
+        \draw[zxswsixCream,opacity=0.65,line width=0.6bp,densely dashed] (-20,-15) -- (-20,0);
+        \draw[zxswsixCream,opacity=0.65,line width=0.6bp,densely dashed] (-40,15) -- (-40,0);
+        \draw[zxswsixCream,opacity=0.85,line width=0.7bp,densely dashed] (20,-15) -- (20,0);
+        \draw[zxswsixCream,opacity=0.85,line width=0.7bp,densely dashed] (40,15) -- (40,0);
+
+        \draw[zxswsixAccent,line width=1.2bp] (0,20) circle (40.31128874);
+        \draw[zxswsixCream,line width=1.3bp,domain=-50:50,samples=90,smooth] plot (\x,{0.025*\x*\x-25});
+
+        \fill[zxswsixAccent] (-20,-15) circle (1.4);
+        \fill[zxswsixAccent] (-40,15) circle (1.4);
+        \fill[zxswsixCream] (20,-15) circle (1.5);
+        \fill[zxswsixCream] (40,15) circle (1.5);
+
+        \node[text=zxswsixAccent,font=\fontsize{8.5bp}{10bp}\selectfont,anchor=north] at (20,-2.5) {$x_1$};
+        \node[text=zxswsixAccent,font=\fontsize{8.5bp}{10bp}\selectfont,anchor=north] at (40,-2.5) {$x_2$};
+      \end{scope}
+
+      \node[text=zxswsixCream,font=\fontsize{14bp}{18bp}\selectfont] at (184.25,242) {$x^{2}+bx+c=0$};
+
+      \node[text=zxswsixCream,font=\zhsong\fontsize{13bp}{16bp}\selectfont] at (184.25,186) {马\quad 明};
+      \node[text=zxswsixCream,font=\heiti\bfseries\fontsize{30bp}{36bp}\selectfont] at (184.25,145) {圆和二次方程};
+      \draw[zxswsixAccent,line width=1bp] (134.25,113) -- (234.25,113);
+
+      \node[text=zxswsixCream,font=\heiti\fontsize{12bp}{16bp}\selectfont] at (184.25,44) {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{圆和二次方程}{马\quad 明}{上海教育出版社}
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+这本书包括了四个短篇，都是比较有趣的、又有实际意义的数学问题。例如：《不可及点的作图》对于实际测量工作是有启发的；《圆和二次方程》初步把代数与几何结合起来，介绍了用圆来解二次方程的方法；《勾股定理和勾股数组》介绍了用割补法证明勾股定理的面积图和勾股数组的推导公式；《海罗的光线问题》对某些求最短距离的问题提供了线索。全书启发性比较强，对灵活运用知识有一定帮助。可供初中三年级学生阅读。
+
+\vfill
+\begin{center}
+  \rule{0.55\linewidth}{0.4pt}\\[6bp]
+  {\heiti\fontsize{9bp}{13bp}\selectfont 圆和二次方程}\\[2bp]
+  {\fontsize{8.5bp}{12bp}\selectfont 马\quad 明}\\[4bp]
+  {\fontsize{8.5bp}{12bp}\selectfont 上海教育出版社出版（上海永福路123号）}\\[2bp]
+  {\fontsize{7.5bp}{11bp}\selectfont 新华书店上海发行所发行\quad 上海市印刷四厂印刷}\\[4bp]
+  {\fontsize{7.5bp}{11bp}\selectfont 开本 $787\times 1092$ 1/32\quad 印张 1.875\quad 字数 37,000\quad 定价 0.15元}\\[2bp]
+  {\fontsize{7.5bp}{11bp}\selectfont 1964年12月第1版\quad 1979年5月第5次印刷\quad 印数 278,001—588,000 本}\\[2bp]
+  {\fontsize{7.5bp}{11bp}\selectfont 统一书号：7150·1616}
+\end{center}
+\vspace{4mm}
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P5

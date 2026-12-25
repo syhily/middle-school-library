@@ -1,0 +1,506 @@
+% <<<PART_START>>> book=40 part=part_07 pdf=130-159
+\zxswsec{哥德巴赫的分数求和问题}
+
+“求所有形式为 $\dfrac{1}{(n+1)^{m+1}}$ 的分数之和，其中 $n$ 和 $m$ 为自然数 $1,2,3,\cdots$。”
+
+这是哥德巴赫曾经研究过的问题，问题出自何处不详，哥德巴赫将他的研究结果发表于《彼得堡科学院评论》上。
+
+下面来看这个问题的解法：
+
+当 $n$ 和 $m$ 分别取 $1,2,\cdots$ 时，和 $s$ 可以表示为公比 $q$ 分别为 $\dfrac{1}{2}$，$\dfrac{1}{3}$，$\dfrac{1}{4}$，$\cdots$，$\dfrac{1}{n}$，$\cdots$ 的无穷个等比级数的和，这是因为
+
+当 $n=1$，$m=1,2,3,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots+\frac{1}{2^{m+1}}+\cdots\]
+当 $n=2$，$m=1,2,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots+\frac{1}{3^{m+1}}+\cdots\]
+\[\cdots\cdots\cdots\cdots\]
+当 $n=n$，$m=1,2,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\frac{1}{(n+1)^{4}}+\cdots+\frac{1}{(n+1)^{m+1}}+\cdots\]
+当 $n$ 的值无限增加，$m=1,2,\cdots,n,\cdots$ 可得到 $s$ 是无穷个等比级数之和。
+
+即
+\[\begin{aligned}
+s={}&\left(\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots\right)+\left(\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots\right)\\
+&+\left(\frac{1}{4^{2}}+\frac{1}{4^{3}}+\frac{1}{4^{4}}+\cdots\right)+\cdots
+\end{aligned}\]
+
+每个括号中的等比级数可用公式 $s=\dfrac{a_{1}}{1-q}$\footnote{等比级数 $a_{1}$，$a_{1}q$，$a_{1}q^{2}$，…，$a_{1}q^{n-1}$，… 的求和公式为 $s_{n}=\dfrac{a_{1}(1-q^{n})}{1-q}$。当 $|q|<1$，$n\to\infty$ 时，$|q|^{n}\to 0$，$1-q^{n}\to 1$，于是 $s=\dfrac{a_{1}}{1-q}$。}（$a_{1}$ 为等比级数的首项）来求，即
+\[\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots=\frac{\frac{1}{2^{2}}}{1-\frac{1}{2}}=\frac{1}{1\cdot 2},\]
+\[\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots=\frac{\frac{1}{3^{2}}}{1-\frac{1}{3}}=\frac{1}{2\cdot 3},\]
+\[\frac{1}{4^{2}}+\frac{1}{4^{3}}+\frac{1}{4^{4}}+\cdots=\frac{\frac{1}{4^{2}}}{1-\frac{1}{4}}=\frac{1}{3\cdot 4},\]
+\[\cdots\cdots\cdots\cdots\]
+\[\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\frac{1}{(n+1)^{4}}+\cdots=\frac{\frac{1}{(n+1)^{2}}}{1-\frac{1}{n+1}}=\frac{1}{n\cdot(n+1)},\]
+\[\cdots\cdots\cdots\cdots\]
+
+于是 $s=\dfrac{1}{1\cdot 2}+\dfrac{1}{2\cdot 3}+\dfrac{1}{3\cdot 4}+\cdots+\dfrac{1}{n\cdot(n+1)}+\cdots$
+
+要求和 $s$ 的值，可先求前 $n$ 项之和 $s_{n}$ 的值，这里
+\[s_{n}=\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\frac{1}{3\cdot 4}+\cdots+\frac{1}{n\cdot(n+1)}.\]
+经变换，得
+\[\begin{aligned}
+s_{n}&=\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\frac{1}{3\cdot 4}+\cdots+\frac{1}{n(n+1)}\\
+&=\left(1-\frac{1}{2}\right)+\left(\frac{1}{2}-\frac{1}{3}\right)+\left(\frac{1}{3}-\frac{1}{4}\right)+\cdots+\left(\frac{1}{n}-\frac{1}{n+1}\right)\\
+&=1-\frac{1}{n+1}.
+\end{aligned}\]
+这里中间项都可消去，于是 $s_{n}$ 为首尾两项的代数和。
+
+$s$ 是 $s_{n}$ 当 $n$ 趋于无限大时的极限。当 $n$ 无限大时，$\dfrac{1}{n+1}$ 的分母无限大，分数 $\dfrac{1}{n+1}$ 是无穷小量，它的极限为零，因此 $s_{n}$ 的极限为 $1$。即
+\[s=\lim_{n\to\infty}s_{n}=1.\]
+
+于是得到所有形如 $\dfrac{1}{(n+1)^{m+1}}$ 的分数（$n$ 和 $m$ 是自然数 $1,2,3,\cdots$）的和为 $1$。
+
+\zxswsec{欧拉的遗产问题}
+
+“有一位父亲，临死时嘱咐儿子这样来分他的财产：第一个儿子分得一百克朗与余下财产的十分之一；第二个儿子分得二百克朗与余下财产的十分之一；第三个儿子分得三百克朗与余下财产的十分之一；第四个儿子分得四百克朗与余下财产的十分之一；……按这分法一直分下去，结果所有的孩子分到的财产都相等，问这位父亲共有多少财产？他一共有多少个孩子？每个孩子分到多少？”
+
+\zxswwrapr{0.26}{figures/loc_p0133_607_638.png}{列昂纳德·欧拉}瑞士数学家列昂纳德·欧拉（Euler, 1707～1788），是一位杰出的多产的数学家，一生留下了 866 种著作。他认为列代数方程解文字题虽是古老的题材，但是它在数学发展史中起着重大的作用，并不认为解这类初等数学问题是有损尊严的事。在他的名著《代数基础》中搜集了很多生活中的趣题，遗产问题是其中的一个问题。下面来分析这问题的解法。
+
+如果这位父亲共有财产为 $x$（克朗），由于每个儿子分到的财产都相等，我们把每个儿子分到的财产都看作 $a$（克朗）。
+
+先画一个草图（图 1-19），把某一长度作为 $x$（克朗），则第一个儿子分到的财产为
+\[a=100+\frac{x-100}{10}, \tag{1}\]
+第二个儿子分到的财产为
+\[a=200+\frac{x-a-200}{10}, \tag{2}\]
+第三个儿子分到的财产为
+\[a=300+\frac{x-2a-300}{10}, \tag{3}\]
+\[\cdots\cdots\cdots\cdots\]
+第 $n$ 个儿子分到的财产为
+\[a=n\times 100+\frac{x-(n-1)a-n\times 100}{10}. \tag{n}\]
+
+\zxswfig{0.92}{figures/part07_p134_fig119.png}{图 1-19}
+
+此题看来复杂，有 $n$ 个方程，实际上非常简单，因为所求的财产 $x$，人数 $n$ 和每个孩子分到的财产是 $x=na$ 的关系，所以只要求出其中两个未知量，第三个就能得到，而两个未知量在方程 (1)、(2) 中就能解出，方程 (1)、(2) 是二元（$a$ 和 $x$）一次方程，由 (1)=(2) 就可消去 $x$，求出 $a$，然后求出 $x$ 和 $n$。后面的关系式除了作为验算外都可不必考虑。于是得到方程的解法：
+\[\begin{aligned}
+&100+\frac{x-100}{10}=200+\frac{x-a-200}{10},\\
+&\frac{x-100}{10}-\frac{x-a-200}{10}=100,\\
+&x-100-x+a+200=1000,\\
+&\therefore\quad a=1000-100=900.
+\end{aligned}\]
+将 $a=900$ 代入 (1)，得
+\[900=100+\frac{x-100}{10},\]
+\[\therefore\quad x=8000+100=8100.\]
+由 $x=na$，得
+\[n=\frac{8100}{900}=9.\]
+代入 (3) 验算：
+\[\begin{aligned}
+\text{右边}&=300+\frac{8100-1800-300}{10}=300+600\\
+&=900=\text{左边}.
+\end{aligned}\]
+因此，这位父亲有财产 8100 克朗，儿子 9 人，每人分 900 克朗。
+
+\zxswsec{欧拉数 $e$}
+
+“求函数 $f(n)=\left(1+\dfrac{1}{n}\right)^{n}$ 及 $F(n)=\left(1+\dfrac{1}{n}\right)^{n+1}$ 当 $n$ 无限增大时的极限。”
+
+1728 年，欧拉在一篇未发表的著作中提出并回答了这个问题。欧拉证明了上述极限存在，是一个无理数，特记作 $e$。1748 年，欧拉再次得出：$\left(1+\dfrac{x}{n}\right)^{n}$ 当 $n$ 无限增大时极限为 $e^{x}$。显然，这是前面那个结果的更一般情况了。关于这些结论的证明涉及到高等数学，这里就不谈了。
+
+为了记念欧拉的贡献，后人称数 $e$ 为欧拉数。下面，来看欧拉数 $e$ 是一个怎样的无理数。
+
+\begin{center}向 $e$ 的趋近\end{center}
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c||c|c|}
+\toprule
+$n$ & $\left(1+\dfrac{1}{n}\right)^{n}$ & $n$ & $\left(1+\dfrac{1}{n}\right)^{n}$ \\
+\midrule
+1 & 2 & 10 & 2.5936 \\
+2 & 2.25 & 20 & 2.6534 \\
+3 & 2.3014 & 50 & 2.6915 \\
+4 & 2.4414 & 100 & 2.7051 \\
+5 & 2.4888 & 200 & 2.7164 \\
+\bottomrule
+\end{tabular}
+\end{zxswsmalltable}
+
+可以看到，$\left(1+\dfrac{1}{n}\right)^{n}$ 的值随着 $n$ 的增大而增大，然而增大的速度却变得越来越慢，当 $n$ 从 1 增大一倍变为 2 时，该式的值增加 0.25，但当 $n$ 从 100 增大一倍到达 200 时，该式的值只增加 0.013。这种情况，用数学术语说，就是 $\left(1+\dfrac{1}{n}\right)^{n}$ 当 $n\to\infty$ 时的极限收敛得很慢。事实上，即使我们把 $n$ 增加到 200，解出 $\left(1+\dfrac{1}{200}\right)^{200}$，也只能得到 $e$ 的精确到小数二位的值。
+
+十八世纪，许多人在寻求计算欧拉数 $e$ 的更好办法，这些工作导致了 $e$ 或 $e^{x}$ 的许多表达式，其中 $e$ 级数就是一种较好的运算方法。所谓 $e$ 级数是指
+\[1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\cdots+\frac{1}{(n-1)!}+\frac{1}{n!}+\cdots\]
+牛顿首先证明这一级数是收敛的。他甚至得出了更一般的 $e^{x}$ 的级数表达式
+\[e^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\cdots+\frac{x^{n}}{n!}+\cdots\]
+不过，牛顿的解法和所作的证明不太严谨且过于复杂。下面，给出 $e$ 级数收敛和求值的较简明的叙述。
+
+注意到
+\[\begin{aligned}
+&\frac{1}{1!}=1,\\
+&\frac{1}{2!}=\frac{1}{2},\\
+&\frac{1}{3!}=\frac{1}{2}\cdot\frac{1}{3}<\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{2^{2}},\\
+&\frac{1}{4!}=\frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4}<\frac{1}{2}\cdot\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{2^{3}},\\
+&\cdots\cdots\cdots\cdots\\
+&\frac{1}{n!}=\frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4}\cdots\frac{1}{n}<\underbrace{\frac{1}{2}\cdot\frac{1}{2}\cdots\frac{1}{2}}_{n-1\text{ 个}}=\frac{1}{2^{n-1}}.
+\end{aligned}\]
+
+于是
+\[\begin{aligned}
+a_{n+1}&=1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\cdots+\frac{1}{n!}\\
+&<1+1+\frac{1}{2}+\frac{1}{2^{2}}+\frac{1}{2^{3}}+\cdots+\frac{1}{2^{n-1}}\\
+&=1+\frac{1-\left(\frac{1}{2}\right)^{n}}{1-\frac{1}{2}}=1+2\left[1-\left(\frac{1}{2}\right)^{n}\right]\\
+&=3-\frac{1}{2^{n-1}}<3.
+\end{aligned} \tag{1}\]
+
+数列 $a_{1}$，$a_{2}$，$a_{3}$，…，$a_{n}$，… 是一个单调递增有上界的数列，所以这个数列当 $n$ 趋向于无穷大时，它必有极限，并且容易看出其极限 $e$ 是在 2 与 3 之间。
+
+取 $e$ 的前 $n$ 项之和为近似值，则误差 $R_{n}$ 为
+\[\begin{aligned}
+R_{n}&=\frac{1}{n!}+\frac{1}{(n+1)!}+\frac{1}{(n+2)!}+\cdots\\
+&=\frac{1}{n!}\left[1+\frac{1}{n+1}+\frac{1}{(n+1)(n+2)}\right.\\
+&\quad\left.+\frac{1}{(n+1)(n+2)(n+3)}+\cdots\right],
+\end{aligned}\]
+而
+\[\frac{1}{(n+1)(n+2)}<\frac{1}{(n+1)^{2}},\]
+\[\frac{1}{(n+1)(n+2)(n+3)}<\frac{1}{(n+1)^{3}},\]
+\[\cdots\cdots\cdots\cdots\]
+于是
+\[\begin{aligned}
+R_{n}&<\frac{1}{n!}\left[1+\frac{1}{n+1}+\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\cdots\right]\\
+&=\frac{1}{n!}\cdot\frac{1}{1-\frac{1}{n+1}}=\frac{1}{n!}\cdot\frac{n+1}{n}.
+\end{aligned}\]
+若 $n=8$，则 $e=a_{8}+R_{8}$。
+\[\begin{aligned}
+a_{8}&=1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\frac{1}{5!}+\frac{1}{6!}+\frac{1}{7!}\\
+&\approx 2.718253968,
+\end{aligned}\]
+\[R_{8}=\frac{1}{8!}\cdot\frac{9}{8}\approx 0.000027901,\]
+\[e\approx 2.718253968+0.000027901\]
+\[=2.718281869.\]
+当 $n$ 取充分大的值，利用电子计算机可以得到上万位小数的 $e$ 的近似值，即
+\[e=2.718281828459045\cdots\]
+
+$e$ 是一个无理数，可以用反证法来证明。
+
+如果 $e$ 是有理数，那么可设 $e=\dfrac{q}{p}$。由于 $2<e<3$，因此 $\dfrac{q}{p}$ 不可能是整数，它的分母 $p$ 不能等于 1 至少等于 2，我们在 $e=\dfrac{q}{p}$ 的两边同乘以 $p!=1\cdot 2\cdot 3\cdots p$，得
+\[e\cdot p!=q\cdot 2\cdot 3\cdots(p-1). \tag{2}\]
+将 (2) 展开，得
+\[\begin{aligned}
+&\left[1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{(p-2)!}+\frac{1}{(p-1)!}+\frac{1}{p!}\right.\\
+&\quad\left.+\frac{1}{(p+1)!}+\frac{1}{(p+2)!}+\cdots\right]\cdot p!\\
+&=q\cdot 2\cdot 3\cdots(p-1).\\
+&[p!+p!+3\cdot 4\cdot 5\cdots p+4\cdot 5\cdot 6\cdots p+\cdots+(p-1)\cdot p+p\\
+&\quad\left.+1\right]+\frac{1}{p+1}+\frac{1}{(p+1)(p+2)}+\cdots\\
+&=q\cdot 2\cdot 3\cdots(p-1).
+\end{aligned}\]
+等式的右边显然是整数，等式的左边是方括号内的整数部分和余下各项的和，现看余下各项的和：
+\[\begin{aligned}
+&\frac{1}{p+1}+\frac{1}{(p+1)(p+2)}+\frac{1}{(p+1)(p+2)(p+3)}+\cdots\\
+<&\frac{1}{3}+\frac{1}{3^{2}}+\frac{1}{3^{3}}+\cdots\\
+=&\frac{1}{3}\left(1+\frac{1}{3}+\frac{1}{3^{2}}+\cdots\right)\\
+=&\frac{1}{3}\cdot\frac{1}{1-\frac{1}{3}}=\frac{1}{2}.
+\end{aligned}\]
+
+所以等式左边不可能是整数，引起矛盾，这说明 $e$ 不能是有理数而是无理数。
+
+1728 年，欧拉首先将 $e$ 作为指数函数和对数函数的底，将指数函数 $e^{x}$ 的展开式中的 $x$ 用 $ix$ 代替（$i$ 为虚数单位），便得到
+\[e^{ix}=1+ix+\frac{(ix)^{2}}{2!}+\frac{(ix)^{3}}{3!}+\frac{(ix)^{4}}{4!}+\frac{(ix)^{5}}{5!}+\frac{(ix)^{6}}{6!}+\frac{(ix)^{7}}{7!}+\frac{(ix)^{8}}{8!}+\cdots\]
+因为 $i^{2}=-1$，$i^{3}=-i$，$i^{4}=1$，$i^{5}=i$，$i^{6}=-1$，$i^{7}=-i$，$i^{8}=1$，…
+于是得到
+\[\begin{aligned}
+e^{ix}&=1+ix-\frac{x^{2}}{2!}-i\frac{x^{3}}{3!}+\frac{x^{4}}{4!}+i\frac{x^{5}}{5!}-\frac{x^{6}}{6!}-i\frac{x^{7}}{7!}+\frac{x^{8}}{8!}+\cdots\\
+&=\left(1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}-\frac{x^{6}}{6!}+\cdots\right)\\
+&\quad+i\left(x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}+\cdots\right).
+\end{aligned}\]
+利用 $\cos x$ 和 $\sin x$ 的幂级数展开式：
+\[\cos x=1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}-\frac{x^{6}}{6!}+\cdots\]
+\[\sin x=x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}+\cdots\]
+便得到著名的欧拉公式：
+\[e^{ix}=\cos x+i\sin x. \tag{3}\]
+设 $x=\pi$ 或 $x=-\pi$，得
+\[e^{i\pi}=-1 \quad \text{或} \quad e^{i\pi}+1=0.\]
+这是数学中 $e$、$i$、$\pi$ 和 1 构成的重要关系式。
+
+将欧拉公式中的 $x$ 用 $-x$ 代替，便得到
+\[e^{-ix}=\cos x-i\sin x. \tag{4}\]
+(3)$-$(4)，得
+\[\sin x=\frac{e^{ix}-e^{-ix}}{2i}. \tag{5}\]
+(3)$+$(4)，得
+\[\cos x=\frac{e^{ix}+e^{-ix}}{2}. \tag{6}\]
+(5)$\div$(6)，得
+\[\tg x=\frac{e^{ix}-e^{-ix}}{i(e^{ix}+e^{-ix})}.\]
+利用指数函数还可以得到双曲函数，它们的定义是：
+
+双曲正弦
+\[\mathrm{sh}\,x=\frac{e^{x}-e^{-x}}{2};\]
+双曲余弦
+\[\mathrm{ch}\,x=\frac{e^{x}+e^{-x}}{2};\]
+双曲正切
+\[\mathrm{th}\,x=\frac{e^{x}-e^{-x}}{e^{x}+e^{-x}},\]
+等等。
+
+欧拉数 $e$ 的引进，推动了数学的发展，在数学中具有极重要的地位。
+
+\zxswsec{二次互反律}
+
+二次互反律是初等数论中的一个十分重要的定律（理），它的完整提法是关于二次剩余的互反律。在内容上又常分为勒让德符号的互反律，雅可比符号的互反律，克罗内克符号的互反律等。这里介绍的是勒让德符号的互反律。
+
+1754 年，欧拉首先引入了二次剩余的概念，按照高斯（Gauss, 1777～1855）后来的提法，这个概念可简明地表述为：
+
+对于两个互素的整数 $p$、$q$，如果存在一个 $x$，使得 $x^{2}-p$ 能够被 $q$ 整除，即 $x^{2}\equiv p\pmod{q}$，那么就说 $p$ 是 $q$ 的二次剩余；如果这样的 $x$ 不存在，那么就说 $p$ 是 $q$ 的二次非剩余。
+
+例如：1 是 3 的二次剩余。因为存在一个 $x=2$，使得 $2^{2}-1$ 能被 3 整除，即 $2^{2}\equiv 1\pmod{3}$。但 $-1$ 是 3 的二次非剩余。
+
+1808 年，勒让德发明了一种符号，用于表示上面提到的两种情况的任意一种，这种符号是 $\left(\dfrac{p}{q}\right)$，其意义为：对于任意整数 $p$ 和任意素数 $q$，
+\[\left(\frac{p}{q}\right)=
+\begin{cases}
+1, & \text{当 } p \text{ 是 } q \text{ 的二次剩余时};\\
+-1, & \text{当 } p \text{ 是 } q \text{ 的二次非剩余时}.
+\end{cases}\]
+同时，勒让德对欧拉早些（1783 年）和他自己在 1785 年发现的二次互反律，给予了用上述符号的最简单表述：
+
+“如果 $p$ 和 $q$ 是不同的奇素数，那么
+\[\left(\frac{p}{q}\right)\left(\frac{q}{p}\right)=(-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}}.\] ”
+
+这就是现在数论中著名的勒让德符号的二次互反律。
+
+\zxswwrapl{0.28}{figures/loc_p0144_041_434.png}{}这个定理的证明，最早由勒让德和高斯互相独立地作出。高斯曾先后给出七种不同的证明。这些证明对数论的发展都具有重要意义。高斯的第一种方法用了数学归纳法；第二种方法用了二次型理论，后者演变为现在的二次数域理论的证明；而其他的各种证明，又相继引出或发展了“高斯和”、“分圆理论”、“高次同余式”等现在数论的重要概念。从而大大提高了二次互反律的重要地位，顺便说一下，现在对二次互反律的证明已超过了 350 个。
+
+下面，给出二次互反律的一个证明。这个证明是基于高斯的第三和第五种证明，并采用了开莱的几何方法而得
+出的，在证明之前，先作些分析准备工作。
+
+如果对于奇素数模 $p$ 来说，共有 $\dfrac{(p-1)}{2}$ 个相互不同余的二次剩余，它们是 $1^{2},2^{2},3^{2},\cdots,k^{2}$，其他同样多的个数是相互不同余的非二次剩余。而且不论哪一个数对于模 $p$，都与 $1^{2},2^{2},3^{2},\cdots,k^{2}$ 中一个同余。
+
+例如，设奇素数为 $p=17$，则任意一个与 17 无公约数的数被 17 去除，所得余数为 $1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16$，有 $p-1$ 个。这 $p-1$ 个数中，每一个数的平方可写成：
+\[\begin{array}{ll}
+1^{2}\equiv 1\pmod{17}, & 2^{2}\equiv 4\pmod{17},\\
+3^{2}\equiv 9\pmod{17}, & 4^{2}\equiv 16\pmod{17},\\
+5^{2}\equiv 8\pmod{17}, & 6^{2}\equiv 2\pmod{17},\\
+7^{2}\equiv 15\pmod{17}, & 8^{2}\equiv 13\pmod{17},\\
+9^{2}\equiv 13\pmod{17}, & 10^{2}\equiv 15\pmod{17},\\
+11^{2}\equiv 2\pmod{17}, & 12^{2}\equiv 8\pmod{17},\\
+13^{2}\equiv 16\pmod{17}, & 14^{2}\equiv 9\pmod{17},\\
+15^{2}\equiv 4\pmod{17}, & 16^{2}\equiv 1\pmod{17}.
+\end{array}\]
+
+可以看出，上面 $p-1$ 个数中，有 $\dfrac{p-1}{2}=8$ 个，它们是 $1,2,4,8,9,13,15,16$ 都是对模 17 相互不同余的二次剩余，如分别与 $1^{2},2^{2},3^{2},4^{2},5^{2},6^{2},7^{2},8^{2}$ 同余；另外 $\dfrac{p-1}{2}=8$ 个，它们是 $3,5,6,7,10,11,12,14$ 都是对模 17 相互不同余的二次非剩余。
+
+如果有两个数对模 $p$ 都是二次剩余，则它们的乘积也是二次剩余。例如：
+\[3^{2}\equiv 9\pmod{17},\quad 4^{2}\equiv 16\pmod{17},\]
+则 $3^{2}\cdot 4^{2}\equiv 144\pmod{17}$，
+即 $12^{2}\equiv 8\pmod{17}$ 仍是二次剩余。
+
+现在来看双线性同余式：$xy\equiv q\pmod{p}$，其中 $p$ 为奇素数，$q$ 为与 $p$ 没有公约数的已知数，$x$ 与 $y$ 称为“相互共轭数”或“环数”，它们是从 $1,2,3,\cdots,p-1$ 中选择的，对于每一个 $x$，只有唯一的共轭数 $y$ 使 $xy\equiv q\pmod{p}$；若另有 $y'$ 使 $xy'\equiv q\pmod{p}$，则 $xy\equiv xy'\pmod{p}$，$y\equiv y'\pmod{p}$ 或 $y-y'\equiv 0\pmod{p}$。因为 $y$ 与 $y'$ 均小于或等于 $p-1$，所以，只有 $y=y'$ 时，$y-y'$ 才能被 $p$ 整除。
+
+下面，我们把 1 至 $p-1$ 对环数 $x_{1},y_{1},x_{2},y_{2},\cdots,x_{p-1},y_{p-1}$ 全部列出：
+\[\begin{aligned}
+x_{1}\cdot y_{1}&\equiv q\pmod{p},\\
+x_{2}\cdot y_{2}&\equiv q\pmod{p},\\
+\cdots\cdots\cdots\cdots\cdots\cdots\\
+x_{p-1}\cdot y_{p-1}&\equiv q\pmod{p},
+\end{aligned}\]
+共有 $k=\dfrac{p-1}{2}$ 个式子。
+
+把 $k$ 个同余式相乘会出现两种情况：
+
+(i) 任一对共轭数都不相等，即 $x_{i}\ne y_{i}$，则 $x_{i}^{2}\equiv q\pmod{p}$ 不可能存在，也就是说 $q$ 为 $p$ 的二次非剩余。
+因此 $k=\dfrac{p-1}{2}$ 对共轭数组成的同余式相乘，得
+\[(p-1)!\equiv q^{k}\pmod{p}. \tag{1}\]
+
+(ii) 有下标为 $i$ 的某对共轭数相等，即 $x_{i}=y_{i}$，则 $x_{i}^{2}\equiv q\pmod{p}$ 存在，$q$ 为 $p$ 的一个二次剩余。假设下标为 $m$ 的某对共轭数也相等，即 $x_{m}=y_{m}$，则 $x_{m}^{2}\equiv q\pmod{p}$ 存在。从而得
+\[x_{i}^{2}\equiv x_{m}^{2}\pmod{p},\quad x_{i}^{2}-x_{m}^{2}\equiv 0\pmod{p},\]
+\[(x_{i}-x_{m})(x_{i}+x_{m})\equiv 0\pmod{p},\]
+但是 $x_{i}-x_{m}$ 不可能被 $p$ 整除，因此 $x_{i}+x_{m}$ 被 $p$ 整除。由于 $x_{i}$ 与 $x_{m}$ 都是从 $1,2,3,\cdots,p-1$ 中取的，故有
+\[x_{i}+x_{m}=p,\quad x_{i}=p-x_{m},\]
+\[x_{i}^{2}=(p-x_{m})^{2}=p^{2}-2px_{m}+x_{m}^{2}\equiv x_{m}^{2}\equiv q\pmod{p}.\]
+从中可看出，如果有一对共轭数 $x_{i}=y_{i}$ 存在，则必有另一对 $x_{m}=y_{m}$ 存在。这样一来，就成为只有 $k-1$ 个同余式了。我们看到：
+\[x_{i}^{2}\equiv q\pmod{p},\]
+\[x_{m}^{2}\equiv q\pmod{p}.\]
+于是 $(x_{i}\cdot x_{m})^{2}\equiv q^{2}\pmod{p}$，
+可得 $x_{i}\cdot x_{m}\equiv q\pmod{p}$ 及 $x_{i}x_{m}\equiv -q\pmod{p}$。
+
+如果增加一个同余式为 $x_{i}x_{m}\equiv q\pmod{p}$，则 $k$ 个同余式相乘，得 $(p-1)!\equiv q^{k}\pmod{p}$ 与 (1) 相同，所以再增一个同余式为 $x_{i}\cdot x_{m}\equiv -q\pmod{p}$，则 $k$ 个同余式相乘，得
+\[(p-1)!\equiv -q^{k}\pmod{p}. \tag{2}\]
+
+设 $q=1$ 时，由于 $1^{2}\equiv q\pmod{p}$，于是
+\[(p-1)!\equiv -1\pmod{p}. \tag{3}\]
+这结论称为威尔逊定理。
+
+由 (1) $(p-1)!\equiv q^{k}\pmod{p}$
+及 (3) $(p-1)!\equiv -1\pmod{p}$，
+可得
+\[q^{k}\equiv -1\pmod{p}. \tag{4}\]
+由 (2) $(p-1)!\equiv -q^{k}\pmod{p}$
+及 (3) $(p-1)!\equiv -1\pmod{p}$，
+可得
+\[q^{k}\equiv 1\pmod{p}. \tag{5}\]
+从 (4)、(5) 可以看出，在数 $q$ 与奇素数 $p$ 没有公约数的条件下，当 $q^{k}$ 对模 $p$ 同余于 $+1$ 时，$q$ 是 $p$ 的二次非剩余。这是欧拉发现的，也叫欧拉定理，利用勒让德符号可简写成 $\left(\dfrac{q}{p}\right)=1$，$q^{k}$ 对模 $p$ 二次剩余；$\left(\dfrac{q}{p}\right)=-1$，$q^{k}$ 对模 $p$ 二次非剩余。
+
+将 (4)、(5) 式用勒让德符号合在一起，可简化成
+\[\left(\frac{q}{p}\right)\equiv q^{k}\pmod{p}.\]
+此式称为欧拉判别式，在最后作出证明之前还要给出高斯辅助定理的推导。设 $p$ 为奇素数，$q$ 为不能被 $p$ 整除的整数，$x$ 表示数 $1,2,3,\cdots,k=\dfrac{p-1}{2}$ 中的一个数，$R_{x}$ 为 $qx$ 除以 $p$ 后所得的余数，$a_{x}$ 为相应的整数商，于是有
+\[qx=R_{x}+a_{x}\cdot p.\]
+分两种情况讨论：
+
+(i) 设 $r_{x}$ 为正的最小余数，则 $R_{x}=r_{x}$，
+即 $qx=r_{x}+a_{x}\cdot p$.
+
+(ii) 设 $r_{x}$ 为负的最小余数，则 $R_{x}=r_{x}+p$，
+即 $qx=r_{x}+p+a_{x}\cdot p$.
+
+如果在 $k=\dfrac{p-1}{2}$ 个除法中，$\dfrac{qx}{p}$ 出现 $n$ 个负的最小余数，那么就有 $n$ 个等式为 $qx=r_{x}+p+a_{x}\cdot p$ 和 $m=k-n$ 个等式为 $qx=r_{x}+a_{x}\cdot p$。写成对模 $p$ 的同余式，就得到 $k$ 个同余式：$qx\equiv r_{x}\pmod{p}$。于是 $k$ 个余数 $r_{x}$ 除了符号和序列不一致外，在数值上等于 $1,2,3,\cdots,k$，将 $k$ 个同余式相乘，就得到
+\[q^{k}\cdot k!\equiv (-1)^{n}\cdot k!\pmod{p},\]
+即 $q^{k}\equiv (-1)^{n}\pmod{p}$.
+
+根据上面得出的欧拉判别式：
+\[\left(\frac{q}{p}\right)\equiv q^{k}\pmod{p},\]
+可得 $\left(\dfrac{q}{p}\right)\equiv (-1)^{n}\pmod{p}$.
+
+因为 $\dfrac{q}{p}$ 与 $(-1)^{n}$ 的绝对值均为 1，于是得到高斯辅助定理：
+\[\left(\frac{q}{p}\right)=(-1)^{n},\]
+其中 $n$ 表示由 $k$ 个除法 $\dfrac{qx}{p}$（$x=1,2,3,\cdots,k$）所得的负的最小余数的个数。
+
+现在来证明二次互反律：
+在 $qx=R_{x}+a_{x}p$ 中，令 $p=2$，$q$ 为某个奇素数，则 $qx=1+2a_{x}$，可写成 $1\equiv qx\pmod{2}$。
+将这些 $n$ 个同余式相加，得 $n\equiv\sum q\pmod{2}$。
+设 $\left[\dfrac{q\cdot x}{p}\right]$ 为商 $\dfrac{q\cdot x}{p}$ 中最大整数，则 $n=\sum\left[\dfrac{q\cdot x}{p}\right]$，根据高斯辅助定理：
+\[\left(\frac{q}{p}\right)=(-1)^{n}.\]
+得 $\left(\dfrac{q}{p}\right)=(-1)^{\sum\left[\frac{q\cdot x}{p}\right]}$，
+
+其中 $x$ 为从 1 到 $k=\dfrac{p-1}{2}$ 的所有整数。
+
+同样，可得
+\[\left(\frac{p}{q}\right)=(-1)^{\sum\left[\frac{p\cdot y}{q}\right]},\]
+其中 $y$ 为从 1 到 $k_{1}=\dfrac{q-1}{2}$ 的所有整数。
+
+两式相乘，得
+\[\left(\frac{p}{q}\right)\cdot\left(\frac{q}{p}\right)=(-1)^{\sum\left[\frac{q}{p}x\right]+\sum\left[\frac{p}{q}y\right]}.\]
+
+$\sum\left[\dfrac{q}{p}x\right]+\sum\left[\dfrac{p}{q}y\right]$ 可通过几何表示法得出。
+
+设 $p=19$，$q=11$，在直角坐标系上作一个矩形，四角坐标为 $(0,0)$，$\left(\dfrac{p}{2},0\right)$，$\left(\dfrac{p}{2},\dfrac{q}{2}\right)$，$\left(0,\dfrac{q}{2}\right)$，即 $(0,0)$，$(9.5,0)$，$(9.5,5.5)$ 及 $(0,5.5)$（图 1-20）。
+
+则 $k=\dfrac{p-1}{2}=9$；$k_{1}=\dfrac{q-1}{2}=5$，
+
+所以 $x$ 取 $1,2,3,4,5,6$；$y$ 取 $1,2,3,4,5$.
+
+\zxswfig{0.68}{figures/part07_p151_fig120.png}{图 1-20}
+
+以 $x$、$y$ 分别作为点的横坐标与纵坐标，可得排列整齐的网点，且其点数为
+\[k\cdot k_{1}=\frac{p-1}{2}\cdot\frac{q-1}{2}=9\cdot 5=45,\]
+即 45 个网点。这些网点没有一个落在直线 $y=\dfrac{q}{p}x$ 上，因为这里的 $x<\dfrac{p}{2}$，$y<\dfrac{q}{2}$ 与 $\dfrac{y}{x}=\dfrac{q}{p}$ 的条件不符。
+
+对于不同的 $x$ 值和 $y$ 值，现在来计算对应于 $\sum\left[\dfrac{q}{p}x\right]$ 和 $\sum\left[\dfrac{p}{q}y\right]$ 表示的点的个数：
+
+当 $x=1$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 1\right]=0$，$y$ 不存在；
+
+当 $x=2$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 2\right]=\left[1\dfrac{3}{19}\right]=1$，$y$ 取 $1$；
+
+当 $x=3$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 3\right]=\left[1\dfrac{14}{19}\right]=1$，$y$ 取 $1$；
+
+当 $x=4$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 4\right]=\left[2\dfrac{6}{19}\right]=2$，$y$ 取 $1,2$；
+
+当 $x=5$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 5\right]=\left[2\dfrac{17}{19}\right]=2$，$y$ 取 $1,2$；
+
+当 $x=6$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 6\right]=\left[3\dfrac{9}{19}\right]=3$，$y$ 取 $1,2,3$；
+
+当 $x=7$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 7\right]=\left[4\dfrac{1}{19}\right]=4$，$y$ 取 $1,2,3,4$；
+
+当 $x=8$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 8\right]=\left[4\dfrac{12}{19}\right]=4$，$y$ 取 $1,2,3,4$；
+
+当 $x=9$ 时，$\left[\dfrac{q}{p}x\right]=\left[\dfrac{11}{19}\cdot 9\right]=\left[5\dfrac{4}{19}\right]=5$，$y$ 取 $1,2,3,4,5$。
+
+所以，对于 $x$ 的每一值，对应于 $\sum\left[\dfrac{q}{p}x\right]$ 的 $y$ 值表示的点的个数有 $(2,1)$，$(3,1)$，$(4,1)$，$(4,2)$，$(5,1)$，$(5,2)$，$(6,1)$，$(6,2)$，$(6,3)$，$(7,1)$，$(7,2)$，$(7,3)$，$(7,4)$，$(8,1)$，$(8,2)$，$(8,3)$，$(8,4)$，$(9,1)$，$(9,2)$，$(9,3)$，$(9,4)$，及 $(9,5)$ 共 22 个点，恰好是在矩形中被直线 $y=\dfrac{q}{p}x$ 划分的下面部分包含的网点个数。
+
+同样道理，当 $y=1,2,3,4$ 时，可以计算出对应于 $\sum\left[\dfrac{p}{q}y\right]$ 的 $x$ 值，所表示的点的个数应为 28 个，恰好是矩形的上面部分包含的网点个数。
+
+于是得到
+\[\sum\left[\frac{q}{p}x\right]+\sum\left[\frac{p}{q}y\right]=k\cdot k_{1}=\frac{p-1}{2}\cdot\frac{q-1}{2}.\]
+代入
+\[\left(\frac{p}{q}\right)\cdot\left(\frac{q}{p}\right)=(-1)^{\sum\left[\frac{q}{p}x\right]+\sum\left[\frac{p}{q}y\right]}\]
+中，得著名的二次互反律：
+\[\left(\frac{p}{q}\right)\left(\frac{q}{p}\right)=(-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}}.\]
+
+\zxswsec{代数基本定理}
+
+“在复数范围内，每一个 $n(\ge 1)$ 次代数方程至少有一个根。”
+
+它的一个等价命题是
+
+“在复数范围内，每一个 $n(\ge 1)$ 次代数方程总有 $n$ 个根。”
+
+这一定理之所以对代数学是基本的，那是因为它保证了初等代数的基本对象——代数方程的根的存在性，没有这一保证，对方程的研究也就失去了必要性。
+
+从历史上说，人们对代数基本定理的认识是从它的等价命题开始的，最早是猜测性的。有人发现，既然一次方程仅有一个根，二次方程能有二个根，三次方程又有三个根，那么 $n$ 次方程大概也就该有 $n$ 个根了。前面提到的意大利数学家卡尔达诺就提出过这一猜测，只是没敢明确地说出来。十七世纪，随着这一意识的增强，不少人明确地提出了“$n$ 次方程有 $n$ 个根”这个命题。较有影响的是罗特（Rolle）、基拉德（Girard）。从十八世纪起，人们不仅提出猜想而且开始着手证明，较象样的证明有欧拉、达朗贝尔（Dalembert）所作，但都不完整。第一个给代数基本定理作出实质性证明的是当时德国的青年数学家——高斯。由此高斯获得了海尔姆斯泰特（Helmsädt）大学的博士学位。
+
+对代数基本定理，高斯前后给出了四种不同的证明，这些证明同定理本身一样起到了推进代数学发展的巨大作用。如高斯在证明中对复数的应用导致了复数的最终确立，从而为开辟建立在复数基础上的庞大的数学领域奠定了基础。
+
+高斯证明代数基本定理的方法开创了探讨数学中整个存在性定理的新的途径，在高斯以前，有关存在性的定理大都是通过可构造性来证明的，如本书中“素数个数无限”问题的证明。又如，二次方程根的存在性，是通过求根公式将根构造出来而建立起来的。而高斯的证明不是去具体寻找一个根，他只是指出这样的根必定存在。这种非构造性证明方法在现代数学中被广泛采用。
+
+下面，介绍阿甘达（Argand）的证明（经过柯西修正）。这一证明以其简洁而著称。
+
+令 $z^{n}+c_{1}z^{n-1}+c_{2}z^{n-2}+\cdots+c_{n}=f(z)$，
+
+并考虑当 $z$ 在复平面内变动时 $|f(z)|$ 的值的变化情况。令这些值中的最小者为 $\mu$，且设 $z$ 变动到的位置是 $z_{0}$，即
+\[|f(z_{0})|=\mu.\]
+这时 $\mu$ 有两种可能：
+\[(1)\quad \mu>0;\]
+\[(2)\quad \mu=0.\]
+下面，用反证法来证明 $\mu>0$ 是不可能的。
+
+当 $\mu>0$ 时，在点 $z_{0}$ 处考虑以 $z_{0}$ 为圆心、$R$ 为半径的小圆 $k$ 的一个区域内 $|f(z)|$ 的情况。
+
+因为 $\mu$ 是 $|f(z)|$ 的最小值，所以总有
+\[|f(z)|\ge\mu,\]
+其中 $|f(z_{0})|=\mu$。
+
+对于区域 $k$ 内任何 $z$，总可以表示成
+\[z=z_{0}+q,\]
+其中 $q=r(\cos\theta+i\sin\theta)$，$r$ 为点 $z,z_{0}$ 间的线段长，$\theta$ 为该线段与正实轴之间的辐角。
+
+于是，
+\[\begin{aligned}
+f(z)&=f(z_{0}+q)\\
+&=(z_{0}+q)^{n}+c_{1}(z_{0}+q)^{n-1}+\cdots+c_{n}.
+\end{aligned}\]
+消去括号并按 $q$ 的升幂排列整理，可得
+\[f(z)=z_{0}^{n}+c_{1}z_{0}^{n-1}+\cdots+c_{n}+c_{1}q+c_{2}q^{2}+\cdots+c_{n}q^{n},\]
+即 $f(z)=f(z_{0})+c_{1}q+c_{2}q^{2}+\cdots+c_{n}q^{n}$。
+
+因为系数 $c_{1},c_{2},\cdots,c_{n}$ 中有的可能为零，我们将第一个不为零的系数记作 $c$，第二个记作 $c'$，…所以
+\[f(z)=\mu+cq^{t}+c'q^{t'}+c''q^{t''}+\cdots\]
+其中 $t<t'<t''\cdots$。
+
+$\because\quad\mu>0,\quad\therefore\quad\dfrac{f(z)}{\mu}=1+bq^{t}\cdot(1+pq),$
+
+其中 $b=\dfrac{c}{\mu}$，$p$ 表示指数为自然数、系数为已知的 $q$ 的不同幂的总和。
+
+现考察 $bq^{t}(1+pq)$。设
+\[b=h(\cos\varphi+i\sin\varphi).\]
+因为 $q=r(\cos\theta+i\sin\theta)$，应用棣莫佛定理，得
+\[q^{t}=r^{t}(\cos t\theta+i\sin t\theta).\]
+于是，
+\[bq^{t}=hr^{t}[\cos(t\theta+\varphi)+i\sin(t\theta+\varphi)].\]
+如果取 $t\theta+\varphi=\pi$，它对应的复数 $z$ 必位于与实轴相交成 $\theta=\dfrac{\pi-\varphi}{t}$ 的圆 $k$ 半径 $z_{0}H$ 上。对于所有这些 $z$，
+\[\cos(t\theta+\varphi)+i\sin(t\theta+\varphi)=-1,\]
+这时 $bq^{t}(1+pq)$ 成为 $-hr^{t}(1+pq)$。
+
+如果选择足够小的半径 $R$，由于 $r=|q|<R$，因此可以要求 $(1+pq)$ 接近于 1，但这就意味着可要求 $bq^{t}(1+pq)$ 接近于 $-hr^{t}$，即要求
+\[\frac{f(z)}{\mu}=1-hr^{t}(1+pq)\]
+接近于复平面上的点 $1-hr^{t}$。
+
+这样，在复平面上所有介于 $z_{0}$ 与 $H$ 之间的 $z$，有
+\[\left|\frac{f(z)}{\mu}\right|<1,\]
+即 $|f(z)|<\mu$。
+
+这和 $|f(z)|\ge\mu$ 矛盾。
+
+因此，$\mu>0$ 是不能成立的。
+
+于是 $\mu$ 只能等于零，即
+\[f(z_{0})=0,\]
+$z_{0}$ 是方程 $z^{n}+c_{1}z^{n-1}+c_{2}z^{n-2}+\cdots+c_{n}=0$ 的一个根。
+
+因此，在复数范围内，每一个 $n(n\ge 1)$ 次代数方程至少有一个根。
+
+\zxswsec{柯西不等式}
+
+“对于 $2n$ 个实数
+
+$a_{1},a_{2},\cdots,a_{n}$ 与 $b_{1},b_{2},\cdots,b_{n}$，
+
+下列不等式成立：
+\[(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\le(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}),\]
+当且仅当 $\dfrac{a_{1}}{b_{1}}=\dfrac{a_{2}}{b_{2}}=\cdots=\dfrac{a_{n}}{b_{n}}$ 时，等式才成立。”
+
+柯西不等式或称柯西—许瓦兹不等式，最早是由法国数学家柯西（Cauchy, 1789～1857）于 1821 年提出的。其实，它只是一个更一般的所谓赫尔德（Hölder）不等式的特殊情况，赫尔德不等式是
+\[\left(\sum_{n}a_{n}b_{n}\right)^{pq}\ge\left(\sum_{n}a_{n}^{p}\right)^{q}\left(\sum_{n}b_{n}^{q}\right)^{p},\quad p\le 1,\]
+其中和也可以是无限和，而不等号则上下按同一个次序取。当 $p=q=2$，且 $n$ 为有限时，赫尔德不等式就是柯西—许瓦兹不等式。
+
+柯西是十九世纪法国乃至世界最大的数学家。1789
+% <<<PART_END>>>

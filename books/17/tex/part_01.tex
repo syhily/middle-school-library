@@ -1,0 +1,444 @@
+% <<<PART_START>>> book=16 part=part_01 pdf=6-29
+\zxswsec{一\quad 辅助线和辅助面、辅助体}
+
+很多平面几何问题都需要添辅助线。平面几何里作辅助线的经验，对立体几何有无参考价值呢？
+
+先看一道常见的平面几何题：
+
+\textbf{[例1]}\quad 证明以任意四边形各边中点为顶点的四边形是平行四边形。
+
+\zxswfig{0.42}{figures/p0006_609_488.png}{图 1.1}
+
+证明\quad 如图 1.1，设四边形 $ABCD$ 中，$E$、$F$、$G$、$H$ 分别是边 $AB$、$BC$、$CD$、$DA$ 的中点。连 $BD$，则由 $\triangle ABD$，应用中位线定理，得
+\[EH \parallel BD,\quad EH=\frac{1}{2}BD.\]
+同理，由 $\triangle CBD$，得
+\[FG \parallel BD,\quad FG=\frac{1}{2}BD.\]
+\[\therefore\quad EH \parallel FG,\quad EH=FG.\]
+由此推出，四边形 $EFGH$ 是平行四边形。
+
+现在来看立体几何中一道类似的常见习题。
+
+\textbf{[例2]}\quad 证明空间四边形各边中点是一个平行四边形的四个顶点。
+
+\zxswfig{0.42}{figures/p0007_553_137.png}{图 1.2}
+
+证明\quad 如图 1.2，设在空间四边形 $ABCD$ 中，$E$、$F$、$G$、$H$ 分别是边 $AB$、$BC$、$CD$、$DA$ 的中点。连 $BD$，则由 $\triangle ABD$ 得
+\[EH \parallel BD,\quad EH=\frac{1}{2}BD,\]
+由 $\triangle CBD$ 得
+\[FG \parallel BD,\quad FG=\frac{1}{2}BD.\]
+\[\therefore\quad EH \parallel FG,\quad EH=FG.\]
+所以两直线 $EH$、$FG$ 共面，并且 $EFGH$ 是这个平面上的平行四边形。
+
+例 2 的证明的思路，与例 1 几乎完全相同，只不过把平面四边形换成了空间四边形。有了解答例 1 时添加辅助线的经验，解答例 2 时，很快就会想到作辅助线 $BD$，使问题迎刃而解。由此可见，我们应该重视平面几何中作辅助线的经验，在解答立体几何问题时注意从这些宝贵经验中寻找启示。
+
+我们能够从例 1 吸取的养料，并不只是例 2 中的辅助线作法。例 1 是一道基本的平面几何题，在它的基础上，加以引伸和变化，可以演变出一连串新的平面几何题。可以预料，仿照例 1 的引伸和变化，可以从例 2 演变出一连串新的立体几何题。
+
+从例 1 能演变出哪些平面几何题呢？
+
+首先，由 $EFGH$ 是平行四边形，可推出 $EG$ 与 $FH$ 互相平分。
+
+其次，在上面证明例 1 时，通过连结 $BD$，证明了
+\[EH \mathrel{\underline{\underline{\parallel}}} FG \mathrel{\underline{\underline{\parallel}}} \frac{1}{2}BD.\]
+如果改为连结 $AC$，则可类似地证明
+\[EF \mathrel{\underline{\underline{\parallel}}} HG \mathrel{\underline{\underline{\parallel}}} \frac{1}{2}AC.\]
+由此得到下面两个结论：
+
+1. 若四边形 $ABCD$ 的对角线 $AC$ 和 $BD$ 互相垂直，则其各边中点是一个矩形的顶点；
+
+2. 若四边形 $ABCD$ 的对角线 $AC=BD$，则其各边中点是一个菱形的顶点。
+
+特殊地，由于菱形的对角线互相垂直，矩形的对角线相等，所以从结论 1 和 2 导出下列重要特殊情形：
+
+3. 以菱形各边中点为顶点的四边形是矩形。
+
+4. 以矩形各边中点为顶点的四边形是菱形。
+
+在解答这些演变出来的平面几何题时，不能把例 1 当成定理引用，但是可以根据例 1 作辅助线的经验，连结四边形的对角线，以对角线为桥梁，把条件和结论联系起来。
+
+仿照这些平面几何题的演变方式，在立体几何中，能够从例 2 演变出哪些问题来呢？
+
+下面的例 3～例 8 都是从例 2 演变出来的。为了节省篇幅，在各个例题的证明中，都直接引用前面的例题的结果，不重复写出有关结果的证明过程。
+
+\textbf{[例3]}\quad 空间四边形两双对边中点的连线共点，并且被这一点平分。
+
+\zxswfig{0.40}{figures/p0009_581_200.png}{图 1.3}
+
+证明\quad 如图 1.3，设空间四边形 $ABCD$ 中，$E$、$F$、$G$、$H$ 分别是边 $AB$、$BC$、$CD$、$DA$ 的中点。由例 2，得 $EFGH$ 为平行四边形。因而，由 $\square EFGH$ 得 $EG$ 与 $FH$ 相交于一点 $O$，且 $EG$ 和 $FH$ 都被 $O$ 点平分。
+
+证明本题时，如不引用例 2，需作辅助线 $BD$。
+
+\textbf{[例4]}\quad 四面体的三双对棱中点的连线共点，并且被这点平分。
+
+\zxswfig{0.40}{figures/p0009_567_542.png}{图 1.4}
+
+证明\quad 如图 1.4，设在四面体 $ABCD$ 中，$E$、$F$、$G$、$H$、$K$、$L$ 分别是棱 $AB$、$BC$、$CD$、$DA$、$AC$、$BD$ 的中点。利用例 3，从空间四边形 $ABCD$，得 $EG$ 与 $FH$ 相交于一点 $O$，且 $EG$ 和 $FH$ 都被 $O$ 点平分，即线段 $EG$ 和 $FH$ 有公共的中点 $O$。同理，线段 $KL$ 与 $EG$ 有公共的中点，即 $O$ 点也是 $KL$ 的中点。所以四面体 $ABCD$ 的三双对棱中点的连线 $EG$、$FH$ 和 $KL$ 通过同一点 $O$，并且三条连线都被 $O$ 点平分。
+
+本题在证明时，如不引用例 3，需作辅助线 $EF$、$FG$、$GH$、$HE$。
+
+\textbf{[例5]}\quad 若四面体的一双对棱互相垂直，则另两双对棱中点的连线相等。
+
+\zxswfig{0.40}{figures/p0010_609_184.png}{图 1.5}
+
+证明\quad 如图 1.5，设在四面体 $ABCD$ 中，$AC \perp BD$，$E$、$F$、$G$、$H$ 是棱 $AB$、$BC$、$CD$、$DA$ 的中点，要证明 $EG=FH$。
+
+为此，连 $EF$、$FG$、$GH$、$HE$，则由 $\triangle ABC$ 和 $\triangle ACD$ 得
+\[EF \parallel AC \parallel HG,\]
+由 $\triangle ABD$ 和 $\triangle CBD$ 得
+\[EH \parallel BD \parallel FG.\]
+而 $AC \perp BD$，所以四边形 $EFGH$ 是矩形，因而 $EG=FH$。
+
+\textbf{[例6]}\quad 若四面体的各个面都是互相全等的三角形，则其三双对棱中点的连线两两互相垂直。
+
+\zxswfig{0.40}{figures/p0010_623_659.png}{图 1.6}
+
+证明\quad 如图 1.6，设四面体 $ABCD$ 的各个面都是互相全等的三角形，$E$、$F$、$G$、$H$、$K$、$L$ 分别是棱 $AB$、$BC$、$CD$、$DA$、$AC$、$BD$ 的中点。设 $BC=a$，$CA=b$，$AB=c$，
+
+则由四面体的各个面都是全等的三角形，得
+\[AD=a,\quad BD=b,\quad CD=c.\]
+连 $EF$、$FG$、$GH$、$HE$，则由 $\triangle ABC$ 和 $\triangle ADC$ 得
+\[EF=\frac{AC}{2}=\frac{b}{2},\quad HG=\frac{AC}{2}=\frac{b}{2};\]
+由 $\triangle ABD$ 和 $\triangle CBD$ 得
+\[EH=\frac{BD}{2}=\frac{b}{2},\quad FG=\frac{BD}{2}=\frac{b}{2}.\]
+\[\therefore\quad EF=HG=EH=FG.\]
+此外还有 $EF \parallel AC \parallel HG$，因而 $E$、$F$、$G$、$H$ 在一平面内，所以四边形 $EFGH$ 是菱形。由此得到
+\[EG \perp HF.\]
+同理可证\quad $EG \perp KL$，$HF \perp KL$。
+
+\textbf{[例7]}\quad 四面体 $ABCD$ 中，$M$ 是 $AD$ 的中点，$N$ 是 $BC$ 的中点，$AB=CD$，求证 $MN<AB$。
+
+\zxswfig{0.40}{figures/p0011_527_558.png}{图 1.7}
+
+证明\quad 如图 1.7，设 $P$ 是 $AC$ 的中点，连 $PM$、$PN$，则由 $\triangle ABC$，得
+\[PN=\frac{1}{2}AB;\]
+由 $\triangle ACD$，得
+\[PM=\frac{1}{2}CD;\]
+由 $\triangle MNP$，得
+
+\[MN<PN+PM.\]
+由以上三式得
+\[MN<\frac{1}{2}AB+\frac{1}{2}CD. \tag{1}\]
+但是已知 $AB=CD$，所以最后得到
+\[MN<AB.\]
+
+\textbf{[例8]}\quad 四面体中，设三双对棱中点连线的长分别为 $m$、$n$、$p$，六棱之和为 $s$，则
+\[\frac{s}{4}<m+n+p<\frac{s}{2}.\]
+
+\zxswfig{0.40}{figures/p0012_609_402.png}{图 1.8}
+
+证明\quad 如图 1.8，设在四面体 $ABCD$ 中，$E$、$F$、$G$、$H$、$K$、$L$ 分别是棱 $AB$、$BC$、$CD$、$DA$、$AC$、$BD$ 的中点。仿照例 7 中推导 (1) 式的过程，连 $HK$、$KF$，得
+
+\[HF<HK+KF,\]
+\[HK=\frac{1}{2}CD,\]
+\[KF=\frac{1}{2}AB,\]
+\[\therefore\quad HF<\frac{1}{2}(AB+CD).\]
+同理，连 $EF$、$FG$，可得
+\[EG<\frac{1}{2}(AC+BD);\]
+连 $KG$、$GL$，可得
+\[KL<\frac{1}{2}(AD+BC).\]
+将上面三个不等式相加，并且注意三双对棱中点连线 $EG$、$FH$、$KL$ 的长为 $m$、$n$、$p$，六棱之和为 $s$，就得到
+\[m+n+p<\frac{s}{2}.\]
+
+另一方面，根据例 4，$EG$、$FH$ 和 $KL$ 交于一点 $O$，并且被 $O$ 点平分。所以，如果设 $EG=m$，$FH=n$，就有
+\[OE=OG=\frac{m}{2},\quad OF=\frac{n}{2}.\]
+从 $\triangle OEF$ 得 $OE+OF>EF$，即
+\[\frac{m}{2}+\frac{n}{2}>\frac{1}{2}AC.\]
+从 $\triangle OFG$ 得 $OG+OF>FG$，即
+\[\frac{m}{2}+\frac{n}{2}>\frac{1}{2}BD.\]
+两式相加，得
+\[m+n>\frac{1}{2}(AC+BD).\]
+同理
+\[n+p>\frac{1}{2}(AB+CD),\]
+\[p+m>\frac{1}{2}(AD+BC).\]
+将以上三个不等式相加，再除以 $2$，得到
+\[m+n+p>\frac{s}{4}.\]
+综合以上两方面的结果，最后得到
+
+\[\frac{s}{4}<m+n+p<\frac{s}{2}.\]
+
+上面的例 3～例 8 都是从例 2 引伸和变化出来的立体几何题。由于这里叙述它们时，是逐步演变而来，因而很容易看出应该添什么辅助线，采取什么办法来证明。如果在某个陌生的场合，单独看到其中某一道题，能不能还是这样轻松地发现证明方法呢？如果注意向平面几何证题经验借鉴，就容易发现应从何处下手。通过分析题型，可以看出，上面的几道立体几何题都涉及线段中点的连线。在平面几何中，处理这类问题，可以用三角形的中位线定理：三角形中，两边中点的连线平行于第三边，且等于第三边之半。在一个空间图形的不同平面内分别应用三角形中位线定理，再与立体几何中的平行的传递性、异面直线的夹角、两平行直线共面等定理结合起来，就能解决很多问题。
+
+解答立体几何问题，除去常需作辅助线而外，还经常用到辅助面或辅助体。在考虑如何作辅助面或辅助体时，也可从平面几何的辅助线作法获得启示。
+
+先看作辅助面的例子。还是从平面几何题谈起。
+
+\textbf{[例9]}\quad 设 $D$ 是 $\triangle ABC$ 内部的一点，求证
+\[AB+AC>DB+DC.\]
+
+\zxswfig{0.40}{figures/p0014_642_672.png}{图 1.9}
+
+证明\quad 如图 1.9，延长 $BD$，交 $AC$ 于 $E$。由 $\triangle ABE$ 得
+
+\[AB+AE>BE;\]
+由 $\triangle DEC$ 得
+\[DE+EC>DC.\]
+两式相加，并注意 $BE=BD+DE$，得
+\begin{align*}
+&AB+(AE+EC)+DE>(BD+DE)+DC,\\
+\therefore\quad &AB+AC>DB+DC.
+\end{align*}
+
+例 9 证明的关键，是通过作辅助线造成适当的三角形，然后反复应用“三角形两边之和大于第三边”，得到所需的结论。
+
+在立体几何中，有一个对应的定理：三面角的任意两个面角的和大于第三个面角。
+
+因此，仿照例 9，容易解答下面的立体几何问题。
+
+\textbf{[例10]}\quad 设射线 $VD$ 在三面角 $V\text{-}ABC$ 的内部，求证
+\[\angle AVB+\angle AVC>\angle DVB+\angle DVC.\]
+
+\zxswfig{0.40}{figures/p0015_535_579.png}{图 1.10}
+
+证明\quad 如图 1.10，设平面 $VBD$ 交平面 $VAC$ 于 $VE$，则由 $VD$ 在三面角 $V\text{-}ABC$ 内部，得 $VD$ 在 $\angle BVE$ 内部，$VE$ 在 $\angle AVC$ 内部。由三面角 $V\text{-}ABE$ 得
+
+\[\angle AVB+\angle AVE>\angle BVE;\]
+由三面角 $V\text{-}DEC$ 得
+\[\angle EVC+\angle DVE>\angle DVC.\]
+将上面两个不等式相加，得
+\begin{gather*}
+\angle AVB+(\angle AVE+\angle EVC)+\angle DVE\\
+>\angle BVE+\angle DVC.
+\end{gather*}
+再利用
+\[\angle AVE+\angle EVC=\angle AVC,\]
+\[\angle BVE=\angle BVD+\angle DVE,\]
+就得到\quad $\angle AVB+\angle AVC>\angle DVB+\angle DVC$。
+
+从例 10 可以变化出下面的问题。
+
+\textbf{[例11]}\quad 设三面角的三个面角为 $\alpha$、$\beta$、$\gamma$，过顶点在三面角内部作的任一射线与各棱的夹角为 $m$、$n$、$p$，证明：
+\[\begin{aligned}\frac{1}{2}(\alpha+\beta+\gamma)&<m+n+p\\&<\alpha+\beta+\gamma.\end{aligned}\]
+
+\zxswfig{0.40}{figures/p0016_627_378.png}{图 1.11}
+
+证明\quad 如图 1.11，设在三面角 $V\text{-}ABC$ 中，$\angle BVC=\alpha$，$\angle CVA=\beta$，$\angle AVB=\gamma$，$VD$ 是三面角内部的射线，$\angle DVA=m$，$\angle DVB=n$，$\angle DVC=p$。那么由例 10，得
+
+\[\angle DVA+\angle DVB<\angle CVB+\angle CVA,\]
+即 $m+n<\alpha+\beta$。
+
+同理可得 $n+p<\beta+\gamma$，$p+m<\gamma+\alpha$。
+
+把上面三个不等式相加，再除以 $2$，得到
+\[m+n+p<\alpha+\beta+\gamma. \tag{1}\]
+
+另一方面，由三面角 $V\text{-}DAB$，得
+\[m+n>\gamma;\]
+同理可得 $n+p>\alpha$，$p+m>\beta$。
+
+把上面三个不等式相加，再除以 $2$，得到
+\[m+n+p>\frac{1}{2}(\alpha+\beta+\gamma). \tag{2}\]
+综合 (1) 式和 (2) 式，最后得到
+\[\frac{1}{2}(\alpha+\beta+\gamma)<m+n+p<\alpha+\beta+\gamma.\]
+
+下面再看辅助体的例子。当然，为了从平面几何获得启发，我们还是先来看一道平面几何题。
+
+\textbf{[例12]}\quad 证明：正三角形 $ABC$ 内任一点 $P$ 到三边距离之和等于正三角形的高。
+
+\zxswfig{0.40}{figures/p0017_586_481.png}{图 1.12}
+
+证明\quad 如图 1.12，连 $PA$、$PB$、$PC$。记正三角形的边长为 $a$，则
+
+\[S_{\triangle ABC}=\frac{1}{2}a\cdot AD.\]
+另一方面，
+\begin{align*}
+S_{\triangle ABC}&=S_{\triangle PBC}+S_{\triangle PCA}+S_{\triangle PAB}\\
+&=\frac{1}{2}a\cdot PX+\frac{1}{2}a\cdot PY+\frac{1}{2}a\cdot PZ\\
+&=\frac{1}{2}a\cdot(PX+PY+PZ).
+\end{align*}
+把两种计算 $S_{\triangle ABC}$ 的表达式互相比较，立刻得到
+
+\[PX+PY+PZ=AD.\]
+
+本题有好几种证法，但上述证法的优点是很容易推广到立体几何。下面就是例 12 在立体几何中的推广。
+
+\textbf{[例13]}\quad 求证：从正四面体内任一点到四个面的距离之和等于正四面体的高。
+
+\zxswfig{0.40}{figures/p0018_603_205.png}{图 1.13}
+
+证明\quad 如图 1.13，设 $M$ 是正四面体 $ABCD$ 内的一点，$M$ 到面 $ABC$、$DAB$、$DBC$、$DCA$ 的距离分别是 $x$、$y$、$z$、$t$，正四面体的高是 $h$。把正四面体一个面的面积记为 $S$，体积为 $V$；四面体 $MABC$、$MDAB$、$MDBC$、$MDCA$ 的体积分别记为 $V_1$，$V_2$，$V_3$，$V_4$，则
+
+\[V=\frac{1}{3}Sh,\]
+\[V_1=\frac{1}{3}Sx,\qquad V_2=\frac{1}{3}Sy,\]
+\[V_3=\frac{1}{3}Sz,\qquad V_4=\frac{1}{3}St.\]
+由于 $V=V_1+V_2+V_3+V_4$，把上面的各个体积表达式代入，约简后得到
+\[x+y+z+t=h.\]
+
+例 13 的证明关键，是作四个辅助四面体，把垂线长看成四面体的高。这种把垂线长看成辅助四面体的高的方法，在立体几何中非常有用，特别是在计算点到平面的距离和异面直线间的距离时，如果能作出适当的辅助四面体，就会方便得多。
+
+\textbf{[例14]}\quad 立方体 $ABCD\text{-}A'B'C'D'$ 的棱长为 $a$，求顶点 $A$ 到平面 $BDA'$ 的距离。
+
+\zxswfig{0.40}{figures/p0019_580_231.png}{图 1.14}
+
+解\quad 如图 1.14，把四面体 $ABDA'$ 看成以 $ABD$ 为底面的三棱锥，记其体积为 $V$，则有
+
+\[V=\frac{1}{3}\cdot\frac{a^2}{2}\cdot a=\frac{a^3}{6}.\]
+
+另一方面，可以把四面体 $ABDA'$ 看成以面 $BDA'$ 为底的三棱锥，这时棱锥的高 $h$ 是点 $A$ 到平面 $BDA'$ 的距离，正是所求的量；棱锥的底面是边长为 $BD=\sqrt{2}AB$ 的正三角形，因而底面积是
+\[S=\frac{\sqrt{3}}{4}BD^2=\frac{\sqrt{3}}{4}\cdot(\sqrt{2}a)^2=\frac{\sqrt{3}}{2}a^2\]
+由此得到三棱锥的体积是
+\[V=\frac{1}{3}Sh=\frac{\sqrt{3}}{6}a^2h.\]
+把四面体 $ABDA'$ 的体积 $V$ 的两种表达式相比较，得到
+\[\frac{a^3}{6}=\frac{\sqrt{3}}{6}a^2h,\]
+\[\therefore\quad h=\frac{\sqrt{3}}{3}a.\]
+
+\textbf{[例15]}\quad 正四棱柱 $ABCD\text{-}A'B'C'D'$ 的高为 $h$，底面边长为 $a$，求直线 $AD'$ 和 $A'B$ 间的距离。
+
+\zxswfig{0.40}{figures/p0020_602_254.png}{图 1.15}
+
+解\quad 如图 1.15，由 $A'D'\mathrel{\underline{\underline{\parallel}}}BC$，得 $A'D'CB$ 是平行四边形。因而 $D'C \parallel A'B$。由此得
+
+$A'B \parallel$ 平面 $D'CA$。
+
+因此，异面直线 $A'B$、$D'A$ 之间的距离，等于 $A'B$ 与平面 $D'AC$ 之间的距离，因而也等于点 $B$ 到平面 $D'AC$ 的距离。设这个距离是 $x$。又设 $\triangle D'AC$ 的面积是 $S$，四面体 $D'ABC$ 的体积是 $V$，把这个四面体看成以 $D'AC$ 为底面的三棱锥，得
+\[V=\frac{1}{3}Sx. \tag{1}\]
+下面求 $V$ 和 $S$。先求 $V$。把四面体 $D'ABC$ 看成以 $ABC$ 为底面的三棱锥，那么棱锥的高是 $h$，底面是直角边长度为 $a$ 的等腰直角三角形，因而
+\[V=\frac{1}{3}\cdot\frac{a^2}{2}\cdot h=\frac{1}{6}a^2h. \tag{2}\]
+其次求 $S$。从 $\mathrm{Rt}\triangle ACD$ 得到
+\[AC=\sqrt{2}a;\]
+从 $\mathrm{Rt}\triangle D'DA$ 和 $\mathrm{Rt}\triangle D'DC$ 得到
+\[D'A=D'C=\sqrt{a^2+h^2}.\]
+在等腰三角形 $D'AC$ 中，取底边 $AC$ 的中点 $O$，连 $D'O$，则
+\[\begin{aligned}D'O&=\sqrt{D'A^2-\left(\frac{1}{2}AC\right)^2}\\&=\sqrt{(a^2+h^2)-\left(\frac{\sqrt{2}}{2}a\right)^2}\\&=\sqrt{\frac{1}{2}a^2+h^2}.\end{aligned}\]
+因而等腰三角形 $D'AC$ 的面积是
+\[\begin{aligned}S&=\frac{1}{2}AC\cdot D'O=\frac{1}{2}\sqrt{2}a\cdot\sqrt{\frac{1}{2}a^2+h^2}\\&=\frac{1}{2}a\sqrt{a^2+2h^2}.\end{aligned} \tag{3}\]
+把 (2) 式和 (3) 式代入 (1) 式，得
+\[\frac{1}{6}a^2h=\frac{1}{6}ax\sqrt{a^2+2h^2},\]
+\[\therefore\quad x=\frac{ah}{\sqrt{a^2+2h^2}},\]
+即直线 $AD'$ 和 $A'B$ 之间的距离为 $\dfrac{ah}{\sqrt{a^2+2h^2}}$。
+
+\zxswsub{练\quad 习\quad 一}
+
+1. 已知四面体的一双对棱相等，证明它的另两双对棱中点的连线互相垂直。
+
+2. 四面体 $ABCD$ 中，$AB=3CD$，$M$ 是 $AD$ 的中点，$N$ 是 $BC$ 的中点，求证 $MN<2CD$。
+
+3. 若四面体的三双对棱分别相等，则其一双对棱中点的连线就是这双对棱的公垂线。
+
+4. 若四面体的三双对棱分别相等，则此四面体内任意一点到各个面的距离之和为一定。
+
+5. 若空间四边形的两组邻边分别相等，则其对角线互相垂直。
+
+6. 证明：空间两条直线被三个平行平面截得的对应线段成比例。
+
+7. 证明：平行六面体的四条对角线交于一点，并且在这一点互相平分。
+
+8. 证明：立方体 $ABCD\text{-}A'B'C'D'$ 中，截面 $BDA'$ 和 $B'D'C$ 把对角线 $AC'$ 三等分。
+
+\zxswsec{二\quad 解题思路的借鉴}
+
+要提高解数学题的能力，就要注意研究解题的思路、方法和技巧。例如，看见某道几何题，审题之后，立刻想到“作辅助线”，这个最初的念头确定了解题的方向，这就是一种思路。接下来要考虑怎样作辅助线，例如想到把三角形两边中点连起来，这就是一种方法，确定了解题的路线。然后还要考虑得更加细致，一步一步地从条件引出结论，力求简洁而巧妙，这里就要用到各种技巧。上一节谈辅助线、辅助面和辅助体，主要考虑在解题方法上，平面几何的经验怎样给立体几何带来启发。在这一节里，我们要来看看，在解题思路上，立体几何可以怎样向平面几何借鉴。至于解题的技巧，从各个例题和练习题中可以体会到各种各样的小经验、小窍门，用不着另花篇幅集中讨论。
+
+对于解答几何题，哪些思路最常用、最有效呢？
+
+下面举出平面几何中早已熟悉的几种解题思路，通过例题说明它们在立体几何中的继承、发展和应用。为了便于叙述，每种常用思路各取一个名称。
+
+\zxswsub{1. 化归}
+
+化繁为简、化难为易、化未知为已知，这是解题中最常用到的一种基本想法。按照这种思路解题，最常用的方式是“变更问题法”，就是设法把一个棘手的问题归结成另一个较易解决的问题。
+
+\textbf{[例1]}\quad 证明：过四面体各棱及其对棱中点所作的六个截面共点。
+
+\zxswfig{0.40}{figures/p0024_600_220.png}{图 2.1}
+
+证明\quad 如图 2.1，设四面体的棱 $AB$、$BC$、$CD$、$DA$、$AC$、$BD$ 的中点分别是 $E$、$F$、$G$、$H$、$K$、$L$。平面 $ABG$ 和 $CDE$ 有公共点 $E$ 和 $G$，所以这两个平面相交于直线 $EG$。
+
+同理，平面 $BCH$ 和 $ADF$ 交于直线 $FH$，平面 $ACL$ 和 $BDK$ 交于直线 $KL$。因此，要证明问题中的六个截面共点，只需证明三条线段 $EG$、$FH$、$KL$ 共点，即归结为第一节例 4，这是前面已经证明了的，所以本题的结论成立。
+
+在上面的证法中，把一个陌生的困难问题进行变化，归结成一个已经解决的问题，走了捷径。
+
+\textbf{[例2]}\quad 正四面体 $ABCD$ 中，设高 $AH$ 的中点为 $M$，则 $MB$、$MC$、$MD$ 两两垂直。
+
+\zxswfig{0.40}{figures/p0024_623_656.png}{图 2.2}
+
+分析\quad 可用棱长表示各有关线段长度，故可试从线段计算证明 $\triangle MCB$ 是直角三角形。
+
+证明\quad 如图 2.2，连 $BH$ 并延长，交 $CD$ 于 $E$。这时，由于 $ABCD$ 是正四面体，$AH$ 是它的高，所以各个面都是正三角形，并且 $H$ 是正三角形 $BCD$ 的中心。设正四面体的棱长为 $a$，则
+\[BE=\frac{\sqrt{3}}{2}BC=\frac{\sqrt{3}}{2}a,\]
+\[BH=\frac{2}{3}BE=\frac{\sqrt{3}}{3}a,\]
+\[AH^2=AB^2-BH^2=a^2-\frac{1}{3}a^2=\frac{2}{3}a^2,\]
+\[MH^2=\frac{1}{4}AH^2=\frac{1}{6}a^2,\]
+\[BM^2=BH^2+MH^2=\frac{1}{3}a^2+\frac{1}{6}a^2=\frac{1}{2}a^2.\]
+同理 $CM^2=\dfrac{1}{2}a^2$。
+
+\[\therefore\quad BM^2+CM^2=\frac{1}{2}a^2+\frac{1}{2}a^2=a^2,\]
+\[\therefore\quad BM^2+CM^2=BC^2.\]
+利用勾股定理的逆定理，知道 $\triangle BCM$ 是直角三角形，其中 $\angle BMC$ 是直角，即
+\[BM \perp CM.\]
+同理 $BM \perp DM$，$CM \perp DM$。因而 $MB$、$MC$、$MD$ 两两垂直。
+
+在本例中，把空间三直线两两垂直的问题，归结为证明平面内的一个三角形是直角三角形。像这样把立体几何问题化归为平面几何问题，是立体几何中最常用的一种有效
+的解题方法。
+
+\textbf{[例3]}\quad 过正四面体的高作一平面，与三个侧面相交所得三直线与底面的夹角分别为 $\alpha$、$\beta$、$\gamma$，求证：
+\[\tg^2\alpha+\tg^2\beta+\tg^2\gamma=12.\]
+
+\zxswfig{0.40}{figures/p0026_588_247.png}{图 2.3}
+
+分析\quad 在立体几何中很少遇到定值问题，而在平面几何中却有很多处理定值问题的经验。可试将本题设法归结为适当的平面几何问题。
+
+证明\quad 如图 2.3，设在正四面体 $ABCD$ 中，$DH$ 是高，过 $DH$ 的任一平面分别交侧面 $DBC$、$DCA$、$DAB$ 于直线 $DX$、$DY$、$DZ$，这三条直线与底面 $ABC$ 的夹角顺次为 $\alpha$、$\beta$、$\gamma$。由于 $DH \perp$ 平面 $ABC$，所以
+
+\[\angle DXH=\alpha,\quad \angle DYH=\beta,\quad \angle DZH=\gamma.\]
+因而\quad $\tg\alpha=\dfrac{DH}{XH}$，$\tg\beta=\dfrac{DH}{YH}$，$\tg\gamma=\dfrac{DH}{ZH}$。
+
+要证明
+\[\tg^2\alpha+\tg^2\beta+\tg^2\gamma=12, \tag{1}\]
+只需证明
+\[\frac{DH^2}{XH^2}+\frac{DH^2}{YH^2}+\frac{DH^2}{ZH^2}=12,\]
+也就是证明
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{12}{DH^2}. \tag{2}\]
+设正四面体的棱长为 $a$，则由本节例 2 得
+\[DH^2=\frac{2}{3}a^2,\]
+代入 (2) 式，化为要证明
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{18}{a^2}. \tag{3}\]
+
+在 (3) 式中，等号左边出现的线段 $XH$、$YH$、$ZH$ 都在底平面 $ABC$ 内，其中的点 $H$ 是底面正三角形 $ABC$ 的中心。等号右边的 $a$ 可以解释成正三角形 $ABC$ 的边长。因而归结为证明下面的平面几何定值问题：
+
+设正三角形 $ABC$ 的边长为 $a$，中心为 $H$，平面内过 $H$ 的任一直线分别交三边 $BC$、$CA$、$AB$ 或其延长线于点 $X$、$Y$、$Z$，则
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{18}{a^2}.\]
+
+如图 2.4，由 $H$ 分别作三边 $BC$、$CA$、$AB$ 的垂线，设垂足顺次为 $E$、$F$、$G$，则
+
+\[HE=HF=HG=r,\]
+
+\zxswfig{0.40}{figures/p0027_573_540.png}{图 2.4}
+这里 $r$ 是 $\triangle ABC$ 的内切圆的半径，并且
+\[r=HE=\frac{1}{3}AE=\frac{1}{3}\cdot\frac{\sqrt{3}}{2}a=\frac{\sqrt{3}}{6}a.\]
+把 (3) 式两边同乘以 $r^2$，化为证明
+\[\frac{r^2}{XH^2}+\frac{r^2}{YH^2}+\frac{r^2}{ZH^2}=\frac{18r^2}{a^2},\]
+也就是证明
+\[\frac{HE^2}{XH^2}+\frac{HF^2}{YH^2}+\frac{HG^2}{ZH^2}=\frac{3}{2}. \tag{4}\]
+设 $\angle XHE=\varphi$，$\angle YHF=\theta$，$\angle ZHG=\lambda$，则 $\dfrac{HE}{XH}=\cos\varphi$，$\dfrac{HF}{YH}=\cos\theta$，$\dfrac{HG}{ZH}=\cos\lambda$。
+
+所以，要证明 (4) 式，只需证明
+\[\cos^2\varphi+\cos^2\theta+\cos^2\lambda=\frac{3}{2}. \tag{5}\]
+上式可变形为
+\[\frac{1+\cos2\varphi}{2}+\frac{1+\cos2\theta}{2}+\frac{1+\cos2\lambda}{2}=\frac{3}{2},\]
+化简后，化为要证明
+\[\cos2\varphi+\cos2\theta+\cos2\lambda=0. \tag{6}\]
+现在重新观察图 2.4，发现
+\[\angle EHF=\angle FHG=120^\circ,\]
+因而 $\varphi=120^\circ-\theta$，$\lambda=180^\circ-\theta-120^\circ=60^\circ-\theta$。
+
+代入 (6) 式，化为证明
+\[\cos(240^\circ-2\theta)+\cos2\theta+\cos(120^\circ-2\theta)=0. \tag{7}\]
+现在直接证明 (7) 式的正确性：
+\[\begin{aligned}
+&\cos(240^\circ-2\theta)+\cos2\theta+\cos(120^\circ-2\theta)\\
+&\quad =2\cos120^\circ\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =2\cdot\left(-\frac{1}{2}\right)\cdot\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =-\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =0.
+\end{aligned}\]
+这样就证明了 (7) 式是正确的。由此顺次推出 (6)、(5)、(4)、(3)、(2)、(1) 各式的正确性，因而证明了原题的结论。
+
+以上的证明过程，虽然长了一些，但却是波澜起伏，一环紧扣一环，直到最后证明了 (7) 式左边确实等于 0，才让人感到可以松一口气。这么长的解题过程，我们是怎样一步一步地走过来的呢？
+
+首先，原题是要证明 (1) 式，式中含有三角函数，因而问题同时涉及立体几何和三角，是一道高难度的跨学科综合题。第一次变更问题，是把证明 (1) 式化为证明 (2) 式，由于 (2) 式中不含三角函数，所以把原来的综合题简化为一道单纯的立体几何题（一变：化复杂为单纯）。
+
+第二次变更问题，是把证明 (2) 式化为证明 (3) 式，(2) 式涉及的线段分布在空间不同的平面内，而 (3) 式涉及的线段可全部纳入同一个平面内，这样就把一道立体几何题简化成平面几何题（二变：化立几为平几）。
+
+第三次变更问题，是把证明 (3) 式化为证明 (4) 式。原来的 (3) 式的形式与课本中的定理差距较大，有定理用不上，干着急；化成 (4) 式后，缩短了差距，一看就知道可以利用直角三角形的边角关系（三变：化远为近）。
+
+第四次变更问题，是把证明 (4) 式化为证明 (5) 式。(4) 式涉及 6 条线段，分散在图 2.4 中的各个部分；(5) 式涉及 3 个角，它们全都有公共的顶点 $H$。用 (5) 式代替 (4) 式，就把所要考察的对象聚拢到一起，便于发现它们之间的相
+
+% <<<PART_END>>>

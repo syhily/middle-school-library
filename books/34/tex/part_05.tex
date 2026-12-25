@@ -1,0 +1,553 @@
+% <<<PART_START>>> book=33 part=part_05 pdf=107-128
+\[\cos\frac{B}{2}=\sqrt{\frac{p(p-b)}{ac}},\tag{3.2}\]
+\[\cos\frac{C}{2}=\sqrt{\frac{p(p-c)}{ab}}.\tag{3.3}\]
+
+2. 因为
+\[\begin{aligned}
+\frac{(p-b)(p-c)}{bc}
+&=\frac{4\sin^{2}\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{B}{2}\cos\frac{C}{2}}{4\sin\frac{B}{2}\cos\frac{B}{2}\sin\frac{C}{2}\cos\frac{C}{2}}\\
+&=\sin^{2}\frac{A}{2},
+\end{aligned}\]
+所以
+\[\sin\frac{A}{2}=\sqrt{\frac{(p-b)(p-c)}{bc}}.\tag{3.4}\]
+同理可证
+\[\sin\frac{B}{2}=\sqrt{\frac{(p-a)(p-c)}{ac}},\tag{3.5}\]
+\[\sin\frac{C}{2}=\sqrt{\frac{(p-a)(p-b)}{ab}}.\tag{3.6}\]
+
+(3) 因为
+\[\frac{r}{p-a}=\frac{2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}{2\cos\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}=\tg\frac{A}{2},\]
+所以
+\[\tg\frac{A}{2}=\frac{r}{p-a}.\tag{3.7}\]
+同理可证
+\[\tg\frac{B}{2}=\frac{r}{p-b},\tag{3.8}\]
+\[\tg\frac{C}{2}=\frac{r}{p-c}.\tag{3.9}\]
+
+公式 $(3.1)$—$(3.9)$ 统称为半角定理，因为 $A$、$B$、$C$ 是三角形的三个内角，它们的半角皆为锐角，所以根号前都取正号。
+
+\zxswsub{六\quad 三角形的高}
+
+如图 3.11 所示，设 $AD$ 是从顶点 $A$ 向边 $a$ 所作的高，记为 $h_a$。
+
+\zxswfig{0.62}{figures/p0108_215_232.png}{图 3.11}
+
+如图 3.11($a$) 所示，当 $B<\frac{\pi}{2}$ 时，有
+\[h_a=c\sin B=\sin B\sin C.\]
+如图 3.11($b$) 所示，当 $B=\frac{\pi}{2}$ 时，有
+\[h_a=c\sin B=\sin B\sin C.\]
+如图 3.11($c$) 所示，当 $B>\frac{\pi}{2}$ 时，有
+\[h_a=c\sin(\pi-B)=\sin B\sin C.\]
+总之，我们有
+\[h_a=\sin B\sin C.\]
+同理可证
+\[\begin{aligned}
+h_b&=\sin A\sin C,\\
+h_c&=\sin B\sin A.
+\end{aligned}\]
+
+\zxswsub{七\quad 角平分线}
+
+如图 3.12 所示，设 $AD$ 是角 $A$ 的平分线，记作 $t_a$。在 $\triangle ABC$ 中，由正弦定理，有
+\[\frac{t_a}{\sin B}=\frac{c}{\sin\angle ADB},\]
+因为
+\[\begin{aligned}
+\angle ADB&=\pi-B-\frac{A}{2}\\
+&=\pi-B-\frac{\pi-(B+C)}{2}\\
+&=\frac{\pi}{2}-\frac{B-C}{2},
+\end{aligned}\]
+所以
+\[t_a=\frac{\sin B\sin C}{\cos\frac{B-C}{2}},\]
+
+\zxswfig{0.32}{figures/p0109_627_324.png}{图 3.12}
+
+又因为
+\[\begin{aligned}
+\frac{2}{b+c}\sqrt{bcp(p-a)}&=\frac{2bc}{b+c}\cos\frac{A}{2}\\
+&=\frac{2\sin B\sin C}{\sin B+\sin C}\cdot\cos\frac{A}{2}\\
+&=\frac{2\sin B\sin C}{2\sin\frac{B+C}{2}\cos\frac{B-C}{2}}\cdot\cos\frac{A}{2}\\
+&=\frac{\sin B\sin C}{\cos\frac{B-C}{2}},
+\end{aligned}\]
+所以
+\[\begin{aligned}
+t_a&=\frac{2}{b+c}\sqrt{bcp(p-a)}=\frac{2bc}{b+c}\cos\frac{A}{2}\\
+&=\frac{\sin B\sin C}{\cos\frac{B-C}{2}}.
+\end{aligned}\]
+
+同理
+\[\begin{aligned}
+t_b&=\frac{2}{a+c}\sqrt{acp(p-b)}=\frac{2ac}{a+c}\cos\frac{B}{2}\\
+&=\frac{\sin A\sin C}{\cos\frac{A-C}{2}},\\
+t_c&=\frac{2}{a+b}\sqrt{abp(p-c)}=\frac{2ab}{a+b}\cos\frac{C}{2}\\
+&=\frac{\sin A\sin B}{\cos\frac{A-B}{2}}.
+\end{aligned}\]
+
+\zxswsub{八\quad 外角平分线}
+
+如图 3.13 所示，设 $AD'$ 是角 $A$ 的外角平分线，记为 $b'_a$\footnote{原书此处及下文将外角平分线记作 $b'_a$，疑为 $t'_a$ 之误植，今照原书保留。}。当 $B=C$ 时，易知 $b'_a$ 不存在。不失一般性，不妨设 $B>C$，在 $\triangle ABD'$ 中，我们有
+\[\frac{b'_a}{\sin(\pi-B)}=\frac{c}{\sin\angle AD'B},\]
+但是
+\[\begin{aligned}
+\angle AD'B&=\pi-(\pi-B)-\frac{B+C}{2}\\
+&=\frac{B-C}{2},
+\end{aligned}\]
+所以
+\[b'_a=\frac{\sin B\sin C}{\sin\frac{B-C}{2}}.\]
+
+\zxswfigpair{figures/p0110_086_735.png}{图 3.13}{figures/p0110_555_719.png}{图 3.14}
+
+\zxswsub{九\quad 三角形的中线}
+
+如图 3.14 所示，设 $AM$ 是由顶点 $A$ 所作的三角形的中线，记作 $m_a$。延长中线 $m_a$ 到等于 $MA$ 的距离 $MA'$，因而四边形 $A'BAC$ 是平行四边形。边的平方和等于对角线的平方和，所以
+\[4m_a^{2}+a^{2}=2b^{2}+2c^{2},\]
+因此
+\[m_a=\frac{1}{2}\sqrt{2b^{2}+2c^{2}-a^{2}}.\]
+故
+\[m_a=\frac{1}{2}\sqrt{2\sin^{2}B+2\sin^{2}C-\sin^{2}A}.\]
+同理可证
+\[m_b=\frac{1}{2}\sqrt{2\sin^{2}A+2\sin^{2}C-\sin^{2}B},\]
+\[m_c=\frac{1}{2}\sqrt{2\sin^{2}A+2\sin^{2}B-\sin^{2}C}.\]
+
+例 1\quad 求证
+\[\frac{a+c}{a+b}=\frac{\cos\frac{B}{2}\sin\left(\frac{B}{2}+C\right)}{\cos\frac{C}{2}\sin\left(\frac{C}{2}+B\right)}.\]
+证明\quad
+\[\begin{aligned}
+\frac{a+c}{a+b}&=\frac{\sin A+\sin C}{\sin A+\sin B}=\frac{\sin(B+C)+\sin C}{\sin(B+C)+\sin B}\\
+&=\frac{2\sin\frac{B+2C}{2}\cos\frac{B+C-C}{2}}{2\sin\frac{2B+C}{2}\cos\frac{B+C-B}{2}}\\
+&=\frac{\cos\frac{B}{2}\sin\left(\frac{B}{2}+C\right)}{\cos\frac{C}{2}\sin\left(\frac{C}{2}+B\right)}.
+\end{aligned}\]
+
+例 2\quad 求证
+\[r=\frac{a\cos A+b\cos B+c\cos C}{2(a+b+c)}.\]
+证明\quad
+\[\begin{aligned}
+&\frac{a\cos A+b\cos B+c\cos C}{2(a+b+c)}\\
+={}&\frac{\sin A\cos A+\sin B\cos B+\sin C\cos C}{2(\sin A+\sin B+\sin C)}\\
+={}&\frac{\frac{1}{2}(\sin 2A+\sin 2B+\sin 2C)}{8\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}\\
+={}&\frac{2\sin A\sin B\sin C}{8\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}\\
+={}&\frac{16\sin\frac{A}{2}\cos\frac{A}{2}\sin\frac{B}{2}\cos\frac{B}{2}\sin\frac{C}{2}\cos\frac{C}{2}}{8\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}\\
+={}&2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=r.
+\end{aligned}\]
+
+例 3\quad 求证
+\[\sin A=\frac{2}{bc}\sqrt{p(p-a)(p-b)(p-c)}.\]
+证明\quad
+\[\begin{aligned}
+&\frac{2}{bc}\sqrt{p(p-a)(p-b)(p-c)}\\
+={}&\frac{2p}{bc}\sqrt{\frac{(p-a)(p-b)(p-c)}{p}}\\
+={}&\frac{4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}{\sin B\sin C}\times 2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+={}&\frac{8\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}{4\sin\frac{B}{2}\cos\frac{B}{2}\sin\frac{C}{2}\cos\frac{C}{2}}=\sin A.
+\end{aligned}\]
+同理可证
+\[\sin B=\frac{2}{ac}\sqrt{p(p-a)(p-b)(p-c)},\]
+\[\sin C=\frac{2}{ab}\sqrt{p(p-a)(p-b)(p-c)}.\]
+
+例 4\quad 求证
+\[r=\frac{abc}{a+b+c}.\]
+证明\quad
+\[\begin{aligned}
+\frac{abc}{a+b+c}&=\frac{\sin A\sin B\sin C}{\sin A+\sin B+\sin C}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=r.
+\end{aligned}\]
+
+\zxswsec{第四节\quad 三角形的面积}
+
+[定理]\quad 三角形的面积等于其两边与这两边夹角的正弦相乘积的一半，即
+\[S=\frac{1}{2}ab\sin C=\frac{1}{2}bc\sin A=\frac{1}{2}ca\sin B,\]
+其中 $S$ 表示三角形的面积。
+
+证明\quad 若 $h_a$ 是 $\triangle ABC$ 的边 $a$ 上的高，则 $\triangle ABC$ 的面积为
+\[S=\frac{1}{2}ah_a=\frac{1}{2}ac\sin B.\]
+同理可证
+\[S=\frac{1}{2}bc\sin A=\frac{1}{2}ab\sin C.\]
+
+[推论 1]\quad 标准圆内接三角形的面积，等于三内角的正弦的乘积之半，即
+\[S=\frac{1}{2}\sin A\sin B\sin C.\]
+
+[推论 2]\quad $S=\sqrt{p(p-a)(p-b)(p-c)}$。
+
+证明\quad 因为
+\[\begin{aligned}
+&p(p-a)(p-b)(p-c)\\
+={}&16\sin^{2}\frac{A}{2}\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}\\
+={}&\frac{1}{4}\sin^{2}A\sin^{2}B\sin^{2}C,
+\end{aligned}\]
+所以
+\[S=\frac{1}{2}\sin A\sin B\sin C=\sqrt{p(p-a)(p-b)(p-c)}\]
+这就是著名的海伦公式。
+
+例 1\quad 求证
+\[S=\frac{a^{2}\sin B\sin C}{2\sin A}=\frac{b^{2}\sin A\sin C}{2\sin B}=\frac{c^{2}\sin A\sin B}{2\sin C}.\]
+证明\quad 因为
+\[\begin{aligned}
+\frac{a^{2}\sin B\sin C}{2\sin A}&=\frac{\sin^{2}A\sin B\sin C}{2\sin A}\\
+&=\frac{1}{2}\sin A\sin B\sin C,
+\end{aligned}\]
+所以
+\[S=\frac{a^{2}\sin B\sin C}{2\sin A}.\]
+同理可证其余两个等式。
+
+例 2\quad 求证 $S=rp$。
+
+证明\quad 因为
+\[\begin{aligned}
+rp&=4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\\
+&=\frac{1}{2}\sin A\sin B\sin C,
+\end{aligned}\]
+所以
+\[S=rp.\]
+
+例 3\quad 求证
+\[S=2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.\]
+证明\quad 因为
+\[2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}=rp,\]
+所以
+\[S=2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.\]
+
+例 4\quad 求证
+\[S=p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.\]
+证明\quad 因为
+\[\begin{aligned}
+&p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\\
+={}&4\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}\\
+&\times\frac{\sin\frac{A}{2}}{\cos\frac{A}{2}}\cdot\frac{\sin\frac{B}{2}}{\cos\frac{B}{2}}\cdot\frac{\sin\frac{C}{2}}{\cos\frac{C}{2}}\\
+={}&4\sin\frac{A}{2}\cos\frac{A}{2}\sin\frac{B}{2}\cos\frac{B}{2}\sin\frac{C}{2}\cos\frac{C}{2}\\
+={}&\frac{1}{2}\sin A\sin B\sin C,
+\end{aligned}\]
+所以
+\[S=p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.\]
+
+例 5\quad 求证
+\[S=p(p-a)\tg\frac{A}{2}.\]
+证明\quad 因为
+\[\begin{aligned}
+&p(p-a)\tg\frac{A}{2}\\
+={}&4\cos^{2}\frac{A}{2}\sin\frac{B}{2}\cos\frac{B}{2}\sin\frac{C}{2}\cos\frac{C}{2}\\
+&\times\frac{\sin\frac{A}{2}}{\cos\frac{A}{2}}=\frac{1}{2}\sin A\sin B\sin C,
+\end{aligned}\]
+所以
+\[S=p(p-a)\tg\frac{A}{2}.\]
+同理可证
+\[S=p(p-b)\tg\frac{B}{2},\]
+\[S=p(p-c)\tg\frac{C}{2}.\]
+
+例 6\quad 求证
+\[S=2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.\]
+证明\quad 因为
+\[r=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},\]
+所以
+\[\begin{aligned}
+&2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\\
+={}&4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+={}&\frac{1}{2}\sin A\sin B\sin C.
+\end{aligned}\]
+故
+\[S=2r\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.\]
+
+根据三角形的三个内角的三角函数关系，三角形的面积可以写成多种形式的表达式。例
+\[\begin{aligned}
+S&=\frac{1}{2}\sin A\sin B\sin C\\
+&=\frac{1}{8}(\sin 2A+\sin 2B+\sin 2C)=\cdots
+\end{aligned}\]
+
+例 7\quad 求证三角形的高
+\[\begin{aligned}
+h_a&=\frac{2}{a}\sqrt{p(p-a)(p-b)(p-c)}=\frac{2S}{a}=\frac{2pr}{a};\\
+h_b&=\frac{2}{b}\sqrt{p(p-a)(p-b)(p-c)}=\frac{2S}{b}=\frac{2pr}{b};\\
+h_c&=\frac{2}{c}\sqrt{p(p-a)(p-b)(p-c)}=\frac{2S}{c}=\frac{2pr}{c}.
+\end{aligned}\]
+证明\quad 因为
+\[\begin{aligned}
+&\frac{2}{a}\sqrt{p(p-a)(p-b)(p-c)}=\frac{2S}{a}=\frac{2pr}{a}\\
+={}&\frac{2}{\sin A}\cdot\frac{1}{2}\sin A\sin B\sin C=\sin B\sin C,
+\end{aligned}\]
+所以
+\[h_a=\frac{2}{a}\sqrt{p(p-a)(p-b)(p-c)}=\frac{2S}{a}=\frac{2pr}{a}.\]
+同理可证其余两个等式。
+
+\zxswsec{第五节\quad 内切圆和旁切圆的半径}
+
+\zxswsub{一\quad 内切圆的半径}
+
+设三角形内切圆的半径为 $r_{\text{内}}$，则
+\[\begin{aligned}
+r_{\text{内}}=r&=\sqrt{\frac{(p-a)(p-b)(p-c)}{p}}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}.
+\end{aligned}\]
+
+事实上，如图 3.15 所示，设 $\triangle ABC$ 的内切圆 $G$ 的半径为 $r_{\text{内}}$，它与三边分别相切于 $D$、$E$、$F$ 三点，连结 $GA$、$GB$、$GC$、$GD$、$GE$ 和 $GF$，则
+\[GD\perp BC,\quad GE\perp CA,\quad GF\perp AB.\]
+
+\zxswfig{0.55}{figures/p0118_250_042.png}{图 3.15}
+
+于是
+\[\begin{aligned}
+S_{\triangle ABC}&=S_{\triangle GBC}+S_{\triangle GCA}+S_{\triangle GAB}\\
+&=\frac{1}{2}GD\cdot BC+\frac{1}{2}GE\cdot CA+\frac{1}{2}GF\cdot AB\\
+&=\frac{1}{2}r_{\text{内}}a+\frac{1}{2}r_{\text{内}}b+\frac{1}{2}r_{\text{内}}c\\
+&=\frac{1}{2}r_{\text{内}}(a+b+c)=r_{\text{内}}p,
+\end{aligned}\]
+因此
+\[\begin{aligned}
+r_{\text{内}}&=\frac{S}{p}=\frac{1}{p}\sqrt{p(p-a)(p-b)(p-c)}\\
+&=\sqrt{\frac{(p-a)(p-b)(p-c)}{p}}=r.
+\end{aligned}\]
+故
+\[\begin{aligned}
+r_{\text{内}}=r&=\sqrt{\frac{(p-a)(p-b)(p-c)}{p}}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}.
+\end{aligned}\]
+
+今后对内切圆的半径 $r_{\text{内}}$ 和因子 $r$ 不加区别。
+
+例 1\quad 求证
+\[r=p\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.\]
+证明\quad 因为
+\[\begin{aligned}
+r&=\frac{S}{p}=\frac{1}{p}\cdot p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\\
+&=p\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2},
+\end{aligned}\]
+所以
+\[r=p\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.\]
+
+例 2\quad 已知 $\mathrm{Rt}\triangle ABC$ 的两直角边为 $a$ 和 $b$，$c$ 为斜边。则
+\[r=\frac{ab}{a+b+c}.\]
+解\quad 因为
+\[\begin{aligned}
+\frac{ab}{a+b+c}&=\frac{\sin A\sin B}{\sin A+\sin B+\sin C}\\
+&=\frac{4\sin\frac{A}{2}\cos\frac{A}{2}\sin\frac{B}{2}\cos\frac{B}{2}}{4\cos\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}}\\
+&=\frac{\sin\frac{A}{2}\sin\frac{B}{2}}{\cos\frac{C}{2}}=\sin\frac{A}{2}\sin\frac{B}{2}\cdot\frac{2}{\sqrt{2}}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},
+\end{aligned}\]
+所以
+\[r=\frac{ab}{a+b+c}.\]
+
+例 3\quad 求证
+\[r=(p-a)\tg\frac{A}{2}.\]
+证明\quad 因为
+\[\begin{aligned}
+(p-a)\tg\frac{A}{2}&=2\cos\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+&\quad\times\frac{\sin\frac{A}{2}}{\cos\frac{A}{2}}=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},
+\end{aligned}\]
+所以
+\[r=(p-a)\tg\frac{A}{2}.\]
+同理可证
+\[r=(p-b)\tg\frac{B}{2},\]
+\[r=(p-c)\tg\frac{C}{2}.\]
+
+例 4\quad 求证
+\[r=\frac{a\sin\frac{B}{2}\sin\frac{C}{2}}{\cos\frac{A}{2}}.\]
+证明\quad 因为
+\[\begin{aligned}
+\frac{a\sin\frac{B}{2}\sin\frac{C}{2}}{\cos\frac{A}{2}}&=\frac{\sin A\sin\frac{B}{2}\sin\frac{C}{2}}{\cos\frac{A}{2}}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}.
+\end{aligned}\]
+所以
+\[r=\frac{a\sin\frac{B}{2}\sin\frac{C}{2}}{\cos\frac{A}{2}}.\]
+同理可证
+\[r=\frac{b\sin\frac{C}{2}\sin\frac{A}{2}}{\cos\frac{B}{2}};\]
+\[r=\frac{c\sin\frac{A}{2}\sin\frac{B}{2}}{\cos\frac{C}{2}}.\]
+
+\zxswsub{二\quad 旁切圆的半径}
+
+如图 3.16 所示，设 $\triangle ABC$ 的旁切圆 $K_a$ 的半径为 $r_a$，它旁切于边 $a$。则
+\[\begin{aligned}
+S_{\triangle ABC}&=S_{\triangle ABK_a}+S_{\triangle ACK_a}-S_{\triangle BCK_a}\\
+&=\frac{1}{2}cr_a+\frac{1}{2}br_a-\frac{1}{2}ar_a\\
+&=\frac{1}{2}r_a(b+c-a)=(p-a)r_a,
+\end{aligned}\]
+
+\zxswfig{0.5}{figures/p0121_272_310.png}{图 3.16}
+
+因此
+\[\begin{aligned}
+r_a&=\frac{S}{p-a}=\frac{1}{p-a}\sqrt{p(p-a)(p-b)(p-c)}\\
+&=\frac{p}{p-a}r.
+\end{aligned}\]
+同时，我们有
+\[\begin{aligned}
+r_a&=\frac{S}{p-a}=\frac{\frac{1}{2}\sin A\sin B\sin C}{2\cos\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}\\
+&=2\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.
+\end{aligned}\]
+同理可证
+\[r_b=\frac{S}{p-b}=2\sin\frac{B}{2}\cos\frac{C}{2}\cos\frac{A}{2};\]
+\[r_c=\frac{S}{p-c}=2\sin\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}.\]
+
+例 5\quad 求证
+\[\frac{r}{r_a}=\tg\frac{B}{2}\tg\frac{C}{2}.\]
+证明\quad 因为
+\[r=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},\]
+\[r_a=2\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\]
+所以
+\[\frac{r}{r_a}=\tg\frac{B}{2}\tg\frac{C}{2}.\]
+同理可证
+\[\frac{r}{r_b}=\tg\frac{C}{2}\tg\frac{A}{2},\]
+\[\frac{r}{r_c}=\tg\frac{A}{2}\tg\frac{B}{2}.\]
+
+例 6\quad 求证
+\[\frac{r_a}{p}=\tg\frac{A}{2}.\]
+证明\quad 因为
+\[r_a=2\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\]
+\[p=2\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\]
+所以
+\[\frac{r_a}{p}=\tg\frac{A}{2}.\]
+同理可证
+\[\frac{r_b}{p}=\tg\frac{B}{2},\]
+\[\frac{r_c}{p}=\tg\frac{C}{2}.\]
+
+例 7\quad 求证
+\[h_a=\frac{2r\cos\frac{B}{2}\cos\frac{C}{2}}{\cos\frac{B+C}{2}}.\]
+证明\quad 因为
+\[\begin{aligned}
+\frac{2r\cos\frac{B}{2}\cos\frac{C}{2}}{\cos\frac{B+C}{2}}
+&=\frac{4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{B}{2}\cos\frac{C}{2}}{\sin\frac{A}{2}}\\
+&=\sin B\sin C,
+\end{aligned}\]
+所以
+\[h_a=\frac{2r\cos\frac{B}{2}\cos\frac{C}{2}}{\cos\frac{B+C}{2}}.\]
+同理可证
+\[h_b=\frac{2r\cos\frac{A}{2}\cos\frac{C}{2}}{\cos\frac{A+C}{2}},\]
+\[h_c=\frac{2r\cos\frac{B}{2}\cos\frac{A}{2}}{\cos\frac{B+A}{2}}.\]
+
+\zxswsec{第六节\quad 用三角形元素的连比解三角形}
+
+把三角形的各种元素的等式改写成连比的形式，就有
+\[\begin{aligned}
+1&=\frac{a}{\sin A}=\frac{p}{2\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}\\
+&=\frac{r}{2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}\\
+&=\frac{h_a}{\sin B\sin C}=\frac{t_a}{\frac{\sin B\sin C}{\cos\frac{B-C}{2}}}\\
+&=\frac{m_a}{\frac{1}{2}\sqrt{2\sin^{2}B+2\sin^{2}C-\sin^{2}A}}\\
+&=\frac{r_a}{2\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}=\cdots.
+\end{aligned}\]
+
+当同时轮换边 $a$、$b$、$c$ 和角 $A$、$B$、$C$ 时，还可得到其他许多的连比，利用这些连比也可以解三角形。
+
+例 1\quad 求证
+\[\frac{1}{h_a}+\frac{1}{h_b}+\frac{1}{h_c}=\frac{1}{r}.\]
+证明\quad
+\[\begin{aligned}
+\frac{1}{h_a}+\frac{1}{h_b}+\frac{1}{h_c}&=\frac{h_b h_c+h_a h_c+h_a h_b}{h_a h_b h_c}\\
+&=\frac{\substack{\sin^{2}A\sin B\sin C+\sin^{2}B\sin A\sin C\\[2pt]+\sin^{2}C\sin B\sin A}}{\sin^{2}A\sin^{2}B\sin^{2}C}\\
+&=\frac{\sin A+\sin B+\sin C}{\sin A\sin B\sin C}=\frac{1}{r}.
+\end{aligned}\]
+
+例 2\quad 求证
+\[\frac{ah_a}{S}=\frac{bh_b}{S}=\frac{ch_c}{S}=2.\]
+证明\quad
+\[\frac{ah_a}{S}=\frac{\sin A\sin B\sin C}{\frac{1}{2}\sin A\sin B\sin C}=2.\]
+同理可证
+\[\frac{bh_b}{S}=\frac{ch_c}{S}=2.\]
+
+同时，我们还可得到下面的等式
+\[\frac{a}{\frac{1}{h_a}}=\frac{b}{\frac{1}{h_b}}=\frac{c}{\frac{1}{h_c}}=2S.\]
+
+例 3\quad 求证
+\[S=\sqrt{rr_a r_b r_c}.\]
+证明\quad 因为
+\[\begin{aligned}
+&rr_a r_b r_c\\
+={}&16\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\sin\frac{A}{2}\cos\frac{B}{2}\\
+&\times\cos\frac{C}{2}\sin\frac{B}{2}\cos\frac{C}{2}\cos\frac{A}{2}\sin\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}\\
+={}&16\sin^{2}\frac{A}{2}\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}\\
+={}&\frac{1}{4}\sin^{2}A\sin^{2}B\sin^{2}C,
+\end{aligned}\]
+所以
+\[\sqrt{rr_a r_b r_c}=\frac{1}{2}\sin A\sin B\sin C=S.\]
+
+例 4\quad 求证
+\[\frac{1}{r}=\frac{1}{r_a}+\frac{1}{r_b}+\frac{1}{r_c}.\]
+证明\quad 由于
+\[\frac{1}{r_a}+\frac{1}{r_b}+\frac{1}{r_c}=\frac{r_b r_c+r_a r_c+r_a r_b}{r_a r_b r_c}.\]
+且
+\[\begin{aligned}
+&r_b r_c+r_a r_c+r_a r_b\\
+={}&4\sin\frac{B}{2}\sin\frac{C}{2}\cos^{2}\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\\
+&+4\sin\frac{A}{2}\sin\frac{C}{2}\cos^{2}\frac{B}{2}\cos\frac{A}{2}\cos\frac{C}{2}\\
+&+4\sin\frac{A}{2}\sin\frac{B}{2}\cos^{2}\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}\\
+={}&4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\left(\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{A}{2}\right.\\
+&\left.\quad+\sin\frac{A}{2}\sin\frac{C}{2}\cos\frac{B}{2}+\sin\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2}\right).
+\end{aligned}\]
+
+再根据等式
+\[\begin{aligned}
+\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}
+={}&\sin\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2}\\
+&+\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{A}{2}+\sin\frac{C}{2}\sin\frac{A}{2}\cos\frac{B}{2}.
+\end{aligned}\]
+有
+\[r_b r_c+r_a r_c+r_a r_b=4\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}.\]
+而
+\[\begin{aligned}
+r_a r_b r_c={}&8\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+&\times\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}.
+\end{aligned}\]
+故
+\[\frac{r_b r_c+r_a r_c+r_a r_b}{r_a r_b r_c}=\frac{1}{2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}=\frac{1}{r}.\]
+
+\zxswsec{第七节\quad 解标准圆的内接正 $n$ 边形}
+
+我们按照化难为易，化繁就简的原则，把正 $n$ 边形分成若干个三角形，以便于解决问题。
+
+\zxswsub{正 $n$ 边形的边和周长}
+
+如图 3.17 所示，设 $A_0 A_1\cdots A_{n-1}$ 是标准圆 $S$ 的内接正 $n$ 边形，则有如下的几个定理。
+
+[定理 1]\quad 边长 $a_n=\sin\frac{\pi}{n}$，周长 $a=n\sin\frac{\pi}{n}$。
+
+证明\quad 由于边 $A_0 A_1=A_1 A_2=\cdots=a_n$ 是标准圆 $S$ 的弦，而以 $A_0$ 为顶点的弦切角是 $\frac{\pi}{n}$。根据第二章第三节的引理 1，有
+\[a_n=A_0 A_1=A_1 A_2=\cdots=\sin\frac{\pi}{n},\]
+\[a=na_n=n\sin\frac{\pi}{n}.\]
+
+[推论]\quad 圆周长 $C=\pi$。
+
+证明\quad 由定理及罗必塔法则，有
+\[\begin{aligned}
+C&=\lim_{n\to\infty}n\sin\frac{\pi}{n}=\lim_{n\to\infty}\frac{\sin\frac{\pi}{n}}{\frac{1}{n}}\\
+&=\lim_{n\to\infty}\frac{\cos\frac{\pi}{n}\cdot\left(-\frac{\pi}{n^{2}}\right)}{-\frac{1}{n^{2}}}=\pi.
+\end{aligned}\]
+
+显然，当圆的半径为 $R$ 时，有 $C=2\pi R$。
+
+\zxswfig{0.38}{figures/p0127_568_364.png}{图 3.17}
+
+[定理 2]\quad 对角线
+\[b_k=\sin\frac{k}{n}\pi,\]
+其中 $k=2,3,4,\cdots,n-2$。
+
+证明\quad 如图 3.17 所示，因为对角线 $A_0 A_k$ 是标准圆 $S$ 的弦，以 $A_0$ 为顶点的弦切角是 $\frac{k}{n}\pi$，根据第二章第三节的引理 1，所以
+\[b_k=A_0 A_k=\sin\frac{k}{n}\pi,\]
+其中 $k=2,3,4,\cdots,n-2$。
+
+[推论 1]\quad 从某一顶点出发的一切对角线的长度之和，为
+\[l=\sum_{k=2}^{n-2}\sin\frac{k}{n}\pi.\]
+
+[推论 2]\quad 从某一顶点到其他顶点的距离之和，为
+\[L=\sum_{k=1}^{n-1}\sin\frac{k}{n}\pi.\]
+
+[定理 3]\quad 面积
+\[S_n=\frac{n}{8}\sin\frac{2}{n}\pi.\]
+证明\quad 如图 3.17 所示，易求 $r=\frac{1}{2}\cos\frac{\pi}{n}$，因此
+\[\begin{aligned}
+S_{\triangle A_0 A_1 S}&=\frac{1}{2}A_0 A_1\cdot r=\frac{1}{2}\sin\frac{\pi}{n}\cdot\frac{1}{2}\cos\frac{\pi}{n}\\
+&=\frac{1}{8}\sin\frac{2}{n}\pi,
+\end{aligned}\]
+故
+\[S_n=\frac{n}{8}\sin\frac{2}{n}\pi.\]
+
+[定理 4]
+\[\begin{gathered}
+S_{\triangle A_0 A_k A_{k+1}}=\frac{1}{2}\sin\frac{\pi}{n}\sin\frac{k}{n}\pi\sin\frac{k+1}{n}\pi,\\
+k=1,2,\cdots,n-2.
+\end{gathered}\]
+证明\quad 如图 3.17 所示，由第五节论证的三角形的面积公式，即可证明。
+
+例 1\quad 求标准圆的面积。
+
+解\quad 由定理 3，有
+\[\begin{aligned}
+S&=\lim_{n\to\infty}\frac{n}{8}\sin\frac{2}{n}\pi=\lim_{n\to\infty}\frac{1}{8}\frac{\sin\frac{2}{n}\pi}{\frac{1}{n}}\\
+&=\lim_{n\to\infty}\frac{1}{8}\frac{\left(\cos\frac{2}{n}\pi\right)\left(-\frac{2\pi}{n^{2}}\right)}{-\frac{1}{n^{2}}}=\frac{\pi}{4}.
+\end{aligned}\]
+
+例 2\quad 证明圆内接正六边形的面积等于同圆内接正三角形的面积的两倍。
+
+证明\quad 由定理 3，有
+% <<<PART_END>>>

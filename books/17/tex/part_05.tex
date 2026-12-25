@@ -1,0 +1,203 @@
+% <<<PART_START>>> book=16 part=part_05 pdf=103-112
+证明　用 $\sum\limits_{(i,j)}$ 表示对下标 $i$、$j$ 的组合求和，其中 $i\neq j$；$i,j=1,2,\cdots,n$. 那么
+\[\begin{aligned}
+&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2=\left(\sum_{i=1}^{n}a_ib_i\right)^2\\
+={}&\sum_{i=1}^{n}a_i^2b_i^2+2\sum_{(i,j)}a_ib_ia_jb_j;
+\end{aligned}\]
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+={}&\left(\sum_{i=1}^{n}a_i^2\right)\left(\sum_{j=1}^{n}b_j^2\right)=\sum_{i=1}^{n}\sum_{j=1}^{n}a_i^2b_j^2\\
+={}&\sum_{i=1}^{n}a_i^2b_i^2+\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2).
+\end{aligned}\]
+后式减前式，得到
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+&\quad-(a_1b_1+a_2b_2+\cdots+a_nb_n)^2\\
+={}&\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2)-2\sum_{(i,j)}a_ib_ia_jb_j\\
+={}&\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2-2a_ib_ia_jb_j)\\
+={}&\sum_{(i,j)}(a_ib_j-a_jb_i)^2\\
+\geqslant{}&0,
+\end{aligned}\]
+所以
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+\geqslant{}&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\end{aligned}\]
+上式中的等号成立的条件是
+\[a_ib_j-a_jb_i=0,\]
+\[(i\neq j;\ i,j=1,2,\cdots,n)\]
+
+即
+\[\frac{a_1}{b_1}=\frac{a_2}{b_2}=\cdots=\frac{a_n}{b_n}.\]
+
+例 8 中的不等式是一个非常重要的不等式，叫做柯西不等式。
+
+把例 8 与例 4、例 7 类比，可以看出，对于一个任意的大于 $1$ 的正整数 $n$，可以把一个含有 $n$ 个实数的有序数组 $a_1,a_2,\cdots,a_n$ 叫做一个 $n$ 维向量，记为 $\vec{a}$：
+\[\vec{a}=\{a_1,a_2,\cdots,a_n\}.\]
+规定
+\[\begin{gathered}
+|\vec{a}|=\sqrt{a_1^2+a_2^2+\cdots+a_n^2},\\
+p\vec{a}=\{pa_1,pb_2,\cdots,pa_n\},\text{\footnotemark}
+\end{gathered}\]
+\footnotetext{原书第二式中“$pb_2$”系误植，应为“$pa_2$”。}
+对于另一个 $n$ 维向量
+\[\vec{b}=\{b_1,b_2,\cdots,b_n\},\]
+规定
+\[\vec{a}\cdot\vec{b}=a_1b_1+a_2b_2+\cdots+a_nb_n,\]
+如果令
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|},\]
+那么
+\[-1\leqslant\cos\theta\leqslant1,\]
+其中 $\cos\theta=1$ 的条件是
+\[\vec{b}=p\vec{a},\ p>0;\]
+$\cos\theta=-1$ 的条件是
+\[\vec{b}=p\vec{a},\ p<0.\]
+
+这样一来，对于任意正整数 $n(>1)$，也可以像 $n=2$ 和 $n=3$ 的情形一样，把 $|\vec{a}|$ 叫做 $\vec{a}$ 的长度，$\vec{a}\cdot\vec{b}$ 叫做 $\vec{a}$ 与 $\vec{b}$ 的内积，$\theta$ 叫做 $\vec{a}$ 与 $\vec{b}$ 的夹角，等等. 在这些术语之下，$n$ 维向量仍具备通常 $2$ 维和 $3$ 维下的很多性质.
+
+相应地，注意到平面内一点的直角坐标是有序的二实数组 $(x,y)$，空间中一点的直角坐标是有序的三实数组 $(x,y,z)$，我们也可把含有 $n$ 个实数的任一有序组 $(x_1,x_2,\cdots,x_n)$ 叫做 $n$ 维空间 $V_n$ 中的一点 $X$. 原点 $O$ 的坐标是 $(0,0,\cdots,0)$. 点 $X(x_1,x_2,\cdots,x_n)$ 对应于向量
+\[\overrightarrow{OX}=\{x_1,x_2,\cdots,x_n\}\]
+若 $Y(y_1,y_2,\cdots,y_n)$ 是 $V_n$ 中的另一点，则
+\[\begin{gathered}
+\overrightarrow{OY}=\{y_1,y_2,\cdots,y_n\},\\
+\begin{aligned}
+\overrightarrow{XY}&=\overrightarrow{OY}-\overrightarrow{OX}\\
+&=\{y_1-x_1,y_2-x_2,\cdots,y_n-x_n\}.
+\end{aligned}
+\end{gathered}\]
+由此，利用向量的加减法、向量与实数相乘，可以把关于直线、平面、相交、平行、一直线上的线段比等的许多几何定理和问题推广到 $V_n$ 中来，得到一套几何学，叫做仿射几何学.
+
+进而，还可在 $V_n$ 中引进距离概念，例如可规定两点 $X$ 和 $Y$ 之间的距离是
+\[\begin{aligned}
+XY&=|\overrightarrow{XY}|\\
+&=\sqrt{(y_1-x_1)^2+(y_2-x_2)^2+\cdots+(y_n-x_n)^2},
+\end{aligned}\]
+这样就能讨论有关距离的很多问题，利用向量的长度、向量的内积等，可以把有关长度、交角、垂直等许多定理和问题推广到 $n$ 维情形，这样得到的几何学，内容比仿射几何学更加丰富，叫做欧几里得几何学，简称欧氏几何学. 相应地，所讨论的 $n$ 维空间叫做 $n$ 维欧氏空间，记为 $E_n$. 平面几何是 $E_2$ 的几何，立体几何是 $E_3$ 的几何. 立体几何中所说的“空间”，是按狭义理解的，更确切地说，立体几何是讨论 $3$ 维欧氏空间 $E_3$ 中的图形. 平面几何研究平面图形，也就是研究 $2$ 维欧氏空间 $E_2$ 中的图形. 在这本小册子里，我们着重讨论了怎样把研究平面图形的经验用来研究空间图形，即怎样从 $E_2$ 到 $E_3$，顺便也显示出怎样从直观的平面形象通向抽象的 $n$ 维空间概念.
+
+在把平面几何定理推广到立体几何时，从一个平面几何定理可以得到多个不同的立体几何定理. 例如，关于三角形边角关系的正弦定理，推广到立体几何中，可以推广到三面角，成为三面角的正弦公式（第三节例 6），也可以推广到四面体，得到“非对称式”推广（第四节例 7）、部分推广（第四节例 8）和加权推广（第四节例 9），还可以推广到某些特殊曲面上，得到关于球面三角形的球面正弦定理（第三节例 17），等等. 由此不难想象，在把平面几何和立体几何推广到 $n$ 维空间的几何以后，内容将大为丰富，困难也显著增加，需要提出各种新颖巧妙的数学思想，驾驭一切可用的数学工具，因而它不但从理论上提出各种有直观背景的重要课题，预见某些深刻的结果，而且在应用形式上也更加灵活多样. 在几何学的崇山峻岭中，蕴含着无数宝藏，等待人们去采掘.
+
+\zxswsub{练习五}
+
+1. 设 $\vec{a}\cdot\vec{b}=0$，证明 $(\vec{a}+\vec{b})^2=\vec{a}^2+\vec{b}^2$，并说明其几何意义.
+
+2. 设 $\vec{a}\cdot\vec{b}=0$，$\vec{a}\cdot\vec{c}=0$，$\vec{b}\cdot\vec{c}=0$，证明
+\[(\vec{a}+\vec{b}+\vec{c})^2=\vec{a}^2+\vec{b}^2+\vec{c}^2,\]
+并说明其几何意义.
+
+3. 利用向量证明：若四面体有两双对棱互相垂直，则第三双对棱也互相垂直.
+
+4. 设四面体 $ABCD$ 中，三双对棱分别互相垂直，求证
+\[AB^2+CD^2=AC^2+BD^2=AD^2+BC^2.\]
+
+\zxswsec{练习题答案和提示}
+
+\zxswsub{练习一}
+
+1. 可证这两双对棱的中点是一个菱形的四个顶点，两双对棱中点连线是菱形的两条对角线.
+
+2. 利用第一节例 7 证明中的 (1) 式.
+
+3. 利用第一节例 6，证明 $KL$ 垂直于平面 $EFGH$，因而 $KL\perp EF$，$KL\perp FG$.
+
+4. 由条件可得四面体的四个面都是互相全等的三角形，因而面积相等，设为 $S$. 又设四面体的体积为 $V$，则高为 $h=\dfrac{3V}{S}$. 仿照例 13，可证此四面体内任一点到各面距离之和为 $h$.
+
+5. 如图，设 $AB=AD$，$CB=CD$. 取 $BD$ 的中点 $E$，连 $AE$、$CE$，可证 $BD\perp AE$，$BD\perp CE$，因而 $BD\perp$ 平面 $AEC$.
+
+6. 过其中一直线与一平面的交点作直线平行于另一已知直线，化为平面几何中的相应问题.
+
+7. 过平行六面体的一双对棱作截面，得到平行四边形，它的两条对角线必相交，且在交点处互相平分. 由此可证平行六面体的四条对角线有公共的中点.
+
+8. 利用例 14 的结果，并注意立方体的对角线长是 $\sqrt{3}a$.
+
+\zxswfig{0.28}{figures/p0108_614_629.png}{（第 5 题）}
+
+\zxswsub{练习二}
+
+1. 在立方体的对角面内考虑，可得
+\[\sin\theta=\frac{2}{3}\sqrt{2}.\]
+
+2. 在三个侧面中用侧棱长 $VA$、$VB$、$VC$ 表示出底面 $\triangle ABC$ 的边长，然后在底面内用余弦定理证明各角的余弦都是正的.
+
+3. 在各棱上取 $OX=OY=OZ$，设 $XY$ 的中点为 $M$，$YZ$ 的中点为 $N$，问题可归结为证明 $\angle ZOX$ 的外角平分线平行于 $MN$.
+
+4. 仿照“圆外切四边形对边之和相等”的证明方法.
+
+5. 仿照第二节例 5 的证明方法.
+
+\zxswsub{练习三}
+
+1. 考虑 $VX$ 在平面 $VAB$ 内的射影 $VD$，对于三面角 $V-XAD$ 和 $V-XBD$ 应用第三节例 1.
+
+2. 利用上题.
+
+3. 利用三面角的余弦公式（第三节例 3）和
+\[1+\cos A=2\cos^2\frac{A}{2},\quad 1-\cos A=2\sin^2\frac{A}{2}.\]
+
+4. 把各式左边都用 $\sin\dfrac{B}{2}$、$\cos\dfrac{B}{2}$、$\sin\dfrac{C}{2}$、$\cos\dfrac{C}{2}$ 表示，然后利用上题的结果（在上题结果中把 $A$、$B$、$C$ 轮换，同时 $\alpha$、$\beta$、$\gamma$ 轮换，就得到关于 $\dfrac{B}{2}$ 和 $\dfrac{C}{2}$ 的类似公式）.
+
+5. 利用上题的结果，可从 $\sin\dfrac{\beta-\gamma}{2}>0$ 推出 $\sin\dfrac{B-C}{2}>0$.
+
+6. 利用第 4 题，可从 $\sin\dfrac{B-C}{2}>0$ 推出 $\sin\dfrac{\beta-\gamma}{2}>0$，
+
+7. 利用第 4 题，证明 $\cos\left(\dfrac{A}{2}+\dfrac{B+C}{2}\right)<0$.
+
+8. 利用第三节例 1，可得
+\[\cos\angle ACB=\cos\angle ACP\cdot\cos\angle BCP\]
+在 $\triangle ABC$ 中，$AB=\sqrt{7}$，$AC=2$，$BC=3$，可求出 $\angle ACB=60^\circ$. 又 $\cos\angle ACP=\sin\angle BCP$，代入上式，可得
+\[\angle ACP=\angle BCP=45^\circ.\]
+再利用第三节例 3，有
+\[\cos\theta=\frac{\cos\angle BCP-\cos\angle ACP\cdot\cos\angle ACB}{\sin\angle ACP\cdot\sin\angle AOB},\text{\footnotemark}\]
+\footnotetext{原书此处分母末项印作“$\sin\angle AOB$”，应为“$\sin\angle ACB$”。}
+可得
+\[\theta=\mathrm{arc}\cos\frac{\sqrt{3}}{3}.\]
+
+\zxswfig{0.22}{figures/p0109_619_731.png}{（第 8 题）}
+
+\zxswsub{练习四}
+
+1. 应用第四节例 1，得 $\triangle A'C'B$ 的面积为
+\[S=\frac{1}{2}\sqrt{a^2b^2+a^2c^2+b^2c^2}.\]
+设所求距离为 $h$，用两种方法计算四面体 $B'A'C'B$ 的体积，得
+\[\frac{1}{3}Sh=\frac{1}{6}abc,\]
+\[\therefore\ h=\frac{abc}{\sqrt{a^2b^2+a^2c^2+b^2c^2}}.\]
+
+2. 由三双对棱分别相等，可得各个面的面积相等. 然后利用第四节例 3.
+
+3. 利用第四节例 9，并注意 $S_1=S_2=S_3$.
+
+4. 利用第四节例 13.
+
+5. 利用三垂线定理.
+
+6. 利用上题.
+
+7. 不能. 设四面体 $ABCD$ 满足 $AB=AC=BD=DC$，$AD=BC$，则当各个面的面积一定而面角大小发生变化时，四面体的体积随之改变.
+
+8. 利用第四节例 14，将 $L$、$M$、$N$ 的表达式代入后，展开并整理.
+
+\zxswsub{练习五}
+
+1. 勾股定理.
+
+2. 长方体的对角线长度的平方，等于一个顶点上三条棱的长的平方和.
+
+3. 设在四面体 $ABCD$ 中，$\overrightarrow{DA}=\vec{a}$，$\overrightarrow{DB}=\vec{b}$，$\overrightarrow{DC}=\vec{c}$，则 $\overrightarrow{AB}=\vec{b}-\vec{a}$，$\overrightarrow{BC}=\vec{c}-\vec{b}$，$\overrightarrow{CA}=\vec{a}-\vec{c}$. 由
+\[\begin{gathered}
+\vec{a}\cdot(\vec{c}-\vec{b})=0,\\
+\vec{b}\cdot(\vec{a}-\vec{c})=0,
+\end{gathered}\]
+两式相加，化简后，得
+\[\vec{c}(\vec{a}-\vec{b})=0.\]
+
+4. 利用上题关系式，得 $\vec{a}\cdot\vec{c}=\vec{a}\cdot\vec{b}$，因而
+\[\begin{aligned}
+AB^2+CD^2&=(\vec{b}-\vec{a})^2+\vec{c}^2\\
+&=\vec{b}^2-2\vec{a}\cdot\vec{b}+\vec{a}^2+\vec{c}^2\\
+&=\vec{b}^2-2\vec{a}\cdot\vec{c}+\vec{a}^2+\vec{c}^2\\
+&=\vec{b}^2+(\vec{a}-\vec{c})^2\\
+&=BD^2+AC^2.
+\end{aligned}\]
+同理可证
+\[AC^2+BD^2=AD^2+BC^2.\]
+
+% <<<PART_END>>>

@@ -1,0 +1,138 @@
+% PART_START_P1
+\definecolor{covbg27}{HTML}{16304F}
+\definecolor{covpanel27}{HTML}{1E3E64}
+\definecolor{covedge27}{HTML}{7FA6CC}
+\definecolor{covgold27}{HTML}{F2C14E}
+\definecolor{covcream27}{HTML}{F8F4E8}
+\definecolor{covmuted27}{HTML}{A9C3DC}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[covbg27] (0,0) rectangle (368.5,521.57);
+      \draw[covgold27, line width=1pt] (14,14) rectangle (354.5,507.57);
+      \draw[covgold27, opacity=0.55, line width=0.4pt] (18,18) rectangle (350.5,503.57);
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11.5bp}{15bp}\selectfont, text=covcream27] at (184.25,480)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[covgold27, line width=0.7pt] (58,480) -- (90,480);
+      \draw[covgold27, line width=0.7pt] (278.5,480) -- (310.5,480);
+
+      % 书名
+      \node[font=\heiti\bfseries\fontsize{21.5bp}{28bp}\selectfont, text=covcream27] at (184.25,426)
+        {图论中的几个极值问题};
+      \draw[covgold27, line width=0.8pt] (126.25,396) -- (176.25,396);
+      \draw[covgold27, line width=0.8pt] (192.25,396) -- (242.25,396);
+      \fill[covgold27] (184.25,401) -- (189.25,396) -- (184.25,391) -- (179.25,396) -- cycle;
+
+      % 图版底衬（极淡的网格与圆环装饰）
+      \draw[covedge27, opacity=0.12, line width=0.5pt] (184.25,256) circle (108bp);
+      \draw[covedge27, opacity=0.12, line width=0.5pt] (184.25,256) circle (82bp);
+
+      % 非树边（浅蓝细线，对应原书图 0.1 的其余公路）
+      \draw[covedge27, opacity=0.5, line width=0.8pt]
+        (52,255) -- (96,330)
+        (96,330) -- (200,334)
+        (182,258) -- (212,174)
+        (212,174) -- (318,180);
+
+      % 最小树边（金色粗线高亮，Kruskal 最小生成树，总权 36）
+      \draw[covgold27, line width=2.1pt, line cap=round]
+        (52,255) -- (102,182)
+        (120,262) -- (102,182)
+        (120,262) -- (182,258)
+        (200,334) -- (182,258)
+        (96,330) -- (120,262)
+        (310,340) -- (282,260)
+        (102,182) -- (212,174)
+        (282,260) -- (318,180)
+        (182,258) -- (282,260);
+
+      % 边权数字（深色底衬压线，清晰不糊）
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{6.8bp}{8bp}\selectfont, text=covmuted27] at (69,298) {$6$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{6.8bp}{8bp}\selectfont, text=covmuted27] at (148,335) {$8$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{6.8bp}{8bp}\selectfont, text=covmuted27] at (201,216) {$6$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{6.8bp}{8bp}\selectfont, text=covmuted27] at (265,180) {$9$};
+
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (70,213) {$1$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (114,222) {$3$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (151,263) {$3$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (194,297) {$3$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (103,298) {$4$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (300,300) {$4$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (157,175) {$5$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (305,216) {$5$};
+      \node[fill=covbg27, inner sep=1.2bp, font=\fontsize{7bp}{8.5bp}\selectfont, text=covgold27] at (232,262) {$8$};
+
+      % 顶点（后画圆点盖住线头，干净利落）
+      \foreach \x/\y in {52/255, 96/330, 200/334, 310/340, 120/262, 182/258, 282/260, 102/182, 212/174, 318/180} {
+        \fill[covcream27] (\x,\y) circle (3.4bp);
+        \draw[covbg27, line width=0.7pt] (\x,\y) circle (3.4bp);
+      }
+
+      % 顶点标签
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (40,255) {$v_1$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (96,342) {$v_2$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (200,346) {$v_3$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (311,353) {$v_4$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (105,270) {$v_5$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (182,245) {$v_6$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (279,273) {$v_7$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (102,169) {$v_8$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (212,161) {$v_9$};
+      \node[font=\fontsize{7.5bp}{9bp}\selectfont, text=covcream27] at (324,169) {$v_{10}$};
+
+      % 图下小注
+      \node[font=\kaishu\fontsize{9bp}{12bp}\selectfont, text=covmuted27] at (184.25,132)
+        {—— 最小树 · 最短路 · 最大流 ——};
+
+      % 作者与出版社
+      \node[font=\zhsong\fontsize{13.5bp}{18bp}\selectfont, text=covcream27] at (184.25,94)
+        {管\quad 梅\quad 谷};
+      \node[font=\heiti\fontsize{11bp}{15bp}\selectfont, text=covcream27] at (184.25,50)
+        {上海教育出版社};
+      \draw[covgold27, opacity=0.7, line width=0.6pt] (144.25,72) -- (224.25,72);
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{图论中的几个极值问题}{管梅谷}{上海教育出版社}
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+图论是近年来发展较快，用途很广的一个数学分支。特别是图论中的各种极值问题，对于工农业生产更有直接的应用。本书选取了一些基本的图论极值问题，深入浅出地叙述了它的解法。目的是使中学生能够了解这一领域的一些分析问题的思想方法，并学到一些具体解决问题的技能。
+
+\vspace*{\fill}
+\begin{center}
+  \begin{minipage}{0.92\textwidth}
+    \centering
+    {\heiti\bfseries\fontsize{10bp}{15bp}\selectfont 中学生文库·图论中的几个极值问题\par}
+    \vspace{3bp}
+    {\color{black}\rule{\linewidth}{1.1pt}\par}
+    \vspace{4bp}
+    {\zhsong\fontsize{8.5bp}{13.5bp}\selectfont
+      管\qquad 梅\qquad 谷\par
+      上海教育出版社出版\par
+      （上海永福路123号）\par
+      上海市印刷四厂印刷\quad 新华书店上海发行所发行\par
+      开本 $787\times 1092$ $1/32$\quad 印张 $5.75$\quad 字数 $121{,}000$\par
+      1981年9月第1版\quad 1981年9月第1次印刷\par
+      印数 $1$—$49\,000$ 本\par}
+    \vspace{3bp}
+    {\color{black}\rule{\linewidth}{1.1pt}\par}
+    \vspace{4bp}
+    {\fontsize{8.5bp}{13bp}\selectfont 统一书号：$7150\cdot 2504$\qquad 定价：$0.43$元\par}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P3

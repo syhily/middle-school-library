@@ -1,0 +1,458 @@
+% <<<PART_START>>> book=18 part=part_01 pdf=4-29
+\zxswsec{一、对称}
+
+对称变换是与轴对称图形的概念联系在一起的.
+
+大家知道，如果将平面图形 $F_{1}$ 绕这平面内一直线 $l$ 翻转一百八十度后与图形 $F_{2}$ 重合，就说 $F_{1}$ 与 $F_{2}$ 两个图形关于 $l$ 成轴对称，简称 $F_{1}$ 与 $F_{2}$ 关于 $l$ 对称，直线 $l$ 称为它们的对称轴. 若图形 $F$ 关于直线 $l$ 与 $F$ 自己成轴对称，就说 $F$ 是一个轴对称图形.
+
+将平面图形 $F_{1}$ 变到与它关于直线 $l$ 成轴对称的图形 $F_{2}$，这样的几何变换就叫做关于直线 $l$ 的对称变换.
+
+在上面这些互相联系的概念中，都包含着将平面图形绕直线翻转一百八十度这样一个动作，不难看出，这一动作是来源于实际生活中的折纸动作的.
+
+利用对称变换解题的基本方法，可归纳成下列法则.
+
+\textbf{法则 1}\quad 若问题的整个图形或其一部分是一个轴对称图形，则可尝试找出或作出对称轴，从对称轴上多想主意.
+
+将这个一般法则用于各种常见的具体图形，便有下列添辅助线的具体方法：
+
+(1) 若问题中有一点及一直线，可尝试过点作直线的垂线.
+
+(2) 若问题中有一点及一圆，可试将点与圆心用直线连接起来.
+
+(3) 若问题中有相交的两直线，可试作它们交角的分角线.
+
+(4) 若问题中有平行的两直线，可试作一条与它们垂直的直线，或者试作与它们等距的一条平行线.
+
+(5) 若问题中有一圆及一直线，则可试过圆心作直线的垂线. 特别，对于一圆及其一条切线，可试将圆心与切点相连；对于一圆及其中一条弦，可试将圆心与弦的中点连接.
+
+(6) 若问题中有两个不同心的圆，可试作它们的连心线.
+
+\textbf{[例 1]}\quad 以 $O$ 为圆心的两个同心圆，与一直线顺次交于 $A, B, C, D$ 四点，求证 $\angle AOB=\angle COD$.
+
+\textbf{分析}\quad 证几何题时，最难的步骤是添辅助线. 以本题而言，如果有较多的解题经验，是会想到由圆心作已知直线的垂线的，但若运用了几何变换的观点，只要注意到问题的图形是一个轴对称图形，就不需要太多的机智和经验，也能迅速想到试作图形的对称轴.
+
+\zxswfig{0.28}{figures/part01_fig1_1.png}{图 1.1}
+
+\textbf{证明}\quad 作 $OM\perp AD$，垂足为 $M$（图 1.1），则
+\[\angle AOM=\angle DOM,\quad \angle BOM=\angle COM,\]
+两式相减，立刻得到 $\angle AOB=\angle COD$.
+
+\textbf{法则 2}\quad 若问题中的图形或其一部分是一个轴对称图形，也可尝试添加一些对称的线条，使图形结构更加完整，从而显示出解题途径.
+
+将这个一般法则用于常见的具体图形，便有下列添辅助线的基本规律：
+
+(1) 若问题中有一圆 $O$ 及其一条弦 $AB$，可试连半径 $OA$ 和 $OB$（两条对称的线段），得到等腰三角形 $OAB$.
+
+(2) 若问题中包含两个相交的圆，可试作公共弦（一条关于连心线对称的线段）.
+
+(3) 若问题中包含两个相切的圆，可尝试过切点作它们的公切线（一条关于连心线对称的直线）.
+
+具体应用时还可根据问题的具体情况适当变化，试看下面的例子.
+
+\textbf{[例 2]}\quad 已知正方形 $ABCD$ 的边 $AB$ 的延长线上有一点 $E$，$AD$ 的延长线上有一点 $F$，满足 $AE=AF=AC$. 若直线 $EF$ 交 $BC$ 于 $G$，交 $CD$ 于 $H$，求证
+\[EG=GC=CH=HF.\]
+
+\textbf{分析}\quad 如图 1.2 所示，本题图形关于正方形的对角线 $AC$ 对称，所以关键在于证明 $EG=GC$. 但已知 $AE=AC$，可见四边形 $AEGC$ 应该关于直线 $AG$ 对称. 故可试连 $AG$（对称轴），或试连 $EC$（一条关于 $AG$ 对称的线段），由此得到两种不同解法.
+
+\zxswfig{0.3}{figures/part01_fig1_2.png}{图 1.2}
+
+\textbf{证明 1}\quad 连 $AC$，则由对称性得 $GC=HC$，$EG=FH$. 再连 $AG$，并设 $EF$ 交 $AC$ 于 $K$. 于是 $\triangle AEK$ 和 $\triangle ACB$ 都是等腰直角三角形，并且由 $AE=AC$，知道
+\[\triangle AEK\cong\triangle ACB,\]
+因而
+\[EK=CB,\quad AK=AB.\]
+由此推出直角三角形 $AKG$ 与 $ABG$ 全等，因而
+\[GK=GB.\]
+由等量相减得 $GE=GC$，因而最后有
+\[EG=GC=CH=HF.\]
+
+\textbf{证明 2}\quad 连 $AC$，由对称性得 $GC=HC$，$EG=FH$. 再连 $EC$，则由 $AE=AC$ 得 $\angle ACE=\angle AEC$. 又因
+\[\angle ACB=\angle AEF=45^\circ,\]
+相减得 $\angle ECG=\angle CGE$，所以 $EG=GC$，所以最后有
+\[EG=GC=CH=HF.\]
+
+\textbf{法则 3}\quad 若问题中的图形的某一部分关于一直线 $l$ 对称，则可尝试对图形的适当部分作关于 $l$ 的对称变换，将分散的已知条件聚拢起来.
+
+\textbf{[例 3]}\quad 证明过 $\triangle ABC$ 的垂心 $H$ 及其任两个顶点所作的三个圆彼此相等.
+
+\textbf{分析}\quad 相交的两个等圆关于其公共弦对称，故可试证其中一圆关于公共弦的对称图形与另一圆重合.
+
+\zxswfig{0.3}{figures/part01_fig1_3.png}{图 1.3}
+
+\textbf{证明}\quad 如图 1.3，作 $B$ 点关于直线 $AH$ 的对称点 $G$，连 $HG, AG$，则由对称性得 $\triangle AHG\cong\triangle AHB$，因而 $\angle AGH=\angle ABH$. 但
+\[\angle ABH=90^\circ-\angle BAE=\angle ACH,\]
+所以 $\angle AGH=\angle ACH$，因而四点 $A, H, G, C$ 共圆. 过 $A, H, B$ 所作的圆等于过 $A, H, G$ 所作的圆，因而等于过 $A, H, C$ 所作的圆. 同理它们也等于过 $H, B, C$ 所作的圆.
+
+这题目如果借助于三角知识，证法也很简单. 读者可自己试证.
+
+\textbf{[例 4]}\quad 三角形 $ABC$ 中，$AD$ 是角 $A$ 的分角线. 已知 $AB=AC+CD$，求证 $\angle C=2\angle B$.
+
+\textbf{分析}\quad 如图 1.4 所示，$\angle A$ 关于它的分角线 $AD$ 对称，故可试将 $\triangle ADC$ 绕 $AD$ 翻转过去.
+
+\textbf{证明}\quad 在 $AB$ 上取 $AE=AC$，则 $E$ 点和 $C$ 点关于 $AD$ 对称. 连 $DE$，由对称性得
+\[CD=ED,\quad \angle AED=\angle C.\]
+但 $AB=AC+CD$，即 $AE+EB=AE+ED$，所以 $EB=ED$. 由此得 $\angle EDB=\angle B$，因而
+\[\angle C=\angle AED=\angle B+\angle EDB=2\angle B.\]
+
+\zxswfig{0.3}{figures/part01_fig1_4.png}{图 1.4}
+
+\textbf{[例 5]}\quad 已知直线 $MN$ 交线段 $AB$ 于点 $C$. 在 $MN$ 上求一点，使它看线段 $AC$ 和 $BC$ 有相等的视角.
+
+\textbf{分析}\quad 如图 1.5，设 $P$ 为所求之点，则 $\angle APC=\angle BPC$. 因而 $\angle APB$ 关于直线 $MN$ 对称. 故可试作 $A$ 关于 $MN$ 的对称点 $D$，$D$ 必在 $PB$ 上. $B$ 为已知点，$D$ 可作出，故 $P$ 点也可作出.
+
+\zxswfig{0.3}{figures/part01_fig1_5.png}{图 1.5}
+
+\textbf{作法}\quad 作 $A$ 点关于 $MN$ 的对称点 $D$. 连 $BD$，则直线 $BD$ 和 $MN$ 的交点 $P$ 即为所求.
+
+证明、讨论从略.
+
+\textbf{[例 6]}\quad 已知过同一点 $O$ 的三条直线 $x, y, z$ 和不在这些直线上的一点 $P$，求作三角形，使它以 $x, y$ 和 $z$ 为三条分角线，并且有一边通过 $P$ 点.
+
+\textbf{分析}\quad 如图 1.6，设 $\triangle ABC$ 为所求的三角形，它的边 $CA$ 通过已知点 $P$. 由于每个内角关于它的分角线对称，所以可顺次作 $P$ 点关于 $x$ 的对称点 $X$，$X$ 关于 $y$ 的对称点 $Y$，$Y$ 关于 $z$ 的对称点 $Z$. 由对称性，顺次推出 $X$ 在 $AB$ 上，$Y$ 在 $BC$ 上，$Z$ 在 $CA$ 上，故由已知点 $P$ 和辅助点 $Z$ 可作出边 $AC$.
+
+\zxswfig{0.3}{figures/part01_fig1_6.png}{图 1.6}
+
+\textbf{作法}\quad 作 $P$ 点关于直线 $x$ 的对称点 $X$，再作 $X$ 关于 $y$ 的对称点 $Y$，$Y$ 关于 $z$ 的对称点 $Z$. 连直线 $PZ$，交 $x$ 于 $A$，交 $z$ 于 $C$. 连直线 $AX$，交 $y$ 于 $B$. 连 $BC$，则 $\triangle ABC$ 即为所求.
+
+证明、讨论从略.
+
+\textbf{法则 4}\quad 若问题中由于讨论折线而感到困难，可尝试对折线的一节或若干节逐次进行对称变换，化折线为直线.
+
+\textbf{[例 7]}\quad 在定直线 $XY$ 的同侧有一点 $A$ 及一定圆 $O$，试在直线 $XY$ 上求一点 $P$，使从 $P$ 点到圆 $O$ 的切线 $PB$ 满足
+\[\angle BPY=\angle APX.\]
+
+\textbf{分析}\quad 设 $P$ 为符合条件的点，则如图 1.7，将 $AP$ 绕 $XY$ 翻转一百八十度至 $CP$ 位置，$CPB$ 应成一直线. 问题归结为过 $C$ 点作圆 $O$ 的切线.
+
+\zxswfig{0.3}{figures/part01_fig1_7.png}{图 1.7}
+
+\textbf{作法}\quad 作 $A$ 点关于 $XY$ 的对称点 $C$. 由 $C$ 作圆 $O$ 的切线，交 $XY$ 于 $P$，则 $P$ 点即为所求.
+
+从 $C$ 点可作圆 $O$ 的两条切线，因而本题常有两解. 一般地，解作图题时常需讨论问题在什么条件下无解，什么条件下有解和有多少解，而这种讨论往往需要进行细致的甚至复杂的思考和论证. 本书的重点是介绍探求解题途径的方法，因而例题中作图题的证明、讨论步骤都略去了，请读者注意.
+
+\textbf{[例 8]}\quad 在定底定高的三角形中，等腰三角形周长最短.
+
+\textbf{分析}\quad 有定底 $BC$ 和定高 $h$ 的三角形，其顶点 $A$ 的轨迹是在 $BC$ 两侧且平行于 $BC$ 的两条直线 $a$ 和 $b$. 由对称性，只须考虑其中一直线 $a$，如图 1.8，问题归结为在直线 $a$ 上求一点 $A$，使折线 $BAC$ 最短. 熟知连接两点的折线拉直成线段时长度最短，但因 $B$ 和 $C$ 在 $a$ 同侧，折线 $BAC$ 不会变成线段. 如果将 $C$ 点翻转到 $a$ 的另一侧就容易解决了.
+
+\zxswfig{0.25}{figures/part01_fig1_8.png}{图 1.8}
+
+\textbf{证明}\quad 设 $\triangle ABC$ 是具有定底 $BC$ 和定高 $h$ 的任一三角形. 过 $A$ 作直线 $a\parallel BC$，又作 $C$ 点关于 $a$ 的对称点 $D$，则 $DA=CA$，且 $D$ 与 $B$ 分居直线 $a$ 两侧. $\triangle ABC$ 的周长等于折线 $BAC$ 的长度加上定长 $BC$. 折线 $BAC$ 仅当 $A$ 点落在线段 $BD$ 上时长度最短. 又因 $a$ 平分线段 $CD$，$a\parallel BC$，所以若 $A$ 在 $BD$ 上，必为 $BD$ 的中点，即 $AB=AC$. 这就证明了等腰三角形的周长最小.
+
+\textbf{[例 9]}\quad 证明直角三角形中任一内接三角形的半周大于斜边上的高.
+
+\textbf{分析}\quad 要比较一条封闭折线（内接三角形的周界）与一条线段的长度大小，有些困难. 如果能通过变换，将问题化成比较两条具有公共端点的折线长，或比较两条端点分别在平行直线上的折线长，就容易解决些. 条件中有一个直角，连续绕直角边翻转两次就可得到一组平行线.
+
+\zxswfig{0.32}{figures/part01_fig1_9.png}{图 1.9}
+
+\textbf{证明}\quad 如图 1.9，设 $CK$ 是直角三角形 $ABC$ 斜边上的高. 内接三角形 $LMN$ 的顶点 $L, M, N$ 分别在 $AB, BC, CA$ 上. 作关于直线 $BC$ 的对称变换，将 $\triangle ABC$ 变为 $\triangle DBC$，$\triangle LMN$ 变为 $\triangle PMQ$，高 $CK$ 变为 $CG$；再作关于直线 $CD$ 的对称变换，将 $\triangle BCD$ 变为 $\triangle ECD$，$\triangle PMQ$ 变为 $\triangle RSQ$，高 $CG$ 变为 $CH$. 由于
+\[MQ=MN,\quad QR=QP=NL,\]
+所以折线 $LMQR$ 的长度等于内接三角形 $LMN$ 的周长. 进而从 $\angle ACB$ 为直角，可知 $A, C, D$ 三点共线，$B, C, E$ 三点共线. 由此推出 $K, C, H$ 三点共线，并且 $AB\parallel ED$. 两平行线 $AB$ 和 $ED$ 间的距离为 $KH=2CK$. 由于折线 $LMQR$ 的长度大于线段 $LR$ 的长，并且 $LR\geq KH$，所以得到
+\[LM+MN+NL>2CK,\]
+即 $\triangle LMN$ 的半周长大于斜边上的高 $CK$.
+
+将例 9 的证明方法应用到锐角三角形的情形，就得到著名的许瓦尔兹三角形问题. 为了介绍这个问题，需要先介绍所谓垂足三角形的一个基本性质. 一个三角形的垂足三角形，就是指以它三边上高线足为顶点的三角形. 垂足三角形具有下面的例题所示的对称性质：
+
+\textbf{[例 10]}\quad $\triangle ABC$ 的三条高线 $AD, BE, CF$ 恰好分别是垂足三角形 $DEF$ 的三条内角平分线.
+
+\textbf{证明}\quad 如图 1.10，由于 $AD\perp BC$，$BE\perp CA$，所以 $D$ 和 $E$ 都在以 $AB$ 为直径的圆上，因而 $\angle ADE=\angle ABE$. 同理从 $A, C, D, F$ 共圆得
+\[\angle ADF=\angle ACF.\]
+但 $\angle ABF=90^\circ-\angle BAC=\angle ACF$，所以 $\angle ADE=\angle ADF$. 同理可证
+\[\angle BEF=\angle BED,\quad \angle CFE=\angle CFD.\]
+
+\zxswfig{0.3}{figures/part01_fig1_10.png}{图 1.10}
+
+利用例 10 的结果可知，若将垂足三角形的一边 $DE$ 以 $\triangle ABC$ 的边 $BC$ 为轴作对称变换，则必落在 $FD$ 的延长线上.
+
+\textbf{[例 11]}\quad 锐角三角形的所有内接三角形中，垂足三角形的周长最短.
+
+\textbf{分析}\quad 本题类似于例 9，这里的垂足三角形相当于例 9 中斜边上的高. 因而可尝试仿照例 9 的方法连续翻转，寻找一对平行直线.
+
+\textbf{证明}\quad 设已知锐角三角形 $ABC$ 的垂足三角形为 $DEF$，而 $\triangle XYZ$ 是任一内接三角形.
+
+如图 1.11，将 $\triangle ABC$ 连同其内接三角形和垂足三角形连续翻转. 先将 $\triangle ABC$ 绕 $AB$ 翻转到 $\triangle ABG$，再将 $\triangle ABG$ 绕 $AG$ 翻转到 $\triangle AHG$，$\triangle AHG$ 绕 $GH$ 翻转至 $\triangle KHG$，$\triangle KHG$ 绕 $KH$ 翻转到 $\triangle KHL$，$\triangle KHL$ 绕 $KL$ 翻转到 $\triangle KML$.
+
+\zxswfig{0.65}{figures/part01_fig1_11.png}{图 1.11}
+
+由例 10 中垂足三角形的性质知道，图 1.11 中 $D, F, N, O, P, Q, R$ 各点共线，因而
+\begin{align*}
+DR&=DF+FN+NO+OP+PQ+QR\\
+  &=2(DF+FE+ED).
+\end{align*}
+又因 $\angle QRL=\angle EDC=\angle FDB$，知道 $ML\parallel BC$. 又因为 $DX=RW$，所以 $DXWR$ 是平行四边形，故 $XW=DR$. 但折线 $XZSTUVW$ 的长度等于 $\triangle XYZ$ 周长的二倍，这折线长又 $\geq$ 线段 $XW$ 的长，即 $\geq\triangle DEF$ 周长的二倍，所以任意内接三角形 $XYZ$ 的周长大于或等于垂足三角形的周长. 等号仅当折线 $XZSTUVW$ 变成线段时成立，即仅当内接三角形成为垂足三角形时周长最短，证完.
+
+\zxswsec{二、旋转和中心对称}
+
+将平面图形绕这平面内一个定点 $M$ 旋转一个定角 $\alpha$，这样的变换叫做旋转变换，$M$ 点叫做旋转中心，$\alpha$ 叫做旋转角. 当然，这时必须注意旋转方向是顺时针还是逆时针的.
+
+在上述旋转下，为了求任一点 $A$ 的对应点，只须将线段 $MA$ 绕旋转中心 $M$ 旋转 $\alpha$ 角到达 $MB$ 位置，$B$ 就是 $A$ 的对应点. 这时 $\triangle MAB$ 是具有顶角 $\angle M=\alpha$ 的等腰三角形（图 2.1）. 为了求任一直线 $a$ 的对应图形，只须由 $M$ 作 $a$ 的垂线 $MA$，将垂足 $A$ 旋转到点 $B$，然后过 $B$ 作 $MB$ 的垂线 $b$，$b$ 就是 $a$ 的对应直线（图 2.1）. 显然 $b$ 与 $a$ 的夹角等于旋转角 $\alpha$.
+
+\zxswfig{0.24}{figures/part01_fig2_1.png}{图 2.1}
+
+若 $\alpha=180^\circ$，这样的特殊旋转叫做中心对称，这时的旋转中心叫做对称中心. 在中心对称变换下变到自己的图形，就是熟知的中心对称图形. 因此，中心对称变换下任何一双对应点连成的线段必被对称中心平分.
+
+旋转和中心对称是初等几何里应用最广的变换. 应用方式可大致归纳成以下四条法则.
+
+\textbf{法则 1}\quad 若问题中有一等腰三角形，可尝试绕等腰三角形的顶点旋转，旋转角等于等腰三角形的顶角. 特别地，若问题中有正三角形，则可试绕正三角形的某一顶点旋转 $60^\circ$.
+
+\textbf{[例 1]}\quad 设 $\triangle ABC$ 为正三角形，$P$ 为任意点，求证 $PA\leq PB+PC$. 等号当且仅当 $P$ 在 $\triangle ABC$ 外接圆的 $\overset{\frown}{BC}$ 上时成立.
+
+\textbf{分析}\quad 证明两线段之和大于第三线段的常用方法是利用三角形不等式，故可试作旋转将三线段移到同一三角形中.
+
+\zxswfig{0.25}{figures/part01_fig2_2.png}{图 2.2}
+
+\textbf{证明}\quad 如图 2.2，将 $\triangle BCP$ 绕 $B$ 点旋转 $60^\circ$，得 $\triangle BAQ$，则 $QA=PC$，并且 $\triangle BPQ$ 中 $BP=BQ$，$\angle PBQ=60^\circ$，所以 $\triangle BPQ$ 是正三角形. 因而 $PQ=PB$. 但 $PA\leq PQ+QA$，所以 $PA\leq PB+PC$. 等号当且仅当 $Q$ 点落在线段 $PA$ 上时成立. 这时 $\angle BPA=60^\circ=\angle BCA$，且 $P$ 与 $C$ 在 $BA$ 同侧，即 $P$ 在 $\triangle ABC$ 外接圆的 $\overset{\frown}{BC}$ 上，证完.
+
+在证明例 1 的过程中顺便证明了一个简单的命题：若将点 $P$ 绕 $B$ 点旋转 $60^\circ$ 得到点 $Q$，则 $\triangle BPQ$ 是正三角形. 这一事实在以后解题中将会经常用到.
+
+\textbf{[例 2]}\quad 在 $\triangle ABC$ 的各边上向形外作正三角形 $BCX, CAY, ABZ$，则三线段 $AX, BY$ 和 $CZ$ 彼此相等，并且三线两两夹角为 $60^\circ$.
+
+\textbf{证明}\quad 如图 2.3，由于 $\triangle CAY$ 和 $\triangle ABZ$ 都是正三角形，所以将 $\triangle AYB$ 绕 $A$ 点旋转 $60^\circ$ 后落在 $\triangle ACZ$ 位置，因而对应线段 $BY=ZC$，且两线夹角为 $60^\circ$. 同理将 $\triangle CAX$ 绕 $C$ 旋转 $60^\circ$ 到 $\triangle CYB$ 位置，得 $AX=YB$，且两线成 $60^\circ$ 角，所以 $AX=BY=CZ$ 且三线两两成 $60^\circ$ 角.
+
+\zxswfig{0.32}{figures/part01_fig2_3.png}{图 2.3}
+
+图 2.3 所示为 $\triangle ABC$ 每个内角都小于 $120^\circ$ 的情形. 若有一角大于 $120^\circ$ 或等于 $120^\circ$，不妨设最大角为 $B$ 角，则上列证明过程仍然全部适用，不过图形变为图 2.4 或图 2.5.
+
+\zxswfigpair{figures/part01_fig2_4.png}{图 2.4}{figures/part01_fig2_5.png}{图 2.5}
+
+在图 2.3 和图 2.5 中，三线 $AX, BY, CZ$ 都通过同一点. 图 2.4 中 $YB$ 的延长线似乎也通过 $AX$ 与 $CZ$ 的交点 $O$. 这不是偶然的巧合，我们在下面的例子中就要证明这一事实.
+
+\textbf{[例 3]}\quad 在 $\triangle ABC$ 的边上向形外作正三角形 $BCX, CAY, ABZ$，则三直线 $AX, BY, CZ$ 交于同一点（称为 $\triangle ABC$ 的正等角中心）.
+
+\textbf{证明}\quad 不妨设 $\angle B$ 为最大角.
+
+若 $\angle B=120^\circ$（图 2.5），则由
+\[\angle CBX+\angle CBA=60^\circ+120^\circ=180^\circ,\]
+知道 $A, B, X$ 三点共线. 同理 $C, B, Z$ 三点共线. 所以这时 $AX, BY, CZ$ 三直线都通过 $B$ 点.
+
+若 $\angle B>120^\circ$（图 2.4），设 $AX$ 与 $CZ$ 的交点为 $O$，由例 2 知 $\angle AOZ=60^\circ$，因而
+\[\angle AOZ=\angle ABZ,\]
+\[\angle AOC=180^\circ-60^\circ=180^\circ-\angle AYC,\]
+所以 $O$ 点在正三角形 $ABZ$ 外接圆的 $\overset{\frown}{ZB}$ 上，又在正三角形 $CAY$ 外接圆的 $\overset{\frown}{AC}$ 上. 由例 1 得
+\[OB+OZ=OA,\quad OY=OA+OC.\]
+后式减前式，整理后得 $OY-OB=OC+OZ$. 而
+\[OC+OZ=CZ=BY,\]
+所以 $OY-OB=BY$，因而 $O, Y, B$ 三点必须在一直线上，否则它们就将成为一个三角形的顶点，而与三角形两边之差小于第三边的定理矛盾.
+
+若 $\angle B<120^\circ$（图 2.3），类似地可证 $AX$ 与 $CZ$ 的交点 $O$ 也在直线 $BY$ 上，因为这时从
+\[OB+OA=OZ,\quad OY=OA+OC,\]
+可得 $OB+OY=OZ+OC=ZC=BY$.
+
+总之，在各种可能情形下，$AX, BY$ 和 $CZ$ 三直线都交于同一点. 当三角形每个角都小于 $120^\circ$ 时交点在形内，有一角大于 $120^\circ$ 时交点在形外，有一角等于 $120^\circ$ 时交点即为钝角顶点.
+
+\textbf{[例 4]}\quad 等腰三角形 $ABC$ 的顶角 $\angle A=30^\circ$，$A$ 为定点，$B$ 点在定直线 $b$ 上移动，求 $C$ 点的轨迹.
+
+\textbf{解}\quad 如图 2.6，将 $B$ 点绕 $A$ 点旋转 $30^\circ$ 就到达 $C$ 点位置，所以将动点 $B$ 的移动路线绕 $A$ 旋转 $30^\circ$ 就得到 $C$ 点的轨迹. $B$ 点沿直线 $b$ 移动，将 $b$ 绕 $A$ 点逆时针旋转 $30^\circ$ 得直线 $m$，顺时针旋转 $30^\circ$ 得直线 $l$，则点 $C$ 的轨迹就是一对直线 $l$ 和 $m$.
+
+\zxswfig{0.3}{figures/part01_fig2_6.png}{图 2.6}
+
+\textbf{[例 5]}\quad 求作等腰直角三角形，使其直角顶点为定点 $B$，而斜边的两端分别在已知角 $MON$ 的两边上.
+
+\textbf{分析}\quad 如图 2.7，设 $\triangle BAC$ 即为所求. 绕 $B$ 点旋转 $90^\circ$，$C$ 点将落在 $A$ 点位置，而 $ON$ 旋转后得直线 $l$. $ON$ 过 $O$ 点，因而 $l$ 过 $A$ 点，故 $A$ 是 $l$ 与 $OM$ 的交点，因而 $A$ 可作出.
+
+\zxswfig{0.3}{figures/part01_fig2_7.png}{图 2.7}
+
+\textbf{作法}\quad 将 $ON$ 绕 $B$ 旋转 $90^\circ$ 得直线 $l$，设 $l$ 与 $OM$ 交于点 $A$. 连 $BA$，作 $BC\perp BA$ 交 $ON$ 于 $C$，连 $AC$，则 $\triangle ABC$ 即为所求.
+
+\textbf{法则 2}\quad 若问题中有正方形，则可尝试绕正方形的某一顶点旋转 $90^\circ$.
+
+\textbf{[例 6]}\quad 在 $\triangle ABC$ 外作正方形 $ABEF$ 和 $ACGH$，求证 $BH$ 与 $CF$ 相等且垂直.
+
+\textbf{证明}\quad 如图 2.8，将 $\triangle AHB$ 绕 $A$ 旋转 $90^\circ$ 落到 $\triangle ACF$ 位置，故 $HB=CF$，且两线交角为 $90^\circ$.
+
+\zxswfigpair{figures/part01_fig2_8.png}{图 2.8}{figures/part01_fig2_9.png}{图 2.9}
+
+\textbf{[例 7]}\quad 如图 2.9，已知 $ABCD, PQRS, DQEF, CSGH$ 都是正方形，$PR\perp AB$，且 $PA=PB=PR$. 求证 $E, R, G$ 共线，且 $ER=RG$.
+
+\textbf{分析}\quad 如图 2.9，由题设知整个图形关于直线 $PR$ 对称，因而 $ER=RG$，$\angle QRE=\angle SRG$. 只须再证这两个角都等于 $45^\circ$ 就行了. 问题中的正方形很多，可试将 $\angle SRG$ 绕 $S$ 旋转 $90^\circ$.
+
+\textbf{证明}\quad 将 $\triangle SRG$ 绕 $S$ 旋转 $90^\circ$，则 $G$ 点落在 $C$ 点位置，而 $R$ 落在 $PS$ 延长线上的点 $M$，并且
+\[SM=SR=SP,\quad SR\perp PS,\]
+所以 $RM=PR=PB$，$\angle MRP=2\angle SRP=90^\circ=\angle RPB$，因此四边形 $PRMB$ 是正方形，$BM\perp PB$. 这样一来，$M$ 点就是直线 $PS$ 与直线 $CB$ 的交点，因而 $\angle SMC=45^\circ$. 由此推出 $\angle SRG=\angle SMC=45^\circ$. 同理 $\angle QRE=45^\circ$. 所以
+\[\angle ERQ+\angle QRS+\angle SRG=45^\circ+90^\circ+45^\circ=180^\circ,\]
+因而 $E, R, G$ 三点在一直线上. 又由整个图形关于直线 $PR$ 对称，立刻推出 $ER=RG$.
+
+\textbf{法则 3}\quad 若问题中有一圆及一条定长线段，可试将该线段绕圆心旋转到便于研究的位置.
+
+\textbf{[例 8]}\quad 已知定圆 $O$ 及定线段 $AB$，求作平行四边形 $ABCD$，使其顶点 $C$ 和 $D$ 在圆 $O$ 上.
+
+\textbf{分析}\quad 如图 2.10，圆 $O$ 的弦 $CD$ 应等于 $AB$ 且平行于 $AB$. 如果将弦 $CD$ 旋转到任意位置，只剩下长度等于 $AB$ 的要求，就容易作了.
+
+\zxswfig{0.26}{figures/part01_fig2_10.png}{图 2.10}
+
+\textbf{作法}\quad 在圆 $O$ 上任取一点 $E$. 以 $E$ 为圆心，$AB$ 为半径画弧，交圆 $O$ 于 $F$. 连 $EF$，取其中点 $G$. 以 $O$ 为圆心，$OG$ 为半径作圆，再由 $O$ 点作 $AB$ 的垂线，交所作之圆于 $H$. 过 $H$ 作弦 $CD\parallel AB$，连 $BC, DA$，则四边形 $ABCD$ 即为所求.
+
+\textbf{[例 9]}\quad 已知定圆 $O$ 及圆外二定点 $P$ 及 $Q$，求作弦 $AB$，使它等于定长 $a$. 并且满足
+\[PA=QB.\]
+
+\textbf{分析}\quad 弦 $AB$ 的长度既然是定长 $a$，那末它所对的圆心角就是一个定角 $\theta$. 将 $\triangle OAP$ 绕圆心 $O$ 旋转 $\theta$ 角，得到 $\triangle OBR$（图 2.11），问题简化为在圆 $O$ 上求一点 $B$，使 $BQ=BR$，这就很容易解决了.
+
+\zxswfig{0.3}{figures/part01_fig2_11.png}{图 2.11}
+
+\textbf{作法}\quad 连 $OP$，交圆 $O$ 于 $C$. 以 $C$ 为圆心，定长 $a$ 为半径画弧，交圆 $O$ 于 $D$. 连 $OD$ 并延长至 $R$，使 $OR=OP$. 作 $QR$ 的垂直平分线，交圆 $O$ 于 $B$. 在圆周上沿着从 $D$ 到 $C$ 的劣弧方向取 $\overset{\frown}{BA}=\overset{\frown}{DC}$，则 $A$ 和 $B$ 就是所求的两点.
+
+\textbf{法则 4}\quad 若问题中涉及某个线段的中点 $O$，或涉及一个以 $O$ 点为对称中心的中心对称图形，可试作关于 $O$ 点的中心对称变换（旋转 $180^\circ$）.
+
+\textbf{[例 10]}\quad 过 $\triangle ABC$ 底边 $BC$ 的中点 $M$ 任作一直线，交 $AB$ 边于 $D$，交 $AC$ 边的延长线于 $F$，则三角形 $ADF$ 的面积大于三角形 $ABC$ 的面积.
+
+\textbf{证明}\quad 如图 2.12，由于 $C$ 点在 $A$ 与 $F$ 之间，所以过 $C$ 作 $AD$ 的平行线，必交线段 $DF$ 于一点 $E$. $\triangle MCE$ 与 $\triangle MBD$ 关于 $M$ 点中心对称，因而面积相等. 但 $\triangle MCE$ 是 $\triangle MCF$ 的一部分，所以 $\triangle MCF$ 比 $\triangle MBD$ 面积大，由此得 $\triangle ADF$ 比 $\triangle ABC$ 面积大.
+
+\zxswfig{0.26}{figures/part01_fig2_12.png}{图 2.12}
+
+\textbf{[例 11]}\quad 在 $\triangle ABC$ 的边上向形外作正方形 $ABMN$ 和 $ACPQ$，又设 $AD$ 是 $BC$ 边上的中线，则 $NQ=2AD$，并且 $NQ$ 与 $AD$ 垂直.
+
+\textbf{分析}\quad 中线 $AD$ 将原三角形分成两个小三角形，将其中一个绕中点 $D$ 旋转 $180^\circ$ 后，两个小三角形改组成一个新三角形，有一边恰好等于中线 $AD$ 的二倍. 此法可以尝试.
+
+\zxswfig{0.32}{figures/part01_fig2_13.png}{图 2.13}
+
+\textbf{证明}\quad 如图 2.13，将 $\triangle CDA$ 绕 $D$ 点旋转 $180^\circ$ 至 $\triangle BDE$，则 $AE=2AD$，且 $BE=AC$，$BE\parallel AC$，因而 $BE\perp AQ$. 再将 $\triangle ABE$ 绕正方形 $ABMN$ 的中心 $O$ 旋转 $90^\circ$，使 $AB$ 落在 $NA$ 的位置，这时 $BE$ 将落在 $AQ$ 位置. 所以线段 $NQ$ 是由 $AE$ 旋转 $90^\circ$ 得到的，因而 $NQ=AE$，且 $NQ\perp AE$，即 $NQ=2AD$ 且 $NQ\perp AD$.
+
+\textbf{[例 12]}\quad 证明一个五边形由它各边中点的位置完全确定.
+
+\textbf{分析}\quad 每边的中点都是这一边的对称中心，而已知条件只有五条边的中点位置，为了将这些条件全部用上，可试将一顶点顺次关于各边中点作中心对称变换，共变换五次.
+
+\zxswfig{0.24}{figures/part01_fig2_14.png}{图 2.14}
+
+\textbf{证明}\quad 设 $P, Q, R, S, T$ 为五个定点，五边形 $ABCDE$ 顺次以这五点为边 $AB, BC, CD, DE$ 和 $EA$ 的中点. 那末如图 2.14，将顶点 $A$ 关于 $P$ 作中心对称变换，落到 $B$ 点位置；再关于 $Q$ 作中心对称变换，$B$ 又落到 $C$ 点位置；关于 $R$ 作中心对称变换，$C$ 变到 $D$；关于 $S$ 作中心对称变换，$D$ 变到 $E$；关于 $T$ 作中心对称变换，$E$ 又变回到 $A$.
+
+设 $A'B'C'D'E'$ 也是以五个已知点为各边中点的五边形，那末按照上面的手续，将顶点 $A'$ 顺次关于各边中点作中心对称变换，结果也将返回 $A'$ 点.
+
+现在证明 $A'$ 点与 $A$ 点必定互相重合. 由于在中心对称之下，一双对应线段平行且方向相反，所以若 $A'$ 不与 $A$ 重合，则如图 2.14，线段 $AA'$ 与 $BB'$ 平行且反向，$BB'$ 与 $CC'$ 平行且反向，$CC'$ 与 $DD'$ 平行且反向，$DD'$ 与 $EE'$ 平行且反向，$EE'$ 与 $AA''$ 平行且反向，这里 $A''$ 是 $E'$ 关于 $T$ 的对称点. 由此推知 $AA''$ 与 $BB'$ 平行且同向. 但 $AA'$ 与 $BB'$ 平行且反向，所以 $A', A, A''$ 三点共线，且 $A''$ 与 $A'$ 在 $A$ 点异侧，因而 $A''$ 与 $A'$ 是不同的两点，这就表明 $T$ 不是线段 $E'A'$ 的中点，导致矛盾. 所以 $A'$ 必与 $A$ 重合，由此推出两个五边形 $A'B'C'D'E'$ 和 $ABCDE$ 完全重合，即适合条件的五边形只有一个.
+
+如果注意
+\[AA'=BB'=CC'=DD'=EE'=AA'',\]
+我们还顺便得到已知各边中点位置作出五边形的方法：任取一点 $A'$，作 $A'$ 关于 $P$ 的对称点 $B'$，$B'$ 关于 $Q$ 的对称点 $C'$，$C'$ 关于 $R$ 的对称点 $D'$，$D'$ 关于 $S$ 的对称点 $E'$，$E'$ 关于 $T$ 的对称点 $A''$. 连 $A'A''$ 并取其中点 $A$，则 $A$ 就是所求多边形的一个顶点. 顺次作中心对称变换，就得到其余各个顶点.
+
+利用上面的方法可以证明：任意奇数边形由其各边中点的位置完全决定.
+
+\textbf{[例 13]}\quad 已知一顶点 $A$ 及一双对边中点 $M$ 和 $N$ 的位置，求作平行四边形.
+
+\textbf{分析}\quad 中点 $M$ 和 $N$ 分别是它们所在边的对称中心. 问题的条件中除去明确提供这两个对称中心外，还要求所作多边形是平行四边形，因而隐含着另一个更重要的对称中心，即平行四边形的对角线交点，它也是 $MN$ 的中点.
+
+\zxswfigpair{figures/part01_fig2_15.png}{图 2.15}{figures/part01_fig2_16.png}{图 2.16}
+
+\textbf{作法}\quad 如图 2.15，连 $MN$，取其中点 $O$. 作 $A$ 关于 $M$ 的对称点 $B$，$A$ 关于 $O$ 的对称点 $C$，$B$ 关于 $O$ 的对称点 $D$，则 $A, B, C, D$ 即为所求平行四边形的四个顶点.
+
+\textbf{[例 14]}\quad 凸四边形 $ABCD$ 中，已知 $\angle ABD>\angle CDB$，$\angle ADB>\angle CBD$，求证 $AB+AD>CB+CD$.
+
+\textbf{分析}\quad 如能将 $C$ 点变换到 $\triangle ABD$ 内部，就容易证明所需的不等式了.
+
+\textbf{证明}\quad 将 $\triangle CBD$ 绕 $BD$ 的中点 $O$ 旋转 $180^\circ$ 至 $\triangle EDB$. 由于
+\[\angle CBD<\angle ADB,\quad \angle CDB<\angle ABD,\]
+所以 $DE$ 在 $\angle ADB$ 内，$BE$ 在 $\angle ABD$ 内，因而 $E$ 点在 \zxswerrata{$\triangle ABC$}{应为 $\triangle ABD$} 内部（图 2.16）. 延长 $BE$ 交 $AD$ 于 $F$，则
+\[AD=AF+FD,\quad AB+AF>BF,\]
+即 $AB+AF>BE+EF$；又因 $EF+FD>ED$，所以
+\[AB+AD>BE+EF+FD>BE+ED,\]
+而 $BE=DC, ED=CB$，所以 $AB+AD>CD+CB$.
+
+\zxswsec{三、平移}
+
+如果一图形 $F$ 从一位置移动到另一位置时，任何一双对应线段都保持平行，这样的几何变换叫做平行移动，简称平移.
+
+任一平行四边形 $ABCD$ 的一双对边 $AB$ 和 $CD$ 可看成一对平行的轨道，边 $BC$ 的端点分别沿着 $CD$、$BA$ 平移可得到边 $AD$. 另一方面，也可将 $BC$ 和 $AD$ 看成平行轨道，$AB$ 沿 $BC$、$AD$ 平移得到 $DC$（图 3.1）. 所以平移变换常与平行线有关，并且往往要利用平行四边形的性质.
+
+\zxswfig{0.58}{figures/part01_fig3_1.png}{图 3.1}
+
+\textbf{法则}\quad 若问题中有一对平行直线或一组定向直线，则可尝试利用平移来解决.
+
+\textbf{[例 1]}\quad 已知 $\triangle ABC$ 中，$\angle A$ 为直角，$\angle B$ 的分角线 $BD$ 与 $BC$ 边上的高 $AE$ 交于点 $F$，过 $F$ 作 $BC$ 的平行线，交 $AC$ 于 $G$. 求证 $AD=GC$.
+
+\zxswfig{0.24}{figures/part01_fig3_2.png}{图 3.2}
+
+\textbf{分析}\quad 如果将 $GC$ 沿 $GF$ 平移到图 3.2 中的 $FH$ 位置，则由对称性看出 $FH=FA$. 如果再能证明 $FA=DA$，问题就可解决了.
+
+\textbf{证明}\quad 过 $F$ 作 $AC$ 的平行线，交 $AB$ 于 $K$，交 $BC$ 于 $H$，则 $FHCG$ 是平行四边形，所以 $FH=GC$.
+
+又因 $CA\perp AB$，所以 $HK\perp AB$. $F$ 点在 $\angle BAC$ 的分角线上，$FE$ 和 $FK$ 是由 $F$ 向角的两边所引的垂线，因而两直线 $FE$ 和 $FK$ 关于直线 $BF$ 对称，由此推出点 $A$ 和 $H$ 关于 $BF$ 对称，所以 $FA=FH$.
+
+最后，由于
+\[\angle ADF=90^\circ-\angle ABD,\]
+\[\angle AFD=\angle EFB=90^\circ-\angle DBC,\]
+而 $\angle ABD=\angle DBC$，所以 $\angle ADF=\angle AFD$，由此
+\[FA=DA.\]
+
+综合以上各步，便得
+\[GC=FH=FA=DA.\]
+
+\textbf{[例 2]}\quad 从等腰三角形 $ABC$ 底边 $BC$ 上任意一点 $P$ 作两腰的垂线 $PM$ 和 $PN$，证明 $PM+PN$ 为定长.
+
+\textbf{分析}\quad 如图 3.3，令 $P$ 点沿底边 $BC$ 趋近 $B$ 点，则 $PM$ 趋于 $0$，$PN$ 趋近 $AC$ 边上的高 $BE$. 从这个特殊位置可知定长应为 $BE$. 因而可试将 $PN$ 平移到图中 $QE$ 位置，然后问题转化为要证明 $PM=BQ$.
+
+\zxswfig{0.2}{figures/part01_fig3_3.png}{图 3.3}
+
+\textbf{证明}\quad 如图 3.3，作 $AC$ 边上的高 $BE$，又过 $P$ 作 $AC$ 的平行线，交 $BE$ 于 $Q$，则 $PQEN$ 为平行四边形，所以 $PN=QE$.
+
+进而，$\triangle PQB$ 和 $\triangle BMP$ 都是直角三角形，它们有公共的斜边 $BP$，并且
+\[\angle BPQ=\angle C=\angle PBM,\]
+所以 $\triangle BPQ\cong\triangle PBM$，由此 $PM=BQ$. 所以
+\[PM+PN=BQ+QE=BE\text{（定长）}.\]
+
+\textbf{[例 3]}\quad 从正三角形 $ABC$ 内部一点 $P$ 到三边 $BC, CA, AB$ 作垂线，垂足分别为 $D, E, F$. 求证 $BD+CE+AF$ 为定长.
+
+\textbf{分析}\quad 若 $P$ 点在 $BC$ 边的高线上（图 3.4），则记边长为 $a$，由对称性立刻得到
+\[BD+CE+AF=BD+CE+AE=\frac{a}{2}+a=\frac{3}{2}a.\]
+若 $P$ 不在 $BC$ 边的高上，则可将直线 $AC$ 平移，得到一个新的正三角形 $GBL$，使 $P$ 点在 $BL$ 的高线上，这时 $GF$ 是 $AF$ 的一部分（图 3.5），而 $LH$ 是由 $CE$ 的一部分平移得到的，不妨试一试.
+
+\zxswfigpair{figures/part01_fig3_4.png}{图 3.4}{figures/part01_fig3_5.png}{图 3.5}
+
+\textbf{证明}\quad 若 $D$ 为 $BC$ 边的中点（图 3.4），则由对称性，知道 $PF=PE$，故若设边长为 $a$，便有
+\[BD+CE+AF=BD+CE+AE=\frac{3}{2}a\text{（定长）}.\]
+
+若 $D$ 不是 $BC$ 的中点，不妨设 $BD<DC$（图 3.5）. 在 $DC$ 上取点 $L$，使 $DL=BD$. 过 $L$ 作 $AC$ 的平行线，交 $AB$ 于 $G$，交 $PE$ 于 $H$，则 $\triangle GBL$ 也是正三角形，设其边长 $BL=b$. 由于 $D$ 是 $BL$ 边的中点，利用上面刚证明的结果，有
+\[BD+LH+GF=\frac{3}{2}b.\]
+又过 $H$ 作 $HK\parallel BC$，交 $AC$ 于 $K$，则 $HKCL$ 是平行四边形，所以
+\[LH=CK,\quad HK=LC=a-b.\]
+但在直角三角形 $HEK$ 中，$\angle HKE=\angle C=60^\circ$，所以
+\[EK=\frac{1}{2}HK=\frac{1}{2}(a-b).\]
+由此得到
+\begin{align*}
+BD+CE+AF&=BD+CK+KE+AG+GF\\
+&=BD+LH+\frac{1}{2}(a-b)+(a-b)+GF\\
+&=\frac{3}{2}b+\frac{3}{2}(a-b)=\frac{3}{2}a\text{（定长）}.
+\end{align*}
+
+\textbf{[例 4]}\quad 有一圆周绕其上一定点 $A$ 旋转，对在各位置的圆作定向的切线，求切点的轨迹.
+
+\textbf{分析}\quad 由于过切点的半径垂直于切线，所以切线平行于定直线 $l$，等价于过切点的半径垂直于 $l$. 可见切点是将两个特殊位置的圆心平移得到的（图 3.6）.
+
+\zxswfig{0.22}{figures/part01_fig3_6.png}{图 3.6}
+
+\textbf{解}\quad 设圆 $O$ 的半径为 $r$，则圆心 $O$ 的轨迹是以 $A$ 为圆心、$r$ 为半径的圆 $A$. 再设定向切线应平行于直线 $l$，过 $A$ 作 $l$ 的垂线，在垂线上向 $A$ 点两侧取 $AP=AQ=r$. 对于动圆 $O$ 的任一位置，作平行于 $l$ 的两条切线，设切点为 $M$ 和 $N$（图 3.6）. 连 $OM, ON$，则它们都垂直于 $l$，且有定长 $r$. 所以 $AOMP$ 和 $AONQ$ 都是平行四边形，因而 $PM=QN=AO=r$，切点 $M$ 和 $N$ 的轨迹是分别以 $P$ 和 $Q$ 为圆心、$r$ 为半径的两个圆.
+
+\textbf{[例 5]}\quad 已知两平行直线 $a, b$ 和不在它们上面的一点 $A$，试过 $A$ 点作一直线，使它被 $a$ 和 $b$ 截得的线段等于定长 $l$.
+
+\textbf{分析}\quad 如放弃过 $A$ 点的条件，就很容易作，并且只要将作出的直线平移，便可移到过 $A$ 的位置.
+
+\zxswfig{0.3}{figures/part01_fig3_7.png}{图 3.7}
+
+\textbf{作法}\quad 如图 3.7，在直线 $b$ 上任取一点 $B$，以 $B$ 为圆心，定长 $l$ 为半径画弧，交直线 $a$ 于点 $C$. 连 $BC$，过 $A$ 作 $MN\parallel BC$，则直线 $MN$ 即为所求.
+
+\textbf{法则 2}\quad 若问题中关于线段或角的已知条件位置分散，不便讨论，可尝试用平移线段的办法将一部分条件转移到同一个三角形中.
+
+\textbf{[例 6]}\quad 证明有两条角平分线相等的三角形是等腰三角形.
+
+\textbf{分析}\quad 设在 $\triangle ABC$ 中，已知 $\angle B$ 的分角线 $BD$ 等于 $\angle C$ 的分角线 $CE$（图 3.8）. 现在设法平移线段，将两条相等的线段 $BD$ 和 $CE$ 转移到同一个三角形中去. 由于问题中没有现成的平行直线，所以选择适当的平移方向非常重要. 最容易想到的是沿 $BC$ 平移，但由于不知道 $ED$ 是否平行于 $BC$，所以沿 $BC$ 平移后不知 $E$ 点能否落在 $D$ 点位置，此路不通. 如果沿 $ED$ 方向平移，那末又不知道 $C$ 点平移后能否落在 $BC$ 的延长线上，因而难以应用角的条件. 所以尝试将 $BD$ 沿 $BA$ 方向平移.
+
+\zxswfig{0.22}{figures/part01_fig3_8.png}{图 3.8}
+
+\textbf{证明}\quad 如图 3.8，将 $BD$ 平移到 $EF$，并且连 $CF$，则 $EF=EC$，所以 $\angle ECF=\angle EFC$.
+
+记 $\angle B=2\beta$，$\angle C=2\gamma$，则由分角线的条件和平行四边形 $BDFE$ 对角相等，得
+\[\angle EFD=\angle EBD=\angle CBD=\beta,\]
+\[\angle ECD=\angle BCE=\gamma,\]
+因而
+\[\beta+\angle DFC=\gamma+\angle DCF.\tag{1}\]
+我们想证 $\beta=\gamma$，用反证法.
+
+设 $\beta>\gamma$，则从 (1) 式得 $\angle DFC<\angle DCF$，因而从 $\triangle DFC$ 得 $DC<DF$，而 $DF=BE$，所以将有
+\[DC<BE.\tag{2}\]
+但在另一方面，$\triangle BCD$ 与 $\triangle CBE$ 中，$BC=CB$，$BD=CE$，$\angle CBD>\angle BCE$，所以又有
+\[DC>BE,\tag{3}\]
+这与 (2) 式矛盾，所以 $\beta$ 不能大于 $\gamma$.
+
+同理，若设 $\beta<\gamma$，则从 $\triangle DFC$ 得 $DC>BE$，而从 $\triangle BCD$ 和 $\triangle CBE$ 得 $DC<BE$，也导致矛盾. 所以 $\beta$ 也不能小于 $\gamma$，因而 $\beta=\gamma$，即 $\angle B=\angle C$. 这就证明了 $AC=AB$，即 $\triangle ABC$ 是等腰三角形.
+
+\textbf{[例 7]}\quad 已知四边长及一双对边中点连线的长，求作四边形.
+
+\zxswfig{0.22}{figures/part01_fig3_9.png}{图 3.9}
+
+\textbf{分析}\quad 如图 3.9，设四边形 $ABCD$ 即为所求，$E$ 是 $AB$ 的中点，$F$ 是 $CD$ 的中点，并且
+\[DA=a,\ AB=b,\ BC=c,\]
+% <<<PART_END>>>

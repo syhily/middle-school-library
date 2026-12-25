@@ -1,0 +1,606 @@
+% <<<PART_START>>> book=30 part=part_02 pdf=26-49
+\zxswsec{三、单位根与因式分解}
+
+因式分解问题，比起整除性问题来，又多一层困难，因为题目中并不告诉你有些什么因式，全靠你自己去找。如果遇到一个题目，它的所有因式都是高次的，那就很伤脑筋了。幸好，对于寻找某些类型的高次因式，单位根还能给我们帮帮忙。
+
+[例 1] 分解因式：$x^{8}+x^{6}+x^{4}+x^{2}+1$。
+
+\textbf{分析}\quad 原式共有五项，各项系数都相等，而且 $x$ 的指数 $8, 6, 4, 2, 0$ 被 $5$ 除后，所得余数为 $3, 1, 4, 2, 0$，五种可能余数恰好都出现相同次数（各出现一次）。所以，如果将 $x$ 用任一个五次虚单位根代入，原式必定为零。因而知道，原式应有一个四次因式：
+\[ x^{4}+x^{3}+x^{2}+x+1. \]
+找出了一个因式，就很容易用拆项法或其它方法完成因式分解了。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+\text{原式}={}&(x^{8}+x^{7}+x^{6}+x^{5}+x^{4}) \\
+&-(x^{7}+x^{6}+x^{5}+x^{4}+x^{3}) \\
+&+(x^{6}+x^{5}+x^{4}+x^{3}+x^{2}) \\
+&-(x^{5}+x^{4}+x^{3}+x^{2}+x) \\
+&+(x^{4}+x^{3}+x^{2}+x+1) \\
+={}&(x^{4}+x^{3}+x^{2}+x+1)(x^{4}-x^{3}+x^{2}-x+1).
+\end{aligned}
+\]
+
+在高中里我们学过，因式分解问题，如果允许因式的系数为任意实数，则任一实系数多项式可分解成不高于二次的因式的乘积；如果允许因式的系数为复数，则任一多项式可分解成一次因式的连乘积。所以，严格说来，因式分解问题也必须指定系数允许范围，才能决定应该分解到哪一步为止。但在中学课程里，因式分解的教材通常都安排在无理数概念引进之前，因而在做因式分解的问题时，只要题目中不明确规定系数允许范围，一般就都限制在有理数范围内讨论。这样一来，因式的次数可能就很高。例如本题若限制在有理数范围，则两个因式都是四次的。利用上节法则 2 的推论 2，还可将这些四次因式各分解成两个实系数因式之积，但这时系数中已出现无理数了。
+
+[例 2] 分解因式：$x^{12}+x^{9}+x^{6}+x^{3}+1$。
+
+\textbf{分析}\quad 本题是 1978 年我国八省市中学数学竞赛第二试的一条试题。仿照例 1 的理由，易知它含有 $x^{4}+x^{3}+x^{2}+x+1$ 的因式。再用拆项法或直接用除法，立刻得到：
+
+\textbf{解法 1}\quad 用拆项法分组提取公因式，得到
+\[ \text{原式}=(x^{4}+x^{3}+x^{2}+x+1)(x^{8}-x^{7}+x^{5}-x^{4}+x^{3}-x+1). \]
+
+如果对上节例 2 印象深刻，知道 $x^{10}+x^{5}+1$ 被 $x^{2}+x+1$ 整除，即 $\dfrac{x^{10}+x^{5}+1}{x^{2}+x+1}$ 是整式，那末下面的解法也很容易想到：
+
+\textbf{解法 2}\quad
+\[
+\begin{aligned}
+\text{原式}&=\frac{(x^{3})^{5}-1}{x^{3}-1}=\frac{(x^{5})^{3}-1}{x^{9}-1}
+=\frac{x^{5}-1}{x-1}\cdot\frac{x^{10}+x^{5}+1}{x^{2}+x+1} \\
+&=(x^{4}+x^{3}+x^{2}+x+1)(x^{8}-x^{7}+x^{5}-x^{4}+x^{3}-x^{2}\text{\footnotemark}+1).
+\end{aligned}
+\]
+\footnotetext{校订注：上式末行第二个因式中的“$-x^{2}$”原书误植，应为“$-x$”（对照上文解法 1 可知）。}
+
+[例 3] 分解因式：
+\begin{enumerate}
+\item[(1)] $x^{8}+x^{4}+1$（分解成三个因式的积）；
+\item[(2)] $x^{5}+x+1$（分解成两个因式的积）。
+\end{enumerate}
+
+\textbf{分析}\quad 本题是过去莫斯科大学函授数学学校的一条入学试题。其中的第 (2) 小题，由上节例 2 知道，含有因式 $x^{2}+x+1$，另一因式随之也就得到了。同理第 (1) 小题也含 $x^{2}+x+1$ 的因式，但原题要求分解成三个因式之积，所以还须再找一个因式出来，有了两个因式才能从除法或拆项法确定第三个因式。为此，令 $x^{2}=y$，则原式化为 $y^{4}+y^{2}+1$，显然含 $y^{2}+y+1$ 的因式，所以知道原式含 $x^{4}+x^{2}+1$ 的因式。
+
+上面寻找因式的过程，由于利用单位根的性质，显得非常简洁。虽然这些性质目前的中学课本里不作为教材正式内容，但知道了部分因式之后，也就不难另找一种不用单位根的解法如下。
+
+\textbf{解}\quad (1) 利用一个辅助公式：
+\[
+\begin{aligned}
+y^{4}+y^{2}+1&=(y^{4}+2y^{2}+1)-y^{2}=(y^{2}+1)^{2}-y^{2} \\
+&=(y^{2}+y+1)(y^{2}-y+1),
+\end{aligned}
+\]
+得到：
+\[
+\begin{aligned}
+x^{8}+x^{4}+1&=(x^{4}+x^{2}+1)(x^{4}-x^{2}+1) \\
+&=(x^{2}+x+1)(x^{2}-x+1)(x^{4}-x^{2}+1).
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\text{(2)}\quad x^{5}+x+1&=(x^{5}-x^{2})+(x^{2}+x+1) \\
+&=x^{2}(x^{3}-1)+(x^{2}+x+1) \\
+&=x^{2}(x-1)(x^{2}+x+1)+(x^{2}+x+1) \\
+&=(x^{3}-x^{2}+1)(x^{2}+x+1).
+\end{aligned}
+\]
+
+[例 4] 分解因式：
+\[ 1+2a+3a^{2}+4a^{3}+5a^{4}+6a^{5}+5a^{6}+4a^{7}+3a^{8}+2a^{9}+a^{10}. \]
+
+\textbf{分析}\quad 本题看上去比例 1 复杂得多，但若仔细观察，就会发现，只要令 $a^{6}=1$，就变成例 1 的类型。就是说，将 $a$ 以六次单位根（除 1 而外）代入，其值为 $0$。因而知道应含五次因式
+\[ 1+a+a^{2}+a^{3}+a^{4}+a^{5}. \]
+但要注意，分解到这样的五次因式时，问题尚未做完，因为这个五次因式还可分解成一些次数更低的有理系数因式的乘积。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+\text{原式}&=(1+a+a^{2}+a^{3}+a^{4}+a^{5})^{2} \\
+&=[(1+a+a^{2})+a^{3}(1+a+a^{2})]^{2} \\
+&=[(1+a+a^{2})(1+a^{3})]^{2} \\
+&=(1+a+a^{2})^{2}(1+a)^{2}(1-a+a^{2})^{2}.
+\end{aligned}
+\]
+
+[例 5] 分解因式：$a^{2}+(a+1)^{2}+(a^{2}+a)^{2}$。
+
+\textbf{分析}\quad 记原式为 $f(a)$，则
+\[
+\begin{aligned}
+f(\omega)&=\omega^{2}+(\omega+1)^{2}+(\omega^{2}+\omega)^{2}
+=\omega^{2}+(-\omega^{2})^{2}+(-1)^{2} \\
+&=\omega^{2}+\omega^{4}+1=\omega^{2}+\omega+1=0,
+\end{aligned}
+\]
+所以知道原式必含 $a^{2}+a+1$ 的因式。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+\text{原式}&=a^{2}+a^{2}+2a+1+(a^{2}+a)^{2} \\
+&=1+2(a^{2}+a)+(a^{2}+a)^{2}=(1+a+a^{2})^{2}.
+\end{aligned}
+\]
+
+例 5 虽然简单，但是从它却引出一种速算法：原式为三个数的平方和，其中第二个数比第一个数大 1，第三个数等于前两个数的乘积。经过因式分解后，简化为只要计算一个数的平方，而这个数恰好等于第三个数加 1。例如：
+\[ 5^{2}+6^{2}+30^{2}=31^{2}=961, \]
+\[ 7^{2}+8^{2}+56^{2}=57^{2}=3249. \]
+
+\zxswsec{四、单位根与高次方程}
+
+利用单位根，可以很容易地导出三次方程的求根公式。
+
+设 $\omega$ 是三次虚单位根（见第 3 页），则
+\[ \omega+\omega^{2}=-1,\quad \omega^{3}=1. \]
+容易验证
+\[ (x+\omega y+\omega^{2}z)(x+\omega^{2}y+\omega z)=x^{2}+y^{2}+z^{2}-xy-yz-zx, \]
+因而
+\[
+\begin{aligned}
+&(x+y+z)(x+\omega y+\omega^{2}z)(x+\omega^{2}y+\omega z) \\
+&\quad =x^{3}+y^{3}+z^{3}-3xyz.
+\end{aligned}
+\]
+由此可见，关于 $x$ 的三次方程
+\[ x^{3}-3yz\cdot x+(y^{3}+z^{3})=0 \]
+具有根
+\[
+\begin{aligned}
+x_{1}&=-(y+z),\quad x_{2}=-(\omega y+\omega^{2}z), \\
+x_{3}&=-(\omega^{2}y+\omega z).
+\end{aligned}
+\tag{1}
+\]
+因此，如果已知一个三次方程
+\[ x^{3}+px+q=0, \tag{2} \]
+为了解这个方程，只须令
+\[ -3yz=p, \tag{3} \]
+\[ y^{3}+z^{3}=q. \tag{4} \]
+从 (3) 式得到
+\[ y^{3}\cdot z^{3}=-\frac{p^{3}}{27}. \tag{5} \]
+从 (4) 式和 (5) 式知道，$y^{3}$ 和 $z^{3}$ 是下述一元二次方程的两个根：
+\[ X^{2}-qX-\frac{p^{3}}{27}=0. \]
+这个方程的根是
+\[ X=\frac{q}{2}\pm\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}. \tag{6} \]
+由于 (1) 式中 $y$ 和 $z$ 是对称的，所以 (6) 式中可取任一个为 $y^{3}$，另一个为 $z^{3}$。因此，可取
+\[ y=\sqrt[3]{\frac{q}{2}+\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}}, \tag{7} \]
+\[ z=\sqrt[3]{\frac{q}{2}-\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}}. \tag{8} \]
+这里 $y$、$z$ 可以各取三次方根中的一个，只须保证 $yz=-\dfrac{p}{3}$ 即可。将 (7) 式和 (8) 式代入 (1) 式，就得到三次方程 (2) 的求根公式，就是所谓卡丹公式。下面举例说明这个公式的应用。
+
+[例 1] 解方程：$x^{3}-12x+16=0$。
+
+\textbf{解}\quad 在本题中 $p=-12$，$q=16$，所以
+\[ \frac{q^{2}}{4}+\frac{p^{3}}{27}=\left(\frac{q}{2}\right)^{2}+\left(\frac{p}{3}\right)^{3}=8^{2}+(-4)^{3}=0. \]
+因而
+\[ y=z=\sqrt[3]{\frac{q}{2}}=\sqrt[3]{8}=2. \]
+代入 (1) 式，得到三个根为
+\[
+\begin{aligned}
+x_{1}&=-(2+2)=-4,\quad x_{2}=-(2\omega+2\omega^{2})=2, \\
+x_{3}&=-(2\omega^{2}+2\omega)=2.
+\end{aligned}
+\]
+容易验证，原三次方程的左端确实可分解为乘积 $(x+4)(x-2)^{2}$。
+
+关于应用卡丹公式解三次方程，还有一些细致的问题需要讨论，但已超出本书话题，有兴趣者可参考关于高次方程的小册子，这里就不去说它了。
+
+利用单位根不但可以解三次方程，还能解某些特殊形状的其它高次方程。
+
+[例 2] 解方程：
+\[ x^{8}+x^{6}+x^{4}+x^{2}+1=0. \]
+
+\textbf{解法 1}\quad 将方程左端因式分解（第三节例 1），化为
+\[ P(x)\cdot Q(x)=0, \]
+这里
+\[
+\begin{aligned}
+P(x)&=x^{4}+x^{3}+x^{2}+x+1, \\
+Q(x)&=x^{4}-x^{3}+x^{2}-x+1.
+\end{aligned}
+\]
+当 $P(x)=0$，得到四个根
+\[ x_{j}=\varepsilon_{j}=\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5},\quad (j=1,\ 2,\ 3,\ 4) \]
+其中 $\varepsilon_{j}$ 是五次虚单位根。
+
+另一方面，由于
+\[
+\begin{aligned}
+Q(-x)&=(-x)^{4}-(-x)^{3}+(-x)^{2}-(-x)+1 \\
+&=x^{4}+x^{3}+x^{2}+x+1=P(x),
+\end{aligned}
+\]
+所以
+\[ Q(-\varepsilon_{j})=P(\varepsilon_{j})=0.\quad (j=1,\ 2,\ 3,\ 4) \]
+因而当 $Q(x)=0$ 时得到另外四个解
+\[ x_{j}^{\prime}=-x_{j}=-\varepsilon_{j}.\quad (j=1,\ 2,\ 3,\ 4) \]
+总之，得到原方程的八个解为
+\[ x=\pm\left(\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5}\right).\quad (j=1,\ 2,\ 3,\ 4) \]
+
+\textbf{解法 2}\quad 令
+\[ x^{2}=y, \]
+原方程化为
+\[ y^{4}+y^{3}+y^{2}+y+1=0. \]
+由此得到它的四个根 $y_{j}$ 为
+\[ y_{j}=\varepsilon_{j}=\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5},\quad (j=1,\ 2,\ 3,\ 4) \]
+式中 $\varepsilon_{j}$ 为五次虚单位根。将每个 $y_{j}$ 开平方，得到原方程的八个根为
+\[ x_{\pm j}=\pm\left(\cos\frac{j\pi}{5}+i\sin\frac{j\pi}{5}\right).\quad (j=1,\ 2,\ 3,\ 4) \]
+
+注意，本例解法 1 的八个根与解法 2 的八个根，表达式似乎大不相同，其实完全一致，因为两者可以统一写成形状
+\[ x=\cos\frac{2k\pi}{10}+i\sin\frac{2k\pi}{10}.\quad (k=1,\ 2,\ 3,\ 4,\ 6,\ 7,\ 8,\ 9) \]
+就是八个十次虚单位根（除 $\pm 1$ 而外的十次单位根）。几何解释如图 2 所示。
+
+\zxswfig{0.72}{figures/part02_p033_fig2.png}{图 2}
+
+[例 3] 求一个有理系数方程，使它的根等于 $\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}$，其中 $\alpha$ 是方程 $\alpha^{13}-1=0$ 的根。
+
+\textbf{解}\quad 若 $\alpha=\varepsilon_{0}=1$，则
+\[ s=\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}=4, \]
+所求方程为
+\[ y-4=0. \tag{1} \]
+若 $\varepsilon_{k}$ 为其余十二个 13 次单位根，$k$ 取值 1 至 12，并且
+\[ \varepsilon_{k}=\cos\frac{2k\pi}{13}+i\sin\frac{2k\pi}{13}. \]
+再顺次以 $\alpha=\varepsilon_{1},\ \varepsilon_{2},\ \cdots,\ \varepsilon_{12}$ 代入和式
+\[ s=\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}, \]
+结果只得到三个不同的 $s$ 值，它们是：
+
+当 $k=1,5,8,12$ 时，得到
+\[ s_{1}=\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9}; \]
+当 $k=4,6,7,9$ 时，得到
+\[ s_{2}=\varepsilon_{2}+\varepsilon_{3}+\varepsilon_{10}+\varepsilon_{11}; \]
+当 $k=2,3,10,11$ 时，得到
+\[ s_{3}=\varepsilon_{1}+\varepsilon_{5}+\varepsilon_{8}+\varepsilon_{12}. \]
+由第一节单位根性质 2 推论 5
+\[ \varepsilon_{13-k}=\bar{\varepsilon}_{k},\quad (k=1,\ 2,\ \cdots,\ 12) \]
+知道 $s_{1}$，$s_{2}$ 和 $s_{3}$ 都是实数，由所有 13 个十三次单位根的总和为 $0$，可得到
+\[ s_{1}+s_{2}+s_{3}=-1. \tag{2} \]
+又根据单位根的性质，$\varepsilon_{j}\cdot\varepsilon_{k}=\varepsilon_{j+k}$，$\varepsilon_{13+k}=\varepsilon_{k}$，得到
+\[
+\begin{aligned}
+s_{1}s_{2}&=(\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9})(\varepsilon_{2}+\varepsilon_{3}+\varepsilon_{10}+\varepsilon_{11}) \\
+&=\varepsilon_{6}+\varepsilon_{8}+\varepsilon_{9}+\varepsilon_{11}+\varepsilon_{7}+\varepsilon_{9}+\varepsilon_{10}+\varepsilon_{12} \\
+&\quad +\varepsilon_{1}+\varepsilon_{3}+\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{2}+\varepsilon_{4}+\varepsilon_{5}+\varepsilon_{7} \\
+&=(\varepsilon_{1}+\varepsilon_{2}+\varepsilon_{3}+\cdots+\varepsilon_{12})+(\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9}) \\
+&=-1+s_{1}.
+\end{aligned}
+\]
+类似地得到
+\[ s_{2}s_{3}=-1+s_{2},\quad s_{3}s_{1}=-1+s_{3}. \]
+所以利用 (2) 式，得
+\[ s_{1}s_{2}+s_{2}s_{3}+s_{3}s_{1}=-4. \tag{3} \]
+进而
+\[ s_{1}s_{2}s_{3}=(-1+s_{1})s_{3}=-s_{3}+s_{1}s_{3}=-1, \]
+所以根据韦达定理，以 $s_{1}$，$s_{2}$，$s_{3}$ 为根的方程是
+\[ y^{3}+y^{2}-4y+1=0. \tag{4} \]
+总之，和式 $s$ 共计可有四个不同的实数值，以这四个值为根的一个方程是
+\[ (y-4)(y^{3}+y^{2}-4y+1)=0. \tag{5} \]
+
+说明：单独以 4 为根可作出有理系数方程 (1)；以 $s_{1}$，$s_{2}$，$s_{3}$ 为根可得有理系数方程 (4)，以这四者为根得方程 (5)。这三个方程都满足问题要求。但若以 $s_{1}$，$s_{2}$，$s_{3}$ 三者中任何一个或两个为根，不能得到有理系数方程。
+
+\zxswsec{五、有关正三角形的证明题}
+
+用单位根来解几何题，特别是用来证某些有关正三角形的题目，显得很有成效。
+
+先介绍用复数解几何题的某些一般法则。
+
+熟知复数 $z=x+yi$ 可以直观地用平面上的点来表示，表示方法是在平面上引进直角坐标系，并且横轴上的单位仍取为实数单位，纵轴上的单位取为虚数单位。这时，平面上直角坐标为 $(x,y)$ 的点 $Z$ 就表示复数 $z=x+yi$（图 3）。当采取这种解释时，横轴叫做实轴，纵轴叫做虚轴，整个平面叫做复平面。为了方便，复平面上的点可记为 $Z(z)$，$A(a)$ 等，这些记号的意思是 $Z$ 是复平面上表示复数 $z$ 的点，$A$ 是复平面上表示复数 $a$ 的点，等等。在不致引起混淆时，甚至干脆把复数 $z$ 与表示它的点当成一回事。在这种表示下，点 $z$ 关于 $x$ 轴的对称点是点 $\bar{z}$，点 $z$ 关于 $O$ 的中心对称点是点 $-z$，等等（图 3）。
+
+\zxswfigpair{figures/p0035_154_621.png}{图 3}{figures/p0035_556_623.png}{图 4}
+
+在普通坐标平面上，若设 $x$ 轴是极轴，原点 $O$ 是极点，则直角坐标为 $(x,y)$ 的点也可用极坐标表示成 $(r,\theta)$，这时的极半径 $r$，恰好就是点 $z=x+yi$ 的模，而极角 $\theta$ 则等于复数 $z$ 的幅角，也就是说，$z$ 可写成三角函数表达式
+\[ z=r(\cos\theta+i\cos\theta)\text{\footnotemark}. \]
+\footnotetext{校订注：上式中第二个“$\cos\theta$”系原书误植，应为“$\sin\theta$”，即 $z=r(\cos\theta+i\sin\theta)$。}
+
+从 $A(a)$ 指向 $B(b)$ 的线段叫做有向线段 $AB$（图 4）。复数 $b-a$ 的模 $|b-a|$ 等于线段 $AB$ 的长度，而 $b-a$ 的幅角等于从实轴正方向旋转到 $AB$ 方向所经过的角度。
+
+由此立刻得到
+
+法则 1\quad 设 $a$，$b$ 为不相等的复数，$\lambda$ 为实数，并且
+\[ p=\frac{a+\lambda b}{1+\lambda}, \tag{1} \]
+则 $P(p)$ 在点 $A(a)$ 和 $B(b)$ 决定的直线上，而且当 $\lambda>0$ 时 $AP$ 与 $PB$ 同向且 $\dfrac{AP}{PB}=\lambda$，当 $\lambda<0$ 时 $AP$ 与 $PB$ 反向且 $\dfrac{AP}{PB}=|\lambda|$。特别，线段 $AB$ 的中点 $M(m)$ 由下式决定：
+\[ m=\frac{1}{2}(a+b). \tag{2} \]
+证明时只需注意 (1) 式等价于 $\dfrac{p-a}{b-p}=\lambda$（图 5）。
+
+法则 2\quad 如果点 $A(a)$，$B(b)$，$C(c)$ 满足
+\[ \frac{a-c}{c-b}=r(\cos\theta+i\sin\theta), \tag{3} \]
+
+\zxswfig{0.62}{figures/loc_p0036_257_695.png}{图 5}
+那末线段 $CA$ 与 $BC$ 长度之比为 $r$，且 $\angle BCA$ 的补角等于 $\theta$：
+\[ \frac{CA}{BC}=r,\quad \angle BCA=\pi-\theta. \]
+而且反过来也对（参考图 6）。
+
+\zxswfigpair{figures/p0037_176_217.png}{图 6}{figures/p0037_569_217.png}{图 7}
+
+法则 3\quad 若三点 $A(a)$，$B(b)$ 和 $C(c)$ 满足关系式
+\[ a+\omega b+\omega^{2}c=0, \tag{4} \]
+则 $\triangle ABC$ 是正三角形，并且沿三角形周界按 $ABC$ 方向是逆时针的。反过来，若 $\triangle ABC$ 是正三角形，并且 $ABC$ 方向是逆时针的，则 (4) 式成立。
+
+\textbf{证}\quad 如图 7，若 $\triangle ABC$ 是逆时针走向的正三角形，则
+\[ \frac{CA}{BC}=1, \]
+\[ \angle BCA=\frac{\pi}{3}=\pi-\frac{2\pi}{3}. \]
+因而由法则 2，应有
+\[ \frac{a-c}{c-b}=\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}=\omega, \]
+所以
+\[ a-c=\omega(c-b),\quad a+\omega b-c(1+\omega)=0. \]
+而 $1+\omega+\omega^{2}=0$，所以推出 (4) 式，即
+\[ a+\omega b+\omega^{2}c=0. \]
+上列各步都是可逆的，因而从 (4) 式也能推出三角形 $ABC$ 是逆时针走向的正三角形，证完。
+
+[例 1] 在复平面上已知点 $B(1)$，$C(2+i)$。求以 $BC$ 为一边的正三角形的第三个顶点。
+
+\textbf{解}\quad 本题 $b=1$，$c=2+i$。设点 $A(a)$ 使 $ABC$ 为逆时针走向的正三角形，则由 (4) 式有
+\[
+\begin{aligned}
+a&=-\omega b-\omega^{2}c=-\left(-\frac{1}{2}+i\frac{\sqrt{3}}{2}\right)\cdot 1 \\
+&\quad -\left(-\frac{1}{2}-i\frac{\sqrt{3}}{2}\right)(2+i)
+=\frac{3-\sqrt{3}}{2}+\frac{1+\sqrt{3}}{2}i.
+\end{aligned}
+\]
+又设点 $D(d)$ 使 $\triangle DCB$ 为逆时针走向的正三角形，则
+\[
+\begin{aligned}
+d&=-\omega c-\omega^{2}b \\
+&=-\left(-\frac{1}{2}+i\frac{\sqrt{3}}{2}\right)(2+i)
+-\left(-\frac{1}{2}-i\frac{\sqrt{3}}{2}\right)\cdot 1 \\
+&=\frac{3+\sqrt{3}}{2}+\frac{1-\sqrt{3}}{2}i.
+\end{aligned}
+\]
+
+\zxswfigpair{figures/p0038_206_583.png}{图 8}{figures/p0038_549_541.png}{图 9}
+
+[例 2] 如图 9，在三角形 $ABC$ 的三边上向形外作正三角形 $BCA'$，$CAB'$，$ABC'$。设 $A_{0}$，$B_{0}$，$C_{0}$ 分别是线段 $AA'$，$BB'$，$CC'$ 的中点，求证 $\triangle A_{0}B_{0}C$，$\triangle B_{0}C_{0}A$ 和 $\triangle C_{0}A_{0}B$ 都是正三角形。
+
+\textbf{证}\quad 由于 $BCA'$，$CAB'$，$ABC'$ 都是具有相同走向的正三角形（图中为逆时针走向），所以由法则 3，与它们的顶点对应的复数满足关系式
+\begin{align}
+b+\omega c+\omega^{2}a'&=0, \tag{1} \\
+c+\omega a+\omega^{2}b'&=0, \tag{2} \\
+a+\omega b+\omega^{2}c'&=0. \tag{3}
+\end{align}
+将 (3) 式乘以 $\omega^{2}$，并利用 $\omega^{3}=1$，得到
+\[ b+\omega c'+\omega^{2}a=0. \tag{4} \]
+将 (1) 式与 (4) 式相加，然后除以 2，得到
+\[ b+\omega\cdot\frac{c+c'}{2}+\omega^{2}\cdot\frac{a+a'}{2}=0. \tag{5} \]
+又因为 $A_{0}$，$B_{0}$，$C_{0}$ 分别是 $AA'$，$BB'$ 和 $CC'$ 的中点，所以由法则 2，得到
+\[ a_{0}=\frac{a+a'}{2},\quad b_{0}=\frac{b+b'}{2},\quad c_{0}=\frac{c+c'}{2}. \]
+所以 (5) 式化为
+\[ b+\omega c_{0}+\omega^{2}a_{0}=0, \]
+即 $\triangle C_{0}A_{0}B$ 是正三角形。同理 $\triangle A_{0}B_{0}C$，$\triangle B_{0}C_{0}A$ 都是正三角形。
+
+本例图形线条很多，如果从几何上考虑，觉得很难下手。但是利用单位根来解就很简便，只要做一些运算，求出三角形三个顶点所对应的复数，然后验证它们确实满足法则 3 中的等式就行了。
+
+[例 3] 如图 10，在 $\triangle ABC$ 的三边上向形外作正三角形 $BCA_{1}$，$CAB_{1}$，$ABC_{1}$。设这三个正三角形的中心分别为 $A_{0}$，$B_{0}$，$C_{0}$，又设线段 $AA_{0}$，$BB_{0}$，$CC_{0}$ 的中点分别是 $A'$，$B'$，$C'$。求证 $\triangle A_{0}B_{0}C_{0}$ 和 $\triangle A'B'C'$ 都是正三角形。
+
+\zxswfig{0.45}{figures/part02_p040_fig10.png}{图 10}
+
+\textbf{证}\quad 由法则 2 容易证明，正三角形的中心所对应的复数，等于三个顶点对应复数的算术平均值。因而有
+\[ a_{0}=\frac{b+c+a_{1}}{3},\quad b_{0}=\frac{c+a+b_{1}}{3},\quad c_{0}=\frac{a+b+c_{1}}{3}. \]
+所以
+\[
+\begin{aligned}
+&3(a_{0}+\omega c_{0}+\omega^{2}b_{0}) \\
+&\quad =b+c+a_{1}+\omega(a+b+c_{1})+\omega^{2}(c+a+b_{1}) \\
+&\quad =(a_{1}+\omega b+\omega^{2}c)+(b+\omega c_{1}+\omega^{2}a)+(c+\omega a+\omega^{2}b_{1}).
+\end{aligned}
+\]
+但因 $\triangle A_{1}BC$，$\triangle BC_{1}A$ 和 $\triangle CAB_{1}$ 都是具有相同走向的正三角形，所以
+\begin{align}
+a_{1}+\omega b+\omega^{2}c&=0, \tag{1} \\
+b+\omega c_{1}+\omega^{2}a&=0, \tag{2} \\
+c+\omega a+\omega^{2}b_{1}&=0. \tag{3}
+\end{align}
+由此推出
+\[ a_{0}+\omega c_{0}+\omega^{2}b_{0}=0, \]
+所以 $\triangle A_{0}C_{0}B_{0}$ 是正三角形。
+
+进而，由于 $A'$，$B'$，$C'$ 分别是 $AA_{0}$，$BB_{0}$ 和 $CC_{0}$ 的中点，得到
+\[
+a'=\frac{1}{2}\left[a+\frac{1}{3}(b+c+a_{1})\right]=\frac{1}{6}(3a+b+c+a_{1}).
+\]
+利用 (1) 式消去 $a_{1}$，得到
+\[ a'=\frac{1}{6}(3a+b+c-\omega b-\omega^{2}c). \]
+类似地可得
+\[
+\begin{aligned}
+b'&=\frac{1}{6}(3b+c+a-\omega c-\omega^{2}a), \\
+c'&=\frac{1}{6}(3c+a+b-\omega a-\omega^{2}b).
+\end{aligned}
+\]
+因而
+\[
+\begin{aligned}
+6(a'+\omega b'+\omega^{2}c')&=3a+b+c-\omega b-\omega^{2}c+\omega(3b+c+a) \\
+&\quad -\omega^{2}c-a+\omega^{2}(3c+a+b)-a-\omega b \\
+&=(a+b+c)(1+\omega+\omega^{2})=0.
+\end{aligned}
+\]
+所以 $\triangle A'B'C'$ 也是正三角形，证完。
+
+[例 4] 已知圆内接六边形 $ABCDEF$ 的边满足关系
+\[ AB=CD=EF=r, \]
+$r$ 为圆半径，又设 $G$，$H$，$K$ 分别是边 $BC$，$DE$，$FA$ 的中点，求证 $\triangle GHK$ 是正三角形。
+
+\zxswfig{0.42}{figures/p0041_147_589.png}{图 11}
+
+本题是 1979 年扬州地区数学竞赛的一条试题（原匈牙利数学竞赛题），这里介绍两种解法。
+
+\textbf{证法 1}\quad 本题结论显然与圆半径 $r$ 的大小无关，为叙述简单起见，不妨令 $r=1$。因而可将已知圆取成复平面上的单位圆，并且使 $A$ 点对应于复数 1。从条件 $AB=CD=EF=r$，得到
+\[ \angle AOB=\angle COD=\angle EOF=\frac{\pi}{3}. \]
+不妨假定顶点 $A$，$B$，$C$，$D$，$E$，$F$ 在圆周上是按逆时针顺序排列的，设 $C$ 点和 $E$ 点对应的复数是
+\[ c=\cos\alpha+i\sin\alpha,\quad e=\cos\beta+i\sin\beta, \]
+则点 $B$，$D$，$F$ 对应的复数为
+\[ b=\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}=-\omega^{2},\quad d=-c\omega^{2},\quad f=-e\omega^{2}. \]
+因而中点 $G(g)$，$H(h)$，$K(k)$ 由下列等式决定：
+\[
+\begin{aligned}
+2g&=b+c=-\omega^{2}+c, \\
+2h&=d+e=-c\omega^{2}+e, \\
+2k&=f+1=1-e\omega^{2}.
+\end{aligned}
+\]
+由此算出
+\[
+\begin{aligned}
+2k\omega&=\omega-e\omega^{2}\cdot\omega=\omega-e, \\
+2g\omega^{2}&=(-\omega^{2}+c)\omega^{2}=-\omega+c\omega^{2}.
+\end{aligned}
+\]
+利用这些表达式，立刻得到
+\[ 2h+2k\omega+2g\omega^{2}=(-c\omega^{2}+e)+(\omega-e)+(-\omega+c\omega^{2})=0. \]
+即 $h+\omega k+\omega^{2}g=0$，因而证得 $\triangle HKG$ 是正三角形。
+
+\textbf{证法 2}\quad 仍设圆半径为 1。将圆心 $O$ 与点 $A$，$B$，$C$，$D$，$E$，$F$，$G$，$H$，$K$ 分别相连（图 12），则 $\triangle OAB$ 为正三角形，因而 $\angle AOB=\dfrac{\pi}{3}$。又记 $\angle OBC=\alpha$，$\angle ODE=\beta$，$\angle OFA=\gamma$，则 $\angle OAF=\angle OFA=\gamma$。
+
+\zxswfig{0.45}{figures/p0042_416_598.png}{图 12}
+
+又因 $G$ 是 $BC$ 的中点，$K$ 是 $FA$ 的中点，得到
+\[ \angle BOG=\frac{\pi}{2}-\alpha,\quad \angle AOK=\frac{\pi}{2}-\gamma. \]
+所以
+\[
+\begin{aligned}
+\angle KOG&=\angle KOA+\angle AOB+\angle BOG \\
+&=\frac{\pi}{2}-\alpha+\frac{\pi}{3}+\frac{\pi}{2}-\gamma=\frac{4}{3}\pi-(\alpha+\gamma).
+\end{aligned}
+\]
+另一方面，计算六边形 $ABCDEF$ 的内角和，得到
+\[ 2(\alpha+\beta+\gamma)+\frac{\pi}{3}\cdot 6=(6-2)\pi, \]
+因而
+\[ \alpha+\beta+\gamma=\pi, \tag{1} \]
+代入 $\angle KOG$ 的表达式，得
+\[ \angle KOG=\beta+\frac{\pi}{3}. \tag{2} \]
+又从直角三角形 $OBG$ 得到
+\[ OG=OB\cdot\sin\alpha=\sin\alpha. \]
+从直角三角形 $OAK$ 得到
+\[ OK=OA\cdot\sin\gamma=\sin\gamma. \]
+在 $\triangle OGK$ 中，根据两边 $OG$，$OK$ 及其夹角，利用余弦定律计算第三边，得到
+\[ GK^{2}=\sin^{2}\alpha+\sin^{2}\gamma-2\sin\alpha\sin\gamma\cos\left(\beta+\frac{\pi}{3}\right). \tag{3} \]
+类似地得到
+\[ GH^{2}=\sin^{2}\alpha+\sin^{2}\beta-2\sin\alpha\sin\beta\cos\left(\gamma+\frac{\pi}{3}\right). \tag{4} \]
+又从 (1) 式得
+\[ \sin\alpha=\sin(\pi-\beta-\gamma)=\sin(\beta+\gamma). \tag{5} \]
+将 (4) 式和 (3) 式相减，并利用 (5) 式，得
+\[
+\begin{aligned}
+&GH^{2}-GK^{2} \\
+&\quad =\sin^{2}\beta-\sin^{2}\gamma-2\sin\alpha\left[\sin\beta\cos\left(\gamma+\frac{\pi}{3}\right)-\sin\gamma\cos\left(\beta+\frac{\pi}{3}\right)\right] \\
+&\quad =(\sin^{2}\beta-\sin^{2}\gamma)-\sin\alpha\left[\sin\left(\beta+\gamma+\frac{\pi}{3}\right)+\sin\left(\beta-\gamma-\frac{\pi}{3}\right)\right. \\
+&\qquad \left.-\sin\left(\gamma+\beta+\frac{\pi}{3}\right)-\sin\left(\gamma-\beta-\frac{\pi}{3}\right)\right] \\
+&\quad =(\sin^{2}\beta-\sin^{2}\gamma)-\sin\alpha\cdot 2\cos\left(-\frac{\pi}{3}\right)\sin(\beta-\gamma) \\
+&\quad =\sin(\beta+\gamma)\sin(\beta-\gamma)-\sin(\beta+\gamma)\cdot 2\cdot\frac{1}{2}\cdot\sin(\beta-\gamma) \\
+&\quad =0\text{\footnotemark}.
+\end{aligned}
+\]
+\footnotetext{这里利用了 $\sin^{2}\beta-\sin^{2}\gamma=\sin(\beta+\gamma)\sin(\beta-\gamma)$ 这个三角恒等式，不熟悉此恒等式者可试行推导。}
+
+所以得到 $GH=GK$。
+
+同理可证 $GH=HK$，因而
+\[ GH=GK=HK, \]
+所以三角形 $GHK$ 是正三角形，证完。
+
+下面我们还要利用法则 3 来讨论一个很别致的几何定理。由于问题比较复杂，我们另列一节专门讨论这个定理。
+
+\zxswsec{六、莫雷定理}
+
+1899 年，F. 莫雷（Morley，1860—1937）发现了一个有趣的初等几何定理：如图 13，若
+\[ \angle 1=\angle 2=\angle 3,\quad \angle 4=\angle 5=\angle 6,\quad \angle 7=\angle 8=\angle 9, \]
+则 $\triangle PQT$ 是正三角形。
+
+从角的顶点引出的两条射线，如果将角分成相等的三部
+分，就叫做这个角的三等分角线。如图 13 中的 $AQ$ 和 $AT$ 就是 $\angle CAB$ 的三等分角线。而 $AT$、$BT$ 叫做相邻的三等分角线。利用这样的术语，上述定理可以叙述成：
+
+\zxswfig{0.45}{figures/p0045_127_098.png}{图 13}
+
+\textbf{莫雷定理}\quad 任意三角形的内角的相邻三等分角线的三个交点是一个正三角形的顶点。
+
+这个定理已经有了很多证法。这里介绍三种不同类型的证明方法：证法 1 是三角法，基本思路是算出三角形 $PQT$ 三条边的长度，证明它们相等。证法 2 是几何法，基本思路是作一个正三角形出来，证明它与 $\triangle PQT$ 重合。证法 3 是代数法，基本想法是利用单位根和上节的法则 3。
+
+\textbf{证法 1}\quad 如图 13，在 $\triangle AQC$ 中，
+\[ \frac{AQ}{\sin\dfrac{C}{3}}=\frac{CA}{\sin\dfrac{C+A}{3}}. \]
+但
+\[ \sin\frac{C+A}{3}=\sin\frac{\pi-B}{3}=\sin\left(\frac{\pi}{3}-\frac{B}{3}\right), \]
+因而
+\[ AQ=\frac{CA\sin\dfrac{C}{3}}{\sin\left(\dfrac{\pi}{3}-\dfrac{B}{3}\right)}=\frac{2R\sin B\sin\dfrac{C}{3}}{\sin\left(\dfrac{\pi}{3}-\dfrac{B}{3}\right)}, \]
+$R$ 为 $\triangle ABC$ 的外接圆半径。因为有恒等式
+\[
+\begin{aligned}
+\sin 3\varphi&=\sin\varphi(3\cos^{2}\varphi-\sin^{2}\varphi) \\
+&=4\sin\varphi\left(\frac{\sqrt{3}}{2}\cos\varphi-\frac{1}{2}\sin\varphi\right)\left(\frac{\sqrt{3}}{2}\cos\varphi+\frac{1}{2}\sin\varphi\right) \\
+&=4\sin\varphi\sin\left(\frac{\pi}{3}-\varphi\right)\sin\left(\frac{\pi}{3}+\varphi\right),
+\end{aligned}
+\]
+由此
+\[ AQ=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{\pi+B}{3}. \]
+类似地得到
+\[ AT=8R\sin\frac{C}{3}\sin\frac{B}{3}\sin\frac{\pi+C}{3}. \]
+但
+\[ QT^{2}=AQ^{2}+AT^{2}-2AQ\cdot AT\cos\frac{A}{3}, \]
+所以
+\[
+\begin{aligned}
+QT^{2}&=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[\sin^{2}\frac{\pi+B}{3}+\sin^{2}\frac{\pi+C}{3}\right. \\
+&\quad \left.+2\sin\frac{\pi+B}{3}\sin\frac{\pi+C}{3}\cos\left(\pi-\frac{\pi-B-C}{3}\right)\right] \\
+&=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left(\sin^{2}\frac{\pi+B}{3}+\sin^{2}\frac{\pi+C}{3}\right. \\
+&\quad \left.+2\sin\frac{\pi+B}{3}\sin\frac{\pi+C}{3}\cos\frac{2\pi+B+C}{3}\right).
+\end{aligned}
+\]
+利用恒等式
+\[
+\begin{aligned}
+&\sin^{2}u+\sin^{2}v+2\sin u\sin v\cos(u+v) \\
+&\quad =\sin^{2}u+\sin^{2}v-2\sin u\sin v\cos(\pi-u-v) \\
+&\quad =\sin^{2}(\pi-u-v)=\sin^{2}(u+v),
+\end{aligned}
+\]
+（其中借助余弦定律，考虑单位圆的一个内接三角形，其三个角为 $u$，$v$，$\pi-u-v$。）我们有
+\[ QT^{2}=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\sin^{2}\frac{2\pi+B+C}{3}, \]
+\[ QT=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{2\pi+\pi-A}{3}. \]
+所以
+\[ QT=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{A}{3}. \]
+利用循环置换，得到
+\[ QT=TP=PQ=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{A}{3}, \]
+所以 $\triangle PQT$ 是正三角形，证完。
+
+上面的三角证法，基本思路虽然简单，只要算出 $\triangle PQT$ 的三边，并且证明这三边的表达式相等，但是为了导出一个具有轮换形状的边长表达式，也费了不少周折。但是，三角证法兜的圈子，比起几何证法来，又是小巫见大巫了。因为如果用几何方法直接证明原来的命题非常困难，通常只能采取间接证法，绕一个很大的大圈子，才能达到所需的结论。下面介绍的证法，比较而言，在几何证法中算得上是简单易懂的一种了。它是文卡塔查连伽首先提出的。
+
+\textbf{证法 2}\quad 如图 14，设 $ABC$ 为已知三角形。首先作 $\triangle P'BC$，使
+\[ \angle P'BC=\frac{2}{3}\angle ABC,\quad \angle P'CA=\frac{2}{3}\angle ACB, \]
+并设 $P$ 是 $\triangle P'BC$ 的内心。在 $CP'$ 和 $BP'$ 上分别确定点 $Q$ 和 $R$，使
+\[ \angle P'PQ=\angle P'PR=\frac{\pi}{6}. \]
+
+\zxswfig{0.42}{figures/p0047_331_483.png}{图 14}
+
+由此不难推出，$\triangle PQR$ 是正三角形。设 $O$ 是 $\triangle PQR$ 的中心。分别引 $QO$ 和 $RO$，对应地交 $CP$ 延长线和 $BP$ 延长线于点 $Q'$ 和 $R'$，再设 $Q'R$ 与 $QR'$ 两直线交于点 $X$。我们将证明 $X$ 与 $A$ 重合，并且 $\triangle PQR$ 是 $\triangle ABC$ 的“莫雷三角形”。
+从图 14 看出，
+\[
+\begin{aligned}
+\angle XRB&=\angle P'RQ'=\angle P'RQ+\angle QRQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\angle QPQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\angle QPP'+\angle P'PQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\frac{\pi}{6}+(\angle P'CP+\angle PP'O) \\
+&=\frac{2\pi}{3}+\frac{C}{3},
+\end{aligned}
+\]
+以及
+\[
+\begin{aligned}
+\angle XR'B&=2\angle RR'P=2\left(\pi-\frac{\pi}{6}-\angle RPR'\right) \\
+&=2\left[\frac{5\pi}{6}-\left(\frac{\pi}{6}+\angle P'PR'\right)\right] \\
+&=\frac{4\pi}{3}-2\left(\frac{B}{3}+\angle BP'P\right) \\
+&=\frac{4\pi}{3}-\frac{2B}{3}-\left(\pi-\frac{2B}{3}-\frac{2C}{3}\text{\footnotemark}\right) \\
+&=\frac{\pi}{3}+\frac{2C}{3}.
+\end{aligned}
+\]
+\footnotetext{校订注：上式倒数第二行括号内的“$\dfrac{2C}{3}$”系原书误植，应为“$\dfrac{C}{3}$”（由 $2\angle BP'P=\angle BP'C=\pi-\dfrac{2B}{3}-\dfrac{C}{3}$ 可知），末行结果无误。}
+
+所以
+\[ \angle XRB=\frac{1}{2}\pi+\frac{1}{2}\angle XR'B. \tag{1} \]
+因为 $RR'$ 平分 $\angle XR'B$，从 (1) 式可知 $R$ 是 $\triangle XR'B$ 的内心，所以
+\[ \angle XBR=\frac{1}{3}\angle ABC,\quad \angle BXR=\angle RXR', \]
+并且 $X$ 在边 $AB$ 上。同理可证 $Q$ 是 $\triangle XQ'C$ 的内心，因而
+\[ \angle XCQ=\frac{1}{2}\angle ACB,\quad \angle CXQ=\angle QXR, \]
+并且 $X$ 在 $AC$ 上，因为 $X$ 既在 $AB$ 上，又在 $AC$ 上，所以 $X$ 与 $A$ 重合。由此推出 $AR$，$AQ$ 是 $\angle BAC$ 的三等分角线，并且 $\triangle PQR$ 是 $\triangle ABC$ 的“莫雷三角形”。前面又已证明 $\triangle PQR$ 是正三角形，因而定理得到完全的证明。
+
+在证法 2 中，关键的一步是从 (1) 式和 $RR'$ 平分 $\angle XR'B$ 推出 $R$ 是 $\triangle XR'B$ 的内心。文卡塔查连伽的证明过程写得很精炼，写到这一步时，只是轻描淡写地一带而过，其实这一步不是很明显的，有兴趣的读者可作为练习题自己补出证明（参考本书末尾练习题第 2 题）。
+
+在转入证法 3 以前，先介绍一个很有用的法则，它在利用复数解几何题时常被用到。将它补充到上一节的三个法则之后，编号为法则 4。
+
+法则 4\quad 设 $A(a)$，$B(b)$，$C(c)$，$D(d)$ 是复平面单位圆 $z\bar{z}=1$ 上的四个点，直线 $AB$ 和 $CD$ 交于点 $S(s)$，则
+\[ \bar{s}=\frac{a+b-c-d}{ab-cd}. \]
+
+\textbf{证}\quad 因为交点 $S$ 在直线 $AB$ 上，所以
+\[ \frac{s-a}{s-b}=\lambda \quad \text{（实数）}. \tag{1} \]
+又因为交点 $S$ 也在直线 $CD$ 上，所以
+\[ \frac{s-c}{s-d}=\mu \quad \text{（实数）}. \tag{2} \]
+由于 $A$，$B$，$C$，$D$ 是单位圆上的四点，所以
+\[ a\bar{a}=b\bar{b}=c\bar{c}=d\bar{d}=1, \tag{3} \]
+并且当交点 $S$ 在圆内时 $\lambda<0$，$\mu<0$，当 $S$ 在圆外时 $\lambda>0$，$\mu>0$。总之，$\lambda$ 与 $\mu$ 同号。
+% <<<PART_END>>>

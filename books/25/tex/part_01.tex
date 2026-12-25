@@ -1,0 +1,621 @@
+% <<<PART_START>>> book=24 part=part_01 pdf=6-28
+
+\zxswsec{一、证明三角不等式的预备知识}
+
+拿到一个三角不等式后，我们应该沿着怎样的途径去证明它呢？这是初学者常常提出的问题。
+
+作为类比，让我们先举一个证明代数不等式的例子，看看代数不等式的证明是怎么回事。
+
+\textbf{[例 1]}\quad 求证
+\[ (x^2+y^2+z^2)\left[(x^2+y^2+z^2)^2-(xy+yz+zx)^2\right] \]
+\[ \geqslant (x+y+z)^2\left[(x^2+y^2+z^2)-(xy+yz+zx)\right]^2. \]
+其中 $x$、$y$、$z$ 是实数。
+
+\textbf{证明}\quad 我们分两步走。
+
+第一步，变形。为了变形中书写的方便，有时可以作一些变量代换。现在我们设 $x+y+z=t_1$，$xy+yz+zx=t_2$，于是原式左边变为
+\begin{align*}
+f_1 &= (t_1^2-2t_2)\left[(t_1^2-2t_2)^2-t_2^2\right] \\
+&= (t_1^2-t_2)(t_1^2-2t_2)(t_1^2-3t_2),
+\end{align*}
+右边变为
+\[ f_2 = t_1^2\left[(t_1^2-2t_2)-t_2\right]^2 = t_1^2(t_1^2-3t_2)^2. \]
+\begin{align*}
+\therefore\quad f_1-f_2 &= (t_1^2-3t_2)\left[(t_1^2-t_2)(t_1^2-2t_2)\right. \\
+&\quad \left. -t_1^2(t_1^2-3t_2)\right] = 2t_2^2(t_1^2-3t_2).
+\end{align*}
+因为 $t_2^2 \geqslant 0$，这样就把证明 $f_1-f_2 \geqslant 0$ 的问题归结为求证
+\[ t_1^2-3t_2 \geqslant 0. \]
+
+第二步，对 $t_1^2-3t_2$ 继续变形。
+\begin{align*}
+t_1^2-3t_2 &= (x+y+z)^2-3(xy+yz+zx) \\
+&= x^2+y^2+z^2-xy-yz-zx \\
+&= \frac{1}{2}\left[(x-y)^2+(y-z)^2+(z-x)^2\right].
+\end{align*}
+因为最后一个等号右边大于等于 $0$，所以
+\[ t_1^2-3t_2 \geqslant 0. \]
+所以原式得证。并且我们还看出，原不等式仅当 $t_2=0$ 或 $t_1^2-3t_2=0$ 时成立等号。也就是说当 $xy+yz+zx=0$ 或 $x=y=z$ 时成立等号。
+
+如果我们熟练掌握了 $x^2+y^2 \geqslant 2xy$ 和同向不等式的可加性，那么第二步的配方变形可以免去：这是因为
+\[ x^2+y^2 \geqslant 2xy,\quad y^2+z^2 \geqslant 2yz,\quad z^2+x^2 \geqslant 2zx, \]
+再把这三式相加，在所得不等式两边乘 $\dfrac{1}{2}$，立即得到
+\[ x^2+y^2+z^2 \geqslant xy+yz+zx. \]
+
+从这个例子中我们看到：
+
+（i）在变形中，应该严格遵守不等式的变形规则。比如说，不能把一个式子随意地乘到不等式两边。本例中的第一步如果轻率地把 $\dfrac{1}{x^2+y^2+z^2-xy-yz-zx}$ 乘到原不等式两边，因而免去了第二步，那么所得的“证明”就是不严密的。
+
+（ii）虽然不等式 $f_1(x) \geqslant f_2(x)$ 成立的含义是说，对于定义域中的任何值 $x_0$，都有 $f_1(x_0) \geqslant f_2(x_0)$。但是我们往往不能根据这个定义来证明一个不等式。我们总是借助于归结成一些基本不等式来证明。例如这一题中就用到了
+\[ x^2+y^2 \geqslant 2xy,\quad A^2 \geqslant 0, \]
+等等。
+
+（iii）有时，所要证明的不等式已经体现为基本不等式，当然证明也就很快完成了。但更多的时候是，为了借助基本不等式，我们先要对原不等式的两边进行恒等变形。有时这种变形还颇需技巧，象本例中的第一步、第二步都是这样。
+
+概括地说，我们为了证明一个不等式，首先需要熟练地掌握相当数量的基本不等式，要了解有哪些基本不等式可用，怎么用；其次要掌握各种恒等变形，要用恒等作为达到不等的手段。有时全部的困难就是在变形上；最后还得遵守不等式的变形规则。其大体过程是
+\zxswfig{0.55}{figures/part01_p008_flow1.png}{}
+
+证明三角不等式同样地需要掌握“变形”与“基本不等式”这两方面的知识，但是范围将不限于代数而必须扩展到三角。也就是说，越是能够灵活而又牢固地掌握下述预备知识：
+
+（i）基本的代数不等式，
+
+（ii）代数恒等变形的公式和技巧，
+
+（iii）三角函数中的一些基本的不等关系，
+
+（iv）三角恒等变形的公式和技巧，
+
+我们证明三角不等式的能力就越强。而证明的主要途径仍然是怎样通过适当的恒等变形归结为一些基本不等式。这也可以用图示意如下：
+
+\zxswfig{0.72}{figures/loc_p0008_191_795.png}{}
+
+下面我们就分三角与代数两方面来叙述这些预备知识。
+
+\zxswsub{1. 三角方面的知识}
+
+\zxswsub{（1）$y=\sin x$ 与 $y=\cos x$ 的值域}
+
+$y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两个常用而又基本的三角不等式：
+\[ -1 \leqslant \sin x \leqslant 1,\quad -1 \leqslant \cos x \leqslant 1. \]
+要注意的是，当 $x$ 的取值范围不是全体实数时，上述不等式还可以加强。例如，
+
+当 $-\dfrac{\pi}{2} \leqslant \alpha \leqslant x \leqslant \beta \leqslant \dfrac{\pi}{2}$ 时，
+\[ \sin\alpha \leqslant \sin x \leqslant \sin\beta; \]
+当 $0 \leqslant \alpha \leqslant x \leqslant \beta \leqslant \pi$ 时，
+\[ \cos\beta \leqslant \cos x \leqslant \cos\alpha. \]
+
+这一点，我们将在三角函数的单调性一节中再仔细讨论。这里我们先由 $\sin x$，$\cos x$ 的值域导出两个有用的命题。
+
+\textbf{命题 1}\quad
+\begin{align*}
+-\sin^2\left(\frac{\pi}{4}-\frac{b-c}{2}\right) &\leqslant \sin(ax+b)\cos(ax+c) \\
+&\leqslant \cos^2\left(\frac{\pi}{4}-\frac{b-c}{2}\right).
+\end{align*}
+
+\textbf{证明}\quad 把 $\sin(ax+b)\cos(ax+c)$ 看成是 $x$ 的函数，本命题相当于弄清这个函数的值域。作积化和差，所得结果中，一个是常数 $\sin(b-c)$，另一个是复杂自变量的正弦函数：
+\begin{align*}
+& \sin(ax+b)\cos(ax+c) \\
+&\quad = \frac{1}{2}\left[\sin(2ax+b+c)+\sin(b-c)\right].
+\end{align*}
+由正弦函数的值域知
+
+\[ -1 \leqslant \sin(2ax+b+c) \leqslant 1. \]
+于是
+\begin{align*}
+\frac{1}{2}\left[-1+\sin(b-c)\right] &\leqslant \sin(ax+b)\cos(ax+c) \\
+&\leqslant \frac{1}{2}\left[1+\sin(b-c)\right].
+\end{align*}
+又因为
+\begin{align*}
+-1+\sin(b-c) &= \cos\left(\frac{\pi}{2}-b+c\right)-1 \\
+&= -2\sin^2\left(\frac{\pi}{4}-\frac{b-c}{2}\right), \\
+1+\sin(b-c) &= 1+\cos\left(\frac{\pi}{2}-b+c\right) \\
+&= 2\cos^2\left(\frac{\pi}{4}-\frac{b-c}{2}\right),
+\end{align*}
+所以原式得证。
+
+注意，在这个证明中，除了用到了正弦函数的值域外，还用到了三角恒等变形的手段。
+
+要求函数 $y=\sin(ax+b)\sin(ax+c)$，$y=\cos(ax+b)\cos(ax+c)$ 等的值域，当然可以仿照这个证明的方法类似地解决。也可以利用余角的诱导公式，化成可以直接利用这个命题的形式。
+
+\textbf{命题 2}\quad （1）当 $\alpha_1$，$\alpha_2$，$\alpha_3 \in [0,\ \pi]$ 时，有
+\[ \sin\alpha_1+\sin\alpha_2+\sin\alpha_3 \leqslant 3\sin\frac{\alpha_1+\alpha_2+\alpha_3}{3}; \]
+（2）当 $\alpha_1$，$\alpha_2$，$\alpha_3 \in \left[-\dfrac{\pi}{2},\ \dfrac{\pi}{2}\right]$ 时，有
+\[ \cos\alpha_1+\cos\alpha_2+\cos\alpha_3 \leqslant 3\cos\frac{\alpha_1+\alpha_2+\alpha_3}{3}. \]
+
+\textbf{证明}\quad （1）
+\begin{align*}
+& \sin\alpha_1+\sin\alpha_2+\sin\alpha_3+\sin\frac{\alpha_1+\alpha_2+\alpha_3}{3} \\
+&\quad = 2\sin\frac{\alpha_1+\alpha_2}{2}\cos\frac{\alpha_1-\alpha_2}{2} \\
+&\qquad + 2\sin\frac{\alpha_3+\dfrac{\alpha_1+\alpha_2+\alpha_3}{3}}{2} \\
+&\qquad \times \cos\frac{\alpha_3-\dfrac{\alpha_1+\alpha_2+\alpha_3}{3}}{2} \\
+&\quad \leqslant 2\left(\sin\frac{\alpha_1+\alpha_2}{2}+\sin\frac{\alpha_1+\alpha_2+4\alpha_3}{6}\right) \\
+&\quad = 4\sin\frac{\dfrac{\alpha_1+\alpha_2}{2}+\dfrac{\alpha_1+\alpha_2+4\alpha_3}{6}}{2} \\
+&\qquad \times \cos\frac{\dfrac{\alpha_1+\alpha_2}{2}-\dfrac{\alpha_1+\alpha_2+4\alpha_3}{6}}{2} \\
+&\quad \leqslant 4\sin\frac{\alpha_1+\alpha_2+\alpha_3}{3}.
+\end{align*}
+\[ \therefore\quad \sin\alpha_1+\sin\alpha_2+\sin\alpha_3 \leqslant 3\sin\frac{\alpha_1+\alpha_2+\alpha_3}{3}. \]
+
+这个证明中，在变形时运用了添补助项的技巧，还利用 $\cos x$ 的值域对原不等式的左边进行了适当的“放大”。具体地讲，是这样进行的：
+\begin{align*}
+& \because\quad \cos\frac{\alpha_1-\alpha_2}{2} \leqslant 1,\quad \sin\frac{\alpha_1+\alpha_2}{2} \geqslant 0, \\
+& \therefore\quad \sin\frac{\alpha_1+\alpha_2}{2}\cos\frac{\alpha_1-\alpha_2}{2} \leqslant \sin\frac{\alpha_1+\alpha_2}{2},
+\end{align*}
+等等。关于不等式的放缩，后面还要叙述（见 28 页）。
+
+（2）可仿照（1）证明。
+
+在证明的过程中可以看出，等号仅当 $\alpha_1=\alpha_2=\alpha_3$ 时成立。这一点留给读者讨论。
+
+当我们熟悉了凸函数理论之后，只要注意到 $\sin x$ 在 $(0,\ \pi)$ 凹，$\cos x$ 在 $\left(-\dfrac{\pi}{2},\ \dfrac{\pi}{2}\right)$ 凹，就很容易得出并推广这两个不等式（见 89 页）。
+
+有许多 $\triangle ABC$ 中的不等式，可以归结为应用命题 2。
+
+\textbf{[例 2]}\quad 求证，在 $\triangle ABC$ 中，如果 $m \geqslant 1$，那么
+\[ \sin\frac{A}{m}+\sin\frac{B}{m}+\sin\frac{C}{m} \leqslant 3\sin\frac{\pi}{3m}. \]
+等号当且仅当 $A=B=C=\dfrac{\pi}{3}$ 时成立。
+
+\textbf{证明}\quad $\because\quad m \geqslant 1$，
+\[ \therefore\quad \frac{A}{m},\ \frac{B}{m},\ \frac{C}{m} \in (0,\ \pi), \]
+由命题 2 有
+\begin{align*}
+\sin\frac{A}{m}+\sin\frac{B}{m}+\sin\frac{C}{m} &\leqslant 3\sin\frac{\dfrac{A}{m}+\dfrac{B}{m}+\dfrac{C}{m}}{3} \\
+&= 3\sin\frac{\pi}{3m}.
+\end{align*}
+
+\zxswsub{（2）三角函数的符号}
+
+各个三角函数值在每个象限内的符号如下图。
+
+\zxswfig{0.78}{figures/part01_p012_signs.png}{}
+
+这些实际上是一些条件三角不等式。例如当 $\alpha$ 在第一象限，即
+\[ 2k\pi < \alpha < 2k\pi + \frac{\pi}{2}\quad (k \text{ 是整数}) \]
+时，有 $\sin\alpha > 0$，$\cos\alpha > 0$，$\tg\alpha > 0$，$\ctg\alpha > 0$，等等。
+
+\textbf{[例 3]}\quad 求证，在 $\triangle ABC$ 中，
+\[ \cos A + \cos B + \cos C > 1. \]
+
+\textbf{证明}\quad 由恒等变形，可得
+\begin{align*}
+& \cos A + \cos B + \cos C \\
+&\quad = 2\cos\frac{A+B}{2}\cos\frac{A-B}{2} - 2\cos^2\frac{A+B}{2} + 1 \\
+&\quad = 2\cos\frac{A+B}{2}\left(\cos\frac{A-B}{2} - \cos\frac{A+B}{2}\right) + 1 \\
+&\quad = 1 + 4\cos\frac{A+B}{2}\sin\frac{A}{2}\sin\frac{B}{2} \\
+&\quad = 1 + 4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}. \tag{*}
+\end{align*}
+
+因为 $A$、$B$、$C$ 是 $\triangle ABC$ 的内角，所以 $\dfrac{A}{2}$，$\dfrac{B}{2}$，$\dfrac{C}{2}$ 是锐角，从而
+\begin{gather*}
+\sin\frac{A}{2} > 0,\quad \sin\frac{B}{2} > 0,\quad \sin\frac{C}{2} > 0. \\
+\therefore\quad \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} > 0, \\
+\therefore\quad \cos A + \cos B + \cos C > 1.
+\end{gather*}
+
+从 $(*)$ 这个式子看，$\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 可以趋于 $0$ 而达不到 $0$，所以 $\cos A + \cos B + \cos C$ 可以趋于 $1$ 而达不到 $1$。趋于 $1$ 的条件是 $A$、$B$、$C$ 中至少有一趋于 $0$。本题是说 $\cos A + \cos B + \cos C$ 有下界 $1$ 但没有最小值。那么它有没有最大值？这也就是问 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 有没有最大值。这个问题放到后面去解决。
+
+\zxswsub{（3）三角函数的单调性}
+
+三角函数的单调性知识可以参考中学课本。这个知识有两方面的用途。一方面，单调性根据其定义就是条件不等式。例如，$y=\sin x$ 在 $\left[-\dfrac{\pi}{2},\ \dfrac{\pi}{2}\right]$ 中是增函数，这就是
+
+如果 $-\dfrac{\pi}{2} \leqslant x < y \leqslant \dfrac{\pi}{2}$，那么
+\[ \sin x < \sin y; \]
+又如，$y=\ctg x$ 在 $(0,\ \pi)$ 中是减函数，这就是，如果
+\[ 0 < x < y < \pi, \]
+那么 $\ctg x > \ctg y$。
+
+另一方面，当自变量有限制时，三角函数的值域往往要改变。借助单调性可以搞清某些三角函数式的取值范围。
+
+\textbf{[例 4]}\quad 求证，如果 $\alpha$ 是锐角，那么
+\[ \frac{1}{2} < \frac{\sqrt{3}}{2}\sin\alpha + \frac{1}{2}\cos\alpha \leqslant 1. \]
+
+\textbf{证明}\quad
+\begin{align*}
+\frac{\sqrt{3}}{2}\sin\alpha + \frac{1}{2}\cos\alpha &= \sin\alpha\cos\frac{\pi}{6} + \sin\frac{\pi}{6}\cos\alpha \\
+&= \sin\left(\alpha+\frac{\pi}{6}\right),
+\end{align*}
+如果 $\alpha$ 没有限制，则
+\[ -1 \leqslant \sin\left(\alpha+\frac{\pi}{6}\right) \leqslant 1. \]
+但现在 $0 < \alpha < \dfrac{\pi}{2}$，所以
+\[ y = \sin\left(\alpha+\frac{\pi}{6}\right) \]
+的值域并不一定是 $[-1,\ 1]$。我们利用单调性来讨论。
+
+因为 $0 < \alpha < \dfrac{\pi}{2}$，所以
+\[ \frac{\pi}{6} < \alpha+\frac{\pi}{6} < \frac{2}{3}\pi. \]
+
+当 $\dfrac{\pi}{6} < \alpha+\dfrac{\pi}{6} \leqslant \dfrac{\pi}{2}$ 时，$\sin\left(\alpha+\dfrac{\pi}{6}\right)$ 是增函数，所以
+\[ \frac{1}{2} = \sin\frac{\pi}{6} < \sin\left(\alpha+\frac{\pi}{6}\right) \leqslant \sin\frac{\pi}{2} = 1. \]
+
+当 $\dfrac{\pi}{2} \leqslant \alpha+\dfrac{\pi}{6} < \dfrac{2\pi}{3}$ 时，$\sin\left(\alpha+\dfrac{\pi}{6}\right)$ 是减函数，所以
+\[ \frac{\sqrt{3}}{2} = \sin\frac{2\pi}{3} < \sin\left(\alpha+\frac{\pi}{6}\right) \leqslant \sin\frac{\pi}{2} = 1. \]
+
+综合起来，有
+\[ \frac{1}{2} < \frac{\sqrt{3}}{2}\sin\alpha + \frac{1}{2}\cos\alpha \leqslant 1.\quad (\alpha \text{ 是锐角}) \]
+
+上面是先划分单调区间，再依各单调区间分情况讨论得到 $\sin\left(\alpha+\dfrac{\pi}{6}\right)$ 的取值范围。这一题的结论从单位圆上看更加直观一些（图 1）。但其本质仍然是利用了 $\sin x$ 的单调性。在单位圆上我们是这样看的：
+
+设有 $P_1\left(\dfrac{\sqrt{3}}{2},\ \dfrac{1}{2}\right)$，$P_2\left(-\dfrac{1}{2},\ \dfrac{\sqrt{3}}{2}\right)$，则
+\[ \angle xOP_1 = \frac{\pi}{6},\quad \angle xOP_2 = \frac{2\pi}{3} = \frac{\pi}{6}+\frac{\pi}{2}, \]
+于是 $\alpha+\dfrac{\pi}{6}$ 的终边 $OP$ 位于直角 $\angle P_1OP_2$ 内。
+
+当 $P$ 沿单位圆从 $P_1$ 运动到 $(0,\ 1)$，$\alpha+\dfrac{\pi}{6}$ 由锐角 $\dfrac{\pi}{6}$ 增大到直角 $\dfrac{\pi}{2}$，$\sin\left(\alpha+\dfrac{\pi}{6}\right)$ 由 $\dfrac{1}{2}$ 增大到 $1$；当 $P$ 从 $(0,\ 1)$ 继续运动到 $P_2$，$\alpha+\dfrac{\pi}{6}$ 由直角 $\dfrac{\pi}{2}$ 增大到钝角 $\dfrac{2\pi}{3}$，$\sin\left(\alpha+\dfrac{\pi}{6}\right)$ 由 $1$ 减少到 $\dfrac{\sqrt{3}}{2}$。因为 $\dfrac{1}{2} < \dfrac{\sqrt{3}}{2}$，所以
+\[ \frac{1}{2} \leqslant \sin\left(\alpha+\frac{\pi}{6}\right) \leqslant 1. \]
+
+\zxswfig{0.32}{figures/loc_p0016_616_165.png}{}
+
+考虑到 $\alpha \neq 0$，有
+\[ \frac{1}{2} < \sin\left(\alpha+\frac{\pi}{6}\right) \leqslant 1. \]
+
+这个结论可以推广。即如果把 $\dfrac{\pi}{6}$ 换成锐角 $\alpha_0$，显然上述过程仍然成立。我们只要设 $P_1(\cos\alpha_0,\ \sin\alpha_0)$，$P_2(\sin\alpha_0,\ \cos\alpha_0)$，当 $P$ 在 $\overset{\frown}{P_1P_2}$ 上运动，其纵坐标由 $\sin\alpha_0$ 增大到 $1$，再减小到 $\cos\alpha_0$。所以，一般地有
+
+如果 $\alpha$，$\alpha_0$ 是锐角，那么
+\[ \min(\sin\alpha_0,\ \cos\alpha_0) < \sin(\alpha+\alpha_0) \leqslant 1. \]
+其中 $\min(a,\ b)$ 表示 $a$、$b$ 中较小的一个。更一般些，有
+
+\textbf{命题 3}\quad 如果 $x$，$x_0 \in I \cup III$ 或 $x$，$x_0 \in II \cup IV$，那么
+\[ \min\left(|\sin x_0|,\ |\cos x_0|\right) < \left|\sin(x+x_0)\right| \leqslant 1. \]
+其中 $I$、$II$、$III$、$IV$ 分别表示第 $I$、$II$、$III$、$IV$ 象限的角的集合。
+
+\textbf{证明}\quad 可令
+\[ x = k\pi+\alpha,\quad x_0 = l\pi+\alpha_0, \]
+或
+\[ x = k\pi-\alpha,\quad x_0 = l\pi-\alpha_0, \]
+其中 $\alpha$，$\alpha_0$ 是锐角。把
+\begin{gather*}
+|\sin x_0| = \sin\alpha_0,\quad |\cos x_0| = \cos\alpha_0, \\
+|\sin(x+x_0)| = \sin(\alpha+\alpha_0),
+\end{gather*}
+代入上述 $\alpha$，$\alpha_0$ 是锐角的情形，命题就得证了。
+
+\textbf{[例 5]}\quad 求证，当 $\alpha \in I \cup III$ 时，
+\[ \left|\sin\left(\alpha+\frac{\pi}{4}\right)\right| > \frac{\sqrt{2}}{2}. \]
+
+\textbf{证明}\quad 由命题 3，
+\[ \left|\sin\left(\alpha+\frac{\pi}{4}\right)\right| > \min\left(\cos\frac{\pi}{4},\ \sin\frac{\pi}{4}\right) = \frac{\sqrt{2}}{2}. \]
+
+由于连续单调函数的反函数仍然是单调函数，因此，单调性往往还可以反过来应用。即由三角函数的不等式可以推出自变量的不等式。
+
+\textbf{[例 6]}\quad 求证，如果
+\[ 0 < x,\ y < \frac{\pi}{2},\quad \tg x = 3\tg y, \]
+那么 $x-y \leqslant \dfrac{\pi}{6}$。
+
+等号当且仅当 $x=\dfrac{\pi}{3}$，$y=\dfrac{\pi}{6}$ 时成立。
+
+\textbf{证明}\quad 因为 $\tg x = 3\tg y > \tg y$，所以由 $\tg x$ 在 $\left(0,\ \dfrac{\pi}{2}\right)$ 上是增函数，得 $x > y$。从而 $x-y$ 是锐角。为了证明 $x-y \leqslant \dfrac{\pi}{6}$ 只需证明
+
+\[ \tg(x-y) \leqslant \tg\frac{\pi}{6}. \]
+为此，先要变形，以便把其他的已知条件也用上。
+\[ \tg(x-y) = \frac{\tg x - \tg y}{1 + \tg x \tg y} = \frac{2\tg y}{1 + 3\tg^2 y}. \]
+问题归结为证明
+\[ \frac{2\tg y}{1 + 3\tg^2 y} \leqslant \tg\frac{\pi}{6} = \frac{1}{\sqrt{3}}. \]
+因为 $1 + 3\tg^2 y > 0$，问题归结为证明
+\[ 3\tg^2 y - 2\sqrt{3}\tg y + 1 \geqslant 0, \]
+即 $(\sqrt{3}\tg y - 1)^2 \geqslant 0$（等号仅当 $y = \dfrac{\pi}{6}$ 时成立）。
+
+因为“实数的平方大于等于零”是基本不等式，而且上述每一步都可逆，所以原不等式得证。
+
+如同例 1 一样，在熟悉了 $x^2+y^2 \geqslant 2xy$ 的情况下，这里的配方变形也可免去，而由 $1 + 3\tg^2 y \geqslant 2\sqrt{3}\tg y$ 立刻得到
+\begin{align*}
+\tg(x-y) &= \frac{2\tg y}{1 + 3\tg^2 y} \leqslant \frac{2\tg y}{2\sqrt{3}\tg y} \\
+&= \frac{1}{\sqrt{3}} = \tg\frac{\pi}{6}.
+\end{align*}
+从而原不等式得证。
+
+本例还可以给出更简洁的证法。
+
+\textbf{证明}\quad
+\[ \frac{\sin(x-y)}{\sin(x+y)} = \frac{\tg x - \tg y}{\tg x + \tg y} = \frac{3\tg y - \tg y}{3\tg y + \tg y} = \frac{1}{2}. \]
+\begin{gather*}
+\because\quad 0 < \sin(x+y) \leqslant 1, \\
+\therefore\quad \sin(x-y) \leqslant \frac{1}{2} = \sin\frac{\pi}{6}. \\
+\therefore\quad x-y \leqslant \frac{\pi}{6}.
+\end{gather*}
+
+\zxswsub{（4）三个重要的不等式}
+
+\textbf{命题 4}\quad 如果
+\[ 0 \leqslant x < \frac{\pi}{2}, \]
+那么 $\sin x \leqslant x \leqslant \tg x$。
+
+等号当且仅当 $x = 0$ 时成立，其中 $x$ 以弧度为单位。
+
+这个不等式的证明可以看中学课本。这是一个把 $x$ 的三角函数与 $x$ 联系起来的重要不等式。在本书中的第三章，我们还要用微积分的方法推广 $\sin x \leqslant x$ 这个不等式。
+
+\textbf{[例 7]}\quad 求证，如果
+\[ 0 \leqslant x < \frac{\pi}{2}, \]
+那么 $\sin x \geqslant x\left(1 - \dfrac{x^2}{4}\right)$。
+
+\textbf{证明}\quad
+\begin{align*}
+\sin x &= 2\tg\frac{x}{2}\cos^2\frac{x}{2} = 2\tg\frac{x}{2}\left(1 - \sin^2\frac{x}{2}\right) \\
+&\geqslant 2\cdot\frac{x}{2}\left[1 - \left(\frac{x}{2}\right)^2\right] = x\left(1 - \frac{x^2}{4}\right).
+\end{align*}
+
+\textbf{[例 8]}\quad 求证，如果
+\[ x \in \left(0,\ \frac{\pi}{2}\right), \]
+那么 $\sin(\cos x) < \cos(\sin x)$。
+
+\textbf{证明}\quad 先把 $\cos x$ 看成自变量。因为
+\[ 0 < \cos x < 1 < \frac{\pi}{2}, \]
+所以由命题 4，有
+\[ \sin(\cos x) < \cos x. \]
+由于余弦函数在 $\left(0,\ \dfrac{\pi}{2}\right)$ 上是减函数，对 $\sin x < x$ 两边取余弦函数有
+\[ \cos x < \cos(\sin x). \]
+综合起来，有 $\sin(\cos x) < \cos(\sin x)$。
+
+值得注意的是，取消 $x$ 为锐角的限制后，这个不等式仍然成立。这一点我们放到命题 6 后去讨论。
+
+\textbf{命题 5}\quad 当 $n$ 是自然数时，
+\begin{align*}
+& \left|\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_n)\right| \\
+&\quad \leqslant |\sin\alpha_1| + |\sin\alpha_2| + \cdots + |\sin\alpha_n|.
+\end{align*}
+
+\textbf{证明}\quad 用数学归纳法证。$n = 1$ 时命题显然成立。
+
+（1）当 $n = 2$ 时，
+\begin{align*}
+|\sin(\alpha_1+\alpha_2)| &= |\sin\alpha_1\cos\alpha_2 + \cos\alpha_1\sin\alpha_2| \\
+&\leqslant |\sin\alpha_1|\cdot|\cos\alpha_2| + |\cos\alpha_1|\cdot|\sin\alpha_2| \\
+&\leqslant |\sin\alpha_1| + |\sin\alpha_2|.
+\end{align*}
+
+（2）设 $n = k$ 时命题成立，即
+\begin{align*}
+& |\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_k)| \\
+&\quad \leqslant |\sin\alpha_1| + |\sin\alpha_2| + \cdots + |\sin\alpha_k|,
+\end{align*}
+则
+\begin{align*}
+& |\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_k + \alpha_{k+1})| \\
+&\quad \leqslant |\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_k)| + |\sin\alpha_{k+1}| \\
+&\quad \leqslant |\sin\alpha_1| + |\sin\alpha_2| + \cdots + |\sin\alpha_k| + |\sin\alpha_{k+1}|.
+\end{align*}
+
+即 $n = k + 1$ 时命题也成立。于是命题得证。
+
+\textbf{推论}\quad 当 $n$ 是自然数时，
+\[ |\sin n\alpha| \leqslant n|\sin\alpha|. \]
+
+\textbf{证明}\quad 在命题 5 中，设 $\alpha_1 = \alpha_2 = \cdots = \alpha_n = \alpha$，即可得证。
+
+\textbf{[例 9]}\quad 求证，如果 $m$、$n$ 是自然数，那么
+\[ \left|\frac{\cos mA\cos nB - \cos nA\cos mB}{\cos A - \cos B}\right| \leqslant |m^2 - n^2|. \]
+
+\textbf{证明}\quad 为了要在左边化去 $A$、$B$，得出 $m+n$，$m-n$，我们先把左边的分子变形。
+\begin{align*}
+& |\cos mA\cos nB - \cos nA\cos mB| \\
+&\quad = \frac{1}{2}\big|\cos(mA+nB) + \cos(mA-nB) \\
+&\qquad - \cos(nA+mB) - \cos(nA-mB)\big| \\
+&\quad = \frac{1}{2}\big|\cos(mA+nB) - \cos(nA+mB) \\
+&\qquad + \cos(mA-nB) - \cos(nA-mB)\big| \\
+&\quad = \Big|\sin\left[(m+n)\frac{A+B}{2}\right]\sin\left[(n-m)\frac{A-B}{2}\right] \\
+&\qquad + \sin\left[(m+n)\frac{A-B}{2}\right]\sin\left[(n-m)\frac{A+B}{2}\right]\Big| \\
+&\quad \leqslant \left|\sin(m+n)\frac{A+B}{2}\right|\cdot\left|\sin(n-m)\frac{A-B}{2}\right| \\
+&\qquad + \left|\sin(m+n)\frac{A-B}{2}\right|\cdot\left|\sin(n-m)\frac{A+B}{2}\right|
+\end{align*}
+由命题 5 的推论，知
+
+原不等式左边
+\[ \leqslant \frac{2(m+n)|m-n|\left|\sin\dfrac{A+B}{2}\sin\dfrac{A-B}{2}\right|}{2\left|\sin\dfrac{A+B}{2}\sin\dfrac{A-B}{2}\right|} = |m^2 - n^2|. \]
+
+通过以上一些例子，读者可以看出，不少三角不等式最后都可以归结为少数几个基本的不等关系。而熟练地运用有关的三角恒等式，则可以起到“穿针引线”、综合运用不等关系的作用。下面我们再举一些例子。
+
+\textbf{[例 10]}\quad 求证
+
+（1）$-\sqrt{2} \leqslant \sin x \pm \cos x \leqslant \sqrt{2}$；
+
+（2）$1 \leqslant |\sin x| + |\cos x| \leqslant \sqrt{2}$。
+
+\textbf{证明}\quad （1）$\sin x \pm \cos x = \sqrt{2}\sin\left(x \pm \dfrac{\pi}{4}\right)$
+
+\begin{gather*}
+\because\quad -1 \leqslant \sin\left(x \pm \frac{\pi}{4}\right) \leqslant 1, \\
+\therefore\quad -\sqrt{2} \leqslant \sin x \pm \cos x \leqslant \sqrt{2}.
+\end{gather*}
+
+（2）这一小题可以用讨论的办法去掉绝对值符号，从而归成上一小题的形式。但如果用平方的办法去掉绝对值符号，就可以免去繁复的讨论：
+
+\begin{align*}
+\because\quad (|\sin x| + |\cos x|)^2 &= 1 + 2|\sin x||\cos x| \\
+&= 1 + |\sin 2x|,
+\end{align*}
+
+而且 $0 \leqslant |\sin 2x| \leqslant 1$，
+\begin{gather*}
+\therefore\quad 1 \leqslant (|\sin x| + |\cos x|)^2 \leqslant 2, \\
+\therefore\quad 1 \leqslant |\sin x| + |\cos x| \leqslant \sqrt{2}.
+\end{gather*}
+
+本例可以推广成两个很有用的结论：
+
+\textbf{命题 6}\quad 如果 $x$、$a$、$b$ 是实数，那么
+
+（1）$-\sqrt{a^2+b^2} \leqslant a\cos x + b\sin x \leqslant \sqrt{a^2+b^2}$；
+
+（2）$\min(|a|,\ |b|) \leqslant |a\cos x| + |b\sin x| \leqslant \sqrt{a^2+b^2}$。
+
+\textbf{证明}\quad （1）证明与例 10 类似，这里从略。
+
+（2）设 $\sin\alpha = \dfrac{|a|}{\sqrt{a^2+b^2}}$，$\cos\alpha = \dfrac{|b|}{\sqrt{a^2+b^2}}$，$\alpha$ 是锐角。则
+\begin{align*}
+& |a\cos x| + |b\sin x| \\
+&\quad = \sqrt{a^2+b^2}\left(|\sin\alpha\cos x| + |\cos\alpha\sin x|\right).
+\end{align*}
+
+因为，当 $x$、$y$ 同号时，有 $|x| + |y| = |x+y|$，当 $x$，$y$ 异号时，有 $|x| + |y| = |x-y|$，所以
+\begin{align*}
+& \frac{|a\cos x| + |b\sin x|}{\sqrt{a^2+b^2}} =
+\begin{cases}
+|\sin(x+\alpha)|, & x \in I \cup III, \\
+|\sin(x-\alpha)|, & x \in II \cup IV
+\end{cases} \\
+&\quad =
+\begin{cases}
+|\sin(x+\alpha)|, & x,\ \alpha \in I \cup III, \\
+\left|\sin\left[\left(x-\dfrac{\pi}{2}\right)+\left(\dfrac{\pi}{2}-\alpha\right)\right]\right|, & x-\dfrac{\pi}{2},\ \dfrac{\pi}{2}-\alpha \in I \cup III.
+\end{cases}
+\end{align*}
+
+由命题 3，
+\begin{align*}
+1 &\geqslant \frac{|a\cos x| + |b\sin x|}{\sqrt{a^2+b^2}} \\
+&\geqslant \min\left(|\sin\alpha|,\ |\cos\alpha|,\ \left|\sin\left(\frac{\pi}{2}-\alpha\right)\right|,\ \left|\cos\left(\frac{\pi}{2}-\alpha\right)\right|\right) \\
+&= \min(|\sin\alpha|,\ |\cos\alpha|) \\
+&= \min\left(\frac{|a|}{\sqrt{a^2+b^2}},\ \frac{|b|}{\sqrt{a^2+b^2}}\right) \\
+&= \frac{1}{\sqrt{a^2+b^2}}\min(|a|,\ |b|).
+\end{align*}
+于是命题得证。
+
+这个结论有明显的几何意义：椭圆
+\[ \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \]
+上任意一点到两坐标轴的距离之和，小于等于两轴顶点的距离，大于等于半短轴。
+
+命题 6 是用途很广的，它可以用来求不少三角函数式的值域。
+
+\textbf{[例 11]}\quad 求证，
+\begin{align*}
+& \frac{a+c}{2} - \frac{1}{2}\sqrt{(a-c)^2+b^2} \leqslant a\cos^2 x + b\cos x\sin x + c\sin^2 x \\
+&\qquad \leqslant \frac{a+c}{2} + \frac{1}{2}\sqrt{(a-c)^2+b^2}.
+\end{align*}
+
+\textbf{证明}\quad 用倍角公式可得
+\begin{align*}
+& a\cos^2 x + b\cos x\sin x + c\sin^2 x \\
+&\quad = a\cdot\frac{1+\cos 2x}{2} + \frac{1}{2}b\sin 2x + c\cdot\frac{1-\cos 2x}{2} \\
+&\quad = \frac{a+c}{2} + \frac{b}{2}\sin 2x + \frac{a-c}{2}\cos 2x.
+\end{align*}
+
+由命题 6（1），可以得出
+\begin{align*}
+& -\frac{\sqrt{b^2+(a-c)^2}}{2} \leqslant \frac{b}{2}\sin 2x + \frac{a-c}{2}\cos 2x \\
+&\qquad \leqslant \frac{\sqrt{b^2+(a-c)^2}}{2}.
+\end{align*}
+
+于是本例得证。
+
+\textbf{[例 12]}\quad 求证，
+\begin{align*}
+2\sin^2\left(\frac{\pi}{4}-\frac{\sqrt{2}}{2}\right) &\leqslant \cos(\sin x) - \sin(\cos x) \\
+&\leqslant 2\sin^2\left(\frac{\pi}{4}+\frac{\sqrt{2}}{2}\right).
+\end{align*}
+
+\textbf{证明}\quad
+\begin{align*}
+& \cos(\sin x) - \sin(\cos x) \\
+&\quad = \cos(\sin x) - \cos\left(\frac{\pi}{2}-\cos x\right) \\
+&\quad = 2\sin\left(\frac{\pi}{4}-\frac{\cos x+\sin x}{2}\right) \\
+&\qquad \times \sin\left(\frac{\pi}{4}-\frac{\cos x-\sin x}{2}\right).
+\end{align*}
+
+由例 10（1）知
+\begin{gather*}
+-\sqrt{2} \leqslant \cos x \pm \sin x \leqslant \sqrt{2}, \\
+\therefore\quad \frac{\pi}{4}-\frac{\sqrt{2}}{2} \leqslant \frac{\pi}{4}-\frac{\cos x \pm \sin x}{2} \leqslant \frac{\pi}{4}+\frac{\sqrt{2}}{2}.
+\end{gather*}
+
+因为 $0 < \dfrac{\pi}{4}-\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{4}+\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{2}$，正弦函数在 $\left[0,\ \dfrac{\pi}{2}\right]$ 上是增函数，所以
+\begin{align*}
+2\sin^2\left(\frac{\pi}{4}-\frac{\sqrt{2}}{2}\right) &\leqslant \cos(\sin x) - \sin(\cos x) \\
+&\leqslant 2\sin^2\left(\frac{\pi}{4}+\frac{\sqrt{2}}{2}\right).
+\end{align*}
+
+这里给出了当 $x$ 是任意角时，有
+\begin{align*}
+\cos(\sin x) &\geqslant \sin(\cos x) + 2\sin^2\left(\frac{\pi}{4}-\frac{\sqrt{2}}{2}\right) \\
+&\approx \sin(\cos x) + 0.0122 > \sin(\cos x).
+\end{align*}
+
+所以，本例不仅是例 8 的推广，而且是例 8 的加强。
+
+\zxswsub{（5）三角形中的恒等式与不等式}
+
+三角形中的边、角不等式的证明有很多特殊之处，本书第二章还要作专门的讨论。这里只提出一些有用的基本知识。关于三角形中的恒等式，可以参见拙编《三角恒等式及应用》（上海教育出版社 1982 年版）；这里只把三角形中最基本的内角与边的不等关系列举如下：对于 $\triangle ABC$ 来说，
+
+（i）两边之和大于第三边，两边之差（的绝对值）小于第三边。从而有 $a+b > c > |a-b|$，等等。
+
+（ii）大角对大边，小边对小角。从而有 $(A-B)(a-b) > 0$，等等。
+
+（iii）每个内角小于 $\pi$，至多有一个内角大于 $\dfrac{\pi}{2}$，至少有一个内角不大于 $\dfrac{\pi}{3}$，同时至少有一个内角不小于 $\dfrac{\pi}{3}$。
+
+（iv）如果 $\triangle ABC$ 是锐角三角形，那么至多有一个内角小于 $\dfrac{\pi}{4}$，至少有两个内角不小于 $\dfrac{\pi}{4}$。
+
+（v）$\triangle ABC$ 是锐角三角形的充要条件是，它的任意两角之和大于第三角。从而有，在 $\triangle ABC$ 中，
+\begin{gather*}
+A < \frac{\pi}{2},\quad B < \frac{\pi}{2},\quad C < \frac{\pi}{2} \Leftrightarrow A+B > C, \\
+B+C > A,\quad C+A > B.
+\end{gather*}
+
+\textbf{证明}\quad “$\Rightarrow$”：如果 $A+B \leqslant C$，那么 $\pi = A+B+C \leqslant 2C$，
+\[ C \geqslant \frac{\pi}{2}, \]
+这与已知矛盾。
+\[ \therefore\quad A+B > C. \]
+同理，$B+C > A$，$C+A > B$。
+
+“$\Leftarrow$”：$2C < A+B+C = \pi$，
+\[ \therefore\quad C < \frac{\pi}{2}, \]
+同理，$A < \dfrac{\pi}{2}$，$B < \dfrac{\pi}{2}$。
+
+\textbf{[例 13]}\quad 证明，如果在 $\triangle ABC$ 中，
+\[ \frac{\pi}{2} \neq A \geqslant B \geqslant C, \]
+那么 $|\tg A| \geqslant \tg B \geqslant \tg C$。
+
+\textbf{证明}\quad 如果
+\[ A < \frac{\pi}{2}, \]
+由 $y = \tg x$ 的单调性立刻可得
+\[ \tg A \geqslant \tg B \geqslant \tg C. \]
+比较麻烦的是
+\[ A > \frac{\pi}{2} \]
+的情况。这时 $C \leqslant B < \dfrac{\pi}{2}$，所以 $\tg B \geqslant \tg C$。只要证明 $|\tg A| = -\tg A \geqslant \tg B$ 即可。而在 $\triangle ABC$ 中，恒有
+\[ \tg A + \tg B + \tg C = \tg A \tg B \tg C, \]
+所以，
+\[ -\tg A = \tg B + \tg C + (-\tg A)\tg B \tg C > \tg B. \]
+于是得证。
+
+\textbf{[例 14]}\quad 证明：在 $\triangle ABC$ 中，
+\[ \frac{\pi}{3} \leqslant \frac{Aa+Bb+Cc}{a+b+c} < \frac{\pi}{2}, \]
+其中 $A$、$B$、$C$ 用弧度制。
+
+\textbf{证明}\quad 利用大边对大角，有
+\[ (A-B)(a-b) + (B-C)(b-c) + (C-A)(c-a) \geqslant 0, \]
+展开，得
+\[ \frac{Aa+Bb+Cc}{a+b+c} \geqslant \frac{\pi}{3}. \]
+利用两边之和大于第三边，有
+\[ A(a-b-c) + B(-a+b-c) + C(-a-b+c) < 0, \]
+展开，得
+\[ \frac{Aa+Bb+Cc}{a+b+c} < \frac{\pi}{2}. \]
+
+\textbf{[例 15]}\quad 求证，在锐角 $\triangle ABC$ 中，
+\[ \cos A + \cos B + \cos C < \sin A + \sin B + \sin C. \]
+
+\textbf{证明}\quad
+\begin{gather*}
+\because\quad A < \frac{\pi}{2}, \\
+\therefore\quad B+C \geqslant \frac{\pi}{2},\qquad \therefore\quad B \geqslant \frac{\pi}{2}-C.
+\end{gather*}
+由于 $\sin x$ 在 $\left(0,\ \dfrac{\pi}{2}\right)$ 上是增函数，所以有
+\[ \sin B > \sin\left(\frac{\pi}{2}-C\right) = \cos C, \]
+同理 $\sin C > \cos A$，$\sin A > \cos B$。
+三式相加得证。
+
+以上证明是三次缩小的结果，是不是缩小得太多了？有没有更好的办法少缩小一点，而使原不等式加强呢？在不等式的证明中，我们应该常常提出这样的问题。
+
+为了减少缩小的次数，我们作不等式两边的差，并先恒等变形：
+\begin{align*}
+& \sin A + \sin B + \sin C - \cos A - \cos B - \cos C \\
+&\quad = 2\sin\frac{A+B}{2}\cos\frac{A-B}{2} + 2\sin\frac{A+B}{2}\cos\frac{A+B}{2} \\
+&\qquad - 2\cos\frac{A+B}{2}\cos\frac{A-B}{2} - 2\sin^2\frac{A+B}{2} + 1 \\
+&\quad = 2\left(\sin\frac{A+B}{2} - \cos\frac{A+B}{2}\right) \\
+&\qquad \times \left(\cos\frac{A-B}{2} - \sin\frac{A+B}{2}\right) + 1 \\
+&\quad = 2\left(\cos\frac{C}{2} - \cos\frac{A+B}{2}\right)\left(\cos\frac{A-B}{2} - \cos\frac{C}{2}\right) + 1,
+\end{align*}
+由于是锐角三角形，所以
+\[ A-B < C < A+B, \]
+又因为余弦函数在 $(0,\ \pi)$ 是减函数，所以原不等式可加强为
+\[ \sin A + \sin B + \sin C > \cos A + \cos B + \cos C + 1. \]
+
+\zxswsub{练习题一}
+
+1. 求证，$3 + 4\cos x + \cos 2x \geqslant 0$。
+
+% <<<PART_END>>>

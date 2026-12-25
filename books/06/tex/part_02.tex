@@ -1,0 +1,508 @@
+% <<<PART_START>>> book=05 part=part_02 pdf=30-54
+\def\zxswlbl#1{{\heiti\bfseries #1}}
+\def\zxswfigpII#1#2#3{\par\noindent\begin{minipage}{\linewidth}\zxswfig{#1}{#2}{#3}\end{minipage}\par}
+\def\zxswfigpairpII#1#2#3#4{\par\noindent\begin{minipage}{\linewidth}\zxswfigpair{#1}{#2}{#3}{#4}\end{minipage}\par}
+
+有关的角平分线，并与其为三角形的内切圆圆心联系起来；外心要作有关边的垂直平分线，并与其为三角形的外接圆圆心联系起来；重心要作中线，并与其将中线分成 $2:1$ 的性质联系起来；垂心则要作高线，并与其出现的有关角相等或互余的性质联系起来。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，$G$ 为重心，$\angle A$ 为直角，求证：$GB^{2}+GC^{2}=5GA^{2}$。
+
+2. 求证三角形的垂心、重心、外心共线。
+
+3. 在 $\triangle ABC$ 中，$AD$ 是角平分线，$O$ 是内心，求证：$\dfrac{OA}{OD}=\dfrac{AB+AC}{BC}$。
+
+\zxswsub{含有二倍角的问题}
+
+\zxswlbl{[例18]}\quad 在 $\triangle ABC$ 中，$\angle B=2\angle A$，$AB=2BC$。求证：$AB^{2}=AC^{2}+BC^{2}$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AB^{2}=AC^{2}+BC^{2}$，只要证明 $\angle C$ 为直角。设法证明 $\angle C$ 与某一个直角相等，而要证明两个角相等，通常是利用全等三角形，为此，考虑如何用已知条件来构成一个直角三角形，使它与含有 $\angle C$ 的三角形全等。由于 $\angle B=2\angle A$，作 $\angle B$ 的平分线 $BD$，便得一个等腰 $\triangle ABD$（图 35），再作 $DE \perp AB$，易得 $\triangle BDE \cong \triangle BDC$，于是就能证得 $\angle C$ 为直角了。
+
+\zxswfigpII{0.33}{figures/p0030_646_713.png}{图 35}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $\angle C=90^\circ$ 也可以从三角形内角和去考虑，设法证明 $\angle C=\angle A+\angle B$，通常把 $\angle C$ 分成两个角，先使其一等于 $\angle A$，再证另一等于 $\angle B$。为此，如图 36，在 $\angle C$ 内部作 $\angle ACD=\angle A$（因为 $AB>BC$，所以 $\angle C>\angle A$）。这样，$\triangle ADC$ 成为一个等腰三角形，且 $\angle CDB=\angle ACD+\angle A=2\angle A=\angle B$，因而 $\triangle BCD$ 也是等腰三角形，于是可证得 $AD=\dfrac{1}{2}AB$，$BD=BC$，$\angle BCD=\angle B$ 了。
+
+\zxswfigpII{0.33}{figures/p0031_611_199.png}{图 36}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 要证明 $\triangle ABC$ 是直角三角形，也可以着眼于证明 $AB$ 上的中线等于 $\dfrac{1}{2}AB$，为此可作 $AB$ 上的中线 $CE$（图 37），证明 $CE=BC$ 就可以了。而要证 $CE=BC$，就要证 $\angle 1=\angle 2$，而要证 $\angle 1=\angle 2$，在 $\triangle BCE$ 中是无法解决的，还必须利用 $\angle B=2\angle A$ 的条件，构造一个含有 $\angle 1$ 的三角形，使它与 $\triangle ABC$ 全等。为此，延长 $AB$ 到 $D$，使 $BD=BE$，连结 $CD$，得 $\triangle DEC$，从证明 $\triangle DEC \cong \triangle ABC$ 着手，这里 $\triangle BCD$ 为等腰三角形，$\angle 2=2\angle D$，所以 $\angle A=\angle D$，$AC=CD$，$DE=AB$，所以不难证得 $\triangle DEC \cong \triangle ABC$，$\angle 1=\angle 2$ 了。
+
+\zxswfigpII{0.34}{figures/p0031_593_559.png}{图 37}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法四}
+
+\zxswlbl{分析与思考}\quad 要证明 $AB^{2}=AC^{2}+BC^{2}$，也就是要证明图 38 中的 $c^{2}=a^{2}+b^{2}$，这个关系式可由含有 $a$、$b$、$c$ 的等式中得到。从证法三的证题思路可知等腰 $\triangle BCD \backsim$ 等腰 $\triangle ADC$，列出比例式 $\dfrac{AD}{CD}=\dfrac{AC}{BC}$，即 $\dfrac{c+a}{b}=\dfrac{b}{a}$，$\dfrac{3a}{b}=\dfrac{b}{a}$，从而可推出 $a^{2}+b^{2}=c^{2}$。
+
+\zxswfigpII{0.35}{figures/p0032_626_167.png}{图 38}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法五}
+
+\zxswlbl{分析与思考}\quad 要证明 $a^{2}+b^{2}=c^{2}$，这个关系式也可利用角平分线的性质得到。如图 39，作 $CD$ 平分 $\angle C$，因此有 $\dfrac{AC}{BC}=\dfrac{AD}{BD}$。这里还必须求出分别用 $a$、$b$、$c$ 来表示 $AD$、$BD$ 的式子。以 $CD$ 为轴，将 $\triangle CDB$ 翻折，得 $\triangle CDE$，那么 $\triangle CDE \cong \triangle CDB$，这里 $\angle CED=\angle B=2\angle A$，又 $\angle CED=\angle A+\angle EDA$。从而可证得 $\angle EDA=\angle A$，$AE=ED=BD$，设 $AB=c=2a$，$AC=b$，$BC=a$，则 $BD=b-a$，而 $AD=AB-BD=2a-(b-a)=3a-b$，代入上面的比例式，再利用比例性质，就可得到要证的结论。
+
+\zxswfigpII{0.33}{figures/p0032_674_442.png}{图 39}
+
+\zxswlbl{证明}\quad 从略。
+
+这个例题要证的结论是一个三角形为直角三角形，这里虽然介绍了五种证法，但归纳起来可从三个途径去思考：（1）证明三角形的一个角为 $90^\circ$ 或这个角与某一直角相等；（2）证明三角形一边上的中线等于这边的一半；（3）用勾股定理的逆定理证明。
+
+这个例题的已知条件中，含有两倍角关系，添辅助线的方法却有一个共同的特点，即都构造出一个含 $\angle B$ 的外角为顶角的等腰三角形。如证法一含 $\angle CDB(=\angle B)$ 的外角 $\angle ADB$ 为顶角的等腰三角形 $ADB$。证法二含 $\angle CDB(=\angle B)$ 的外角 $\angle ADC$ 为顶角的等腰三角形 $ADC$；证法三、四含 $\angle B$ 的外角 $\angle CBD$ 为顶角的等腰三角形 $CBD$；证法五含 $\angle CED(=\angle B)$ 的外角 $\angle AED$ 为顶角的等腰三角形 $AED$。因此在三角形中含有一个角是另一个角的两倍角的条件，证题时通常可按上述方法来添置辅助线。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，$\angle B=2\angle C$，$AD$ 是角平分线，求证：$AC=AB+BD$。
+
+2. 在 $\triangle ABC$ 中，$\angle B=2\angle C$，求证：$AC<2AB$。
+
+3. 在 $\triangle ABC$ 中，$\angle B=2\angle C$，$AD$ 是高，求证：$AB=CD-BD$。
+
+4. 在 $\triangle ABC$ 中，$\angle B=2\angle C$，求证：$AC^{2}=AB^{2}+BC \cdot AB$。
+
+\zxswsub{关于直角三角形问题}
+
+\zxswlbl{[例19]}\quad 如图 40，在 $\mathrm{Rt}\triangle ABC$ 中，$\angle C=90^\circ$，$E$ 为 $AC$ 的中点，$EH \perp AB$，求证：$BH^{2}-AH^{2}=BC^{2}$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $BH^{2}-AH^{2}=BC^{2}$，就是要证 $(BH+AH)(BH-AH)=BC^{2}$。也就是证 $AB(BH-AH)=BC^{2}$。作 $CD \perp AB$，由直角三角形的射影定理可知 $BC^{2}=AB \cdot BD$，所以 $BH-AH$ 必须等于 $BC$ 在 $AB$ 上的射影长 $BD$。换句话，只要证明 $BD=BH-AH$。在 $\triangle ACD$ 中，根据中位线定理的逆定理可知 $AH=HD$，所以可证得 $BD=BH-HD=BH-AH$。
+
+\zxswfigpII{0.33}{figures/p0033_601_765.png}{图 40}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 仿照证法一，也可以取 $AB$ 的中点 $M$（图 41），连结 $EM$，同样得到一个 $\mathrm{Rt}\triangle AEM$ 及其斜边上的高 $EH$，且 $EM$ 是 $\triangle ABC$ 的中位线。这时，要证 $BH^{2}-AH^{2}=BC^{2}$，就是证 $(AM+MH)^{2}-(AM-MH)^{2}=(2EM)^{2}$，也就是证 $AM \cdot MH=EM^{2}$，在 $\mathrm{Rt}\triangle EAM$ 中这个结论显然是成立的。
+
+\zxswfigpII{0.33}{figures/loc_p0034_691_252.png}{图 41}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 由于结论 $BC^{2}=BH^{2}-AH^{2}$ 是勾股定理的形式，我们可以设法构造一个直角三角形，使 $BH$ 及 $BC$、$AH$ 成为斜边及直角边。如图 42，连结 $BE$，$\triangle BCE$ 和 $\triangle BEH$ 都为直角三角形，从 $BC^{2}=BE^{2}-CE^{2}=(BH^{2}+EH^{2})-AE^{2}$ 推得结论成立。
+
+\zxswfigpII{0.33}{figures/p0034_689_677.png}{图 42}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例20]}\quad 如图 43，在 $\triangle ABC$ 中，$\angle B=2\angle C$，$AD$ 是 $BC$ 边上的高，$M$ 是 $BC$ 边的中点，求证：$DM=\dfrac{1}{2}AB$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $DM=\dfrac{1}{2}AB$，从图 43 可以知道，$\dfrac{1}{2}AB$ 是 $\mathrm{Rt}\triangle ABD$ 斜边的一半，并且等于斜边上中线的长，因此作中线 $DN$ 后，只要证明 $DM=DN$ 就可以了。连结 $MN$，得到 $\triangle DMN$，因此只要证明 $\angle NMD=\angle MND$ 就可以了。由于 $MN$ 为 $\triangle ABC$ 的中位线，所以 $MN \parallel AC$，$\angle NMD=\angle C$，于是只要证 $\angle MND=\angle C$ 了。而 $\angle MND=\angle BDN-\angle NMD=\angle BDN-\angle C$。要证明 $\angle BDN=2\angle C$，这是因为 $ND$ 是 $\mathrm{Rt}\triangle ABD$ 的中线，所以显然有 $\angle BDN=\angle B=2\angle C$ 了。
+
+\zxswfigpII{0.33}{figures/p0035_596_095.png}{图 43}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 44，仿照证法一，取 $AC$ 中点 $L$，作 $ML \parallel BA$，连结 $DL$，则 $DL$ 就是 $\mathrm{Rt}\triangle ACD$ 的中线了。这就从直角三角形斜边上中线的性质容易证明 \zxswerrata{$\angle MLD=\angle OML-\angle MDL=\angle B-\angle C=\angle C=\angle MDL$}{$\angle OML$ 应为 $\angle CML$}。
+
+\zxswfigpII{0.33}{figures/p0035_600_443.png}{图 44}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例21]}\quad 如图 45，$\odot O$ 内两弦 $AB$、$CD$ 垂直相交于 $M$，$d$ 为 $\odot O$ 的直径。求证：$MA^{2}+MB^{2}+MC^{2}+MD^{2}=d^{2}$。
+
+\zxswlbl{分析与思考}\quad 要证明 $MA^{2}+MB^{2}+MC^{2}+MD^{2}=d^{2}$，已知条件是 $AB \perp CD$，这就可从证明勾股定理着手。从结论里的 $MA^{2}+MC^{2}$ 启发我们，连结 $AC$，得直角 $\triangle AMC$，$MA^{2}+MC^{2}=AC^{2}$。又从 $AC^{2}$ 和 $d^{2}$ 启示我们，可以从以 $AC$ 为直角边，$d$ 为斜边的直角三角来考虑。因此作直径 $CE$，连结 $AE$，构成直角 $\triangle ACE$，可知 $AC^{2}+AE^{2}=d^{2}$。然后，如能证明 $AE^{2}=MB^{2}+MD^{2}$，问题就可解决了。连结 $BD$，只要证 $BD=AE$，要证 $BD=AE$，连结 $ED$，只要证 $ED \parallel AB$，因为 $\angle CDE$ 为直角，就可证得 $ED \parallel AB$。
+
+\zxswfigpII{0.27}{figures/p0035_618_657.png}{图 45}
+
+\zxswlbl{证明}\quad 从略。
+
+在题目里，含有直角三角形的已知条件，较常见的是添置两种辅助线，即斜边上的高和斜边上的中线。因为在直角 $\triangle ABC$ 中（图 46），斜边上的高为 $CD$。三边不仅存在勾股定理的关系，还有其它的关系：
+
+角的关系有
+\[\angle A=\angle BCD,\quad \angle B=\angle ACD;\]
+
+线段的关系有
+\begin{gather*}
+AC^{2}=AD \cdot AB,\quad BC^{2}=BD \cdot AB,\quad CD^{2}=AD \cdot BD,\\
+CD \cdot AB=AC \cdot BC,\quad \frac{AD}{DB}=\frac{AC^{2}}{BC^{2}}.
+\end{gather*}
+
+\zxswfigpII{0.33}{figures/p0036_666_285.png}{图 46}
+
+斜边上的中线为 $CM$，有如下一些关系：
+
+角的关系有
+\[\angle A=\angle ACM,\quad \angle B=\angle BCM;\]
+
+线段关系有
+\[CM=AM=BM=\frac{1}{2}AB.\]
+
+应该注意，在图形中直角三角形往往不是明显出现的，而蕴含在其它的条件内。为了证题需要，必须先添辅助线构成直角三角形。特别是结论具有 $c^{2}=a^{2}+b^{2}$ 的形式，更应着意寻找直角三角形，使有关线段尽可能含于直角三角形中。如例 19 证法三，例 20 的两种证法以及例 21 的证法都是按这个思路去添置辅助线的。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，$\angle C=90^\circ$，$BC>AC$，$CD$ 为高，$M$ 为 $AB$ 的中点，以 $AM$ 为直径的圆，交 $CD$ 于 $E$，求证 $AE^{2}=\dfrac{1}{2}AC^{2}$。
+
+2. 在 $\triangle ABC$ 中，高 $BD$、$CE$，又 $BC$、$DE$ 的中点分别是 $F$、$G$，求证 $DE \perp FG$。
+
+3. 在 $\triangle ABC$ 中，$\angle A=90^\circ$，以 $AB$ 为直径的圆交 $BC$ 于 $D$，过 $D$ 作切线 $DE$ 交 $AC$ 于 $E$，求证 $AE=EC$。
+
+\zxswsub{比例线段问题}
+
+\zxswlbl{[例22]}\quad 如图 47，$AE$ 为 $\triangle ABC$ 的外接圆直径，$AD$ 是 $BC$ 边上的高。求证：$AB \cdot AC=AD \cdot AE$。
+
+\zxswlbl{分析与思考}\quad 要证 $AB \cdot AC=AD \cdot AE$，就是要证 $\dfrac{AC}{AE}=\dfrac{AD}{AB}$。要证这个比例式成立，首先便得考虑 $AC$、$AD$ 与 $AE$、$AB$ 是否为两个相似三角形的对应边。因此便要找出以 $AC$、$AD$ 两线段为边的三角形，及以 $AE$、$AB$ 两线段为边的三角形，然后证明它们相似。要得到 $\triangle ACD$ 及 $\triangle ABE$，就要连结 $BE$。得到这两三角形后，证明它们相似就不难了。
+
+\zxswfigpII{0.3}{figures/p0037_612_615.png}{图 47}
+
+注：如图 48，连结 $CE$，得 $\triangle AEC$，再证明 $\triangle AEC \backsim \triangle ABD$，也可证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswfigpairpII{figures/p0038_231_184.png}{图 48}{figures/p0038_612_180.png}{图 49}
+
+\zxswlbl{[例23]}\quad 如图 49，$B$ 是 $\triangle ACF$ 中 $AC$ 边上的三等分点，过 $B$ 引射线与 $CF$ 延长线交于 $E$，与 $AF$ 交于 $D$，使 $\dfrac{ED}{DB}=\dfrac{AB}{BC}=\dfrac{2}{1}$。求证：$\dfrac{AD}{DF}=\dfrac{7}{2}$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 本题是证明线段的比例式问题。求证比例式，一般可从三个方面去解决。（1）通过证明两三角形相似，得对应线段成比例；（2）利用平行线截割定理证得比例式；（3）利用角平分线定理证得比例式。根据本题的已知条件 $\dfrac{ED}{DB}=\dfrac{AB}{BC}=\dfrac{2}{1}$，要证的结论 $\dfrac{AD}{DF}=?$ 从图形上考虑，既不存在相似三角形条件，也不存在角平分线条件，本题要想通过添辅助线来构成角平分线的条件是困难的，因此设法添置辅助线使构成相似三角形。这里，较好的方法是添平行线。但平行线要添在哪里呢？仔细分析题设和结论中的六条线段的比之后，便不难发现 $D$ 和 $B$ 都是这些线段的内分点（在 $\dfrac{AB}{BC}$ 中，$B$ 是 $AC$ 的内分点，在 $\dfrac{AD}{DF}$、$\dfrac{ED}{DB}$ 中，$D$ 是 $AF$ 和 $EB$ 的内分点），因为这些分点跟条件和结论都有关系。因此，我们便考虑过 $D$ 点或 $B$ 点作平行线。过 $D$ 点可作 $AC$ 或 $CE$ 的平行线，过 $B$ 点可作 $AF$ 或 $CE$ 的平行线，作了平行线后，证明就不难了。
+
+\zxswlbl{证明一}\quad 如图 50，过 $D$ 作 $DG \parallel AC$，交 $EC$ 于 $G$。
+
+\zxswfigpII{0.28}{figures/p0039_630_111.png}{图 50}
+
+在 $\triangle FAC$ 中，
+\[\frac{FA}{FD}=\frac{AC}{DG}=\frac{3BC}{DG} \tag{1}\]
+
+在 $\triangle EBC$ 中，
+\[\frac{BC}{DG}=\frac{EB}{ED}=\frac{3}{2} \tag{2}\]
+
+把（2）代入（1），得 $\dfrac{AF}{FD}=\dfrac{9}{2}$，
+\[\therefore\ \frac{AD}{DF}=\frac{7}{2}.\]
+
+\zxswlbl{证明二}\quad 如图 51，过 $D$ 作 $DG \parallel EC$，交 $AC$ 于 $G$。
+
+在 $\triangle BEC$ 中，
+\begin{gather*}
+\frac{BG}{GC}=\frac{BD}{DE}=\frac{1}{2},\\
+\therefore\ \frac{BC}{GC}=\frac{3}{2},
+\end{gather*}
+
+而 $BC=\dfrac{1}{3}AC$，$\therefore\ \dfrac{AC}{GC}=\dfrac{9}{2}$，
+
+\zxswfigpII{0.27}{figures/p0039_635_589.png}{图 51}
+
+在 $\triangle ACF$ 中，
+\begin{gather*}
+\frac{AF}{DF}=\frac{AC}{GC},\quad \therefore\ \frac{AF}{DF}=\frac{9}{2},\\
+\therefore\ \frac{AD}{DF}=\frac{7}{2}.
+\end{gather*}
+
+\zxswlbl{证明三}\quad 如图 52，过 $B$ 作 $BG \parallel AF$ 交 $EC$ 于 $G$。
+
+在 $\triangle CFA$ 中，
+\[\frac{AF}{BG}=\frac{AC}{BC}=\frac{3}{1}, \tag{1}\]
+
+在 $\triangle EBG$ 中，
+\[\frac{BG}{DF}=\frac{EB}{ED}=\frac{3}{2}, \tag{2}\]
+
+\zxswfigpII{0.27}{figures/p0040_705_134.png}{图 52}
+
+（1）式 $\times$（2）式，得
+\[\frac{AF}{DF}=\frac{9}{2},\quad \therefore\ \frac{AD}{DF}=\frac{7}{2}.\]
+
+\zxswlbl{证明四}\quad 如图 53，过 $B$ 作 $BG \parallel CE$ 交 $AF$ 于 $G$。
+
+$\because\ \triangle EFD \backsim \triangle BGD$，
+
+\zxswfigpII{0.27}{figures/p0040_709_423.png}{图 53}
+
+$\therefore\ \dfrac{DF}{DG}=\dfrac{ED}{DB}=\dfrac{2}{1}$，
+
+$\therefore\ DG=\dfrac{1}{2}DF$。
+
+在 $\triangle ACF$ 中，
+\begin{gather*}
+\frac{AG}{AF}=\frac{AB}{AC}=\frac{2}{3},\\
+\therefore\ \frac{AD-DG}{AD+DF}=\frac{2}{3},\quad \frac{AD-\dfrac{1}{2}DF}{AD+DF}=\frac{2}{3},
+\end{gather*}
+
+化简，得 $\dfrac{AD}{DF}=\dfrac{7}{2}$。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 上面的证法是从有关线段的内分点出发，作平行线的，如果把 $A$ 看作线段 $BC$ 和 $DF$ 的外分点，把 $E$ 看作线段 $BD$ 的外分点。那么从外分点出发来作平行线，也可证得同样的结论。
+
+\zxswlbl{证明一}\quad 如图 54，过 $A$ 作 $AG \parallel EB$ 交 $CE$ 的延长线于 $G$。
+
+在 $\triangle ACG$ 中，
+\[\frac{BE}{AG}=\frac{BC}{AC}=\frac{1}{3} \tag{1}\]
+
+在 $\triangle AFG$ 中，
+\[\frac{AG}{DE}=\frac{AF}{DF} \tag{2}\]
+
+\zxswfigpII{0.27}{figures/p0041_589_136.png}{图 54}
+
+（1）式 $\times$（2）式，得
+\begin{gather*}
+\frac{BE}{DE}=\frac{AF}{3DF},\\
+\because\ \frac{BE}{DE}=\frac{3}{2},\quad \therefore\ \frac{3}{2}=\frac{AF}{3DF},\quad \frac{AF}{DF}=\frac{9}{2},\\
+\therefore\ \frac{AD}{DF}=\frac{7}{2}.
+\end{gather*}
+
+\zxswlbl{证明二}\quad 如图 55，过 $A$ 作 $AG \parallel EC$，与 $EB$ 的延长线交于 $G$。
+
+$\because\ \triangle ABG \backsim \triangle CBE$，
+
+$\therefore\ \dfrac{BG}{BE}=\dfrac{AB}{BC}=\dfrac{2}{1}$，
+
+$\therefore\ BG=2EB$。
+
+$\because\ \triangle FED \backsim \triangle AGD$，
+
+\zxswfigpII{0.24}{figures/p0041_643_550.png}{图 55}
+
+\begin{gather*}
+\therefore\ \frac{DF}{AD}=\frac{ED}{DG}=\frac{ED}{DB+BG}\\
+=\frac{ED}{DB+2EB}=\frac{2DB}{DB+6DB}=\frac{2}{7},\\
+\therefore\ \frac{AD}{DF}=\frac{7}{2}.
+\end{gather*}
+
+\zxswlbl{证明三}\quad 过 $E$ 作 $EG \parallel FA$ 交 $CA$ 的延长线于 $G$（图 56）。
+
+再利用三角形比例线段定理证明。
+
+\zxswfigpairpII{figures/p0042_189_138.png}{图 56}{figures/p0042_604_137.png}{图 57}
+
+\zxswlbl{证明四}\quad 过 $E$ 作 $EG \parallel AC$，交 $AF$ 的延长线于 $G$（图 57），再利用相似三角形证明。
+
+这两种证明请读者自己完成。
+
+同样，也可把 $C$、$F$ 看作 $AB$、$AD$ 的外分点，从 $F$ 或 $C$ 作平行线，又可得四种证法。
+
+从以上各种证法可知，类似这样的求证比例线段的题目，从比例分点出发作平行线是较好的方法。为使图形简单，容易证明，还必须选择适当的位置添平行线。
+
+\zxswlbl{[例24]}\quad 如图 58，$\triangle ABC$ 被一直线 $XY$ 所截，与 $AB$、$BC$、$CA$ 分别相交于 $X$、$Y$、$Z$。求证：
+\[\frac{AX}{XB} \cdot \frac{BY}{YC} \cdot \frac{CZ}{ZA}=1.\]
+
+（这个命题称为 Menelaus 定理）
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $\dfrac{AX}{XB} \cdot \dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=1$，先将它变形为 $\dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=\dfrac{XB}{AX}$。要证明 $\dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=\dfrac{XB}{AX}$，便要找到线段 $a$，使满足 $\dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=\dfrac{XB}{a} \cdot \dfrac{a}{AX}$，这个式子由比例式 $\dfrac{BY}{YC}=\dfrac{XB}{a}$ 和 $\dfrac{CZ}{ZA}=\dfrac{a}{AX}$ 相乘而得，考虑 $\dfrac{BY}{YC}=\dfrac{XB}{a}$，可在 $\triangle BYX$ 中，过 $C$ 点作 $CD \parallel XY$；
+
+\zxswfigpII{0.31}{figures/p0042_684_589.png}{图 58}
+
+便有 $\dfrac{BY}{YC}=\dfrac{BX}{XD}$（图 59）。在 $\triangle ACD$ 中，有 $\dfrac{CZ}{ZA}=\dfrac{DX}{AX}$（这里的 $DX$ 就是所要添的辅助线线段 $a$），这就不难证得所需的结论了。
+
+\zxswfigpII{0.3}{figures/p0043_609_150.png}{图 59}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如证法一分析的那样，要证明 $\dfrac{BY}{YC}=\dfrac{XB}{a}$、$\dfrac{CZ}{ZA}=\dfrac{a}{AX}$，也可从 $C$ 点作 $CD \parallel AB$（图 60），同样可证得结论成立。
+
+\zxswfigpII{0.3}{figures/p0043_613_421.png}{图 60}
+
+\zxswlbl{证明}\quad 请读者自己完成。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 如果将 $\dfrac{AX}{XB} \cdot \dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=1$ 变形为 $\dfrac{AX}{XB} \cdot \dfrac{CZ}{ZA}=\dfrac{YC}{BY}$，便要找到线段 $b$，使满足 $\dfrac{AX}{XB} \cdot \dfrac{CZ}{ZA}=\dfrac{b}{BY} \cdot \dfrac{YC}{b}$，这个式子由比例式 $\dfrac{AX}{XB}=\dfrac{b}{BY}$ 和 $\dfrac{CZ}{ZA}=\dfrac{YC}{b}$ 相乘而得，如图 61。可以过 $A$ 点作 $AD \parallel XY$ 交 $BC$ 的延长线于 $D$。在 $\triangle ABD$ 中，$\dfrac{AX}{XB}=\dfrac{YD}{BY}$，在 $\triangle ACD$ 中，$\dfrac{CZ}{ZA}=\dfrac{YC}{YD}$（这里的 $YD$ 就是所要添的辅助线线段 $b$），这就不难证得所需的结论了。
+
+\zxswfigpII{0.31}{figures/p0043_584_647.png}{图 61}
+
+\zxswlbl{证明}\quad 从略。
+
+过 $B$ 点作 $XY$ 或 $AC$ 的平行线，同样可证得结论成立，这里就不用多说了。
+
+\zxswsub{证法四}
+
+\zxswlbl{分析与思考}\quad 要证得 $\dfrac{AX}{XB} \cdot \dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=1$，如果把 $\dfrac{AX}{XB}$、$\dfrac{BY}{YC}$、$\dfrac{CZ}{ZA}$ 这三个比都能化成 $\dfrac{a}{b}$、$\dfrac{b}{c}$、$\dfrac{c}{a}$，那么它的乘积必然等于 $1$。要得到 $\dfrac{a}{b}$、$\dfrac{b}{c}$、$\dfrac{c}{a}$，需要寻找一条与 $\dfrac{AX}{XB}$、$\dfrac{BY}{YC}$、$\dfrac{CZ}{ZA}$ 这三个线段比都有关系的截线。如图 62，如果连结 $BZ$，过 $A$、$C$ 分别作 $BZ$ 的平行线，交 $XY$ 及其延长线于 $M$、$N$，那么 $MY$ 就成为所需的截线，于是便有 $\dfrac{AX}{XB}=\dfrac{AM}{BZ}$、$\dfrac{BY}{YC}=\dfrac{BZ}{CN}$、$\dfrac{CZ}{ZA}=\dfrac{CN}{AM}$，三式相乘就得到 $\dfrac{AX}{XB} \cdot \dfrac{BY}{YC} \cdot \dfrac{CZ}{ZA}=\dfrac{AM}{BZ} \cdot \dfrac{BZ}{CN} \cdot \dfrac{CN}{AM}=1$；同样地，连结 $CX$（或 $AY$），分别作 $AM$、$BN$ 平行 $CX$，交 $XY$ 及其延长线于 $M$、$N$，也可得到同样的结果。
+
+\zxswfigpII{0.3}{figures/p0044_695_290.png}{图 62}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例25]}\quad 如图 63，自 $\odot O$ 内直径 $AB$ 的两端向弦 $CD$ 作垂线 $AE$，$BF$（$E$、$F$ 为垂足）。求证：$OE=OF$。
+
+\zxswlbl{分析与思考}\quad 要证 $OE=OF$，显然可以从证明 $\triangle OEF$ 是等腰三角形着手，即证明 $\angle OEF=\angle OFE$，但这两个角的角顶都不在圆周上，所以不能直接证得。从图形可知，作 $OM \perp CD$；如果能证明 $OM$ 是 $EF$ 的垂直平分线，那么就有 $OE=OF$。所以还需证明 $EM=MF$。这里 $AE \perp CD$，$BF \perp CD$，因而 $AE \parallel OM \parallel BF$。应用平行截割定理便可证得 $EM=MF$。
+
+\zxswfigpII{0.28}{figures/p0044_703_635.png}{图 63}
+
+\zxswlbl{证明}\quad 从略。
+
+在这里，顺便提一下对平行截割定理的应用。本题的证明如果把图形画成图 64 那样，应用平行截割定理作 $OM \perp CD$ 这条辅助线，对初学者来说，困难是不大的。而对图 63 那样的情形，就不容易看出这种关系。平行截割定理中截线的位置有两种情形：一种是两条截线相交在这组平行线外；另一种是两条截线相交在这组平行线之间。在应用时，特别需要注意的是后一种情形。
+
+\zxswfigpII{0.28}{figures/p0045_601_257.png}{图 64}
+
+\zxswlbl{[例26]}\quad 如图 65，$AD$ 是 $\triangle ABC$ 的高，延长 $AD$ 交外接圆于 $H$，再以 $AD$ 为直径作圆交 $AB$、$AC$ 于 $E$、$F$，$EF$ 交 $AD$ 于 $G$。求证：$AD^{2}=AG \cdot AH$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AD^{2}=AG \cdot AH$，就是要证 $\dfrac{AD}{AG}=\dfrac{AH}{AD}$。因为 $AG$、$AH$、$AD$ 是同一条直线上的三条线段，因此找不到含有这三条线段所组成的两个相似三角形。这时，必须设法寻找一个过渡比例式来建立这个式子和结论的联系。由于 $AD$ 是 $\odot AEF$ 的直径，连结 $DE$，$\triangle DAB$ 为直角三角形，于是有 $AD^{2}=AE \cdot AB$。因此，要证 $AD^{2}=AG \cdot AH$，只要证 $AE \cdot AB=AG \cdot AH$，就是证 $\dfrac{AE}{AG}=\dfrac{AH}{AB}$，于是只要证明 $\triangle AEG \backsim \triangle AHB$ 就可以了。因为它们有一个公共角，只要证明 $\angle AEG=\angle H$。因为 $\angle H=\angle C$，只要证明 $\angle AEG=\angle C$。又 $\angle C$ 是 $\angle CAD$ 的余角，$\angle AEG$ 是 $\angle DEF$ 的余角，而 $\angle CAD=\angle DEF$，于是能证得结论成立。
+
+\zxswfigpII{0.28}{figures/p0045_617_540.png}{图 65}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证 $AE \cdot AB=AG \cdot AH$，只要证明 $E$、$G$、$H$、$B$ 四点共圆就可以了。要证 $E$、$G$、$H$、$B$ 四点共圆，可从证明 $\angle ABH=\angle AGE$ 着手。由于 $\angle ABH=\angle ABD+\angle DBH$，$\angle AGE=\angle ADE+\angle DEG$，因此只要证明 $\angle ABD=\angle ADE$，及 $\angle DBH=\angle DEG$，这些是不难证明的。
+
+\zxswlbl{证明}\quad 从略。
+
+从例 22 到例 26 证明的结论都与比例线段有关。证明比例线段的问题，首先都要把结论写成比例式。如求证 $ab=cd$，先要化成 $\dfrac{a}{c}=\dfrac{d}{b}$ 或 $\dfrac{a}{d}=\dfrac{c}{b}$；求证 $a^{2}=bc$，先要化成 $\dfrac{a}{b}=\dfrac{c}{a}$ 或 $\dfrac{a}{c}=\dfrac{b}{a}$。在平面几何中，证明比例线段的定理，首先可从相似三角形的性质定理考虑，寻找这个比例式的各个线段能否构成两个相似三角形的两组对应边。如果图形中存在这样的三角形，便可根据已知条件去证明它们相似。如果不存在现成的三角形，便要添辅助线，把线段的某些端点连结起来，构成三角形（如例 22），然后证明它们相似。如果构成比例式的各个线段不能成为相似三角形的对应边，一般都要选择分点，作其它线段的平行线，然后应用平行截割定理导出比例线段关系（如例 23 的几种证法，及例 24 的证法一、证法二、证法三）。
+
+如果结论所要求证明的四条比例线段都在同一条直线上，不可能构成两个相似三角形，也不可能利用平行截割定理时，便要根据图形的特点，找到另外两条线段，使能作为“中介比”，然后应用有关定理进行证明（如例 26 的证法一、证法二）。
+
+此外，直角三角形中的比例中项定理、射影定理，与三角形内角（或外角）平分线定理，也可以用来证明比例线段。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，一直线交 $AB$、$AC$ 及 $BC$ 的延长线于 $D$、$E$、$F$，且 $AD=AE$。求证：$\dfrac{CF}{BF}=\dfrac{CE}{BD}$。
+
+2. 在 $\triangle ABC$ 中，一直线交 $AB$、$AC$ 及 $BC$ 的延长线于 $D$、$E$、$F$，且 $\dfrac{AE}{CE}=\dfrac{BF}{CF}$，求证：$D$ 为 $AB$ 的中点。
+
+3. 在 $\triangle ABC$ 中，$AT$ 是 $\angle A$ 的外角平分线，求证：$\dfrac{BT}{CT}=\dfrac{AB}{AC}$。
+
+4. $AB$ 为半圆的直径，$PQ \perp AB$ 于 $P$，且交半圆于 $Q$。$R$ 为半圆上任一点，$AR$、$BR$ 分别交直线 $PQ$ 于 $X$，$Y$，求证：$PQ^{2}=PX \cdot PY$。
+
+\zxswsub{四点共圆问题}
+
+\zxswlbl{[例27]}\quad 如图 66，在 $\triangle ABC$ 中，$AD \perp BC$ 于 $D$，以 $AD$ 为直径的圆交 $AB$、$AC$ 于 $E$、$F$。求证：$B$、$E$、$F$、$C$ 四点共圆。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $B$、$E$、$F$、$C$ 四点共圆，自然要想到必须证明四边形 $BEFC$ 对角互补，或一外角等于内对角，为此，连结 $EF$，设法证明 $\angle 1=\angle B$。图里，$\angle B$ 是 $\mathrm{Rt}\triangle ABD$ 的内角，$\angle 1$ 是圆周角，$\angle 1$ 与 $\angle B$ 联系不起来，这里还需寻找一个与 $\angle 1$、$\angle B$ 分别相等的“中介角”，从圆内考虑，$\angle 1$ 所对的弧是 $\overset{\frown}{AE}$，如果连结 $DE$，那么 $\angle 2=\angle 1$。又 $AD$ 是直径，$DE$ 便成为 $\mathrm{Rt}\triangle ABD$ 斜边上的高，于是得出 $\angle 1=\angle 2=\angle B$。
+
+\zxswfigpII{0.28}{figures/p0048_674_096.png}{图 66}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 67，要证明 $B$、$E$、$F$、$C$ 四点共圆，也可以从证明 $AE \cdot AB=AF \cdot AC$ 着手。这里，$AD$ 是直径，如果连结 $DE$、$DF$，它们分别成为直角 $\triangle ABD$ 与直角 $\triangle ACD$ 斜边上的高，从而应用射影定理就能证得 $AE \cdot AB=AD^{2}=AF \cdot AC$。
+
+\zxswfigpII{0.28}{figures/p0048_679_508.png}{图 67}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例28]}\quad 如图 68，在 $\triangle ABC$ 中，$\angle A$ 为直角，$AD \perp BC$ 于 $D$，过 $CD$ 的圆交 $AC$ 于 $E$，连结 $BE$ 交圆于 $F$，求证：$AF \perp BE$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AF \perp BE$，可证 $\angle AFB=\angle ADB=90^\circ$，而要证 $\angle AFB=\angle ADB$，必须先证 $A$、$B$、$D$、$F$ 四点共圆。鉴于已知条件 $D$、$F$、$E$、$C$ 四点共圆，以及 $AD$ 为直角 $\triangle ABC$ 斜边上的高，必须着意寻找相等的角。连结 $DF$，不难证得 $\angle BFD=\angle C=\angle BAD$，$B$、$D$、$F$、$A$ 四点共圆了。
+
+\zxswfigpII{0.28}{figures/p0048_700_733.png}{图 68}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $AF \perp BE$，在 $\mathrm{Rt}\triangle ABE$ 中，也可以从证明 $AB^{2}=BF \cdot BE$ 着手。又 $AD$ 是直角 $\triangle ABC$ 斜边上的高，有 $AB^{2}=BD \cdot BC$，于是只要证明 $BF \cdot BE=BD \cdot BC$。而 $BFE$ 及 $BDC$ 是已知圆的割线，这就不难证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+例 27、28 中都含有四点共圆的条件，有的不显著，而是蕴含在题设之中。证题时，常常要添置辅助圆来证明角的相等或互补。判断四点共圆的方法，除按定义（即四点与某定点等距）外，一般有图 69 所示的三种情形。
+
+\zxswfigpII{0.95}{figures/part02_fig69.png}{图 69}
+
+（1）$\angle A+\angle C=180^\circ$ 或 $\angle 1=\angle B \Rightarrow A$、$B$、$C$、$D$ 四点共圆；
+
+（2）$\angle C=\angle D \Rightarrow A$、$B$、$C$、$D$ 四点共圆；
+
+（3）$AP \cdot PB=CP \cdot PD \Rightarrow A$、$B$、$C$、$D$ 四点共圆。
+
+\zxswsub{练\quad 习}
+
+1. 在圆 $O$ 中，$P$ 为 $\overset{\frown}{AB}$ 的中点，弦 $PC$、$PD$ 交弦 $AB$ 于 $E$、$F$，求证：$PE \cdot PC=PF \cdot PD$。
+
+2. 切线 $AB \perp AC$，$B$、$C$ 为切点，$CD$ 为弦，$BE \perp CD$ 于 $E$，求证：$BE=DE$。
+
+3. 在 $\triangle ABC$ 中，$AB=AC$，$E$ 为 $\triangle ABC$ 外接圆 $\overset{\frown}{BC}$ 上的任一点，$AE$ 交 $BC$ 于 $D$，求证：$AB^{2}=AD \cdot AE$。
+
+4. 四边形 $ABCD$，$AC$ 垂直 $BD$ 于 $O$，$O$ 在各边的射影分别是 $E$、$F$、$G$、$H$，求证：$E$、$F$、$G$、$H$ 四点共圆。
+
+\zxswsub{两圆的相切和相交问题}
+
+\zxswlbl{[例29]}\quad 如图 70，两圆互相外切于 $T$，过 $T$ 引任意两直线，分别交两圆于 $A$、$B$、$C$、$D$。求证：$AC \parallel BD$。
+
+\zxswlbl{分析与思考}\quad 要证 $AC \parallel BD$，便要证 $\angle A=\angle B$（或 $\angle C=\angle D$），但 $\angle A$、$\angle B$ 分别处于两个圆内，没有直接的关系。因此，必须找到一个能够沟通这两个角的“中介角”，如果过切点 $T$，作公切线 $RTS$，那么弦切角 $\angle CTR$、$\angle DTS$ 就成为对顶角，再利用弦切角和同弧上的圆周角关系，就可证得结论成立。
+
+\zxswfigpII{0.28}{figures/p0050_689_428.png}{图 70}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例30]}\quad 如图 71，两圆互相内切于 $T$，大圆内一弦 $AB$ 与小圆相切于 $C$，连结 $TA$、$TB$ 交小圆于 $P$、$Q$。求证：（1）$\angle ATC=\angle BTC$；（2）$TP/TQ=AC/BC$。
+
+\zxswlbl{分析与思考}\quad （1）要证明 $\angle ATC=\angle BTC$，只需证明 $\angle TCB-\angle A=\angle ATC$，$\angle TCB-\angle A=\angle BTC$。但是 $\angle TCB-\angle A$ 与 $\angle BTC$ 没有直接关系，必须寻找与这三个角有关系的“中介角”，已知 $AB$ 过切点 $C$，$T$ 是两圆相切的切点，过 $T$ 点作切线 $TF$，弦切角就显示出来了，于是有 $\angle FTC=\angle TCB$，$\angle A=\angle FTB$，所以不难证得 $\angle ATC=\angle BTC$。
+
+\zxswfigpII{0.28}{figures/p0050_719_720.png}{图 71}
+
+（2）要证明 $\dfrac{AC}{BC}=\dfrac{TP}{TQ}$，就是要证明 $\dfrac{TA}{TB}=\dfrac{TP}{TQ}$，连结 $PQ$，也就是要证明 $PQ \parallel AB$。这可以从证明 $\angle TPQ=\angle TAB$ 着手。因为 $\angle TPQ$ 与 $\angle TAB$ 都与同一个弦切角相等，于是就不难证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+例 29 和例 30 的题设中都含有两圆相切的条件，要使分处在两个圆内的角建立等量关系，常需要作一条公切线。因为作了这条公切线，将会出现两圆的公共的弦切角，于是就沟通了两圆的圆周角。
+
+\zxswlbl{[例31]}\quad 如图 72，两圆相交于 $A$、$B$，$P$ 是一个圆上一点，$PQ$ 是这个圆的直径，连 $PA$、$PB$ 交另一圆于 $C$、$D$。求证：$PQ \perp CD$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $PQ \perp CD$，只要证 $\angle C+\angle CPQ=90^\circ$，在 $\odot ABQP$ 内，$PQ$ 为直径，连结 $AQ$，$\angle AQP+\angle CPQ=90^\circ$。如果 $\angle PCD=\angle AQP$，那么问题就解决了。而 $\angle PCD$ 和 $\angle AQP$ 是分别处于两圆内的圆周角，没有直接关系，因此必须寻找一个“中介角”与这两个角建立联系。现在只有从两圆的公共的相交位置去考虑，连结 $AB$，$\angle ABP$ 既是 $\odot ACBD$ 的圆内角，又是 $\odot ABQP$ 的圆内角，并且 $\angle ACD=\angle ABP=\angle AQP$，于是就能证得结论成立。
+
+\zxswfigpII{0.3}{figures/p0051_589_527.png}{图 72}
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证 $PQ \perp CD$，不妨如图 73，延长 $CD$ 与 $PQ$ 交于 $E$，证明 $\angle CEQ=90^\circ$。因为 $PQ$ 为直径，连结 $AQ$，$\angle CAQ=90^\circ$，所以要证明 $\angle CEQ=90^\circ$，换句话，只要证 $A$、$C$、$Q$、$E$ 四点共圆。从图形分析，如能证明 $\angle ACD=\angle AQP$，那么 $A$、$C$、$Q$、$E$ 四点共圆。连结公共弦 $AB$，便可得到 $\angle ACD=\angle ABD=\angle AQP$，于是就能证得结论成立。
+
+\zxswfigpII{0.3}{figures/p0052_642_086.png}{图 73}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{分析与思考}\quad 如图 75，要证明 $\triangle ACB$ 为直角三角形，也可以从证明斜边中点 $D$ 与三角形三个顶点距离相等着手。因为 $DA$、$DB$ 是两圆切线，如果 $DC$ 也是两圆的切线就可以了。因此只要过 $C$ 作两圆的公切线与 $AB$ 交于 $D$，就可以证得 $DA=DC=DB$ 了。
+
+\zxswfigpII{0.3}{figures/p0053_584_128.png}{图 75}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例33]}\quad 如图 76，$AB$ 为互相外切的两圆 $\odot O_{1}$、$\odot O_{2}$ 的一条外公切线，$A$、$B$ 为切点。设两圆直径分别为 $d_{1}$、$d_{2}$。求证：$AB^{2}=d_{1} \cdot d_{2}$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AB^{2}=d_{1}d_{2}$，就是要证 $\dfrac{AB}{d_{1}}=\dfrac{d_{2}}{AB}$。分别作 $\odot O_{1}$、$\odot O_{2}$ 的直径 $AO_{1}C$ 和 $BO_{2}D$，就是要证 $\dfrac{AB}{AC}=\dfrac{BD}{AB}$。这可从证明含有这三线段的两个三角形相似着手。连结 $AD$、$BC$，便要证明 \zxswerrata{$\triangle ABC \backsim \triangle ABD$}{对应顶点顺序应为 $\triangle CAB \backsim \triangle ABD$}。设 $T$ 为两圆的公切点，$\angle ATB=90^\circ$，因此 $AD$、$BC$ 相交于 $T$。根据弦切角与圆周角的相等关系，不难证得 $\triangle CAB \backsim \triangle ABD$，于是就能证得 $AB^{2}=d_{1}d_{2}$。
+
+\zxswfigpII{0.3}{figures/p0053_584_339.png}{图 76}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 77，要证明 $AB^{2}=d_{1}d_{2}$，就是要证明 $\left(\dfrac{AB}{2}\right)^{2}=\dfrac{d_{1}}{2} \cdot \dfrac{d_{2}}{2}$。如果过 $T$ 作公切线交 $AB$ 于 $M$，那么 $M$ 即为 $AB$ 的中点。所以要证 $\left(\dfrac{AB}{2}\right)^{2}=\dfrac{d_{1}}{2} \cdot \dfrac{d_{2}}{2}$，就是要证 $MA^{2}=O_{1}A \cdot O_{2}B$，也就是要证 $\dfrac{AM}{O_{1}A}=\dfrac{O_{2}B}{BM}$，这可从证明含有这三线段的两个三角形相似着手。连结 $O_{1}M$、$O_{2}M$，$\angle O_{1}AM=\angle O_{2}BM=90^\circ$，所以要证 $\triangle O_{1}AM \backsim \triangle O_{2}BM$，只要证 $\angle AMO_{1}=\angle BO_{2}M$。因为 $\angle AMO_{1}=\dfrac{1}{2}\angle AMT$，$\angle BO_{2}M=\dfrac{1}{2}\angle BO_{2}T$，所以要证 $\angle AMO_{1}=\angle BO_{2}M$，只要证 $\angle AMT=\angle BO_{2}T$，由于四边形 $BO_{2}TM$ 内接于圆，于是就不难证得结论成立。
+
+\zxswfigpII{0.3}{figures/p0053_586_695.png}{图 77}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 要证明 $AB^{2}=d_{1}d_{2}$，由题设 $\odot O_{1}$ 与 $\odot O_{2}$ 互相外切于 $T$，如果连结 $O_{1}O_{2}$，$O_{1}O_{2}=O_{1}T+TO_{2}=\dfrac{1}{2}(d_{1}+d_{2})$。因此要找 $AB$ 与 $d_{1}d_{2}$ 关系，可以找 $AB$ 与 $O_{1}O_{2}$ 的关系。如图 78，把 $AB$ 平移到 $O_{1}H$ 位置，便构成 $\mathrm{Rt}\triangle O_{1}O_{2}H$。由勾股定理得 $O_{1}H^{2}=O_{1}O_{2}^{2}-O_{2}H^{2}$。要证 $AB^{2}=d_{1}d_{2}$，就是要证 $O_{1}H^{2}=2O_{1}T \cdot 2O_{2}T=4O_{1}T \cdot O_{2}T$。这由图中 $O_{1}O_{2}^{2}-O_{2}H^{2}=(O_{1}T+O_{2}T)^{2}-(O_{2}B-BH)^{2}=(O_{1}T+O_{2}T)^{2}-(O_{2}T-O_{1}A)^{2}=(O_{1}T+O_{2}T)^{2}-(O_{2}T-O_{1}T)^{2}=4O_{1}T \cdot O_{2}T$ 证得。
+
+\zxswfigpII{0.3}{figures/p0054_683_502.png}{图 78}
+
+\zxswlbl{证明}\quad 从略。
+
+例 29 到例 33 的题设中，分别含有两圆相切或相交的条件，在证题中要使分处于两圆内的几何图形联系起来，常常需要添置公切线或公共弦，有时也需要作一条连心线，利用连心线垂直公切线或公共弦的性质进行证明。
+% <<<PART_END>>>

@@ -1,0 +1,875 @@
+% <<<PART_START>>> book=04 part=part_02 pdf=29-49
+于是
+\[
+\sqrt{a_{1}^{2}+a_{2}^{2}}+\sqrt{b_{1}^{2}+b_{2}^{2}}\geqslant\sqrt{(a_{1}+b_{1})^{2}+(a_{2}+b_{2})^{2}}.
+\]
+
+从上述例子可以看到，要证一不等式成立，如果能将原不等式变形为 $b^{2}\leqslant ac$ 的形式，再作二次函数 $f(x)=ax^{2}\pm 2bx+c$。若已知 $a>0$，只需证明 $f(x)=ax^{2}\pm 2bx+c\geqslant 0$，则有 $b^{2}\leqslant ac$；若已知 $a<0$，只需证明 $f(x)=ax^{2}\pm 2bx+c\leqslant 0$，则有 $b^{2}\leqslant ac$。
+
+我们知道，如果二次方程 $ax^{2}+bx+c=0$ 有实数根，则 $\Delta\geqslant 0$。利用不等式 $\Delta\geqslant 0$，证明下列有关的不等式。
+
+\textbf{[例7]}\quad 假设 $x$、$y$、$z$ 都是实数，且满足以下关系：
+\[
+x+y+z=a,\quad x^{2}+y^{2}+z^{2}=\frac{a^{2}}{2}.\quad (a>0)
+\]
+求证：$0\leqslant x\leqslant \dfrac{2a}{3}$，$0\leqslant y\leqslant \dfrac{2a}{3}$，$0\leqslant z\leqslant \dfrac{2a}{3}$。
+
+\textbf{证明}\quad 将 $z=a-(x+y)$ 代入第二式，整理后得关于 $y$ 的二次方程
+\[
+y^{2}+(x-a)y+\left(x-\frac{a}{2}\right)^{2}=0. \tag{1}
+\]
+$\because y$ 是实数，$\therefore$ 方程 (1) 的判别式不小于 $0$，即
+\[
+(x-a)^{2}-4\left(x-\frac{a}{2}\right)^{2}\geqslant 0,
+\]
+化简整理，得
+\[
+\begin{gathered}
+3x^{2}-2ax\leqslant 0.\\
+\therefore\quad 0\leqslant x\leqslant \frac{2a}{3}.
+\end{gathered}
+\]
+同理，得
+\[
+0\leqslant y\leqslant \frac{2a}{3},\quad 0\leqslant z\leqslant \frac{2a}{3}.
+\]
+
+\textbf{[例8]}\quad 设 $A$、$B$、$C$ 为 $\triangle ABC$ 的三个内角，求证：
+\[
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant\frac{1}{8}.
+\]
+
+\textbf{证明}\quad $\because A$、$B$、$C$ 为 $\triangle ABC$ 的三个内角，
+\[
+\therefore\quad \angle A+\angle B+\angle C=180^{\circ}.
+\]
+设 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}=M$。由 $\angle A+\angle B+\angle C=180^{\circ}$ 可得
+\[
+\frac{1}{2}\left(\cos\frac{A-B}{2}-\cos\frac{A+B}{2}\right)\cos\frac{A+B}{2}=M,
+\]
+即
+\[
+\cos^{2}\frac{A+B}{2}-\cos\frac{A-B}{2}\cos\frac{A+B}{2}+2M=0.
+\]
+因为 $\cos\dfrac{A+B}{2}$ 是实数，即实系数方程
+\[
+x^{2}-x\cos\frac{A-B}{2}+2M=0
+\]
+有实数根 $\cos\dfrac{A+B}{2}$（$\cos\dfrac{A-B}{2}$、$2M$ 都是实数）。
+\[
+\begin{gathered}
+\therefore\quad \Delta=b^{2}-4ac=\cos^{2}\frac{A-B}{2}-8M\geqslant 0.\\
+8M\leqslant\cos^{2}\frac{A-B}{2}\leqslant 1,\\
+M\leqslant\frac{1}{8}.
+\end{gathered}
+\]
+即
+\[
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant\frac{1}{8}.
+\]
+
+从上述例子可以看到，在证明不等式时，如果将已知条件变形为实系数的一元二次方程，由判别式 $\Delta\geqslant 0$，可证得原不等式成立。
+
+我们知道，如果二次三项式 $ax^{2}+bx+c$ 的判别式 $\Delta<0$（$\Delta\leqslant 0$），且 $a>0$，则二次三项式的值恒大于零（或不小于零），若 $ax^{2}+bx+c$ 的判别式 $\Delta<0$（$\Delta\leqslant 0$），且 $a<0$，则二次三项式的值恒小于零（或不大于零）。利用这方面的知识，证明有关的不等式。
+
+\textbf{[例9]}\quad 求证：对于任何实数 $x$，有不等式
+\[
+(1+a^{2})x^{2}+2(a+b)x+(1+b^{2})\geqslant 0,
+\]
+其中 $a$、$b$ 均为实数。
+
+\textbf{证明}\quad 考察关于 $x$ 的实系数二次三项式 $(1+a^{2})x^{2}+2(a+b)x+(1+b^{2})$ 的判别式
+\[
+\begin{aligned}
+\Delta&=4(a+b)^{2}-4(1+a^{2})(1+b^{2})\\
+&=-4(a^{2}b^{2}-2ab+1)=-4(ab-1)^{2}\leqslant 0.
+\end{aligned}
+\]
+又二次项系数 $(1+a^{2})$ 大于零。
+$\therefore$ 二次三项式的值不小于零，即
+\[
+(1+a^{2})x^{2}+2(a+b)x+(1+b^{2})\geqslant 0.
+\]
+
+\textbf{[例10]}\quad 设 $A$、$B$、$C$ 为 $\triangle ABC$ 的三个内角，$x$、$y$、$z$ 为任意实数。求证：
+\[
+x^{2}+y^{2}+z^{2}\geqslant 2xy\cos C+2zx\cos B+2yz\cos A.
+\]
+\textbf{分析}\quad 要证不等式成立，只需证
+\[
+x^{2}+y^{2}+z^{2}-2xy\cos C-2zx\cos B-2yz\cos A\geqslant 0
+\]
+成立。
+
+\textbf{证明}\quad 因为 $x$、$y$、$z$、$\cos A$、$\cos B$、$\cos C$ 均为实数，考察关于 $x$ 的实系数二次三项式
+\[
+x^{2}-2(y\cos C+z\cos B)x+y^{2}+z^{2}-2yz\cos A,
+\]
+它的判别式
+\[
+\begin{aligned}
+\Delta&=4(y\cos C+z\cos B)^{2}-4(y^{2}+z^{2}-2yz\cos A)\\
+&=4(y^{2}\cos^{2}C+z^{2}\cos^{2}B+2yz\cos C\cos B\\
+&\qquad -y^{2}-z^{2}+2yz\cos A)\\
+&=4[y^{2}(1-\sin^{2}C)+z^{2}(1-\sin^{2}B)\\
+&\qquad +2yz\cos C\cos B-y^{2}-z^{2}+2yz\cos A]\\
+&=4[-y^{2}\sin^{2}C-z^{2}\sin^{2}B+2yz\cos B\cos C\\
+&\qquad -2yz\cos B\cos C+2yz\sin B\sin C]\\
+&=-4(y\sin C-z\sin B)^{2}\leqslant 0,
+\end{aligned}
+\]
+又二次项系数 $1>0$，
+$\therefore$ 二次三项式的值不小于零，即
+\[
+x^{2}-2(y\cos C+z\cos B)x+y^{2}+z^{2}-2yz\cos A\geqslant 0.
+\]
+整理，得
+\[
+x^{2}+y^{2}+z^{2}\geqslant 2xy\cos C+2zx\cos B+2yz\cos A.
+\]
+
+从上述例子看到，要证明不等式 $f(x)\geqslant 0$（$f(x)>0$）或 $f(x)\leqslant 0$（$f(x)<0$）成立。若 $f(x)$ 是关于 $x$ 的二次三项式，可通过判别式和二次项系数的正、负值来证明。若二次项系数为正值而 $\Delta\leqslant 0$，则 $f(x)\geqslant 0$（$\Delta<0$，则 $f(x)>0$）；若二次项系数为负值，而 $\Delta\leqslant 0$，则 $f(x)\leqslant 0$（$\Delta<0$，则 $f(x)<0$）。
+
+\zxswsec{4. 直线与二次曲线的位置关系}
+
+二次曲线 $Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0$（$A$、$B$、$C$ 不同时为零）与直线 $y=kx+b$ 的位置关系一般有三种情形：相交于两点、相交于一点、相离。
+
+我们知道，二次曲线 $Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0$
+
+与直线 $y=kx+b$ 的交点的坐标就是方程组
+\[
+\text{(I)}\left\{
+\begin{array}{l@{\qquad}l}
+Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0, & (1)\\[2pt]
+y=kx+b & (2)
+\end{array}
+\right.
+\]
+的实数解。
+
+如果方程组 (I) 有两组不同的实数解，则二次曲线与直线有两个交点，直线与二次曲线相交；如果方程组 (I) 有相同的两组实数解，则二次曲线与直线有一个交点；如果方程组 (I) 没有实数解，则二次曲线与直线没有交点，直线与二次曲线相离。
+
+如果将 $y=kx+b$ 代入 (1)，得
+\[
+Ax^{2}+Bx(kx+b)+C(kx+b)^{2}+Dx+E(kx+b)+F=0,
+\]
+即
+\[
+\begin{aligned}
+&(A+Bk+Ck^{2})x^{2}+(Bb+2Ckb+D+Ek)x\\
+&\qquad +Cb^{2}+Eb+F=0.
+\end{aligned}
+\]
+
+方程组
+\[
+\text{(II)}\left\{
+\begin{array}{l@{\qquad}l}
+\begin{gathered}
+(A+Bk+Ck^{2})x^{2}+(Bb+2Ckb+D+Ek)x\\
++Cb^{2}+Eb+F=0,
+\end{gathered} & (3)\\[6pt]
+y=kx+b &
+\end{array}
+\right.
+\]
+与方程组 (I) 同解。
+
+在方程组 (II) 中，方程 (3) 的实数解就是直线与二次曲线的交点的横坐标。如果方程 (3) 有两个不等的实数解，则直线与二次曲线有两个交点；如果方程 (3) 有相等的两个实数解，则直线与二次曲线有一个交点；如果方程 (3) 没有实数解，则直线与二次曲线没有交点。而方程 (3) 是一元二次方程（在 $A+Bk+Ck^{2}\neq 0$ 的情形下），由根的判别式知道，如果 $\Delta>0$，方程 (3) 有两个实数解，这时，直线与二次曲线有两个交点；如果 $\Delta=0$，方程 (3) 有相等的两个实数解，这时，直线与二次曲线有一个交点；如果 $\Delta<0$，方程 (3) 没有实数解，直线与二次曲线没有交点。
+
+因此，我们可以根据方程 (3) 的判别式来讨论直线与二次曲线的位置关系。
+
+\textbf{[例1]}\quad 求证：抛物线 $y=2x^{2}-x+2$ 与直线 $x-y=1$ 没有交点。
+
+\textbf{证明}\quad 将 $y=x-1$ 代入方程 $y=2x^{2}-x+2$，得
+\[
+x-1=2x^{2}-x+2,
+\]
+即
+\[
+2x^{2}-2x+3=0.
+\]
+\[
+\Delta=(-2)^{2}-4\cdot 2\cdot 3<0.
+\]
+$\therefore$ 方程组 $\left\{\begin{array}{l}2x^{2}-2x+3=0,\\ x-y=1\end{array}\right.$ 无实数解。
+
+就是方程组 $\left\{\begin{array}{l}y=2x^{2}-2x+3,\\ x-y=1\end{array}\right.$\footnote{原书此处方程误植为 $y=2x^{2}-2x+3$，应为 $2x^{2}-2x+3=0$。} 无实数解。
+
+所以抛物线 $y=2x^{2}-x+2$ 与直线 $x-y=1$ 没有交点。
+
+\textbf{[例2]}\quad 已知抛物线 $y=x^{2}$ 和直线 $y=kx-1$，当 $k$ 为何值时直线与抛物线相交于两点，或只有一个交点或没有交点。
+
+\textbf{解}\quad 将 $y=x^{2}$ 代入 $y=kx-1$，得
+\[
+x^{2}=kx-1, \tag{1}
+\]
+即
+\[
+x^{2}-kx+1=0.
+\]
+\[
+\Delta=k^{2}-4.
+\]
+当 $\Delta>0$，即 $k^{2}-4>0$，$k>2$ 或 $k<-2$ 时，方程 (1) 有两个不等的实数解，直线与抛物线相交于两点；
+
+当 $\Delta=0$，即 $k^{2}-4=0$，$k=2$ 或 $k=-2$ 时，方程 (1) 有两个相等的实数解，直线与抛物线只有一个交点；
+
+当 $\Delta<0$，即 $k^{2}-4<0$，$-2<k<2$ 时，方程 (1) 没有实数解，直线与抛物线没有交点。
+
+利用以上的知识，还可以求二次曲线的切线方程。
+
+已知椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$，求它的切线方程，并使其斜率为 $k$。
+
+设所求的切线方程为
+\[
+y=kx+m.
+\]
+那末它与椭圆的交点的坐标，是下列方程组
+\[
+\left\{
+\begin{array}{l@{\qquad}l}
+\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1, & (1)\\[6pt]
+y=kx+m & (2)
+\end{array}
+\right.
+\]
+的解。
+
+将 (2) 代入 (1) 化简，得
+\[
+(b^{2}+a^{2}k^{2})x^{2}+2mka^{2}x+a^{2}(m^{2}-b^{2})=0. \tag{3}
+\]
+要使直线与椭圆相切，就是使直线和椭圆只有一个交点，就是方程 (3) 的两根必须相等，也就是 $\Delta$ 必须为零，即
+\[
+4(mka^{2})^{2}-4a^{2}(b^{2}+a^{2}k^{2})(m^{2}-b^{2})=0. \tag{4}
+\]
+解方程 (4)，得 $m=\pm\sqrt{k^{2}a^{2}+b^{2}}$。
+
+将 $m$ 的值代入 (2)，得
+\[
+y=kx\pm\sqrt{k^{2}a^{2}+b^{2}}.
+\]
+所以所求的切线方程为
+\[
+y=kx\pm\sqrt{k^{2}a^{2}+b^{2}}.
+\]
+采取同样的方法可以证明：
+
+已知切线斜率为 $k$，双曲线 $\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1$ 的切线方程为
+\[
+y=kx\pm\sqrt{k^{2}a^{2}-b^{2}}.\quad \left(|k|>\frac{b}{a}\right)
+\]
+
+已知切线的斜率为 $k$，抛物线 $y^{2}=2px$ 的切线方程为
+\[
+y=kx+\frac{p}{2k}.\quad (k\neq 0)
+\]
+
+已知切线的斜率为 $k$，圆 $x^{2}+y^{2}=r^{2}$ 的切线方程为
+\[
+y=kx\pm r\sqrt{1+k^{2}}.
+\]
+
+\textbf{[例3]}\quad 已知抛物线 $y^{2}=4x$，求过点 $(3,-4)$ 所引抛物线的切线方程。
+
+\textbf{解}\quad 已知切线过点 $(3,-4)$，将 $(3,-4)$ 代入抛物线 $y^{2}=4x$，确定这点不在抛物线上。
+
+设所求的切线方程为
+\[
+y+4=k(x-3).
+\]
+那么它与抛物线的交点的坐标是下列方程组
+\[
+\left\{
+\begin{array}{l@{\qquad}l}
+y^{2}=4x, & (1)\\[2pt]
+y+4=k(x-3) & (2)
+\end{array}
+\right.
+\]
+的解。
+
+由 (2)，得
+\[
+x=\frac{y+3k+4}{k}. \tag{3}
+\]
+将 (3) 代入 (1) 并化简，得
+\[
+ky^{2}-4y-(16+12k)=0. \tag{4}
+\]
+要使直线与抛物线相切，方程 (4) 的两根必须相等，也就是 $\Delta$ 必须为零，即
+\[
+16+4\cdot k(12k+16)=0.
+\]
+化简，得
+\[
+3k^{2}+4k+1=0. \tag{5}
+\]
+解方程 (5)，得
+
+\[
+k=-1\quad \text{或}\quad k=-\frac{1}{3}.
+\]
+所以所求的切线方程为
+\[
+y+4=-1(x-3),
+\]
+即
+\[
+x+y+1=0;
+\]
+或
+\[
+y+4=-\frac{1}{3}(x-3),
+\]
+即
+\[
+x+3y+9=0.
+\]
+
+应用以上知识，还可以求圆锥曲线的公切线的方程。
+
+\textbf{[例4]}\quad 求抛物线 $y^{2}=5x$ 与圆 $x^{2}+y^{2}=\dfrac{16}{9}$ 的公切线的方程。
+
+\textbf{解法一}\quad 设它们的公切线为 $y=kx+b$，那末它与抛物线的交点的坐标是下列方程组
+\[
+\left\{
+\begin{array}{l@{\qquad}l}
+y^{2}=5x, & (1)\\[2pt]
+y=kx+b & (2)
+\end{array}
+\right.
+\]
+的解。
+
+将 (2) 代入 (1) 并化简，得
+\[
+k^{2}x^{2}+(2kb-5)x+b^{2}=0. \tag{3}
+\]
+要使直线与抛物线只有一个交点，方程 (3) 必须有相等的两实根，也就是 $\Delta$ 必须为零，即
+\[
+(2kb-5)^{2}-4k^{2}b^{2}=0.
+\]
+化简，得
+\[
+4kb=5. \tag{4}
+\]
+同理，将 $y=kx+b$ 代入圆的方程，整理得
+\[
+9(k^{2}+1)x^{2}+18kbx+9b^{2}-16=0. \tag{5}
+\]
+要使直线与圆只有一个交点，方程 (6) 必须有相等的两实根，也就是 $\Delta$ 必须为零，即
+\[
+(18kb)^{2}-4\cdot 9(k^{2}+1)(9b^{2}-16)=0,
+\]
+整理，得
+\[
+16k^{2}-9b^{2}+16=0. \tag{6}
+\]
+由 (4) 和 (6)，得
+\[
+k=\pm\frac{3}{4},\quad b=\pm\frac{5}{3}.
+\]
+所以所求的切线方程为
+\[
+y=\pm\frac{3}{4}x\pm\frac{5}{3}.
+\]
+也就是
+\[
+9x\pm 12y\pm 20=0.
+\]
+
+\textbf{解法二}\quad 设公切线的斜率为 $k$，那末抛物线 $y^{2}=2px$ 的切线方程为
+\[
+y=kx+\frac{p}{2k},\quad (k\neq 0)
+\]
+即
+\[
+y=kx+\frac{5}{4k}, \tag{1}
+\]
+圆 $x^{2}+y^{2}=r^{2}$ 的切线方程为
+\[
+y=kx\pm r\sqrt{1+k^{2}},
+\]
+即
+\[
+y=kx\pm\frac{4}{3}\sqrt{k^{2}+1}. \tag{2}
+\]
+因为 (1) 与 (2) 表示同一条公切线，
+\[
+\therefore\quad \frac{5}{4k}=\pm\frac{4}{3}\sqrt{k^{2}+1}. \tag{3}
+\]
+(3) 两边平方，得
+\[
+256k^{4}+256k^{2}-225=0.
+\]
+解得 $k^{2}=\dfrac{9}{16}$ 或 $k^{2}=-\dfrac{25}{16}$（不适合，舍去）。
+
+得
+\[
+k=\pm\frac{3}{4}.
+\]
+将 $k=\pm\dfrac{3}{4}$ 代入 (1)（或代入 (2)），得
+\[
+y=\pm\frac{3}{4}x\pm\frac{5}{3},
+\]
+即
+\[
+9x\pm 12y\pm 20=0.
+\]
+
+\textbf{[例5]}\quad 求椭圆 $\dfrac{x^{2}}{4}+\dfrac{y^{2}}{9}=1$ 和双曲线 $\dfrac{x^{2}}{8}-\dfrac{y^{2}}{3}=1$ 的公切线的方程。
+
+\textbf{解法一}\quad 设它们的公切线方程为 $y=kx+b$，将它代入椭圆方程，得
+\[
+(9+4k^{2})x^{2}+8kbx+(4b^{2}-36)=0.
+\]
+令 $\Delta=0$，即
+\[
+64k^{2}b^{2}-4(9+4k^{2})(4b^{2}-36)=0.
+\]
+整理，得
+\[
+4k^{2}-b^{2}+9=0.
+\]
+将 $y=kx+b$ 代入双曲线方程，得
+\[
+(3-8k^{2})x^{2}-16bkx-(8b^{2}+24)=0.
+\]
+令 $\Delta=0$，即
+\[
+16^{2}b^{2}k^{2}-4(3-8k^{2})(-8b^{2}-24)=0.
+\]
+整理，得
+\[
+8k^{2}-b^{2}-3=0.
+\]
+解方程组 $\left\{\begin{array}{l}4k^{2}-b^{2}+9=0;\\ 8k^{2}-b^{2}-3=0,\end{array}\right.$ 得
+\[
+k=\pm\sqrt{3},\quad b=\pm\sqrt{21}.
+\]
+所以所求的公切线方程为
+\[
+y=\pm\sqrt{3}x\pm\sqrt{21}.
+\]
+
+\textbf{解法二}\quad 设它们的公切线的斜率为 $k$，那末椭圆的切线方程为
+\[
+y=kx\pm\sqrt{4k^{2}+9}. \tag{1}
+\]
+双曲线的切线方程为
+\[
+y=kx\pm\sqrt{8k^{2}-3}. \tag{2}
+\]
+因为 (1)、(2) 表示同一条公切线，
+\[
+\begin{gathered}
+\therefore\quad 4k^{2}+9=8k^{2}-3.\\
+4k^{2}=12,\quad \therefore\quad k=\pm\sqrt{3}.
+\end{gathered}
+\]
+将 $k=\pm\sqrt{3}$ 代入 (1)（或 (3)），得公切线方程为
+\[
+y=\pm\sqrt{3}x\pm\sqrt{21}.
+\]
+所以所求的公切线方程为
+\[
+y=\pm\sqrt{3}x\pm\sqrt{21}.
+\]
+
+\zxswsec{5. 求函数的极值}
+
+在研究函数极值之前先介绍一下怎样应用判别式来讨论二次曲线的范围。
+
+讨论二次曲线
+\[
+Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0 \tag{1}
+\]
+（$A$、$B$、$C$ 不同时为零）的范围，就是研究变量 $x$ 和变量 $y$ 的取值范围。
+
+方程 $Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0$ 是隐函数的形式，如果我们将 $y$ 看作 $x$ 的函数，研究变量 $x$ 的取值范围，就是讨论函数的定义域问题。如果将 $x$ 看作 $y$ 的函数，研究变量 $y$ 的取值范围，同样是讨论函数的定义域问题。
+
+在隐函数 $F(x,y)=0$ 中，
+
+（i）当自变量 $x$ 取确定的实数值 $a$ 时，方程 $F(a,y)=0$ 有实数解 $y=b$，我们就说函数 $F(x,y)=0$ 在 $x=a$ 处有定义。反之，当 $x=a$ 时，方程 $F(a,y)=0$ 没有实数解，就说函数 $F(x,y)=0$ 在 $x=a$ 处无定义。
+
+（ii）使函数 $F(x,y)=0$ 有定义的一切自变量值的全体叫做函数的定义域，也叫做自变量 $x$ 的取值范围。
+
+因此函数 $F(x,y)=0$ 中自变量 $x$ 的取值范围，就是使方程 $F(x_{0},y)=0$ 有实数解的所有 $x_{0}$ 的值的集合。
+
+讨论函数 $Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0$ 在 $x=x_{0}$ 处有无定义，可将 $x$ 看成方程 (1) 中的参数，考察一元二次方程
+\[
+Cy^{2}+(Bx_{0}+E)y+Ax_{0}^{2}+Dx_{0}+F=0
+\]
+有无实数解。
+
+讨论函数 $Ax^{2}+Bxy+Cy^{2}+Dx+Ey+F=0$ 中，变量 $x$ 的取值范围，可将 $x$ 看作方程 (1) 中的参数，确定一元二次方程
+\[
+Cy^{2}+(Bx+E)y+Ax^{2}+Dx+F=0 \tag{2}
+\]
+有实数解时，参数 $x$ 的取值范围。
+
+要使方程 (2) 有实数解，它的判别式必须大于或等于零，即
+\[
+(Bx+E)^{2}-4\cdot C(Ax^{2}+Dx+F)\geqslant 0. \tag{3}
+\]
+解不等式 (3)，即可求得 $x$ 的取值范围。
+
+同理，要讨论方程 (1) $y$ 的取值范围。
+
+可将 $y$ 看作方程 (1) 中的参数，确定一元二次方程
+\[
+Ax^{2}+(By+D)x+Cy^{2}+Ey+F=0 \tag{4}
+\]
+有实数解时，参数 $y$ 的取值范围。
+
+\textbf{[例1]}\quad 讨论方程 $x^{2}-4y^{2}+8y+12=0$ 所表示的曲线的范围。
+
+\textbf{解}\quad i）讨论 $x$ 的取值范围。
+
+将 $x$ 看作方程中的参数，原方程可变形为
+\[
+4y^{2}-8y-(x^{2}+12)=0. \tag{1}
+\]
+要使方程 (1) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+(-8)^{2}+4\cdot 4\cdot (x^{2}+12)\geqslant 0,
+\]
+整理，得
+\[
+x^{2}+16\geqslant 0.
+\]
+解这个不等式可知，$x$ 可取一切实数。
+
+所以 $x$ 的取值范围为一切实数。
+
+ii）讨论 $y$ 的取值范围。
+
+将 $y$ 看作方程中的参数，原方程可变形为
+\[
+x^{2}-(4y^{2}-8y-12)=0. \tag{2}
+\]
+要使方程 (2) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+4(4y^{2}-8y-12)\geqslant 0.
+\]
+整理，得
+\[
+y^{2}-2y-3\geqslant 0.
+\]
+解这个不等式，得
+\[
+y\leqslant -1\quad \text{和}\quad y\geqslant 3.
+\]
+所以 $y$ 的取值范围为 $y\leqslant -1$ 和 $y\geqslant 3$。
+
+所以曲线分成两支，分别在直线 $y=-1$ 和 $y=3$ 之外。
+
+\textbf{[例2]}\quad 讨论曲线 $y=\dfrac{x^{2}-1}{x^{2}+1}$ 的范围。
+
+\textbf{解}\quad i）讨论 $x$ 的取值范围。
+
+由方程
+\[
+y=\frac{x^{2}-1}{x^{2}+1}
+\]
+直接可以得到，$x$ 可取一切实数。
+
+ii）讨论 $y$ 的取值范围。
+
+将 $y$ 看作原方程中的参数，原方程可变形为
+\[
+(y-1)x^{2}+y+1=0. \tag{1}
+\]
+要使方程 (1) 有实数解（$y\neq 1$），判别式 $\Delta$ 必须大于或等于零，即
+\[
+-4(y-1)(y+1)\geqslant 0.
+\]
+解这个不等式，得
+\[
+-1\leqslant y<1.
+\]
+所以 $y$ 的取值范围为 $-1\leqslant y<1$。
+
+所以曲线在直线 $y=-1$ 和 $y=1$ 之间，且 $y\neq 1$。
+
+函数 $y=f(x)$ 的最大值与最小值与函数的值域是密切联系的。如果函数 $y=f(x)$ 的值域为 $a\leqslant y\leqslant b$，则函数的最小值为 $y=a$，最大值为 $y=b$；如果 $y\leqslant a$，则函数有最大值 $y=a$；如果 $y\geqslant a$，则函数有最小值 $y=a$。因此求出函数的值域，就可求得函数的最大值或最小值。
+
+要求函数 $y=f(x)$ 的极值，同样可采用上面的方法，将 $y$ 看作方程中的参数，利用判别式确定方程有实数解时，参数 $y$ 的取值范围，然后求得函数的极值。一般地函数的极大值与极小值不一定是最大值与最小值。但二次函数 $y=ax^{2}+bx+c$ 的图象是抛物线，它的极大值与最大值、极小值与最小值是一致的。
+
+\textbf{[例3]}\quad 求函数 $y=2x^{2}-3x+4$ 的极值。
+
+\textbf{解}\quad 先求函数 $y=2x^{2}-3x+4$ 的值域。
+
+将 $y$ 看作方程 $y=2x^{2}-3x+4$ 中的参数，并将方程变形为
+\[
+2x^{2}-3x+(4-y)=0. \tag{1}
+\]
+要使方程 (1) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+(-3)^{2}-4\cdot 2(4-y)\geqslant 0.
+\]
+解这个不等式，得
+\[
+y\geqslant\frac{23}{8}.
+\]
+所以函数有最小值
+\[
+y_{\text{最小}}=\frac{23}{8}.
+\]
+
+\textbf{[例4]}\quad 求函数 $y=\dfrac{x^{2}-2x+1}{x^{2}+x+2}$ 的极值。
+
+\textbf{解}\quad 将 $y$ 看作方程 $y=\dfrac{x^{2}-2x+1}{x^{2}+x+2}$ 中的参数，并将方程变形为
+\[
+(y-1)x^{2}+(y+2)x+(2y-1)=0. \tag{1}
+\]
+要使方程 (1) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+(y+2)^{2}-4(y-1)(2y-1)\geqslant 0.
+\]
+解这个不等式，得
+\[
+0\leqslant y<2\frac{2}{7}.
+\]
+$\therefore$ $y$ 的取值范围为
+\[
+0\leqslant y<2\frac{2}{7}.\footnote{原书不等式右端印作 $<$，当 $y=2\frac{2}{7}$ 时方程 (1) 有等根 $x=-\frac{5}{3}$，应为 $0\leqslant y\leqslant 2\frac{2}{7}$。}
+\]
+所以函数 $y_{\text{极大}}=2\dfrac{2}{7}$；$y_{\text{极小}}=0$。
+
+\textbf{[例5]}\quad 求函数 $y=2x-2+\sqrt{8-4x}$ 的极值。
+
+\textbf{解}\quad 将 $y$ 看作方程 $y=2x-2+\sqrt{8-4x}$ 中的参数，并将方程变形为
+\[
+y-(2x-2)=\sqrt{8-4x}.
+\]
+两边平方整理，得
+
+\[
+4x^{2}-4(y+1)x+(y^{2}+4y-4)=0. \tag{1}
+\]
+要使方程 (1) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+[-4(y+1)]^{2}-4\cdot 4(y^{2}+4y-4)\geqslant 0.
+\]
+化简，得
+\[
+-2y+5\geqslant 0.
+\]
+\[
+\therefore\quad y\leqslant\frac{5}{2}.
+\]
+$\therefore$ $y$ 的取值范围是
+\[
+y\leqslant\frac{5}{2}.
+\]
+所以函数有极大值
+\[
+y_{\text{极大}}=\frac{5}{2}.
+\]
+
+\textbf{[例6]}\quad 求函数 $y=a\tg\theta+b\ctg\theta$ 的极小值，并求取得极小值时，$\theta$ 的值。
+
+\textbf{解}\quad 原方程两边乘以 $\tg\theta$，得
+\[
+y\tg\theta=a\tg^{2}\theta+b\,\ctg\theta\,\tg\theta,
+\]
+即
+\[
+a\tg^{2}\theta-y\tg\theta+b=0. \tag{1}
+\]
+要使方程 (1) 有实数解，判别式 $\Delta$ 必须大于或等于零，即
+\[
+y^{2}-4ab\geqslant 0,\quad \therefore\quad |y|\geqslant 2\sqrt{ab}.
+\]
+$\therefore$ $y$ 有极小值
+\[
+y_{\text{极小}}=2\sqrt{ab}.
+\]
+将 $y=2\sqrt{ab}$ 代入 (1)，得
+\[
+a\tg^{2}\theta-2\sqrt{ab}\,\tg\theta+b=0,
+\]
+即
+\[
+(\sqrt{a}\tg\theta)^{2}-2\sqrt{ab}\,\tg\theta+(\sqrt{b})^{2}=0,
+\]
+\[
+(\sqrt{a}\tg\theta-\sqrt{b})^{2}=0,\quad \sqrt{a}\tg\theta-\sqrt{b}=0,
+\]
+\[
+\therefore\quad \tg\theta=\sqrt{\frac{b}{a}},
+\]
+\[
+\theta=n\pi+\arctg\sqrt{\frac{b}{a}}.\quad (n\text{ 是整数})
+\]
+
+\textbf{[例7]}\quad 过点 $(2,4)$ 作一直线在第一象限与两轴围成三角形，求三角形面积的最小值。
+
+\textbf{解}\quad 设这条直线在 $x$ 轴、$y$ 轴上的截距为 $a$、$b$，则三角形的面积 $y=\dfrac{1}{2}ab$，直线的方程为 $\dfrac{x}{a}+\dfrac{y}{b}=1$。
+
+$\because$ 直线过 $(2,4)$，$\therefore$ $\dfrac{2}{a}+\dfrac{4}{b}=1$。
+\[
+b=\frac{4a}{a-2}.
+\]
+\[
+\therefore\quad y=\frac{1}{2}a\left(\frac{4a}{a-2}\right)=\frac{2a^{2}}{a-2}.
+\]
+将 $y$ 看作方程的参数，并将方程变形为
+\[
+(a-2)y=2a^{2},
+\]
+即
+\[
+2a^{2}-ya+2y=0.
+\]
+令
+\[
+\Delta=y^{2}-4\cdot 2\cdot 2y\geqslant 0,
+\]
+即
+\[
+y^{2}-8y\geqslant 0.
+\]
+\[
+\because y>0,\quad \therefore\quad y-8\geqslant 0.
+\]
+\[
+\therefore\quad y_{\text{最小}}=8.
+\]
+所以三角形面积的最小值是 $8$。
+
+\textbf{[例8]}\quad 求椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 的切线被其对称轴所截的最短线段的长。
+
+\textbf{解}\quad 如图 6，设 $P(x_{0},y_{0})$ 为椭圆上一点，过 $P$ 点的切线方程为
+\[
+\frac{x_{0}x}{a^{2}}+\frac{y_{0}y}{b^{2}}=1. \tag{1}
+\]
+
+\zxswfig{0.36}{figures/p0047_116_096.png}{图 6}
+
+令 $y=0$，则
+\[
+x=\frac{a^{2}}{x_{0}};
+\]
+令 $x=0$，则
+\[
+y=\frac{b^{2}}{y_{0}}.
+\]
+故切线与椭圆的对称轴交于 $A\left(\dfrac{a^{2}}{x_{0}},0\right)$，$B\left(0,\dfrac{b^{2}}{y_{0}}\right)$。
+\[
+\therefore\quad l=|AB|=\sqrt{\frac{a^{4}}{x_{0}^{2}}+\frac{b^{4}}{y_{0}^{2}}}. \tag{2}
+\]
+$\because$ $P$ 在椭圆上，$\therefore$ $\dfrac{x_{0}^{2}}{a^{2}}+\dfrac{y_{0}^{2}}{b^{2}}=1$，
+即
+\[
+y_{0}^{2}=\left(1-\frac{x_{0}^{2}}{a^{2}}\right)b^{2}.
+\]
+代入 (2)，得
+\[
+l=\sqrt{\frac{a^{4}}{x_{0}^{2}}+\frac{b^{4}}{\left(1-\dfrac{x_{0}^{2}}{a^{2}}\right)b^{2}}}. \tag{3}
+\]
+平方整理，得 $\dfrac{l^{2}}{a^{2}}x_{0}^{4}+(b^{2}-a^{2}-l^{2})x_{0}^{2}+a^{4}=0$。
+
+令 $\Delta=(b^{2}-a^{2}-l^{2})^{2}-4\,\dfrac{l^{2}}{a^{2}}\cdot a^{4}\geqslant 0$，
+
+即
+\[
+\begin{gathered}
+(b^{2}-a^{2}-l^{2}-2al)(b^{2}-a^{2}-l^{2}+2al)\geqslant 0,\\
+[b^{2}-(a+l)^{2}][b^{2}-(a-l)^{2}]\geqslant 0,\\
+b^{2}-(a-l)^{2}\leqslant 0,\\
+b\leqslant l-a,\quad \text{即}\quad l\geqslant a+b.
+\end{gathered}
+\]
+所以 $l$ 的最小值为 $a+b$。
+
+\zxswsec{练习题一}
+
+\textbf{1.}\quad 不解方程判定下列方程根的性质
+
+(1) $(m-4)^{2}x^{2}+(m-4)x+2=0$；$(m\neq 4)$
+
+(2) $(b-x)^{2}-4(a-x)(c-x)=0$。
+
+\textbf{2.}\quad 当 $k$ 为何值时，方程 $x^{2}-2(k+3)x+3k^{2}+1=0$ 有两个不相等的实数根。
+
+\textbf{3.}\quad 三角形三边为 $a$、$b$、$c$，$b$ 边所对的角为 $60^{\circ}$，且 $a$、$b$、$c$ 成等差数列，证明方程 $ax^{2}+bx+c=0$ 无实数根。
+
+\textbf{4.}\quad 若方程 $5x^{2}-10x\cos\theta+7\cos\theta+6$\footnote{原书此处方程漏印右端“$=0$”。} 的两根相等，求 $\theta$ 的值。
+
+\textbf{5.}\quad $x^{2}-x\lg(1-a)+1=0$，当 $a$ 为何值时，方程有两相等的实数根。
+
+\textbf{6.}\quad $(b-c)x^{2}+(c-a)x+(a-b)=0$ 有两相等的实根，求证 $a$、$b$、$c$ 成等差数列。
+
+\textbf{7.}\quad $x^{2}-x\cos\alpha+\dfrac{1}{4}\sin^{2}\alpha=0$（$0<\alpha<\dfrac{\pi}{2}$），当 $\alpha$ 为何值时，方程有不相等的两个实数根。
+
+\textbf{8.}\quad 对任意实数 $x$，$\lg(x^{2}-5x+m^{2})$ 都有意义，求 $m$ 的范围。
+
+\textbf{9.}\quad 当 $k$ 为何值时，函数 $y=-3x^{2}+2x+k$ 的图象与 $x$ 轴相交于两点？与 $x$ 轴相切？与 $x$ 轴相离？
+
+\textbf{10.}\quad 当 $x$ 取相同数值时，判定下列中哪一式的值较大？
+\[
+x^{3}+3x^{2}-3x+4\quad \text{和}\quad x^{3}+x^{2}+x+1.
+\]
+
+\textbf{11.}\quad 当 $\alpha$ 为何值时，总有 $x^{2}-x\cos\alpha+\dfrac{1}{4}\sin^{2}\alpha>0$。（$0<\alpha<\pi$）
+
+\textbf{12.}\quad 讨论二次三项式 $(n^{2}+1)x^{2}-2nx+(n^{2}+4)$ 的值的符号。（$n$ 为实数）
+
+\textbf{13.}\quad 求函数 $y=x^{2}-6x+6$ 的零点和正、负值区间。
+
+\textbf{14.}\quad 解不等式 $4x^{2}-12x+9>0$。
+
+\textbf{15.}\quad 解不等式 $\dfrac{x^{2}-3x+2}{x^{2}+3x+4}>0$。
+
+\textbf{16.}\quad 解不等式 $0<\dfrac{x^{2}-5x+6}{x^{2}+1}<1$。
+
+\textbf{17.}\quad 解不等式 $10^{2\lg x}+4x-\log_{2}32>0$。
+
+\textbf{18.}\quad 求函数 $\lg\left(\dfrac{5x^{2}-10x+3}{3x^{2}-7x+2}-1\right)$ 的定义域。
+
+\textbf{19.}\quad 已知 $a$、$b$、$c$ 是三角形的三边，求证 $y=b^{2}x^{2}+(b^{2}+c^{2}-a^{2})x+c^{2}$ 的图象与 $x$ 轴没有交点。
+
+\textbf{20.}\quad 解不等式 $\lg(x^{2}-x-6)<\lg(2-3x)$。
+
+\textbf{21.}\quad 求证：$(x^{2}+y^{2})(y^{2}+z^{2})(z^{2}+x^{2})\geqslant xyz(x+y)(y+z)(z+x)$。
+
+\textbf{22.}\quad 设实数 $a$、$b$、$c$ 不完全相等，求证：
+\[
+(a^{2}+b^{2}+c^{2})x^{2}+2(a+b+c)x+3>0.
+\]
+
+\textbf{23.}\quad 当 $k$ 为何值时，抛物线 $y=x^{2}$ 与直线 $y=kx-\dfrac{1}{4}$ 有两个交点，或一个交点，或没有交点。
+
+\textbf{24.}\quad 当 $k$ 为何值时，椭圆 $4x^{2}+9y^{2}=36$ 和直线 $y=kx-2$ 交于两点，交于一点和没有交点。
+
+\textbf{25.}\quad 设圆 $x^{2}+y^{2}=13$ 与斜率为 $-\dfrac{2}{3}$ 的直线相切，求这切线的方程。
+
+\textbf{26.}\quad 求过点 $(1,2)$ 与圆 $x^{2}+y^{2}=1$ 相切的切线方程。
+
+\textbf{27.}\quad 求椭圆 $\dfrac{x^{2}}{16}+\dfrac{y^{2}}{9}=1$ 和双曲线 $\dfrac{x^{2}}{32}-\dfrac{y^{2}}{7}=1$ 的公切线的方程。
+
+\textbf{28.}\quad 双曲线 $xy=a^{2}$ 上的一条切线与坐标轴成一三角形，求这个三角形的面积。
+
+\textbf{29.}\quad 从点 $(-8,8)$ 引曲线 $2xy+y^{2}=8$ 的两条切线，求它们的夹角。
+
+\textbf{30.}\quad 求函数 $y=2x^{2}-x+1$ 的极值。
+
+\textbf{31.}\quad 求函数 $y=\dfrac{x^{2}-x+1}{x^{2}+x+1}$ 的极值。
+
+\textbf{32.}\quad $x$ 为何值时，$y=2x-3+\sqrt{13-4x}$ 有极大值。
+
+\textbf{33.}\quad 求方程 $x^{2}+2x\sin(xy)+1=0$ 的 $x$、$y$ 的一切实数解。
+
+\textbf{34.}\quad 求函数 $y=\sin^{2}\theta+2\sin\theta$ 的极值，并求取得极值时 $\theta$ 的值。
+
+\textbf{35.}\quad 过 $(3,4)$ 作一直线在第一象限内围成三角形，求三角形面积的最小值。
+
+\textbf{36.}\quad 求 $y=\sqrt{3+4x-2x^{2}}$ 的极值。
+
+\textbf{37.}\quad 有成等比数列的三数，其和等于正数 $a$，求此三数的积的最大值与最小值。
+
+% <<<PART_END>>>

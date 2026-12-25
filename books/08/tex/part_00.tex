@@ -1,0 +1,166 @@
+% PART_START_P1
+\definecolor{zxsw07navy}{HTML}{1B2F4B}
+\definecolor{zxsw07deep}{HTML}{122036}
+\definecolor{zxsw07cream}{HTML}{F6F0E2}
+\definecolor{zxsw07gold}{HTML}{E3B85B}
+\definecolor{zxsw07coral}{HTML}{E87A5D}
+\definecolor{zxsw07grid}{HTML}{46668E}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxsw07navy] (0,0) rectangle (368.5,521.57);
+
+      \begin{scope}[opacity=0.13]
+        \foreach \r in {110,136,162,188} {
+          \draw[zxsw07gold,line width=0.7bp] (400,-24) circle[radius=\r bp];
+        }
+        \foreach \r in {95,120,145} {
+          \draw[zxsw07gold,line width=0.7bp] (-32,-18) circle[radius=\r bp];
+        }
+      \end{scope}
+
+      \fill[zxsw07cream] (0,486) rectangle (368.5,521.57);
+      \fill[zxsw07gold] (0,483.5) rectangle (368.5,486);
+      \draw[zxsw07gold,line width=0.5bp] (0,480) -- (368.5,480);
+
+      \begin{scope}[shift={(42,503.8)}]
+        \draw[zxsw07navy,line width=1.2bp] (0,0) circle[radius=11.5bp];
+        \draw[zxsw07navy,fill=zxsw07gold,line width=1bp] (0,7.5) -- (-8.5,-6.5) -- (8.5,-6.5) -- cycle;
+        \draw[zxsw07navy,line width=1bp] (-5.5,-1.5) -- (5.5,-1.5);
+      \end{scope}
+      \node[text=zxsw07navy,font=\heiti\bfseries\fontsize{13bp}{16bp}\selectfont] at (184.25,503.8) {中\quad 学\quad 生\quad 文\quad 库};
+      \begin{scope}[shift={(326.5,503.8)}]
+        \draw[zxsw07navy,line width=1.1bp] (0,8) -- (0,1.5);
+        \draw[zxsw07navy,line width=1.4bp] (0,1.5) -- (-7,-8);
+        \draw[zxsw07navy,line width=1.4bp] (0,1.5) -- (7,-8);
+        \draw[zxsw07navy,fill=zxsw07gold,line width=0.9bp] (0,1.5) circle[radius=2.2bp];
+      \end{scope}
+
+      \node[text=zxsw07cream,font=\heiti\bfseries\fontsize{27bp}{32bp}\selectfont] at (184.25,446) {几何作图不能问题};
+      \node[text=zxsw07gold] at (184.25,419) {\fontsize{8.5bp}{12bp}\selectfont\addfontfeature{LetterSpace=18}JIHE ZUOTU BUNENG WENTI};
+
+      \draw[zxsw07gold,line width=0.7bp] (108,400) -- (174,400);
+      \draw[zxsw07gold,line width=0.7bp] (194.5,400) -- (260.5,400);
+      \draw[zxsw07gold,fill=zxsw07coral,line width=0.8bp] (184.25,404.5) -- (189,400) -- (184.25,395.5) -- (179.5,400) -- cycle;
+
+      \fill[zxsw07deep] (24,146) rectangle (344.5,382);
+      \begin{scope}
+        \clip (24,146) rectangle (344.5,382);
+        \foreach \x in {32,48,...,336} {
+          \draw[zxsw07grid,opacity=0.28,line width=0.3bp] (\x,146) -- (\x,382);
+        }
+        \foreach \y in {154,170,...,378} {
+          \draw[zxsw07grid,opacity=0.28,line width=0.3bp] (24,\y) -- (344.5,\y);
+        }
+      \end{scope}
+      \draw[zxsw07gold,line width=1bp] (24,146) rectangle (344.5,382);
+      \draw[zxsw07gold,opacity=0.45,line width=0.4bp] (27.5,149.5) rectangle (341,378.5);
+
+      \draw[zxsw07gold,dash pattern=on 4bp off 2.6bp,line width=1bp]
+        ({162-51.38},{288-51.38}) rectangle ({162+51.38},{288+51.38});
+
+      \draw[zxsw07cream,line width=1.3bp] (162,288) circle[radius=58bp];
+      \draw[zxsw07cream,line width=0.8bp] (162,288) -- ({162+58*cos(35)},{288+58*sin(35)});
+      \fill[zxsw07cream] (162,288) circle[radius=1.8bp];
+      \node[text=zxsw07cream,font=\fontsize{9.5bp}{11bp}\selectfont] at (169.5,280.5) {$O$};
+      \node[text=zxsw07cream,font=\fontsize{9.5bp}{11bp}\selectfont] at (192,310.5) {$r$};
+      \node[text=zxsw07gold,font=\fontsize{8.5bp}{10bp}\selectfont] at (162,217.5) {$s=\sqrt{\pi}\,r$};
+
+      \draw[zxsw07coral,dashed,line width=0.95bp]
+        ({86+74*cos(-100)},{356+74*sin(-100)}) ++(-6:67.17bp)
+        arc[start angle=-6,end angle=40,radius=67.17bp];
+
+      \begin{scope}[shift={(86,356)}]
+        \draw[zxsw07gold,line width=4.8bp,line cap=round] (0,-3) -- ({74*cos(-100)},{74*sin(-100)});
+        \draw[zxsw07cream,line width=2.2bp,line cap=round] (0,-3) -- ({70*cos(-100)},{70*sin(-100)});
+        \draw[zxsw07coral,line width=1.6bp] ({71*cos(-100)},{71*sin(-100)}) -- ({77*cos(-100)},{77*sin(-100)});
+
+        \draw[zxsw07gold,line width=6.4bp,line cap=round] (0,-3) -- ({74*cos(-46)},{74*sin(-46)});
+        \draw[zxsw07cream,line width=3.4bp,line cap=round] (0,-3) -- ({67*cos(-46)},{67*sin(-46)});
+        \fill[zxsw07coral] ({71*cos(-46)},{71*sin(-46)}) -- ({68*cos(-46)-2.2*sin(-46)},{68*sin(-46)+2.2*cos(-46)}) -- ({77*cos(-46)},{77*sin(-46)}) -- ({68*cos(-46)+2.2*sin(-46)},{68*sin(-46)-2.2*cos(-46)}) -- cycle;
+
+        \draw[zxsw07gold,line width=4bp,line cap=round] (0,2) -- (0,13);
+        \fill[zxsw07gold] (0,0) circle[radius=5.6bp];
+        \fill[zxsw07navy] (0,0) circle[radius=2.4bp];
+      \end{scope}
+
+      \coordinate (A) at (256,244);
+      \draw[zxsw07cream,line width=1.1bp] (A) -- +(0:82bp);
+      \draw[zxsw07coral,line width=0.9bp] (A) -- +(16:80bp);
+      \draw[zxsw07coral,line width=0.9bp] (A) -- +(32:80bp);
+      \draw[zxsw07cream,line width=1.1bp] (A) -- +(48:82bp);
+
+      \draw[zxsw07gold,line width=1.1bp] (A) ++(0:42bp) arc[start angle=0,end angle=48,radius=42bp];
+      \draw[zxsw07coral,line width=1bp] (A) ++(16:37bp) arc[start angle=16,end angle=32,radius=37bp];
+      \node[text=zxsw07cream,font=\fontsize{9bp}{11bp}\selectfont] at ({256+60*cos(24)},{244+60*sin(24)}) {$\frac{\alpha}{3}$};
+      \node[text=zxsw07cream,font=\fontsize{9bp}{11bp}\selectfont] at (249,253) {$A$};
+
+      \begin{scope}[shift={(290,229)},rotate=4]
+        \draw[zxsw07gold,fill=zxsw07gold,fill opacity=0.18,line width=0.8bp] (-46,-5) rectangle (46,5);
+        \foreach \x in {-40,-34,...,40} {
+          \draw[zxsw07gold,line width=0.5bp] (\x,5) -- (\x,2.5);
+        }
+      \end{scope}
+
+      \foreach \cx/\f/\lab in {82/{\sqrt[3]{2}}/{立方倍积}, 184.25/{\cos 20^\circ}/{三等分角}, 286.5/{\sqrt{\pi}}/{化圆为方}} {
+        \draw[zxsw07gold,opacity=0.75,line width=0.6bp,fill=zxsw07navy] (\cx-47,156) rectangle (\cx+47,192);
+        \node[text=zxsw07gold,font=\fontsize{13bp}{15bp}\selectfont] at (\cx,178.5) {$\f$};
+        \node[text=zxsw07cream,font=\heiti\fontsize{8bp}{10bp}\selectfont] at (\cx,163.5) {\lab};
+      }
+
+      \node[text=zxsw07cream,font=\zhsong\fontsize{13bp}{18bp}\selectfont] at (184.25,111) {邱贤忠\quad 沈宗华\quad 著};
+
+      \draw[zxsw07gold,line width=0.7bp] (104,76) -- (264.5,76);
+      \node[text=zxsw07cream,font=\heiti\fontsize{13bp}{18bp}\selectfont] at (184.25,50) {上\ 海\ 教\ 育\ 出\ 版\ 社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{0pt}%
+\end{titlepage}
+
+\clearpage
+\thispagestyle{empty}%
+\vspace*{16mm}\par
+\begin{center}
+  {\heiti\fontsize{11.5bp}{16bp}\selectfont 中\quad 学\quad 生\quad 文\quad 库\par}
+  \vspace{3mm}
+  {\color{zxswgray}\rule{\textwidth}{0.6pt}}\par
+  \vspace{10mm}
+  {\zhsong\bfseries\fontsize{19bp}{28bp}\selectfont 几何作图不能问题\par}
+  \vspace{6mm}
+  {\zhsong\fontsize{12bp}{18bp}\selectfont 邱贤忠\quad 沈宗华\par}
+  \vfill
+  {\heiti\fontsize{10.5bp}{16bp}\selectfont 上海教育出版社\par}
+  \vspace*{6mm}
+\end{center}
+\clearpage
+
+\zxswfrontmatter
+\thispagestyle{empty}%
+\vspace*{62mm}
+\begin{center}
+  {\heiti\fontsize{9.5bp}{15bp}\selectfont 中学生文库\qquad 几何作图不能问题\par}
+  \vspace{3pt}
+  {\color{zxswblue}\hrule height 1pt}
+  \vspace{7pt}
+  {\fontsize{8.5bp}{14.5bp}\selectfont
+    \begin{tabular}{@{}l@{\hspace{2.2em}}l@{}}
+      邱贤忠\quad 沈宗华 & 上海教育出版社出版 \\
+      & \hspace{1.5em}（上海永福路123号） \\
+      上海崇明印刷厂印刷 & 新华书店上海发行所发行 \\
+    \end{tabular}\par}
+  \vspace{3pt}
+  {\fontsize{8.5bp}{14.5bp}\selectfont
+    开本 $787\times 1092$\ $1/32$\quad 印张 $1.5$\quad 字数 $29{,}000$\par
+    1983年3月第1版\quad 1983年3月第1次印刷\par
+    印数 $1$—$64{,}000$ 本\par}
+  \vspace{5pt}
+  {\color{zxswblue}\hrule height 1pt}
+  \vspace{7pt}
+  {\fontsize{8.5bp}{14bp}\selectfont 统一书号：$7150{\cdot}2817$\qquad 定价：$0.14$ 元\par}
+\end{center}
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P4

@@ -1,0 +1,253 @@
+% <<<PART_START>>> book=20 part=part_00 pdf=1-11
+\definecolor{zxswTwentyBG}{HTML}{173A5E}
+\definecolor{zxswTwentyPanel}{HTML}{214E7A}
+\definecolor{zxswTwentyDeep}{HTML}{102A46}
+\definecolor{zxswTwentyGold}{HTML}{E8C36A}
+\definecolor{zxswTwentyCream}{HTML}{F8F4E8}
+\definecolor{zxswTwentyCoral}{HTML}{E07A5F}
+\definecolor{zxswTwentyTeal}{HTML}{6FC3B5}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxswTwentyBG] (0,0) rectangle (368.5,521.57);
+      \draw[zxswTwentyGold, line width=1pt] (14,14) rectangle (354.5,507.57);
+      \draw[zxswTwentyGold, line width=0.35pt, opacity=0.75] (18.5,18.5) rectangle (350,503.07);
+
+      \draw[zxswTwentyGold, line width=0.6pt] (58,478) -- (100,478);
+      \draw[zxswTwentyGold, line width=0.6pt] (268.5,478) -- (310.5,478);
+      \node[text=zxswTwentyCream, font=\heiti\fontsize{11bp}{15bp}\selectfont] at (184.25,478)
+        {中\quad 学\quad 生\quad 文\quad 库};
+
+      \node[text=zxswTwentyCream, font=\zhsong\bfseries\fontsize{27bp}{32bp}\selectfont] at (184.25,428)
+        {复合推理与真值表};
+      \draw[zxswTwentyGold, line width=0.5pt] (106,398) -- (174,398);
+      \fill[zxswTwentyGold] (184.25,401.5) -- (187.75,398) -- (184.25,394.5) -- (180.75,398) -- cycle;
+      \draw[zxswTwentyGold, line width=0.5pt] (194.5,398) -- (262.5,398);
+      \node[text=zxswTwentyGold, font=\zhsong\fontsize{13bp}{18bp}\selectfont] at (184.25,374)
+        {戴\quad 月\quad 仙};
+
+      \fill[zxswTwentyPanel, rounded corners=5bp] (32,106) rectangle (336.5,338);
+      \draw[zxswTwentyGold, line width=0.8pt, rounded corners=4bp] (32,106) rectangle (336.5,338);
+      \draw[zxswTwentyGold, line width=0.3pt, opacity=0.6, rounded corners=3bp] (36.5,110.5) rectangle (332,333.5);
+
+      % 左上：蕴涵式真值表
+      \begin{scope}[shift={(58,238)}]
+        \foreach \y in {0,16,32,48,80} {
+          \draw[zxswTwentyCream, opacity=0.65, line width=0.5pt] (0,\y) -- (78,\y);
+        }
+        \draw[zxswTwentyGold, line width=0.9pt] (0,64) -- (78,64);
+        \foreach \x in {0,26,52,78} {
+          \draw[zxswTwentyCream, opacity=0.65, line width=0.5pt] (\x,0) -- (\x,80);
+        }
+        \fill[zxswTwentyTeal, opacity=0.16] (52,0) rectangle (78,64);
+        \node[text=zxswTwentyGold, font=\fontsize{8.5bp}{10bp}\selectfont] at (13,72) {$p$};
+        \node[text=zxswTwentyGold, font=\fontsize{8.5bp}{10bp}\selectfont] at (39,72) {$q$};
+        \node[text=zxswTwentyGold, font=\fontsize{8.5bp}{10bp}\selectfont] at (65,72) {$p\to q$};
+        \foreach \y/\a/\b/\c in {56/T/T/T, 40/T/F/F, 24/F/T/T, 8/F/F/T} {
+          \node[text=zxswTwentyCream, font=\fontsize{8bp}{10bp}\selectfont] at (13,\y) {\a};
+          \node[text=zxswTwentyCream, font=\fontsize{8bp}{10bp}\selectfont] at (39,\y) {\b};
+          \node[text=zxswTwentyTeal, font=\fontsize{8.5bp}{10bp}\selectfont] at (65,\y) {\c};
+        }
+        \node[text=zxswTwentyCream, font=\heiti\fontsize{8bp}{10bp}\selectfont] at (39,-13) {真值表判定};
+      \end{scope}
+
+      % 右上：幂集布尔格（Hasse 图）
+      \begin{scope}[shift={(252,278)}]
+        \draw[zxswTwentyCream, line width=0.8pt] (0,-28) -- (-30,0) -- (0,28) -- (30,0) -- cycle;
+        \foreach \p in {(0,-28),(-30,0),(30,0),(0,28)} {
+          \fill[zxswTwentyGold] \p circle[radius=2.4bp];
+        }
+        \node[text=zxswTwentyCream, anchor=north, font=\fontsize{10bp}{12bp}\selectfont] at (0,-31) {$\varnothing$};
+        \node[text=zxswTwentyCream, anchor=east, font=\fontsize{8.5bp}{10bp}\selectfont] at (-35,0) {$\{p\}$};
+        \node[text=zxswTwentyCream, anchor=west, font=\fontsize{8.5bp}{10bp}\selectfont] at (35,0) {$\{q\}$};
+        \node[text=zxswTwentyCream, anchor=south, font=\fontsize{8.5bp}{10bp}\selectfont] at (0,32) {$\{p,q\}$};
+        \node[text=zxswTwentyCream, font=\heiti\fontsize{8bp}{10bp}\selectfont] at (0,-50) {布尔格结构};
+      \end{scope}
+
+      % 下方：假言推理肯定前件式逻辑图
+      \draw[zxswTwentyCream, line width=0.8pt, fill=zxswTwentyDeep] (48,178) rectangle (116,196);
+      \node[text=zxswTwentyCream, font=\fontsize{8.5bp}{10bp}\selectfont] at (82,187) {前提 $p$};
+      \draw[zxswTwentyCream, line width=0.8pt, fill=zxswTwentyDeep] (48,144) rectangle (116,162);
+      \node[text=zxswTwentyCream, font=\fontsize{8.5bp}{10bp}\selectfont] at (82,153) {前提 $p\to q$};
+      \draw[zxswTwentyGold, line width=0.9pt, -{Stealth[length=4bp]}] (116,187) -- (152,170);
+      \draw[zxswTwentyGold, line width=0.9pt, -{Stealth[length=4bp]}] (116,153) -- (152,166);
+      \draw[zxswTwentyCoral, line width=1.2pt] (160,166) circle[radius=9bp];
+      \node[text=zxswTwentyCoral, font=\fontsize{11bp}{12bp}\selectfont] at (160,166) {$\vdash$};
+      \draw[zxswTwentyGold, line width=0.9pt, -{Stealth[length=4bp]}] (170,166) -- (226,166);
+      \draw[zxswTwentyTeal, line width=1pt, fill=zxswTwentyDeep, rounded corners=2bp] (228,153) rectangle (318,179);
+      \node[text=zxswTwentyTeal, font=\fontsize{9bp}{10bp}\selectfont] at (273,166) {结论 $q$};
+      \node[text=zxswTwentyGold, font=\fontsize{10.5bp}{13bp}\selectfont] at (184.25,122)
+        {$(p \land (p \to q)) \to q$};
+
+      \node[text=zxswTwentyGold, font=\fontsize{13bp}{16bp}\selectfont] at (184.25,74)
+        {$\neg$\qquad $\land$\qquad $\lor$\qquad $\to$\qquad $\leftrightarrow$};
+      \node[text=zxswTwentyCream, font=\heiti\fontsize{11bp}{15bp}\selectfont] at (184.25,42)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \newpage
+\end{titlepage}
+
+\makezxswtitlepage{复合推理与真值表}{戴\quad 月\quad 仙}{上海教育出版社}
+
+\clearpage
+\thispagestyle{empty}%
+\begingroup
+\pagestyle{empty}%
+\vspace*{\fill}
+\begin{center}
+  \begin{minipage}{0.96\textwidth}
+    \centering
+    {\heiti\fontsize{9.5bp}{14bp}\selectfont 中学生文库\qquad 复合推理与真值表\par}
+    \vspace{4bp}
+    {\zhsong\fontsize{10bp}{14bp}\selectfont 戴\quad 月\quad 仙\par}
+    \vspace{6bp}
+    {\color{black}\hrule height 0.8pt}
+    \vspace{7bp}
+    {\fontsize{8.5bp}{13.5bp}\selectfont
+      上海教育出版社出版发行\par
+      （上海永福路123号）\par
+      各地新华书店经销\quad 上海崇明印刷厂印刷\par
+      责任编辑：韩希塘\qquad 封面设计：范一辛\par
+      开本 $787\times 1092$ $1/32$\quad 印张 $5$\quad 插页 $2$\quad 字数 $88{,}000$\par
+      1990年1月第1版\quad 1990年1月第1次印刷\par
+      印数 $1$—$7{,}000$ 本\par}
+    \vspace{7bp}
+    {\color{black}\hrule height 0.8pt}
+    \vspace{6bp}
+    {\fontsize{8.5bp}{13bp}\selectfont ISBN 7-5320-1661-7/G·1616\qquad 定价：$1.45$元\par}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\endgroup
+
+\zxswfrontmatter
+
+\zxswfrontsec{前\quad 言}
+
+逻辑学是研究思维形式的结构及其规律的学科。思维能从个别事物的各种属性中，舍去表面的、非本质的属性，把握内在的、本质的属性；思维能根据已知推出新知；它是哲学、心理学、生理学、逻辑学共同研究的对象。与其它学科不同，逻辑学是从形式结构方面对思维进行研究的。
+
+世界上的万事万物，一般总有内容和形式。所谓内容是指事物内在要素的总和，所谓形式乃是事物内在要素的外在表现，如结构和组织等。我们来看一个实例：
+
+一间朝南房间，它由砖块、木料、水泥板、钢窗等建成，可供人们休息活动；
+
+一本辞海，它由纸张印上文字构成，可供人们阅读，求知；
+
+一只大橱，它由木板、镜面玻璃、油漆制成，可供寄挂衣服。
+
+显然，三者的制作原料、功用等（属内容）并不相同，但它们所占空间的位置（属形式）都是长方体。长方体的体积，通过研究空间形式的几何学，知道它等于长$\times$宽$\times$高。这个公式既适用于房间空间的计算，也适用于辞海、大橱的体积计算。原来暂时撇开内容的形式计算，却回过来可以更好地服务于与内容相关联的具体事物的计算，这充分显示了形式方法的优越性。与此相仿，逻辑学在研究思维时，也是暂时撇开它所反映的具体内容的，也是采用形式方法的。把它称为形式逻辑，其原因恐怕就在于此。现在让我们来看几个具体推理：
+
+\begin{center}
+\begin{minipage}{0.78\linewidth}
+1. 凡金属都是会导电的，
+
+\hspace*{2em}铜是金属；
+
+\hspace*{2em}$\therefore$ 铜是会导电的。
+
+2. 物质是可分的，
+
+\hspace*{2em}基本粒子是物质；
+
+\hspace*{2em}$\therefore$ 基本粒子是可分的。
+
+3. 凡对顶角都相等，
+
+\hspace*{2em}$\angle A$ 和 $\angle B$ 是对顶角；
+
+\hspace*{2em}$\therefore$ $\angle A$ 和 $\angle B$ 相等。
+\end{minipage}
+\end{center}
+
+尽管它们表达了内容各不相同的推理，但是就形式方面而言，它们却是一样的，可以用同一个形式对它们表达如下：
+
+\begin{center}
+\begin{minipage}{0.6\linewidth}
+所有 $M$ 是 $P$，
+
+\hspace*{2em}所有 $S$ 是 $M$；
+
+\hspace*{2em}$\therefore$ 所有 $S$ 是 $P$。
+\end{minipage}
+\end{center}
+
+这是最常见的一种三段论的推理形式。其中 $M$ 在三个具体推理中，分别表示“金属”、“物质”、“对顶角”，$P$ 分别表示“导电”、“可分”、“相等”，$S$ 分别表示“铜”、“基本粒子”、“$\angle A$ 和 $\angle B$”。进一步的考察使我们知道，在这个推理形式中包含着三个判断形式，而在每个判断形式中又包含着 $M$、$P$、$S$ 三个概念形式中的两个。所有这些，我们都把它们叫做思维形式。可见，概念、判断、推理就成了人们思维过程中用来反映现实的基本形式，即逻辑中所说的思维形式。
+
+形式逻辑研究的对象，决定了它是一门工具性质的学科。大家都能应用，条件是只须遵守正确的思维规则。
+
+写到这里，脑中常常想到课余时同学常会提到的问题：没有学过逻辑的人，不是照样在思维、在说话、写文章吗？当然，不管你是否学过逻辑，你确实总得思考问题。但是，人们的思维却有迟速、对错的区别，这与逻辑修养的深浅就大有关系了。
+
+本世纪的伟大科学家爱因斯坦曾经说过：“西方科学的发展是以两个伟大的成就为基础的，那就是：希腊哲学家发明的形式逻辑体系（在欧几里得几何学中），以及通过系统的实验有可能找出因果关系（在文艺复兴时期）。”现在看来，前一成就实际上是指演绎逻辑，后一成就是指归纳逻辑，两者合并组成形式逻辑。爱因斯坦的说法，表明他对形式逻辑在科学发展史中的地位、作用评价极高。
+
+形式逻辑具有认识作用。它不仅为科学研究、发明创造提供必要的工具，而且还为学习、探求新知提供方法。例如在化学领域中，化学家门捷列夫的元素周期表提出后，许多化学家就曾根据元素的原子量和原子价的比例关系，用演绎推理方法预报了若干当时并未发现的元素的存在，若干年后，这些新元素陆续被发现了，它们是1875年发现的元素镓（Ga），1879年发现的元素钪（Sc），1886年发现的元素锗（Ge）等。这些事例十分明显地说明了形式逻辑能帮助人类由已知迈向未知的新领域。
+
+形式逻辑除了具有能帮助人探求新知等认识作用外，它还有助于人们准确地、严密地表述和论证思想，有力地反驳谬误、揭露诡辩。总之，形式逻辑是正确思维的工具，它能给人带来聪明和智慧。人们只要思维着，就必然会自觉地或不自觉地运用它。
+
+我们已经知道逻辑学是研究思维形式的结构的学科。概念、判断、推理是思维的基本形式。由概念可以组成判断，由判断可以组成推理。概念是逻辑学的细胞，是构建逻辑学的起始点，判断是中介，推理是归宿。在形式逻辑中，概念、判断通过推理显示它们各自的作用，从这个意义上讲，推理是形式逻辑研究的主要对象。在日常生活中，在刑事侦破中，在科学研究中，人们经常会碰到各式各样的推理。要想从真实的前提去推得真实的结论，必须要求使用正确的推理（即有效的推理）。于是在推理的研究中，推理的正确性成了问题的中心。以下想通过几个实例来加深这个印象：
+
+\textbf{例1}\quad 在日常生活中，人们常常会作如下的推想。一个人不舒服，你就会让他用热度表量一量体温，如果体温超过了 $37^\circ\mathrm{C}$，你就会断言他生病了，并告诫吃药、休息、去医院门诊。其实在这里人们使用了如下推理：
+
+\begin{center}
+\begin{minipage}{0.7\linewidth}
+如果某人发烧，那么某人生病，
+
+\hspace*{2em}某人发烧；
+
+\hspace*{2em}所以某人生病。
+\end{minipage}
+\end{center}
+
+逻辑学上称它为充分条件假言推理的肯定前件式。是正确的推理。
+
+\textbf{例2}\quad 在刑事侦破案件中，也需借助推理。1981年10月黑龙江省某地发生了一起杀人案：被告刘某与被害人李某发生口角，李某丧生于刘某的双筒猎枪之下。县检察院据证人证明李某没有抢枪，认定刘某“故意杀人”；县公安局据被告陈述，认定“过失杀人”。孰是孰非，实难肯定。后经实验测得伤口长度与射击距离成正比关系，从伤口的实际长度，推得被害人不可能伸手夺枪，从而最终认定刘某是故意杀人，刘某也供认不讳。其实，此案侦破中除做了实验外，还用了以下推理：
+
+\begin{center}
+\begin{minipage}{0.78\linewidth}
+（一）被害人或距枪较近，或距枪较远，
+
+\hspace*{3em}被害人距枪较远（经侦查实验证明）；
+
+\hspace*{3em}所以，被害人不是距枪较近。
+
+（二）只有被害人距枪较近，才可能夺枪而拽响枪，
+
+\hspace*{3em}被害人不是距枪较近；
+
+\hspace*{3em}所以，被害人不可能夺枪而拽响枪。
+\end{minipage}
+\end{center}
+
+前者称为选言推理，后者称为必要条件假言推理否定前件式。两者都是正确推理。
+
+\textbf{例3}\quad 在中学数学中，经常用证明逆否命题代替证明原命题。试看以下定理的证明：
+
+定理：两条直线和第三条直线相交，若一对同位角相等，则此两条直线平行。
+
+证明：见图，假定 $AB$ 与 $CD$ 不平行，那么它们就一定要相交于 $MN$ 右侧的一点 $P$，或左侧的一点 $P'$。如果相交于 $P$ 点，就得三角形 $\triangle PEF$，而有 $\angle 1>\angle 2$，这是同原来的假设“$\angle 1=\angle 2$”相矛盾的。可见 $AB$，$CD$ 不能相交于 $P$ 点。同样可证 $AB$，$CD$ 也不能相交于 $P'$。因此 $AB\parallel CD$。
+
+\zxswfig{0.42}{figures/loc_p0008_166_272.png}{}
+
+在本题中：
+
+\begin{center}
+\begin{minipage}{0.84\linewidth}
+原命题：如果 $\angle 1=\angle 2$，那么 $AB\parallel CD$，
+
+逆命题：如果 $AB\parallel CD$，那么 $\angle 1=\angle 2$，
+
+否命题：如果 $\angle 1\neq\angle 2$，那么 $AB\nparallel CD$。
+
+逆否命题：如果 $AB\nparallel CD$，那么 $\angle 1\neq\angle 2$。
+\end{minipage}
+\end{center}
+
+本例确实是用证明逆否命题的成立替代证明原命题的成立的。逻辑学中把它称为假言易位推理规则，是正确的推理规则。
+
+上面几个例子中，我们遇到了假言推理、选言推理、假言易位等复合推理，它们的正确性是并未证明而被直接告知的。但是如果我们要追问一下，这些推理为什么是正确的？或者问，它们的有效性的根据何在？为什么证明了例3的逆否命题就等于证明了例3呢？回答起来就十分麻烦。逻辑史上，有许多逻辑学家致力于推理有效性方面的研究，真值表方法是他们获得的优秀成果之一。真值表是一种计算真值形式的图表，复合推理的形式结构是真值形式，因而可以利用真值表计算复合推理形式的真值，循此可以获得使用真值表去检验复合推理是否有效的判定定理。这是本书的中心，在第二章中陈述。第一章是基础准备，第三、第四章是应用和发展，第五章是历史的回顾和前景展望。判定定理适用于一切复合推理，而复合推理又是范围极广泛、内容极基础的一大类逻辑推理，所以真值表方法实际上适用于极为广泛的逻辑推理。真值表方法是判定复合推理有效性的简明有力的工具，真值表方法是传统逻辑实现现代化的第一个台阶。为了使没有接触过逻辑知识的读者能顺利地阅读本书，我们在第一章的前二节先简单介绍一些有关的基本概念，基础好的读者，可以略看或不看，直接从第一章第三节开始阅读。
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>

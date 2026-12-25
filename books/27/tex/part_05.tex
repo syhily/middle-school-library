@@ -1,0 +1,717 @@
+% <<<PART_START>>> book=26 part=part_05 pdf=99-122
+
+不多谈了，但仅从上面的介绍中，已使我们窥见，几何极值问题千变万化，涉及的范围也相当广泛，其解法又千差万别。虽有一些规律可供探索，但无统一的解答模式。在解题时，需要对问题进行细致的分析，灵活运用各种知识，甚至需要综合运用几何、代数、三角、物理等知识才能奏效。
+
+\zxswsub{练习三}
+
+1. 平面上给定直线 $l$ 以及 $l$ 同侧的两定点 $A$、$B$，试在 $l$ 上找一点 $P$，使 $AP+BP$ 最小。
+
+2. 在平面上给定直线 $l$，以及分别在 $l$ 两侧的两定点 $A$、$B$，试在 $l$ 上求一点 $P$，使 $\max(AP, BP)$ 最小。
+
+3. 点 $A$、$B$ 与直线 $l$ 不在同一平面内，试在直线 $l$ 上求一点 $P$，使 $AP+BP$ 最小。
+
+4. 两圆 $O_1$、$O_2$ 相离，试在 $O_1$ 圆周上取一点 $P$，在 $O_2$ 圆周上取一点 $Q$，使 $PQ$：(i) 最短；(ii) 最长。
+
+5. 直线 $l$ 的同侧有两个相离的圆 $O_1$ 与 $O_2$，试在 $l$ 上求一点 $P$，分别在两圆周上各取一点 $R$、$Q$，使 $PR+PQ$ 最短。
+
+6. 如图，假定河岸为两条平行直线，要在河上架一座垂直于河岸的桥 $PQ$，问桥造在何处，使 $AP+PQ+QB$ 最小？
+
+\zxswfigpair{figures/p0099_212_635.png}{(第 6 题图)}{figures/p0099_571_624.png}{(第 7 题图)}
+
+7. 如图，在直角 $\angle MAN$ 内有定圆 $O$，试在圆周上确定一点 $P$，(i) 使 $P$ 到 $AM$、$AN$ 的距离平方和最小；(ii) 使 $P$ 到 $AM$、$AN$ 的距离之和最小。
+
+8. 已知 $F$ 为抛物线的焦点，$A$ 为平面上一定点，试在抛物线上求一点 $P$，使 $PA+PF$ 为最小。
+
+9. 如图，正四棱锥 $V-ABCD$ 的棱长都等于 $a$。$M$ 为 $VA$ 的中点，$N$ 为 $BC$ 的中点。求从 $M$ 点沿棱锥表面到达 $N$ 点的最短路径的长。
+
+\zxswfigpair{figures/p0100_271_102.png}{(第 9 题图)}{figures/p0100_630_098.png}{(第 10 题图)}
+
+10. 已知正圆锥的底面半径是 $1\,\mathrm{cm}$，母线长是 $3\,\mathrm{cm}$。$P$ 是底面圆周上一点，由 $P$ 绕过圆锥面回到 $P$ 的最短路线如图所示，求由顶点 $V$ 到这条路线的最短距离是多少？
+
+11. 分别根据下列情况，确定 $\triangle ABC$ 的周长的最小值：
+
+(i) 给定直线 $l$ 及直线 $l$ 同侧的两定点 $A$、$B$，$\triangle ABC$ 的顶点 $C$ 在 $l$ 上变动。
+
+(ii) 给定两条相交直线 $l_1$ 与 $l_2$ 及定点 $A$（其中 $A$ 在 $l_1$ 与 $l_2$ 所夹的锐角内）。$\triangle ABC$ 的两顶点 $B$、$C$ 分别在 $l_1$ 与 $l_2$ 上变动。
+
+(iii) 给定两两相交的三条直线 $l_1$、$l_2$、$l_3$。$\triangle ABC$ 的三顶点分别在 $l_1$、$l_2$、$l_3$ 上变动。
+
+12. 在锐角 $\triangle ABC$ 的边 $AB$ 上找一点 $P$，在边 $AC$ 上找一点 $Q$，使得 $BQ+QP+PC$ 最小。
+
+13. 在直线 $MN$ 的同侧有两定点 $A$、$B$，而 $a$ 为定长。试在直线 $MN$ 上求两点 $C$、$D$，
+
+(i) 若 $CD=a$，且使 $AC+BD$ 最短；
+
+(ii) 若 $CD \leqslant a$，且使 $AC+BD$ 最短。
+
+\zxswfigpair{figures/p0100_265_653.png}{(第 12 题图)}{figures/p0100_587_667.png}{(第 14 题图)}
+
+14. 如图，圆 $O$ 是一圆形湖泊，直线 $l$ 是一条公路。某人驾车从公路上 $A$ 地到湖边去，已知车在公路上的速度是平地的两倍，问他应以什么样的路线行驶，需要的时间最小？
+
+15. 底边长及顶角一定的三角形中，以怎样的三角形的面积最大？
+
+16. 顶角及该角对边上的高一定的三角形中，以怎样的三角形的面积最小？
+
+17. 底边及面积一定的三角形中，以怎样的三角形的周长最小？
+
+18. 在定圆的所有外切三角形中，怎样的三角形使：(i) 周长最小？(ii) 面积最小？
+
+19. 两条对角线的长一定的四边形中，以怎样的四边形的面积最大？
+
+20. 上底、下底及周长给定的梯形中，以怎样的梯形的面积最大？
+
+21. 某厂准备在仓库的一侧建立一个矩形的储料场，现有 $50$ 米的铁丝网，用它来围成储料场，其一边利用仓库的墙。问长和宽各是多少时，所围的储料场面积最大？
+
+22. 已知一半径为 $r$ 的圆及过这圆上一已知点 $P$ 的切线 $l$，自圆上一动点 $R$ 引 $l$ 的垂线 $RQ$，$Q$ 在 $l$ 上，试确定 $\triangle PQR$ 面积的最大值。
+
+23. 试确定本书第 81 页的例 14 中的内接矩形 $DEMN$ 的面积在何时最大？
+
+24. 试确定本书第 82 页的例 15 中的内接矩形 $PQMN$ 的面积在何时最大？
+
+25. $P$ 为已知 $\triangle ABC$ 内的动点，分别连结 $AP$、$BP$、$CP$，并延长，交对边于 $D$、$E$、$F$，试确定极值点 $P$ 的位置，使
+
+(i) $\dfrac{AP}{PD}+\dfrac{BP}{PE}+\dfrac{CP}{PF}$ 最小；
+
+(ii) $\dfrac{AP}{PD}\cdot\dfrac{BP}{PE}\cdot\dfrac{CP}{PF}$ 最小；
+
+(iii) $\triangle DEF$ 的面积最大。
+
+26. $P$ 为已知锐角 $\triangle ABC$ 内的动点，由 $P$ 点分别作三边 $BC$、$CA$、$AB$ 的垂线，设垂足为 $D$、$E$、$F$，试确定极值点 $P$ 的位置，使
+
+(i) $\triangle DEF$ 的周长最小；
+
+(ii) $\triangle DEF$ 的面积最大。
+
+27. 在 $\triangle ABC$ 的内切圆周上求一点 $P$，使 $PA^2+PB^2+PC^2$ 达到：(i) 最小；(ii) 最大。
+
+28. 在锐角 $\angle BAC$ 内有一定点 $M$，试分别在 $AB$ 上找一点 $P$，在 $AC$ 上找一点 $Q$，使 $MP^2+PQ^2+QM^2$ 为最小。
+
+29. 在锐角 $\angle BAC$ 内有一定点 $M$，过 $M$ 作直线 $l$，交角的两边 $AB$、$AC$ 于 $P$、$Q$，试确定 $l$ 的位置，使
+
+(i) $\triangle APQ$ 的面积最小；
+
+(ii) $\triangle APQ$ 的周长最小；
+
+(iii) $MP \times MQ$ 最小。
+
+30. 线段 $AB$ 在定圆 $O$ 的外部，试在圆 $O$ 上找一点 $P$，使 $\triangle ABP$ 的面积达到：(i) 最大；(ii) 最小。
+
+31. 定圆 $O$ 内有一定点 $A$，试在圆周上找一点 $P$，使 $\angle APO$ 最大。
+
+32. 如图，给定以 $AB$ 为直径的半圆及其同侧的两个定点 $M$、$N$，试在半圆周上确定一点 $P$，使闭折线 $AMPNB$ 所围的面积最大。（其中 $MN$ 与 $AB$ 不垂直。）
+
+33. 两圆 $O_1$ 与 $O_2$ 相交于 $A$、$B$ 两点，过 $B$ 作割线 $CBD$ 交两圆于 $C$、$D$，试确定割线 $CBD$ 的位置，使得 $\triangle ACD$ 的面积最大。
+
+\zxswfigpair{figures/p0102_255_112.png}{(第 32 题图)}{figures/p0102_598_122.png}{(第 33 题图)}
+
+34. 在已知圆的直径 $AC$ 上给定一点 $E$，过点 $E$ 作弦 $BD$，试确定弦 $BD$ 的位置，使得四边形 $ABCD$ 的面积最大。
+
+35. 一定圆的外部有两定点 $A$、$B$，定圆内有一定长的动弦 $PQ$，试确定 $PQ$ 的位置，使得 $AP^2+AQ^2+BP^2+BQ^2$ 达到：(i) 最大；(ii) 最小。
+
+\zxswfigpair{figures/p0102_252_401.png}{(第 34 题图)}{figures/p0102_598_399.png}{(第 35 题图)}
+
+36. 在定圆的所有内接多边形中，试确定什么样的内接多边形，其各边长的平方和最大。
+
+37. 四边形的四条边的长度一定，何时面积最大？
+
+38. 四边形的四个内角给定，周长也给定，何时面积最大？
+
+39. 从 $\triangle ABC$ 的外接圆上任一点 $M$，分别引直线 $AB$ 与 $AC$ 的垂线 $MN$ 与 $MK$。试确定点 $M$ 的位置，使线段 $NK$ 的长度最大？
+
+40. 曲线 $l$ 将正三角形 $ABC$ 分成两个等面积的部分，试确定曲线 $l$ 的长度的最小值。
+
+\zxswfig{0.25}{figures/p0102_731_724.png}{(第 40 题图)}
+
+41. 已知空间 $A$、$B$、$C$、$D$ 四点，且 $AB \perp CD$。$AB$、$CD$ 的中点为 $E$、$F$，且 $EF$ 是 $AB$ 和 $CD$ 的公垂线。试在空间内找一点 $P$，使得 $PA+PB+PC+PD$ 最小。
+
+42. 如图，半径为 $r$ 的定圆 $O$ 外有两定点 $A$、$B$。$P$ 为圆周上任一点。$P$ 关于 $B$ 点的对称点是点 $Q$。将 $P$ 点绕 $A$ 点沿逆时针方向旋转 $90^\circ$ 得到 $R$ 点。试确定 $P$ 点的位置，使得 $RQ$ 的长为：(i) 最大；(ii) 最小。
+
+43. 已知直线 $l$ 及其同侧两点 $A$、$B$，试确定一点 $R$，使 $R$ 到 $A$、$B$ 两点及到 $l$ 的距离之和最小。
+
+44. 在平面上有一圆 $O$ 及圆外两点 $A$、$B$，试在平面上确定一点 $R$，使 $R$ 到 $A$、$B$ 两点及到圆周上的距离之和最小。
+
+45. $A$、$B$、$C$、$D$ 四个城市恰好为一个正方形的四个顶点，要建立一个公路系统，使每两个城市之间都有公路相通，并使整个公路系统的总长为最小，问这个公路系统应当如何修建？
+
+46. 已知平面 $\pi$，$\pi$ 上的一点 $P$，以及 $\pi$ 外一点 $Q$，试在 $\pi$ 上确定一点 $R$，使得 $\dfrac{QP+PR}{QR}$ 为最大。
+
+\zxswfig{0.28}{figures/p0103_125_110.png}{(第 42 题图)}
+
+\zxswsec{五、简单的条件极值问题}
+
+关于条件极值问题的求解，一般要用到高等数学的专门知识。这里只介绍一些简单的条件极值问题及其初等解法。
+
+\zxswsub{1. 消元法}
+
+条件极值问题一般都含有 2 个或 2 个以上的变元，因此，它比只含一个变元的无约束的极值问题要复杂得多。如果我们能够根据约束条件消去一些变元，使目标函数里只含有一个变元，那么就可以根据前面介绍的有关知识来求解了，象这样求解条件极值的方法称为消元法，消元法可分为代数消元法和三角消元法。
+
+代数消元法和中学里解方程组时所讲的消元法很相似。对于一个条件极值问题，当约束条件中含有一些等式时，那么可根据这些等式消去一些变元（通常是一个等式可消去一个变元），从而使条件极值问题归结为无约束的极值问题来求解。
+
+\textbf{[例 1]}\quad 在约束条件
+\[
+x+y-z=1, \tag{1}
+\]
+\[
+x-5y+2z=16 \tag{2}
+\]
+下，求目标函数 $w=x^2+y^2$ 的最小值。
+
+\textbf{解}\quad 根据约束条件，由 $2\times(1)+(2)$ 得 $3x-3y=18$，即
+\[
+y=x-6. \tag{3}
+\]
+由 $5\times(1)+(2)$ 得 $6x-3z=21$，即
+\[
+z=2x-7. \tag{4}
+\]
+将 (3)、(4) 式代入到目标函数，得
+\[
+w=x^2+(x-6)^2+(2x-7)^2=6x^2-40x+85.
+\]
+于是，问题就变为求无约束的二次函数 $w=6x^2-40x+85$ 的极值了。运用本书第 6 页的定理 1，可得到：
+
+当 $x=-\dfrac{b}{2a}=\dfrac{10}{3}$ 时（这时，相应的 $y=x-6=-\dfrac{8}{3}$，$z=2x-7=-\dfrac{1}{3}$），有 $w_{\min}=\dfrac{4ac-b^2}{4a}=\dfrac{55}{3}$。
+
+如果约束条件含有一些不等式，那么可以根据这些不等式来确定目标函数中自变量的允许值的范围。于是，问题可变为在某个区间上求一元函数的极值。
+
+\textbf{[例 2]}\quad 设 $\alpha$、$\beta$ 为方程 $4x^2-4mx+(m+2)=0$ 的两个实数根，问当 $m$ 为何值时，$\alpha^2+\beta^2$ 有最小值，并求出这个最小值。
+
+\textbf{解}\quad 依题意，由韦达定理，知
+\[
+\alpha+\beta=m, \tag{1}
+\]
+\[
+\alpha\beta=\frac{m+2}{4}. \tag{2}
+\]
+当方程有实数根时，其判别式 $\Delta \geqslant 0$，即
+\[
+(-4m)^2-4\cdot 4(m+2) \geqslant 0. \tag{3}
+\]
+因此，本例实际上就是在约束条件 (1)、(2)、(3) 下，求目标函数 $w=\alpha^2+\beta^2$ 的最小值。这里包含的变元有三个，即 $\alpha$、$\beta$、$m$。为了消去 $\alpha$、$\beta$，将 (1)、(2) 两式代入到目标函数中，得
+
+\[
+\begin{aligned}
+w&=\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta \\
+ &=m^2-2\cdot\frac{m+2}{4}=m^2-\frac{1}{2}m-1.
+\end{aligned}
+\]
+另外，由 (3) 式解得 $m \leqslant -1$ 或 $m>2$。于是，问题就归结为在区间 $(-\infty, -1] \cup [2, \infty)$ 上，求二次函数 $w=m^2-\dfrac{1}{2}m-1$ 的最小值了。而这可由本书第 9 页的定理 2 得到解决。
+
+注意到 $m=-\dfrac{b}{2a}=\dfrac{1}{4} \notin (-\infty, -1] \cup [2, \infty)$，又因 $(-\infty, -1]$ 及 $[2, \infty)$ 均为半开区间，因此这里还要考察二次函数 $w$ 的增减性。
+
+当 $m \leqslant \dfrac{1}{4}$ 时，$w$ 是减函数。从而，当 $m \in (-\infty, -1]$ 时，$w$ 是减函数。因此，在 $m=-1$ 时，$w$ 在 $(-\infty, -1]$ 内取得最小值，最小值是 $\dfrac{1}{2}$。
+
+当 $m \geqslant \dfrac{1}{4}$ 时，$w$ 是增函数，即 $w$ 在 $[2, \infty)$ 内是增函数。因此在端点 $m=2$ 时，$w$ 在 $[2, \infty)$ 内取得最小值，最小值是 $2$。
+
+对上述两种情况进行比较，可知：当 $m=-1$ 时，$w$ 在 $(-\infty, -1] \cup [2, \infty)$ 内取得最小值，且 $w_{\min}=\dfrac{1}{2}$。这就是说，当 $m=-1$ 时，$\alpha^2+\beta^2$ 有最小值 $\dfrac{1}{2}$。
+
+\zxswfig{0.32}{figures/p0106_638_631.png}{图 5-1}
+
+读者从图 5-1 可对本例的结论有较直观的了解。
+
+如果约束条件符合三角函数的某些特性，那么可以选取适当的三角函数进行代替，将问题里的变元化为某一个变化角度的三角函数式，从而将目标函数化为三角式，用三角法去求解。
+
+\textbf{[例 3]}\quad 在约束条件 $x \geqslant 0$、$y \geqslant 0$ 及 $3 \leqslant x+y \leqslant 5$ 下，求目标函数 $w=x^2-xy+y^2$ 的最大值与最小值。
+
+\textbf{解}\quad 根据约束条件，可令 $x=a\sin^2\theta$，$y=a\cos^2\theta$。其中 $0 \leqslant \theta<2\pi$，$3 \leqslant a \leqslant 5$。于是，目标函数为
+\[
+\begin{aligned}
+w&=a^2\sin^4\theta-a^2\sin^2\theta\cos^2\theta+a^2\cos^4\theta \\
+ &=a^2\left[(\sin^2\theta+\cos^2\theta)^2-3\sin^2\theta\cos^2\theta\right] \\
+ &=a^2\left[1-\frac{3}{4}\sin^2 2\theta\right].
+\end{aligned}
+\]
+所以，当 $\sin 2\theta=0$、$a=5$，即 $x=5$，$y=0$ 或 $x=0$，$y=5$ 时，有 $w_{\max}=25$；当 $\sin 2\theta=\pm 1$、$a=3$，即 $x=y=\dfrac{3}{2}$ 时，有 $w_{\min}=\dfrac{9}{4}$。
+
+当约束条件是二元二次方程时，可以根据解析几何的有关知识，将其化为参数方程（以角为参数）或极坐标方程，以期把目标函数化为三角式，从而用三角法来解。
+
+\textbf{[例 4]}\quad 在约束条件 $4x^2+9y^2-32x-54y+109=0$ 下，求目标函数 $w=5x+4y-xy$ 的最大值。
+
+\textbf{解}\quad 约束条件可化为 $4(x-4)^2+9(y-3)^2=36$，即
+\[
+\frac{(x-4)^2}{3^2}+\frac{(y-3)^2}{2^2}=1.
+\]
+这是一个椭圆，将其化为参数方程
+\[
+\begin{cases}
+x=4+3\cos\theta, \\
+y=3+2\sin\theta
+\end{cases}
+\quad (\theta\text{ 为参数，且 } -\pi \leqslant \theta<\pi)
+\]
+代入目标函数，得\footnote{下面推导第一行原书印作 $4(3+4\sin\theta)$，应为 $4(3+2\sin\theta)$。}
+\[
+\begin{aligned}
+w&=5(4+3\cos\theta)+4(3+4\sin\theta) \\
+ &\quad -(4+3\cos\theta)(3+2\sin\theta) \\
+ &=20+6(\cos\theta-\sin\theta\cos\theta) \\
+ &=20+6\cos\theta(1-\sin\theta).
+\end{aligned}
+\]
+由于 $1-\sin\theta \geqslant 0$，因此 $w$ 的最大值在 $\cos\theta>0$ 时取得。所以，只须考虑在 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$ 时来求 $w$ 的最大值。这时，可将目标函数写为
+\[
+\begin{aligned}
+w&=20+6\sqrt{1-\sin^2\theta}(1-\sin\theta) \\
+ &=20+6\sqrt{(1+\sin\theta)(1-\sin\theta)^3}.
+\end{aligned}
+\]
+由于 $3(1+\sin\theta)+(1-\sin\theta)+(1-\sin\theta)+(1-\sin\theta)=6$ 是定值，根据平均不等式定理可知，当 $3(1+\sin\theta)=1-\sin\theta$（即 $\sin\theta=-\dfrac{1}{2}$，由此得 $\theta=-\dfrac{\pi}{6}$）时，$3(1+\sin\theta)(1-\sin\theta)^3$ 有最大值。这时，$w$ 也同时达到最大值。这就是说：当 $x=4+3\cos\left(-\dfrac{\pi}{6}\right)=4+\dfrac{3}{2}\sqrt{3}$，$y=3+2\sin\left(-\dfrac{\pi}{6}\right)=2$ 时，有
+\[
+w_{\max}=20+\frac{9}{2}\sqrt{3}.
+\]
+
+\textbf{[例 5]}\quad 在约束条件 $4x^2-5xy+4y^2=5$ 下，求目标函数 $w=x^2+y^2$ 的最大值与最小值。
+
+\textbf{解}\quad 将约束条件化为极坐标方程，即令 $x=\rho\cos\theta$，$y=\rho\sin\theta$，得
+\[
+4\rho^2\cos^2\theta-5\cdot\rho\cos\theta\cdot\rho\sin\theta+4\rho^2\sin^2\theta=5,
+\]
+即
+\[
+\rho^2=\frac{10}{8-5\sin 2\theta}.
+\]
+于是，目标函数
+\[
+w=x^2+y^2=\rho^2=\frac{10}{8-5\sin 2\theta}.
+\]
+因此，当 $\sin 2\theta=1$ 时，有 $w_{\max}=\dfrac{10}{3}$（这时，对应有 $x=\pm\sqrt{\dfrac{5}{3}}$，$y=\pm\sqrt{\dfrac{5}{3}}$）；当 $\sin 2\theta=-1$ 时，有 $w_{\min}=\dfrac{10}{13}$（这时，对应有 $x=\pm\sqrt{\dfrac{5}{13}}$，$y=\pm\sqrt{\dfrac{5}{13}}$）。
+
+\zxswsub{2. 幂平均不等式}
+
+在本书第二章里曾介绍过平均不等式，事实上，平均不等式可以直接用来解决一些条件极值问题。
+
+\textbf{[例 6]}\quad 在约束条件 $x \geqslant 0$、$y \geqslant 0$、$z \geqslant 0$ 及 $2x+3y+5z=6$ 下，求目标函数 $w=x^2yz$ 的最大值。
+
+\textbf{解}\quad 注意到目标函数
+\[
+w=\frac{1}{15}\left[x\cdot x\cdot 3y\cdot 5z\right],
+\]
+根据约束条件，$x+x+3y+5z=6$ 是定值，因此，根据平均不等式可得：当 $x=3y=5z=\dfrac{6}{4}$，即 $x=\dfrac{3}{2}$，$y=\dfrac{1}{2}$，$z=\dfrac{3}{10}$ 时，有 $w_{\max}=\dfrac{1}{15}\left(\dfrac{3}{2}\right)^4=\dfrac{27}{80}$。
+
+但是，平均不等式的应用范围还有一定的局限性，为了解决更一般的问题，下面来介绍幂平均的概念。
+
+\textbf{定义}\quad 设 $a_1, a_2, \cdots, a_n$ 是任意一组正数。我们称
+\[
+M_{\alpha}(a_1, a_2, \cdots, a_n)=\left[\frac{a_1^{\alpha}+a_2^{\alpha}+\cdots+a_n^{\alpha}}{n}\right]^{\frac{1}{\alpha}}
+\]
+为这一组数的 $\alpha$ 次幂平均数，简记为 $M_{\alpha}$。
+
+有几个特殊的幂平均数是我们所熟悉的。例如，一次幂平均数，即 $\alpha=1$ 时，
+\[
+M_1=\frac{a_1+a_2+\cdots+a_n}{n}
+\]
+就是前面提到的算术平均数。
+
+负一次幂平均数，即 $\alpha=-1$ 时，
+\[
+M_{-1}=\left[\frac{a_1^{-1}+a_2^{-1}+\cdots+a_n^{-1}}{n}\right]^{-1}=\frac{n}{\frac{1}{a_1}+\frac{1}{a_2}+\cdots+\frac{1}{a_n}}
+\]
+就是通常所说的调和平均数。
+
+注意到在幂平均的定义中，当 $\alpha=0$ 时，$M_0$ 是没有意义的。但是可以证明：$\lim_{\alpha \to 0} M_{\alpha}=\sqrt[n]{a_1\cdot a_2\cdot\cdots\cdot a_n}$。因此，我们可以认为：零次幂平均数表示几何平均数。即
+\[
+M_0=\sqrt[n]{a_1\cdot a_2\cdot\cdots\cdot a_n}.
+\]
+
+\textbf{幂平均定理}\quad 设 $a_1, a_2, \cdots, a_n$ 是任意 $n$ 个正数，如果 $\alpha>\beta$，那么 $M_{\alpha} \geqslant M_{\beta}$，等号当且仅当 $n$ 个正数全相等时成立。
+
+关于这个定理的证明，可参阅《平均》一书（史济怀著，中国青年出版社 1962 年版）。读者也可利用詹森不等式来证明。
+
+特别地，由于 $-1<0<1<2$，因此由幂平均定理有
+\[
+M_{-1} \leqslant M_0 \leqslant M_1 \leqslant M_2.
+\]
+上式即表示着通常所说的：调和平均数不大于几何平均数，几何平均数不大于算术平均数，算术平均数不大于平方平均数。它是幂平均定理的特例。
+
+当条件极值问题里的约束条件是一些正数的同次幂的和为定值时，就可以根据幂平均定理去确定这些正数的另一个同次幂和的最大值（或最小值）。
+
+\textbf{[例 7]}\quad 在约束条件
+\[
+9x^2+12y^2+5z^2=9,
+\]
+\[
+x \geqslant 0,\quad y \geqslant 0,\quad z \geqslant 0
+\]
+下，求函数 $w=3x+6y+5z$ 的最大值。
+
+\textbf{解}\quad 考察九个正数，即一个 $3x$，三个 $2y$，五个 $z$ 的幂平均。由 $M_1 \leqslant M_2$，即
+\[
+\frac{3x+3\cdot(2y)+5\cdot z}{9} \leqslant \left[\frac{(3x)^2+3\cdot(2y)^2+5\cdot z^2}{9}\right]^{\frac{1}{2}},
+\]
+代入约束条件，得
+\[
+3x+6y+5z \leqslant 9.
+\]
+当九个正数全相等时，上式等号成立。即当 $3x=2y=z=1$，也就是 $x=\dfrac{1}{3}$，$y=\dfrac{1}{2}$，$z=1$ 时，有 $w_{\max}=9$。
+
+\textbf{[例 8]}\quad 在约束条件
+\[
+a+b+c=1,
+\]
+\[
+a \geqslant 0,\quad b \geqslant 0,\quad c \geqslant 0
+\]
+下，求 $w=\left(a+\frac{1}{a}\right)^3+\left(b+\frac{1}{b}\right)^3+\left(c+\frac{1}{c}\right)^3$ 的最大值。\footnote{原书题设作“最大值”，但由下面的推导可知所求应为最小值，故结论中的 $w_{\max}$ 亦应为 $w_{\min}$。}
+
+\textbf{解}\quad 考察三个正数 $\left(a+\frac{1}{a}\right)$、$\left(b+\frac{1}{b}\right)$、$\left(c+\frac{1}{c}\right)$ 的幂平均数。由 $M_3 \geqslant M_1$，即
+\[
+\begin{aligned}
+&\left[\frac{\left(a+\frac{1}{a}\right)^3+\left(b+\frac{1}{b}\right)^3+\left(c+\frac{1}{c}\right)^3}{3}\right]^{\frac{1}{3}} \\
+&\qquad \geqslant \frac{\left(a+\frac{1}{a}\right)+\left(b+\frac{1}{b}\right)+\left(c+\frac{1}{c}\right)}{3}
+=\frac{1+\frac{1}{a}+\frac{1}{b}+\frac{1}{c}}{3}.
+\end{aligned}
+\]
+其中等号在 $a+\frac{1}{a}=b+\frac{1}{b}=c+\frac{1}{c}$，即 $a=b=c$ 时成立。
+
+另一方面，考虑三个正数 $a$、$b$、$c$ 的幂平均。由 $M_{-1} \leqslant M_1$，即
+\[
+\left(\frac{\frac{1}{a}+\frac{1}{b}+\frac{1}{c}}{3}\right)^{-1} \leqslant \frac{a+b+c}{3}=\frac{1}{3}.
+\]
+于是
+\[
+\frac{1}{a}+\frac{1}{b}+\frac{1}{c} \geqslant 9.
+\]
+把这个结果代入到前面的不等式，得
+\[
+\left[\frac{\left(a+\frac{1}{a}\right)^3+\left(b+\frac{1}{b}\right)^3+\left(c+\frac{1}{c}\right)^3}{3}\right]^{\frac{1}{3}} \geqslant \frac{10}{3},
+\]
+即
+\[
+\left(a+\frac{1}{a}\right)^3+\left(b+\frac{1}{b}\right)^3+\left(c+\frac{1}{c}\right)^3 \geqslant \frac{1000}{9}.
+\]
+注意到，两次使用幂平均定理时的等号都在 $a=b=c$ 时成立，因此，当 $a=b=c=\dfrac{1}{3}$ 时，有 $w_{\max}=\dfrac{1000}{9}$。
+
+\textbf{[例 9]}\quad 已知 $a$、$b$、$c$、$d$、$e$ 是非负实数，且满足
+\[
+a+b+c+d+e=8,
+\]
+\[
+a^2+b^2+c^2+d^2+e^2=16.
+\]
+试确定 $e$ 的最大值与最小值。
+
+\textbf{解}\quad 因 $M_1(a, b, c, d) \leqslant M_2(a, b, c, d)$，即
+\[
+\frac{a+b+c+d}{4} \leqslant \left(\frac{a^2+b^2+c^2+d^2}{4}\right)^{\frac{1}{2}}.
+\]
+两边平方后，得
+\[
+(a+b+c+d)^2 \leqslant 4(a^2+b^2+c^2+d^2). \tag{1}
+\]
+
+由题设知
+\[
+a+b+c+d=8-e,
+\]
+\[
+a^2+b^2+c^2+d^2=16-e^2.
+\]
+代入不等式 (1)，得
+\[
+(8-e)^2 \leqslant 4(16-e^2).
+\]
+即 $5e^2-16e \leqslant 0$。从中可解得
+\[
+0 \leqslant e \leqslant \frac{16}{5}.
+\]
+注意到不等式中的等号在 $a=b=c=d$ 时成立。于是，当 $a=b=c=d=\dfrac{8-\frac{16}{5}}{4}=\dfrac{6}{5}$ 时，有 $e_{\max}=\dfrac{16}{5}$；当 $a=b=c=d=\dfrac{8-0}{4}=2$ 时，有 $e_{\min}=0$。
+
+\textbf{[例 10]}\quad 在约束条件
+\[
+x^5+y^5+z^5=5,
+\]
+\[
+x \geqslant 0,\quad y \geqslant 0,\quad z \geqslant 0
+\]
+下，求函数 $w=(x^2+y^2)(x^3+y^3+z^3)$ 的最大值。
+
+\textbf{解}\quad 根据幂平均定理，有
+\[
+\begin{aligned}
+M_5(x, y, z)& \geqslant M_2(x, y, z), \\
+M_5(x, y, z)& \geqslant M_3(x, y, z).
+\end{aligned}
+\]
+于是
+\[
+\begin{aligned}
+{[M_5(x, y, z)]}^2& \geqslant {[M_2(x, y, z)]}^2, \\
+{[M_5(x, y, z)]}^3& \geqslant {[M_3(x, y, z)]}^3.
+\end{aligned}
+\]
+两边同向分别相乘，得
+\[
+{[M_5(x, y, z)]}^5 \geqslant {[M_2(x, y, z)]}^2\cdot {[M_3(x, y, z)]}^3.
+\]
+这就是
+\[
+\frac{x^5+y^5+z^5}{3} \geqslant \frac{x^2+y^2}{3}\cdot\frac{x^3+y^3+z^3}{3}.
+\]
+于是
+\[
+w=(x^2+y^2)(x^3+y^3+z^3) \leqslant 3(x^5+y^5+z^5)=15.
+\]
+所以，当 $x=y=z=\sqrt[5]{\dfrac{5}{3}}$ 时，有 $w_{\max}=15$。
+
+最后，我们简单介绍一下加权幂平均的概念。
+
+\textbf{定义}\quad 如果有一组正数 $p_i$，且满足条件
+\[
+p_1+p_2+p_3+\cdots+p_n=1,
+\]
+那么称数
+\[
+M_{\alpha}(a, p)=\left(p_1a_1^{\alpha}+p_2a_2^{\alpha}+\cdots+p_na_n^{\alpha}\right)^{\frac{1}{\alpha}}
+\]
+是正数组 $a_1, a_2, \cdots, a_n$ 的加权幂平均数。$p_i$ 称为权系数。
+
+加权幂平均也可定义为
+\[
+M_{\alpha}(a, q)=\left(\frac{q_1a_1^{\alpha}+q_2a_2^{\alpha}+\cdots+q_na_n^{\alpha}}{q_1+q_2+\cdots+q_n}\right)^{\frac{1}{\alpha}},
+\]
+其中 $q_i>0$（这里 $i=1, 2, \cdots, n$）。
+
+事实上，若命
+\[
+p_i=\frac{q_i}{q_1+q_2+\cdots+q_n},\quad (\text{其中 } i=1, 2, \cdots, n)
+\]
+这就回到了原来的定义。
+
+当 $\alpha=1$ 时，即
+\[
+M_1(a, p)=p_1a_1+p_2a_2+\cdots+p_na_n,
+\]
+或
+\[
+M_1(a, q)=\frac{q_1a_1+q_2a_2+\cdots+q_na_n}{q_1+q_2+\cdots+q_n}
+\]
+称为加权算术平均数。特别地，当 $p_1=p_2=\cdots=p_n=\dfrac{1}{n}$ 时，就是通常所说的算术平均数。
+
+和前面一样，这里 $M_0(a, q)$ 是没有意义的。但由于可以证明
+\[
+\lim_{\alpha \to 0} M_{\alpha}(a, q)=\left(a_1^{q_1}\cdot a_2^{q_2}\cdot\cdots\cdot a_n^{q_n}\right)^{\frac{1}{q_1+q_2+\cdots+q_n}},
+\]
+于是，可以认为
+\[
+M_0(a, q)=\left(a_1^{q_1}\cdot a_2^{q_2}\cdot\cdots\cdot a_n^{q_n}\right)^{\frac{1}{q_1+q_2+\cdots+q_n}}.
+\]
+$M_0(a, q)$ 称为加权几何平均数。
+
+类似于幂平均定理，我们有
+
+\textbf{加权幂平均定理}\quad 设 $a_1, a_2, \cdots, a_n$ 是任意 $n$ 个正数，如果实数 $\alpha>\beta$，那么必有 $M_{\alpha}(a, q) \geqslant M_{\beta}(a, q)$，其中等号当且仅当 $a_1=a_2=\cdots=a_n$ 时成立。
+
+这个定理的证明可参阅《平均》一书。读者也可以利用加权的詹森不等式给予证明。
+
+特别地，当取 $\alpha=1$、$\beta=0$，我们有
+\[
+M_1(a, q) \geqslant M_0(a, q),
+\]
+即
+\[
+\frac{q_1a_1+q_2a_2+\cdots+q_na_n}{q_1+q_2+\cdots+q_n} \geqslant \left(a_1^{q_1}\cdot a_2^{q_2}\cdot\cdots\cdot a_n^{q_n}\right)^{\frac{1}{q_1+q_2+\cdots+q_n}},
+\]
+或者
+\[
+a_1^{q_1}\cdot a_2^{q_2}\cdot\cdots\cdot a_n^{q_n} \leqslant \left(\frac{q_1a_1+q_2a_2+\cdots+q_na_n}{q_1+q_2+\cdots+q_n}\right)^{q_1+q_2+\cdots+q_n}.
+\]
+这个不等式称为：$n$ 个正数的加权算术平均数，不小于它的加权几何平均数。
+
+\textbf{[例 11]}\quad 设常数 $m_i>0$，$k_i>0$，变量 $x_i>0$（其中 $i=1, 2, \cdots, n$）。
+
+(i) 若 $k_1x_1+k_2x_2+\cdots+k_nx_n=C$ 是常量，证明：
+\[
+w=x_1^{m_1}\cdot x_2^{m_2}\cdot\cdots\cdot x_n^{m_n}
+\]
+当 $\dfrac{k_1x_1}{m_1}=\dfrac{k_2x_2}{m_2}=\cdots=\dfrac{k_nx_n}{m_n}$ 时，$w$ 取得最大值。
+
+(ii) 若 $x_1^{m_1}\cdot x_2^{m_2}\cdot\cdots\cdot x_n^{m_n}=C$ 是常量，证明：
+\[
+v=k_1x_1+k_2x_2+\cdots+k_nx_n
+\]
+当 $\dfrac{k_1x_1}{m_1}=\dfrac{k_2x_2}{m_2}=\cdots=\dfrac{k_nx_n}{m_n}$ 时，$v$ 取得最小值。
+
+\textbf{证明}\quad 在不等式 $M_0(a, q) \leqslant M_1(a, q)$ 中，令 $q_i=m_i$，$a_i=\dfrac{k_ix_i}{m_i}$（其中 $i=1, 2, \cdots, n$），于是得
+\[
+\begin{aligned}
+&\left(\frac{k_1x_1}{m_1}\right)^{m_1}\cdot\left(\frac{k_2x_2}{m_2}\right)^{m_2}\cdot\cdots\cdot\left(\frac{k_nx_n}{m_n}\right)^{m_n} \\
+&\quad \leqslant \left(\frac{m_1\frac{k_1x_1}{m_1}+m_2\frac{k_2x_2}{m_2}+\cdots+m_n\frac{k_nx_n}{m_n}}{m_1+m_2+\cdots+m_n}\right)^{m_1+m_2+\cdots+m_n}.
+\end{aligned} \tag{1}
+\]
+(i) 当 $k_1x_1+k_2x_2+\cdots+k_nx_n=C$ 是常量时，不等式 (1) 即为
+\[
+\begin{aligned}
+w \leqslant {}& \left(\frac{m_1}{k_1}\right)^{m_1}\cdot\left(\frac{m_2}{k_2}\right)^{m_2}\cdot\cdots\cdot\left(\frac{m_n}{k_n}\right)^{m_n} \\
+& \cdot\left(\frac{C}{m_1+m_2+\cdots+m_n}\right)^{m_1+m_2+\cdots+m_n}.
+\end{aligned}
+\]
+上式右端是与 $x_i$（$i=1, 2, \cdots, n$）无关的常数，所以，上式等号成立的 $x_i$ 就使 $w$ 取得最大值。而等号成立仅当 $a_1=a_2=\cdots=a_n$，也就是
+\[
+\frac{k_1x_1}{m_1}=\frac{k_2x_2}{m_2}=\cdots=\frac{k_nx_n}{m_n}=\frac{C}{m_1+m_2+\cdots+m_n}
+\]
+时，$w$ 取得最大值。
+
+根据不等式 (1)，可以类似地证明 (ii)。我们把它留给读者。
+
+例 11 很重要，可看作本书第 20 页的定理 4 的直接推广。
+
+所以，例 11 常被当作定理来应用。例如本节的例 6 以及本章后面的一些练习题，就可用例 11 的结论直接得到解决。
+
+\textbf{[例 12]}\quad 在约束条件
+\[
+x+y+z=100,
+\]
+\[
+x>0,\quad y>0,\quad z>0,\quad t>0
+\]
+下，求目标函数 $w=x\cdot t^{y-z}+y\cdot t^{z-x}+z\cdot t^{x-y}$ 的最小值。
+
+\textbf{解}\quad 在不等式 $M_1(a, q) \geqslant M_0(a, q)$ 中，令
+\[
+\begin{array}{lll}
+q_1=x, & q_2=y, & q_3=z; \\
+a_1=t^{y-z}, & a_2=t^{z-x}, & a_3=t^{x-y}.
+\end{array}
+\]
+于是有
+\[
+\frac{xt^{y-z}+yt^{z-x}+zt^{x-y}}{x+y+z} \geqslant \left(t^{x(y-z)}\cdot t^{y(z-x)}\cdot t^{z(x-y)}\right)^{\frac{1}{x+y+z}}.
+\]
+即
+\[
+w \geqslant 100.
+\]
+这就是说，当 $t^{y-z}=t^{z-x}=t^{x-y}$，即 $x=y=z=\dfrac{100}{3}$，或者 $t=1$ 时，有 $w_{\min}=100$。
+
+\textbf{[例 13]}\quad 给定两点 $A$、$B$，其距离为 $l$。在 $A$、$B$ 两点分别有强度为 $a$、$b$ 的光源。问在线段 $AB$ 上，何处光线最暗？
+
+\textbf{解}\quad 光线最暗，即照度最小。由物理学知识，照度与光的强度成正比，与光源距离的平方成反比。
+
+设 $P$ 为线段 $AB$ 上任一点，记 $P$ 离 $A$ 点距离为 $x$，$P$ 离 $B$ 点距离为 $y$（如图 5-2）。显然，这里有 $x+y=l$ 及 $x>0$、$y>0$。$P$ 点受 $A$、$B$ 两光源的总照度为（$k$ 为比例常数）
+\[
+I=k\cdot\frac{a}{x^2}+k\cdot\frac{b}{y^2}=k(ax^{-2}+by^{-2}).
+\]
+
+\zxswfig{0.32}{figures/p0117_119_726.png}{图 5-2}
+
+于是，问题就是在约束条件 $x+y=l$ 及 $x>0$、$y>0$ 下，求目标函数 $I=k(ax^{-2}+by^{-2})$ 的最小值。
+
+在加权幂平均不等式 $M_{-2}(a, q) \leqslant M_1(a, q)$ 中，令
+\[
+q_1=\sqrt[3]{a},\quad q_2=\sqrt[3]{b};\quad a_1=\frac{x}{\sqrt[3]{a}},\quad a_2=\frac{y}{\sqrt[3]{b}}.
+\]
+得
+\[
+\begin{aligned}
+&\left[\frac{\sqrt[3]{a}\left(\frac{x}{\sqrt[3]{a}}\right)^{-2}+\sqrt[3]{b}\left(\frac{y}{\sqrt[3]{b}}\right)^{-2}}{\sqrt[3]{a}+\sqrt[3]{b}}\right]^{-\frac{1}{2}} \\
+&\qquad \leqslant \frac{\sqrt[3]{a}\cdot\dfrac{x}{\sqrt[3]{a}}+\sqrt[3]{b}\cdot\dfrac{y}{\sqrt[3]{b}}}{\sqrt[3]{a}+\sqrt[3]{b}},
+\end{aligned}
+\]
+即
+\[
+\left[\frac{ax^{-2}+by^{-2}}{\sqrt[3]{a}+\sqrt[3]{b}}\right]^{-\frac{1}{2}} \leqslant \frac{x+y}{\sqrt[3]{a}+\sqrt[3]{b}}=\frac{l}{\sqrt[3]{a}+\sqrt[3]{b}}.
+\]
+上式两边同开 $-\dfrac{1}{2}$ 方，不等号方向改变，于是得
+\[
+ax^{-2}+by^{-2} \geqslant \frac{(\sqrt[3]{a}+\sqrt[3]{b})^3}{l^2}.
+\]
+上式等号当且仅当 $a_1=a_2$，即 $\dfrac{x}{\sqrt[3]{a}}=\dfrac{y}{\sqrt[3]{b}}$ 时成立。容易求得这时的 $x=\dfrac{\sqrt[3]{a}l}{\sqrt[3]{a}+\sqrt[3]{b}}$，$y=\dfrac{\sqrt[3]{b}l}{\sqrt[3]{a}+\sqrt[3]{b}}$。这就是说，在线段 $AB$ 上，距 $A$ 点距离为 $\dfrac{\sqrt[3]{a}l}{\sqrt[3]{a}+\sqrt[3]{b}}$（即与 $B$ 距离为 $\dfrac{\sqrt[3]{b}l}{\sqrt[3]{a}+\sqrt[3]{b}}$）的点上，光线最暗。
+
+\zxswsub{3. 拉格朗日乘数法}
+
+对于一般的条件极值问题，可以采用拉格朗日乘数法。这里，仅以二元函数为例，来说明拉格朗日乘数法的要点。
+
+在约束条件 $\varphi(x, y)=0$ 下\footnote{这里假定曲线 $\varphi(x, y)=0$ 上没有这样的点 $(x_0, y_0)$，使得 $\varphi'_x(x_0, y_0)$ 与 $\varphi'_y(x_0, y_0)$ 同时为 $0$。显然，中学里所学的二次曲线上没有这样的点。}，如果目标函数 $u=f(x, y)$ 的最大（小）值是存在的，那么可按下述步骤来求其最大（小）值：
+
+1. 写出辅助函数
+\[
+L(x, y)=f(x, y)+\lambda\cdot\varphi(x, y).
+\]
+其中 $\lambda$ 是一个待定的常数，称为拉格朗日乘数。
+
+2. 求出辅助函数的偏导数：$L'_x(x, y)$ 和 $L'_y(x, y)$。
+
+3. 求出满足方程组
+\[
+\begin{cases}
+L'_x(x, y)=0, \\
+L'_y(x, y)=0, \\
+\varphi(x, y)=0
+\end{cases}
+\]
+的所有解 $(x_0, y_0)$。
+
+4. 分别求出目标函数 $u=f(x, y)$ 关于这些点 $(x_0, y_0)$ 的函数值，这些值中最大（小）的，就是在约束条件 $\varphi(x, y)=0$ 下，$u=f(x, y)$ 的最大（小）值。
+
+这里需要说明两点：
+
+1. 上述步骤 3 中的等式，仅是函数 $u$ 的极值点 $(x, y)$ 所应满足的必要条件。这就是说，由步骤 3 所得到的解 $(x_0, y_0)$ 不一定是函数 $u$ 的极值点。但是，在研究最大值或最小值问题时，讨论这些点是否是极值点，是极大点还是极小点，是不必要的。因为这里采用了步骤 4，直接检验函数值来确定函数的最大值与最小值。
+
+2. 在上述方法中，我们预先假定了函数最大（小）值一定存在。因此，在实际应用时，必须首先判明所要研究的函数的最大（小）值确实是存在的。关于这一点，有时可用数学方法给以严格证明（例如，当 $\varphi(x, y)=0$ 是一条闭曲线时，那么在 $\varphi(x, y)=0$ 约束下的连续函数的最大（小）值就一定存在）；有时可根据问题的实际意义，从其它方面（例如，从几何或物理等方面）考虑可以得到确认。
+
+\textbf{[例 14]}\quad 由椭圆 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$（$a>b>0$）的顶点 $B(0, b)$ 引一条弦 $BC$，求 $BC^2$ 的最大值。
+
+\textbf{解}\quad 设 $C$ 点坐标为 $(x, y)$。于是，问题可看作是在约束条件 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 下，求目标函数
+\[
+u=BC^2=x^2+(y-b)^2
+\]
+的最大值。
+
+注意到这里约束条件是一个椭圆，它是一条封闭曲线。由此可知，连续函数 $u$ 在其上的最大值一定存在。
+
+作辅助函数
+\[
+L(x, y)=x^2+(y-b)^2+\lambda\cdot\left[\frac{x^2}{a^2}+\frac{y^2}{b^2}-1\right].
+\]
+考虑方程组：
+\[
+\begin{cases}
+L'_x=2x+\dfrac{2\lambda}{a^2}x=0, \\[6pt]
+L'_y=2(y-b)+\dfrac{2\lambda}{b^2}y=0, \\[6pt]
+\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1.
+\end{cases}
+\]
+解这个方程组，容易得到：若 $a \geqslant \sqrt{2}b$ 时，有四组解：$(0, b)$、$(0, -b)$、$\left(\pm\dfrac{a^2\sqrt{a^2-2b^2}}{b^2-a^2},\ \dfrac{b^3}{b^2-a^2}\right)$；若 $b<a<\sqrt{2}b$ 时，只有两组解：$(0, b)$ 和 $(0, -b)$。
+
+目标函数 $u=x^2+(y-b)^2$ 在这些点的函数值分别为：
+\[
+u(0, b)=0;\quad u(0, -b)=4b^2;\quad u\left(\pm\frac{a^2\sqrt{a^2-2b^2}}{b^2-a^2},\ \frac{b^3}{b^2-a^2}\right)=\frac{a^4}{a^2-b^2}.
+\]
+而
+\[
+\frac{a^4}{a^2-b^2}-4b^2=\frac{a^4-4a^2b^2+4b^4}{a^2-b^2}=\frac{(a^2-2b^2)^2}{a^2-b^2} \geqslant 0.
+\]
+所以，当 $a \geqslant \sqrt{2}b$ 时，$C$ 点坐标为 $\left(\pm\dfrac{a^2\sqrt{a^2-2b^2}}{b^2-a^2},\ \dfrac{b^3}{b^2-a^2}\right)$ 时，有 $u_{\max}=\dfrac{a^4}{a^2-b^2}$；当 $b<a<\sqrt{2}b$ 时，$C$ 点坐标为 $(0, -b)$ 时，有 $u_{\max}=4b^2$。
+
+\textbf{[例 15]}\quad 已知定点 $A(0, a)$，试在抛物线 $y=x^2$ 上求一点 $P$，使线段 $AP$ 的长最小。
+
+\textbf{解}\quad 显然，使 $AP$ 最短的 $P$ 点同时也使 $AP^2$ 最小。为了减少解题时的计算量，我们来求使 $AP^2$ 最小的 $P$ 点。设 $P$ 点坐标为 $(x, y)$，于是问题就是要求在约束条件 $y=x^2$ 下，目标函数 $u=AP^2=x^2+(y-a)^2$ 的最小值。
+
+作辅助函数
+\[
+L(x, y)=x^2+(y-a)^2+\lambda\cdot(y-x^2).
+\]
+得到方程组
+\[
+\begin{cases}
+L'_x=2x-2\lambda x=0, \\
+L'_y=2(y-a)+\lambda=0, \\
+y=x^2.
+\end{cases}
+\]
+解这个方程组，容易得到：当 $a>\dfrac{1}{2}$ 时，方程组有三组解：$\left(\pm\sqrt{a-\dfrac{1}{2}},\ a-\dfrac{1}{2}\right)$ 和 $(0, 0)$；当 $a \leqslant \dfrac{1}{2}$ 时，方程组有唯一解 $(0, 0)$。
+
+目标函数 $u=x^2+(y-a)^2$ 在这些点的函数值为：$u(0, 0)=a^2$；$u\left(\pm\sqrt{a-\dfrac{1}{2}},\ a-\dfrac{1}{2}\right)=a-\dfrac{1}{4}$。
+
+当 $a>\dfrac{1}{2}$ 时，显然有 $a-\dfrac{1}{4}<a^2$。但由于约束条件是抛物线 $y=x^2$，它不是闭曲线，所以这里还不能立即说 $a-\dfrac{1}{4}$ 是 $u$ 的最小值（当然更不能说 $u(0, 0)=a^2$ 是最大值了。事实上，点 $(0, 0)$ 仅是在 $a>\dfrac{1}{2}$ 时，$u$ 的极大点）。
+
+为此，我们考虑在 $x \in [-\sqrt{a}, \sqrt{a}]$，$y \in [0, a]$ 内的抛物线（这时仅是包含端点 $(\pm\sqrt{a}, a)$ 的抛物线的一段）。因此，连续函数在这个闭区域内存在最小值。考察端点处的函数值为 $u(\pm\sqrt{a}, a)=a>a-\dfrac{1}{4}$，所以 $u$ 在这个闭区域内有最小值是 $u\left(\pm\sqrt{a-\dfrac{1}{2}},\ a-\dfrac{1}{2}\right)=a-\dfrac{1}{4}$。注意到区域外的抛物线上的点的目标函数值都比 $a$ 大，因此所述闭区域上的最小值也就是目标函数在整个抛物线上的最小值。
+
+当 $a \leqslant \dfrac{1}{2}$ 时，可用类似的方法确认：这时的唯一解 $(0, 0)$ 处的函数值 $u(0, 0)=a^2$ 就是最小值。
+
+综上可知，当 $a>\dfrac{1}{2}$ 时，$P$ 为 $\left(\pm\sqrt{a-\dfrac{1}{2}},\ a-\dfrac{1}{2}\right)$ 点使 $AP$ 最短，且 $(AP)_{\min}=\sqrt{a-\dfrac{1}{4}}$；当 $a \leqslant \dfrac{1}{2}$ 时，$P$ 为 $(0, 0)$ 点使 $AP$ 最短，这时 $(AP)_{\min}=|a|$。
+
+\zxswfig{0.3}{figures/p0122_648_661.png}{图 5-3}
+
+借助于图 5-3，可对上述结果有一个直观的理解。所求
+
+% <<<PART_END>>>

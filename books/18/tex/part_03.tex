@@ -1,0 +1,369 @@
+% <<<PART_START>>> book=17 part=part_03 pdf=54-70
+矩形的四个顶点。
+
+\zxswsec{7. 平面向量在几何中的应用举例}
+
+向量在数学、力学和其他科学技术中都有应用。这里\textbf{举例}说明平面向量在几何中的一些应用。
+
+实际上，我们在前几节中，已经提到了向量在几何中的一些应用。
+
+例如，由第 5 节例 4 可知 $\triangle ABC$ 中线 $AD$ 上从 $A$ 到 $D$ 的 $\frac{2}{3}$ 处的一点 $G$ 的坐标是 $\left(\frac{a_{1}+b_{1}+c_{1}}{3}, \frac{a_{2}+b_{2}+c_{2}}{3}\right)$（其中 $(a_{1}, a_{2})$、$(b_{1}, b_{2})$、$(c_{1}, c_{2})$ 分别是 $A$、$B$、$C$ 的坐标），那么由结果的对称性，可知 $G$ 点也是中线 $BE$ 上从 $B$ 到 $E$ 的 $\frac{2}{3}$ 处的一点，同时也是中线 $CF$ 上从 $C$ 到 $F$ 的 $\frac{2}{3}$ 处的一点。这样就可证明三角形的三条中线相交于一点，这点在由一个顶点到对边中点的 $\frac{2}{3}$ 处。
+
+又如，在练习题五第 11 题中，设 $AB$、$AC$ 的中点分别是 $D$、$E$，我们求得了 $\overrightarrow{DE}$ 的坐标表示 $\left[\frac{1}{2}(c_{1}-b_{1}), \frac{1}{2}(c_{2}-b_{2})\right]$，但因 $\overrightarrow{BC}$ 的坐标表示是 $(c_{1}-b_{1}, c_{2}-b_{2})$，所以可知 $\overrightarrow{DE}=\frac{1}{2}\overrightarrow{BC}$，所以立即得到 $\overrightarrow{DE}$ 平行于 $\overrightarrow{BC}$，且 $\overrightarrow{DE}$ 的长度是 $\overrightarrow{BC}$ 的长度的一半，这就是三角形的中位线定理。
+
+再如，在第 6 节例 4 中，我们利用向量证明了等腰三角形底边上的中线垂直于底边。
+
+下面再举一些例子，说明向量在解决几何证明问题和计算问题中的应用。
+
+例 1　求证梯形中位线定理。
+
+\zxswfig{0.32}{figures/p0055_556_162.png}{图 1·52}
+
+如图 1·52，$OACB$ 为梯形，$BC\parallel OA$，$D$、$E$ 分别为 $OB$、$AC$ 的中点。求证：
+
+\[DE\parallel OA,\quad DE=\frac{1}{2}(BC+OA).\]
+
+证明　设 $\overrightarrow{OA}=h\boldsymbol{a}$，$\overrightarrow{BC}=k\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$。则
+
+\[\overrightarrow{OD}=\frac{1}{2}\boldsymbol{b},\quad \overrightarrow{OC}=\boldsymbol{b}+k\boldsymbol{a},\]
+
+\[\overrightarrow{OE}=\frac{1}{2}(\overrightarrow{OA}+\overrightarrow{OC})=\frac{1}{2}(h\boldsymbol{a}+\boldsymbol{b}+k\boldsymbol{a}).\]
+
+\[\therefore\quad \overrightarrow{DE}=\overrightarrow{OE}-\overrightarrow{OD}=\frac{1}{2}(h\boldsymbol{a}+k\boldsymbol{a}).\]
+
+这就证明了本定理。
+
+例 2　$\square OACB$ 中，$D$ 是从 $B$ 至 $C$ 三分之一的点，求证 $OD$ 四等分 $BA$（图 1·53）。
+
+\zxswfig{0.32}{figures/p0055_533_603.png}{图 1·53}
+
+证明　设 $\overrightarrow{OA}=\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$，则
+
+\[\overrightarrow{BD}=\frac{1}{3}\boldsymbol{a},\quad \overrightarrow{OD}=\boldsymbol{b}+\frac{1}{3}\boldsymbol{a}.\]
+
+设 $E$ 是从 $B$ 到 $A$ 四分之一的点，即 $E$ 在 $BA$ 上而使 $BE:EA=1:3$，则
+
+\[\overrightarrow{OE}=\frac{3\cdot\overrightarrow{OB}+1\cdot\overrightarrow{OA}}{1+3}=\frac{1}{4}(3\boldsymbol{b}+\boldsymbol{a}).\qquad\text{（练习题四第 7 题）}\]
+
+由此可见 $\overrightarrow{OE}=\frac{3}{4}\overrightarrow{OD}$，即 $\overrightarrow{OE}$ 与 $\overrightarrow{OD}$ 在同一条直线上，因此 $OD$ 经过 $E$ 点，即 $OD$ 四等分 $BA$。
+
+例 3　已知 $\triangle ABC$ 的三条边长，计算它的三条中线长的平方和。
+
+\zxswfig{0.3}{figures/p0056_597_308.png}{图 1·54}
+
+解　设在 $\triangle ABC$ 中，$\overrightarrow{AB}=\boldsymbol{a}$，$\overrightarrow{BC}=\boldsymbol{b}$，$AD$、$BE$、$CF$ 分别为三边上的中线（图 1·54）。则
+
+\[\overrightarrow{CA}=-\boldsymbol{a}-\boldsymbol{b},\quad \overrightarrow{AD}=\boldsymbol{a}+\frac{1}{2}\boldsymbol{b},\]
+
+\[\overrightarrow{BE}=\overrightarrow{BC}+\overrightarrow{CE}=\boldsymbol{b}-\frac{1}{2}(\boldsymbol{a}+\boldsymbol{b}),\]
+
+\[\overrightarrow{CF}=\overrightarrow{CA}+\overrightarrow{AF}=-(\boldsymbol{a}+\boldsymbol{b})+\frac{1}{2}\boldsymbol{a}.\]
+
+\[
+\begin{aligned}
+& \therefore\quad |\overrightarrow{AD}|^{2}+|\overrightarrow{BE}|^{2}+|\overrightarrow{CF}|^{2}\\
+& =\overrightarrow{AD}\cdot\overrightarrow{AD}+\overrightarrow{BE}\cdot\overrightarrow{BE}+\overrightarrow{CF}\cdot\overrightarrow{CF}\\
+& =\left(\boldsymbol{a}+\frac{1}{2}\boldsymbol{b}\right)\cdot\left(\boldsymbol{a}+\frac{1}{2}\boldsymbol{b}\right)\\
+& \quad +\left(\frac{1}{2}\boldsymbol{b}-\frac{1}{2}\boldsymbol{a}\right)\cdot\left(\frac{1}{2}\boldsymbol{b}-\frac{1}{2}\boldsymbol{a}\right)\\
+& \quad +\left(-\frac{1}{2}\boldsymbol{a}-\boldsymbol{b}\right)\cdot\left(-\frac{1}{2}\boldsymbol{a}-\boldsymbol{b}\right)\\
+& =\frac{6}{4}(\boldsymbol{a}\cdot\boldsymbol{a}+\boldsymbol{a}\cdot\boldsymbol{b}+\boldsymbol{b}\cdot\boldsymbol{b})\\
+& =\frac{3}{4}\bigl(\boldsymbol{a}\cdot\boldsymbol{a}+\boldsymbol{b}\cdot\boldsymbol{b}+(\boldsymbol{a}+\boldsymbol{b})\cdot(\boldsymbol{a}+\boldsymbol{b})\bigr)\\
+& =\frac{3}{4}\bigl(|\overrightarrow{AB}|^{2}+|\overrightarrow{BC}|^{2}+|\overrightarrow{AC}|^{2}\bigr).
+\end{aligned}
+\]
+
+就是说，三角形三条中线长的平方和等于它的三条边长的平方和的四分之三。
+
+例 4　直角三角形 $ABC$ 中，$B$ 为直角，$BD$ 为斜边 $AC$ 上的高（图 1·55）。求证：
+
+\zxswfig{0.38}{figures/p0057_455_277.png}{}
+
+\[BD^{2}=AD\times DC;\]
+\[AB^{2}=AD\times AC.\]
+
+证明　设 $\overrightarrow{BD}=\boldsymbol{h}$，$\overrightarrow{AD}=\boldsymbol{p}$，$\overrightarrow{DC}=\boldsymbol{q}$。则
+
+\[\overrightarrow{AB}=\boldsymbol{p}-\boldsymbol{h},\quad \overrightarrow{BC}=\boldsymbol{h}+\boldsymbol{q}.\]
+
+因 $BD\perp AC$，故
+
+\[\boldsymbol{h}\cdot\boldsymbol{p}=0,\ \boldsymbol{h}\cdot\boldsymbol{q}=0.\tag{①}\]
+
+又因 $AB\perp BC$，故 $(\boldsymbol{p}-\boldsymbol{h})\cdot(\boldsymbol{h}+\boldsymbol{q})=0$，即
+
+\[\boldsymbol{p}\cdot\boldsymbol{h}+\boldsymbol{p}\cdot\boldsymbol{q}-\boldsymbol{h}\cdot\boldsymbol{h}-\boldsymbol{h}\cdot\boldsymbol{q}=0.\]
+
+利用 ①，得
+
+\[\boldsymbol{h}\cdot\boldsymbol{h}=\boldsymbol{p}\cdot\boldsymbol{q},\tag{②}\]
+
+即
+
+\[BD^{2}=AD\times DC.\]
+
+又 $|\overrightarrow{AB}|^{2}=\overrightarrow{AB}\cdot\overrightarrow{AB}=(\boldsymbol{p}-\boldsymbol{h})\cdot(\boldsymbol{p}-\boldsymbol{h})=\boldsymbol{p}\cdot\boldsymbol{p}-2\boldsymbol{p}\cdot\boldsymbol{h}+\boldsymbol{h}\cdot\boldsymbol{h}$。
+
+由 ① 和 ②，可得
+
+\[|\overrightarrow{AB}|^{2}=\boldsymbol{p}\cdot\boldsymbol{p}+\boldsymbol{p}\cdot\boldsymbol{q}=\boldsymbol{p}\cdot(\boldsymbol{p}+\boldsymbol{q}).\]
+
+即
+
+\[AB^{2}=AD\times AC.\]
+
+例 5　求证：直径所对的圆周角为直角。
+
+如图 1·56，已知 $AC$ 为圆 $O$ 的一条直径，$B$ 为圆上一点，求证 $\angle ABC$ 是直角。
+
+\zxswfig{0.28}{figures/part03_p058_fig156b.png}{图 1·56}
+
+证明　设 $\overrightarrow{AO}=\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$，则
+
+\[\overrightarrow{AB}=\boldsymbol{a}+\boldsymbol{b},\quad \overrightarrow{OC}=\boldsymbol{a},\quad \overrightarrow{BC}=\boldsymbol{a}-\boldsymbol{b}.\]
+
+\[\overrightarrow{AB}\cdot\overrightarrow{BC}=(\boldsymbol{a}+\boldsymbol{b})\cdot(\boldsymbol{a}-\boldsymbol{b})=\boldsymbol{a}\cdot\boldsymbol{a}-\boldsymbol{b}\cdot\boldsymbol{b}.\]
+
+但因 $\boldsymbol{a}\cdot\boldsymbol{a}=|\boldsymbol{a}|^{2}=|\boldsymbol{b}|^{2}=\boldsymbol{b}\cdot\boldsymbol{b}$（同圆的半径相等），所以 $\overrightarrow{AB}\cdot\overrightarrow{BC}=0$，即 $AB\perp BC$，因此 $\angle ABC$ 为直角。
+
+例 6　求证：三角形的三条高线相交于一点。
+
+如图 1·57，$AD$、$BE$、$CF$ 是 $\triangle ABC$ 的三条高线，求证它们相交于一点。
+
+\zxswfigpair{figures/p0059_132_116.png}{图 1·57}{figures/p0059_475_126.png}{图 1·58}
+
+证明　设两条高线 $BE$ 和 $CF$ 相交于 $H$（图 1·58），并设 $\overrightarrow{AB}=\boldsymbol{b}$，$\overrightarrow{AC}=\boldsymbol{c}$，$\overrightarrow{AH}=\boldsymbol{h}$。
+
+因 $\overrightarrow{BH}\perp\overrightarrow{AC}$，故有 $(\boldsymbol{h}-\boldsymbol{b})\cdot\boldsymbol{c}=0$，又 $\overrightarrow{CH}\perp\overrightarrow{AB}$，故有 $(\boldsymbol{h}-\boldsymbol{c})\cdot\boldsymbol{b}=0$。
+
+两式相减，得
+
+\[\boldsymbol{h}\cdot\boldsymbol{c}-\boldsymbol{h}\cdot\boldsymbol{b}=0,\]
+
+即
+
+\[\boldsymbol{h}\cdot(\boldsymbol{c}-\boldsymbol{b})=0.\]
+
+这就是说，$\overrightarrow{AH}\perp\overrightarrow{BC}$。
+
+因此 $AH$ 就是 $BC$ 边上的高线 $AD$。
+
+所以 $\triangle ABC$ 的三条高线 $AD$、$BE$、$CF$ 相交于一点。
+
+\zxswsub{练习题七}
+
+1. 设在梯形 $OACB$ 中（如图），$BC\parallel OA$，$D$、$E$ 分别是从 $O$ 到 $B$、从 $A$ 到 $C$ 的四分之三点，用 $OA$ 和 $BC$ 的长表示 $DE$ 的长。
+
+2. 求证：梯形对角线中点连线平行于底而等于两底差的一半。
+
+\zxswfig{0.3}{figures/p0059_511_610.png}{（第 1 题）}
+
+3. 设在 $\triangle ABC$ 中，$D$、$E$ 分别在 $AB$、$BC$ 上，且 $AD=\frac{1}{3}AB$，$BE=\frac{1}{3}BC$。$AE$、$CD$ 相交于 $F$。求证：
+
+\[FD=\frac{1}{7}CD,\quad FE=\frac{4}{7}AE.\]
+
+\zxswfigpair{figures/p0060_277_131.png}{（第 3 题）}{figures/p0060_588_116.png}{（第 4 题）}
+
+4. 在五边形 $ABCDE$ 中，$F$、$G$、$H$、$I$ 分别是 $BC$、$CD$、$DE$、$EA$ 的中点，$P$、$Q$ 分别是 $IG$、$HF$ 的中点。求证：
+
+\[PQ\parallel AB,\quad PQ=\frac{1}{4}AB.\]
+
+5. 求证：三角形一角的平分线把对边分成两部分，它们的长与邻边的长成比例。
+
+6. 已知平行四边形的两条邻边的长，计算它的两条对角线长的平方和。
+
+7. 求证：对角线相等的平行四边形是矩形。
+
+8. 一个四边形中，两条邻边相等，另两条邻边也相等，这样的四边形叫做筝形（如图）。求证：筝形的对角线互相垂直。
+
+\zxswfig{0.34}{figures/p0060_629_543.png}{（第 8 题）}
+
+9. 求证：四边形四边平方和等于对角线平方和加上对角线中点连线平方的 4 倍。
+
+10. 计算等腰直角三角形中两直角边上的中线所成的钝角的度数。
+
+\zxswchapter{二、空间向量}
+
+\zxswsec{1. 向量的加减和数乘}
+
+我们在上一章中，已经看到了同在一个平面内的向量的加法、减法、数乘，以及它们的坐标表示和点乘。
+
+在这一章里我们将要研究不是同在一个平面内的一些向量，这样的一些向量叫做空间向量。
+
+我们看到，两个向量，通过平行移动，总可以把它们放在同一个平面内。它们如果相交或平行，那么本来就在同一个平面内（两条相交直线确定一个平面，两条平行直线确定一个平面）。它们如果既不相交也不平行，如图 2·1 中的 $\boldsymbol{a}$ 和 $\boldsymbol{b}$，那么只要把它们中某一个平行移动，就可以使它们同在一个平面内。例如，把 $\boldsymbol{a}$ 平行移动到 $\boldsymbol{a}'$，$\boldsymbol{a}'$ 和 $\boldsymbol{b}$ 就在同一个平面内了（图 2·2）。
+
+\zxswfigpair{figures/p0061_084_739.png}{图 2·1}{figures/p0061_425_726.png}{图 2·2}
+
+但是，三个或更多个向量，就不一定能够通过平行移动，使它们同在一个平面内了。
+
+例如，正方体过同一个顶点的三条棱所表示的三个向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$（图 2·3），无论怎样平行移动，都不能使它们同在一个平面内。
+
+\zxswfig{0.3}{figures/p0062_662_284.png}{图 2·3}
+
+实际情况中也有这样的一些向量。
+
+例如，飞机斜着升空，再水平向东飞行一段距离，然后又水平向北飞行。这样三个移动 $\overrightarrow{AB}$、$\overrightarrow{BC}$、$\overrightarrow{CD}$ 就是不同在一个平面内的向量（图 2·4）。
+
+\zxswfigpair{figures/p0062_223_632.png}{图 2·4}{figures/p0062_602_598.png}{图 2·5}
+
+又如，在一个水平圆环上，各相隔 $120^{\circ}$ 系着三条等长的绳子，绳子的另一端打成结挂着一个重物，那么四个力 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$、$\overrightarrow{OD}$ 也是不在同一个平面内的向量（图 2·5）。
+
+两个向量相加，可以把它们平行移动到同一个平面内相加。这时，就和第一章第 2 节中所说的加法完全相同。这时的加法，也有三角形和平行四边形两种方法。如图 2·6 的（1）和（2）。
+
+\zxswfigpair{figures/p0063_044_359.png}{图 2·6（1）}{figures/p0063_402_375.png}{图 2·6（2）}
+
+容易看到，两个向量的加法适合加法交换律：
+
+\[\boldsymbol{a}+\boldsymbol{b}=\boldsymbol{b}+\boldsymbol{a}.\]
+
+\zxswfig{0.3}{figures/p0063_054_652.png}{图 2·7}
+
+三个向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$ 相加，可以先以 $OA$、$OB$、$OC$ 为三条棱，作成平行六面体 $OBEC$—$ADFG$（图 2·7）。作法是先作平面 $OAB$、$OAC$、$OBC$，再过 $C$ 作平面平行于 $OAB$，过 $B$ 作平面平行于 $OAC$，过 $A$ 作平面平行于 $OBC$，这 6 个平面就围成求作的平行六面体。把两个向量 $\overrightarrow{OA}$ 和 $\overrightarrow{OB}$ 相加，得 $\overrightarrow{OD}$（$OADB$ 是平行四边形），再把 $\overrightarrow{OD}$ 和 $\overrightarrow{OC}$ 相加，得 $\overrightarrow{OF}$（$ODFC$ 是平行四边形，因为 $OC\mathrel{\underline{\parallel}}DF$）。这就是
+
+\[(\overrightarrow{OA}+\overrightarrow{OB})+\overrightarrow{OC}=\overrightarrow{OF}.\tag{①}\]
+
+这里有一个次序问题。如果换一个次序相加，是不是仍会得到同样的结果呢？例如，先把 $\overrightarrow{OB}$ 和 $\overrightarrow{OC}$ 相加，得 $\overrightarrow{OE}$（图 2·8，$OBEC$ 是平行四边形），再把 $\overrightarrow{OA}$ 和 $\overrightarrow{OE}$ 相加，得到的也是 $\overrightarrow{OF}$（$OAFE$ 是平行四边形，因为 $OA\mathrel{\underline{\parallel}}EF$）。这就是
+
+\[\overrightarrow{OA}+(\overrightarrow{OB}+\overrightarrow{OC})=\overrightarrow{OF}.\tag{②}\]
+
+\zxswfig{0.3}{figures/p0064_637_209.png}{图 2·8}
+
+由 ① 和 ②，可见
+
+\[(\overrightarrow{OA}+\overrightarrow{OB})+\overrightarrow{OC}=\overrightarrow{OA}+(\overrightarrow{OB}+\overrightarrow{OC}).\]
+
+这就是加法结合律。
+
+向量的加法适合交换律和结合律，因此可以按任何次序相加。既然如此，三个向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$ 相加，它们的和就可以不管相加的次序，写成 $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}$。三个以上的向量相加，也是这样。
+
+向量的减法只能对两个向量进行，即一个向量减去一个向量。因此，空间向量的减法都可以通过平行移动，转换成平面向量的减法。
+
+例如，向量 $\boldsymbol{a}$ 减去向量 $\boldsymbol{b}$，可以先把向量 $\boldsymbol{b}$ 平行移动到 $\boldsymbol{b}'$，使 $\boldsymbol{b}'$ 和 $\boldsymbol{a}$ 同在一个平面内。然后可以用三角形方法，得到 $\boldsymbol{a}-\boldsymbol{b}'=\boldsymbol{c}$，即 $\boldsymbol{a}-\boldsymbol{b}=\boldsymbol{c}$（图 2·9（1））；或者用平行四边形方法，得到 $\boldsymbol{a}-\boldsymbol{b}'=\boldsymbol{c}$，也就是 $\boldsymbol{a}-\boldsymbol{b}=\boldsymbol{c}$（图 2·9（2））。
+
+\zxswfigpair{figures/p0065_110_135.png}{图 2·9（1）}{figures/p0065_484_126.png}{图 2·9（2）}
+
+至于向量的数乘，是只对一个向量进行的，那就和前面所讲的更是没有什么区别了。就是说，一个向量 $\boldsymbol{a}$ 和一个正数 $k$ 相乘，结果是向量 $k\boldsymbol{a}$，它的方向和 $\boldsymbol{a}$ 的方向相同，它的大小是 $\boldsymbol{a}$ 的大小的 $k$ 倍；向量 $\boldsymbol{a}$ 和一个负数 $k$ 相乘，结果是向量 $k\boldsymbol{a}$，它的方向和 $\boldsymbol{a}$ 的方向相反，它的大小是 $\boldsymbol{a}$ 的大小的 $|k|$ 倍；向量 $\boldsymbol{a}$ 和零相乘，结果是零向量 $\mathbf{0}$。
+
+关于平面向量的数乘的一些性质，如
+
+\begin{gather*}
+h(k\boldsymbol{a})=(hk)\boldsymbol{a},\\
+(h+k)\boldsymbol{a}=h\boldsymbol{a}+k\boldsymbol{a},\\
+k(\boldsymbol{a}+\boldsymbol{b})=k\boldsymbol{a}+k\boldsymbol{b},
+\end{gather*}
+
+对于空间向量也都完全适用。
+
+例 1　设 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 是三个空间向量，化简下式并画出所得的结果：
+
+\[3(2\boldsymbol{a}-3\boldsymbol{b}+\boldsymbol{c})-4(\boldsymbol{a}-2\boldsymbol{b}+\boldsymbol{c}).\]
+
+解　
+\[
+\begin{aligned}
+& 3(2\boldsymbol{a}-3\boldsymbol{b}+\boldsymbol{c})-4(\boldsymbol{a}-2\boldsymbol{b}+\boldsymbol{c})\\
+& =(6\boldsymbol{a}-9\boldsymbol{b}+3\boldsymbol{c})-(4\boldsymbol{a}-8\boldsymbol{b}+4\boldsymbol{c})\\
+& =2\boldsymbol{a}-\boldsymbol{b}-\boldsymbol{c}.
+\end{aligned}
+\]
+
+设已知的三个向量为 $\overrightarrow{OA}=\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$，$\overrightarrow{OC}=\boldsymbol{c}$（图 2·10）。作 $\overrightarrow{OA'}=2\boldsymbol{a}$，$\overrightarrow{OB'}=-\boldsymbol{b}$，$\overrightarrow{OC'}=-\boldsymbol{c}$。以 $\overrightarrow{OA'}$、$\overrightarrow{OB'}$、$\overrightarrow{OC'}$ 为三条棱作平行六面体，那么对角线 $OD$ 所表示的向量 $\overrightarrow{OD}$ 就是所求的向量 $2\boldsymbol{a}-\boldsymbol{b}-\boldsymbol{c}$。
+
+\zxswfig{0.3}{figures/part03_p066_fig210.png}{图 2·10}
+
+在空间中，取定一个单位向量 $\boldsymbol{i}$，那么一切和它平行或共线的向量，都可表示为 $l\boldsymbol{i}$ 的形式（$l$ 是正数，负数或零），而任何形如 $l\boldsymbol{i}$ 的向量，都是和它平行或共线的向量。
+
+取定两个不平行也不共线的单位向量 $\boldsymbol{i}$ 和 $\boldsymbol{j}$，那么一切能通过平行移动和它们同在一个平面内的向量，都可表示为 $l\boldsymbol{i}+m\boldsymbol{j}$ 的形式（$l$、$m$ 是正数，负数或零），而任何形如 $l\boldsymbol{i}+m\boldsymbol{j}$ 的向量，都是能通过平行移动和它们同在一个平面内的向量。
+
+但是，两个不平行也不共线的单位向量 $\boldsymbol{i}$ 和 $\boldsymbol{j}$，并不能表示空间的一切向量。这是空间向量与平面向量的不同之处。例如，有一个向东的向量 $\boldsymbol{a}$ 和一个向南的向量 $\boldsymbol{b}$，那么形如 $l\boldsymbol{a}+m\boldsymbol{b}$ 的向量都只能表示水平平面内的向量，而不能表示其他的空间向量，例如，没有一个形如 $l\boldsymbol{a}+m\boldsymbol{b}$ 的向量能表示一个向上的向量。
+
+这就是说，只有两个向量，不能组成空间向量的一组基底。
+
+我们把不能通过平行移动使它们同在一个平面内的几个向量叫做不共面的向量。
+
+要成为空间向量的一组基底，必须有三个不共面的向量。有了三个不共面的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$，那么任何空间向量都可表示为 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式，而任何形如 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的向量都是一个空间向量。就是说，三个不共面的单位向量可以组成空间向量的一组基底。
+
+例 2　设有三个不共面的向量 $\overrightarrow{OA}=\boldsymbol{i}$，$\overrightarrow{OB}=\boldsymbol{j}$，$\overrightarrow{OC}=\boldsymbol{k}$（图 2·11），把向量 $\overrightarrow{OD}$ 表示成 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式。
+
+\zxswfig{0.32}{figures/part03_p067_fig211.png}{图 2·11}
+
+解　作平行六面体，使它的一条对角线是 $OD$。它的三条棱所在的直线是三个向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$ 所在的直线。
+
+作法如下。
+
+经过 $D$ 点作一个平面平行于 $\overrightarrow{OB}$、$\overrightarrow{OC}$ 所确定的平面，设所作的平面与 $\overrightarrow{OA}$ 所在的直线相交于 $A'$。同样，过 $D$ 作平面平行于 $\overrightarrow{OC}$、$\overrightarrow{OA}$ 所确定的平面，交 $\overrightarrow{OB}$ 所在的直线于 $B'$；过 $D$ 作平面平行于 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 所确定的平面，交 $\overrightarrow{OC}$ 所在的直线于 $C'$。那么 $\overrightarrow{OB}$、$\overrightarrow{OC}$ 及 $\overrightarrow{OC}$、$\overrightarrow{OA}$ 及 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 所确定的平面以及这三个所作的平面围成的平行六面体，就是求作的平行六面体。
+
+这时，如果
+
+\[\frac{|\overrightarrow{OA'}|}{|\overrightarrow{OA}|}=l',\quad \frac{|\overrightarrow{OB'}|}{|\overrightarrow{OB}|}=m',\quad \frac{|\overrightarrow{OC'}|}{|\overrightarrow{OC}|}=n',\]
+
+那么 $\overrightarrow{OD}$ 就可以写成 $l\overrightarrow{OA}+m\overrightarrow{OB}+n\overrightarrow{OC}$ 的形式，也就是可以写成 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式，其中
+
+\[l=\pm l',\quad m=\pm m',\quad n=\pm n',\]
+
+当 $\overrightarrow{OA'}$ 与 $\overrightarrow{OA}$ 方向相同时，$l'$ 前取正号，方向相反时，取负号，其他两个正负号也仿此选取。
+
+三个不共面的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 可以组成空间向量的一组基底。任何空间向量 $\boldsymbol{a}$ 都可以写成 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式。把一个空间向量 $\boldsymbol{a}$ 写成 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式，叫做把向量 $\boldsymbol{a}$ 按照基底 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 进行分解。任何一个空间向量，都可以按照某一组基底进行分解。
+
+为了简便，常常选取三个互相垂直的单位向量作为空间向量的一组基底。
+
+例 3　三个互相垂直的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 作成一组基底（图 2·12）。把向量 $\overrightarrow{OD}$ 按这组基底进行分解，得
+
+\[\overrightarrow{OD}=12\boldsymbol{i}+4\boldsymbol{j}-3\boldsymbol{k}.\]
+
+求 $|\overrightarrow{OD}|$。
+
+\zxswfig{0.28}{figures/part03_p068_fig212.png}{图 2·12}
+
+解　作成平行六面体 $OAEB$—$CFDG$，如图 2·12。因为 $OA\perp OC$，$OB\perp OC$，所以 $OC\perp$ 平面 $OE$。又因平面 $OE\parallel$ 平面 $CD$，所以 $OC\perp$ 平面 $CD$。同理可证其他垂直关系，可知这个平行六面体实际上是一个长方体。
+
+因为 $OC\perp$ 平面 $CD$，所以 $OC\perp CD$。因此
+
+\[OD^{2}=OC^{2}+CD^{2}.\]
+
+又 $CD^{2}=CF^{2}+CG^{2}=OA^{2}+OB^{2}$，故得
+
+\[OD^{2}=OA^{2}+OB^{2}+OC^{2}.\]
+
+由题设 $\overrightarrow{OD}=12\boldsymbol{i}+4\boldsymbol{j}-3\boldsymbol{k}$，可知 $\overrightarrow{OA}$ 与 $\boldsymbol{i}$ 的方向相同，长度为 $\boldsymbol{i}$ 的 12 倍，$\overrightarrow{OB}$ 与 $\boldsymbol{j}$ 的方向相同，长度为 $\boldsymbol{j}$ 的 4 倍，$\overrightarrow{OC}$ 与 $\boldsymbol{k}$ 的方向相反，长度为 $\boldsymbol{k}$ 的 3 倍。因此
+
+\[OD^{2}=12^{2}+4^{2}+3^{2}=169.\]
+
+\[\therefore\quad |\overrightarrow{OD}|=13.\]
+
+\zxswsub{练习题八}
+
+1. 举出一些实例，表示三个不在同一平面内的向量。
+
+2. 三个向量 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 互相平行，但不在同一平面内（如图），怎样把它们相加？
+
+\zxswfig{0.3}{figures/p0069_527_541.png}{（第 2 题）}
+
+3. （1）对空间向量来说，相反的向量是怎样的向量？
+
+（2）空间向量中有没有零向量？零向量的大小是多少？它的方向是什么方向？
+
+4. 化简：
+
+\[\frac{1}{2}(\boldsymbol{a}-4\boldsymbol{b}+7\boldsymbol{c})-3\left(\frac{1}{2}\boldsymbol{a}+2\boldsymbol{b}-\boldsymbol{c}\right)+5\left(4\boldsymbol{a}-\boldsymbol{b}+\frac{3}{2}\boldsymbol{c}\right).\]
+
+5. 已知三个不共面的向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$，画出向量
+
+\[3\boldsymbol{i}-2\boldsymbol{j}+4\boldsymbol{k}.\]
+
+6. 如图，设有三个不共面的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$。作平行六面体，使它的一条对角线为 $OD$，它的三条棱 $OA$、$OB$、$OC$ 所在的直线分别是向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 所在的直线。如果 $\overrightarrow{OA}=3\boldsymbol{i}$，$\overrightarrow{OB}=-4\boldsymbol{j}$，$\overrightarrow{OC}=-2.5\boldsymbol{k}$，求把向量 $\overrightarrow{OD}$ 按基底 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 进行分解的结果。
+
+\zxswfig{0.3}{figures/p0070_595_150.png}{（第 6 题）}
+
+7. 设有空间向量的一组互相垂直的基底 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$，向量 $\overrightarrow{OA}$ 按这组基底进行分解的结果是
+
+\[\overrightarrow{OA}=32\boldsymbol{i}+24\boldsymbol{j}+9\boldsymbol{k}.\]
+
+求 $|\overrightarrow{OA}|$ 和 $\angle AOA_{1}$、$\angle AOA_{2}$、$\angle AOA_{3}$。
+
+\zxswfigpair{figures/p0070_206_555.png}{（第 7 题）}{figures/part03_p070_q8.png}{（第 8 题）}
+
+8. 在如图的平行六面体 $OAFB$—$CEGD$ 中，$OG$ 是平行六面体的一条对角线。设 $OD$、$OE$、$OF$ 分别是三个面上的对角线，求证：
+
+\[\overrightarrow{OD}+\overrightarrow{OE}+\overrightarrow{OF}=2\overrightarrow{OG}.\]
+
+% <<<PART_END>>>

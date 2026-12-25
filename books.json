@@ -1,0 +1,482 @@
+[
+  {
+    "id": "01",
+    "catalog_id": "010",
+    "catalog_listed": true,
+    "old_id": "47",
+    "title": "思维的技巧",
+    "author": "吴宣文",
+    "parts": 11,
+    "pages": 249
+  },
+  {
+    "id": "02",
+    "catalog_id": "150",
+    "catalog_listed": true,
+    "old_id": "01",
+    "title": "怎样列方程解应用题",
+    "author": "赵宪初",
+    "parts": 3,
+    "pages": 66
+  },
+  {
+    "id": "03",
+    "catalog_id": "151",
+    "catalog_listed": true,
+    "old_id": "02",
+    "title": "面积关系帮你解题",
+    "author": "张景中",
+    "parts": 6,
+    "pages": 145
+  },
+  {
+    "id": "04",
+    "catalog_id": "152",
+    "catalog_listed": true,
+    "old_id": "03",
+    "title": "怎样用配方法解题",
+    "author": "奚定华",
+    "parts": 5,
+    "pages": 129
+  },
+  {
+    "id": "05",
+    "catalog_id": "153",
+    "catalog_listed": true,
+    "old_id": "04",
+    "title": "根与系数的关系及其应用",
+    "author": "毛鸿翔编著",
+    "parts": 7,
+    "pages": 168
+  },
+  {
+    "id": "06",
+    "catalog_id": "154",
+    "catalog_listed": true,
+    "old_id": "05",
+    "title": "怎样添辅助线",
+    "author": "余振棠谢传芳",
+    "parts": 5,
+    "pages": 138
+  },
+  {
+    "id": "07",
+    "catalog_id": "155",
+    "catalog_listed": true,
+    "old_id": "06",
+    "title": "圆和二次方程",
+    "author": "马明",
+    "parts": 3,
+    "pages": 74
+  },
+  {
+    "id": "08",
+    "catalog_id": "156",
+    "catalog_listed": true,
+    "old_id": "07",
+    "title": "几何作图不能问题",
+    "author": "邱贤忠、沈宗华",
+    "parts": 3,
+    "pages": 65
+  },
+  {
+    "id": "09",
+    "catalog_id": "157",
+    "catalog_listed": true,
+    "old_id": "08",
+    "title": "从勾股定理谈起",
+    "author": "盛立人严镇军",
+    "parts": 5,
+    "pages": 108
+  },
+  {
+    "id": "10",
+    "catalog_id": "158",
+    "catalog_listed": true,
+    "old_id": "09",
+    "title": "从√2谈起",
+    "author": "张景中",
+    "parts": 6,
+    "pages": 146
+  },
+  {
+    "id": "11",
+    "catalog_id": "159",
+    "catalog_listed": true,
+    "old_id": "10",
+    "title": "不等式",
+    "author": "张弛",
+    "parts": 5,
+    "pages": 112
+  },
+  {
+    "id": "12",
+    "catalog_id": "160",
+    "catalog_listed": true,
+    "old_id": "11",
+    "title": "不等式的证明",
+    "author": "吴承鄫李绍宗",
+    "parts": 8,
+    "pages": 194
+  },
+  {
+    "id": "13",
+    "catalog_id": "161",
+    "catalog_listed": true,
+    "old_id": "12",
+    "title": "奇数和偶数",
+    "author": "常庚哲苏淳",
+    "parts": 5,
+    "pages": 104
+  },
+  {
+    "id": "14",
+    "catalog_id": "162",
+    "catalog_listed": true,
+    "old_id": "13",
+    "title": "射影几何趣谈",
+    "author": "冯克勤",
+    "parts": 8,
+    "pages": 187
+  },
+  {
+    "id": "15",
+    "catalog_id": "163",
+    "catalog_listed": true,
+    "old_id": "14",
+    "title": "数学万花镜",
+    "author": "史坦因豪斯",
+    "parts": 11,
+    "pages": 275
+  },
+  {
+    "id": "16",
+    "catalog_id": "164",
+    "catalog_listed": true,
+    "old_id": "15",
+    "title": "递归数列",
+    "author": "陈家声、徐惠芳",
+    "parts": 8,
+    "pages": 179
+  },
+  {
+    "id": "17",
+    "catalog_id": "165",
+    "catalog_listed": true,
+    "old_id": "16",
+    "title": "从平面到空间",
+    "author": "蒋声",
+    "parts": 6,
+    "pages": 144
+  },
+  {
+    "id": "18",
+    "catalog_id": "166",
+    "catalog_listed": true,
+    "old_id": "17",
+    "title": "平面向量和空间向量",
+    "author": "吕学礼",
+    "parts": 7,
+    "pages": 172
+  },
+  {
+    "id": "19",
+    "catalog_id": "167",
+    "catalog_listed": true,
+    "old_id": "18",
+    "title": "几何变换",
+    "author": "蒋声",
+    "parts": 7,
+    "pages": 193
+  },
+  {
+    "id": "20",
+    "catalog_id": "168",
+    "catalog_listed": true,
+    "old_id": "19",
+    "title": "一些不像“几何”的几何学",
+    "author": "沈信耀",
+    "parts": 4,
+    "pages": 81
+  },
+  {
+    "id": "21",
+    "catalog_id": "169",
+    "catalog_listed": true,
+    "old_id": "20",
+    "title": "复合推理与真值表",
+    "author": "戴月仙",
+    "parts": 8,
+    "pages": 175
+  },
+  {
+    "id": "22",
+    "catalog_id": "170",
+    "catalog_listed": true,
+    "old_id": "21",
+    "title": "数学归纳法",
+    "author": "华罗庚",
+    "parts": 4,
+    "pages": 73
+  },
+  {
+    "id": "23",
+    "catalog_id": "171",
+    "catalog_listed": true,
+    "old_id": "22",
+    "title": "凸图形",
+    "author": "吴利生、庄亚栋",
+    "parts": 4,
+    "pages": 87
+  },
+  {
+    "id": "24",
+    "catalog_id": "172",
+    "catalog_listed": true,
+    "old_id": "23",
+    "title": "三角恒等式及应用",
+    "author": "张运筹",
+    "parts": 8,
+    "pages": 219
+  },
+  {
+    "id": "25",
+    "catalog_id": "173",
+    "catalog_listed": true,
+    "old_id": "24",
+    "title": "三角不等式及应用",
+    "author": "张运筹",
+    "parts": 8,
+    "pages": 189
+  },
+  {
+    "id": "26",
+    "catalog_id": "174",
+    "catalog_listed": true,
+    "old_id": "25",
+    "title": "抽屉原则及其他",
+    "author": "常庚哲",
+    "parts": 3,
+    "pages": 71
+  },
+  {
+    "id": "27",
+    "catalog_id": "175",
+    "catalog_listed": true,
+    "old_id": "26",
+    "title": "初等极值问题",
+    "author": "程龙",
+    "parts": 8,
+    "pages": 197
+  },
+  {
+    "id": "28",
+    "catalog_id": "176",
+    "catalog_listed": true,
+    "old_id": "27",
+    "title": "图论中的几个极值问题",
+    "author": "管梅谷",
+    "parts": 9,
+    "pages": 217
+  },
+  {
+    "id": "29",
+    "catalog_id": "177",
+    "catalog_listed": true,
+    "old_id": "28",
+    "title": "趣味的图论问题",
+    "author": "单墫",
+    "parts": 7,
+    "pages": 182
+  },
+  {
+    "id": "30",
+    "catalog_id": "178",
+    "catalog_listed": true,
+    "old_id": "29",
+    "title": "矩阵对策初步",
+    "author": "张盛开",
+    "parts": 3,
+    "pages": 78
+  },
+  {
+    "id": "31",
+    "catalog_id": "179",
+    "catalog_listed": true,
+    "old_id": "30",
+    "title": "从单位根谈起",
+    "author": "蒋声",
+    "parts": 4,
+    "pages": 95
+  },
+  {
+    "id": "32",
+    "catalog_id": "180",
+    "catalog_listed": true,
+    "old_id": "31",
+    "title": "形形色色的曲线",
+    "author": "蒋声",
+    "parts": 9,
+    "pages": 239
+  },
+  {
+    "id": "33",
+    "catalog_id": "181",
+    "catalog_listed": true,
+    "old_id": "32",
+    "title": "反射和反演",
+    "author": "严镇军",
+    "parts": 6,
+    "pages": 141
+  },
+  {
+    "id": "34",
+    "catalog_id": "182",
+    "catalog_listed": true,
+    "old_id": "33",
+    "title": "极坐标与三角函数",
+    "author": "陈福泰",
+    "parts": 7,
+    "pages": 187
+  },
+  {
+    "id": "35",
+    "catalog_id": "183",
+    "catalog_listed": true,
+    "old_id": "34",
+    "title": "反证法",
+    "author": "孙玉清",
+    "parts": 5,
+    "pages": 131
+  },
+  {
+    "id": "36",
+    "catalog_id": "184",
+    "catalog_listed": true,
+    "old_id": "35",
+    "title": "棋盘上的数学",
+    "author": "单墫、程龙",
+    "parts": 6,
+    "pages": 111
+  },
+  {
+    "id": "37",
+    "catalog_id": "185",
+    "catalog_listed": true,
+    "old_id": "36",
+    "title": "谈谈数学中的无限",
+    "author": "谷超豪",
+    "parts": 5,
+    "pages": 81
+  },
+  {
+    "id": "38",
+    "catalog_id": "186",
+    "catalog_listed": true,
+    "old_id": "37",
+    "title": "模糊数学",
+    "author": "刘应明",
+    "parts": 5,
+    "pages": 104
+  },
+  {
+    "id": "39",
+    "catalog_id": "187",
+    "catalog_listed": true,
+    "old_id": "38",
+    "title": "人造卫星轨道的分析和计算",
+    "author": "俞文鮆、陈守吉",
+    "parts": 5,
+    "pages": 89
+  },
+  {
+    "id": "40",
+    "catalog_id": "188",
+    "catalog_listed": true,
+    "old_id": "39",
+    "title": "谈谈怎样学好数学",
+    "author": "苏步青",
+    "parts": 3,
+    "pages": 42
+  },
+  {
+    "id": "41",
+    "catalog_id": "189",
+    "catalog_listed": true,
+    "old_id": "40",
+    "title": "世界数学名题选",
+    "author": "陆乃超、袁小明",
+    "parts": 16,
+    "pages": 336
+  },
+  {
+    "id": "42",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "41",
+    "title": "生物数学趣谈",
+    "author": "李金平、苏淳",
+    "parts": 6,
+    "pages": 107
+  },
+  {
+    "id": "43",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "42",
+    "title": "漫话电子计算机",
+    "author": "张根法",
+    "parts": 7,
+    "pages": 170
+  },
+  {
+    "id": "44",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "43",
+    "title": "运动场上的数学",
+    "author": "黄国勋、李炯生",
+    "parts": 6,
+    "pages": 110
+  },
+  {
+    "id": "45",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "44",
+    "title": "SOS：编码纵横谈",
+    "author": "谈祥柏",
+    "parts": 8,
+    "pages": 152
+  },
+  {
+    "id": "46",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "45",
+    "title": "数学探奇",
+    "author": "米盖尔·德·古斯曼周克希译",
+    "parts": 9,
+    "pages": 230
+  },
+  {
+    "id": "47",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "46",
+    "title": "三角形趣谈",
+    "author": "杨世明",
+    "parts": 12,
+    "pages": 278
+  },
+  {
+    "id": "48",
+    "catalog_id": null,
+    "catalog_listed": false,
+    "old_id": "48",
+    "title": "魔方",
+    "author": "朱兆毅、沈庆海",
+    "parts": 6,
+    "pages": 134
+  }
+]

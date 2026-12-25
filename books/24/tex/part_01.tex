@@ -1,0 +1,629 @@
+% <<<PART_START>>> book=23 part=part_01 pdf=5-27
+
+\zxswsec{一、三角恒等式}
+
+我们在中学数学中已经学过函数 $y = f(x)$ 的定义。如果 $f(x)$ 的表达式中含有三角运算，$y = f(x)$ 可称为三角式。例如
+\[ y = \sin^2 x, \quad y = \sin x + 2\cos x, \quad y = \ctg x + 3 \tag{①} \]
+\[ y = \frac{1}{\tg^2 x - 2\tg x + 1} \tag{②} \]
+等都是三角式。严格地讲，定义一个函数必须同时给出它的定义域，但习惯上都不明指，而认为能使 $f(x)$ 有意义的所有 $x$ 的取值就组成了 $y = f(x)$ 的定义域 $D$。我们知道，$y = \sin x$、$y = \cos x$ 的定义域是 $(-\infty, +\infty)$；$y = \tg x$ 的定义域是 $\left(k\pi - \frac{\pi}{2},\ k\pi + \frac{\pi}{2}\right)$，$k$ 为整数；$y = \ctg x$ 的定义域是 $(k\pi,\ k\pi + \pi)$，$k$ 为整数。因为三角式中还可能包含其他的运算，所以还必须考虑使这些运算也有意义。例如②式中的定义域就是
+\[ \left\{x \mid x \neq k\pi + \frac{\pi}{4},\ x \neq k\pi + \frac{\pi}{2}\right\}. \]
+一般地，如果 $y = f_1(x)$ 与 $y = f_2(x)$ 有相同的定义域 $D$，且对任何 $x_0 \in D$ 都有 $f_1(x_0) = f_2(x_0)$，我们称函数 $y = f_1(x)$ 与 $y = f_2(x)$ 相等，并称
+\[ f_1(x) = f_2(x), \quad x \in D \tag{③} \]
+是恒等式，注意其中的“$x \in D$”往往略去不写。
+
+如果 $f_1(x)$、$f_2(x)$ 中有一个是三角式，就称③式是三角恒等式。例如
+\[ \sin^2 x + \cos^2 x = 1, \quad \frac{\sin x}{\cos x} = \tg x \]
+都是三角恒等式。
+
+如果③只在一定的条件下才成立，则称③是条件三角恒等式（相对于此，前面说的三角恒等式亦称为无条件三角恒等式）。例如
+
+当 $x \geqslant 0$ 时，$\qquad \sin x = \sin\sqrt{x^2}$；
+
+当 $\sin\alpha + \sin\gamma = 2\sin\beta$ 时，
+\[ \tg\frac{\alpha + \beta}{2} + \tg\frac{\beta + \gamma}{2} = 2\tg\frac{\gamma + \alpha}{2} \]
+都是条件三角恒等式。
+
+一个常常遇到的条件是：$ABC$ 是一个三角形。这时有关的三角恒等式称为是 $\triangle ABC$ 中的三角恒等式。
+
+当 $y = f_1(x)$ 的定义域 $D_1$ 与 $y = f_2(x)$ 的定义域 $D_2$ 不相同时，我们往往是在 $D_1$、$D_2$ 的公共部分即 $D_1 \cap D_2$ 内来谈恒等式。即当 $x_0 \in D_1 \cap D_2$ 时，若有 $f_1(x_0) = f_2(x_0)$，则称
+\[ f_1(x) = f_2(x), \quad x \in D_1 \cap D_2 \]
+是恒等式。例如
+\[ \tg x \ctg x = 1, \quad \tg\frac{x}{2} = \frac{\sin x}{1 + \cos x}, \]
+等式两边的定义域都不相同，因而都要作上述理解才行。
+
+在本书中，在不会引起混淆时，常常把三角恒等式简称为恒等式。把恒等式的左边简写为“左”，等等。
+
+\zxswsub{1. 无条件三角恒等式}
+
+虽然恒等式 $f_1(x) = f_2(x)$ 的定义是说，对于定义域中任何 $x_0$ 都成立 $f_1(x_0) = f_2(x_0)$，但我们不可能也不必要用这种手段来证明一个式子是恒等式。我们总是用一些基本的三角公式，通过正确的运算来进行证明。
+
+无条件恒等式表明了一个数量关系的两种形式，而无条件恒等式的证明，就是把一种数量关系有根据地从一种形式变到另一种需要的形式。这并不是一种无聊的游戏，而是数学科学中的有力杠杆之一，如果没有它，今天就没法去进行一个较为复杂的计算。
+
+把一个式子等效地演变成需要形式，或是把一个命题等效地演变成需要形式，都需要学生相当的运算能力与逻辑推理能力，培养这种能力是数学教学的一个经常任务。
+
+我们假定读者已经熟悉基本三角恒等式及简单的证明方法。在本节中结合着例题进一步介绍无条件恒等式的证明方法和应该注意的问题。
+
+\textbf{[例 1]}\quad 求证 $\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta$。
+
+这是三角函数加法定理中的一个基本公式，教科书借助解析几何给以证明，这里给出一个只用三角公式的证明方法。
+
+\textbf{证明}\quad 可令
+\[ \alpha = m \cdot \frac{\pi}{2} + A, \quad \beta = n \cdot \frac{\pi}{2} + B, \quad 0 \leqslant A,\ B < \frac{\pi}{2}, \]
+$m$、$n$ 为整数。我们分两种情况证明。
+
+（1）$A$、$B$ 中至少有一为 $0$。不妨设 $A = 0$，则
+\[ \alpha = m \cdot \frac{\pi}{2}. \]
+当 $m = 2k$ 时，$\alpha = k\pi$，$\sin\alpha = 0$，$\cos\alpha = (-1)^k$。
+\[ \text{左} = \sin(k\pi + \beta) = (-1)^k\sin\beta = \text{右}. \]
+当 $m = 2k + 1$ 时，$\alpha = (2k + 1)\frac{\pi}{2}$，$\cos\alpha = 0$，$\sin\alpha = (-1)^k$。
+\[ \text{左} = \sin\left[(2k + 1)\frac{\pi}{2} + \beta\right] = (-1)^k\cos\beta = \text{右}. \]
+所以，当 $A$、$B$ 中至少有一为 $0$，原式成立。
+
+（2）当 $A$、$B$ 都不为 $0$。先证
+\[ \sin(A + B) = \sin A\cos B + \cos A\sin B, \tag{①} \]
+\[ \cos(A + B) = \cos A\cos B - \sin A\sin B. \tag{②} \]
+事实上，因为 $A$、$B < \frac{\pi}{2}$，故可作 $\triangle ABC$ 且使其外接圆直径为 $1$。现再分 $A + B \leqslant \frac{\pi}{2}$ 与 $A + B > \frac{\pi}{2}$ 两种情况，如下图。在 $AB$（或延线上）取 $B'$ 使 $B'C \perp AC$。用正弦定理可把各边如图标记。作 $CD \perp AB$ 于 $D$。
+
+\zxswfig{0.85}{figures/part01_p008_fig11.png}{图 1.1}
+
+$\because$ $A$、$B$ 是锐角，$\therefore$ $D$ 在 $A$、$B$ 间。
+\begin{align*}
+\therefore \sin(A + B) &= AB = AD + DB \\
+&= \sin B\cos A + \sin A\cos B = \text{（1）式右边}.
+\end{align*}
+\begin{align*}
+\cos^2(A + B) &= \cos^2 A + \sin^2 A - \sin^2(A + B) \\
+&= \cos^2 A + \sin^2 A - (\sin A\cos B + \cos A\sin B)^2 \\
+&= \cos^2 A - \cos^2 A\sin^2 B + \sin^2 A - \sin^2 A\cos^2 B \\
+&\quad - 2\sin A\cos B\cos A\sin B \\
+&= \cos^2 A\cos^2 B + \sin^2 A\sin^2 B - 2\sin A\sin B\cos A\cos B \\
+&= (\cos A\cos B - \sin A\sin B)^2.
+\end{align*}
+
+如果能证明 $\cos(A + B)$ 与 $\cos A\cos B - \sin A\sin B$ 同号，则立刻有②。事实上，当 $A + B \leqslant \frac{\pi}{2}$，有 $C \geqslant \frac{\pi}{2}$，$B'$ 在 $A$、$B$ 之间或与 $B$ 重合。
+\begin{align*}
+\therefore \ctg A \ctg B &= \frac{AD}{CD} \cdot \frac{BD}{CD} \geqslant \frac{AD \cdot B'D}{CD^2} \\
+&= \frac{CD\ctg A \cdot CD\tg A}{CD^2} = 1.
+\end{align*}
+\[ \therefore \cos A\cos B \geqslant \sin A\sin B, \quad \cos(A + B) \geqslant 0. \tag{③} \]
+当 $A + B > \frac{\pi}{2}$，有 $C < \frac{\pi}{2}$，$B$ 在 $A$、$B'$ 之间。
+\begin{align*}
+\therefore \ctg A \ctg B &= \ctg A\,\frac{BD}{CD} < \ctg A\,\frac{B'D}{CD} \\
+&= \ctg A \tg A = 1.
+\end{align*}
+\[ \therefore \cos A\cos B < \sin A\sin B, \quad \cos(A + B) < 0, \tag{④} \]
+综合③、④式，$\cos A\cos B - \sin A\sin B$ 与 $\cos(A + B)$ 同号。至此①、②式都得证。
+
+下面用①、②式和诱导公式证明原式在（2）的条件下成立。
+
+当 $m = 2k,\ n = 2l$ 时，
+\begin{align*}
+\sin(\alpha + \beta) &= \sin[(k + l)\pi + A + B] \\
+&= (-1)^{k+l}\sin(A + B) \\
+&= (-1)^{k+l}(\sin A\cos B + \cos A\sin B) \\
+&= (-1)^k\sin A(-1)^l\cos B \\
+&\quad + (-1)^k\cos A(-1)^l\sin B \\
+&= \sin\alpha\cos\beta + \cos\alpha\sin\beta.
+\end{align*}
+当 $m = 2k + 1,\ n = 2l + 1$ 时，
+\begin{align*}
+\sin(\alpha + \beta) &= \sin[(k + l + 1)\pi + A + B] \\
+&= (-1)^{k+l+1}\sin(A + B) \\
+&= (-1)^{k+1}\sin A(-1)^l\cos B \\
+&\quad + (-1)^k\cos A(-1)^{l+1}\sin B \\
+&= \cos\alpha\sin\beta + \sin\alpha\cos\beta.
+\end{align*}
+当 $m = 2k,\ n = 2l + 1$ 时，
+\begin{align*}
+\sin(\alpha + \beta) &= \sin\left\{[2(k + l) + 1]\frac{\pi}{2} + A + B\right\} \\
+&= (-1)^{k+l}\cos(A + B) \\
+&= (-1)^{k+l}(\cos A\cos B - \sin A\sin B) \\
+&= (-1)^k\cos A(-1)^l\cos B \\
+&\quad + (-1)^k\sin A(-1)^{l+1}\sin B \\
+&= \cos\alpha\sin\beta + \sin\alpha\cos\beta.
+\end{align*}
+当 $m = 2k + 1,\ n = 2l$ 时，
+\begin{align*}
+\sin(\alpha + \beta) &= \sin\left\{[2(k + l) + 1]\frac{\pi}{2} + A + B\right\} \\
+&= (-1)^{k+l}\cos(A + B) \\
+&= (-1)^k\cos A(-1)^l\cos B \\
+&\quad + (-1)^{k+1}\sin A(-1)^l\sin B \\
+&= \sin\alpha\cos\beta + \cos\alpha\sin\beta.
+\end{align*}
+所以当 $A$、$B$ 都不为 $0$ 时原式成立。
+
+综合（1）、（2）两款，对于一切 $\alpha$，$\beta$ 原式成立。
+
+有些教科书实际上只证明了 $\alpha$、$\beta$、$\alpha + \beta$ 都是锐角的情形，这对要求更完整证明的读者是不够的。这里采用了分情况讨论的办法，利用诱导公式、正弦定理、三角函数定义，对 $\alpha$、$\beta$ 是任意角的情形进行了证明。因为这个公式中有了 $\alpha$、$\beta$ 的任意性，所以就可以推出所有其他的和角公式。例如
+\begin{align*}
+\cos(\alpha + \beta) &= \sin\left(\frac{\pi}{2} + \alpha + \beta\right) \\
+&= \sin\left(\frac{\pi}{2} + \alpha\right)\cos\beta + \cos\left(\frac{\pi}{2} + \alpha\right)\sin\beta \\
+&= \cos\alpha\cos\beta - \sin\alpha\sin\beta.
+\end{align*}
+
+\textbf{[例 2]}\quad 求证
+\[ \cos^3\alpha + \cos^3\left(\alpha + \frac{2\pi}{3}\right) + \cos^3\left(\alpha - \frac{2\pi}{3}\right) = \frac{3}{4}\cos 3\alpha. \]
+\textbf{证明}\quad
+\begin{align*}
+4 \times \text{左} &= 3\left[\cos\alpha + \cos\left(\alpha + \frac{2\pi}{3}\right) + \cos\left(\alpha - \frac{2\pi}{3}\right)\right] \\
+&\quad + \cos 3\alpha + \cos(3\alpha + 2\pi) + \cos(3\alpha - 2\pi) \\
+&= 3\left(\cos\alpha + 2\cos\alpha\cos\frac{2\pi}{3}\right) + 3\cos 3\alpha \\
+&= 3\cos 3\alpha,
+\end{align*}
+$\therefore$ 左 $=$ 右。
+
+这一例左边是余弦的三次方，有三项，是和角形式，一般宜先降次，向右边的低次、单项、倍角形式化简。这是一种由繁向简变化的思路。
+
+\textbf{[例 3]}\quad 求证
+\begin{align*}
+&\frac{\sin(x - \beta)\sin(x - \gamma)}{\sin(\alpha - \beta)\sin(\alpha - \gamma)} + \frac{\sin(x - \gamma)\sin(x - \alpha)}{\sin(\beta - \gamma)\sin(\beta - \alpha)} \\
+&\qquad + \frac{\sin(x - \alpha)\sin(x - \beta)}{\sin(\gamma - \alpha)\sin(\gamma - \beta)} = 1.
+\end{align*}
+\textbf{证明}\quad 本题相当于要证
+\[ \begin{aligned}
+&\sin(\alpha - \beta)\sin(x - \alpha)\sin(x - \beta) \\
+&\quad + \sin(\beta - \gamma)\sin(x - \beta)\sin(x - \gamma) \\
+&\quad + \sin(\gamma - \alpha)\sin(x - \gamma)\sin(x - \alpha) \\
+&= \sin(\alpha - \gamma)\sin(\gamma - \beta)\sin(\beta - \alpha).
+\end{aligned} \tag{①} \]
+
+\begin{align*}
+&4 \times \text{①式左边} \\
+&\quad = 2\sin(\alpha - \beta)[\cos(\alpha - \beta) - \cos(2x - \alpha - \beta)] \\
+&\quad\quad + 2\sin(\beta - \gamma)[\cos(\beta - \gamma) - \cos(2x - \beta - \gamma)] \\
+&\quad\quad + 2\sin(\gamma - \alpha)[\cos(\gamma - \alpha) - \cos(2x - \gamma - \alpha)] \\
+&\quad = \sin 2(\alpha - \beta) - [\sin 2(\alpha - x) + \sin 2(x - \beta)] \\
+&\quad\quad + \sin 2(\beta - \gamma) - [\sin 2(\beta - x) + \sin 2(x - \gamma)] \\
+&\quad\quad + \sin 2(\gamma - \alpha) - [\sin 2(\gamma - x) + \sin 2(x - \alpha)] \\
+&\quad = \sin 2(\alpha - \beta) + \sin 2(\beta - \gamma) + \sin 2(\gamma - \alpha) \\
+&\quad = 2\sin(\alpha - \gamma)\cos(\alpha - 2\beta + \gamma) + 2\sin(\gamma - \alpha)\cos(\gamma - \alpha) \\
+&\quad = 2\sin(\alpha - \gamma)[\cos(\alpha - 2\beta + \gamma) - \cos(\gamma - \alpha)] \\
+&\quad = 4 \times \text{①式右边}.
+\end{align*}
+故得证。
+
+注意，这里①式左边比①式右边多出一个变量 $x$，自然希望把 $x$ 分离出来消掉。
+
+把这个等式对比代数中恒等式
+\[ \frac{(x - \beta)(x - \gamma)}{(\alpha - \beta)(\alpha - \gamma)} + \frac{(x - \gamma)(x - \alpha)}{(\beta - \gamma)(\beta - \alpha)} + \frac{(x - \alpha)(x - \beta)}{(\gamma - \alpha)(\gamma - \beta)} = 1 \]
+（其中 $\alpha$、$\beta$、$\gamma$ 两两不等）的证明，并注意它们的不同是有益的。
+
+\textbf{[例 4]}\quad 求证 $\sin\frac{\pi}{12} + \cos\frac{\pi}{12} = \frac{\sqrt{6}}{2}$。
+
+\textbf{证明}\quad 左$^2 = 1 + \sin\frac{\pi}{6} = \frac{3}{2} =$ 右$^2$，$\therefore$ 左 $=$ 右。因为左、右显然为正，所以得证。
+
+注意，用 $A^2 = B^2$ 判断正数 $A$、$B$ 相等的思路是常用的。
+
+\textbf{[例 5]}\quad 求证 $\sin x + 2\sin 2x + \cdots + n\sin nx$
+\[ = \frac{(n + 1)\sin nx - n\sin(n + 1)x}{2(1 - \cos x)}. \]
+
+\textbf{证明}\quad
+\begin{align*}
+&2\cos x \cdot \text{左} \\
+&\quad = \sin 2x + 2(\sin 3x + \sin x) \\
+&\quad\quad + \cdots + n[\sin(n + 1)x + \sin(n - 1)x] \\
+&\quad = 2 \cdot \text{左} + n\sin(n + 1)x - (n + 1)\sin nx,
+\end{align*}
+$\therefore$ $2(1 - \cos x) \cdot \text{左} = (n + 1)\sin nx - n\sin(n + 1)x$，
+$\therefore$ 左 $=$ 右。
+
+\textbf{[例 6]}\quad 求证 $\cos x \cos 2x \cdots \cos 2^{n-1}x = \frac{\sin 2^n x}{2^n \sin x}$。
+
+\textbf{证明}\quad 左 $= \frac{\sin 2x}{2\sin x} \cdot \frac{\sin 4x}{2\sin 2x} \cdot \cdots \cdot \frac{\sin 2^n x}{2\sin 2^{n-1}x} =$ 右。
+
+思路是，
+\[ \text{左} = x_1\,\frac{a_2}{a_1}\,x_2\,\frac{a_3}{a_2} \cdots x_{n-1}\,\frac{a_n}{a_{n-1}} = x_1 x_2 \cdots x_{n-1}\,\frac{a_n}{a_1} = \text{右}. \]
+
+\textbf{[例 7]}\quad 求证 $\cos\frac{2\pi}{2n + 1} + \cos\frac{4\pi}{2n + 1} + \cdots + \cos\frac{2n\pi}{2n + 1}$ $= -\frac{1}{2}$。
+
+\textbf{证明}\quad 令 $\frac{\pi}{2n + 1} = \alpha$，则
+\begin{align*}
+2\sin\alpha \cdot \text{左} &= \sin 3\alpha - \sin\alpha + \sin 5\alpha - \sin 3\alpha \\
+&\quad + \cdots + \sin(2n + 1)\alpha - \sin(2n - 1)\alpha = -\sin\alpha,
+\end{align*}
+$\therefore$ 左 $= -\frac{1}{2}$。
+
+思路是，
+\[ x \cdot \text{左} = a_2 - a_1 + a_3 - a_2 + \cdots + a_n - a_{n-1} = a_n - a_1 = x \cdot \text{右}. \]
+
+\textbf{[例 8]}\quad 求证
+\begin{align*}
+&\sin^3\alpha \sin^3(\beta - \gamma) + \sin^3\beta \sin^3(\gamma - \alpha) + \sin^3\gamma \sin^3(\alpha - \beta) \\
+&\quad = 3\sin\alpha\sin\beta\sin\gamma \sin(\alpha - \beta)\sin(\beta - \gamma)\sin(\gamma - \alpha).
+\end{align*}
+\textbf{证明}\quad 令 $x = \sin\alpha\sin(\beta - \gamma)$，$y = \sin\beta\sin(\gamma - \alpha)$，$z = \sin\gamma\sin(\alpha - \beta)$，
+\begin{align*}
+\text{左} - \text{右} &= x^3 + y^3 + z^3 - 3xyz \\
+&= (x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx).
+\end{align*}
+\begin{align*}
+\because 2(x + y + z) &= \cos(\alpha - \beta + \gamma) - \cos(\alpha + \beta - \gamma) \\
+&\quad + \cos(\alpha + \beta - \gamma) - \cos(-\alpha + \beta + \gamma) \\
+&\quad + \cos(-\alpha + \beta + \gamma) - \cos(\alpha - \beta + \gamma) = 0.
+\end{align*}
+$\therefore$ 左 $-$ 右 $= 0$，即左 $=$ 右。
+
+思路是，把原题变为求证（左 $-$ 右）$= 0$。其中用到了代数恒等式
+\begin{align*}
+&x^3 + y^3 + z^3 - 3xyz \\
+&\quad = (x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx).
+\end{align*}
+
+\textbf{[例 9]}\quad 求证 $\prod_{k=1}^{n-1}\sin\frac{k\pi}{2n} = \frac{\sqrt{n}}{2^{n-1}}$。
+
+\textbf{证明}\quad 利用
+\[ \prod_{k=1}^{n-1}\left(x^2 - 2x\cos\frac{k\pi}{n} + 1\right) = x^{2n-2} + x^{2n-4} + \cdots + x^2 + 1. \tag{①} \]
+令 $x = 1$ 得
+\begin{align*}
+n &= 2^{n-1}\prod_{k=1}^{n-1}\left(1 - \cos\frac{k\pi}{n}\right) = 2^{2(n-1)}\prod_{k=1}^{n-1}\sin^2\frac{k\pi}{2n} \\
+&= 2^{2(n-1)} \cdot \text{左}^2.
+\end{align*}
+$\therefore \sqrt{n} = 2^{n-1} \cdot \text{左}$，$\therefore$ 左 $=$ 右。
+
+注意，恒等式①的成立是因为 $x^{2n} - 1 = 0$ 的根是
+\[ \cos\frac{k\pi}{n} + i\sin\frac{k\pi}{n} \quad (k = 0, 1, \cdots, 2n - 1). \]
+所以
+\begin{align*}
+x^{2n} - 1 &= \prod_{k=0}^{2n-1}\left(x - \cos\frac{k\pi}{n} - i\sin\frac{k\pi}{n}\right) \\
+&= (x - 1)\prod_{k=1}^{n-1}\left(x - \cos\frac{k\pi}{n} - i\sin\frac{k\pi}{n}\right) \\
+&\quad \times (x + 1)\prod_{k=n+1}^{2n-1}\left(x - \cos\frac{k\pi}{n} - i\sin\frac{k\pi}{n}\right) \\
+&= (x^2 - 1)\prod_{k=1}^{n-1}\left(x - \cos\frac{k\pi}{n} - i\sin\frac{k\pi}{n}\right) \\
+&\quad \times \prod_{k=1}^{n-1}\left(x - \cos\frac{k\pi}{n} + i\sin\frac{k\pi}{n}\right) \\
+&= (x^2 - 1)\prod_{k=1}^{n-1}\left(x^2 - 2\cos\frac{k\pi}{n}\,x + 1\right).
+\end{align*}
+又因为
+\[ x^{2n} - 1 = (x^2 - 1)(x^{2n-2} + x^{2n-4} + \cdots + x^2 + 1), \]
+于是①式得证。
+
+\textbf{[例 10]}\quad 求证（1）$\tg\frac{\pi}{7}\tg\frac{2\pi}{7}\tg\frac{3\pi}{7} = \sqrt{7}$；
+
+（2）$\tg^2\frac{\pi}{7} + \tg^2\frac{2\pi}{7} + \tg^2\frac{3\pi}{7} = 21$。
+
+\textbf{证明}\quad 令 $\theta = \frac{k\pi}{7}$，则有
+\begin{gather*}
+\tg 3\theta + \tg 4\theta = 0, \\
+\frac{\tg\theta + \tg 2\theta}{1 - \tg\theta\tg 2\theta} + \frac{2\tg 2\theta}{1 - \tg^2 2\theta} = 0, \\
+\tg\theta + 3\tg 2\theta - 3\tg\theta\tg^2 2\theta - \tg^3 2\theta = 0,
+\end{gather*}
+令 $\tg\theta = x$，则
+\begin{gather*}
+x + \frac{6x}{1 - x^2} - \frac{12x^3}{(1 - x^2)^2} - \frac{8x^3}{(1 - x^2)^3} = 0, \\
+(1 - x^2)^3 + 6(1 - x^2)^2 - 12x^2(1 - x^2) - 8x^2 = 0, \\
+x^6 - 21x^4 + 35x^2 - 7 = 0.
+\end{gather*}
+因为据原设 $\tg\frac{k\pi}{7}$（$k = 1, 2, 3$）满足上式，所以 $\tg^2\frac{k\pi}{7}$（$k = 1, 2, 3$）是
+\[ y^3 - 21y^2 + 35y - 7 = 0 \]
+的根，由代数中多项式的根与系数关系即得证。
+
+\textbf{[例 11]}\quad 求证
+\[ \sin\varphi\sin\left(\varphi + \frac{\pi}{n}\right) \cdots \sin\left(\varphi + \frac{n - 1}{n}\pi\right) = \frac{\sin n\varphi}{2^{n-1}}. \]
+\textbf{证明}\quad 令
+\[ \varepsilon_k = \cos\frac{2k\pi}{n} + i\sin\frac{2k\pi}{n},\ k = 0, 1, \cdots, n - 1. \]
+\[ z = \cos 2\varphi + i\sin 2\varphi, \]
+则
+\begin{align*}
+&1 - \cos 2n\varphi - i\sin 2n\varphi = 1 - z^n = z^n\left(\frac{1}{z^n} - 1\right) = z^n(z^{-n} - 1) \\
+&\quad = z^n\left(\frac{1}{z} - \varepsilon_0\right)\left(\frac{1}{z} - \varepsilon_1\right) \cdots \left(\frac{1}{z} - \varepsilon_{n-1}\right) \\
+&\quad = (1 - \varepsilon_0 z)(1 - \varepsilon_1 z) \cdots (1 - \varepsilon_{n-1} z) \\
+&\quad = \prod_{k=0}^{n-1}(1 - \varepsilon_k z) \\
+&\quad = \prod_{k=0}^{n-1}\left[1 - \cos\left(2\varphi + \frac{2k\pi}{n}\right) - i\sin\left(2\varphi + \frac{2k\pi}{n}\right)\right] \\
+&\quad = \prod_{k=0}^{n-1}2\sin\left(\varphi + \frac{k\pi}{n}\right)\left[\cos\left(\varphi + \frac{k\pi}{n}\right) + i\sin\left(\varphi + \frac{k\pi}{n}\right)\right](-i) \\
+&\quad = 2^n(-i)^n \cdot \text{左} \cdot \left[\cos\left(n\varphi + \frac{n - 1}{2}\pi\right) + i\sin\left(n\varphi + \frac{n - 1}{2}\pi\right)\right] \\
+&\quad = 2^n\left(\cos\frac{-n\pi}{2} + i\sin\frac{-n\pi}{2}\right) \cdot \text{左} \\
+&\quad\quad \cdot \left[\cos\left(n\varphi + \frac{n - 1}{2}\pi\right) + i\sin\left(n\varphi + \frac{n - 1}{2}\pi\right)\right] \\
+&\quad = 2^n \cdot \text{左} \cdot \left[\cos\left(n\varphi - \frac{\pi}{2}\right) + i\sin\left(n\varphi - \frac{\pi}{2}\right)\right] \\
+&\quad = 2^n \cdot \text{左} \cdot (\sin n\varphi - i\cos n\varphi).
+\end{align*}
+由代数知，两复数相等时实部、虚部分别相等。取上式中两边的虚部，即得
+\[ 2^n\,\text{左}\,\cos n\varphi = \sin 2n\varphi = 2\sin n\varphi\cos n\varphi, \]
+
+$\therefore$ 左 $=$ 右。
+
+如果你学过重要极限 $\lim_{\varphi \to 0}\frac{\sin\varphi}{\varphi} = 1$，那么在原式两边除以 $\varphi$ 并令 $\varphi \to 0$，就可得到
+\[ \prod_{k=1}^{n-1}\sin\frac{k\pi}{n} = \frac{n}{2^{n-1}}. \]
+
+\textbf{[例 12]}\quad 求证
+\begin{align*}
+(1)\quad &\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_n) \\
+&= \cos\alpha_1\cos\alpha_2 \cdots \cos\alpha_n(T_1 - T_3 + T_5 - \cdots); \\
+(2)\quad &\cos(\alpha_1 + \alpha_2 + \cdots + \alpha_n) \\
+&= \cos\alpha_1\cos\alpha_2 \cdots \cos\alpha_n(1 - T_2 + T_4 - \cdots).
+\end{align*}
+其中 $T_k$（$k = 1, 2, \cdots, n$）为 $\tg\alpha_1,\ \tg\alpha_2,\ \cdots,\ \tg\alpha_n$ 中每 $k$ 个乘积之和。
+
+\textbf{证明}\quad 把（1）、（2）看作一整个命题使用数学归纳法。
+
+1）$n = 1$ 时，$\sin\alpha_1 = \cos\alpha_1\tg\alpha_1$，$\cos\alpha_1 = \cos\alpha_1 \cdot 1$。
+
+2）设 $n - 1$ 时命题成立，即令
+\begin{align*}
+\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_{n-1}) &= \cos\alpha_1\cos\alpha_2 \cdots \cos\alpha_{n-1}(t_1 - t_3 + t_5 - \cdots), \\
+\cos(\alpha_1 + \alpha_2 + \cdots + \alpha_{n-1}) &= \cos\alpha_1\cos\alpha_2 \cdots \cos\alpha_{n-1}(1 - t_2 + t_4 - \cdots).
+\end{align*}
+其中 $t_k$ 为 $\tg\alpha_1,\ \tg\alpha_2,\ \cdots,\ \tg\alpha_{n-1}$ 中每 $k$ 个乘积之和（$k = 1, 2, \cdots, n - 1$）。则
+\begin{align*}
+&\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_n) = \sin(\alpha_1 + \alpha_2 + \cdots + \alpha_{n-1})\cos\alpha_n \\
+&\qquad + \cos(\alpha_1 + \alpha_2 + \cdots + \alpha_{n-1})\sin\alpha_n \\
+&= \cos\alpha_1 \cdots \cos\alpha_{n-1}\cos\alpha_n(t_1 - t_3 + t_5 - \cdots) \\
+&\quad + \cos\alpha_1 \cdots \cos\alpha_{n-1}\sin\alpha_n(1 - t_2 + t_4 - \cdots) \\
+&= \cos\alpha_1 \cdots \cos\alpha_n(t_1 - t_3 + t_5 - \cdots + \tg\alpha_n - t_2\tg\alpha_n + \cdots) \\
+&= \cos\alpha_1 \cdots \cos\alpha_n(T_1 - T_3 + T_5 - \cdots).
+\end{align*}
+\begin{align*}
+&\cos(\alpha_1 + \cdots + \alpha_{n-1} + \alpha_n) \\
+&= \cos(\alpha_1 + \cdots + \alpha_{n-1})\cos\alpha_n - \sin(\alpha_1 + \cdots + \alpha_{n-1})\sin\alpha_n \\
+&= \cos\alpha_1 \cdots \cos\alpha_{n-1}\cos\alpha_n(1 - t_2 + t_4 - \cdots) \\
+&\quad - \cos\alpha_1 \cdots \cos\alpha_{n-1}\sin\alpha_n(t_1 - t_3 + t_5 - \cdots) \\
+&= \cos\alpha_1 \cdots \cos\alpha_n(1 - T_2 + T_4 - \cdots - t_1\tg\alpha_n + t_3\tg\alpha_n - \cdots) \\
+&= \cos\alpha_1 \cdots \cos\alpha_n(1 - T_2 + T_4 - \cdots).
+\end{align*}
+即对于 $n$ 命题也成立，故对所有自然数 $n$，题目中的（1）、（2）都成立。
+
+注意，由本题显然可得
+\[ \tg(\alpha_1 + \alpha_2 + \cdots + \alpha_n) = \frac{T_1 - T_3 + T_5 - \cdots}{1 - T_2 + T_4 - \cdots}. \]
+令 $\alpha_1 = \alpha_2 = \cdots = \alpha_n = \alpha$ 有
+\[ \cos n\alpha = \cos^n\alpha - C_n^2\cos^{n-2}\alpha\sin^2\alpha + C_n^4\cos^{n-4}\alpha\sin^4\alpha - \cdots. \tag{①} \]
+\[ \sin n\alpha = C_n^1\cos^{n-1}\alpha\sin\alpha - C_n^3\cos^{n-3}\alpha\sin^3\alpha + \cdots. \tag{②} \]
+本题亦可比较
+\begin{align*}
+&\cos(\alpha_1 + \alpha_2 + \cdots + \alpha_n) + i\sin(\alpha_1 + \alpha_2 + \cdots + \alpha_n) \\
+&\quad = (\cos\alpha_1 + i\sin\alpha_1)(\cos\alpha_2 + i\sin\alpha_2) \cdots (\cos\alpha_n + i\sin\alpha_n) \\
+&\quad = (1 - T_2 + T_4 - \cdots) + i(T_1 - T_3 + T_5 - \cdots)
+\end{align*}
+的虚、实部得到。
+
+又用 $\cos^2\alpha + \sin^2\alpha = 1$ 代入①、②，可知 $\cos 2k\alpha$ 总可表成 $\cos\alpha$ 的 $2k$ 次多项式，$\sin(2k + 1)\alpha$ 总可表成 $\sin\alpha$ 的 $2k + 1$ 次多项式。有关多项式有 $m$ 个显然解。
+
+\zxswsub{练习题一}
+
+1. 求证 $\sin^2(\alpha + \beta) = \cos^2\alpha + \cos^2\beta - 2\cos\alpha\cos\beta\cos(\alpha + \beta)$。
+
+2. 求证
+（1）$\sin\alpha + \sin\left(\alpha + \frac{2\pi}{3}\right) + \sin\left(\alpha - \frac{2\pi}{3}\right) = 0$；
+（2）$\sin^2\alpha + \sin^2\left(\alpha + \frac{2\pi}{3}\right) + \sin^2\left(\alpha - \frac{2\pi}{3}\right) = \frac{3}{2}$；
+（3）$\sin^3\alpha + \sin^3\left(\alpha + \frac{2\pi}{3}\right) + \sin^3\left(\alpha - \frac{2\pi}{3}\right) = -\frac{3}{4}\sin 3\alpha$。
+
+3. 求证
+（1）$\sin(\alpha - \beta)\sin(\delta - \gamma) + \sin(\beta - \gamma)\sin(\delta - \alpha) + \sin(\gamma - \alpha)\sin(\delta - \beta) = 0$；
+（2）$\sin(\alpha - \beta)\cos(\delta - \gamma) + \sin(\beta - \gamma)\cos(\delta - \alpha) + \sin(\gamma - \alpha)\cos(\delta - \beta) = 0$；
+（3）$\sin\alpha\sin(\beta - \gamma)\cos(\beta + \gamma - \alpha) + \sin\beta\sin(\gamma - \alpha)\cos(\gamma + \alpha - \beta) + \sin\gamma\sin(\alpha - \beta)\cos(\alpha + \beta - \gamma) = 0$。
+
+4. 求证
+
+（1）$\sin\alpha + \sin\beta + \sin\gamma - \sin(\alpha + \beta + \gamma)$
+$= 4\sin\frac{\alpha + \beta}{2}\sin\frac{\beta + \gamma}{2}\sin\frac{\gamma + \alpha}{2}$，
+（2）$\cos\alpha + \cos\beta + \cos\gamma + \cos(\alpha + \beta + \gamma)$
+$= 4\cos\frac{\alpha + \beta}{2}\cos\frac{\beta + \gamma}{2}\cos\frac{\gamma + \alpha}{2}$。
+
+5. 求证 $\tg(\alpha + \beta + \gamma) = \frac{\tg\alpha + \tg\beta + \tg\gamma - \tg\alpha\tg\beta\tg\gamma}{1 - \tg\alpha\tg\beta - \tg\beta\tg\gamma - \tg\gamma\tg\alpha}$。
+
+6. 求证
+
+（1）$\cos x + \cos(x + d) + \cdots + \cos(x + nd)$
+$= \dfrac{\sin\frac{n + 1}{2}d\cos\left(x + \frac{nd}{2}\right)}{\sin\frac{d}{2}}$，
+（2）$\sin x + \sin(x + d) + \cdots + \sin(x + nd)$
+$= \dfrac{\sin\frac{n + 1}{2}d\sin\left(x + \frac{nd}{2}\right)}{\sin\frac{d}{2}}$。
+
+7. 求证
+（1）$\sin^2\alpha + \sin^2(\alpha + \beta) + \cdots + \sin^2(\alpha + n\beta) = \frac{n + 1}{2} - \frac{\sin(n + 1)\beta\cos(2\alpha + n\beta)}{2\sin\beta}$，
+（2）$\sin\alpha\sin(\alpha + \beta) + \sin(\alpha + \beta)\sin(\alpha + 2\beta) + \cdots + \sin[\alpha + (n - 1)\beta]\sin(\alpha + n\beta) = \frac{n\cos\beta}{2} - \frac{\sin n\beta\cos(2\alpha + n\beta)}{2\sin\beta}$。
+
+8. 求证
+（1）$\tg\alpha\tg 2\alpha + \tg 2\alpha\tg 3\alpha + \cdots + \tg(n - 1)\alpha\tg n\alpha = \frac{\tg n\alpha}{\tg\alpha} - n$；
+（2）$\tg\alpha + 2\tg 2\alpha + 2^2\tg 2^2\alpha + \cdots + 2^{n-1}\tg 2^{n-1}\alpha = \ctg\alpha - 2^n\ctg 2^n\alpha$。
+
+9. 求证 $\prod_{k=1}^{n}\sin\frac{k\pi}{2n + 1} = \frac{\sqrt{2n + 1}}{2^n}$。
+
+10. 求证（1）$\tg\frac{\pi}{9}\tg\frac{2\pi}{9}\tg\frac{4\pi}{9} = \sqrt{3}$；
+（2）$\tg^2\frac{\pi}{9} + \tg^2\frac{2\pi}{9} + \tg^2\frac{4\pi}{9} = 33$。
+
+11. 求证（1）$1 - C_n^2 + C_n^4 - C_n^6 + \cdots = 2^{\frac{n}{2}}\cos\frac{n\pi}{4}$；
+（2）$C_n^1 - C_n^3 + C_n^5 - C_n^7 + \cdots = 2^{\frac{n}{2}}\sin\frac{n\pi}{4}$。
+
+12. 求证
+\begin{align*}
+A &= \frac{\sin(\theta - \beta)\sin(\theta - \gamma)}{\sin(\alpha - \beta)\sin(\alpha - \gamma)}\sin 2(\theta - \alpha) \\
+&\quad + \frac{\sin(\theta - \gamma)\sin(\theta - \alpha)}{\sin(\beta - \gamma)\sin(\beta - \alpha)}\sin 2(\theta - \beta) \\
+&\quad + \frac{\sin(\theta - \alpha)\sin(\theta - \beta)}{\sin(\gamma - \alpha)\sin(\gamma - \beta)}\sin 2(\theta - \gamma) = 0; \\
+B &= \frac{\sin(\theta - \beta)\sin(\theta - \gamma)}{\sin(\alpha - \beta)\sin(\alpha - \gamma)}\cos 2(\theta - \alpha) \\
+&\quad + \frac{\sin(\theta - \gamma)\sin(\theta - \alpha)}{\sin(\beta - \gamma)\sin(\beta - \alpha)}\cos 2(\theta - \beta) \\
+&\quad + \frac{\sin(\theta - \alpha)\sin(\theta - \beta)}{\sin(\gamma - \alpha)\sin(\gamma - \beta)}\cos 2(\theta - \gamma) = 1.
+\end{align*}
+
+\zxswsub{2. 条件三角恒等式}
+
+一般地把“若 $A$ 则 $B$”，记作“$A \Longrightarrow B$”，并称 $A$ 是 $B$ 成立的充分条件，简称 $A$ 是 $B$ 的条件；$B$ 是 $A$ 的成立的必然结果，亦称 $B$ 是 $A$ 的必要条件。把“若 $A$ 则 $B$ 且若 $B$ 则 $A$”记作“$A \Longleftrightarrow B$”，称 $A$、$B$ 互为充分必要条件。
+
+证明一个条件恒等式的成立当然要用到条件，但什么时候用、怎样用条件，可能出现的情况是多种多样的。因而总起来讲，条件三角恒等式的证明要困难一些。
+
+\textbf{[例 1]}\quad 求证，若
+\[ a\cos\alpha + b\sin\alpha = c, \tag{①} \]
+\[ a\cos\beta + b\sin\beta = 0. \tag{②} \]
+且 $a$、$b$、$c$ 是不全为 $0$ 的实数，则 $\sin^2(\alpha - \beta) = \frac{c^2}{a^2 + b^2}$。
+
+\textbf{证明一}\quad 若 $b = 0$ 且 $a = 0$，则由①，$c = 0$，这与 $a$、$b$、$c$ 不全为 $0$ 矛盾。所以若 $b = 0$ 则 $a \neq 0$，由②，$\cos\beta = 0$，$\sin^2\beta = 1$，
+\begin{align*}
+\sin^2(\alpha - \beta) &= (\sin\alpha\cos\beta - \cos\alpha\sin\beta)^2 \\
+&= \cos^2\alpha = \left(\frac{c}{a}\right)^2 = \frac{c^2}{a^2 + b^2}.
+\end{align*}
+若 $b \neq 0$ 且 $\cos\beta = 0$，则由②，$\sin\beta = 0$，这与 $\cos^2\beta + \sin^2\beta = 1$ 矛盾！所以若 $b \neq 0$ 则 $\cos\beta \neq 0$，由②，
+\[ \tg\beta = -\frac{a}{b}, \quad \cos^2\beta = \frac{b^2}{a^2 + b^2}. \]
+由①
+\begin{align*}
+&-\tg\beta\cos\alpha + \sin\alpha = \frac{c}{b}, \\
+&\sin\alpha\cos\beta - \cos\alpha\sin\beta = \frac{c}{b}\cos\beta, \\
+&\sin^2(\alpha - \beta) = \frac{c^2}{b^2}\cos^2\beta = \frac{c^2}{a^2 + b^2}.
+\end{align*}
+注意，这里对 $b$ 分“$b$ 是 0，$b$ 非 0”两种情况讨论，这种分情况讨论的思考、证明方法很重要。
+
+\textbf{证明二}\quad 若 $a$、$b$ 全为 $0$，由①则得 $a$、$b$、$c$ 全为 $0$，矛盾。所以 $a$、$b$ 不全为 $0$。可令
+\[ \sin\gamma = \frac{a}{\sqrt{a^2 + b^2}}. \]
+由①
+\[ \sin(\gamma + \alpha) = \frac{c}{\sqrt{a^2 + b^2}}. \]
+由②
+\[ \sin(\gamma + \beta) = 0. \quad \therefore\ \beta = k\pi - \gamma. \]
+\[ \therefore\ \sin^2(\alpha - \beta) = \sin^2(\alpha + \gamma - k\pi) = \sin^2(\alpha + \gamma) = \frac{c^2}{a^2 + b^2}. \]
+注意，三角代换
+\[ \sin\gamma = \frac{a}{\sqrt{a^2 + b^2}}, \quad \cos\gamma = \frac{b}{\sqrt{a^2 + b^2}} \]
+是重要的。
+
+\textbf{[例 2]}\quad 求证，若
+\[ a\sin\alpha + b\sin\beta + c\sin\gamma = a\cos\alpha + b\cos\beta + c\cos\gamma = 0 \]
+且 $a$、$b$、$c$ 全不为 $0$，则
+\[ \frac{\sin(\beta - \gamma)}{a} = \frac{\sin(\gamma - \alpha)}{b} = \frac{\sin(\alpha - \beta)}{c}. \]
+\textbf{证明}\quad 消去 $c$，
+\[ (a\sin\alpha + b\sin\beta)\cos\gamma = (a\cos\alpha + b\cos\beta)\sin\gamma, \]
+即
+\[ a\sin(\gamma - \alpha) = b\sin(\beta - \gamma), \tag{①} \]
+消去 $a$，
+\[ (b\sin\beta + c\sin\gamma)\cos\alpha = (b\cos\beta + c\cos\gamma)\sin\alpha, \]
+即
+\[ b\sin(\alpha - \beta) = c\sin(\gamma - \alpha), \tag{②} \]
+由①、②得证。
+
+注意，本题结论中一个等式缺 $c$，一个等式缺 $a$，这就提示我们消去 $c$，消去 $a$，这是一种消参数法。
+
+\textbf{[例 3]}\quad 求证，若
+\[ a = b\cos C + c\cos B, \tag{①} \]
+\[ b = c\cos A + a\cos C, \tag{②} \]
+\[ c = a\cos B + b\cos A, \tag{③} \]
+且 $a$、$b$、$c$ 不全为 $0$，则
+\[ \cos^2 A + \cos^2 B + \cos^2 C + 2\cos A\cos B\cos C = 1. \]
+\textbf{证明}\quad 结论提示要消去 $a$、$b$、$c$，由于 $a$、$b$、$c$ 至少二个非 $0$，不妨设 $ab \neq 0$。
+
+③代入①，
+\[ (1 - \cos^2 B)a = (\cos B\cos A + \cos C)b, \tag{④} \]
+③代入②，
+\[ (1 - \cos^2 A)b = (\cos A\cos B + \cos C)a, \tag{⑤} \]
+④×⑤约去 $ab$，
+\[ (1 - \cos^2 A)(1 - \cos^2 B) = (\cos A\cos B + \cos C)^2. \]
+展开整理即得证。
+
+学过行列式的读者会注意到，①、②、③是一个关于 $a$、$b$、$c$ 的齐次线性方程组，它有非 $0$ 解的充要条件是系数行列式
+\[ \left|\begin{array}{ccc} 1 & -\cos C & -\cos B \\ -\cos C & 1 & -\cos A \\ -\cos B & -\cos A & 1 \end{array}\right| = 0, \]
+展开整理即可得证。
+
+\textbf{[例 4]}\quad 求证，若 $\cos\alpha = \tg\beta$，$\cos\beta = \tg\gamma$，$\cos\gamma = \tg\alpha$，则
+\begin{align*}
+\sin^2\alpha = \sin^2\beta = \sin^2\gamma &= 4\sin^2 18^\circ \\
+&= \cos^4\alpha = \cos^4\beta = \cos^4\gamma.
+\end{align*}
+\textbf{证明}\quad 令 $x = \cos\alpha$，$y = \cos\beta$，$z = \cos\gamma$，则
+\begin{align*}
+x^2 y^2 &= \tg^2\beta \cdot \cos^2\beta = \sin^2\beta = 1 - y^2, \\
+y^2 z^2 &= \tg^2\gamma \cdot \cos^2\gamma = \sin^2\gamma = 1 - z^2, \\
+z^2 x^2 &= \tg^2\alpha \cdot \cos^2\alpha = 1 - x^2,
+\end{align*}
+解这个三元高次方程组得
+\[ x^2 = y^2 = z^2 = \frac{1}{2}(\sqrt{5} - 1) = 2\sin 18^\circ. \]
+进一步易证
+\begin{align*}
+\sin^2\alpha = \sin^2\beta = \sin^2\gamma &= 1 - \frac{1}{2}(\sqrt{5} - 1) \\
+&= \frac{3 - \sqrt{5}}{2} = \left(\frac{\sqrt{5} - 1}{2}\right)^2 = 4\sin^2 18^\circ.
+\end{align*}
+
+\textbf{[例 5]}\quad 求证，若
+\[ A_i = \frac{A_{i-1}\cos\theta + \sin\theta}{-A_{i-1}\sin\theta + \cos\theta},\quad i = 1, 2, \cdots, n, \]
+则
+\[ A_n = \frac{A_0\cos n\theta + \sin n\theta}{-A_0\sin n\theta + \cos n\theta}. \]
+\textbf{证明}\quad 用数学归纳法证。
+
+1）当 $n = 1$ 时，由已知条件知
+\[ A_1 = \frac{A_0\cos\theta + \sin\theta}{-A_0\sin\theta + \cos\theta}. \]
+2）令
+\[ A_{n-1} = \frac{A_0\cos(n - 1)\theta + \sin(n - 1)\theta}{-A_0\sin(n - 1)\theta + \cos(n - 1)\theta}, \]
+有
+\begin{align*}
+A_n &= \frac{A_{n-1}\cos\theta + \sin\theta}{-A_{n-1}\sin\theta + \cos\theta} \\
+&= \frac{\dfrac{A_0\cos(n - 1)\theta + \sin(n - 1)\theta}{-A_0\sin(n - 1)\theta + \cos(n - 1)\theta}\cos\theta + \sin\theta}{-\dfrac{A_0\cos(n - 1)\theta + \sin(n - 1)\theta}{-A_0\sin(n - 1)\theta + \cos(n - 1)\theta}\sin\theta + \cos\theta} \\
+&= \frac{A_0\cos n\theta + \sin n\theta}{-A_0\sin n\theta + \cos n\theta}.
+\end{align*}
+于是命题得证。
+
+\textbf{[例 6]}\quad 求证，若
+\[ \sin\alpha + \sin\beta + \sin\gamma = \cos\alpha + \cos\beta + \cos\gamma = 0, \]
+则
+\begin{align*}
+\cos 3\alpha + \cos 3\beta + \cos 3\gamma &= 3\cos(\alpha + \beta + \gamma), \\
+\sin 3\alpha + \sin 3\beta + \sin 3\gamma &= 3\sin(\alpha + \beta + \gamma).
+\end{align*}
+\textbf{证明}\quad 用复数方法证。
+\begin{align*}
+&(\cos 3\alpha + \cos 3\beta + \cos 3\gamma) + i(\sin 3\alpha + \sin 3\beta + \sin 3\gamma) \\
+&\quad = (\cos\alpha + i\sin\alpha)^3 + (\cos\beta + i\sin\beta)^3 + (\cos\gamma + i\sin\gamma)^3 \\
+&\quad = 3(\cos\alpha + i\sin\alpha)(\cos\beta + i\sin\beta)(\cos\gamma + i\sin\gamma) \\
+&\quad = 3\cos(\alpha + \beta + \gamma) + 3i\sin(\alpha + \beta + \gamma),
+\end{align*}
+比较虚、实部即得证！
+
+这里又用到了上一小节中例 8 所用到的代数恒等式。
+
+\zxswsub{练习题二}
+
+1. 求证，若 $\sin\alpha + \sin\gamma = 2\sin\beta$，
+则 $\tg\frac{\alpha + \beta}{2} + \tg\frac{\beta + \gamma}{2} = 2\tg\frac{\gamma + \alpha}{2}$。
+
+2. 求证，若 $\ctg\alpha + \ctg\gamma = 2\ctg\beta$，
+则（1）$\ctg(\beta - \alpha) + \ctg(\beta - \gamma) = 2\ctg\beta$；
+（2）$\dfrac{\sin(\alpha + \beta)}{\sin\gamma} + \dfrac{\sin(\beta + \gamma)}{\sin\alpha} = 2\dfrac{\sin(\gamma + \alpha)}{\sin\beta}$；
+（3）$\cos(\alpha + \beta - \gamma) + \cos(\beta + \gamma - \alpha) = 2\cos(\gamma + \alpha - \beta)$。
+
+3. 求证，若 $\tg^3\varphi = \frac{x}{y}$，
+则 $\frac{x}{\sin\varphi} + \frac{y}{\cos\varphi} = (x^{2/3} + y^{2/3})^{3/2}$。
+
+4. 求证，若 $\dfrac{\cos^4\alpha}{\cos^2\beta} + \dfrac{\sin^4\alpha}{\sin^2\beta} = 1$，
+则 $\sin^2\alpha = \sin^2\beta$。
+
+5. 求证，若
+\[ a\cos\alpha + b\sin\alpha = c, \tag{①} \]
+\[ a\cos\beta + b\sin\beta = c, \tag{②} \]
+则 $a : b : c = \cos\frac{\alpha + \beta}{2} : \sin\frac{\alpha + \beta}{2} : \cos\frac{\alpha - \beta}{2}$。
+
+6. 求证，若
+\[ \frac{\cos\alpha\cos\frac{\beta}{2}}{\cos\left(\alpha \pm \frac{\beta}{2}\right)} + \frac{\cos\beta\cos\frac{\alpha}{2}}{\cos\left(\beta \pm \frac{\alpha}{2}\right)} = 1, \]
+则 $\cos\alpha + \cos\beta = 1$。
+
+7. 求证
+（1）若 $\cos\alpha + \cos\beta + \cos\gamma = 0$，
+则 $\cos 3\alpha + \cos 3\beta + \cos 3\gamma = 12\cos\alpha\cos\beta\cos\gamma$。
+（2）若 $\sin\alpha + \sin\beta + \sin\gamma = 0$，
+则 $\sin 3\alpha + \sin 3\beta + \sin 3\gamma = -12\sin\alpha\sin\beta\sin\gamma$。
+
+8. 求证，若 $\sin x + \sin y \pm \sin z = \cos x + \cos y \pm \cos z = 0$，
+则 $\cos^2 x + \cos^2 y + \cos^2 z = \frac{3}{2}$。
+
+9. 求证，若 $x = \gamma\sin\frac{\theta - \alpha}{2}$，$y = \gamma\sin\frac{\theta + \alpha}{2}$，
+则 $x^2 - 2xy\cos\alpha + y^2 = \gamma^2\sin^2\alpha$。
+
+10. 求证，若 $\dfrac{\tg(\theta + \alpha)}{x} = \dfrac{\tg(\theta + \beta)}{y} = \dfrac{\tg(\theta + \gamma)}{z}$，
+则 $\dfrac{x + y}{x - y}\sin^2(\alpha - \beta) + \dfrac{y + z}{y - z}\sin^2(\beta - \gamma) + \dfrac{z + x}{z - x}\sin^2(\gamma - \alpha) = 0$。
+
+11. 求证，若
+\[ \tg\theta = \frac{\sin\alpha\cos\gamma - \sin\beta\sin\gamma}{\cos\alpha\cos\gamma - \cos\beta\sin\gamma}, \]
+\[ \tg\varphi = \frac{\sin\alpha\sin\gamma - \sin\beta\cos\gamma}{\cos\alpha\sin\gamma - \cos\beta\cos\gamma}, \]
+则 $\tg(\theta + \varphi) = \tg(\alpha + \beta)$。
+
+12. 求证，若 $x + \frac{1}{x} = 2\cos\alpha$，
+则 $x^n + \frac{1}{x^n} = 2\cos n\alpha$。
+
+13. 求证，$\sin(\beta + \gamma)\sin(\beta - \gamma) = \sin^2\alpha \Longleftrightarrow \cos(\alpha + \gamma)\cos(\alpha - \gamma) = \cos^2\beta$。
+
+14. 求证，若对任何 $x$，有 $\cos 17x = f(\cos x)$，
+则 $\sin 17x = f(\sin x)$。
+
+15. 求证（1）$\tg\alpha + \tg\beta + \tg\gamma = \tg\alpha\tg\beta\tg\gamma$
+\begin{align*}
+&\Longleftrightarrow \alpha + \beta + \gamma = n\pi \\
+&\Longleftrightarrow \sin\alpha + \sin\beta + \sin\gamma = 4\sin\frac{\alpha + \beta}{2}\sin\frac{\beta + \gamma}{2}\sin\frac{\gamma + \alpha}{2} \\
+&\Longleftrightarrow \sin\alpha\sin\beta\sin\gamma = \sin\alpha\cos\beta\cos\gamma + \cos\alpha\sin\beta\cos\gamma \\
+&\qquad\quad + \cos\alpha\cos\beta\sin\gamma;
+\end{align*}
+（2）$\ctg\alpha + \ctg\beta + \ctg\gamma = \ctg\alpha\ctg\beta\ctg\gamma$
+\begin{align*}
+&\Longleftrightarrow \alpha + \beta + \gamma = n\pi + \frac{\pi}{2} \\
+&\Longleftrightarrow \cos\alpha + \cos\beta + \cos\gamma = 4\cos\frac{\alpha + \beta}{2}\cos\frac{\beta + \gamma}{2}\cos\frac{\gamma + \alpha}{2} \\
+&\Longleftrightarrow \cos\alpha\cos\beta\cos\gamma = \cos\alpha\sin\beta\sin\gamma + \sin\alpha\cos\beta\sin\gamma \\
+&\qquad\quad + \sin\alpha\sin\beta\cos\gamma.
+\end{align*}
+
+% <<<PART_END>>>

@@ -1,0 +1,121 @@
+% PART_START_P1
+% <<<PART_START>>> PDF p001
+\definecolor{bkfourBg}{HTML}{18344E}
+\definecolor{bkfourCard}{HTML}{21476B}
+\definecolor{bkfourGold}{HTML}{E5C07B}
+\definecolor{bkfourCream}{HTML}{FAF6EB}
+\definecolor{bkfourMuted}{HTML}{8FB3D9}
+
+\pagestyle{empty}%
+\thispagestyle{empty}%
+\noindent\begin{tikzpicture}[overlay,x=1bp,y=1bp,baseline={(0,0)}]
+  \begin{scope}[shift={({-\dimexpr\ifodd\value{page}\oddsidemargin\else\evensidemargin\fi+1in\relax},{\dimexpr\topmargin+\headheight+\headsep+\topskip+1in-\paperheight\relax})}]
+    \fill[bkfourBg] (0,0) rectangle (368.504bp,521.571bp);
+
+    \draw[bkfourGold,line width=0.9pt] (13,13) rectangle (355.504,508.571);
+    \draw[bkfourGold,line width=0.35pt,opacity=0.65] (18,18) rectangle (350.504,503.571);
+
+    \draw[bkfourGold,line width=0.6pt] (60,480) -- (96,480);
+    \draw[bkfourGold,line width=0.6pt] (272.5,480) -- (308.5,480);
+    \node[text=bkfourGold,font=\heiti\fontsize{10.5bp}{14bp}\selectfont] at (184.252,480) {初中学生数学课外阅读系列};
+
+    \node[text=bkfourCream,font=\heiti\bfseries\fontsize{22.5bp}{30bp}\selectfont] at (184.252,440) {根与系数的关系及其应用};
+    \node[text=bkfourGold,font=\zhsong\fontsize{12.5bp}{18bp}\selectfont] at (184.252,400) {毛鸿翔\quad 编著};
+
+    \fill[bkfourCard] (34,96) [rounded corners=6pt] rectangle (334.504,368);
+    \draw[bkfourGold,line width=0.8pt,rounded corners=6pt] (34,96) rectangle (334.504,368);
+
+    \node[text=bkfourCream,font=\fontsize{12bp}{16bp}\selectfont] at (184.252,344)
+      {$x_{1}+x_{2}=-\dfrac{b}{a},\qquad x_{1}\,x_{2}=\dfrac{c}{a}$};
+    \draw[bkfourMuted,line width=0.4pt,opacity=0.45] (56,322) -- (312.504,322);
+
+    \foreach \gx in {64,86,108,130,152,174,196,218,240,262,284,306} {
+      \draw[bkfourMuted,line width=0.3pt,opacity=0.14] (\gx,134) -- (\gx,312);
+    }
+    \foreach \gy in {140,162,184,206,228,250,272,294} {
+      \draw[bkfourMuted,line width=0.3pt,opacity=0.14] (50,\gy) -- (318,\gy);
+    }
+
+    \draw[bkfourGold,dashed,line width=0.85pt] (196,134) -- (196,286);
+    \node[anchor=west,text=bkfourGold,font=\fontsize{10.5bp}{13bp}\selectfont] at (201,302) {$x=-\dfrac{b}{2a}$};
+
+    \draw[bkfourCream,line width=0.9pt,-{Stealth[length=5bp]}] (52,190) -- (316,190);
+    \draw[bkfourCream,line width=0.9pt,-{Stealth[length=5bp]}] (112,136) -- (112,312);
+    \node[anchor=north east,text=bkfourCream,font=\fontsize{10bp}{12bp}\selectfont] at (315,184) {$x$};
+    \node[anchor=west,text=bkfourCream,font=\fontsize{10bp}{12bp}\selectfont] at (116,306) {$y$};
+    \node[anchor=north east,text=bkfourCream,font=\fontsize{9.5bp}{12bp}\selectfont] at (108,184) {$O$};
+
+    \draw[bkfourGold,line width=1.7pt,smooth,domain=88:304,samples=60]
+      plot (\x,{0.011*(\x-196)^2+146});
+
+    \fill[bkfourGold] (112,223.584) circle (1.9bp);
+    \node[anchor=west,text=bkfourGold,font=\fontsize{9.5bp}{12bp}\selectfont] at (117,236) {$\dfrac{c}{a}$};
+
+    \fill[bkfourCream] (132.754,190) circle (2.7bp);
+    \fill[bkfourCream] (259.246,190) circle (2.7bp);
+    \node[anchor=north,text=bkfourCream,font=\fontsize{10.5bp}{12bp}\selectfont] at (132.754,179) {$x_{1}$};
+    \node[anchor=north,text=bkfourCream,font=\fontsize{10.5bp}{12bp}\selectfont] at (259.246,179) {$x_{2}$};
+
+    \node[text=bkfourCream,font=\fontsize{11.5bp}{15bp}\selectfont] at (184.252,116)
+      {$x_{1,2}=\dfrac{-b\pm\sqrt{b^{2}-4ac}}{2a}\quad(b^{2}-4ac\ge 0)$};
+
+    \draw[bkfourGold,line width=0.5pt] (66,52) -- (104,52);
+    \draw[bkfourGold,line width=0.5pt] (264.504,52) -- (302.504,52);
+    \node[text=bkfourCream,font=\heiti\fontsize{13bp}{18bp}\selectfont] at (184.252,52) {上海教育出版社};
+  \end{scope}
+\end{tikzpicture}%
+\clearpage
+
+\begingroup
+\patchcmd{\makezxswtitlepage}{\vspace{78mm}}{\vspace{44mm}}{}{}%
+\makezxswtitlepage{根与系数的关系及其应用}{毛鸿翔\quad 编著}{上海教育出版社}
+\endgroup
+
+\pagestyle{empty}%
+\thispagestyle{empty}%
+\vspace*{34mm}\par
+\begingroup
+\fontsize{8.2bp}{13.4bp}\selectfont
+\setlength{\parindent}{0pt}%
+\begin{center}
+{\kaishu\fontsize{9bp}{13bp}\selectfont 初中学生数学课外阅读系列}\par
+\vspace{2bp}
+{\heiti\bfseries\fontsize{11bp}{15bp}\selectfont 根与系数的关系及其应用}\par
+\vspace{3bp}
+{\rule{0.94\textwidth}{1.2pt}}\par
+\vspace{4bp}
+毛鸿翔\quad 编著\par
+\vspace{3bp}
+上海世纪出版集团\quad 上海教育出版社\par
+（上海永福路123号）\quad 出版发行\par
+\vspace{3bp}
+各地新华书店经销\quad 上海市印刷三厂印刷\par
+\vspace{5bp}
+开本 $787\times1092$\quad $1/32$\quad 印张 4\quad 字数 82,000\par
+1981年10月第1版\quad 2000年6月第11次印刷\par
+印数 146,731—151,730 本\par
+\vspace{5bp}
+{\rule{0.94\textwidth}{1.2pt}}\par
+\vspace{4bp}
+ISBN 7-5320-5338-5/G·5580\qquad 定价：3.90元\par
+\end{center}
+\endgroup
+
+\zxswfrontmatter
+
+\zxswfrontsec{序}
+
+在中学阶段，数学是很重要的课程，对于提高学生的文化素质，有极大的作用。学生将来无论从事哪一种职业，都需要打好数学基础，有好的数学修养，更不必说从事理工科、经济管理方面的专门工作了。
+
+怎样学好初中数学？课堂学习是最重要的一个环节，练习一定数量的习题也是完全必要的。但是现在有一种倾向，认为题目做得越多越好，越难越好；又有一种倾向，认为课外再要请老师辅导，老师辅导得越多越好。这样不仅造成学生课业负担过重，而且会影响学生智力的发展。
+
+我认为要想学好数学（其他学科也如此），培养自学能力和思考能力最为重要，即使在初中阶段，能使学生有自行阅读课外读物的能力是很重要的事，特别对那些学习较好的同学，尤其如此。任课教师最好在提高课堂教学的同时，留一些时间让学生自学，启发学生思考，这样也就能进一步提高学生的兴趣和水平。因此好的课外读物就显得非常重要了。
+
+上海教育出版社出版了《初中学生数学课外阅读系列》，内含10本小册子：《漫游勾股世界》、《绝对值》、《多项式的乘法和因式分解》、《怎样列方程解应用题》、《怎样解不等式》、《怎样用配方法解题》、《面积关系帮你解题》、《怎样添辅助线》、《根与系数的关系及其应用》、《反证法》。这些专题是中学数学中极其重要的基本内容，并且是初等数学的基础。这些专题有的注重于与横向知识的联系，以培养初中学生初步运用知识解决问题的综合能力；有的适当介绍了知识的自身发展并注重于与后续内容的联系，以便让学生领略数学知识的应用和作用。例如《面积关系帮你解题》，看来似乎只是讲几何的，其实却蕴含着许多三角、代数的内容。又如\zxswerrata{《根和系数关系及其应用》}{原书此处书名误植，应为《根与系数的关系及其应用》。}，从二次方程的判别式和韦达定理出发，引出了许多几何和代数的问题，还包含了解析几何的思想。这套丛书还将趣味性寓于知识性之中，例如《漫游勾股世界》中，有许多有趣的故事和问题。总之，这是一套开拓学生视野，训练学生思维，为学生终身受益的一套课外读物。这套书由专家和有经验的教师所撰写，所以质量是有保证的。初中学生如果能够读懂其中的某些分册或某些部分，就会得到很多益处。
+
+\zxswsignature{胡和生\\于复旦大学数学所\\1995年5月}
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>> PDF p005
+% PART_END_P5

@@ -1,0 +1,347 @@
+% <<<PART_START>>> book=18 part=part_03 pdf=57-76
+\zxswsec{七、反演}
+
+设已知一个定点 $P$ 和一个正的常数 $k$. 对于图形 $F$ 的每个点 $A$，我们令它对应射线 $PA$ 上的一个点 $B$，使
+\[ PA \cdot PB = k, \tag{1} \]
+这些对应点 $B$ 就组成一个新图形 $G$. 从 $F$ 到 $G$ 的变换就叫做反演变换，定点 $P$ 叫做反演中心或反演极，常数 $k$ 叫做反演幂，$B$ 叫做 $A$ 的反点，$G$ 叫做图形 $F$ 的反形.
+
+由于 (1) 式中 $B$ 与 $A$ 可交换位置，所以若 $B$ 是 $A$ 的反点，则 $A$ 也是 $B$ 的反点；若 $G$ 是图形 $F$ 的反形，则 $F$ 也是图形 $G$ 的反形. 在反演变换之下，反演极没有对应点.
+
+例如，若图形 $F$ 是通过反演极 $P$ 的一条直线，则对于任意取定的反演幂 $k$，直线 $F$ 上除 $P$ 之外的每一点在反演变换下都有对应点，并且对应点仍在直线 $F$ 上. 所以这时直线 $F$ 的反形仍是这条直线自己，只不过直线上的各点在反演变换下改变了在这直线上的位置，以上事实可概括为：
+
+\textbf{性质1}\quad 通过反演极的直线，反形是这条直线自己.
+
+上面关于反演变换的定义，不但适用于平面几何，而且适用于立体几何. 如果我们只局限于一个平面内讨论反演变换，就说是平面反演变换，简称反演. 如果需要扩大到空间，我们就特别指明所讨论的是空间反演变换.
+
+反演变换还有下列基本性质.
+
+\textbf{性质2}\quad 设反演极为 $P$，$A$ 的反点为 $C$，$B$ 的反点为 $D$，则 $\triangle PAB \backsim \triangle PDC$.
+
+\zxswfig{0.26}{figures/loc_p0058_669_091.png}{图 7.1}
+
+\textbf{证明}\quad 如图7.1，由定义得 $PA \cdot PC = PB \cdot PD = k$，故 $\dfrac{PA}{PB} = \dfrac{PD}{PC}$. 而 $\angle APB = \angle DPC$，所以
+\[ \triangle PAB \backsim \triangle PDC. \]
+
+\textbf{推论}\quad 设 $A$ 的反点为 $C$，$B$ 的反点为 $D$，反演极为 $P$，则 $\angle PAB = \angle PDC$，$\angle PBA = \angle PCD$.
+
+\textbf{性质3}\quad 设反演极为 $P$，反演幂为 $k$，两点 $A$，$B$ 的反点分别为 $C$，$D$，则
+\[ AB = \frac{kCD}{PC \cdot PD}, \quad CD = \frac{kAB}{PA \cdot PB}. \]
+
+\textbf{证明}\quad 若直线 $AB$ 不通过 $P$，则从 $\triangle PAB \backsim \triangle PDC$ 得
+\[ \frac{AB}{PA} = \frac{DC}{PD}, \]
+故
+\[ AB = \frac{DC \cdot PA}{PD} = \frac{DC}{PD} \cdot \frac{k}{PC} = \frac{kCD}{PC \cdot PD}. \]
+
+若直线 $AB$ 过 $P$ 点，由性质1知 $C$、$D$ 仍在 $AB$ 上. 不妨设 $PB > PA$，由此得 $PD < PC$，因而
+\begin{align*}
+AB &= PB - PA = \frac{k}{PD} - \frac{k}{PC} = \frac{k(PC - PD)}{PC \cdot PD} \\
+   &= \frac{kCD}{PC \cdot PD}.
+\end{align*}
+
+同理可证另一等式.
+
+\textbf{推论}\quad 设四点 $A$，$B$，$C$，$D$ 的反点顺次为 $E$，$F$，$G$，$H$，则
+\[ \frac{AC \cdot BD}{BC \cdot AD} = \frac{EG \cdot FH}{FG \cdot EH}. \]
+
+\textbf{证明}\quad 将左端各线段应用性质3，以对应反点间的距离表示，约简后即得.
+
+表达式 $\dfrac{AC \cdot BD}{BC \cdot AD}$ 称为四点 $A$，$B$，$C$，$D$ 的交比，记成 $(A, B; C, D)$. 上述推论表明，在反演下，四点的交比保持不变.
+
+\textbf{性质4}\quad 不通过反演极的直线，反形是通过反演极的圆.
+
+\textbf{证明}\quad 如图7.2，设 $P$ 是反演极，$a$ 是不过 $P$ 的任一直线. 作 $PM \perp a$，垂足为 $M$. 设 $M$ 的反点为 $N$. 又设 $A$ 是 $a$ 上异于 $M$ 的任意点，$A$ 的反点为 $B$. 利用性质2的推论，立刻得到
+\[ \angle PBN = \angle PMA = 90^\circ, \]
+所以 $B$ 在以 $PN$ 为直径的圆周上. 反之，以 $PN$ 为直径的圆周上除 $P$ 之外每一点都是直线 $a$ 上某一点的反点. 故此圆是直线 $a$ 的反形.
+
+\zxswfig{0.22}{figures/loc_p0059_592_365.png}{图 7.2}
+
+\textbf{推论}\quad 通过反演极的圆周，其反形是不过反演极的直线.
+
+\textbf{性质5}\quad 不通过反演极的圆周，其反形也是不通过反演极的圆周.
+
+\textbf{证明}\quad 如图7.3，设圆 $O$ 不过反演极 $P$，直线 $PO$ 交圆 $O$ 于 $A$，$B$；$A$ 和 $B$ 的反点为 $C$ 和 $D$. 又设 $M$ 是圆 $O$ 上任意第三点，其反点为 $N$. 于是 $\angle AMB = 90^\circ$，又由性质2的推论，得
+\[ \angle PNC = \angle PAM, \quad \angle PND = \angle PBM, \]
+所以
+\begin{align*}
+\angle DNC &= \angle PNC - \angle PND \\
+           &= \angle PAM - \angle PBM = \angle AMB = 90^\circ,
+\end{align*}
+所以 $N$ 在以 $CD$ 为直径的圆 $b$ 上，圆 $b$ 就是已知圆 $O$ 的反形.
+
+\zxswfig{0.34}{figures/loc_p0059_503_759.png}{图 7.3}
+
+注意，原圆心 $O$ 是直径 $AB$ 的中点，所以 $O$ 的反点不是 $CD$ 的中点，即两圆虽互为反形，其圆心却不互为反点. 但是可以得到下面的推论.
+
+\textbf{推论}\quad 设反演极为 $P$，反演幂为 $k$，圆 $O$ 不通过 $P$ 点，其半径为 $R$，$OP = L$；圆 $O$ 的反形是圆 $Q$，$PQ = l$，圆半径为 $r$，那末
+\[ r = \frac{kR}{L^2 - R^2}, \quad l = \frac{kL}{L^2 - R^2}. \]
+
+\textbf{证明}\quad 从图7.3易得
+\begin{align*}
+r &= \frac{1}{2}CD = \frac{1}{2}(PC - PD) = \frac{1}{2}\left(\frac{k}{PA} - \frac{k}{PB}\right) \\
+  &= \frac{1}{2}\left(\frac{k}{L - R} - \frac{k}{L + R}\right) = \frac{kR}{L^2 - R^2}, \\
+l &= \frac{1}{2}(PC + PD) = \frac{1}{2}\left(\frac{k}{L - R} + \frac{k}{L + R}\right) = \frac{kL}{L^2 - R^2}.
+\end{align*}
+
+利用这些简单性质，我们已经可以解决一些困难的题目了.
+
+[例1]\quad 设 $A$，$B$，$C$，$D$ 是同一平面上不共圆的四点，求证 $AB \cdot CD + AD \cdot BC > AC \cdot BD$.
+
+\textbf{证明}\quad 取 $D$ 为反演极，令反演幂 $k = 1$，作反演变换. 设 $A$，$B$，$C$ 的反点顺次为 $L$，$M$，$N$，则因已知四点不共圆，$L$，$M$ 和 $N$ 三点就不能共线. 由三角形 $LMN$ 得
+\[ LM + MN > LN. \]
+利用性质3，这个不等式变成
+\[ \frac{AB}{DA \cdot DB} + \frac{BC}{DB \cdot DC} > \frac{AC}{DA \cdot DC}, \]
+两边同乘以 $DA \cdot DB \cdot DC$，就得到
+\[ AB \cdot DC + BC \cdot DA > AC \cdot DB. \]
+
+[例2]\quad 已知两圆 $a$，$b$ 和不在两圆上的一点 $P$，求作一个圆 $c$，使它通过 $P$ 点，并且与 $a$，$b$ 两圆相切.
+
+\textbf{分析}\quad 以 $P$ 为反演极，任意正数 $k$ 为反演幂作反演，使圆 $a$ 和 $b$ 变成两个圆 $f$ 和 $g$，而圆 $c$ 变成一条直线 $l$，就是圆 $f$ 和 $g$ 的公切线. 所以问题归结为作两圆的公切线.
+
+由于反演幂 $k$ 可任意选取，所以我们可将它取为反演极 $P$ 到一已知圆 $a$ 的幂，即 $P$ 与 $a$ 的圆心连线交这圆于点 $A$ 和 $B$，取 $k = PA \cdot PB$. 这样就使圆 $a$ 的反形是它自己，作图稍简化些.
+
+\textbf{作法}\quad 如图7.4，
+
+1. 以 $P$ 为反演极，$P$ 到圆 $a$ 的幂为反演幂，作出圆 $b$ 的反形，得到圆 $g$.
+
+2. 作圆 $a$ 和 $g$ 的公切线 $l$，设切点为 $E$ 和 $F$.
+
+\zxswfig{0.33}{figures/loc_p0061_507_621.png}{图 7.4}
+
+3. 连 $PE$，交圆 $a$ 于 $G$，则 $G$ 是 $E$ 的反点，因而也是圆 $a$ 与所求圆相切的切点.
+
+4. 连 $PF$，与圆 $b$ 相交，设 $F$ 的反点为 $H$，则 $H$ 是圆 $b$ 与所求圆相切的切点.
+
+5. 将 $a$ 的圆心 $O_1$ 与 $G$ 相连，$b$ 的圆心 $O_2$ 与 $H$ 相连，所得两直线交于点 $O$. 以 $O$ 为圆心，$OP$ 为半径作圆，就得到所求作的圆周.
+
+[例3]\quad 内切于 $P$ 点的二圆，直径是 $PA$ 和 $PB$，把它们叫做原圆. 以 $AB$ 为直径的圆叫做始圆. 然后作圆与两原圆及始圆相切，叫做第一圆；作圆与两原圆及第一圆相切，叫做第二圆；如此继续，则第 $n$ 圆圆心到直线 $AB$ 的距离等于第 $n$ 圆直径的 $n$ 倍（累圆定理）.
+
+\textbf{证明}\quad 如图7.5，以 $P$ 为反演极，任意 $k$ 为反演幂作反演变换，则两个原圆变成垂直于 $AB$ 的两条平行线 $a$ 和 $b$，它们与直线 $AB$ 的交点 $C$ 和 $D$ 分别是 $A$ 和 $B$ 的反点. 因此，始圆的反形就是以 $CD$ 为直径的圆 $N$，设其半径为 $R$. 第一圆的反形是与两平行线 $a$，$b$ 及圆 $N$ 都相切的圆，因而半径也是 $R$，并且圆心到 $N$ 点的距离等于 $2R$. 如此类推，可知第 $n$ 圆的反形仍是半径为 $R$ 的圆，且其圆心 $E$ 到 $N$ 点的距离为 $2nR$，$EN \perp AB$.
+
+\zxswfig{0.35}{figures/loc_p0062_596_459.png}{图 7.5}
+
+设第 $n$ 圆的圆心为 $O$，半径为 $r$，$PO = l$，$PE = L$，则由性质5的推论有
+\[ r = \frac{kR}{L^2 - R^2}, \quad l = \frac{kL}{L^2 - R^2}. \]
+
+所以
+\[ \frac{l}{r} = \frac{L}{R}. \]
+
+现在作 $OM \perp AB$，垂足为 $M$，则直角三角形 $POM$ 与 $PEN$ 相似，因而
+\[ \frac{OM}{EN} = \frac{PO}{PE}. \]
+
+但 $EN = 2nR$，$PO = l$，$PE = L$，所以
+\[ \frac{OM}{2nR} = \frac{l}{L} = \frac{r}{R}. \]
+
+由此 $OM = 2nr$，即第 $n$ 圆圆心 $O$ 到直线 $AB$ 的距离 $OM$ 等于第 $n$ 圆直径 $2r$ 的 $n$ 倍，证完.
+
+通过以上三个例子看出，利用反演变换解题，有它独特的妙处. 它能将直线变成圆，圆变成直线，能将相等的圆变成不等的圆，又能将不等的圆变成相等的圆. 从一个图形变到它的反形，可以面目全非. 因此，反演变换如果应用得当，可以将很复杂的问题变得非常简单，也可从很简单的熟知结果引出复杂的新定理来.
+
+反演变换特别适用于有关圆的问题，因为它将圆变成圆或直线，而不致变成其它更复杂的曲线. 如果把直线看成圆半径无限增大的极限情形，把直线也算做一种特殊的圆，就可以简单地说，反演变换具有保圆性，或者说反演是一种保圆变换.
+
+反演还有一个性质，虽然不太明显，但却更加重要. 这就是
+
+\textbf{性质6}\quad 反演变换保持任意两曲线的交角的大小不变.
+
+所谓两条曲线的交角，就是指它们在交点处所作切线间的夹角.
+
+\textbf{证明}\quad 如图7.6，设曲线 $C_1$ 和 $C_2$ 相交于点 $A$，$A$ 的反点为 $B$，则 $C_1$ 和 $C_2$ 的反形是交于 $B$ 的曲线 $\Gamma_1$ 和 $\Gamma_2$. 又设 $M$ 是曲线 $C_1$ 上靠近 $A$ 的任一点，则其反点是曲线 $\Gamma_1$ 上靠近 $B$ 的一点 $N$. 由性质2的推论，有
+\[ \angle PBN = \angle PMA. \]
+
+\zxswfig{0.33}{figures/loc_p0064_610_130.png}{图 7.6}
+
+当 $M$ 沿曲线 $C_1$ 无限趋近 $A$ 点时，割线 $MA$ 的极限位置是 $C_1$ 在 $A$ 点的切线 $AT_1$，$BN$ 的极限位置是 $\Gamma_1$ 在 $B$ 点的切线 $BS_1$，所以在极限情形下得到
+\[ \angle PBS_1 = \angle PAT_1, \]
+即 $C_1$ 与 $PBA$ 的交角等于 $\Gamma_1$ 与直线 $PBA$ 的交角，但方向相反. 同理可得
+\[ \angle PBS_2 = \angle PAT_2, \]
+相减即得 $\angle S_1BS_2 = \angle T_1AT_2$，即 $\Gamma_1$ 与 $\Gamma_2$ 的交角等于 $C_1$ 与 $C_2$ 的交角.
+
+上面的证明过程对于空间反演变换也完全适用，所以性质6对于空间反演变换也成立. 这个性质叫做保角性，所以反演变换又是一种保角变换.
+
+性质1，性质3和性质4以及它们的推论对于空间反演变换也都成立. 类似地还可证明：
+
+\textbf{性质7}\quad 在空间反演变换之下，通过反演极的平面的反形仍为这平面自己，不通过反演极的平面的反形是一个通过反演极的球面，过反演极的球面的反形是一个不过反演极的平面，不过反演极的球面的反形也是不过反演极的球面.
+
+性质7的证明，完全类似于性质1和4，所不同的只是在空间中，若 $PM$ 和 $PN$ 为定线段，则满足 $\angle PMA = 90^\circ$ 的点 $A$ 的轨迹是垂直于 $PM$ 的平面，满足 $\angle PBN = 90^\circ$ 的点 $B$ 的轨迹是以 $PN$ 为直径的球面.
+
+在初等几何里，总是说平静的水面和平坦的地面提供了平面的形象. 但在实际上，我们居住的地球表面大致接近于一个半径为6371公里的球面. 所以严格说来，大地的几何学不是平面几何学，而是球面几何学. 只是在很小的范围内，才能近似把球面当成平面. 球面上的几何定理和三角公式当然比平面的复杂得多，能不能选取球面上适当的点做反演极，将球面反演成平面，使问题大大简化呢？
+
+为此，我们首先要对球面几何中的基本概念有所了解. 如图7.7，设已知球 $O$，其半径为 $R$. 过球心 $O$ 的任一平面截球 $O$ 所得的圆周叫做大圆，不通过球心的截面截得的圆周叫做小圆. 球面上的大圆相当于平面上的直线；球面上两点间的一切曲线弧中，以大圆劣弧为最短. 设 $A$，$B$，$C$ 是球面上不在同一大圆上的三点，那末三段大圆劣弧 $\overset{\frown}{AB}$，$\overset{\frown}{BC}$ 和 $\overset{\frown}{CA}$ 所成的图形叫做球面三角形，这三段大圆弧叫做球面三角形 $ABC$ 的三条边，它们两两的夹角叫做球面三角形 $ABC$ 的三个角.
+
+\zxswfig{0.24}{figures/part03_p065_77.png}{图 7.7}
+
+按照定义，球面三角形 $ABC$ 的角 $A$ 等于 $\overset{\frown}{AB}$ 在 $A$ 点的切线 $AS$ 与 $\overset{\frown}{AC}$ 在 $A$ 点的切线 $AT$ 所成的角. 而 $AS$ 在平面 $OAB$ 中且垂直于 $OA$，$AT$ 在平面 $OAC$ 中且垂直于 $OA$，所以 $\angle SAT$ 就是二面角 $B-OA-C$ 的一个平面角.
+
+球面上两点 $A$ 和 $B$ 间的实际距离等于大圆劣弧 $\overset{\frown}{AB}$ 的弧长. 由于球半径 $R$ 为一定，所以 $\overset{\frown}{AB}$ 的弧长与圆心角 $\angle AOB$ 成比例，若记 $\overset{\frown}{AB} = c$，$\angle AOB = \gamma$，则 $\gamma = \dfrac{c}{R}$. 这样一来，就在球面三角形 $ABC$ 与三面角 $O-ABC$ 之间建立了下列联系：
+
+\begin{zxswsmalltable}
+\begin{tabular}{cc}
+\toprule
+球面三角形 $ABC$ & 三面角 $O-ABC$ \\
+\midrule
+顶点 $A, B, C$ & 棱 $OA, OB, OC$ \\
+三边 & 三个面角 \\
+三个角 & 三个二面角 \\
+\bottomrule
+\end{tabular}
+\end{zxswsmalltable}
+
+对于球面三角形 $ABC$，我们用字母 $A$，$B$，$C$ 记它的三个角，用 $a$，$b$，$c$ 记三边 $\overset{\frown}{BC}$，$\overset{\frown}{CA}$，$\overset{\frown}{AB}$ 的弧长，而用 $\alpha$，$\beta$，$\gamma$ 记 $\angle BOC$，$\angle COA$，$\angle AOB$ 的大小，因而
+\[ \alpha = \frac{a}{R}, \quad \beta = \frac{b}{R}, \quad \gamma = \frac{c}{R}. \]
+
+在球面几何学中，为了叙述方便，通常用圆心角 $\alpha$，$\beta$，$\gamma$ 来表示球面三角形三边的大小.
+
+球面三角形的边与角之间也有一些关系式，叫做球面三角公式，相当于平面上的三角学公式，不过更复杂些. 从刚才建立的对应关系表看出，球面三角公式实际上就是三面角的面角与二面角之间的关系式. 由此可用通常立体几何的方法一个一个地推导出常用的各种球面三角公式来. 这种逐个推导的过程当然相当麻烦. 现在我们介绍一种从熟知的平面三角公式成批地“翻译”出球面三角公式的方法，方法的要点就是利用空间反演变换将球面变成平面.
+
+设想球面三角形 $ABC$ 是画在一个半径为 $R$ 的透明的球面上. 球心为 $O$，过 $A$，$B$，$C$ 的球直径分别为 $A\bar{A}$，$B\bar{B}$，$C\bar{C}$. 又设 $M$ 是过 $A$ 点且垂直于 $A\bar{A}$ 的平面. 在点 $\bar{A}$ 放一个灯泡，让它放射光芒，那末球面上每一点就在平面 $M$ 上有它的影子（图7.8）. 这种从球面到平面的点变换叫做球极投影或立体投影，实际上就是一个空间反演变换，反演极就是球面上的点 $\bar{A}$. 由于 $A$ 点变到自己，所以反演幂是
+\[ k = A\bar{A}^2 = (2R)^2 = 4R^2. \]
+
+\zxswfig{0.46}{figures/loc_p0067_375_145.png}{图 7.8}
+
+地球上的北极地区和南极地区的地图，有时就是采用球极投影法绘制的. 不过我们这里不需要地理学中的地图，而是要用绘制地图的方法来研究球面三角形在平面上的投影，在“地图”上研究球面三角形. 设在上述空间反演变换下，$B$，$C$，$\bar{B}$，$\bar{C}$ 顺次变为平面 $M$ 上的点 $B'$，$C'$，$B''$，$C''$. $A$ 的反点 $A'$ 与 $A$ 重合. 由于大圆 $AB\bar{A}$ 和 $AC\bar{A}$ 都通过反演极 $\bar{A}$，所以它们的反形是平面 $M$ 上的两条相交直线 $A'B'$ 和 $A'C'$. 大圆 $BC\bar{B}\bar{C}$ 不通过反演极 $\bar{A}$，其反形是平面 $M$ 上的一个圆周 $B'C'B''C''$\footnote{大圆 $BC\bar{B}\bar{C}$ 是过 $\bar{A}$ 的球面与一个不过 $\bar{A}$ 的平面的交线，由性质7，其反形是平面 $M$ 与一个过 $\bar{A}$ 的球面的交线，因而是圆.}. 这样一来，在平面 $M$ 上就得到一个圆周和它的两条相交弦 $B'A'B''$，$C'A'C''$（图7.9）. 过 $B'$ 和 $C'$ 分别作这圆的切线，交于点 $D$. 由于球面三角形 $ABC$ 的边 $\overset{\frown}{AB}$，$\overset{\frown}{AC}$ 和 $\overset{\frown}{BC}$ 顺次变为线段 $A'B'$，$A'C'$ 和 $B'C'$，所以由保角性得
+
+\[ \angle B'A'C' = A, \quad \angle A'B'D = B, \quad \angle A'C'D = C. \tag{1} \]
+
+\zxswfig{0.28}{figures/loc_p0067_568_550.png}{图 7.9}
+
+连 $B'C'$，$B''C'$，则
+\[ \angle DB'C' = \angle DC'B' = \angle B'B''C', \]
+\[ \angle B'A'C' + \angle A'B'C' + \angle A'C'B' = \pi, \]
+将它们与 (1) 式组合，立刻得到
+\[ A + B + C = \pi + 2\angle B'B''C' > \pi. \]
+
+这就得到球面几何学中的一个重要定理：
+
+\textbf{定理}\quad 球面三角形三内角之和大于二直角.
+
+这个定理反映了球面几何与平面几何的最根本的区别. 记
+\[ A + B + C - \pi = \varepsilon, \tag{2} \]
+那末对于任何球面三角形，$\varepsilon$ 一定大于零，称为球面三角形的角盈. 引进角盈 $\varepsilon$ 后，便可具体算出图7.9中的几个角：
+\[ \angle B'B''C' = \frac{\varepsilon}{2}, \tag{3} \]
+\[ \angle A'B'C' = B - \frac{\varepsilon}{2}, \quad \angle A'C'B' = C - \frac{\varepsilon}{2}. \tag{4} \]
+
+请注意，图7.9中的 $\triangle A'B'C'$ 和 $\triangle B''B'C'$ 都是普通的平面三角形，因而它们的边与角之间满足普通平面三角学的全套公式，如余弦定理、正弦定理、正切定理等等. 根据 (1) 式、(3) 式和 (4) 式，已经能将 $\triangle A'B'C'$ 和 $\triangle B''B'C'$ 的各个角用球面三角形的角表示出来. 如果再能求得这两个平面三角形各边利用球面三角形各边表达的关系式，就可将这一系列关系式代入各个平面三角公式，使之变成球面三角公式了.
+
+现在我们就来寻找图7.9中各条线段与球面三角形 $ABC$ 各边之间的关系.
+
+为此，首先要计算球面上有关线段的长. 在垂直于 $M$ 的平面 $\bar{A}B'B''$ 中（图7.10），从
+\[ B\bar{B} = A\bar{A} = 2R, \quad \angle AOB = \gamma, \]
+得到
+\[ \bar{A}\bar{B} = AB = 2R\sin\frac{\gamma}{2}, \quad \bar{A}B = A\bar{B} = 2R\cos\frac{\gamma}{2}. \]
+同理
+\[ \bar{A}\bar{C} = AC = 2R\sin\frac{\beta}{2}, \quad \bar{A}C = A\bar{C} = 2R\cos\frac{\beta}{2}, \]
+\[ \bar{B}\bar{C} = BC = 2R\sin\frac{\alpha}{2}, \quad \bar{B}C = B\bar{C} = 2R\cos\frac{\alpha}{2}. \]
+
+\zxswfig{0.38}{figures/loc_p0069_284_106.png}{图 7.10}
+
+由此，利用反演变换下对应线段长度之间的关系式（性质3），得到
+\begin{align*}
+A'B' &= \frac{kAB}{\bar{A}A \cdot \bar{A}B} = \frac{k \cdot 2R\sin\frac{\gamma}{2}}{2R \cdot 2R\cos\frac{\gamma}{2}} = \frac{k}{2R}\tg\frac{\gamma}{2}, \\
+A'B'' &= \frac{kA\bar{B}}{\bar{A}A \cdot \bar{A}B} = \frac{k \cdot 2R\cos\frac{\gamma}{2}}{2R \cdot 2R\sin\frac{\gamma}{2}} = \frac{k}{2R}\ctg\frac{\gamma}{2}, \\
+\text{同理}\quad A'C' &= \frac{kAC}{\bar{A}A \cdot \bar{A}C} = \frac{k \cdot 2R\sin\frac{\beta}{2}}{2R \cdot 2R\cos\frac{\beta}{2}} = \frac{k}{2R}\tg\frac{\beta}{2},
+\end{align*}
+\begin{align*}
+B'C' &= \frac{kBC}{\bar{A}B \cdot \bar{A}C} = \frac{k \cdot 2R\sin\frac{\alpha}{2}}{2R\cos\frac{\gamma}{2} \cdot 2R\cos\frac{\beta}{2}} \\
+     &= \frac{k}{2R} \cdot \frac{\sin\frac{\alpha}{2}}{\cos\frac{\beta}{2}\cos\frac{\gamma}{2}}, \\
+B''C' &= \frac{k\bar{B}C}{\bar{A}B \cdot \bar{A}C} = \frac{k \cdot 2R\cos\frac{\alpha}{2}}{2R\sin\frac{\gamma}{2} \cdot 2R\cos\frac{\beta}{2}} \\
+      &= \frac{k}{2R} \cdot \frac{\cos\frac{\alpha}{2}}{\cos\frac{\beta}{2}\sin\frac{\gamma}{2}}.
+\end{align*}
+
+我们在前面曾经选取反演幂 $k = 4R^2$，因而 $A$ 点与它的反点 $A'$ 重合，因为通常的球极投影中是这样做的. 其实，选取任意常数作为反演幂 $k$，对于计算图7.9中各个角毫无影响，仅仅影响各线段表达式中的系数 $\dfrac{k}{2R}$，这个系数在应用三角公式时总能从等式两边约去，因而为了计算简化，现在改取反演幂为
+\[ k = 2R, \]
+这时 $A$ 的反点 $A'$ 不再与 $A$ 重合，但 $\dfrac{k}{2R} = 1$，因而
+\[ A'B' = \tg\frac{\gamma}{2}, \quad A'B'' = \ctg\frac{\gamma}{2}, \quad A'C' = \tg\frac{\beta}{2}; \tag{5} \]
+\[ B'C' = \frac{\sin\frac{\alpha}{2}}{\cos\frac{\beta}{2}\cos\frac{\gamma}{2}}, \quad B''C' = \frac{\cos\frac{\alpha}{2}}{\cos\frac{\beta}{2}\sin\frac{\gamma}{2}}. \tag{6} \]
+
+将这些求得的表达式填进图7.9中相应的位置，并且略去不要用的线条，得到图7.11，不妨称之为球面三角算图.
+
+\zxswfig{0.44}{figures/loc_p0071_430_173.png}{图 7.11}
+
+现在举例说明，怎样利用球面三角算图从平面三角公式“译”出球面三角公式.
+
+[例4]\quad 球面余弦定理.
+
+对于图7.11中的 $\triangle A'B'C'$ 的 $\angle A'$ 应用余弦定理，有
+\[ B'C'^2 = C'A'^2 + A'B'^2 - 2C'A' \cdot A'B' \cos A', \]
+即
+\[ \frac{\sin^2\frac{\alpha}{2}}{\cos^2\frac{\beta}{2}\cos^2\frac{\gamma}{2}} = \tg^2\frac{\beta}{2} + \tg^2\frac{\gamma}{2} - 2\tg\frac{\beta}{2}\tg\frac{\gamma}{2}\cos A, \]
+去分母并将两边同乘以2，再利用半角公式化简得
+\begin{align*}
+1 - \cos\alpha &= \frac{1}{2}(1 - \cos\beta)(1 + \cos\gamma) \\
+               &\quad + \frac{1}{2}(1 - \cos\gamma)(1 + \cos\beta) - \sin\beta\sin\gamma\cos A,
+\end{align*}
+移项并合并同类项，就得到公式
+\[ \cos\alpha = \cos\beta\cos\gamma + \sin\beta\sin\gamma\cos A. \]
+将字母轮换，得到另两个类似的公式
+\[ \cos\beta = \cos\gamma\cos\alpha + \sin\gamma\sin\alpha\cos B, \]
+\[ \cos\gamma = \cos\alpha\cos\beta + \sin\alpha\sin\beta\cos C. \]
+
+这三个公式合称为球面余弦定理. 这些公式可用来从球面三角形的三边（即已知 $\alpha$，$\beta$，$\gamma$）计算各个角，或者用来从三面角的三个面角计算它的各个二面角. 白铁工和钣金工用铁皮或钢板弯制漏斗或其它多面体形状的工件时，就常常需要根据已知的面角求二面角，以便制造角度样板（叫做卡样板），检查钢板弯成的角度是否正确，这时就要用到球面余弦定理.
+
+[例5]\quad 卡尼尔公式.
+
+对于图7.11中的 $\triangle A'B''C'$ 应用正弦定理，立刻得到公式
+\[ \sin\frac{\varepsilon}{2} = \sin A \cdot \frac{\sin\frac{\beta}{2}\sin\frac{\gamma}{2}}{\cos\frac{\alpha}{2}}. \]
+将各字母轮换，又得到两个类似的公式
+\[ \sin\frac{\varepsilon}{2} = \sin B \cdot \frac{\sin\frac{\gamma}{2}\sin\frac{\alpha}{2}}{\cos\frac{\beta}{2}}, \]
+\[ \sin\frac{\varepsilon}{2} = \sin C \cdot \frac{\sin\frac{\alpha}{2}\sin\frac{\beta}{2}}{\cos\frac{\gamma}{2}}. \]
+这一组球面三角公式叫做卡尼尔公式.
+
+[例6]\quad 球面正弦定理.
+
+在例5的三个卡尼尔公式中，每一式的两边各除以 $2\sin\frac{\alpha}{2}\sin\frac{\beta}{2}\sin\frac{\gamma}{2}$，结果每一式的左端都变成
+\[ \frac{\sin\frac{\varepsilon}{2}}{2\sin\frac{\alpha}{2}\sin\frac{\beta}{2}\sin\frac{\gamma}{2}}. \]
+因而三个式子的右端应该彼此相等，即
+
+\[ \frac{\sin A}{2\sin\frac{\alpha}{2}\cos\frac{\alpha}{2}} = \frac{\sin B}{2\sin\frac{\beta}{2}\cos\frac{\beta}{2}} = \frac{\sin C}{2\sin\frac{\gamma}{2}\cos\frac{\gamma}{2}}, \]
+由此得到
+\[ \frac{\sin A}{\sin\alpha} = \frac{\sin B}{\sin\beta} = \frac{\sin C}{\sin\gamma}. \]
+
+这个公式叫做球面正弦定理，类似于平面三角中的正弦定理.
+
+类似地还可导出许多有用的球面三角公式. 有兴趣的读者，可以自己拿一本平面三角书放在旁边，拿书上关于斜三角形的任一公式用于图7.11中不同三角形的不同边和角，然后化简，就能自己“译”出很多不同的球面三角公式. 这些都是关于任意球面三角形的公式. 令其中某个角为直角，利用 $\sin\frac{\pi}{2} = 1$，$\cos\frac{\pi}{2} = 0$，又可导出关于球面直角三角形的公式. 有了球面三角公式，又可进而用三角证法去证明球面几何的很多定理，就象利用平面三角公式证明平面几何定理一样，有兴趣的读者，可以在这里找到很多练习的机会. 这些问题离开本书的主题较远，我们就不去细说了.
+
+\zxswsec{八、平行投影和伸缩变换}
+
+设已知空间一直线 $l$ 和一个不与 $l$ 平行的平面 $M$. 对于空间任一点 $A$，作直线 $AB \parallel l$，交平面 $M$ 于点 $B$，则 $B$ 点称为 $A$ 沿 $l$ 方向在 $M$ 内的射影. 对于空间任一图形 $F$，求其每一点沿 $l$ 方向在 $M$ 内的射影，所得各点组成一个平面图形 $G$，称为 $F$ 沿 $l$ 方向在平面 $M$ 内的射影（图8.1）. 将图形 $F$ 变到图形 $G$ 的变换，叫做平行投影. 射影、投影这两个术语都来源于物体在光线照耀下投射到地面上的影子.
+
+\zxswfig{0.28}{figures/loc_p0074_649_348.png}{图 8.1}
+
+特别，若投影方向 $l$ 垂直于平面 $M$，则图形 $G$ 称为 $F$ 在平面 $M$ 内的正射影，从 $F$ 到 $G$ 的变换称为正投影（变换）. $l$ 不垂直于 $M$ 时的平行投影称为斜投影.
+
+现在讨论平行投影的一些基本性质.
+
+\textbf{性质1}\quad 在平行投影下，不平行于投影方向的直线仍变为直线，并且原直线上任意两线段的比等于变换后对应线段的比.
+
+\textbf{证明}\quad 设直线 $a$ 是不平行于投影方向 $l$ 的任一直线，那末过 $a$ 上各点所作平行于 $l$ 的直线都在同一平面 $N$ 内，因而 $a$ 上各点的射影都在平面 $N$ 和 $M$ 的交线 $b$ 上. 反之 $b$ 上每一点显然都是 $a$ 上某个点的射影，所以直线 $a$ 在平行投影下变到直线 $b$.
+
+\zxswfig{0.27}{figures/loc_p0074_671_759.png}{图 8.2}
+
+设 $AB$ 和 $CD$ 是直线 $a$ 上任意两个线段，四点 $A$，$B$，$C$，$D$ 的射影分别是 $b$ 上的点 $E$，$F$，$G$，$H$. 那末直线 $AE$，$BF$，$CG$，$DH$ 是平面 $N$ 内的一组平行线，因而由平行线截割定理得到
+\[ \frac{AB}{EF} = \frac{BC}{FG} = \frac{CD}{GH}. \]
+
+\textbf{推论}\quad 平行投影将线段的中点仍变成对应线段的中点.
+
+\textbf{性质2}\quad 平行投影将任意两条非投影方向的平行直线仍变到平行直线.
+
+\textbf{证明}\quad 如图8.3，设两条平行直线 $a$，$b$ 沿 $l$ 方向在平面 $M$ 内的射影分别是 $c$ 和 $d$，$N$ 是过 $a$ 且平行于 $l$ 的平面，$P$ 是过 $b$ 且平行于 $l$ 的平面，则直线 $c$ 和 $d$ 分别是平面 $N$，$P$ 与平面 $M$ 的交线. 平面 $N$ 与 $P$ 中，直线 $a \parallel b$，又过 $a$ 上任一点作平行于 $l$ 的直线 $e$，$b$ 上任一点作平行于 $l$ 的直线 $f$，则 $e \parallel f$. 所以平面 $N$ 与 $P$ 平行，所以它们被第三平面 $M$ 截得的交线 $c$ 和 $d$ 平行.
+
+\zxswfig{0.26}{figures/loc_p0075_589_449.png}{图 8.3}
+
+\textbf{推论1}\quad 两条平行且相等的线段，在平行投影下仍变成平行且相等的线段.
+
+\textbf{证明}\quad 设 $AB$ 和 $DC$ 平行且相等，则 $ABCD$ 是平行四边形，其两双对边分别平行，故由性质2知道线段 $AB$ 和 $DC$ 在平行投影下变到另一平行四边形的一双对边，因而仍然平行且相等.
+
+\textbf{推论2}\quad 两条平行线段的比，等于它们在任一平面内的射影之比.
+
+\textbf{证明}\quad 设 $AB$ 和 $CD$ 是两条平行的线段，它们在平面 $M$ 内的射影分别是 $PQ$ 和 $RS$. 在 $AB$ 延长线上取 $BE = CD$，设 $E$ 点在 $M$ 内的射影为 $T$. 那末线段 $BE$ 与 $CD$ 平行且相等，故由推论1得 $QT = RS$. 但由性质1得 $\dfrac{AB}{BE} = \dfrac{PQ}{QT}$，所以
+\[ \frac{AB}{CD} = \frac{PQ}{RS}. \]
+
+\textbf{推论3}\quad 设平面 $N$ 和 $M$ 相交于直线 $a$. 平面 $N$ 内有任意两点 $A$ 和 $B$，它们在平面 $M$ 内的射影分别是 $C$ 和 $D$. 又在平面 $N$ 内作 $AP \perp a$，$BQ \perp a$，垂足为 $P$ 和 $Q$，则 $PC \parallel QD$，并且 $\dfrac{PC}{PA} = \dfrac{QD}{QB}$.
+
+\zxswfig{0.34}{figures/loc_p0076_587_425.png}{图 8.4}
+
+\textbf{证明}\quad 如图8.4，由于 $P$ 和 $Q$ 都在平面 $M$ 内，所以这两点在 $M$ 内的射影就是它们自己. 由此知道线段 $AP$ 和 $BQ$ 在 $M$ 内的射影分别是 $CP$ 和 $DQ$. 但 $AP$ 和 $BQ$ 都垂直于 $a$，故 $AP \parallel BQ$. 因而由性质2得 $CP \parallel DQ$，由推论2得 $\dfrac{PC}{PA} = \dfrac{QD}{QB}$.
+
+制图学中专门研究各种几何体在几个不同平面内的投影，在上述各性质的基础上进一步建立了二视图、三视图和直观图的一整套理论. 在立体几何中常要画各种几何体的直观图，如果熟悉上面几条性质，那么在图上就能反映出平行、中点、平行线上的比例线段等性质，帮助我们看出解题途径.
+
+[例1]\quad 画一个正五棱锥的直观图.
+% <<<PART_END>>>

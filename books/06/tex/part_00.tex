@@ -1,0 +1,134 @@
+% PART_START_P1
+% <<<PART_START>>> PDF p1
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \definecolor{coverbg05}{HTML}{15324B}
+    \definecolor{covergrid05}{HTML}{255178}
+    \definecolor{covercream05}{HTML}{F7F2E4}
+    \definecolor{covergold05}{HTML}{E9B44C}
+    \definecolor{covercoral05}{HTML}{E4654B}
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[coverbg05] (-20,-20) rectangle (390,545);
+
+      \draw[covergrid05,opacity=0.45,line width=0.35bp,step=13bp]
+        (33,33) grid (335.5,488.5);
+
+      \draw[covergold05,opacity=0.75,line width=0.8bp]
+        (22,22) rectangle (346.5,499.57);
+      \draw[covergold05,opacity=0.35,line width=0.4bp]
+        (27,27) rectangle (341.5,494.57);
+
+      \node[text=covercream05] at (184.25,476)
+        {\zhsong\fontsize{12bp}{15bp}\selectfont 中\quad 学\quad 生\quad 文\quad 库};
+
+      \draw[covergold05,line width=0.6bp] (94,459) -- (176.25,459);
+      \draw[covergold05,line width=0.6bp] (192.25,459) -- (274.5,459);
+      \fill[covergold05] (184.25,462.5) -- (188.5,459) -- (184.25,455.5) -- (180,459) -- cycle;
+
+      \node[text=covercream05] at (184.25,418)
+        {\heiti\bfseries\fontsize{32bp}{38bp}\selectfont 怎样添辅助线};
+      \node[text=covergold05] at (184.25,388)
+        {\fontsize{9bp}{11bp}\selectfont Z\ E\ N\ Y\ A\ N\ G\quad T\ I\ A\ N\quad F\ U\ Z\ H\ U\ X\ I\ A\ N};
+
+      \coordinate (A) at (214.25,344);
+      \coordinate (B) at (102.25,256);
+      \coordinate (C) at (266.25,256);
+      \coordinate (D) at (184.25,256);
+      \coordinate (E) at (154.25,168);
+
+      \draw[covergold05,opacity=0.35,line width=0.6bp,dash pattern=on 2bp off 3bp]
+        (E) -- ($(D)!1.45!(E)$);
+      \draw[covercoral05,opacity=0.55,line width=0.7bp,dash pattern=on 2.5bp off 2.5bp]
+        (C) -- ($(D)!1.32!(B)$);
+
+      \draw[covercream05,line width=1.4bp,line join=round] (A) -- (B) -- (C) -- cycle;
+      \draw[covercream05,line width=1.15bp] (A) -- (D);
+
+      \draw[covergold05,line width=1.5bp,dash pattern=on 4.5bp off 2.8bp] (D) -- (E);
+      \draw[covergold05,line width=1.35bp,line cap=round] (B) -- (E);
+      \draw[covergold05,line width=1.35bp,dash pattern=on 4.5bp off 2.8bp] (C) -- (E);
+
+      \draw[covercream05,line width=0.9bp] (143.25,252.5) -- (143.25,259.5);
+      \draw[covercream05,line width=0.9bp] (225.25,252.5) -- (225.25,259.5);
+
+      \coordinate (MAD) at ($(A)!0.5!(D)$);
+      \coordinate (MDE) at ($(D)!0.5!(E)$);
+      \draw[covergold05,line width=0.9bp] ($(MAD)!3.5bp!90:(D)$) -- ($(MAD)!3.5bp!-90:(D)$);
+      \draw[covergold05,line width=0.9bp] ($(MDE)!3.5bp!90:(D)$) -- ($(MDE)!3.5bp!-90:(D)$);
+      \draw[covergold05,line width=0.9bp] ($(MAD)!6.2bp!90:(D)$) -- ($(MAD)!6.2bp!-90:(D)$) -- ($(MAD)!2.8bp!90:(D)$);
+      \draw[covergold05,line width=0.9bp] ($(MDE)!6.2bp!90:(D)$) -- ($(MDE)!6.2bp!-90:(D)$);
+
+      \foreach \p in {A,B,C,D} {
+        \fill[covercream05] (\p) circle (2bp);
+      }
+      \fill[covergold05] (E) circle (2.6bp);
+
+      \node[anchor=south,text=covercream05] at ($(A)+(0,5bp)$)
+        {\fontsize{12bp}{14bp}\selectfont $A$};
+      \node[anchor=north east,text=covercream05] at ($(B)+(-4bp,-2bp)$)
+        {\fontsize{12bp}{14bp}\selectfont $B$};
+      \node[anchor=north west,text=covercream05] at ($(C)+(4bp,-2bp)$)
+        {\fontsize{12bp}{14bp}\selectfont $C$};
+      \node[anchor=north west,text=covercream05] at ($(D)+(1bp,-4bp)$)
+        {\fontsize{12bp}{14bp}\selectfont $D$};
+      \node[anchor=north,text=covergold05] at ($(E)+(0,-5bp)$)
+        {\fontsize{12bp}{14bp}\selectfont $E$};
+
+      \node[text=covergold05] at (184.25,126)
+        {\fontsize{10.5bp}{13bp}\selectfont $\triangle BED \cong \triangle CAD$};
+
+      \draw[covergold05,opacity=0.6,line width=0.5bp] (164.25,105) -- (204.25,105);
+
+      \node[text=covercream05] at (184.25,86)
+        {\zhsong\fontsize{13bp}{18bp}\selectfont 余振棠\quad 谢传芳};
+      \node[text=covercream05] at (184.25,50)
+        {\heiti\fontsize{11bp}{15bp}\selectfont 上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+\makezxswtitlepage{怎样添辅助线}{余振棠　谢传芳}{上海教育出版社}
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+  {\heiti\fontsize{11bp}{16bp}\selectfont 中学生文库\quad 怎样添辅助线\par}
+  \vspace{4bp}
+  {\color{zxswgray}\rule{0.88\textwidth}{0.7pt}\par}
+  \vspace{8bp}
+  {\fontsize{9bp}{18bp}\selectfont
+    余振棠　谢传芳　　上海教育出版社出版\par
+    （上海永福路123号）\par
+    江苏溧阳印刷厂印刷　新华书店上海发行所发行\par
+    开本 $787 \times 1092$　$1/32$　印张 $3$　字数 $58{,}000$\par
+    1985年5月第1版　1986年8月第2次印刷\par
+    印数 $50{,}801$—$90{,}800$本\par}
+  \vspace{6bp}
+  {\color{zxswgray}\rule{0.88\textwidth}{0.7pt}\par}
+  \vspace{8bp}
+  {\heiti\fontsize{9bp}{16bp}\selectfont 统一书号：7150·3390\quad 定价：0.38元\par}
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+平面几何证题中的添辅助线对初学者来说经常感到困难，本书根据中学生学习平面几何知识的需要，介绍几何证题中添辅助线的方法。作者积累了多年来的教学心得，从剖析简单几何题着手，总结出几种典型的添辅助线方法，以及这些方法在证明较复杂几何题时的综合运用。书中配有适量的习题，可供学生练习思考。本书说理清楚、透彻，是一本添辅助线证题的入门书，初中学生更值得一读。
+
+\clearpage
+
+\zxswfrontsec{前\quad 言}
+
+证明平面几何命题，就同行军一样，要从起点（题设）出发，寻找出一条到达终点（结论）的路线。但是这种路线可能是畅通无阻的阳关大道，也可能是迂回曲折的崎岖小径，有的还可能被河流阻隔着，必须架了桥才能继续前进。证明几何命题中的添辅助线，就是起着架桥的作用。不少题目在证明过程中，只有添了辅助线才能顺利地进行证明，有时添了辅助线还可以大大地简化证题的步骤，易于获得要证明的结论。
+
+在行军中，桥要架在什么地方，架怎样的桥，如何架等等，没有一种固定不变的、普遍适用的现成方案可循，必须根据具体的地形，进行详细地分析，才能选择一种最佳的架桥方案。在几何证题中，添辅助线问题也是如此，同样没有一个固定不变的、普遍适用的方法可循。因而怎样添辅助线便成了初学几何者所感到困难的问题。但是分析、思考、找寻解决这个问题的过程，确是一个逻辑非常严谨、想象非常丰富的、饶有趣味的思维过程。这本小册子是根据我们自己学几何与教几何的体会，试着对这个困难而饶有趣味的问题作些探讨，供初学几何的青年学生作参考。
+
+\makezxswtoc
+\zxswmainmatter
+
+% PART_END_P5
+% <<<PART_END>>> PDF p5

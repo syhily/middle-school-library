@@ -1,0 +1,460 @@
+% <<<PART_START>>> book=18 part=part_02 pdf=30-56
+\def\zxswpgram{\tikz[baseline=-0.55ex, line width=0.55pt]\draw (0,0) -- (1.15ex,0) -- (1.62ex,1.05ex) -- (0.47ex,1.05ex) -- cycle;}
+
+\[ CD=d,\quad EF=e. \]
+为了将一部分已知线段平移到同一个三角形中，可将 $AD$ 平移到 $EP$，$BC$ 平移到 $EQ$，则
+\[ DP \parallel AB \parallel CQ,\quad DP=CQ=\frac{b}{2}. \]
+由于 $F$ 是 $CD$ 的中点，所以 $C$ 和 $D$ 关于 $F$ 对称，因而线段 $DP$ 和 $CQ$ 也关于 $F$ 对称. 因而对称中心 $F$ 是一双对应点 $P$ 和 $Q$ 连线的中点. 问题归结为在 $\triangle EPQ$ 中已知两边 $EP, EQ$ 及第三边上中线 $EF$ 的长，求作三角形. 这个问题不难解决.
+
+\textbf{作法}\quad 1. 作 $\triangle EQG$，使 $EQ=c$，$QG=a$，$EG=2e$.
+
+2. 取 $EG$ 的中点 $F$. 以 $FQ$ 为一边作 $\triangle FQC$，使
+\[ FC=\frac{d}{2},\quad QC=\frac{b}{2}. \]
+
+3. 作 $\zxswpgram EQCB$.
+
+4. 作 $C$ 关于 $F$ 的对称点 $D$，$B$ 关于 $E$ 的对称点 $A$，则四边形 $ABCD$ 即为所求（图 3.9）.
+
+参考分析过程的思路，不难证明上列作法的正确性.
+
+\textbf{[例 8]}\quad 在一圆中已知两弦 $AB$ 和 $CD$，在圆周上求一点 $X$，使两弦 $XA$ 和 $XB$ 在 $CD$ 上截取的线段 $FG$ 等于定长 $a$.
+
+\textbf{分析}\quad 如图 3.10，设点 $X$ 已求得. 线段 $FG$ 在定弦 $CD$ 上且有定长 $a$，将它平移到图中 $AH$ 位置，则因 $A$ 为定点，$H$ 的位置也可确定. 但 $HGFA$ 为平行四边形，所以 $\angle BGH = \angle BXA$（同位角相等）. 又设 $AH$ 交圆周于 $E$，则由圆周角性质，又得到 $\angle BXA = \angle BEA$，所以 $\angle BGH = \angle BEH$. 因而 $B, E, G, H$ 四点共圆，$G$ 点可由此作出.
+
+\zxswfig{0.3}{figures/part02_fig_3_10.png}{图 3.10}
+
+\textbf{作法}\quad 1. 作弦 $AE \parallel CD$，并在 $AE$ 上取 $H$ 点，使 $AH$ 等于定长 $a$.
+
+2. 过 $B, H, E$ 三点作圆，交 $CD$ 于 $G$.
+
+3. 连 $BG$ 并延长，交已知圆于 $X$，则点 $X$ 即为所求（图 3.10）.
+
+\zxswsec{四、角的滑动}
+
+在保持图形形状和大小不变的各种几何变换中，除去上面三节介绍的几种而外，还有一种比较常用的，就是角的滑动.
+
+如图 4.1，设 $\angle M$ 保持大小不变，此外只要求角的一边通过定点 $A$，另一边通过定点 $B$，这时这个角就在平面内滑动. 滑动时，角的顶点 $M$ 画出图中以 $AB$ 为弦的弓形弧 $AMB$，以及关于 $AB$ 与它对称的另一段弓形弧（图中略去未画）. 如果角顶 $M$ 滑动到与定点 $B$ 重合的位置，如图 4.1 中的 $\angle ABT$，就得到一个弦切角. 如果继续滑动，让角的一边仍通过 $A$ 点，另一边的反向延长线通过 $B$ 点，如图 4.1 中 $\angle APQ$ 的位置，就变成圆内接四边形 $AMBP$ 的外角.
+
+\zxswfig{0.28}{figures/part02_fig_4_1.png}{图 4.1}
+
+由此可见，角的滑动是与四点共圆联系在一起的. 通过滑动，可以将一个圆周角变为同弧上的一组圆周角，或者变为弦切角，或者变为圆内接四边形的外角.
+
+\textbf{法则}\quad 若问题可归结为对一些角的讨论，而这些角又比较分散，则可尝试借助角的滑动，将它们聚拢起来.
+
+\textbf{[例 1]}\quad 已知两圆 $O_1$ 和 $O_2$ 相交于两点 $A, B$. 在圆 $O_1$ 上任取第三点 $P$，设直线 $PA$ 和 $PB$ 分别交圆 $O_2$ 于点 $M$ 和 $N$，证明弦 $MN$ 的长度为一定.
+
+\textbf{分析}\quad 本题的条件实际上是 $\angle APB$ 的两边或一边及另一边的反向延长线沿两个定点 $A$ 和 $B$ 滑动. 所需证的结论是圆 $O_2$ 的弦 $MN$ 为定长，可归结为证 $MN$ 所对的圆周角大小一定.
+
+\textbf{证明}\quad 设圆 $O_1$ 中被包含在圆 $O_2$ 内的弧所对的圆周角为 $\alpha$，圆 $O_2$ 被含于圆 $O_1$ 内的弧所对的圆周角为 $\beta$，则 $\alpha$ 和 $\beta$ 都是定角（图 4.2）. 下面分四种不同情形讨论.
+
+\zxswfig{0.3}{figures/part02_fig_4_2.png}{图 4.2}
+
+1. $P$ 点在圆 $O_2$ 外部，且 $A$ 在 $P$ 与 $M$ 之间，$B$ 在 $P$ 与 $N$ 之间（图 4.2）. 连 $AN$，则
+\[ \angle MAN = \angle APN + \angle ANP = \alpha+\beta\ (\text{定角}), \]
+所以弦 $MN$ 为定长，设用 $l$ 记这个定长.
+
+2. 若 $P$ 在圆 $O_2$ 外，$A$ 在 $P$ 与 $M$ 之间，$N$ 在 $P$ 与 $B$ 之间（图 4.3），则
+\begin{align*}
+\angle MAN &= \angle APN + \angle ANP \\
+&= \angle APN + \angle AMB \\
+&= \alpha+\beta,
+\end{align*}
+故 $MN$ 的长仍为 $l$.
+
+\zxswfigpair{figures/part02_fig_4_3.png}{图 4.3}{figures/part02_fig_4_4.png}{图 4.4}
+
+3. 若 $P$ 在圆 $O_2$ 内（图 4.4），则
+\begin{align*}
+\angle MAN &= \pi - \angle APN - \angle ANP \\
+&= \pi - \angle AQB - \angle ANB = \pi - \alpha - \beta \\
+&= \pi - (\alpha+\beta),
+\end{align*}
+但因大小为 $\pi-(\alpha+\beta)$ 的圆周角与大小为 $\alpha+\beta$ 的圆周角所对的弦长相同，故此时 $MN$ 仍有定长 $l$.
+
+4. 还有一种情形，通常画图时不易发现，但确实是存在的. 这就是 $P$ 在圆 $O_2$ 外，$M$ 在 $P$ 与 $A$ 之间，同时 $N$ 在 $P$ 与 $B$ 之间（图 4.5）. 这时
+
+\zxswfig{0.27}{figures/part02_fig_4_5.png}{图 4.5}
+
+\begin{align*}
+\angle MAN &= \angle ANB - \angle APN = (\pi-\beta) - \alpha \\
+&= \pi - (\alpha+\beta),
+\end{align*}
+所以 $MN$ 仍为定长 $l$.
+
+总之，对于各种可能位置，$MN$ 都等于同一定长 $l$.
+
+\textbf{[例 2]}\quad 已知相交的两个圆周 $a$ 和 $b$，其交点为 $A$ 和 $B$. 只用直尺，找出这两个圆的圆心来.
+
+\textbf{分析}\quad 由例 1，已知相交二圆周及其交点，可以只用直尺在每一圆中作出任意多条定长的弦来. 而若 $MN$ 和 $KL$ 是同一圆中具有相同长度的两条弦（图 4.6），就有 $MN=LK$，两边同减去 $MK$ 后得 $KN=LM$，所以 $MK \parallel LN$ 且 $KN=ML$，即 $MKNL$ 是圆内接等腰梯形. 由对称性，它的对角线交点 $Y$ 和两腰延长线交点 $X$ 都在底边 $LN$ 的垂直平分线上，因而直线 $XY$ 通过圆心. 类似地再作出一条通过圆心的直线，两线交点就是圆心.
+
+\zxswfig{0.3}{figures/part02_fig_4_6.png}{图 4.6}
+
+\textbf{作法}\quad 如图 4.7，在圆周 $b$ 上任取一个不同于 $A$ 和 $B$ 的点 $P$，作直线 $PA$ 和 $PB$，分别交圆 $a$ 于 $M$ 和 $N$. 在圆 $b$ 上再任取另一点 $Q$，作直线 $QA$ 和 $QB$，分别交圆 $a$ 于 $K$ 和 $L$. 作直线 $MK$ 和 $LN$，设其交点为 $X$. 作直线 $MN$ 和 $KL$，设其交点为 $Y$，作直线 $XY$，则它必过圆 $a$ 的圆心. 类似地再作一条通过圆 $a$ 的圆心的直线，与 $XY$ 交于点 $O_1$，则 $O_1$ 就是圆 $a$ 的圆心. 仿此可只用直尺作出圆 $b$ 的圆心.
+
+\zxswfig{0.38}{figures/part02_fig_4_7.png}{图 4.7}
+
+波兰数学家史坦因豪斯写的著名通俗读物《数学万花镜》中，记载了这个不用圆规的作图方法，但是没有给出证明. 根据例 2 的分析过程，读者不难自己补出证明.
+
+\textbf{[例 3]}\quad 为了使圆外切四边形能够内接于另一个圆，必须且只须联结相对切点的两线互相垂直.
+
+\textbf{分析}\quad 本题归结为求圆外切四边形对角互补的条件，可试将一双对角转移到圆内，以便讨论.
+
+\textbf{证明}\quad 如图 4.8，设四边形 $ABCD$ 外切于圆 $O$，各边切点顺次为 $E, F, G, H$；$EG$ 与 $FH$ 交于点 $P$. 连 $OE, OF, OG, OH$. 于是 $OE \perp AB$，$OF \perp BC$. 因而 $O, E, F, B$ 四点共圆，由此 $\angle EOF = 180^\circ - \angle B$. 类似地得到 $\angle GOH = 180^\circ - \angle D$. 所以
+\[ \angle EOF + \angle GOH = 360^\circ - (\angle B + \angle D). \]
+
+\zxswfig{0.3}{figures/part02_fig_4_8.png}{图 4.8}
+
+再连 $EH$，又有
+\begin{align*}
+\angle EPF &= \angle EHF + \angle HEG \\
+&= \frac{1}{2}\angle EOF + \frac{1}{2}\angle GOH,
+\end{align*}
+以上式代入，立刻得到
+\[ \angle EPF = 180^\circ - \frac{1}{2}(\angle B + \angle D). \]
+由此推出，当且仅当 $\angle EPF = 90^\circ$ 时，$\angle B + \angle D = 180^\circ$，即四边形 $ABCD$ 内接于圆，证完.
+
+这个例子很有用处. 我们知道，平常做几何题时，如果问题中有一个四边形内接于圆又外切于另一个圆，这个问题的图形就很难画. 例 3 提供了一种简便方法，只要在一个圆中任意作两条互相垂直的弦，再过它们的端点作切线，这些切线所成的四边形不但外切于圆，而且一定还内接于一个圆.
+
+\textbf{[例 4]}\quad 在圆 $O$ 中，通过 $BC$ 弦的中点 $A$ 任作二弦 $PQ, RS$. 设 $PS$ 及 $RQ$ 分别交 $BC$ 于 $M$ 及 $N$，则 $AM = AN$.
+
+\textbf{分析}\quad $A$ 点是弦 $BC$ 的中点，又应该是线段 $MN$ 的中点，所以线段 $AM$ 和 $AN$ 应该关于直线 $OA$ 对称. 可尝试作 $S$ 关于直线 $OA$ 的对称点 $K$，证明 $\triangle SAM$ 与 $\triangle KAN$ 全等（图 4.9）.
+
+\zxswfig{0.29}{figures/part02_fig_4_9.png}{图 4.9}
+
+\textbf{证明}\quad 连直线 $AO$，作 $SK \perp AO$，交圆周于 $K$，则点 $S$ 和 $K$ 关于直线 $AO$ 对称，因而
+\[ AS = AK. \tag{1} \]
+又因 $A$ 是 $BC$ 弦的中点，所以 $OA \perp BC$，由此 $BC \parallel SK$，并且
+\[ \angle SAM = \angle KAN,\quad \text{（对称）} \tag{2} \]
+\[ \angle RSK = \angle SAM.\quad \text{（内错角）} \tag{3} \]
+但 $R, S, K, Q$ 四点共圆，所以
+\[ \angle RSK + \angle RQK = 180^\circ. \]
+以 (3) 式和 (2) 式代入，得
+\[ \angle KAN + \angle KQN = 180^\circ, \]
+所以 $K, Q, N, A$ 四点共圆，由此得到
+\[ \angle AKN = \angle AQN = \angle PSR, \]
+结合 (1) 式和 (2) 式，便知 $\triangle SAM \cong \triangle KAN$，所以最后得到
+\[ AM = AN. \]
+
+本例是初等几何中一个较困难的题目，虽然用了对称和角的滑动（四点共圆），思路仍比较曲折. 第九节中将利用中心射影给出一种简单证法.
+
+\zxswsec{五、等积变形}
+
+前面四节的变换都不改变线段长度和角的大小，而仅仅改变它们的位置。但在有关面积的一些问题中，往往只考虑面积的大小，而不计较图形的形状。这时对于变换的限制条件更弱，只要能保持面积的大小就行了。这样的几何变换就叫做等积变形。初等几何中主要研究的是多边形的等积变形。
+
+有两种不同类型的等积变形问题。一种是将一个已知多边形剖分成若干较小的多边形，然后用这些小多边形重新拼合成另一图形。这类问题可以叫做拼图问题，它的要求比较严格，虽然就整个图形而言形状改变了，但是剖分得到的每个小多边形都不能改变形状和大小，而只能改变它们的相对位置。另一类问题不需要剖分和重新拼合，只要简单地进行保持面积的变形，我们把这类问题不妨叫做变形问题，以区别于拼图问题。
+
+在面积理论和数学游戏中，拼图问题比较多见。而在一般的初等几何习题中，则是变形问题较为常见。现在我们先讨论变形问题。
+
+有一个基本性质最常用到。这就是：两个等底等高的三角形，它们的面积相等。
+
+由此产生出一种基本的解题法则：让一个三角形的一边保持不动，而让这边所对的顶点沿着平行于这一边的直线移动，由于移动过程中三角形的底和高都保持不变，所以其面积也保持不变。这种方法有时叫做顶点平移法。
+
+\textbf{[例 1]}\quad 过 $\zxswpgram ABCD$ 的顶点 $D$ 引一直线交 $BC$ 于 $E$，交 $AB$ 的延长线于 $F$，则 $\triangle ABE$ 与 $\triangle CEF$ 等积。
+
+\textbf{分析}\quad 本题图形中包含两对平行直线（平行四边形的对边），可以连续运用两次顶点平移法。
+
+\textbf{证明}\quad 如图 5.1，连 $BD$，则因 $AD \parallel BE$，$\triangle ABE$ 和 $\triangle DBE$ 同底等高，其面积相等。
+
+\zxswfig{0.29}{figures/part02_fig_5_1.png}{图 5.1}
+
+其次，又因 $DC \parallel BF$，$\triangle DBF$ 与 $\triangle CBF$ 等积。从中减去 $\triangle BEF$ 的面积，便知 $\triangle DBE$ 与 $\triangle CEF$ 等积。由此推出 $\triangle ABE$ 与 $\triangle CEF$ 等积。
+
+\textbf{[例 2]}\quad 如图 5.2，$\zxswpgram ABCD$ 中，平行于对角线 $BD$ 的一条直线交 $BC$ 边于 $P$，交 $CD$ 边于 $Q$，则 $\triangle ABP$ 与 $\triangle ADQ$ 等积。
+
+\textbf{分析}\quad 本题有三组平行线，故可作三次顶点平移：沿着两条邻边 $AD, AB$ 和沿着对角线 $BD$。
+
+\zxswfig{0.34}{figures/part02_fig_5_2.png}{图 5.2}
+
+\textbf{证明}\quad 连 $PD$，则因 $AD \parallel BP$，$\triangle ABP$ 与 $\triangle DBP$ 等积。再连 $BQ$，由于 $PQ \parallel BD$，$\triangle DBP$ 与 $\triangle DBQ$ 等积。又由于 $AB \parallel DQ$，$\triangle DBQ$ 又与 $\triangle DAQ$ 等积。所以最后得到 $\triangle ABP$ 与 $\triangle DAQ$ 等积。
+
+\textbf{[例 3]}\quad 过 $\triangle ABC$ 底边 $BC$ 上一点 $P$ 作两条直线，将三角形的面积三等分。
+
+\textbf{分析}\quad 如图 5.3，设直线 $PX$ 和 $PY$ 即为所求。$\triangle PXB$ 的面积等于 $\triangle ABC$ 面积 $S$ 的三分之一。由于 $\triangle PXB$ 与 $\triangle PXA$ 的面积之和等于 $\triangle PAB$ 的面积，将 $X$ 点沿 $AP$ 方向平移到 $BP$ 上的点 $M$，那末 $\triangle MAP$ 与 $\triangle XAP$ 等积，因而 $\triangle ABM$ 与 $\triangle BXP$ 等积，即等于 $\triangle ABC$ 面积的三分之一。但 $\triangle ABM$ 与 $\triangle ABC$ 的高相等，所以它们的底边之间有关系 $BM = \frac{1}{3} BC$，故 $M$ 点可作，因而 $PX$ 可作。类似地可作出 $PY$。
+
+\textbf{作法}\quad 将 $BC$ 三等分，设分点为 $M$ 和 $N$。连 $AP$，过 $M$ 和 $N$ 分别作 $AP$ 的平行线，交 $\triangle ABC$ 的另两边于点 $X, Y$。连 $PX, PY$，就得到所求的两条直线。
+
+\zxswfigpair{figures/part02_fig_5_3.png}{图 5.3}{figures/part02_fig_5_4.png}{图 5.4}
+
+注意：当 $P$ 在 $M$ 与 $N$ 之间时，两点 $X$ 和 $Y$ 分别在边 $AB$ 和 $AC$ 上（图 5.3）。当 $P$ 在 $N$ 与 $C$ 之间时，$X$ 和 $Y$ 都在边 $AB$ 上（图 5.4）。当 $P$ 在 $B$ 与 $M$ 之间时，$X$ 和 $Y$ 都在边 $AC$ 上。
+
+现在讨论拼图问题。关于这类问题，有一个重要定理：如果两个多边形的面积相等，就一定能将其中的一个划分成有限多个较小的多边形，用它们拼成另一个多边形。这个定理保证了解的存在性。至于怎样把解答实际找出来，除去机智和毅力而外，还需要正确的计算，下面举两个例子说明这类问题的解法。
+
+\textbf{[例 4]}\quad 史坦因豪斯的《数学万花镜》旧版中有这样的命题：从图 5.5 这样的四块小板，可以拼成一个正方形或者一个正三角形，就看我们是向上面转还是向下面转\footnote{史坦因豪斯《数学万花镜》，裘光明译，开明书店 1951 年版，第 1 页“四块小板”问题。}。
+
+\zxswfig{0.38}{figures/part02_fig_5_5.png}{图 5.5}
+
+这个命题对吗？
+
+\textbf{分析}\quad 解这类问题，必须充分利用已知条件：若两块小板能沿某一边拼合，则这两边必定相等；若几个小多边形拼合时有一公共角顶在大多边形的某条边上，则它们在这公共角顶处的内角之和为一百八十度。利用四块小板向上面转动得到正方形，向下面转动得到正三角形，我们可将四块小板的各边各角都算出来。如果计算结果出现矛盾，就表明命题是错的；如果计算结果恰好相符，就表明命题正确。
+
+\textbf{解}\quad 将图 5.5 中的四块小板标上字母，成为图 5.6。向上面旋转得到正方形，如图 5.7；向下面旋转得正三角形，如图 5.8。
+
+\begin{center}
+\begin{minipage}[b]{0.37\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/part02_fig_5_6.png}\\[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.6}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.29\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/part02_fig_5_7.png}\\[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.7}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.3\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/part02_fig_5_8.png}\\[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.8}
+\end{minipage}
+\end{center}
+\addvspace{4bp}
+
+首先计算四块小板的各个角。从图 5.8 中的 $\triangle ABC$ 为
+正三角形，得 $\angle A = \angle B = \angle C = 60^\circ$，因而这三个角恰好可按图 5.7 方式拼成一个平角. 又从图 5.7 中 $EFGH$ 是正方形，得 $\angle E = \angle F = \angle G = \angle H = 90^\circ$，因而这四个角可以如图 5.8 那样拼合成一个周角. 剩下的几个角，只需满足条件
+\begin{align*}
+\angle ALH + \angle BLG &= \angle BMG + \angle CMF \\
+&= \angle CNF + \angle DNE = \angle NDE + \angle AKH = 180^\circ,
+\end{align*}
+就能同时满足图 5.7 和图 5.8 的要求，成对地拼合成平角. 从这方面看来，“四块小板”的命题似乎是对的.
+
+现在还需计算各条边. 由于图 5.6 的四块小块的直角能象图 5.8 那样拼合起来，所以
+\begin{gather*}
+LH = LG,\quad MG = MF, \\
+NF = NE,\quad DE = KH.
+\end{gather*}
+因此，在图 5.7 中，$L, M, N$ 和 $K$ 是四边形 $EFGH$ 各边的中点. 因而四号小板 $NED$ 是等腰直角三角形，$\angle N = \angle D = 45^\circ$. 又从图 5.7 的拼合方式知道
+\[ AL = BL,\quad BM = CM,\quad AK + NC = ND. \]
+由此知道，图 5.8 中，$L$ 和 $N$ 分别是 $AB$ 和 $BC$ 的中点. 由此可见，若 $\triangle ABC$ 为正三角形，$AK$ 必须等于 $NC$，否则 $\angle MKO$ 与 $\angle LNA$ 就不会相等，而与四号小板为等腰直角三角形的要求矛盾. 从 $AK$ 等于 $NC$，又推出图 5.7 中 $A$ 是 $NK$ 的中点，所以三点 $E, A, G$ 在一直线上，并且正方形 $EFGH$ 的对角线 $EG$ 既垂直于 $NK$，又平分 $\angle MAL$. 结合图 5.8，知道 $EG$ 等于正三角形 $ABC$ 边 $AC$ 上的高. 但是另一方面，从图 5.8 得到（注意 $AK + NC = KN$）
+\[ AC = AK + NC + KN = 2KN, \]
+而从图 5.7 知道，$KN$ 是 $\triangle EFH$ 的中位线，应有
+\[ 2KN = FH, \]
+所以正三角形 $ABC$ 的一边 $AC$ 又应该等于正方形 $EFGH$ 的对角线 $FH$. 于是 $\triangle ABC$ 的一边 $AC$ 和 $AC$ 边上的高都等于正方形 $EFGH$ 的对角线，$\triangle ABC$ 就不可能是正三角形，引出矛盾. 所以“四块小板”的命题是错误的.
+
+事实上，按照“四块小板”问题规定的拼合方式，如果要保证图 5.7 中的四边形 $EFGH$ 是边长为 $a$ 的正方形，图 5.8 中的 $\triangle ABC$ 就不会是正三角形，而是底边 $AC$ 和 $AC$ 边上的高都等于 $\sqrt{2}a$ 的等腰三角形. 反之，如果要保证图 5.8 中的 $\triangle ABC$ 是边长为 $4b$ 的正三角形，那末图 5.8 中
+\[ AK = NC = b,\quad KN = AL = 2b. \]
+记 $\angle KNH = \theta$，那末在 $\triangle ANL$ 中应用正弦定理\footnote{下式分母原书印作 $3b$，与上文边长 $4b$ 及 $KN=2b$ 不一致，照录原书.}，得到
+\[ \frac{\sin\theta}{2b} = \frac{\sin(60^\circ+\theta)}{3b}, \]
+即
+\[ \frac{3}{2}\sin\theta = \frac{\sqrt{3}}{2}\cos\theta + \frac{1}{2}\sin\theta, \]
+由此 $\tg\theta = \dfrac{\sqrt{3}}{2} = 0.86603$，$\theta = 40^\circ 54'$，因而
+\[ \angle KHN = 180^\circ - 2\theta = 98^\circ 12'. \]
+可见这时图 5.7 中的四边形 $EFGH$ 中，$\angle E$ 和 $\angle G$ 等于 $98^\circ 12'$，另两个角等于 $81^\circ 48'$，已经不能是正方形了.
+
+拼图游戏通常只是用眼睛大致看看，并不认真去算. 上面的例子表明，这类问题如不认真计算到底，就可能被视觉的误差欺骗，得出错误的结论.
+
+\textbf{[例 5]}\quad 将图 5.9 中的正方形按图中线条切割成五块小板后再按图 5.10 方式拼合，结果能否得到正三角形？
+
+\zxswfigpair{figures/part02_fig_5_9.png}{图 5.9}{figures/part02_fig_5_10.png}{图 5.10}
+
+在图 5.10 中，四和五这两个字反写，表明图 5.9 中的四号和五号小三角形应该翻转过来，然后才可以拼合到图 5.10 位置.
+
+\textbf{分析}\quad 要能将正方形切割后拼成正三角形，就对切成的五个小三角形的边和角带来很多限制条件，远远超过了确定这些三角形所必需的条件. 我们可分两步来解题：第一步，先从这些限制条件中挑选出尽可能少的一部分，利用它们可以完全确定图 5.9 中各条切割线的作法；第二步，再论证按上述作法切割得到的小三角形能否确实按图 5.10 方式拼合，拼合成的图形是否确实是正三角形.
+
+\textbf{解}\quad 从四号三角形在图 5.9 和图 5.10 中的不同位置，得到
+\[ \triangle CHG \cong \triangle PQM, \]
+因而
+\begin{align*}
+\angle CGH &= \angle PMQ = 60^\circ, \tag{1} \\
+CH &= PQ, \tag{2} \\
+CG &= PM. \tag{3}
+\end{align*}
+又从一号三角形得 $\triangle CGD \cong \triangle NPR$，因而
+\begin{align*}
+CG &= NP, \tag{4} \\
+\angle CGD &= \angle NPR. \tag{5}
+\end{align*}
+从 (3) 式和 (4) 式得 $MP = NP$，所以 $LP$ 是正三角形 $LMN$ 底边 $MN$ 上的中线和高. 因而从 (5) 式又得 $CG \perp GD$.
+
+设正方形边长为 $a$，正三角形边长为 $2b$，则从两形面积相等，得
+\[ a^2 = \frac{1}{2}\cdot 2b \cdot \sqrt{3}\,b. \]
+由此 $a = \sqrt[4]{3}\,b$，因而
+\[ LP = \sqrt{3}\,b = \sqrt[4]{3}\,a = \sqrt{(\sqrt{3}\,a)\cdot a}. \tag{6} \]
+再从五号三角形得 $\triangle DFE \cong \triangle PLQ$，所以
+\begin{align*}
+DF &= PL = \sqrt{(\sqrt{3}\,a)\cdot a}, \tag{7} \\
+DE &= PQ. \tag{8}
+\end{align*}
+根据 (7) 式可确定 $F$ 点，由 (5) 式确定 $G$ 点，(1) 式确定 $H$ 点，(8) 式和 (2) 式联合可确定 $E$ 点. 故得图 5.9 的作图步骤如下.
+
+如图 5.11，以 $C$ 为圆心，$2CD$ 为半径画弧交 $DA$ 延长线于 $X$，则 $DX = \sqrt{3}\,a$. 再以 $DX$ 为直径作半圆，交 $AB$ 边于 $F$，则
+\[ DF = \sqrt{(\sqrt{3}\,a)\cdot a}. \]
+
+\zxswfig{0.32}{figures/part02_fig_5_11.png}{图 5.11}
+
+连 $DF$，作 $CG \perp DF$，垂足为 $G$. 分别以 $C$ 和 $G$ 为圆心，$CG$ 长为半径向 $B$ 点所在一侧画弧，两弧交于点 $Y$. 连 $GY$，交 $BC$ 边于点 $H$. 在 $DA$ 边上截取 $DE = CH$，连 $EF$，就将正方形 $ABCD$ 切割成图 5.9 所示的五个小三角形.
+
+现在验证切得的五个小三角形确实能拼成正三角形.
+
+如图 5.12 所示，首先，从作图得 $DF = \sqrt[4]{3}\,a$. 再从 $\angle CDG = \angle AFD$（同位角），知道直角三角形 $CGD$ 与 $DAF$ 相似，因而
+\[ \frac{CG}{CD} = \frac{DA}{DF}, \]
+由此得
+\[ CG = \frac{CD\cdot DA}{DF} = \frac{a^2}{\sqrt[4]{3}\,a} = \frac{a}{\sqrt[4]{3}}. \]
+
+延长 $FD$ 到 $U$，使 $DU = FG$，并且连结 $CU$，则在直角三角形 $CGU$ 中，两直角边之比为
+\[ \frac{GU}{CG} = \frac{\sqrt[4]{3}\,a}{\dfrac{a}{\sqrt[4]{3}}} = \sqrt{3}, \]
+因而 $\angle GUC = 30^\circ$. 又由作法知
+\[ \angle CGH = 60^\circ, \]
+
+\zxswfig{0.3}{figures/part02_fig_5_12.png}{图 5.12}
+
+因此 $\angle FGH = 30^\circ = \angle GUC$，$GH \parallel CU$. 故可将四边形 $BFGH$ 沿直线 $FD$ 平移，使 $FG$ 落在 $DU$ 位置，$B$ 点落在 $CD$ 上一点 $W$，$H$ 落在 $CU$ 上一点 $V$. 这时 $VW = HB = EA$，$CW = CD - DW = AB - FB = AF$，因而直角三角形 $CVW$ 与 $FEA$ 全等. 这就证明了，一号、二号和三号这三个小三角形可以拼合成一个直角三角形，它包含一个六十度的内角，因而是一个正三角形的一半.
+
+其次，直角三角形 $CWV$ 可由 $FAE$ 平移而得到，所以 $FE \parallel CV$. 上面又证得 $CV \parallel HG$，所以 $FE \parallel HG$. 因而将 $\triangle CHG$ 沿 $CD$ 方向平移，使 $CH$ 落在 $DE$ 位置时，$G$ 点将落在 $FE$ 延长线上的一点 $Z$ 处，因而四号和五号小三角形可拼合成三角形 $FDZ$，它的角 $Z$ 等于 $60^\circ$，$\angle FDZ$ 为直角，并且 $FD = GU$. 所以三角形 $FDZ$ 是正三角形的另外一半.
+
+$\triangle FDZ$ 与 $\triangle UCG$ 同向，将它翻转 $180^\circ$ 后再与 $\triangle UCG$ 拼合，就得到如图 5.10 所示的正三角形. 这就表明，问题的答案是肯定的.
+
+拼图问题不但在面积理论中有重要意义，而且在装饰建筑物时有其实际应用. 拼图又是一种锻炼机智和毅力的智力游戏. 我国民间广泛流传的“七巧板”，就是用正方形的硬纸板按照图 5.13 方式剪成七块小板，然后拼成各种有趣的图形，还有一种类似的智力游戏，叫做“十五巧图”，是将一个正方形的硬纸板按图 5.14 所示剪成十五块小板，然后拼成各种有趣图形. 图 5.15 是用七巧板拼成的图形的例子（上）和用十五巧板拼成的图形的例子（下）.
+
+\zxswfigpair{figures/part02_fig_5_13.png}{图 5.13}{figures/part02_fig_5_14.png}{图 5.14}
+
+\zxswfig{0.74}{figures/part02_fig_5_15.png}{图 5.15}
+
+\zxswsec{六、相似}
+
+将一个图形变到与它相似的图形，这样的变换叫做相似变换. 若将一定点 $O$ 与已知图形 $F$ 上的每一点 $P$ 相连，且在射线 $OP$ 上取点 $Q$，使 $\dfrac{OQ}{OP}$ 为定比，则对应点 $Q$ 组成的图形 $G$ 一定与 $F$ 相似，它们的对应线段平行且有同向. 在这种特殊位置下的一对相似形 $F$ 和 $G$，称为顺位似，$O$ 点叫做它们的外位似中心. 如果不是在射线 $OP$ 上取对应点，而是在 $OP$ 的反向延长线上取对应点 $M$，使 $\dfrac{OM}{OP}$ 为定比，则对应点 $M$ 组成的图形 $\Phi$ 也一定与 $F$ 相似，它们的对应线段平行且反向. 图形 $F$ 和 $\Phi$ 称为逆位似，$O$ 点叫做它们的内位似中心. 顺位似图形和逆位似图形统称为位似形，将一个图形变到它的位似形的特殊相似变换叫做位似变换. 平常我们通过摄影将一张图片缩小，或者放电影时将拷贝上的画面放大到银幕上，就是在进行空间中的位似变换. 因此，一个位似变换可以看成将图形放大或缩小的简单动作，而一个一般的相似变换可看成将图形放缩后再通过对称、平移、旋转等变换搬到任意位置.
+
+在相似变换下，两个互相对应的图形，它们的所有对应角都相等，所有对应线段都成比例，这个定比称为它们的相似比. 两个相似形的面积之比，等于其相似比的平方.
+
+相似变换在解初等数学问题中也有着广泛的应用. 现在将最常见的应用方式归纳成几个法则，分别介绍如下.
+
+\textbf{法则 1}\quad 当问题涉及线段长度和平行（或共线）关系时，可试将一些线段分别变换到其位似形中的对应线段，使相互关系明朗化.
+
+最常见的涉及线段长和平行（或共线）关系的问题如：
+
+1. 关于平行四边形的问题，要证明一双对边平行且相等.
+
+2. 关于线段中点的问题，要研究共线且相等的两条线段.
+
+3. 关于 $n$ 等分线段或将一线段扩大 $n$ 倍的问题，要研究共线的两线段之比.
+
+4. 证明空间两直线相交，可试证它们是一个梯形或平行四边形的两条对角线.
+
+利用位似变换解题时如需作辅助线，往往是作一些平行线，其中特别常用的是作三角形两边中点的连线. 如果问题中已经包含一些平行线，则尽量利用这些现成的平行线构作位似形.
+
+\textbf{[例 1]}\quad 过梯形 $ABCD$ 的对角线交点 $M$ 作底 $AB$ 的平行线，交两腰于 $P$ 和 $Q$，求证
+\[ MP = MQ. \]
+
+\textbf{分析}\quad 如图 6.1，问题中包含三条互相平行的直线 $AB, CD$ 和 $PQ$，利用它们可构成好几对位似三角形，梯形的四个顶点和对角线交点都可作为位似中心. 可尝试先以 $D$ 为位似中心，将 $PM$ 放大成 $AB$，然后以 $C$ 为位似中心，将 $AB$ 缩成 $MQ$，证明一放一缩的倍数相同，因而放大与缩小抵消.
+
+\zxswfig{0.32}{figures/part02_fig_6_1.png}{图 6.1}
+
+\textbf{证明}\quad 从 $\triangle DPM \backsim \triangle DAB$ 得
+\[ \frac{PM}{AB} = \frac{DM}{DB}, \]
+从 $\triangle CMQ \backsim \triangle CAB$ 得
+\[ \frac{MQ}{AB} = \frac{CM}{CA}. \]
+又从 $\triangle MCD \backsim \triangle MAB$ 得
+\[ \frac{DM}{BM} = \frac{CM}{AM}, \]
+应用合比定理得到
+\[ \frac{DM}{DB} = \frac{CM}{CA}, \]
+所以
+\[ \frac{PM}{AB} = \frac{MQ}{AB}, \]
+因而 $PM = MQ$.
+
+\textbf{[例 2]}\quad 证明梯形对角线交点与两腰延长线交点的连线必定平分底边.
+
+\textbf{分析}\quad 如图 6.2，例 1 中已证得 $M$ 是 $PQ$ 的中点. 利用位似变换可将 $PQ$ 变换到底边的位置.
+
+\textbf{证明}\quad 如图 6.2，设梯形两底为 $AB$ 和 $CD$，对角线交点为 $M$，两腰延长线交点为 $N$，直线 $NM$ 交 $AB$ 于 $E$，交 $CD$ 于 $F$. 过 $M$ 作直线平行于 $AB$，交 $AD$ 于 $P$，交 $BC$ 于 $Q$，则从
+\[ \triangle NPM \backsim \triangle NAE \]
+得
+\[ \frac{PM}{AE} = \frac{NM}{NE}, \]
+从 $\triangle NMQ \backsim \triangle NEB$ 得
+\[ \frac{MQ}{EB} = \frac{NM}{NE}, \]
+所以
+\[ \frac{PM}{AE} = \frac{MQ}{EB}. \]
+但由例 1 得 $PM = MQ$，所以 $AE = EB$. 同理 $CF = FD$.
+
+\zxswfig{0.28}{figures/part02_fig_6_2.png}{图 6.2}
+
+\textbf{[例 3]}\quad 证明空间四边形两双对边中点的连线相交，且在交点互相平分.
+
+\textbf{分析}\quad 本题归结为证明空间四边形各边中点连成的四边形是平行四边形. 可试作空间四边形的一条对角线，构成两对位似的三角形.
+
+\zxswfig{0.29}{figures/part02_fig_6_3.png}{图 6.3}
+
+\textbf{证明}\quad 如图 6.3，设空间四边形 $ABCD$ 的各边中点顺次为 $E, F, G, H$. 连 $AC$，则 $EF \parallel AC$，且 $EF = \dfrac{1}{2}AC$；$HG \parallel AC$，$HG = \dfrac{1}{2}AC$. 因而 $EF \parallel HG$ 且 $EF = HG$. 所以 $EFGH$ 是平行四边形，由此推出线段 $EG$ 和 $FH$ 必定相交，且在交点互相平分.
+
+\textbf{[例 4]}\quad 已知边长为 $a$ 的正六边形 $ABCDEF$，只用直尺作出长度为 $\dfrac{a}{2}, \dfrac{a}{3}, \dfrac{a}{4}, \dfrac{a}{5}, \cdots\cdots$ 的线段.
+
+\textbf{分析}\quad 正六边形的三双对边分别平行，且每边长度都是 $a$. 连结每两个相对顶点的对角线都平行于一边，长度为 $2a$，并且恰好以正六边形的中心为其中点. 问题限定只用直尺，不用圆规，因而不能按通常的办法将线段任意等分，但是可充分利用正六边形的有利条件构作许多位似的三角形. 再注意已知图形中有很多条平行线，所以具备了利用位似求得比例线段的有利条件.
+
+\textbf{解}\quad 如图 6.4，连对角线 $AD, BE, CF$，则它们都通过正六边形的中心 $O$，并且正六边形的每三个相邻顶点都与 $O$ 点构成一个边长为 $a$ 的菱形的四个顶点.
+
+\zxswfig{0.31}{figures/part02_fig_6_4.png}{图 6.4}
+
+连 $AC$，交 $OB$ 于 $A_1$，则 $OA_1 = A_1B$，因而
+\[ OA_1 = \frac{1}{2}OB = \frac{a}{2}. \]
+连 $A_1D$，交 $OC$ 于 $A_2$，则
+\[ \frac{CA_2}{OA_2} = \frac{CD}{OA_1} = 2, \]
+所以 $CO = 3A_2O$，即
+\[ OA_2 = \frac{1}{3}OC = \frac{a}{3}. \]
+连 $A_2E$，交 $OD$ 于 $A_3$，则
+\[ \frac{DA_3}{OA_3} = \frac{DE}{OA_2} = 3, \]
+所以 $DO = 4A_3O$，即
+\[ OA_3 = \frac{1}{4}OD = \frac{a}{4}. \]
+如此继续，连 $A_3F$ 交 $OE$ 于 $A_4$，连 $A_4A$ 交 $OF$ 于 $A_5$，可顺次作出线段 $OA_4, OA_5, \cdots$，使得
+\[ OA_n = \frac{a}{n+1}.\quad (n = 1, 2, 3, \cdots) \]
+
+\textbf{法则 2}\quad 若问题涉及过一定点的若干射线，而直接讨论某一图形的形状、大小和位置又有困难，可试以这定点为位似中心，将指定图形作位似变换，转移到便于研究的位置.
+
+\textbf{[例 5]}\quad 求圆 $O$ 外一定点 $M$ 与圆 $O$ 上一点 $A$ 的连线的中点 $B$ 的轨迹.
+
+\zxswfig{0.38}{figures/part02_fig_6_5.png}{图 6.5}
+
+\textbf{解}\quad 如图 6.5，从 $A$ 点到 $B$ 点的变换是以 $M$ 为外位似中心的位似变换，其相似比为
+\[ k = \frac{MB}{MA} = \frac{1}{2}. \]
+$A$ 点描出整个圆 $O$ 时，$B$ 点随之画出圆 $O$ 的位似形，即以 $MO$ 的中点 $Q$ 为圆心的圆，其半径等于圆 $O$ 半径的一半.
+
+\textbf{[例 6]}\quad 已知圆 $O$ 和它的两条半径 $OA, OB$，求作一条弦，使它被半径 $OA$ 和 $OB$ 三等分.
+
+\textbf{分析}\quad 设 $MN$ 为所求作的弦（图 6.6），它与 $OA$ 交于 $P$，与 $OB$ 交于 $Q$，满足 $MP = PQ = QN$. 由对称性知 $OP = OQ$，故可以 $O$ 点为位似中心作位似变换，将 $PQ$ 变到 $AB$. 这时 $M$ 和 $N$ 变为直线 $AB$ 上的点 $C$ 和 $D$，满足 $CA = AB = BD$. 点 $C$ 和 $D$ 很容易作出.
+
+\zxswfig{0.31}{figures/part02_fig_6_6.png}{图 6.6}
+
+\textbf{作法}\quad 将 $AB$ 向两侧延长，在延长线上截取 $AC = AB = BD$. 连 $OC, OD$，分别交圆周于 $M$ 和 $N$，则弦 $MN$ 即为所求.
+
+\textbf{法则 3}\quad 在用对称、平移和旋转法解题的过程中，有时仅
+借助一种变换还不能最后解决问题，往往需要位似变换与它们配合.
+
+\textbf{[例 7]}\quad 以 $\triangle ABC$ 的三边为底边作三个彼此相似的等腰三角形 $BCL, CAM$ 和 $ABN$，使 $\triangle BCL$ 和 $\triangle CAM$ 都在 $\triangle ABC$ 外侧，但 $\triangle ABN$ 是向 $\triangle ABC$ 内侧作的. 求证 $CMNL$ 是平行四边形.
+
+\textbf{分析}\quad 如图 6.7，由于三角形 $BCL$ 和 $ABN$ 是相似的等腰三角形，所以 $\angle CBL = \angle ABN$. 故可将 $\triangle NBL$ 绕 $B$ 点旋转，使 $\angle NBL$ 落在 $\angle ABC$ 的位置.
+
+\zxswfig{0.31}{figures/part02_fig_6_7.png}{图 6.7}
+
+假使这些相似的等腰三角形都是正三角形，那末通过上述旋转之后，$\triangle NBL$ 就会与 $\triangle ABC$ 重合，因而得到 $LN = CA = CM$，类似地得到 $CL = MN$，立刻可推出四边形 $CMNL$ 是平行四边形. 但实际上现在这些等腰三角形未必是正三角形，只能从它们相似，得到
+\[ \frac{CM}{CA} = \frac{BL}{BC} = \frac{BN}{BA}. \tag{1} \]
+因此将 $\triangle NBL$ 绕 $B$ 旋转后，一般说来，我们只能得到一个与 $\triangle ABC$ 位似的 $\triangle BPQ$. 这时再作位似变换，将 $PQ$ 放缩，变到 $CA$，再利用 (1) 式证明 $PQ$ 与 $CM$ 相等，问题便可解决.
+
+以上是探求解题途径时的思路. 通过这一番探索，发现关键在于 $\triangle NBL$ 与 $\triangle ABC$ 相似. 下面叙述解题步骤时，就不必将这曲折思路全部写出，而要设法尽量写得简单些了.
+
+\textbf{证明}\quad 从等腰三角形 $BCL$ 与 $ABN$ 相似，得
+\[ \angle CBL = \angle ABN,\quad \frac{BL}{BC} = \frac{BN}{BA}. \]
+由此推出 $\angle NBL = \angle ABC$，所以
+\[ \triangle NBL \backsim \triangle ABC. \]
+同理
+\[ \triangle ANM \backsim \triangle ABC, \]
+所以
+\[ \triangle NBL \backsim \triangle ANM. \]
+但 $NB = AN$，所以 $\triangle NBL$ 与 $\triangle ANM$ 不但相似，而且全等. 由此得到
+\begin{gather*}
+LN = MA = MC, \\
+MN = LB = LC,
+\end{gather*}
+所以四边形 $CMNL$ 是平行四边形.
+
+\textbf{[例 8]}\quad 如图 6.8，已知相交二直线 $OX, OY$ 及其上各一点 $A, B$，在 $OX$ 上沿 $OA$ 方向顺次取点 $A_1, A_2, A_3, \cdots$，在 $OY$ 上沿 $OB$ 方向顺次取点 $B_1, B_2, B_3, \cdots$，使
+\[ AA_1 = BB_1,\ A_1A_2 = B_1B_2,\ A_2A_3 = B_2B_3,\ \cdots. \]
+再取线段 $AB, A_1B_1, A_2B_2, \cdots$ 的中点 $M, M_1, M_2, \cdots$，证明这些中点都在一条直线上.
+
+\textbf{分析}\quad 如果 $OA = OB$，由对称性立刻知道各中点都在 $\angle AOB$ 的分角线上.
+
+如果 $OA \neq OB$，则可保持直线 $OY$ 不动，而使直线 $OX$ 沿着它自己平行移动，让 $A$ 点的新位置到 $O$ 的距离等于 $OB$，以便应用 $OA = OB$ 情形的简单结论. 对于每个线段 $A_kB_k$，其一端 $B_k$ 不动，另一端 $A_k$ 平移一个固定距离 $d$，那末由位似变换知道其中点 $M_k$ 必沿同一方向平移距离 $d/2$，可见诸 $M_k$ 应在 $\angle AOB$ 的分角线平移所得的某直线上.
+
+\zxswfig{0.36}{figures/part02_fig_6_8.png}{图 6.8}
+
+\textbf{证明}\quad 记 $A = A_0, B = B_0, M = M_0$. 若 $OA = OB$，则 $OA_k = OB_k\ (k = 0, 1, 2, 3, \cdots)$，因而由对称性，诸中点 $M_k$ 都在 $\angle AOB$ 的分角线 $OZ$ 上.
+
+若 $OA \neq OB$，则在射线 $OA$ 上取点 $C = C_0$，使得 $OC = OB$. 将直线 $OX$ 沿 $AC$ 方向平移，使 $A$ 落到 $C$ 处，而设 $A_k$ 落到 $C_k$，$k = 1, 2, 3, \cdots$（图 6.8）. 于是成立等式 $OC_k = OB_k$，因而由对称性，诸线段 $B_kC_k$ 的中点 $N_k$ 都在 $\angle BOA$ 的分角线 $OZ$ 上. 但由 $\triangle B_kA_kC_k$ 得到
+\[ M_kN_k \parallel A_kC_k,\quad M_kN_k = \frac{1}{2}A_kC_k, \]
+所以对于 $k = 0, 1, 2, \cdots$，都有
+\[ M_kN_k \parallel AC,\quad M_kN_k = \frac{1}{2}AC. \]
+因此，将直线 $OZ$ 沿 $CA$ 方向平移至直线 $l$，使 $N$ 点落到 $M$ 的位置（即过 $M$ 作 $l \parallel OZ$），则每个中点 $M_k$ 都在直线 $l$ 上，这正是所需证明的.
+
+% <<<PART_END>>>

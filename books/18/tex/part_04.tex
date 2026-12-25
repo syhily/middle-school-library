@@ -1,0 +1,305 @@
+% <<<PART_START>>> book=17 part=part_04 pdf=71-88
+
+\zxswsec{2. 向量的坐标表示}
+
+三个不共面的单位向量可以组成空间向量的一组基底。为了简便，我们常常选取三个互相垂直的单位向量作为空间向量的一组基底。有了一组基底 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$，就可以把任意一个空间向量表示成 $l\boldsymbol{i}+m\boldsymbol{j}+n\boldsymbol{k}$ 的形式。这样，就可以有空间向量的坐标表示。
+
+为了说明空间向量的坐标表示，我们先来介绍空间直角坐标系。
+
+取三条相交于一点而互相垂直的直线（图 2·13）。把它们的交点 $O$ 作为原点，在这三条直线上取定长度单位和正方向，作成 $x$ 轴、$y$ 轴、$z$ 轴。这样，就建立了空间直角坐标系的坐标轴。
+
+\zxswfig{0.3}{figures/p0071_078_399.png}{图 2·13}
+
+哪一条直线叫 $x$ 轴，哪一条叫 $y$ 轴，哪一条叫 $z$ 轴，通常要使 $x$ 轴、$y$ 轴、$z$ 轴构成一个右手系。什么是右手系呢？就是说，使右手的四指沿 $x$ 轴的正方向转到 $y$ 轴的正方向握住 $z$ 轴时，拇指正好沿着 $z$ 轴的正方向（图 2·14）。
+
+\zxswfig{0.2}{figures/p0071_608_668.png}{图 2·14}
+
+如图 2·13 的 $x$ 轴、$y$ 轴、$z$ 轴构成一个右手系，就是说，是按右手系的法则来取名的。而如图 2·15 的 $x$ 轴、$y$ 轴、$z$ 轴，就不是按右手系的法则来取名的。（请自己用右手握 $z$ 轴，使四指沿 $x$ 轴的正方向转到 $y$ 轴的正方向，看拇指是不是沿着 $z$ 轴的正方向。再用左手试一试！）
+
+\zxswfig{0.24}{figures/p0072_661_149.png}{图 2·15}
+
+这本小册子中的空间直角坐标系，都是用右手系取名的。
+
+$x$ 轴和 $y$ 轴设想是画在水平平面上的，$x$ 轴的正方向是从后向前（图 2·13），$y$ 轴的正方向是从左至右；$z$ 轴设想是画成铅直方向的，$z$ 轴的正方向是从下往上。
+
+$x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴所确定的平面叫做 $x$-$z$ 平面，$y$ 轴和 $z$ 轴所确定的平面叫做 $y$-$z$ 平面。这三个平面叫做坐标平面。
+
+容易看到，$z$ 轴垂直于 $x$-$y$ 平面。同样，$y$ 轴垂直于 $x$-$z$ 平面，$x$ 轴垂直于 $y$-$z$ 平面。
+
+\zxswfig{0.3}{figures/p0072_164_579.png}{图 2·16}
+
+三个坐标平面也互相垂直。就是说，$x$-$y$ 平面垂直于 $x$-$z$ 平面，$x$-$y$ 平面垂直于 $y$-$z$ 平面，$x$-$z$ 平面也垂直于 $y$-$z$ 平面（图 2·16）。
+
+有了空间直角坐标系，就可以确定空间一点的坐标。设有空间任意一点 $P$（图 2·17）。过 $P$ 作平面平行于 $y$-$z$ 平面，这个平面和 $x$ 轴相交于 $P_{x}$；又作平面平行于 $x$-$z$ 平面，交 $y$ 轴于 $P_{y}$；作平面平行于 $x$-$y$ 平面，交 $z$ 轴于 $P_{z}$。那么 $P_{x}$ 在 $x$ 轴上有坐标 $x$，$P_{y}$ 在 $y$ 轴上有坐标 $y$，$P_{z}$ 在 $z$ 轴上有坐标 $z$（$x$ 轴、$y$ 轴、$z$ 轴本身都是数轴）。这三个坐标合起来，就作为 $P$ 点对于空间直角坐标系 $O$-$xyz$ 的坐标。就是说，$P$ 点对于坐标系 $O$-$xyz$ 的坐标是 $P(x, y, z)$。
+
+\zxswfigpair{figures/p0073_156_105.png}{图 2·17}{figures/p0073_518_123.png}{图 2·18}
+
+例如，设 $P_{x}$ 在 $x$ 轴上的坐标是 $x=3$，$P_{y}$ 在 $y$ 轴上的坐标是 $y=4$，$P_{z}$ 在 $z$ 轴上的坐标是 $z=2$（图 2·18），那么 $P$ 点的坐标就是 $P(3, 4, 2)$。
+
+经过 $P$ 点所作的三个平面和三个坐标平面组成一个平行六面体。由于垂直关系，这个平行六面体实际上是一个长方体。因此经过 $P$ 点而和 $x$-$y$ 平面相交的那条棱 $PP'$（图 2·17）垂直于 $x$-$y$ 平面。由此可以看到空间直角坐标和平面直角坐标的关系。$P$ 点的空间直角坐标如果是 $(x, y, z)$，那么其中的 $x$，$y$ 实际上就是 $P$ 点在 $x$-$y$ 平面上的射影 $P'$ 点关于 $xOy$ 系的平面直角坐标，而其中的 $z$ 就是 $P$ 点关于 $x$-$y$ 平面的相对高度。例如，在图 2·18 中，$P$ 点在 $x$-$y$ 平面上的射影 $P'$ 点关于平面直角坐标系 $xOy$ 的平面直角坐标是 $P'(3, 4)$，而 $P$ 点关于 $x$-$y$ 平面的相对高度是 $P'P=2$，于是 $P$ 点关于空间直角坐标系 $O$-$xyz$ 的空间直角坐标是 $P(3, 4, 2)$。
+
+一点的空间直角坐标 $x$、$y$、$z$ 可正可负，也可为零。容易看到（图 2·17），如果 $P_{x}$ 在 $y$-$z$ 平面的后面，那么 $P$ 点的 $x$ 坐标是负的；如果 $P_{y}$ 在 $x$-$z$ 平面的左边，那么 $P$ 点的 $y$ 坐标是负的；如果 $P_{z}$ 在 $x$-$y$ 平面的下面，那么 $P$ 点的 $z$ 坐标是负的。
+
+介绍了空间直角坐标系，我们再来看空间向量的坐标表示。
+
+在空间直角坐标系 $O$-$xyz$ 的 $x$ 轴、$y$ 轴、$z$ 轴上分别取单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$，作成空间向量的一组互相垂直的基底（图 2·19）。对于一个空间向量 $\overrightarrow{OA}$，把它按这组基底 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 进行分解，如果结果是
+\[\begin{aligned}\overrightarrow{OA}&=\overrightarrow{OA}_{1}+\overrightarrow{OA}_{2}+\overrightarrow{OA}_{3}\\&=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k},\end{aligned}\]
+那么我们就说向量 $\overrightarrow{OA}$ 的坐标表示是 $(a_{1}, a_{2}, a_{3})$。
+
+\zxswfig{0.32}{figures/loc_p0074_540_366.png}{图 2·19}
+
+在第一章第 5 节中我们看到，一个平面向量的坐标表示，实际上就是用有顺序的两个数来表示一个平面向量。在这里同样可以看到，一个空间向量的坐标表示，实际上也就是用有顺序的三个数来表示一个空间向量。当然，还应当伴随着相应的运算法则。
+
+和平面向量相仿，还容易看到，一个空间向量的坐标表示就是以原点 $O$ 为这个向量的起点时，它的终点的坐标。例如，以 $O$ 为起点的向量 $\overrightarrow{OP}$ 的坐标表示是 $(3, 5, -7)$ 时，它的终点 $P$ 的坐标就是 $P(3, 5, -7)$；又如，以 $O$ 为起点的向量 $\overrightarrow{OQ}$，如果它的终点 $Q$ 的坐标是 $Q(8, -6, 0)$ 时，那么向量 $\overrightarrow{OQ}$ 的坐标表示就是 $(8, -6, 0)$。
+
+知道了一个向量的坐标表示，就很容易求得它的长度（即大小）。
+
+在图 2·19 中，如果向量 $\overrightarrow{OA}$ 的坐标表示是 $(a_{1}, a_{2}, a_{3})$，即
+\[\overrightarrow{OA}=\overrightarrow{OA}_{1}+\overrightarrow{OA}_{2}+\overrightarrow{OA}_{3}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k},\]
+那么因为一个长方体的对角线长度的平方等于它的交于一点的三条棱长度的平方和，所以有
+\[|\overrightarrow{OA}|^{2}=|\overrightarrow{OA}_{1}|^{2}+|\overrightarrow{OA}_{2}|^{2}+|\overrightarrow{OA}_{3}|^{2},\]
+即有（$\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 为单位向量）：
+\[|\overrightarrow{OA}|^{2}=a_{1}^{2}+a_{2}^{2}+a_{3}^{2}.\]
+由于 $|\overrightarrow{OA}|$ 是非负值，故有
+\[|\overrightarrow{OA}|=\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}. \tag{①}\]
+这就是已知空间向量的坐标表示求它的长度的公式。
+
+一个向量的长度也叫做这个向量的模。
+
+一个向量与 $x$ 轴、$y$ 轴、$z$ 轴的正方向所成的角叫做这个向量的方向角。如在图 2·19 中，向量 $\overrightarrow{OA}$ 的方向角是 $\angle xOA$、$\angle yOA$、$\angle zOA$。一个向量的方向角大于或等于 $0^{\circ}$ 而小于或等于 $180^{\circ}$。
+
+在图 2·19 中，由于 $OA_{1}\perp$ 平面 $AA_{1}$，所以 $OA_{1}\perp AA_{1}$，就是说，$\triangle AA_{1}O$ 是直角三角形，其中 $\angle AA_{1}O$ 是直角。因此 $\cos xOA=\cos A_{1}OA=\dfrac{|\overrightarrow{OA}_{1}|}{|\overrightarrow{OA}|}$。由此可知，已知空间向量的坐标表示是 $(a_{1}, a_{2}, a_{3})$，它的方向角是 $\alpha$、$\beta$、$\gamma$，那么有
+\[\begin{cases}\cos\alpha=\dfrac{a_{1}}{|\overrightarrow{OA}|},\\[6pt]\cos\beta=\dfrac{a_{2}}{|\overrightarrow{OA}|},\\[6pt]\cos\gamma=\dfrac{a_{3}}{|\overrightarrow{OA}|},\end{cases}\tag{②}\]
+其中 $|\overrightarrow{OA}|=\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}$。这就是已知空间向量的坐标表示求它的方向角的余弦的公式。
+
+一个向量的方向角的余弦，我们叫做这个向量的方向余弦。
+
+公式②是对 $a_{1}$、$a_{2}$、$a_{3}$ 是正数时证明的。当 $a_{1}$ 或 $a_{2}$ 或 $a_{3}$ 是零或负数时，可以证明公式②仍然成立。这时，有些方向角是直角或钝角，有些方向余弦是零或负数。前已提到，对于一个向量的方向角 $\alpha$、$\beta$、$\gamma$，有
+\[0^{\circ}\leqslant\alpha\leqslant180^{\circ},\quad 0^{\circ}\leqslant\beta\leqslant180^{\circ},\quad 0^{\circ}\leqslant\gamma\leqslant180^{\circ}.\]
+由公式②，可得
+\[\cos^{2}\alpha+\cos^{2}\beta+\cos^{2}\gamma=\frac{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}{|\overrightarrow{OA}|^{2}},\]
+而
+\[|\overrightarrow{OA}|^{2}=a_{1}^{2}+a_{2}^{2}+a_{3}^{2},\]
+故有
+\[\cos^{2}\alpha+\cos^{2}\beta+\cos^{2}\gamma=1. \tag{③}\]
+这是一个向量的三个方向余弦间的一个重要关系式。
+
+例 1　已知向量 $\overrightarrow{OA}$ 的长度为 $|\overrightarrow{OA}|=10$，它的两个方向余弦为 $\cos\alpha=\dfrac{2}{5}$，$\cos\beta=\dfrac{1}{\sqrt{5}}$。求它的坐标表示及三个方向角 $\alpha$、$\beta$、$\gamma$。
+
+解　把 $\cos\alpha=\dfrac{2}{5}$，$\cos\beta=\dfrac{1}{\sqrt{5}}$ 代入公式③，有
+\[\frac{4}{25}+\frac{1}{5}+\cos^{2}\gamma=1.\]
+由此可得
+\[\cos^{2}\gamma=\frac{16}{25},\]
+\[\therefore\ \cos\gamma=\pm\frac{4}{5}.\]
+由公式②，有
+\[a_{1}=|\overrightarrow{OA}|\cos\alpha,\quad a_{2}=|\overrightarrow{OA}|\cos\beta,\quad a_{3}=|\overrightarrow{OA}|\cos\gamma.\]
+当 $\cos\gamma=\dfrac{4}{5}$ 时，
+\[a_{1}=10\times\frac{2}{5}=4,\quad a_{2}=10\times\frac{1}{\sqrt{5}}=2\sqrt{5},\]
+\[a_{3}=10\times\frac{4}{5}=8.\]
+\[\alpha=66^{\circ}25',\quad \beta=63^{\circ}26',\quad \gamma=36^{\circ}52'.\]
+当 $\cos\gamma=-\dfrac{4}{5}$ 时，
+\[a_{1}=10\times\frac{2}{5}=4,\quad a_{2}=10\times\frac{1}{\sqrt{5}}=2\sqrt{5},\]
+\[a_{3}=10\times\left(-\frac{4}{5}\right)=-8.\]
+\[\alpha=66^{\circ}25',\quad \beta=63^{\circ}26',\quad \gamma=143^{\circ}8'.\]
+
+和平面向量一样，知道了两个空间向量的坐标表示分别是 $\overrightarrow{OA}=(a_{1}, a_{2}, a_{3})$，$\overrightarrow{OB}=(b_{1}, b_{2}, b_{3})$，那么就可知道它们的和的坐标表示是
+\[\overrightarrow{OA}+\overrightarrow{OB}=(a_{1}+b_{1},\ a_{2}+b_{2},\ a_{3}+b_{3});\]
+它们的差的坐标表示是
+\[\overrightarrow{OA}-\overrightarrow{OB}=(a_{1}-b_{1},\ a_{2}-b_{2},\ a_{3}-b_{3}).\]
+
+又当一个向量 $\overrightarrow{AB}$ 的起点是 $A(a_{1}, a_{2}, a_{3})$，终点是 $B(b_{1}, b_{2}, b_{3})$ 时（图 2·20），这个向量 $\overrightarrow{AB}$ 可以看成是 $\overrightarrow{OB}-\overrightarrow{OA}$，而因 $\overrightarrow{OB}$ 的坐标表示是 $(b_{1}, b_{2}, b_{3})$，$\overrightarrow{OA}$ 的坐标表示是 $(a_{1}, a_{2}, a_{3})$，所以 $\overrightarrow{AB}$ 的坐标表示就是 $(b_{1}-a_{1}, b_{2}-a_{2}, b_{3}-a_{3})$。
+
+\zxswfig{0.26}{figures/p0078_643_412.png}{图 2·20}
+
+如果一个向量 $\overrightarrow{OA}$ 的坐标表示是 $(a_{1}, a_{2}, a_{3})$，那么用一个正数 $k$ 乘这个向量，得向量 $k\overrightarrow{OA}$，它的坐标表示是 $(ka_{1}, ka_{2}, ka_{3})$，这是一个向量，方向和向量 $\overrightarrow{OA}$ 的方向相同，长度是向量 $\overrightarrow{OA}$ 的长度的 $k$ 倍；用零乘向量 $\overrightarrow{OA}$，就得零向量 $\boldsymbol{0}=(0, 0, 0)$；用一个负数 $k$ 乘向量 $\overrightarrow{OA}$，就得向量 $k\overrightarrow{OA}$，它的坐标表示是 $(ka_{1}, ka_{2}, ka_{3})$，这是一个向量，方向和向量 $\overrightarrow{OA}$ 的方向相反，长度是向量 $\overrightarrow{OA}$ 的长度的 $|k|$ 倍。
+
+例 2　已知向量 $\overrightarrow{AB}$ 的起点 $A$ 的坐标是 $A(3, -4, 2)$，终点 $B$ 的坐标是 $B(-5, 0, 8)$，求向量 $\overrightarrow{AB}$ 的长度和方向角 $\alpha$、$\beta$、$\gamma$。
+
+解　向量 $\overrightarrow{AB}$ 的坐标表示是 $(-5-3, 0-(-4), 8-2)$，即 $(-8, 4, 6)$。它的长度是
+\[|\overrightarrow{AB}|=\sqrt{(-8)^{2}+4^{2}+6^{2}}=2\sqrt{29};\]
+它的方向余弦是
+\[\begin{gathered}\cos\alpha=\frac{-8}{2\sqrt{29}}=\frac{-4}{\sqrt{29}},\\\cos\beta=\frac{4}{2\sqrt{29}}=\frac{2}{\sqrt{29}},\\\cos\gamma=\frac{6}{2\sqrt{29}}=\frac{3}{\sqrt{29}},\end{gathered}\]
+它的方向角是
+\[\alpha=137^{\circ}58'8'',\quad \beta=68^{\circ}11'55'',\quad \gamma=56^{\circ}8'44''.\]
+
+例 3　已知作用于一点 $O$ 的四个力（单位为牛顿）分别是
+\[\begin{gathered}\boldsymbol{f}_{1}=(3, 8, -4),\quad \boldsymbol{f}_{2}=(-2, 0, 7),\\\boldsymbol{f}_{3}=(-5, -4, 9),\quad \boldsymbol{f}_{4}=(10, -6, 8).\end{gathered}\]
+求它们的合力 $\boldsymbol{f}$ 的大小。
+
+解
+\[\begin{aligned}\boldsymbol{f}&=\boldsymbol{f}_{1}+\boldsymbol{f}_{2}+\boldsymbol{f}_{3}+\boldsymbol{f}_{4}\\&=(3-2-5+10,\ 8+0-4-6,\ -4+7+9+8)\\&=(6, -2, 20).\end{aligned}\]
+\[|\boldsymbol{f}|=\sqrt{6^{2}+(-2)^{2}+20^{2}}=2\sqrt{110}\approx20.98\text{（牛顿）}.\]
+即这四个力的合力 $\boldsymbol{f}$ 的大小约是 20.98 牛顿。
+
+例 4　已知 $A$、$B$ 两点的坐标分别是 $A(a_{1}, a_{2}, a_{3})$、$B(b_{1}, b_{2}, b_{3})$，$P$ 点把线段 $AB$ 分成 $\dfrac{AP}{PB}=\dfrac{m}{n}$ 的比，求 $P$ 点的坐标（图 2·21）。
+
+\zxswfig{0.3}{figures/loc_p0080_578_177.png}{图 2·21}
+
+解　向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 的坐标表示分别为 $(a_{1}, a_{2}, a_{3})$ 和 $(b_{1}, b_{2}, b_{3})$。向量 $\overrightarrow{AB}=\overrightarrow{OB}-\overrightarrow{OA}$ 的坐标表示为 $(b_{1}-a_{1}, b_{2}-a_{2}, b_{3}-a_{3})$。
+\[\begin{aligned}\overrightarrow{OP}&=\overrightarrow{OA}+\overrightarrow{AP}\\&=\overrightarrow{OA}+\frac{m}{m+n}\overrightarrow{AB}\\&=(a_{1}, a_{2}, a_{3})+\frac{m}{m+n}(b_{1}-a_{1}, b_{2}-a_{2}, b_{3}-a_{3})\\&=\frac{1}{m+n}(na_{1}+mb_{1},\ na_{2}+mb_{2},\ na_{3}+mb_{3}).\end{aligned}\]
+所以 $P$ 点的坐标是
+\[\left(\frac{na_{1}+mb_{1}}{m+n},\ \frac{na_{2}+mb_{2}}{m+n},\ \frac{na_{3}+mb_{3}}{m+n}\right).\]
+在上例中，如果 $m=n$，那么就得 $AB$ 的中点 $P$ 的坐标是
+\[\left(\frac{a_{1}+b_{1}}{2},\ \frac{a_{2}+b_{2}}{2},\ \frac{a_{3}+b_{3}}{2}\right).\]
+
+例 5　设 $\boldsymbol{a}=(3, -2, 1)$，$\boldsymbol{b}=(-1, 1, -2)$，$\boldsymbol{c}=(2, 1, -3)$，$\boldsymbol{p}=(11, -6, 5)$。求把 $\boldsymbol{p}$ 写成 $l\boldsymbol{a}+m\boldsymbol{b}+n\boldsymbol{c}$ 的形式。
+
+解
+\[l\boldsymbol{a}+m\boldsymbol{b}+n\boldsymbol{c}=(3l-m+2n,\ -2l+m+n,\ l-2m-3n).\]
+把 $\boldsymbol{p}$ 写成 $l\boldsymbol{a}+m\boldsymbol{b}+n\boldsymbol{c}$ 的形式，就有
+\[\begin{cases}3l-m+2n=11,\\-2l+m+n=-6,\\l-2m-3n=5.\end{cases}\]
+由此解得 $l=2$，$m=-3$，$n=1$。
+
+因此，$\boldsymbol{p}$ 可以写成
+\[\boldsymbol{p}=2\boldsymbol{a}-3\boldsymbol{b}+\boldsymbol{c}.\]
+
+\zxswsub{练习题九}
+
+1. $x$ 轴上的单位向量 $\boldsymbol{i}$，$y$ 轴上的单位向量 $\boldsymbol{j}$，$z$ 轴上的单位向量 $\boldsymbol{k}$，它们的坐标表示各是什么？
+
+2. 一个向量 $\overrightarrow{OA}$ 的坐标表示是 $(25, 36, 48)$，求它的长度、方向余弦和方向角。
+
+3. 已知 $\boldsymbol{a}=(-1, 1, -4)$，$\boldsymbol{b}=(3, -5, 8)$，求 $\boldsymbol{a}+\boldsymbol{b}$ 和 $\boldsymbol{a}-\boldsymbol{b}$ 的长度。
+
+4. 已知 $\boldsymbol{a}=(16, -15, 12)$，求与它平行，方向相反，长度为 75 的向量的坐标表示。
+
+5. 一个向量 $\overrightarrow{OA}$ 的方向余弦有下列数值，那么这个向量的位置有什么特点？
+
+（1）$\cos\alpha=0$；
+
+（2）$\cos\alpha=1$；
+
+（3）$\cos\alpha=-1$；
+
+（4）$\cos\alpha=0$，$\cos\beta=0$。
+
+6. 一个向量的长度是 6，它的三个方向余弦分别是 $\cos\alpha=\dfrac{1}{2}$，$\cos\beta=-\dfrac{2}{3}$，$\cos\gamma=\dfrac{\sqrt{11}}{6}$。求它的三个方向角及坐标表示。设这个向量的起点是原点，求它的终点的坐标。
+
+7. 一个向量的三个方向角 $\alpha$、$\beta$、$\gamma$ 相等，求这三个方向角。
+
+8. 三个力（以牛顿为单位）$\boldsymbol{f}_{1}=8\boldsymbol{i}-5\boldsymbol{j}+4\boldsymbol{k}$，$\boldsymbol{f}_{2}=14\boldsymbol{i}-\boldsymbol{j}+22\boldsymbol{k}$，$\boldsymbol{f}_{3}=2\boldsymbol{i}-3\boldsymbol{j}+6\boldsymbol{k}$ 作用于同一点，求它们的平衡力的大小和方向角。
+
+9. 一个向量 $\overrightarrow{AB}$ 的长度是 15，它的三个方向余弦是 $\cos\alpha=\dfrac{2\sqrt{29}}{15}$，$\cos\beta=\dfrac{1}{5}$，$\cos\gamma=\dfrac{2}{3}$。
+
+（1）已知这个向量的起点的坐标是 $A(6, 8, -4)$，求它的终点 $B$ 的坐标；
+
+（2）已知这个向量的终点的坐标是 $B(-2, 0, 5)$，求它的起点 $A$ 的坐标。
+
+10. 一个四边形 $ABCD$ 的四个顶点的坐标是 $A(4, 0, 3)$、$B(2, 3, 0)$、$C(0, 2, -1)$、$D(4, -4, 5)$，求证这个四边形是梯形。
+
+11. 四点的坐标是 $A(a_{1}, a_{2}, a_{3})$、$B(b_{1}, b_{2}, b_{3})$、$C(c_{1}, c_{2}, c_{3})$、$D(d_{1}, d_{2}, d_{3})$。$A$、$B$ 的中点是 $E$，从 $E$ 到 $C$ 三分之一处的点是 $F$，从 $F$ 到 $D$ 四分之一处的点是 $G$。求 $G$ 点的坐标。
+
+12. 设有向量 $\boldsymbol{a}=(4, 2, 2)$、$\boldsymbol{b}=(2, 2, 4)$、$\boldsymbol{c}=(6, 4, 2)$，求把 $x$ 轴、$y$ 轴、$z$ 轴上的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$ 分别用数乘 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 的和表示。
+
+\zxswsec{3. 向量的数量积}
+
+我们知道，像平面向量有加减和数乘一样，空间向量也有加减和数乘。
+
+\zxswfig{0.24}{figures/p0083_048_380.png}{图 2·22}
+
+平面向量有数量积，空间向量也有数量积。
+
+数量积是对两个向量来说的，所以空间向量的数量积实际上就是平面向量的数量积，它的意义和记法都和平面向量的数量积相同。就是说，向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的数量积 $\boldsymbol{a}\cdot\boldsymbol{b}$ 就是它们的长度 $|\boldsymbol{a}|$ 和 $|\boldsymbol{b}|$ 以及它们的夹角的余弦 $\cos\theta$ 的积（图 2·22），即
+\[\boldsymbol{a}\cdot\boldsymbol{b}=|\boldsymbol{a}||\boldsymbol{b}|\cos\theta.\]
+
+这里仍要注意所用的乘号。$\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的数量积要写成 $\boldsymbol{a}\cdot\boldsymbol{b}$ 而不能写成 $\boldsymbol{a}\times\boldsymbol{b}$。$\boldsymbol{a}\times\boldsymbol{b}$ 表示的，不是 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的数量积，而是下节所要说的向量积。因此，向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 相乘，得到数量积 $\boldsymbol{a}\cdot\boldsymbol{b}$ 时，这样的乘法叫做向量的“点乘”。如果得到的是下节所讲的 $\boldsymbol{a}\times\boldsymbol{b}$，那么这样的乘法，叫做向量的“叉乘”。
+
+\zxswfig{0.22}{figures/loc_p0083_538_774.png}{图 2·23}
+
+数量积的实际意义仍然可以用一个力经过一个移动所作的功来说明。如图 2·23，一个力 $\boldsymbol{f}$ 经过一个移动 $\boldsymbol{s}$ 所作的功是
+\[\boldsymbol{f}\cdot\boldsymbol{s},\quad \text{即}\quad |\boldsymbol{f}||\boldsymbol{s}|\cos\theta.\]
+
+向量的点乘有下面的性质：
+
+（i）点乘适合交换律，即
+\[\boldsymbol{a}\cdot\boldsymbol{b}=\boldsymbol{b}\cdot\boldsymbol{a};\]
+
+（ii）点乘并不适合结合律；
+
+（iii）点乘适合关于加法的分配律，即
+\[(\boldsymbol{a}+\boldsymbol{b})\cdot\boldsymbol{c}=\boldsymbol{a}\cdot\boldsymbol{c}+\boldsymbol{b}\cdot\boldsymbol{c};\]
+
+（iv）点乘与数乘可以像下面这样结合：
+\[(h\boldsymbol{a})\cdot\boldsymbol{b}=\boldsymbol{a}\cdot(h\boldsymbol{b})=h(\boldsymbol{a}\cdot\boldsymbol{b}).\]
+
+此外，向量的数量积还有一个重要的性质：两个非零向量 $\boldsymbol{a}$、$\boldsymbol{b}$ 的数量积等于零，是这两个向量互相垂直的充要条件。这个性质可用下式表示：
+\[\boldsymbol{a}\cdot\boldsymbol{b}=0\Leftrightarrow\boldsymbol{a}\perp\boldsymbol{b},\]
+其中 $\boldsymbol{a}$、$\boldsymbol{b}$ 是非零向量。
+
+以上这些性质都在前面已经介绍过，请读者回看一下第一章第 6 节即可。
+
+例 1　已知向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的长度分别是 $|\boldsymbol{a}|=1$，$|\boldsymbol{b}|=\sqrt{3}$，它们之间的夹角是 $30^{\circ}$。计算向量 $\boldsymbol{a}+\boldsymbol{b}$ 和 $\boldsymbol{a}-\boldsymbol{b}$ 之间的夹角 $\alpha$。
+
+解　由题设可知：
+\[\boldsymbol{a}\cdot\boldsymbol{a}=|\boldsymbol{a}|^{2}=1,\quad \boldsymbol{b}\cdot\boldsymbol{b}=|\boldsymbol{b}|^{2}=3,\]
+\[\boldsymbol{a}\cdot\boldsymbol{b}=1\times\sqrt{3}\times\cos30^{\circ}=\frac{3}{2}.\]
+因此
+\[\begin{aligned}\cos\alpha&=\frac{(\boldsymbol{a}+\boldsymbol{b})\cdot(\boldsymbol{a}-\boldsymbol{b})}{\sqrt{(\boldsymbol{a}+\boldsymbol{b})\cdot(\boldsymbol{a}+\boldsymbol{b})}\sqrt{(\boldsymbol{a}-\boldsymbol{b})\cdot(\boldsymbol{a}-\boldsymbol{b})}}\\&=\frac{|\boldsymbol{a}|^{2}-|\boldsymbol{b}|^{2}}{\sqrt{|\boldsymbol{a}|^{2}+2\boldsymbol{a}\cdot\boldsymbol{b}+|\boldsymbol{b}|^{2}}\sqrt{|\boldsymbol{a}|^{2}-2\boldsymbol{a}\cdot\boldsymbol{b}+|\boldsymbol{b}|^{2}}}\\&=\frac{1-3}{\sqrt{1+2\times\dfrac{3}{2}+3}\sqrt{1-2\times\dfrac{3}{2}+3}}\\&=\frac{-2}{\sqrt{7}}.\end{aligned}\]
+由此可得 $\alpha=139^{\circ}6'$。就是说，所求的向量 $\boldsymbol{a}+\boldsymbol{b}$ 和 $\boldsymbol{a}-\boldsymbol{b}$ 之间的夹角 $\alpha$ 是 $139^{\circ}6'$。
+
+例 2　在平面 $\alpha$ 内有两个向量 $\overrightarrow{OA}$ 和 $\overrightarrow{OB}$，它们的长度相等。向量 $\overrightarrow{OC}$ 在平面 $\alpha$ 外。$\overrightarrow{OC}$ 与 $\overrightarrow{OA}$ 的夹角等于 $\overrightarrow{OC}$ 与 $\overrightarrow{OB}$ 的夹角，都是 $\theta$（图 2·24）。求证
+\[\overrightarrow{OC}\perp\overrightarrow{AB}.\]
+
+\zxswfig{0.32}{figures/part04_p085_fig224.png}{图 2·24}
+
+证明　要证明 $\overrightarrow{OC}\perp\overrightarrow{AB}$，只要证明 $\overrightarrow{OC}$ 与 $\overrightarrow{AB}$ 的数量积等于零就可以了。
+\[\begin{aligned}\overrightarrow{OC}\cdot\overrightarrow{AB}&=\overrightarrow{OC}\cdot(\overrightarrow{OB}-\overrightarrow{OA})\\&=\overrightarrow{OC}\cdot\overrightarrow{OB}-\overrightarrow{OC}\cdot\overrightarrow{OA}\\&=|\overrightarrow{OC}||\overrightarrow{OB}|\cos\theta-|\overrightarrow{OC}||\overrightarrow{OA}|\cos\theta.\end{aligned}\]
+由题设 $|\overrightarrow{OA}|=|\overrightarrow{OB}|$，所以由上式得 $\overrightarrow{OC}\cdot\overrightarrow{AB}=0$，因此 $\overrightarrow{OC}\perp\overrightarrow{AB}$。
+
+现在来看空间向量的数量积的坐标表示。
+
+作成空间直角坐标系 $O$-$xyz$（图 2·25）。在 $x$ 轴、$y$ 轴、$z$ 轴上各取单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$。则有
+
+\zxswfig{0.24}{figures/p0086_658_168.png}{图 2·25}
+
+\[\boldsymbol{i}\cdot\boldsymbol{i}=1,\quad \boldsymbol{j}\cdot\boldsymbol{j}=1,\quad \boldsymbol{k}\cdot\boldsymbol{k}=1.\]
+又因 $x$ 轴、$y$ 轴、$z$ 轴互相垂直，故有
+\[\boldsymbol{j}\cdot\boldsymbol{k}=0,\quad \boldsymbol{k}\cdot\boldsymbol{i}=0,\quad \boldsymbol{i}\cdot\boldsymbol{j}=0.\]
+
+因此，设有两个空间向量 $\boldsymbol{a}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k}$，$\boldsymbol{b}=b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k}$，那么它们的数量积是
+\[\begin{aligned}\boldsymbol{a}\cdot\boldsymbol{b}&=(a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k})\cdot(b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k})\\&=a_{1}b_{1}\boldsymbol{i}\cdot\boldsymbol{i}+a_{2}b_{2}\boldsymbol{j}\cdot\boldsymbol{j}+a_{3}b_{3}\boldsymbol{k}\cdot\boldsymbol{k}\\&\quad+(a_{2}b_{3}+a_{3}b_{2})\boldsymbol{j}\cdot\boldsymbol{k}+(a_{3}b_{1}+a_{1}b_{3})\boldsymbol{k}\cdot\boldsymbol{i}\\&\quad+(a_{1}b_{2}+a_{2}b_{1})\boldsymbol{i}\cdot\boldsymbol{j}\\&=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}.\end{aligned}\]
+这就是说，如果两个向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的坐标表示分别是 $(a_{1}, a_{2}, a_{3})$ 和 $(b_{1}, b_{2}, b_{3})$，那么它们的数量积 $\boldsymbol{a}\cdot\boldsymbol{b}$ 等于
+\[a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}.\]
+
+例 3　已知向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的坐标表示分别是 $(5, -3, -4)$ 和 $(6, 3, -7)$。求向量 $3\boldsymbol{a}-2\boldsymbol{b}$ 和 $\boldsymbol{a}+4\boldsymbol{b}$ 的数量积。
+
+解
+\[(3\boldsymbol{a}-2\boldsymbol{b})\cdot(\boldsymbol{a}+4\boldsymbol{b})=3\boldsymbol{a}\cdot\boldsymbol{a}+10\boldsymbol{a}\cdot\boldsymbol{b}-8\boldsymbol{b}\cdot\boldsymbol{b}. \tag{①}\]
+只要分别求得 $\boldsymbol{a}\cdot\boldsymbol{a}$、$\boldsymbol{a}\cdot\boldsymbol{b}$、$\boldsymbol{b}\cdot\boldsymbol{b}$ 的值，就可求得上式右边的值。
+\[\begin{gathered}\boldsymbol{a}\cdot\boldsymbol{a}=5^{2}+(-3)^{2}+(-4)^{2}=50,\\\boldsymbol{a}\cdot\boldsymbol{b}=5\times6+(-3)\times3+(-4)\times(-7)=49,\\\boldsymbol{b}\cdot\boldsymbol{b}=6^{2}+3^{2}+(-7)^{2}=94.\end{gathered}\]
+代入①式，得
+\[\begin{aligned}(3\boldsymbol{a}-2\boldsymbol{b})\cdot(\boldsymbol{a}+4\boldsymbol{b})&=3\times50+10\times49-8\times94\\&=-112.\end{aligned}\]
+或者也可先求得 $3\boldsymbol{a}-2\boldsymbol{b}$ 和 $\boldsymbol{a}+4\boldsymbol{b}$ 的坐标表示分别是 $(3, -15, 2)$ 和 $(29, 9, -32)$，然后求它们的数量积，得
+\[\begin{aligned}(3\boldsymbol{a}-2\boldsymbol{b})\cdot(\boldsymbol{a}+4\boldsymbol{b})&=3\times29+(-15)\times9+2\times(-32)\\&=-112.\end{aligned}\]
+
+例 4　向量 $\boldsymbol{e}$、$\boldsymbol{f}$ 的坐标表示分别为 $(4, -5, 3)$ 和 $(-7, 1, 0)$，求它们的夹角 $\theta$。
+
+解　两个向量的数量积等于它们的长度和它们的夹角余弦的积。即
+\[\boldsymbol{e}\cdot\boldsymbol{f}=|\boldsymbol{e}||\boldsymbol{f}|\cos\theta.\]
+由此得
+\[\cos\theta=\frac{\boldsymbol{e}\cdot\boldsymbol{f}}{|\boldsymbol{e}||\boldsymbol{f}|}. \tag{①}\]
+因
+\[\begin{gathered}\boldsymbol{e}\cdot\boldsymbol{f}=4\times(-7)+(-5)\times1+3\times0=-33,\\|\boldsymbol{e}|=\sqrt{4^{2}+(-5)^{2}+3^{2}}=5\sqrt{2},\\|\boldsymbol{f}|=\sqrt{(-7)^{2}+1^{2}+0^{2}}=5\sqrt{2},\end{gathered}\]
+所以代入①式，得
+\[\cos\theta=\frac{-33}{5\sqrt{2}\times5\sqrt{2}}=\frac{-33}{50}.\]
+由此可得
+\[\theta=131^{\circ}18'.\]
+即这两个向量 $\boldsymbol{e}$、$\boldsymbol{f}$ 的夹角是 $131^{\circ}18'$。
+
+例 5　一个向量 $\overrightarrow{OP}$ 的方向余弦是 $\cos\alpha=\dfrac{2}{3}$，$\cos\beta=\dfrac{1}{2}$，$\cos\gamma=\dfrac{\sqrt{11}}{6}$。在 $x$-$y$ 平面内求一个单位向量 $\overrightarrow{OA}$，使它与已知向量 $\overrightarrow{OP}$ 垂直（图 2·26）。
+
+\noindent\begin{minipage}{\linewidth}\zxswfig{0.26}{figures/p0088_679_237.png}{图 2·26}\end{minipage}\par
+
+解　因为 $\overrightarrow{OA}$ 在 $x$-$y$ 平面内，所以可以把它写成 $\overrightarrow{OA}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+0\boldsymbol{k}$，就是说，可以设所求的 $\overrightarrow{OA}$ 的坐标表示为 $(a_{1}, a_{2}, 0)$。
+
+设向量 $\overrightarrow{OP}$ 的长度为 $l(l>0)$，则它的坐标表示是
+\[\left(\frac{2}{3}l,\quad\frac{1}{2}l,\quad\frac{\sqrt{11}}{6}l\right).\]
+因为 $\overrightarrow{OA}\perp\overrightarrow{OP}$，所以有
+\[\frac{2}{3}la_{1}+\frac{1}{2}la_{2}+\frac{\sqrt{11}}{6}l\cdot0=0,\]
+即
+\[4a_{1}+3a_{2}=0. \tag{①}\]
+又因 $\overrightarrow{OA}$ 是单位向量，即它的长度是 1，所以有
+\[a_{1}^{2}+a_{2}^{2}=1. \tag{②}\]
+解 ① 和 ② 所组成的方程组，得
+
+% <<<PART_END>>>

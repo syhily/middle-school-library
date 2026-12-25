@@ -1,0 +1,487 @@
+% <<<PART_START>>> book=02 part=part_01 pdf=7-30
+\zxswsec{一、一个古老而年轻的方法}
+
+利用面积关系来说明数学中的某些恒等式、不等式，或证明某些定理，这是一个古老而又年轻的方法。
+
+说它古老，是因为：早在三千多年前，在几何学还没有形成一门系统的学科时，人们已经会用这种方法来解决某些问题了。
+
+说它年轻，是因为：直到今天，人们并没有给它足够的重视，因而，这种方法的潜力远没有得到发挥。它广泛的、五花八门的用途，很少在教科书、教学参考书和各种学生读物中得到较系统的阐述。
+
+几何学的产生，源于人们对土地面积的测量的需要。翻开任何一本关于数学史的通俗读物，差不多都记载着这样的故事：在古埃及，尼罗河每年泛滥一次。洪水给两岸的田地带来了肥沃的淤积泥土，但也抹掉了田地之间的界线标志。洪水退后，人们要重新划出田地的界线，这就必须丈量和计算田地的面积。年复一年，就积累了最基本的几何知识。
+
+这样看来，从一开始，几何学便与面积结下不解之缘。英语中的“几何”——“Geometry”，这个字的字头“geo-”，便含有“土地”的意思。
+
+但是，用面积关系来证明几何定理，最早的例子是勾股定理的证法。所谓勾股定理，就是：在直角三角形中，两直角边的平方之和等于斜边的平方。
+
+我国古代数学家把直角三角形的较短的直角边叫“勾”，较长的直角边叫“股”，而把斜边叫做“弦”。因而把这个定理叙述为“勾方加股方等于弦方”，勾股定理由此而得名。
+
+勾股定理的下述精采证明，是我国古代数学家智慧的结晶。
+
+\textbf{勾股定理证法之一：}
+
+如图，四个同样大小的直角三角形的斜边围成一个正方形；它们的直角边围成了一个更大的正方形。（为什么？请读者自证。）
+
+\zxswfig{0.3}{figures/p0008_127_347.png}{图 1}
+
+设直角三角形两直角边分别为 $a$、$b$，斜边为 $c$。图中大正方形面积
+\[S_{\text{大}} = (a+b)^{2},\]
+小正方形面积
+\[S_{\text{小}} = c^{2},\]
+直角三角形面积 $S_{\triangle} = \dfrac{1}{2}ab$。显然有
+\[S_{\text{大}} = S_{\text{小}} + 4S_{\triangle},\]
+也就是
+\[(a+b)^{2} = c^{2} + 2ab,\]
+把等式的左边展开，两边消去 $2ab$，便得勾股定理\footnote{$\square$ 记号表示证毕的意思。}
+\[a^{2} + b^{2} = c^{2}. \qquad \square\]
+
+到目前，勾股定理常见的证明方法，已有数十种了，但其中最简单的证法，仍然是利用面积关系。
+
+\textbf{勾股定理证法之二：}
+
+作直角 $\triangle ABC$ 斜边 $AB$ 上的高 $CD$，得到三个相似三角形，即
+\[\triangle ABC \backsim \triangle ACD \backsim \triangle CBD.\]
+（为什么？请读者自证。）
+
+\zxswfig{0.3}{figures/p0009_625_098.png}{图 2}
+
+根据相似三角形的面积与对应边的平方成正比的定理，可得
+\[S_{\triangle ABC} : S_{\triangle ACD} : S_{\triangle CBD} = AB^{2} : AC^{2} : BC^{2}.\]
+也就是
+\[S_{\triangle ABC} = kAB^{2}, \quad S_{\triangle ACD} = kAC^{2}, \quad S_{\triangle CBD} = kBC^{2};\]
+这里 $k$ 为正数。但是
+\[S_{\triangle ABC} = S_{\triangle ACD} + S_{\triangle BCD},\]
+因而
+\[kAB^{2} = kAC^{2} + kBC^{2},\]
+也就是
+\[AB^{2} = AC^{2} + BC^{2}. \qquad \square\]
+
+用面积关系说明一些基本的恒等式或不等式，也是早就被许多教科书所采用的方法。例如，从图 3 一眼便可看出恒等式\footnote{请注意：阴影部分的面积是 $(x-y)^{2}$。}
+\[(x+y)^{2} - (x-y)^{2} = 4xy,\]
+由于 $(x-y)^{2} \geqslant 0$，从而得到不等式
+\[(x+y)^{2} \geqslant 4xy,\]
+或者化简一下，得
+\[x^{2} + y^{2} \geqslant 2xy.\]
+当且仅当 $x=y$ 时等号才成立。
+
+\zxswfig{0.3}{figures/p0009_191_615.png}{图 3}
+
+生理学家和医学家们的研究发现：我们大脑的两个半球，左半球主要管抽象的东西——语言，逻辑，数字……，右半球主要管具体的东西——形象，图画，音乐……。把抽象的代数关系用具体的图形表示出来，便动员了两个半球同时工作，印象深、理解快、记得牢。用图形表示代数关系的重要方法之一，便是用面积关系来联系的。
+
+这本小册子的目的，是试图较为系统地阐述用面积关系证明几何命题的基本技巧和方法。
+
+\zxswsub{练习题一}
+
+1. 用面积关系表示下列恒等式：
+\[(1)\quad (x+y)^{2} = x^{2} + 2xy + y^{2}; \qquad (2)\quad (x-y)^{2} \neq x^{2} - 2xy + y^{2}.\]
+
+2. 利用下列图形，给出勾股定理的几种证法。
+
+\zxswfig{0.72}{figures/p0010_ex2_all.png}{（第 2 题图）}
+
+3. 用面积关系表示阿贝尔恒等式：
+\[
+\begin{aligned}
+&a_{1}b_{1} + a_{2}b_{2} + \cdots + a_{n}b_{n}\\
+&\quad = a_{1}(b_{1}-b_{2}) + (a_{1}+a_{2})(b_{2}-b_{3}) + \cdots\\
+&\qquad + (a_{1}+a_{2}+\cdots+a_{n-1})(b_{n-1}-b_{n}) + (a_{1}+a_{2}+\cdots+a_{n})b_{n}.
+\end{aligned}
+\]
+
+\zxswsec{二、同一个面积的多种表示}
+
+上面介绍的勾股定理的古老证法一虽然简单，但它已体现了用面积关系证题的基本思想：用不同的方法计算同一块面积，从而得到一个等式——这样的等式我们把它叫做“面积方程”；再对这个“面积方程”进行整理或变换，以获得我们所要的结果。
+
+为了能够列出各种各样的面积方程，就要熟悉面积的计算方法。平面几何中许多图形，都可以分割成若干个三角形。于是，我们应当熟悉三角形面积的各种表示法。
+
+按习惯，用 $a$、$b$、$c$ 分别表示 $\triangle ABC$ 的三个角 $A$、$B$、$C$ 所对的边，$h_{a}$、$h_{b}$、$h_{c}$ 顺次表示为 $a$、$b$、$c$ 三边上的高。我们最熟悉的三角形面积公式是
+\[\text{三角形面积} = \frac{1}{2} \times \text{底} \times \text{高},\]
+以后，为方便起见，我们同时用记号“$\triangle ABC$”表示三角形 $ABC$ 本身和它的面积。这样做，记号的意义可由上下文看出，并不至于混淆。上述公式便可清楚地记作
+\[\triangle ABC = \frac{1}{2}ah_{a} = \frac{1}{2}bh_{b} = \frac{1}{2}ch_{c}. \tag{I}\]
+对公式 (I) 略加改变，利用关系式
+\[h_{a} = b\sin C\]
+等代入，便得到了与角、边都有联系的公式
+\[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C. \tag{II}\]
+
+\zxswfig{0.3}{figures/p0013_430_096.png}{图 4}
+
+这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。
+
+还有一个大家所熟知的海伦公式，即已知三角形三边求面积的公式\footnote{$s = \dfrac{1}{2}(a+b+c)$ 表示 $\triangle ABC$ 的周长的一半。}
+\[\triangle ABC = \sqrt{s(s-a)(s-b)(s-c)}. \tag{III}\]
+我们利用勾股定理可从 (I) 导出这个公式。事实上，在图 4 中令 $BD = x$，那末 $DC = a-x$。由勾股定理列出方程
+\[c^{2} - x^{2} = b^{2} - (a-x)^{2},\]
+展开后解得
+\[x = \frac{a^{2}+c^{2}-b^{2}}{2a}.\]
+\[
+\begin{aligned}
+\therefore\quad h_{a}^{2} &= c^{2} - x^{2} = \frac{1}{4a^{2}}\left[4a^{2}c^{2} - (a^{2}+c^{2}-b^{2})^{2}\right]\\
+&= \frac{1}{4a^{2}}(2ac+a^{2}+c^{2}-b^{2})(2ac-a^{2}-c^{2}+b^{2})\\
+&= \frac{1}{4a^{2}}\left[(a+c)^{2}-b^{2}\right]\left[b^{2}-(a-c)^{2}\right]\\
+&= \frac{1}{4a^{2}}(a+b+c)(a-b+c)(a+b-c)(-a+b+c)\\
+&= \frac{4}{a^{2}}s(s-a)(s-b)(s-c).
+\end{aligned}
+\]
+由此即得公式 (III)。\hfill $\square$
+
+三角形的面积公式远远不只以上三个，还可以导出已知三条高、或三条中线、或三条角平分线、或两角一边、或一边及另两边上的高、或一角一对边及这边上的中线等等求面积的公式。这样的公式至少也有几十种。但是，在应用面积关系解题时，有了这三个，也就足够用了。其它多种多样的三角形面积公式，都可以直接或间接地由这三个基本公式导出。请看以下的两个例子：
+
+\textbf{[例 1]}\quad 已知 $\triangle ABC$ 两边 $b$、$c$ 上的高为 $h_{b}$、$h_{c}$，及另一边 $a$，求它的面积。
+
+\textbf{解}\quad 利用面积公式 (I)，得到
+\[b = \frac{2\triangle}{h_{b}}, \qquad c = \frac{2\triangle}{h_{c}},\]
+这里简记 $\triangle ABC$ 为 $\triangle$，代入海伦公式，得
+\[
+\begin{aligned}
+\triangle ={}& \frac{1}{4}\left[a+\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\left[-a+\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\\
+&\times\left[a+\left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\left[a-\left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}.
+\end{aligned}
+\]
+\[\therefore\quad 16\triangle^{2} = \left[\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)^{2}4\triangle^{2} - a^{2}\right]\left[a^{2} - \left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)^{2}4\triangle^{2}\right].\]
+展开后得方程
+\[16\left(\frac{1}{h_{b}^{2}}-\frac{1}{h_{c}^{2}}\right)^{2}\triangle^{4} - 8\left[a^{2}\left(\frac{1}{h_{b}^{2}}+\frac{1}{h_{c}^{2}}\right)-2\right]\triangle^{2} + a^{4} = 0.\]
+
+解这个方程，它的唯一的正实数根即为 $\triangle ABC$ 的面积。以下从略。\hfill $\square$
+
+\textbf{[例 2]}\quad 已知 $\triangle ABC$ 的三条中线为 $m_{a}$、$m_{b}$、$m_{c}$，求它的面积。
+
+\textbf{解}\quad 如图 5 所示，设三条中线 $AD$、$BE$、$CF$ 交于 $P$ 点，由于
+\[AP = \frac{2}{3}AD,\]
+
+\zxswfig{0.32}{figures/p0015_640_211.png}{图 5}
+
+\[\therefore\quad \triangle APF = \frac{1}{2}\triangle ABP = \frac{1}{6}\triangle ABC.\]
+
+取 $AP$ 的中点 $M$，那末
+\[MP = \frac{1}{3}m_{a}, \quad PF = \frac{1}{3}m_{c}, \quad FM = \frac{1}{3}m_{b}.\]
+而
+\[\triangle MPF = \frac{1}{2}\triangle APF = \frac{1}{12}\triangle ABC.\]
+于是由海伦公式可得
+\[\frac{1}{12}\triangle ABC = \triangle MPF = \frac{1}{9}\sqrt{m(m-m_{a})(m-m_{b})(m-m_{c})}\]
+\[\left(m = \frac{1}{2}(m_{a}+m_{b}+m_{c})\right).\]
+\[\therefore\quad \triangle ABC = \frac{4}{3}\sqrt{m(m-m_{a})(m-m_{b})(m-m_{c})}. \qquad \square\]
+
+在上面的解法中，用到了中线的性质：这些性质也可以独立地由面积关系导出。请读者参看第九节的例 1。
+
+\zxswsub{练习题二}
+
+1. 已知 $\triangle ABC$ 的三条高为 $h_{a}$、$h_{b}$、$h_{c}$，求它的面积和三边。
+
+2. 已知 $\triangle ABC$ 的周长和内切圆的半径，求它的面积。
+
+3. 已知 $\triangle ABC$ 的 $a$ 边及 $B$、$C$ 两角，求它的面积。
+
+\zxswsec{三、一个公式表示多种面积}
+
+前面说过，面积公式 (II)
+\[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C\]
+用途最广，因为它把长度、角度和面积三种度量联系在一起了。另外，它还有一个有趣的特点——“一身而兼多任”，可以表示好几种图形的面积。
+
+本来，在公式
+\[\triangle ABC = \frac{1}{2}ab\sin C\]
+中，$a$、$b$ 表示 $\triangle ABC$ 中角 $C$ 的两夹边。但我们稍一留心，便可发现，完全能够给 $a$、$b$、$C$ 以更广义的解释。
+
+把这广义的解释写成
+
+\textbf{[命题 1]}\quad 在 $\triangle ABC$ 中，设 $BC = a$，在直线 $BC$ 上任取一点 $P$，设 $AP = b^{*}$\footnote{我们把 $AP$ 叫做 $\triangle ABC$ 在 $BC$ 边上的斜高。}，$AP$ 与 $BC$ 所成的角（锐角或钝角任取其一）为 $C^{*}$，那末有
+\[\triangle ABC = \frac{1}{2}ab^{*}\sin C^{*}.\]
+
+\textbf{证明}\quad 如果点 $P$ 与 $B$、$C$ 之一重合，所要证的就是前面的公式 (II)。如果不重合，不外有以下三种情形：
+
+\zxswfig{0.85}{figures/part01_p018_fig6.png}{图 6}
+
+如图 6（1）的情形，直接用公式 (II)，有
+\[
+\begin{aligned}
+\triangle ABC &= \triangle ABP + \triangle APC = \frac{1}{2}AP\cdot BP\sin C^{*}\\
+&\quad + \frac{1}{2}AP\cdot CP\sin C^{*}\\
+&= \frac{1}{2}AP\cdot(BP+CP)\sin C^{*}\\
+&= \frac{1}{2}AP\cdot BC\sin C^{*}\\
+&= \frac{1}{2}ab^{*}\sin C^{*}.
+\end{aligned}
+\]
+如图 6（2）的情形，可以由
+\[\triangle ABC = \triangle APC - \triangle APB.\]
+以下作类似推导可以证得
+\[\triangle ABC = \frac{1}{2}ab^{*}\sin C^{*}.\]
+如图 6（3）的情形也可类似地证明，这里从略。\hfill $\square$
+
+显然，注意到图中虚线所表示的高，也可以由正弦的定义及公式 (I) 推证这个命题。
+
+命题 1 通常也称为斜高公式。
+
+进一步考虑：如果 $P$ 点不在直线 $BC$ 上，那末又有什么结论呢？
+
+\textbf{[命题 2]}\quad $ABPC$ 是四边互不相交的四边形，设 $BC = a$，$AP = b^{*}$，直线 $AP$ 与 $BC$ 相交所成的角及交点（锐角或钝角任取其一）都设为 $C^{*}$。那末四边形 $ABPC$ 的面积
+\[S_{ABPC} = \frac{1}{2}ab^{*}\sin C^{*}.\]
+
+\textbf{证明}\quad 四边形 $ABPC$ 可分凸四边形和凹四边形两种情形证明。
+
+\zxswfig{0.72}{figures/part01_p019_fig7.png}{图 7}
+
+如图 7（1）所示的凸四边形情形，
+\[
+\begin{aligned}
+S_{ABPC} &= \triangle ABC + \triangle PBC\\
+&= \frac{1}{2}BC\cdot AC^{*}\sin C^{*} + \frac{1}{2}BC\cdot PC^{*}\sin C^{*}\\
+&= \frac{1}{2}BC\cdot(AC^{*}+PC^{*})\sin C^{*}\\
+&= \frac{1}{2}ab^{*}\sin C^{*}.
+\end{aligned}
+\]
+如图 7（2）所示的凹四边形情形，
+\[S_{ABPC} = \triangle ABC - \triangle PBC,\]
+作类似的推导，可证得
+\[S_{ABPC} = \frac{1}{2}ab^{*}\sin C^{*}. \qquad \square\]
+
+我们把四边互不相交的四边形叫做简单四边形。命题 2 可以叙述为
+
+简单四边形的面积，等于其对角线之积乘以对角线夹角的正弦之半。
+
+对于非简单四边形，在习题中略作讨论；当后面引入带号面积再作统一处理。
+
+\zxswsub{练习题三}
+
+1. 试说明命题 1 及公式 (II)、(I) 都可以看成命题 2 的特殊情形。
+
+2. 如果四边形 $ABPC$ 的两边 $AB$、$PC$ 交于 $Q$，“对角线”$AP$、$CB$ 之延长线交于 $C^{*}$。令 $BC = a$、$AP = b$，求证：
+\[\left|\triangle ACQ - \triangle BPQ\right| = \frac{1}{2}ab\sin C^{*}.\]
+
+\zxswsec{四、面积公式小试锋芒}
+
+我们已经熟悉了几个基本的面积公式。现在，书归正传，谈谈如何利用面积关系解题。
+
+先通过下面几个小小例题，领略一下用面积关系解题的方法的风格。
+
+\textbf{[例 1]}\quad 在 $\triangle ABC$ 中，如果 $a = b$，求证：$a$、$b$ 两边上的高相等。
+
+\textbf{证明}\quad 由面积公式
+\[\triangle ABC = \frac{1}{2}ah_{a}, \quad \triangle ABC = \frac{1}{2}bh_{b},\]
+\[\therefore\quad \frac{1}{2}ah_{a} = \frac{1}{2}bh_{b},\]
+$\because\ a = b$，将上式约去 $\dfrac{1}{2}a = \dfrac{1}{2}b$\footnote{原书此处“约去 $\frac{1}{2}a = \frac{1}{2}b$”系排印之误，应为“约去 $\frac{1}{2}$，得 $\frac{1}{2}a = \frac{1}{2}b$”；例 2 中“约去 $\frac{1}{2}a\sin C = \frac{1}{2}a\sin B$”同理。}，即得
+\[h_{a} = h_{b}. \qquad \square\]
+
+\textbf{[例 2]}\quad 在 $\triangle ABC$ 中，如果 $B = C$，求证：$b = c$。
+
+\textbf{证明}\quad 由面积公式
+\[\triangle ABC = \frac{1}{2}ab\sin C, \quad \triangle ABC = \frac{1}{2}ac\sin B,\]
+\[\therefore\quad \frac{1}{2}ab\sin C = \frac{1}{2}ac\sin B.\]
+$\because\ B = C$，将上式约去 $\dfrac{1}{2}a\sin C = \dfrac{1}{2}a\sin B$，即得
+\[b = c. \qquad \square\]
+
+\textbf{[例 3]}\quad 已知 $\triangle ABC$ 的两边 $b$、$c$ 及角 $A$，求 $A$ 的角平分线的长。
+
+\textbf{解}\quad 如图所示，写出面积方程
+\[\triangle ABC = \triangle I + \triangle II,\]
+
+\zxswfig{0.34}{figures/part01_p022_fig8.png}{图 8}
+
+再用面积公式代入（令 $A = 2\alpha$），得
+\[\frac{1}{2}bc\sin 2\alpha = \frac{1}{2}c\cdot AD\sin\alpha + \frac{1}{2}b\cdot AD\sin\alpha,\]
+\[\therefore\quad AD = \frac{bc\sin 2\alpha}{(b+c)\sin\alpha} = \frac{2bc\cos\alpha}{b+c}. \qquad \square\]
+
+这几个题，本来平常，利用面积方程来做，更显得“不费工夫”！但是，利用面积方程对付比较复杂的题目，是不是也常常能够奏效呢？请看下面的两个例。
+
+\textbf{[例 4]}\quad 已知 $\odot O$ 的弦 $AB$ 的中点为 $M$；过 $M$ 任作两弦 $CD$、$EF$；连结 $CF$、$DE$ 分别交 $AB$ 于 $G$、$H$。求证：$MG = MH$。（图 9）
+
+这个题常被认为是平面几何难题之一。用综合法证明颇难入手，这里我们利用面积方程来证明。
+
+\zxswfig{0.32}{figures/part01_p022_fig9.png}{图 9}
+
+\textbf{证明}\quad 列出与 $MH$ 有关的面积方程
+\[\triangle MDE = \triangle MDH + \triangle MHE.\]
+用面积公式代入，得
+\[
+\begin{aligned}
+&\frac{1}{2}MD\cdot ME\sin(\alpha+\beta)\\
+&\quad = \frac{1}{2}MD\cdot MH\sin\beta + \frac{1}{2}ME\cdot MH\sin\alpha,
+\end{aligned}
+\]
+这里 $\alpha = \angle EMH$，$\beta = \angle DMH$。将上式约去 $\dfrac{1}{2}$，两端除以 $MD\cdot ME\cdot MH$，得
+\[\frac{\sin(\alpha+\beta)}{MH} = \frac{\sin\beta}{ME} + \frac{\sin\alpha}{MD}; \tag{1}\]
+同理
+\[\frac{\sin(\alpha+\beta)}{MG} = \frac{\sin\beta}{MF} + \frac{\sin\alpha}{MC}. \tag{2}\]
+(1) $-$ (2)，得
+\[
+\begin{aligned}
+&\sin(\alpha+\beta)\left(\frac{1}{MH} - \frac{1}{MG}\right)\\
+&\quad = \frac{\sin\beta}{ME\cdot MF}(MF-ME) - \frac{\sin\alpha}{MC\cdot MD}(MD-MC).
+\end{aligned} \tag{3}
+\]
+设 $P$、$Q$ 分别是 $DC$、$EF$ 的中点，那末显然有
+\[
+\left.
+\begin{aligned}
+MF - ME &= 2MQ = 2MO\sin\alpha,\\
+MD - MC &= 2MP = 2MO\sin\beta.
+\end{aligned}
+\right\} \tag{4}
+\]
+把 (4) 代入 (3) 的右边，因为 $ME\cdot MF = MC\cdot MD$，所以 (3) 式的右边为零，即
+\[\sin(\alpha+\beta)\left(\frac{1}{MH} - \frac{1}{MG}\right) = 0.\]
+又
+\[\sin(\alpha+\beta) \neq 0,\]
+\[\therefore\quad \frac{1}{MH} - \frac{1}{MG} = 0.\]
+又 $MH$ 和 $MG$ 都不为零，所以 $MH = MG$。\hfill $\square$
+
+下面的例题，被称为射影几何基本定理。
+
+\textbf{[例 5]}\quad 已知四边形 $ABCD$ 两对对边的延长线分别交于 $K$、$L$；过 $K$、$L$ 作直线，对角线 $AC$、$BD$ 之延长线分别交 $KL$ 于 $G$、$F$。（图 10）
+
+求证：$LF:KF = LG:KG$。
+
+\zxswfig{0.34}{figures/p0024_111_184.png}{图 10}
+
+\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为
+\[\frac{l-f}{f} = \frac{g-l}{g},\]
+即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是
+\[\frac{1}{f} + \frac{1}{g} = \frac{2}{l}.\]
+下面来证明这个等式。
+
+列出面积方程
+\[\triangle AKL = \triangle AKB + \triangle BKL,\]
+并用面积公式代入，得
+\[\frac{1}{2}al\sin(\alpha+\beta) = \frac{1}{2}ab\sin\alpha + \frac{1}{2}bl\sin\beta,\]
+两端除以 $\dfrac{1}{2}abl$，得
+\[\frac{\sin(\alpha+\beta)}{b} = \frac{\sin\alpha}{l} + \frac{\sin\beta}{a}. \tag{1}\]
+类似地，列出关于 $\triangle DKL$、$\triangle DKF$、$\triangle AKG$ 的三个面积方程
+\[\frac{\sin(\alpha+\beta)}{c} = \frac{\sin\alpha}{l} + \frac{\sin\beta}{d}; \tag{2}\]
+\[\frac{\sin(\alpha+\beta)}{b} = \frac{\sin\alpha}{f} + \frac{\sin\beta}{d}; \tag{3}\]
+\[\frac{\sin(\alpha+\beta)}{c} = \frac{\sin\alpha}{g} + \frac{\sin\beta}{a}. \tag{4}\]
+(1) $+$ (2) $-$ (3) $-$ (4)，得
+\[0 = \frac{2\sin\alpha}{l} - \frac{\sin\alpha}{f} - \frac{\sin\alpha}{g}.\]
+约去 $\sin\alpha$，移项，即得 $\dfrac{1}{f} + \dfrac{1}{g} = \dfrac{2}{l}$。\hfill $\square$
+
+从以上几例看到，运用面积关系解题，具有简捷、明快的代数风格。较少添辅助线，有时甚至不用作图，只要写出适当的面积方程，问题常可迎刃而解。
+
+但是，以上几例是不是偶然碰巧可用面积关系来解呢？用面积关系能不能对付一般的、大量的几何题呢？
+
+\zxswsub{练习题四}
+
+1. 求证：在三角形中，大边上的高较短。
+
+2. 求证：在三角形中，较大的角的角平分线较短。由此推出史坦纳——雷米欧司（Steiner-Lehmus）定理：如果三角形的两分角线相等，那末它是等腰三角形。
+
+3. 在图 8 中，试证明：$\dfrac{b}{c} = \dfrac{DC}{DB}$。
+
+4. 在例 5 中，如果 $AC \parallel KL$，试证：$F$ 是 $KL$ 的中点。
+
+5. 在 $\triangle ABC$ 内任取一点 $P$，连结 $AP$、$BP$、$CP$ 分别交对边于 $D$、$E$、$F$。$EF$ 交 $AP$ 于 $Q$。求证：
+\[\frac{PQ}{PD} = \frac{AQ}{AD}.\]
+
+\zxswsec{五、它可以导出许多基本定理}
+
+为了说明以上所举的例子并非偶然碰巧，在这一节里，我们用面积公式导出一系列最基本的几何定理和三角关系式。
+
+从面积公式 (II) 可得下面的定理。
+
+\textbf{正弦定理}\quad 在任意三角形 $ABC$ 中，有
+\[\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c} = \frac{2\triangle ABC}{abc}.\]
+证明请读者自己完成。
+
+在上一节例 3、例 4、例 5 中，我们已经采用把一个三角形分为两个小三角形，分别求面积，令其相等的手段来证明一些命题。这是今后常用的一种方法。为使用方便起见，我们把这个方法所获得的结论写成命题的形式，称它为张角关系\footnote{这个命题是关于视点 $P$ 对 $A$、$B$、$C$ 三点的张角数量关系的描述。}，即：
+
+\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是
+\[\frac{\sin(\alpha+\beta)}{PC} = \frac{\sin\alpha}{PB} + \frac{\sin\beta}{PA}. \tag{1}\]
+
+\zxswfig{0.34}{figures/part01_p026_fig11.png}{图 11}
+
+\textbf{证明}\quad 如果 $A$、$B$、$C$ 三点共线，那末
+\[\triangle PAB = \triangle I + \triangle II.\]
+\[
+\begin{aligned}
+\therefore\quad &\frac{1}{2}PA\cdot PB\sin(\alpha+\beta)\\
+&= \frac{1}{2}PA\cdot PC\sin\alpha + \frac{1}{2}PB\cdot PC\sin\beta.
+\end{aligned}
+\]
+两边同除以 $\dfrac{1}{2}PA\cdot PB\cdot PC$，即得所要证的等式。
+
+反之，如果命题中等式成立，那末反推可得面积方程
+\[\triangle PAB = \triangle I + \triangle II,\]
+这说明：
+\[\triangle ABC = |\triangle PAB - \triangle I - \triangle II| = 0,\]
+即 $A$、$B$、$C$ 三点共线。\hfill $\square$
+
+在命题 1（张角关系）中，取特殊情况可以证明下面的定理。
+
+\textbf{正弦加法定理}\quad 如果 $\alpha$、$\beta$ 均为锐角，那末
+\[\sin(\alpha+\beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta.\]
+
+\textbf{证明}\quad 在命题 1 中，取 $PC \perp AB$ 的特殊情形，那末当 $C$ 为垂足时，有
+\[\frac{PC}{PB} = \cos\beta, \qquad \frac{PC}{PA} = \cos\alpha, \tag{2}\]
+将 (1) 式乘以 $PC$，并将 (2) 式代入 (1) 式，即得加法定理。\hfill $\square$
+
+正弦加法定理是三角关系式中最基本的一个恒等式。常见的书上的证法不仅比这里复杂，而且将 $\alpha + \beta$ 限在 $90^{\circ}$ 的范围内，这里只要 $\alpha$、$\beta$ 分别是锐角就可以了。当然，应用了任意角三角函数定义及诱导公式后，不难把和角公式推广到任意角。
+
+还可以直接从面积关系出发导出正弦减法定理。
+
+\textbf{正弦减法定理}\quad 如果 $0 \leqslant \beta \leqslant \alpha < 90^{\circ}$，那末有
+\[\sin(\alpha-\beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta.\]
+
+\textbf{证明}\quad 作 $\triangle PAC$ 使 $\angle C = 90^{\circ}$，令 $\angle APC = \alpha$；在 $AC$ 上取点 $B$，令 $\angle BPC = \beta$。列出面积方程
+\[\triangle I = \triangle APC - \triangle II.\]
+
+\zxswfig{0.32}{figures/p0028_196_196.png}{图 12}
+
+\[
+\begin{aligned}
+\therefore\quad &\frac{1}{2}PA\cdot PB\sin(\alpha-\beta)\\
+&= \frac{1}{2}PA\cdot PC\sin\alpha - \frac{1}{2}PB\cdot PC\sin\beta,
+\end{aligned}
+\]
+两边同除以 $\dfrac{1}{2}PA\cdot PB$，得
+\[\sin(\alpha-\beta) = \frac{PC}{PB}\sin\alpha - \frac{PC}{PA}\sin\beta,\]
+再以 $\dfrac{PC}{PB} = \cos\beta$、$\dfrac{PC}{PA} = \cos\alpha$ 代入上式，即得减法定理。\hfill $\square$
+
+容易把正弦减法定理推广到 $\alpha$、$\beta$ 为任意角的情形。这里不再赘述。
+
+按照通常的方法，可以从正弦加法及减法定理导出和差化积、积化和差、倍角公式、半角公式以及余弦与正切的加法定理和减法定理。总之，一整套关于三角函数的基本恒等式，可以从面积关系出发而推得。
+
+我们从命题 1（张角关系）出发，还可以得到一个比加法定理更广泛的三角恒等式\footnote{后面将看到，从这个恒等式可以轻易地导出著名的托勒密定理。}，即：
+
+如果 $\alpha + \beta + \gamma + \delta = 180^{\circ}$，求证：
+\[\sin(\alpha+\beta)\sin(\beta+\gamma) = \sin\alpha\sin\gamma + \sin\beta\sin\delta.\]
+
+\textbf{证明}\quad 在图 11 中，令 $\angle PAB = \delta$，$\angle PBA = \gamma$，$\angle PCA = t$，利用正弦定理
+\[\frac{PC}{PB} = \frac{\sin\gamma}{\sin t}, \qquad \frac{PC}{PA} = \frac{\sin\delta}{\sin t}\]
+代入张角关系式，得
+\[\sin(\alpha+\beta) = \frac{\sin\gamma}{\sin t}\sin\alpha + \frac{\sin\delta}{\sin t}\sin\beta,\]
+再用 $t = \beta + \gamma$ 代入上式，即得所要证的等式。\hfill $\square$
+
+这个恒等式也可以用加法定理来验证。有兴趣的读者不妨一试。
+
+前面已用面积关系导出了勾股定理。从勾股定理可以推出广勾股定理——余弦定理。但是，余弦定理还可以从其它途径得到。下面介绍一种运用面积关系证明余弦定理的方法。
+
+\textbf{余弦定理}\quad 在 $\triangle ABC$ 中，有
+\[c^{2} = a^{2} + b^{2} - 2ab\cos C.\]
+
+\zxswfig{0.32}{figures/loc_p0029_619_535.png}{图 13}
+
+\textbf{证明}\quad 如图 13，把 $\triangle ABC$ 绕 $C$ 点旋转一个小角度 $\delta$，得到 $\triangle A'B'C \cong \triangle ABC$。
+
+写出面积方程
+\[S_{AA'BB'} = \triangle AA'C + \triangle BB'C + \triangle A'BC - \triangle AB'C,\]
+利用四边形面积公式（第三节命题 2）得
+\[
+\begin{aligned}
+&\frac{1}{2}AB\cdot A'B'\sin\delta = \frac{1}{2}AC\cdot A'C\sin\delta + \frac{1}{2}BC\cdot B'C\sin\delta\\
+&\quad + \frac{1}{2}A'C\cdot BC\sin(C-\delta) - \frac{1}{2}AC\cdot B'C\sin(C+\delta).
+\end{aligned}
+\]
+这里，$AB = A'B' = c$，$AC = A'C = b$，$BC = B'C = a$，
+\[
+\begin{aligned}
+\therefore\quad c^{2}\sin\delta ={}& b^{2}\sin\delta + a^{2}\sin\delta + ab(\sin C\cos\delta\\
+&-\cos C\sin\delta) - ab(\sin C\cos\delta + \cos C\sin\delta),
+\end{aligned}
+\]
+整理后约去 $\sin\delta$，即得所要证的结果。\hfill $\square$
+
+这种证法颇为有趣，但实际上 $AA'BB'$ 可能不是凸四边形而是凹四边形，甚至可能是非简单四边形。但不论哪种情形，上面的推理都行得通，这里不再一一分析。
+
+此外，证明中有一个角度 $\delta$ 可以任取。每取一个特殊的 $\delta$，只要 $\sin\delta \neq 0$，便可得到一个证法。取 $\delta = 90^{\circ}$ 或 $\delta = C$ 时，证明变得更为简单。这留给读者作为习题。
+
+上面，我们应用面积关系导出了正弦定理、加法定理、余弦定理等一系列基本定理。由此不但可以建立一整套三角恒等式，而且轻而易举地可得到两三角形全等及相似的各判别条件。因为平面几何中相当一部分问题，最后归结为研究三角形性质的问题。正弦定理、余弦定理，反映了一个三角形内部的边角关系，而全等与相似反映了两三角形之间的边角关系。所有这些，都是几何解题中不可缺少的工具。由此可见，运用面积关系解平面几何题，决不是偶然的，它是平面几何中一种重要的基本方法。
+
+\zxswsub{练习题五}
+
+1. 应用正弦定理和余弦定理导出两三角形全等、相似的判别条
+% <<<PART_END>>>

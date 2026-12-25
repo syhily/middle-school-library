@@ -1,0 +1,539 @@
+% <<<PART_START>>> book=23 part=part_04 pdf=78-97
+
+\zxswsub{4. 用正弦定理证题}
+
+正弦定理可以使三角形中的边与边、角与角、边与角互相转移，因此用途十分广泛。虽然前面已多次用到正弦定理与余弦定理，由于它们的重要性，本节与下节拟用例题再作进一步的分析、讨论。
+
+[例 1]\quad 求证，若 $EF$ 交 $\triangle ABC$ 中 $AB$、$BC$、$CA$ 三条直线于 $F$、$D$、$E$（图 3.31），则
+\[ \frac{AE}{CE}=\frac{AF}{BF}\iff\frac{BD}{DC}=1. \]
+
+\textbf{证明}\quad 令 $\angle EDC=\alpha$，有
+\[ \frac{AE}{AF}=\frac{\sin F}{\sin(\alpha+C)}=\frac{\dfrac{BD}{BF}\sin\alpha}{\dfrac{DC}{EC}\sin\alpha}=\frac{CE}{BF}\cdot\frac{BD}{DC}, \]
+\[ \therefore\quad \frac{AE}{AF}=\frac{CE}{BF}\iff\frac{BD}{DC}=1. \]
+
+\zxswfigpair{figures/part04_p078_f331.png}{}{figures/part04_p078_f332.png}{}
+
+[例 2]\quad $\triangle ABC$ 中，$\odot O$ 过 $A$ 且与中线 $BE$ 相切于一点 $G$，$CG$ 交 $\odot O$ 于 $H$（图 3.32），求证 $CG\cdot GH=AG^2$。
+
+\textbf{证明}\quad $\dfrac{AG}{\sin\angle AEG}=\dfrac{AE}{\sin\beta}$，$\dfrac{GC}{\sin\angle CEG}=\dfrac{CE}{\sin\alpha}$，
+
+把上两式两边相除，
+\[ \frac{AG}{GC}=\frac{AE}{\sin\beta}\cdot\frac{\sin\alpha}{CE}=\frac{\sin\alpha}{\sin\beta}=\frac{\sin\angle HAG}{\sin\angle AHG}=\frac{GH}{AG}, \]
+\[ \therefore\quad AG^2=CG\cdot GH. \]
+
+[例 3]\quad 求证，若在 $\triangle ABC$ 形外作正方形 $ABFG$、$ACKH$，过 $A$ 作直线交 $BC$ 于 $D$，交 $GH$ 于 $E$，则
+\[ \angle ADB=\frac{\pi}{2}\iff GE=EH. \]
+
+\textbf{证明}\quad “$\Longrightarrow$”：
+\[ \begin{aligned}
+GE&=\frac{c\sin\angle GAE}{\sin\angle GEA}=\frac{c\sin B}{\sin\angle AEH}\\
+&=\frac{b\sin C}{\sin\angle AEH}=\frac{EH\sin\angle EAH}{\sin\angle EAH}=EH.
+\end{aligned} \]
+
+“$\Longleftarrow$”：设 $\angle GAE=B'$，$\angle EAH=C'$，
+\[ \frac{c\sin B'}{\sin\angle GEA}=GE=EH=\frac{b\sin C'}{\sin\angle AEH}, \]
+\[ \begin{aligned}
+\because\quad & \sin\angle GEA=\sin\angle AEH,\\
+\therefore\quad & c\sin B'=b\sin C',
+\end{aligned} \]
+又 $\quad c\sin B=b\sin C$，
+\[ \therefore\quad \sin B'\sin C=\sin C'\sin B, \]
+积化和差，得
+\[ \cos(B'-C)-\cos(B'+C)=\cos(B-C')-\cos(B+C') \]
+\[ \because\quad B'+C'=B+C, \]
+\[ \therefore\quad B'-C=B-C'.\tag{①} \]
+\[ \begin{aligned}
+& \therefore\quad \cos(B'+C)=\cos(B+C')\\
+& \therefore\quad B'+C=B+C'.
+\end{aligned} \tag{②} \]
+
+由①\footnote{①式左端原书误印作“$E'-C$”，应为“$B'-C$”。}、②得 $B=B'$，
+\[ \begin{aligned}
+\therefore\quad \angle ADB&=\pi-B-\angle BAD\\
+&=\pi-B'-\angle BAD=\angle GAB=\frac{\pi}{2}.
+\end{aligned} \]
+
+\zxswfigpair{figures/part04_p080_f333.png}{}{figures/part04_p080_f334.png}{}
+
+[例 4]\quad 求证，若 $\triangle ABC$ 中 $AD$ 是中线，则
+\[ \angle B+\angle DAC=\frac{\pi}{2}\iff A=\frac{\pi}{2}\text{ 或 }b=c. \]
+
+\textbf{证明}\quad “$\Longleftarrow$”：显然。
+
+“$\Longrightarrow$”：记 $\angle BAD=\gamma$，$\angle DAC=\alpha$。令 $\triangle ABD$、$\triangle ADC$ 外接圆半径为 $R_1$、$R_2$，则由
+\[ \angle B+\alpha=\frac{\pi}{2}\quad\text{有}\quad \angle C+\gamma=\frac{\pi}{2}. \]
+在 $\triangle ABD$ 中，
+\[ m_a=2R_1\sin B=2R_1\cos\alpha,\quad \frac{a}{2}=2R_1\sin\gamma. \]
+在 $\triangle ADC$ 中，
+\[ m_a=2R_2\sin C=2R_2\cos\gamma,\quad \frac{a}{2}=2R_2\sin\alpha. \]
+\[ \therefore\quad 2R_1\cos\alpha\cdot 2R_2\sin\alpha=m_a\cdot\frac{a}{2}=2R_2\cos\gamma\cdot 2R_1\sin\gamma. \]
+\[ \therefore\quad \sin 2\alpha=\sin 2\gamma. \]
+\[ \therefore\quad 2\alpha=2\gamma\quad\text{或}\quad 2\alpha+2\gamma=\pi. \]
+\[ \therefore\quad \alpha=\gamma\quad\text{或}\quad \alpha+\gamma=\frac{\pi}{2}, \]
+即 $\quad b=c$ 或 $A=\dfrac{\pi}{2}$。
+
+[例 5]\quad $P$ 是 $\square ABCD$ 内一点，$\angle PAB=\angle PCB$（图 3.35），求证 $\angle PBA=\angle PDA$。
+
+\textbf{证明}\quad 设如图 3.35 那样标记各角，
+\[ \begin{aligned}
+\frac{\sin\beta'}{\sin\beta}&=\frac{AP\cdot\sin\delta}{PD}\cdot\frac{PB}{AP\cdot\sin\alpha}=\frac{\sin\delta\cdot PB}{\sin\alpha\cdot PD}\cdot\frac{PC}{PC}\\
+&=\frac{PC\sin\delta}{PD}\cdot\frac{PB}{PC\sin\alpha}=\frac{\sin\gamma'}{\sin\gamma},
+\end{aligned} \]
+\[ \begin{aligned}
+\therefore\quad & \sin\beta'\sin\gamma=\sin\gamma'\sin\beta,\\
+\therefore\quad & \cos(\beta'-\gamma)-\cos(\beta'+\gamma)\\
+&=\cos(\gamma'-\beta)-\cos(\gamma'+\beta),
+\end{aligned} \]
+\[ \because\quad \beta+\gamma=\beta'+\gamma' \]
+即 $\quad \beta'-\gamma=\beta-\gamma'=-(\gamma'-\beta)$。
+\[ \begin{aligned}
+\therefore\quad & \cos(\beta'+\gamma)=\cos(\gamma'+\beta),\\
+\therefore\quad & \beta'+\gamma=\gamma'+\beta,
+\end{aligned} \]
+又 $\quad \because\ \beta+\gamma=\beta'+\gamma'$，$\therefore\ \beta=\beta'$。
+
+\zxswfigpair{figures/part04_p081_f335.png}{}{figures/part04_p081_f336.png}{}
+
+[例 6]\quad $\odot O$、$\odot O'$ 外离，且 $\odot O'$ 的切线 $OT'$、$OS'$ 交 $\odot O$ 于 $A$、$B$；$\odot O$ 的切线 $OT$、$OS$ 交 $\odot O'$ 于 $A'$、$B'$，证明 $AB=A'B'$。
+
+\textbf{证明}\quad $\begin{aligned}[t]
+AB&=2BO\sin\frac{AOB}{2}=2TO\cdot\frac{T'O'}{OO'}\\
+&=2T'O'\cdot\frac{TO}{OO'}=2A'O'\sin\frac{A'O'B'}{2}=A'B'.
+\end{aligned}$
+
+[例 7]\quad 四边形 $ABCD$ 中，$AB$、$DC$ 上分别有 $M$、$N$ 点，且
+\[ \frac{AM}{MB}=\frac{DN}{NC}=\frac{AD}{BC}=\lambda, \]
+直线 $MN$ 交 $AD$、$BC$ 延线于 $E$、$F$，求证 $AE=\lambda BF$，$\angle AEM=\angle BFM$。
+
+\textbf{证明}\quad $\begin{aligned}[t]
+\frac{AE}{BF}&=\frac{\dfrac{\lambda y}{\sin\alpha}\sin\angle AME}{\dfrac{y}{\sin\alpha'}\sin\angle BME}=\frac{\dfrac{\lambda x}{\sin\alpha}\sin\angle DNE}{\dfrac{x}{\sin\alpha'}\sin\angle CNE}\\
+&=\frac{DE}{CF}=\frac{AE-DE}{BF-CF}\\
+&=\frac{\lambda z}{z}=\lambda=\frac{\lambda\sin\alpha'}{\sin\alpha}.
+\end{aligned}$
+\[ \therefore\quad AE=\lambda BF. \]
+又 $\quad\because\ \sin\alpha'=\sin\alpha$，$\therefore\ \alpha'=\alpha$。
+
+\zxswfig{0.42}{figures/part04_p082_f337.png}{}
+
+许多书上记有 $\lambda=1$ 的情况并给出了各种证法，但都要用辅助点、辅助线。这里用正弦定理经 $x$、$y$ 过渡，归结出关于 $AE$、$BF$、$DE$、$CF$、$\alpha$、$\alpha'$ 的等式，再用差比定理简化，约去 $z$ 后就很快地得到证明。
+
+[例 8]\quad 求证，若 $AD$ 与 $AB$、$AC$ 分别交成角 $\alpha_1$、$\alpha_2$；$BE$ 与 $BC$、$BA$ 分别交成角 $\beta_1$、$\beta_2$；$CF$ 与 $CA$、$CB$ 分别交成角 $\gamma_1$、$\gamma_2$，则
+\[ AD,\ BE,\ CF\text{ 共点 }P\iff\frac{\sin\alpha_1\sin\beta_1\sin\gamma_1}{\sin\alpha_2\sin\beta_2\sin\gamma_2}=1.\tag{①} \]
+
+\textbf{证明}\quad 可令 $D$、$E$ 在直线 $BC$、$CA$ 上，但 $F$ 在 $A$、$B$ 之间。于是有图 3.38 两种情况。
+
+\zxswfig{0.8}{figures/loc_p0083_162_207.png}{图 3.38}
+
+“$\Longrightarrow$”：
+\[ \frac{\sin\alpha_1}{\sin\beta_2}\cdot\frac{\sin\beta_1}{\sin\gamma_2}\cdot\frac{\sin\gamma_1}{\sin\alpha_2}=\frac{PB}{PA}\cdot\frac{PC}{PB}\cdot\frac{PA}{PC}=1. \]
+
+“$\Longleftarrow$”\footnote{上式右端最后一个分母原书误印作 $AC$，应为 $PC$。}：令 $AD$、$BE$ 交于 $P$，$PC$ 与 $CA$、$CB$ 分别夹角 $\gamma'_1$、$\gamma'_2$ 则由“$\Longrightarrow$”知
+\[ \frac{\sin\alpha_1\sin\beta_1\sin\gamma'_1}{\sin\alpha_2\sin\beta_2\sin\gamma'_2}=1, \tag{①′} \]
+由①、①′ $\quad \sin\gamma_1\sin\gamma'_2=\sin\gamma'_1\sin\gamma_2,$
+\[ \begin{aligned}
+\therefore\quad & \cos(\gamma_1-\gamma'_2)-\cos(\gamma_1+\gamma'_2)\\
+&=\cos(\gamma'_1-\gamma_2)-\cos(\gamma'_1+\gamma_2),
+\end{aligned} \]
+\[ \because\quad \gamma_1+\gamma_2=\gamma'_1+\gamma'_2, \]
+\[ \therefore\quad \gamma_1-\gamma'_2=\gamma'_1-\gamma_2, \tag{②} \]
+\[ \therefore\quad \cos(\gamma_1+\gamma'_2)=\cos(\gamma'_1+\gamma_2), \]
+\[ \therefore\quad \gamma_1+\gamma'_2=\gamma'_1+\gamma_2. \tag{③} \]
+由②、③ $\gamma_1=\gamma'_1$，$\gamma_2=\gamma'_2$，$\therefore$ $CP$ 与 $CF$ 重合，故得证！
+
+从上面的证明过程知，如图 3.38 所示，$AD$、$BE$、$CF$ 共点的充要条件是
+\[ \frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=1. \]
+这叫塞瓦（Ceva）定理。而本例则可以看成是塞瓦定理的三角形式。
+
+这是一个重要的定理，作为它的特例，可以引伸出下述重要结论。
+
+(1) 若 $D$、$E$、$F$ 分别在线段 $BC$、$CA$、$AB$ 上，且
+\[ \frac{BD}{DC}=\frac{AB^k}{AC^k},\quad \frac{CE}{EA}=\frac{BC^k}{BA^k},\quad \frac{AF}{FB}=\frac{CA^k}{CB^k}, \]
+其中 $k$ 为某常数，则显然有
+\[ \frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=1, \]
+\[ \therefore\quad AD,\ BE,\ CF\text{ 共点于 }P. \]
+当 $k=0,1,2$，$P$ 分别叫重心、内心、来莫恩（Lemoine）点。
+
+(2) 若内切圆切 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$，则显然
+\[ \frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=1. \]
+所以 $AD$、$BE$、$CF$ 共点于 $P$，$P$ 叫叶尔刚（Gergonne）点。
+
+(3) 若三傍切圆切 $BC$、$CA$、$AB$ 间于 $D$、$E$、$F$，则
+\[ \frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=\frac{s-c}{s-b}\cdot\frac{s-a}{s-c}\cdot\frac{s-b}{s-a}=1, \]
+所以 $AD$、$BE$、$CF$ 共点于 $P$，$P$ 叫纳革尔（Nagel）点。
+
+(4) 当 $\alpha_1-\alpha_2=B-C$，$\beta_1-\beta_2=C-A$，$\gamma_1-\gamma_2=A-B$，则显然有
+\[ \begin{gathered}
+\alpha_1=\beta_2,\quad \beta_1=\gamma_2,\quad \gamma_1=\alpha_2.\\
+\sin\alpha_1\sin\beta_1\sin\gamma_1=\sin\alpha_2\sin\beta_2\sin\gamma_2,
+\end{gathered} \]
+所以 $AD$、$BE$、$CF$ 共点于 $P$，$P$ 叫外心。
+
+(5) 当 $\alpha_1-\alpha_2=C-B$，$\beta_1-\beta_2=A-C$，$\gamma_1-\gamma_2=B-A$，则显然有
+\[ \begin{gathered}
+\alpha_1=\gamma_2,\quad \beta_1=\alpha_2,\quad \gamma_1=\beta_2.\\
+\sin\alpha_1\sin\beta_1\sin\gamma_1=\sin\alpha_2\sin\beta_2\sin\gamma_2
+\end{gathered} \]
+所以 $AD$、$BE$、$CF$ 共点于 $P$，$P$ 叫垂心。
+
+(6) 当 $\alpha_1=\alpha_2$，$\beta_1=\beta_2$，$\gamma_1=\gamma_2$，得内心。
+
+(7) 当 $\alpha_1=\alpha_2$，$\beta_1+\beta_2=\pi$，$\gamma_1+\gamma_2=\pi$，得傍心。
+
+某条线会不会过某一点？这类问题常常见到。人们常用塞瓦定理的几何形式讨论之。这里提出的三角形式为利用角之间的关系提供了方便。比如说我们上面就用三角形式统一认识了三角形中十个巧合点：外心、垂心、内心、傍心（3 个），重心，来莫恩点，叶尔刚点，纳革尔点。
+
+[例 9]\quad 在 $\triangle ABC$ 中，$D$、$E$ 在 $BC$、$CA$ 边上，$F$ 在 $BA$ 延线上（图 3.39），求证
+\[ \angle DEC=\angle AEF\iff\frac{AF}{AE}\cdot\frac{BD}{BF}\cdot\frac{CE}{CD}=1.\tag{①} \]
+
+\textbf{证明}\quad “$\Longrightarrow$”：
+\[ \begin{aligned}
+\frac{AF}{AE}\cdot\frac{BD}{BF}\cdot\frac{CE}{CD}&=\frac{\sin E}{\sin F}\cdot\frac{\sin F}{\sin D}\cdot\frac{\sin D}{\sin E}\\
+&=1.
+\end{aligned} \]
+
+“$\Longleftarrow$”：令 $FE$ 交 $BC$ 于 $D'$，则由上述“$\Longrightarrow$”有
+\[ \frac{AF}{AE}\cdot\frac{BD'}{BF}\cdot\frac{CE}{CD'}=1, \tag{①′} \]
+由①、①′，$\dfrac{BD'}{CD'}=\dfrac{BD}{CD}$.
+\[ \therefore\quad D\text{ 与 }D'\text{ 重合}, \]
+\[ \therefore\quad \angle DEC=\angle D'EC=\angle AEF. \]
+
+\zxswfig{0.45}{figures/part04_p085_f339.png}{}
+
+这叫梅尼劳思（Menelaus）定理。和塞瓦定理在共点线问题上的用途一样，梅尼劳思定理对于解决共线点问题（即某点是不是在某线上）的效力也很大。例如，求证射影几何中的笛沙格（Desargues）定理时就要用梅尼劳思定理，笛沙格定理是：设 $\triangle ABC$，$\triangle A'B'C'$ 中，$BC$ 交 $B'C'$ 于 $D$，$CA$ 交 $C'A'$ 于 $E$，$AB$ 交 $A'B'$ 于 $F$，则 $AA'$，$BB'$，$CC'$ 共点于 $O\Longrightarrow D$、$E$、$F$ 共线。
+
+\zxswsub{练习题十}
+
+1. 若 $\triangle ABC$ 中，重心为 $G$，$BC$ 的中点为 $D$，证明 $AG=2GD$。
+
+2. 若 $\triangle ABC$ 中，$BE$、$CF$ 是高，证明 $EF=a\cos A$。
+
+3. 若 $\triangle ABC$ 中，垂足 $\triangle DEF$ 的外接圆半径为 $R'$，证明 $R=2R'$。
+
+4. 若 $\triangle ABC$ 中，$H$ 是垂心，$R''$ 是 $\triangle HBC$ 的外接圆半径，证明 $R''=R$。
+
+5. 若 $\triangle ABC$ 中，$H$ 是垂心，证明 $\dfrac{a}{AH}=\tg A$。
+
+6. 若 $\triangle ABC$ 中，高 $AD$ 交外接圆于 $A'$，证明 $\dfrac{a}{DA'}=\tg B+\tg C$。
+
+7. 若 $\triangle ABC$ 中，$AE$、$AF$ 是内、外角平分线，分别交 $\triangle ABC$ 的外接圆于 $E'$、$F'$，证明
+\begin{gather*}
+(1)\quad AB\cdot AC=AE\cdot AE'=AF\cdot AF';\\
+(2)\quad AE^2=AB\cdot AC-EB\cdot EC;\\
+(3)\quad AF^2=FB\cdot FC-AB\cdot AC.
+\end{gather*}
+
+8. 若 $\triangle ABC$ 中，$AD$ 是内（外）角平分线，$M$ 是 $BC$ 中点，$ME\parallel AD$ 且交 $AB$、$AC$ 于 $E$、$F$，证明
+\[ BE=CF=\frac{1}{2}|AB\pm AC|. \]
+
+9. 若 $\triangle ABC$ 中，$b=c$，$AD$ 为高，$BE$ 为角平分线，$EF\perp BC$ 于 $F$，$G$ 为 $BC$ 边上一点，$EG\perp BE$，证明 $BG=4DF$。
+
+10. 若 $\triangle ABC$ 中，$D$、$F$ 在 $AB$、$BC$ 边上，$DF$ 交 $AC$ 于 $E$，$b=c$。证明 $CE=BD\iff DF=EF$。
+
+11. 若 $\triangle ABC$ 中 $E$、$F$ 分别在 $AC$、$AB$ 边上，$\angle BCF=\angle CBE=\dfrac{A}{2}$，证明 $CE=BF$。
+
+12. 若 $\triangle ABC$ 中 $D$、$E$、$F$ 分别在 $BC$、$CA$、$AB$ 边上，$DE\parallel BA$，$DF\parallel CA$，证明 $S^2_{\triangle AEF}=S_{\triangle BDF}\cdot S_{\triangle DCE}$。
+
+13. 若 $\triangle ABC$ 中 $AD$ 为角平分线，$AD$ 的中垂线交 $BC$ 于 $F$，证明 $FD^2=FB\cdot FC$。
+
+14. 若 $\triangle ABC$ 中 $D$ 是 $BC$ 中点，$DF$ 交 $AC$、$BA$ 于 $E$、$F$，证明 $\dfrac{EA}{EC}=\dfrac{FA}{FB}$。
+
+15. 过 $\square ABCD$ 顶点 $A$ 作圆交 $AB$、$AC$、$AD$ 于 $B'$、$C'$、$D'$，证明 $AB\cdot AB'+AD\cdot AD'=AC\cdot AC'$。
+
+16. 若 $\triangle ABC$ 中 $B=2C$，$M$ 是 $BC$ 中点，$AD$ 是高，证明 $AB=2DM$。
+
+17. 若 $\triangle ABC$ 中 $C=\dfrac{\pi}{2}$，$CD$ 是高，$DE$、$DF$ 是 $\triangle ADC$、$\triangle BDC$ 的角平分线，证明 $CE=CF$。
+
+18. 若有正 $\triangle ABC$，在 $BC$ 延线上取 $E$，在 $BE$ 同侧作正 $\triangle DCE$，$BD$ 交 $AC$ 于 $G$，$CD$ 交 $AE$ 于 $F$，证明 $CF=FG=GC$。
+
+19. 有正三角形 $ABC$，在 $BC$ 延线上取 $D$，使
+\[ AB=BC=CA=CD=a, \]
+$DM$ 分别交 $AB$、$AC$ 于 $M$、$N$，证明
+\[ BM=\frac{4a\tg D}{\sqrt{3}+\tg D},\quad CN=\frac{2a\tg D}{\sqrt{3}-\tg D}, \]
+其中 $D=\angle BDM$。
+
+20. 正方形 $ABCD$ 外有一点 $E$，且 $AE\parallel BD$、$BE=BD$，$BE$ 交 $AD$ 于 $F$，证明 $DE=DF$。
+
+21. $P$ 是正方形 $ABCD$ 外接圆 $\overset{\frown}{AB}$ 上的一点，证明
+\[ \begin{aligned}
+&(PD-PB):(PC-PA):(PD+PB):(PC+PA)\\
+&\quad=PA:PB:PC:PD,
+\end{aligned} \]
+
+22. $P$ 是正六边形 $ABCDEF$ 外接圆上一点，$P$、$A$ 在 $ED$ 异侧，证明 $PA+PB=PC+PD+PE+PF$。
+
+23. 正七边形边长 $a$，长短对角线分别长为 $x$、$y$，证明
+\[ \frac{1}{x}+\frac{1}{y}=\frac{1}{a}. \]
+
+24. 正九边形边长 $a$，最长、最短对角线分别长为 $x$、$y$，证明 $x-y=a$。
+
+25. 四边形 $ABCD$ 中 $AB=AD$，$\angle B=\angle D$，证明 $BC=DC$。
+
+26. 四边形 $ABCD$ 内接于圆，直径为 $AB$，$AC$ 交 $BD$ 于 $P$，证明 $AB^2=AP\cdot AC+BP\cdot BD$。
+
+27. 四边形 $ABCD$ 内接于圆，$AC$ 交 $BD$ 于 $P$，$P$ 在 $AB$、$BC$、$CD$、$DA$ 上的射影是 $E$、$F$、$G$、$H$，证明 $EH+FG=EF+HG$。
+
+28. $\odot O$ 两弦 $AB$、$CD$（或其延线）交于 $E$，$EF\parallel BC$，交 $DA$ 于 $F$，$FG$ 切 $\odot O$ 于 $G$，证明 $EF=FG$。
+
+29. $AB$ 是 $\odot O$ 直径，$CA$、$CD$ 切 $\odot O$ 于 $A$、$D$，$DE\perp AB$ 于 $E$，$DE$ 交 $BC$ 于 $F$，证明 $DF=EF$。
+
+30. $\odot O$ 内切 $\odot O'$ 于 $A$，两圆半径为 $r$、$r'$，$BC\perp OO'$，且交两圆分别于 $B$、$C$，$\triangle ABC$ 的外接半径为 $R$，证明 $R^2=rr'$。
+
+\zxswsub{5. 用余弦定理证题}
+
+用余弦定理可由三边直接表示角，它和正弦定理一样，对于实现边角转移效用很大。
+
+[例 1]\quad 在凸 $\square ABCD$ 中，$AC$ 交 $BD$ 于 $E$（图 3.40），证明
+\[ \angle E=\frac{\pi}{2}\iff AB^2+CD^2=AD^2+BC^2. \]
+
+\textbf{证明}\quad $\begin{aligned}[t]
+& AB^2+CD^2-AD^2-BC^2\\
+&\quad=2(AE\cdot BE+CE\cdot DE+AE\cdot DE+BE\cdot CE)\cos E\\
+&\quad=2AC\cdot BD\cos E=0\iff E=\frac{\pi}{2}.
+\end{aligned}$
+
+直接运用本题证明下面的定理是很方便的。
+
+\textbf{定理}\quad $\odot O_1$ 交 $\odot O_2$ 于 $E$、$F$；$\odot O_2$ 交 $\odot O_3$ 于 $A$、$B$；$\odot O_3$ 交 $\odot O_1$ 于 $C$、$D$，$EF$ 交 $CD$ 于 $O$（图 3.41），则
+\[ \angle AOB=0\text{ 或 }\pi. \]
+
+\zxswfigpair{figures/part04_p089_f340.png}{}{figures/part04_p089_f341.png}{}
+
+\textbf{证明}\quad 令 $\odot O_i$ 半径为 $R_i$（$i=1,2,3$），$EF\perp O_1O_2$，
+\[ \therefore\quad OO_2^2-OO_1^2=R_2^2-R_1^2, \tag{①} \]
+$CD\perp O_1O_3$，
+\[ \therefore\quad OO_3^2-OO_1^2=R_3^2-R_1^2, \tag{②} \]
+① $-$ ②，$\quad OO_2^2-OO_3^2=R_2^2-R_3^2,$
+\[ \therefore\quad AO\perp O_2O_3,\quad\text{又 }AB\perp O_2O_3, \]
+\[ \therefore\quad AO\text{ 与 }AB\text{ 重合，得证}. \]
+
+[例 2]\quad 若 $\triangle ABC$ 中，$D$ 在 $AB$ 边上，$AB=2AC=4AD$，求证 $BC=2CD$。
+
+\textbf{证明}\quad 令 $AD=1$，由余弦定理
+\[ \begin{aligned}
+& DC^2=5-4\cos A,\\
+& BC^2=2^2+4^2-2\times 2\times 4\cos A\\
+&\quad=4(5-4\cos A)=4DC^2.
+\end{aligned} \]
+
+\zxswfig{0.45}{figures/part04_p089_f342.png}{图 3.42}
+
+[例 3]\quad 证明：凸四边形 $ABCD$ 有内切圆 $\iff AB+CD=AD+BC$。
+
+\textbf{证明}\quad “$\Longrightarrow$”：显然。
+
+“$\Longleftarrow$”：可作 $\odot O$ 切 $AB$、$BC$、$AD$ 于 $E$、$F$、$H$，并给出必要的标记（图 3.43），并设有 $G$ 点在 $CD$ 上，使
+\[ CG=CF=z,\quad DG=DH=w, \]
+现在来证明 $G$ 就是 $\odot O$ 与 $DC$ 的切点。
+\[ \begin{aligned}
+& OD^2=OG^2+w^2-2w\cdot OG\cos\angle DGO,\\
+& OC^2=OG^2+z^2+2z\cdot OG\cos\angle DGO,\\
+& OC^2-OD^2=z^2-w^2+2GO(z+w)\cos\angle DGO,\\
+& 2GO(z+w)\cos\angle DGO\\
+&\quad=OC^2-z^2-(OD^2-w^2)=OF^2-OH^2=0,\\
+\therefore\quad & \cos\angle DGO=0,\quad \angle DGO=\frac{\pi}{2},\\
+& OG^2=OD^2-w^2=OH^2,\\
+\therefore\quad & OG=OH,
+\end{aligned} \]
+即圆心 $O$ 到 $CD$ 的距离等于 $\odot O$ 的半径，$\therefore$ $CD$ 是 $\odot O$ 切线。
+
+\zxswfigpair{figures/part04_p090_f343.png}{图 3.43}{figures/part04_p090_f344.png}{图 3.44}
+
+[例 4]\quad 正 $n$ 边形 $A_1A_2\cdots A_n$ 的外接圆半径为 $R$，$P$ 是其平面上一点，$O$ 是中心，$PO=a$（图 3.44），求证
+\[ PA_1^2+PA_2^2+\cdots+PA_n^2=n(R^2+a^2). \]
+
+\textbf{证明}\quad 设 $\angle POA_1=\theta$，则
+\[ \begin{aligned}
+& PA_1^2=R^2+a^2-2Ra\cos\theta,\\
+& PA_2^2=R^2+a^2-2Ra\cos\left(\theta+\frac{2\pi}{n}\right),\\
+&\qquad\cdots\cdots\cdots\cdots\cdots\cdots,\\
+& PA_n^2=R^2+a^2-2Ra\cos\left[\theta+(n-1)\frac{2\pi}{n}\right],
+\end{aligned} \]
+\[ \begin{aligned}
+\text{原式左}&=n(R^2+a^2)-2Ra\left[\cos\theta+\cos\left(\theta+\frac{2\pi}{n}\right)+\cdots\right]\\
+&=n(R^2+a^2)
+\end{aligned} \tag*{（练习题一，6）} \]
+请读者注意 $a=R$ 或 $n=2$ 的情形。
+
+[例 5]\quad 在任意（不一定凸）四边形 $ABCD$ 中，$AB=a$，$BC=b$，$CD=c$，$DA=d$，$AC=e$，$BD=f$，$AC$ 交 $BD$ 于 $P$，$\angle APB=P$（图 3.45），求证
+\[ 2ef\cos P=-a^2+b^2-c^2+d^2. \]
+
+\zxswfig{0.6}{figures/loc_p0091_218_470.png}{图 3.45}
+
+\textbf{证明}\quad 记 $AP=e_1$，$CP=e_2$，$BP=f_1$，$DP=f_2$，则
+\[ \begin{aligned}
+\text{左}&=2(e_1\pm e_2)(f_1+f_2)\cos P\\
+&=2e_1f_1\cos P+2e_1f_2\cos P\pm 2e_2f_1\cos P\pm 2e_2f_2\cos P\\
+&=e_1^2+f_1^2-a^2-(e_1^2+f_2^2-d^2)\\
+&\quad-(e_2^2+f_1^2-b^2)+(e_2^2+f_2^2-c^2)\\
+&=-a^2+b^2-c^2+d^2.
+\end{aligned} \]
+
+本例可叫任意四边形余弦定理，当 $D$ 与 $A$ 重合时，即 $d=0$，$f=a$，$e=c$，有
+\[ 2ac\cos(\pi-A)=-a^2+b^2-c^2, \]
+就得到三角形余弦定理。
+
+由此例易得四边形面积 $S$ 的公式：
+\[ \begin{aligned}
+16S^2&=4e^2f^2\sin^2 P=4e^2f^2-4e^2f^2\cos^2 P\\
+&=4e^2f^2-(a^2-b^2+c^2-d^2)^2.
+\end{aligned} \]
+
+[例 6]\quad 若 $\triangle ABC$ 中 $D$ 在 $BC$ 边上（图 3.46），$BD=ma$，$DC=na$，证明 $AD^2=mb^2+nc^2-mna^2$。
+
+\textbf{证明}\quad
+\[ b^2=AD^2+n^2a^2-2AD\cdot na\cos\angle ADC, \tag{①} \]
+\[ c^2=AD^2+m^2a^2+2AD\cdot ma\cos\angle ADC, \tag{②} \]
+
+\zxswfig{0.45}{figures/part04_p092_f346.png}{}
+
+$m\cdot①+n\cdot②$，注意 $m+n=1$ 得证。
+
+本例可叫底边比分线公式。作为特例，我们有
+
+(1) 当 $m=n=\dfrac{1}{2}$ 时得中线长公式
+\[ m_a^2=\frac{1}{2}b^2+\frac{1}{2}c^2-\frac{1}{4}a^2. \]
+
+(2) 当 $m=\dfrac{1}{3}$，$n=\dfrac{2}{3}$ 时得底边三等分线公式
+\[ m_{a/3}^2=\frac{1}{3}b^2+\frac{2}{3}c^2-\frac{2}{9}a^2. \]
+
+(3) 当 $m=\dfrac{c}{b+c}$，$n=\dfrac{b}{b+c}$ 时得角平分线公式
+\[ t_a=\frac{2}{b+c}\sqrt{bcs(s-a)}. \]
+
+(4) 当 $\begin{aligned}[t] m&=\frac{\ctg B}{\ctg B+\ctg C}=\frac{\cos B\sin C}{\sin A},\\ n&=\frac{\ctg C}{\ctg B+\ctg C}=\frac{\sin B\cos C}{\sin A}\end{aligned}$ 时，得到一个联系边、角、高的等式
+\[ h_a^2=\frac{\sin B\sin C}{\sin(B+C)}\left[b^2\ctg B+c^2\ctg C-\frac{\cos B\cos C}{\sin(B+C)}a^2\right]. \]
+
+(5) 当 $m=\dfrac{BD}{a}$，$n=\dfrac{CD}{a}$ 时得
+\[ b^2BD+c^2DC=a(AD^2+BD\cdot CD). \]
+
+(6) 记 $S_{\triangle ABD}=\triangle_1$，$S_{\triangle ADC}=\triangle_2$，当 $m=\dfrac{\triangle_1}{\triangle}$、$n=\dfrac{\triangle_2}{\triangle}$ 时得面积比分线公式：
+\[ \triangle^2AD^2=\triangle\triangle_1b^2+\triangle\triangle_2c^2-\triangle_1\triangle_2a^2. \]
+
+(7) 当 $m=\dfrac{a-b+c}{2a}$，$n=\dfrac{a+b-c}{2a}$ 时，$D$ 是内切圆切点，
+\[ AD^2=\frac{a-b+c}{2a}b^2+\frac{a+b-c}{2a}c^2-\frac{(a+b-c)(a-b+c)}{4}. \]
+
+(8) 当 $D$ 在 $AC$ 延线上\footnote{此处 $AC$ 按底边比分线公式应为 $BC$。}时，有
+\[ AD^2=mb^2-nc^2+mna^2. \]
+
+(9) 当 $m=\dfrac{c}{c-b}$，$n=\dfrac{b}{c-b}$ 时，得外角平分线公式
+\[ t_a'^2=\frac{4bc}{(b-c)^2}(s-b)(s-c). \]
+
+由内、外角平分线公式知
+\[ t_at_a'=\frac{4bc\triangle}{|b^2-c^2|}; \]
+\[ t_a^2+t_a'^2=\frac{2abc}{|b^2-c^2|};\quad t_a^{-2}+t_a'^{-2}=\frac{a^2}{4\triangle}. \]
+
+\zxswsub{练习题十一}
+
+1. $\triangle A'BC$、$\triangle AB'C$、$\triangle ABC'$ 是向 $\triangle ABC$ 外作出的正三角形，其中心为 $P$、$Q$、$R$，求证 $AA'=BB'=CC'$，$PQ=QR=RP$。
+
+2. 若 $\triangle ABC$ 中 $P$ 在 $BC$ 边上，求证
+\[ b^2\cdot PB+c^2PC=a(PA^2+PB\cdot PC). \]
+
+3. 在 $\triangle ABC$ 中求证：$h_c^{-2}=h_a^{-2}+h_b^{-2}-2h_a^{-1}h_b^{-1}\cos C$。
+
+4. 若四边形 $ABCD$ 中 $AD\parallel BC$，求证
+\[ AC^2+BD^2=AB^2+CD^2+2AD\cdot BC. \]
+
+5. $ABEF$、$ACGH$ 是向 $\triangle ABC$ 外作出的正方形，求证 $FH=2m_a$。
+
+\zxswsub{6. 在代数上的应用}
+
+[例 1]\quad 求证：
+\[ (a^2+b^2)(x^2+y^2)\ge|ax+by|\cdot|bx+ay|. \]
+
+\textbf{证明}\quad 可令
+\[ a=r\cos\alpha,\ b=r\sin\alpha;\quad x=R\cos\beta,\ y=R\sin\beta. \]
+\[ \text{右}=rR|\cos(\alpha-\beta)|\cdot rR|\sin(\alpha+\beta)|\le r^2R^2=\text{左}. \]
+
+[例 2]\quad 若 $x+y+z=xyz$，求证
+\[ \begin{aligned}
+& x(1-y^2)(1-z^2)+y(1-z^2)(1-x^2)\\
+&\quad+z(1-x^2)(1-y^2)=4xyz.
+\end{aligned} \]
+
+\textbf{证明}\quad 令 $x=\tg A$，$y=\tg B$，$z=\tg C$，有 $\tg 2A=\dfrac{2x}{1-x^2}$ 等。因为
+\[ \tg A+\tg B+\tg C=\tg A\tg B\tg C, \]
+故有
+\[ -\tg C=\frac{\tg A+\tg B}{1-\tg A\tg B}=\tg(A+B). \]
+\[ \therefore\quad A+B=k\pi-C, \]
+\[ \therefore\quad A+B+C=k\pi, \]
+\[ \therefore\quad 2A+2B+2C=2k\pi, \]
+\[ \therefore\quad \tg 2A+\tg 2B+\tg 2C=\tg 2A\tg 2B\tg 2C, \]
+把 $\tg 2A=\dfrac{2x}{1-x^2}$ 等代入整理即得证。
+
+[例 3]\quad 证明：实系数多项式
+\[ P(x)=x^n+a_1x^{n-1}+\cdots+a_n \]
+当
+\[ (a_1-a_3+a_5-\cdots)^2+(1-a_2+a_4-\cdots)^2\le 1, \]
+$a_n\ne0$ 时，一定有非实复根。
+
+\textbf{证明}\quad 假设 $P(x)$ 的根全为实根，则可令 $x_1=\tg\alpha_1$，$x_2=\tg\alpha_2$，$\cdots$，$x_n=\tg\alpha_n$ 为 $P(x)$ 的根。沿用一、1 中例 12 的记号，由根与系数的关系有
+\[ \begin{aligned}
+& T_1=x_1+x_2+\cdots+x_n=-a_1,\\
+& T_2=x_1x_2+x_1x_3+\cdots+x_{n-1}x_n=a_2,\\
+&\qquad\cdots\cdots\cdots\cdots,\\
+& T_n=(-1)^na_n.
+\end{aligned} \]
+但假设 $(a_1-a_3+a_5-\cdots)^2+(1-a_2+a_4-\cdots)^2\le1$，
+即 $(T_1-T_3+T_5-\cdots)^2+(1-T_2+T_4-\cdots)^2\le1$。
+
+又由 13 页例 12，
+\[ \begin{aligned}
+& \sin^2(\alpha_1+\alpha_2+\cdots+\alpha_n)+\cos^2(\alpha_1+\alpha_2+\cdots+\alpha_n)\\
+&\quad=\cos^2\alpha_1\cos^2\alpha_2\cdots\cos^2\alpha_n\left[(T_1-T_3+\cdots)^2+(1-T_2+\cdots)^2\right]\\
+&\quad\le\cos^2\alpha_1\cos^2\alpha_2\cdots\cos^2\alpha_n\le1.
+\end{aligned} \]
+若 $\quad\cos^2\alpha_1\cos^2\alpha_2\cdots\cos^2\alpha_n=1,$
+则 $\quad\cos^2\alpha_1=\cos^2\alpha_2=\cdots=\cos^2\alpha_n=1.$
+\[ x_i=\tg\alpha_i=0,\quad i=1,2,\cdots,n. \]
+$\therefore a_n=0$ 这与 $a_n\ne0$ 矛盾！
+\[ \therefore\ \sin^2(\alpha_1+\alpha_2+\cdots+\alpha_n)+\cos^2(\alpha_1+\alpha_2+\cdots+\alpha_n)<1. \]
+
+可是这与
+\[ \sin^2(\alpha_1+\alpha_2+\cdots+\alpha_n)+\cos^2(\alpha_1+\alpha_2+\cdots+\alpha_n)=1 \]
+矛盾，故 $P(x)$ 的根不能全为实根，即 $P(x)$ 定有非实复根。
+
+[例 4]\quad 解方程
+\[ C_{2n+1}^1x^n-C_{2n+1}^3x^{n-1}+C_{2n+1}^5x^{n-2}-\cdots+(-1)^n=0. \]
+
+\textbf{解}\quad 设 $x=\ctg^2\alpha$，由 13 页例 12，
+\[ \begin{aligned}
+\sin(2n+1)\alpha&=\cos^{2n+1}\alpha\left(C_{2n+1}^1\tg\alpha-C_{2n+1}^3\tg^3\alpha+\cdots\right)\\
+&=\cos^{2n+1}\alpha\tg^{2n+1}\alpha\\
+&\quad\cdot\left(C_{2n+1}^1\ctg^{2n}\alpha-C_{2n+1}^3\ctg^{2n-2}\alpha+\cdots\right)
+\end{aligned} \]
+因为当 $\alpha=\dfrac{\pi}{2n+1}$，$\dfrac{2\pi}{2n+1}$，$\cdots$，$\dfrac{n\pi}{2n+1}$ 时 $\sin(2n+1)\alpha=0$，
+所以
+\[ \ctg^2\frac{\pi}{2n+1},\quad \ctg^2\frac{2\pi}{2n+1},\quad \cdots,\quad \ctg^2\frac{n\pi}{2n+1} \]
+是原方程的解。
+
+[例 5]\quad 若 $P_1(x)=x^2-2$，$P_i(x)=P_1[P_{i-1}(x)]$，$i=2,3,\cdots,n$。试解 $P_n(x)=x$。
+
+\textbf{解}\quad 用归纳法易证，若 $|x|>2$，则 $P_n(x)>x$，即无解。所以只需讨论 $|x|\le2$，可令 $x=2\cos t$。
+
+注意，$2\cos^2t-1=\cos 2t$，用归纳法易证，
+\[ P_n(2\cos t)=2\cos 2^nt. \]
+$\therefore P_n(x)=x$，即
+\[ \cos 2^nt=\cos t, \]
+\[ \therefore\ \sin\frac{2^n-1}{2}t\,\sin\frac{2^n+1}{2}t=0. \]
+故 $P_n(x)=x$ 可化为 $2^n$ 次方程，有 $2^n$ 个解：\footnote{下两式中求和指标“$0,1,3,\cdots$”原书如此，应为“$0,1,2,\cdots$”。}
+\[ x=2\cos\frac{2m\pi}{2^n-1},\quad m=0,1,3,\cdots,2^{n-1}-1, \]
+及 $\quad\quad x=2\cos\dfrac{2k\pi}{2^n+1},\quad k=0,1,3,\cdots,2^{n-1}-1.$
+
+\zxswsub{练习题十二}
+
+1. 求证：$x^3+x^2\cos\alpha+x\sin\alpha+1=0$（$0\le\alpha\le\dfrac{\pi}{2}$）只有一个实根。
+
+2. 若 $x+y+z=xyz$，求证
+\[ \begin{aligned}
+& \frac{3x-x^3}{1-3x^2}+\frac{3y-y^3}{1-3y^2}+\frac{3z-z^3}{1-3z^2}\\
+&\quad=\frac{3x-x^3}{1-3x^2}\cdot\frac{3y-y^3}{1-3y^2}\cdot\frac{3z-z^3}{1-3z^2}.
+\end{aligned} \]
+
+3. 试化 $x=\dfrac{-b+\sqrt{b^2-4ac}}{2a}$（$b^2\ge4ac$）为乘积形式。
+
+4. 求证 $|ax^2+2bxy-ay^2|\le\sqrt{a^2+b^2}(x^2+y^2)$。
+
+5. 求证 $(a^2+b^2)(x^2+y^2)\ge|ax+by|^2$。
+
+6. 由根与系数的关系，在例 4 中研究 $n=2,3$（直接得 11 页中的例 10），$4$（直接得练习题一，10），$5$ 的情形。
+
+% <<<PART_END>>>

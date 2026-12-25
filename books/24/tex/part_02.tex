@@ -1,0 +1,661 @@
+% <<<PART_START>>> book=23 part=part_02 pdf=28-49
+
+\zxswsec{二、$\triangle ABC$ 中的恒等式}
+
+$\triangle ABC$ 的恒等式中涉及到了与 $\triangle ABC$ 有关的量，常见的如角元素：角 $A$、$B$、$C$；线元素：边 $a$、$b$、$c$（$a$ 表示角 $A$ 的对边长，等等），高 $h_a$、$h_b$、$h_c$，中线 $m_a$、$m_b$、$m_c$，内角平分线 $t_a$、$t_b$、$t_c$，外角平分线 $t'_a$、$t'_b$、$t'_c$，傍切圆半径 $r_a$、$r_b$、$r_c$（其中下标 $a$ 表示对应于边 $a$ 或角 $A$，等等），半周长 $s$，外接圆半径 $R$，内切圆半径 $r$；面积元素：$\triangle ABC$ 的面积 $S_{\triangle ABC}$（或简写作 $\triangle$）。
+
+\zxswsub{1. $\triangle ABC$ 中的无条件恒等式}
+
+本节所介绍的恒等式所涉及的 $\triangle ABC$ 的元素，除约束在 $\triangle ABC$ 里外，不受其他条件限制。
+
+\zxswsub{（一）$\triangle ABC$ 的三元恒等式}
+
+只含角元素，不含三角形其他元素的等式叫角元素恒等式。$A+B+C=\pi$ 就是最基本的角元素等式，
+\[ \tg A+\tg B+\tg C=\tg A\tg B\tg C \]
+也是很有用的角元素等式。
+
+只含线元素，不含三角形其他元素的等式叫线元素恒等式。如 $rs=\dfrac{1}{2}ah_a$。
+
+任意 $\triangle ABC$ 的角元素恒等式往往是三元恒等式，但三元恒等式不一定是角元素恒等式。如
+\[ \frac{a}{\sin A}=R,\quad \tg\frac{A}{2}=\frac{r_a}{s},\quad \triangle=rs,\quad \triangle=\frac{1}{2}ah_a. \]
+
+一个三元恒等式意味着，根据其中两个元素的值能够定出第三个元素的值。一般说来，已知三个元素可以决定三角形的形状和大小，但容易知道含在一个三元恒等式中的三个元素值，却不能用来决定其形状和大小。
+
+这里先讨论两个三个角元的恒等式。
+
+[例 1] 求证在 $\triangle ABC$ 中，
+
+(1) $\tg nA+\tg nB+\tg nC=\tg nA\tg nB\tg nC$，$n$ 为整数。
+
+(2) $\ctg\dfrac{nA}{2}+\ctg\dfrac{nB}{2}+\ctg\dfrac{nC}{2}=\ctg\dfrac{nA}{2}\ctg\dfrac{nB}{2}\ctg\dfrac{nC}{2}$，$n$ 为奇数。
+
+\textbf{证明}\quad (1) $-\tg nC=\tg(nA+nB)=\dfrac{\tg nA+\tg nB}{1-\tg nA\tg nB}$，去分母移项即得证。
+
+(2) $\begin{aligned}[t]
+\ctg\frac{nC}{2}&=\ctg\frac{(2k+1)(\pi-A-B)}{2}\\
+&=\ctg\left(\frac{\pi}{2}-\frac{nA+nB}{2}\right)=\tg\frac{nA+nB}{2}\\
+&=\frac{\tg\frac{nA}{2}+\tg\frac{nB}{2}}{1-\tg\frac{nA}{2}\tg\frac{nB}{2}}=\frac{\ctg\frac{nA}{2}+\ctg\frac{nB}{2}}{\ctg\frac{nA}{2}\ctg\frac{nB}{2}-1},
+\end{aligned}$
+
+去分母移项即得证。
+
+[例 2] 求证在 $\triangle ABC$ 中，
+
+(1) $\cos^2\dfrac{A}{2}+\cos^2\dfrac{B}{2}+\cos^2\dfrac{C}{2}$
+\[ =2\left(1+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\right); \]
+(2) $\sin^2\dfrac{A}{2}+\sin^2\dfrac{B}{2}+\sin^2\dfrac{C}{2}$
+\[ =1-2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}. \]
+
+\textbf{证明}\quad (1) $\begin{aligned}[t]
+\text{左}&=\frac{1+\cos A}{2}+\frac{1+\cos B}{2}+1-\sin^2\frac{C}{2}\\
+&=2+\cos\frac{A+B}{2}\cos\frac{A-B}{2}-\sin^2\frac{C}{2}\\
+&=2+\sin\frac{C}{2}\left(\cos\frac{A-B}{2}-\cos\frac{A+B}{2}\right)\\
+&=2+2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=\text{右}.
+\end{aligned}$
+
+(2) $\begin{aligned}[t]
+\text{左}&=3-\left(\cos^2\frac{A}{2}+\cos^2\frac{B}{2}+\cos^2\frac{C}{2}\right)\\
+&=3-2\left(1+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\right)\\
+&=1-2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=\text{右}.
+\end{aligned}$
+
+\zxswsub{练习题三}
+
+1. 求证在 $\triangle ABC$ 中，
+
+(1) $\ctg nA\ctg nB+\ctg nB\ctg nC+\ctg nC\ctg nA=1$，$n$ 为整数；
+
+(2) $\tg\dfrac{nA}{2}\tg\dfrac{nB}{2}+\tg\dfrac{nB}{2}\tg\dfrac{nC}{2}+\tg\dfrac{nC}{2}\tg\dfrac{nA}{2}=1$，$n$ 为奇数。
+
+2. 求证在 $\triangle ABC$ 中，
+
+(1) $\sin nA+\sin nB+\sin nC=4\sin\dfrac{n\pi}{2}\cos\dfrac{nA}{2}\cos\dfrac{nB}{2}\cos\dfrac{nC}{2}$，$n$ 为奇数；
+
+(2) $\sin nA+\sin nB+\sin nC$
+\[ =-4\cos\frac{n\pi}{2}\sin\frac{nA}{2}\sin\frac{nB}{2}\sin\frac{nC}{2},\quad n\text{ 为偶数}; \]
+
+(3) $\cos nA+\cos nB+\cos nC$
+\[ =1+4\sin\frac{n\pi}{2}\sin\frac{nA}{2}\sin\frac{nB}{2}\sin\frac{nC}{2},\quad n\text{ 为奇数}; \]
+
+(4) $\cos nA+\cos nB+\cos nC$
+\[ =-1+4\cos\frac{n\pi}{2}\cos\frac{nA}{2}\cos\frac{nB}{2}\cos\frac{nC}{2},\quad n\text{ 为偶数}. \]
+
+3. 求证在 $\triangle ABC$ 中，
+
+(1) $\begin{aligned}[t]\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}&=1+4\sin\frac{\pi-A}{4}\sin\frac{\pi-B}{4}\sin\frac{\pi-C}{4};\end{aligned}$
+
+(2) $\cos\dfrac{A}{2}+\cos\dfrac{B}{2}+\cos\dfrac{C}{2}=4\cos\dfrac{\pi-A}{4}\cos\dfrac{\pi-B}{4}\cos\dfrac{\pi-C}{4}$.
+
+4. 求证在 $\triangle ABC$ 中，
+
+(1) $\sin^2 A+\sin^2 B+\sin^2 C=2(1+\cos A\cos B\cos C)$；
+
+(2) $\cos^2 A+\cos^2 B+\cos^2 C=1-2\cos A\cos B\cos C$.
+
+5. 求证在 $\triangle ABC$ 中，
+\[ \begin{aligned}
+&\sin\left(A+\frac{B}{2}\right)+\sin\left(B+\frac{C}{2}\right)+\sin\left(C+\frac{A}{2}\right)\\
+&=-1+4\cos\frac{A-B}{4}\cos\frac{B-C}{4}\cos\frac{C-A}{4}.
+\end{aligned} \]
+
+6. 求证在 $\triangle ABC$ 中，
+\[ \frac{\ctg A+\ctg B}{\tg A+\tg B}+\frac{\ctg B+\ctg C}{\tg B+\tg C}+\frac{\ctg C+\ctg A}{\tg C+\tg A}=1. \]
+
+\zxswsub{（二）$\triangle ABC$ 的其他恒等式}
+
+$\triangle ABC$ 的其他等式，由于兼有角元素、线元素和面积元素，所以不易辨识用什么公式。因而常常需要通过有关公式化去角、线或面积，使元素类型减少，以便归成同类元素后给以证明。正弦定理、余弦定理等是实现角、线转化的有力工具。
+
+[例 3] 求证在 $\triangle ABC$ 中，
+\[ (a^2-b^2)\ctg C+(b^2-c^2)\ctg A+(c^2-a^2)\ctg B=0. \]
+
+\textbf{证明}\quad 令 $2R=1$，用正弦定理化去各边，
+\[ \begin{aligned}
+\text{左}&=(\sin^2 A-\sin^2 B)\ctg C+(\sin^2 B-\sin^2 C)\ctg A\\
+&\quad+(\sin^2 C-\sin^2 A)\ctg B.
+\end{aligned} \]
+由“平方差”公式
+\[ \sin^2 x-\sin^2 y=\sin(x+y)\sin(x-y), \]
+知
+\[ \begin{aligned}
+\text{左}&=\sin(B-A)\cos(B+A)+\sin(C-B)\cos(C+B)\\
+&\quad+\sin(A-C)\cos(A+C).
+\end{aligned} \]
+由积化和公式，知
+\[ 2\times\text{左}=\sin 2B-\sin 2A+\sin 2C-\sin 2B+\sin 2A-\sin 2C=0. \]
+故得证。
+
+[例 4] 求证在 $\triangle ABC$ 中，
+\[ \frac{b^2\cos A}{a}+\frac{c^2\cos B}{b}+\frac{a^2\cos C}{c}=\frac{a^4+b^4+c^4}{2abc}. \]
+
+\textbf{证明}\quad 用余弦定理化去角元素。
+\[ \begin{aligned}
+\text{左}&=\frac{b^2}{a}\cdot\frac{b^2+c^2-a^2}{2bc}+\frac{c^2}{b}\cdot\frac{c^2+a^2-b^2}{2ca}\\
+&\quad+\frac{a^2}{c}\cdot\frac{a^2+b^2-c^2}{2ab}=\text{右}.
+\end{aligned} \]
+
+[例 5] 求证在 $\triangle ABC$ 中，
+\[ \begin{aligned}
+&a(b^2+c^2)\cos A+b(c^2+a^2)\cos B\\
+&\quad+c(a^2+b^2)\cos C=3abc.
+\end{aligned} \]
+
+\textbf{证明}\quad 用射影定理化去角元素。
+\[ \begin{aligned}
+\text{左}&=ab(b\cos A+a\cos B)+bc(c\cos B+b\cos C)\\
+&\quad+ca(c\cos A+a\cos C)=\text{右}.
+\end{aligned} \]
+
+[例 6] 求证在 $\triangle ABC$ 中，
+\[ \begin{aligned}
+&\frac{a^2\cos^2\frac{B-C}{2}}{\cos B+\cos C}+\frac{b^2\cos^2\frac{C-A}{2}}{\cos C+\cos A}+\frac{c^2\cos^2\frac{A-B}{2}}{\cos A+\cos B}\\
+&=ab+bc+ca.
+\end{aligned} \]
+
+\textbf{证明}\quad 用模尔外德公式化去角元素，
+\[ \begin{aligned}
+\text{左}&=a^2\frac{\cos\frac{B-C}{2}}{2\cos\frac{B+C}{2}}+b^2\frac{\cos\frac{C-A}{2}}{2\cos\frac{C+A}{2}}+c^2\frac{\cos\frac{A-B}{2}}{2\cos\frac{A+B}{2}}\\
+&=a^2\frac{b+c}{2a}+b^2\frac{c+a}{2b}+c^2\frac{a+b}{2c}=\text{右}.
+\end{aligned} \]
+
+[例 7] 求证在 $\triangle ABC$ 中，
+\[ (a+b)\tg\frac{A-B}{2}+(b+c)\tg\frac{B-C}{2}+(c+a)\tg\frac{C-A}{2}=0. \]
+
+\textbf{证明}\quad 先用正切定理把角的差化成单一的角，
+\[ \begin{aligned}
+\text{左}&=(a-b)\tg\frac{A+B}{2}+(b-c)\tg\frac{B+C}{2}+(c-a)\tg\frac{C+A}{2}\\
+&=(a-b)\ctg\frac{C}{2}+(b-c)\ctg\frac{A}{2}+(c-a)\ctg\frac{B}{2}.
+\end{aligned} \]
+再用半角定理化去角元素，
+\[ \begin{aligned}
+\text{左}&=(a-b)\frac{s-c}{r}+(b-c)\frac{s-a}{r}+(c-a)\frac{s-b}{r}\\
+&=\frac{1}{r}[s(a-b+b-c+c-a)\\
+&\quad-(a-b)c-(b-c)a-(c-a)b]=0.
+\end{aligned} \]
+
+[例 8] 求证在 $\triangle ABC$ 中，
+\[ \frac{a^2(s-a)}{1+\cos A}+\frac{b^2(s-b)}{1+\cos B}+\frac{c^2(s-c)}{1+\cos C}=abc. \]
+
+\textbf{证明}\quad 用半角定理化去角元素。
+\[ \begin{aligned}
+\text{左}&=\frac{a^2(s-a)}{2\cos^2\frac{A}{2}}+\frac{b^2(s-b)}{2\cos^2\frac{B}{2}}+\frac{c^2(s-c)}{2\cos^2\frac{C}{2}}\\
+&=\frac{a^2}{2}\frac{bc}{s}+\frac{b^2}{2}\frac{ca}{s}+\frac{c^2}{2}\frac{ab}{s}=\frac{abc}{2s}(a+b+c)=abc.
+\end{aligned} \]
+
+[例 9] 求证在 $\triangle ABC$ 中，
+\[ \frac{b-c}{\ctg\frac{B}{2}-\ctg\frac{C}{2}}=-r. \]
+
+\textbf{证明}\quad 用半角定理化去角元素，同时引入 $r$。
+\[ \text{左}=\frac{b-c}{\frac{s-b}{r}-\frac{s-c}{r}}=-r. \]
+
+[例 10] 求证在 $\triangle ABC$ 中，$\triangle=sr$。
+
+\textbf{证明}\quad 设 $\triangle ABC$ 的内心为 $I$，于是
+\[ \triangle=S_{\triangle IBC}+S_{\triangle ICA}+S_{\triangle IAB}=\frac{1}{2}ar+\frac{1}{2}br+\frac{1}{2}cr=sr. \]
+
+[例 11] 求证在 $\triangle ABC$ 中，
+\[ \triangle=\sqrt{s(s-a)(s-b)(s-c)}. \]
+
+\textbf{证明}\quad 即要证
+\[ \frac{1}{2}ab\sin C=\sqrt{s(s-a)(s-b)(s-c)}. \]
+用余弦定理化去角元素，
+\[ \triangle=\frac{1}{2}ab\sqrt{1-\cos^2 C}, \]
+\[ \begin{aligned}
+\triangle^2&=\frac{a^2b^2}{4}\left[1-\frac{(a^2+b^2-c^2)^2}{4a^2b^2}\right]\\
+&=\frac{1}{16}(2ab+a^2+b^2-c^2)(2ab-a^2-b^2+c^2)\\
+&=\frac{1}{16}[(a+b)^2-c^2][c^2-(a-b)^2]\\
+&=\frac{1}{16}(a+b+c)(a+b-c)(a-b+c)(-a+b+c)\\
+&=s(s-a)(s-b)(s-c).
+\end{aligned} \]
+开方得证。
+
+在本题中用 $rs$ 代替 $\triangle$，可得用三边表示 $r$ 的式子：
+\[ r=\sqrt{\frac{(s-a)(s-b)(s-c)}{s}}. \]
+用 $\dfrac{1}{2}ah_a$ 代 $\triangle$，可得用三边表示 $h_a$ 的式子：
+\[ h_a=\frac{2\sqrt{s(s-a)(s-b)(s-c)}}{a}. \]
+用 $\dfrac{c}{2R}$ 代 $\sin C$，可得用三边表示 $R$ 的式子：
+\[ R=\frac{abc}{4\triangle}=\frac{abc}{4\sqrt{s(s-a)(s-b)(s-c)}}. \]
+
+\zxswsub{练习题四}
+
+1. 求证在 $\triangle ABC$ 中，下面各式都等于面积 $\triangle$。
+
+(1) $2R^2\sin A\sin B\sin C$，\qquad (2) $r^2\ctg\dfrac{A}{2}\ctg\dfrac{B}{2}\ctg\dfrac{C}{2}$，
+
+(3) $s^2\tg\dfrac{A}{2}\tg\dfrac{B}{2}\tg\dfrac{C}{2}$，\qquad (4) $a^2\dfrac{\sin B\sin C}{2\sin A}$，
+
+(5) $\dfrac{(a^2-b^2)\sin A\sin B}{2\sin(A-B)}$，\qquad (6) $\dfrac{1}{4}(a^2\sin 2B+b^2\sin 2A)$，
+
+(7) $s(s-a)\tg\dfrac{A}{2}$，\qquad (8) $rr_a\ctg\dfrac{A}{2}$，
+
+(9) $r_a(s-a)$，\qquad (10) $\sqrt{rr_ar_br_c}$，
+
+(11) $4Rr\cos\dfrac{A}{2}\cos\dfrac{B}{2}\cos\dfrac{C}{2}$，\qquad (12) $\dfrac{a^2+b^2+c^2}{4(\ctg A+\ctg B+\ctg C)}$，
+
+(13) $\dfrac{1}{4}(a^2\ctg A+b^2\ctg B+c^2\ctg C)$.
+
+2. 求证在 $\triangle ABC$ 中，$\dfrac{\sin(A-B)}{\sin(A+B)}=\dfrac{a^2-b^2}{c^2}$.
+
+3. 求证在 $\triangle ABC$ 中，
+
+(1) $\dfrac{a^2\sin(B-C)}{\sin B\sin C}+\dfrac{b^2\sin(C-A)}{\sin C\sin A}+\dfrac{c^2\sin(A-B)}{\sin A\sin B}=0$；
+
+(2) $\dfrac{a^2\sin(B-C)}{\sin B+\sin C}+\dfrac{b^2\sin(C-A)}{\sin C+\sin A}+\dfrac{c^2\sin(A-B)}{\sin A+\sin B}=0$.
+
+4. 求证在 $\triangle ABC$ 中，
+\[ \frac{b-c}{a}\cos^2\frac{A}{2}+\frac{c-a}{b}\cos^2\frac{B}{2}+\frac{a-b}{c}\cos^2\frac{C}{2}=0. \]
+
+5. 求证在 $\triangle ABC$ 中，
+\[ \frac{a^2-b^2}{\cos A+\cos B}+\frac{b^2-c^2}{\cos B+\cos C}+\frac{c^2-a^2}{\cos C+\cos A}=0. \]
+
+6. 求证在 $\triangle ABC$ 中，
+\[ (a-b)^2\cos^2\frac{C}{2}+(a+b)^2\sin^2\frac{C}{2}=c^2. \]
+
+7. 求证在 $\triangle ABC$ 中，
+
+(1) $\dfrac{a\sin\frac{B-C}{2}}{\sin\frac{A}{2}}+\dfrac{b\sin\frac{C-A}{2}}{\sin\frac{B}{2}}+\dfrac{c\sin\frac{A-B}{2}}{\sin\frac{C}{2}}=0$；
+
+(2) $\dfrac{a\sin\frac{B-C}{2}}{\cos\frac{A}{2}}+\dfrac{b\sin\frac{C-A}{2}}{\cos\frac{B}{2}}+\dfrac{c\sin\frac{A-B}{2}}{\cos\frac{C}{2}}=0$.
+
+8. 求证在 $\triangle ABC$ 中，
+
+(1) $s=b\cos^2\dfrac{C}{2}+c\cos^2\dfrac{B}{2}$，\qquad (2) $s=a+b\sin^2\dfrac{C}{2}+c\sin^2\dfrac{B}{2}$；
+
+(3) $s=4R\cos\dfrac{A}{2}\cos\dfrac{B}{2}\cos\dfrac{C}{2}$；
+
+(4) $s=r\left(\ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}\right)$.
+
+9. 求证在 $\triangle ABC$ 中，
+
+(1) $r=4R\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$；\qquad (2) $r=s\tg\dfrac{A}{2}\tg\dfrac{B}{2}\tg\dfrac{C}{2}$；
+
+(3) $r=R(\cos A+\cos B+\cos C-1)$；
+
+(4) $r=r_a+r_b+r_c-4R$.
+
+10. 求证在 $\triangle ABC$ 中，
+
+(1) $h_a+h_b+h_c=r(a+b+c)\left(\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\right)$；
+
+(2) $\dfrac{1}{h_a}+\dfrac{1}{h_b}+\dfrac{1}{h_c}=\dfrac{1}{r}=\dfrac{1}{r_a}+\dfrac{1}{r_b}+\dfrac{1}{r_c}$；
+
+(3) $(h_a+h_b+h_c)\left(\dfrac{1}{h_a}+\dfrac{1}{h_b}+\dfrac{1}{h_c}\right)$
+\[ =(a+b+c)\left(\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\right); \]
+
+(4) $\dfrac{h_b+h_c}{r_a}+\dfrac{h_c+h_a}{r_b}+\dfrac{h_a+h_b}{r_c}=6$.
+
+\zxswsub{2. $\triangle ABC$ 中的条件恒等式}
+
+本节中介绍的恒等式所涉及的 $\triangle ABC$ 的元素，除约束在 $\triangle ABC$ 中，还有其他条件限制。
+
+[例 1] 求证在 $\triangle ABC$ 中，若 $A:B:C=4:2:1$，则
+\[ \frac{1}{a}+\frac{1}{b}=\frac{1}{c}. \]
+
+\textbf{证明}\quad 用正弦定理把边的关系化为角的关系，且令 $2R=1$。
+\[ \begin{aligned}
+\frac{1}{a}+\frac{1}{b}&=\frac{1}{\sin\frac{4\pi}{7}}+\frac{1}{\sin\frac{2\pi}{7}}=\frac{\sin\frac{2\pi}{7}+\sin\frac{4\pi}{7}}{\sin\frac{2\pi}{7}\sin\frac{4\pi}{7}}\\
+&=\frac{2\sin\frac{3\pi}{7}\cos\frac{\pi}{7}}{\sin\frac{3\pi}{7}\cdot 2\sin\frac{\pi}{7}\cos\frac{\pi}{7}}=\frac{1}{\sin\frac{\pi}{7}}=\frac{1}{c}.
+\end{aligned} \]
+
+[例 2] 求证在 $\triangle ABC$ 中，若 $4A=B=C$，则
+\[ a^3+b^3=3ab^2. \]
+
+\textbf{证明}\quad $\because A=20^\circ$，$b=c$，
+\[ \begin{aligned}
+\therefore\ \frac{1}{2}&=\sin 30^\circ=3\sin 10^\circ-4\sin^3 10^\circ\\
+&=3\cdot\frac{a}{2b}-4\left(\frac{a}{2b}\right)^3,
+\end{aligned} \]
+整理后即得证。
+
+[例 3] 求证在 $\triangle ABC$ 中，若
+\[ x\sin A+y\sin B+z\sin C=0, \]
+则
+\[ \begin{aligned}
+&(y+z\cos A)(z+x\cos B)(x+y\cos C)\\
+&\quad+(y\cos A+z)(z\cos B+x)(x\cos C+y)=0.
+\end{aligned} \]
+
+\textbf{证明}\quad 因为结论中有余弦，所以从条件中先化出一些余弦，再看看如何进一步证明。
+\[ \begin{aligned}
+\because\ 0&=x(\sin B\cos C+\cos B\sin C)+y\sin B+z\sin C\\
+&=(y+x\cos C)\sin B+(z+x\cos B)\sin C,
+\end{aligned} \]
+\[ \therefore\ (z+x\cos B)\sin C=-(y+x\cos C)\sin B, \tag{1} \]
+\[ (x+y\cos C)\sin A=-(z+y\cos A)\sin C, \tag{2} \]
+\[ (y+z\cos A)\sin B=-(x+z\cos B)\sin A, \tag{3} \]
+三式相乘即得证！
+
+[例 4] 求证，若 $\triangle ABC$ 的内切圆切 $AB$ 于 $D$，
+\[ f(x)=x^2-cx+ab\sin^2\frac{C}{2}, \]
+则
+\[ f(\overline{AD})=f(\overline{BD})=0. \]
+
+\textbf{证明}\quad
+\[ \overline{AD}+\overline{BD}=c, \tag{1} \]
+\[ \overline{AD}-\overline{BD}=b-a, \tag{2} \]
+(1)$^2-$(2)$^2$：$\begin{aligned}[t]
+4\overline{AD}\cdot\overline{BD}&=c^2-a^2-b^2+2ab=2ab-2ab\cos C\\
+&=2ab(1-\cos C)=4ab\sin^2\frac{C}{2},
+\end{aligned}$
+\[ \therefore\ \overline{AD}\cdot\overline{BD}=ab\sin^2\frac{C}{2}, \tag{3} \]
+由 (2)、(3)，用多项式的根与系数关系可得证。
+
+\zxswsub{练习题五}
+
+1. 求证在 $\triangle ABC$ 中，若 $A:B:C=2:3:4$，则
+\[ \cos\frac{A}{2}=\frac{a+c}{2b}. \]
+
+2. 求证在 $\triangle ABC$ 中，若 $a+c=2b$，$A-C=\dfrac{\pi}{2}$，则
+\[ \sin A=\frac{\sqrt{7}+1}{4},\quad \sin B=\frac{\sqrt{7}}{4},\quad \sin C=\frac{\sqrt{7}-1}{4}. \]
+
+3. 求证在 $\triangle ABC$ 中，若
+\[ a=\frac{x}{y}+\frac{y}{z},\quad b=\frac{y}{z}+\frac{z}{x},\quad c=\frac{z}{x}+\frac{x}{y}, \]
+则 $\triangle=\sqrt{s}$。
+
+4. 求证在 $\triangle ABC$ 中，若 $AD$ 是 $\triangle ABC$ 角平分线，
+\[ f(x)=x^2-ax+\frac{a^2bc}{(b+c)^2}, \]
+则 $f(BD)=f(CD)=0$。
+
+5. 求证在 $\triangle ABC$ 中，若 $D$ 在 $A$、$B$ 间，
+\[ BC=DC,\quad AD=d, \]
+则 $c+d=2b\cos A$，$cd=b^2-a^2$。
+
+6. 求证在 $\triangle ABC$ 中，若 $h_a$ 与 $t_a$ 夹角 $\theta$，则
+\[ \tg\theta=\frac{|c-b|}{c+b}\ctg\frac{A}{2}. \]
+
+这里举的一些例子，都是要求证明 $a=b\Longleftrightarrow x=y$，这时称 $a=b$ 与 $x=y$ 互为等价等式。
+
+[例 5] 求证在 $\triangle ABC$ 中 $a^2+b^2=c^2\Longleftrightarrow C=\dfrac{\pi}{2}$。
+
+\textbf{证明}\quad “$\Longrightarrow$”：令 $2R=1$，由正弦定理把边的关系化成角的关系，
+\[ \begin{aligned}
+\sin^2 A&=\sin^2 C-\sin^2 B=\sin(C+B)\sin(C-B)\\
+&=\sin A\sin(C-B),
+\end{aligned} \]
+$\therefore\sin A=\sin(C-B)$，经讨论知 $A=C-B$，
+\[ \therefore\ 2C=A+B+C=\pi,\quad\text{得}\ C=\frac{\pi}{2}. \]
+
+“$\Longleftarrow$”：即勾股定理。设斜边上的高为 $CD$，
+\[ \begin{aligned}
+S_{\triangle ABC}&=\frac{1}{2}ab=\frac{1}{2}c\sin A\cdot c\sin B\\
+&=\frac{c^2}{2}\sin A\sin B,
+\end{aligned} \]
+\zxswfig{0.45}{figures/part02_p040_tu21.png}{图 2.1}
+\[ S_{\triangle ADC}=\frac{b^2}{2}\sin A\sin B,\quad S_{\triangle BDC}=\frac{a^2}{2}\sin A\sin B. \]
+在 $S_{\triangle ABC}=S_{\triangle ADC}+S_{\triangle BDC}$ 中，约去 $\dfrac{1}{2}\sin A\sin B$ 得证。
+
+另一证法：显然 $\triangle ABC\backsim\triangle CBD\backsim\triangle ACD$，因为相似三角形的面积比为其斜边之比的平方，设比例系数为 $k$ 后，由
+\[ S_{\triangle ABC}=S_{\triangle ADC}+S_{\triangle BDC} \]
+有 $ka^2+kb^2=kc^2$，约去 $k$ 得证。
+
+[例 6] 求证在 $\triangle ABC$ 中，
+\[ A+C=2B,\quad \tg A\tg C=2+\sqrt{3} \]
+\[ \Longleftrightarrow A=\frac{\pi}{4},\quad B=\frac{\pi}{3},\quad C=\frac{5\pi}{12} \]
+或 $A=\dfrac{5\pi}{12}$，$B=\dfrac{\pi}{3}$，$C=\dfrac{\pi}{4}$。
+
+\textbf{证明}\quad “$\Longleftarrow$”：$A+C=\dfrac{2\pi}{3}=2B$，
+\[ \tg A\tg C=\tg\frac{\pi}{4}\tg\frac{5\pi}{12}=2+\sqrt{3}. \]
+
+“$\Longrightarrow$”：$3B=A+B+C=\pi$，$B=\dfrac{\pi}{3}$，$A+C=\dfrac{2\pi}{3}$，
+\[ \tg A\tg C=1\cdot(2+\sqrt{3}), \tag{1} \]
+\[ \begin{aligned}
+\tg A+\tg C&=\tg(A+C)(1-\tg A\tg C)\\
+&=-\sqrt{3}(1-2-\sqrt{3})=1+(2+\sqrt{3}).
+\end{aligned} \tag{2} \]
+由 (1)、(2)，用根与系数的关系知
+\[ \tg A=1,\quad \tg C=2+\sqrt{3} \]
+或 $\tg A=2+\sqrt{3}$，$\tg C=1$。
+\[ \therefore\ A=\frac{\pi}{4},\quad B=\frac{\pi}{3},\quad C=\frac{5\pi}{12} \]
+或 $A=\dfrac{5\pi}{12}$，$B=\dfrac{\pi}{3}$，$C=\dfrac{\pi}{4}$。
+
+[例 7] 求证在 $\triangle ABC$ 中，
+\[ a\tg A+b\tg B=(a+b)\tg\frac{A+B}{2}\Longleftrightarrow a=b. \]
+
+\textbf{证明}\quad $\begin{aligned}[t]
+&a\tg A+b\tg B=(a+b)\tg\frac{A+B}{2}\\
+\Longleftrightarrow\ &a\left(\tg A-\tg\frac{A+B}{2}\right)=b\left(\tg\frac{A+B}{2}-\tg B\right)
+\end{aligned}$
+\[ \begin{aligned}
+\Longleftrightarrow\ &\frac{a\sin\frac{A-B}{2}}{\cos A\cos\frac{A+B}{2}}=\frac{b\sin\frac{A-B}{2}}{\cos B\cos\frac{A+B}{2}}\\
+\Longleftrightarrow\ &a\cos B=b\cos A\\
+\Longleftrightarrow\ &\sin A\cos B=\sin B\cos A\\
+\Longleftrightarrow\ &\sin(A-B)=0\Longleftrightarrow A=B\Longleftrightarrow a=b.
+\end{aligned} \]
+
+在本题中，因为右边是孤立的边 $a$、$b$，所以先在左边把 $a$、$b$ 分离出来。这里的正切不便于变形，试变为正、余弦。右边的边关系很容易化作角关系，所以在本题中可用正弦定理化去边元素。如果希望化去角，则可用余弦定理化去“$a\cos B=b\cos A$”中的角，方法如下：
+\[ a\cdot\frac{a^2+c^2-b^2}{2ac}=b\cdot\frac{b^2+c^2-a^2}{2bc}. \]
+$\therefore a^2+c^2-b^2=b^2+c^2-a^2$，
+$\therefore 2a^2=2b^2$，$\therefore a=b$。
+
+读到双箭头“$\Longleftrightarrow$”处，应当仔细地把两个方向的推理都弄懂。
+
+[例 8] 求证在 $\triangle ABC$ 中，
+\[ \sin A\sin\left(\frac{A}{2}+B\right)=\sin B\sin\left(\frac{B}{2}+A\right)\Longleftrightarrow a=b. \]
+
+\textbf{证明一}\quad “$\Longleftarrow$”：显然。
+
+“$\Longrightarrow$”：$\begin{aligned}[t]
+&\cos\left(\frac{A}{2}-B\right)-\cos\left(\frac{3A}{2}+B\right)\\
+&=\cos\left(A-\frac{B}{2}\right)-\cos\left(A+\frac{3B}{2}\right),
+\end{aligned}$
+\[ \begin{aligned}
+&\cos\left(A+\frac{3B}{2}\right)-\cos\left(\frac{3A}{2}+B\right)\\
+&=\cos\left(A-\frac{B}{2}\right)-\cos\left(\frac{A}{2}-B\right),
+\end{aligned} \]
+\[ \sin\frac{A-B}{4}\sin\frac{5(A+B)}{4}=-\sin\frac{A+B}{4}\sin\frac{3(A-B)}{4}. \]
+可令 $0\leqslant\alpha=\dfrac{A-B}{4}<\dfrac{A+B}{4}=\beta<\dfrac{\pi}{4}$，
+\[ \begin{aligned}
+\therefore\ \sin\alpha\sin 5\beta&=-\sin\beta\sin 3\alpha\\
+&=-\sin\beta(4\cos^2\alpha-1)\sin\alpha,
+\end{aligned} \]
+\[ \begin{aligned}
+\therefore\ 0&=\sin\alpha(\sin 5\beta-\sin\beta+4\sin\beta\cos^2\alpha)\\
+&=\sin\alpha(2\sin 2\beta\cos 3\beta+4\sin\beta\cos^2\alpha)\\
+&=2\sin\alpha\sin\beta(2\cos\beta\cos 3\beta+2\cos^2\alpha)\\
+&=2\sin\alpha\sin\beta(\cos 2\beta+\cos 4\beta+1+\cos 2\alpha)\\
+&=2\sin\alpha\sin\beta(\cos 2\alpha+\cos 2\beta+2\cos^2 2\beta),
+\end{aligned} \]
+$\because\cos 2\alpha+\cos 2\beta+2\cos^2 2\beta>0$，$\sin\beta>0$，
+$\therefore\sin\alpha=0$，$\therefore\alpha=0$，
+$\therefore A=B$，$\therefore a=b$。
+
+\textbf{证明二}\quad “$\Longleftarrow$”：显然。
+
+“$\Longrightarrow$”：$\sin A\cos\dfrac{C-B}{2}=\sin B\cos\dfrac{C-A}{2}$。
+
+由模尔外得公式，
+\[ \sin A\frac{c+b}{a}\sin\frac{A}{2}=\sin B\frac{c+a}{b}\sin\frac{B}{2}. \]
+由正弦定理和半角定理
+\[ \frac{a+c}{b+c}=\frac{\sin\frac{A}{2}}{\sin\frac{B}{2}}=\sqrt{\frac{a(s-b)}{b(s-a)}}, \]
+\[ \begin{aligned}
+\therefore\ &(a+c)^2b(b+c-a)=(b+c)^2a(a+c-b),\\
+\therefore\ &(a+c)(b+c)[b(a+c)-a(b+c)]\\
+&=ab[(a+c)^2-(b+c)^2].
+\end{aligned} \]
+$\therefore(a+c)(b+c)(b-a)c=ab(a+b+2c)(a-b)$，
+
+$\therefore(a-b)[ab(a+b+2c)+(a+c)(b+c)c]=0$，
+\[ \therefore\ a=b. \]
+
+注意，第一个证明试图变到 $k\sin\alpha=0$，第二个证明试图变到 $k'(a-b)=0$。先有这样的目的，然后才有具体的证明。
+
+由角平分线公式和本题可知：两条角平分线相等是成为等腰三角形的充分必要条件。即
+\[ t_a=\frac{c\sin B}{\cos\frac{B-C}{2}}=\frac{c\sin A}{\cos\frac{A-C}{2}}=t_b \]
+\[ \begin{aligned}
+&\Longleftrightarrow\sin A\cos\frac{B-C}{2}=\sin B\cos\frac{C-A}{2}\\
+&\Longleftrightarrow\sin A\sin\left(\frac{A}{2}+B\right)=\sin B\sin\left(\frac{B}{2}+A\right)\\
+&\Longleftrightarrow a=b.
+\end{aligned} \]
+这个结论中的充分性部分用平面几何证是不太容易的。
+
+[例 9] 求证在 $\triangle ABC$ 中，
+\[ \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=\frac{1}{8}\Longleftrightarrow a=b=c. \]
+
+\textbf{证明}\quad “$\Longleftarrow$”：显然。
+
+“$\Longrightarrow$”：$\begin{aligned}[t]
+\frac{1}{8}&=\frac{1}{2}\left(\cos\frac{A-B}{2}-\cos\frac{A+B}{2}\right)\cos\frac{A+B}{2}\\
+&=-\frac{1}{2}\left(\cos\frac{A+B}{2}-\frac{1}{2}\cos\frac{A-B}{2}\right)^2\\
+&\quad+\frac{1}{8}\cos^2\frac{A-B}{2}.
+\end{aligned}$
+
+\[ \therefore\ \frac{1}{8}\sin^2\frac{A-B}{2}+\frac{1}{2}\left(\cos\frac{A+B}{2}-\frac{1}{2}\cos\frac{A-B}{2}\right)^2=0. \]
+\[ \therefore\ \begin{cases}\sin\frac{A-B}{2}=0,\\ \cos\frac{A+B}{2}=\frac{1}{2}\cos\frac{A-B}{2},\end{cases}\qquad \therefore\ \begin{cases}A=B,\\ \cos A=\frac{1}{2},\end{cases} \]
+$\therefore A=B=\dfrac{\pi}{3}=C$，$\therefore a=b=c$。
+
+注意，如果右边真能成立，利用左边应该可求出 $A$、$B$，要由一个方程求两个实变量 $A$、$B$，如无另外的固有等式可用，常常是要变为
+\[ f^2(A,B)+g^2(A,B)=0, \]
+于是得出两个式子：
+\[ \begin{cases}f(A,B)=0,\\ g(A,B)=0,\end{cases} \]
+再解出 $A$、$B$。
+
+[例 10] 求证在 $\triangle ABC$ 中，
+\[ a^2+b^2+c^2=4\sqrt{3}\triangle\Longleftrightarrow a=b=c. \]
+
+\textbf{证明}\quad “$\Longleftarrow$”：$\triangle=\dfrac{1}{2}a\cdot a\sin\dfrac{\pi}{3}=\dfrac{\sqrt{3}}{4}a^2$，
+$\therefore 4\sqrt{3}\triangle=3a^2=a^2+b^2+c^2$。
+
+“$\Longrightarrow$”：右边无 $\triangle$，设法化去再说，
+\[ \begin{aligned}
+0&=a^2+b^2+c^2-4\sqrt{3}\triangle\\
+&=2(a^2+b^2)-2ab\cos C-2\sqrt{3}ab\sin C\\
+&=2\left[a^2+b^2-2ab\cos\left(\frac{\pi}{3}-C\right)\right]\\
+&=2\left[a-b\cos\left(\frac{\pi}{3}-C\right)\right]^2+2b^2\sin^2\left(\frac{\pi}{3}-C\right).
+\end{aligned} \]
+\[ \therefore\ \begin{cases}\sin\left(\frac{\pi}{3}-C\right)=0,\\ a=b\cos\left(\frac{\pi}{3}-C\right),\end{cases}\qquad \therefore\ \begin{cases}C=\frac{\pi}{3},\\ a=b,\end{cases} \]
+$\therefore A=B=\dfrac{\pi}{3}=C$，$\therefore a=b=c$。
+
+[例 11] 求证在 $\triangle ABC$ 中，
+\[ h_a+h_b+h_c=9r\Longleftrightarrow a=b=c. \]
+
+\textbf{证明}\quad 设左边成立，
+\[ \begin{aligned}
+9&=\frac{h_a}{r}+\frac{h_b}{r}+\frac{h_c}{r}=s\left(\frac{h_a}{\triangle}+\frac{h_b}{\triangle}+\frac{h_c}{\triangle}\right)\\
+&=(a+b+c)\left(\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\right)\geqslant 3\sqrt[3]{abc}\cdot 3\sqrt[3]{\frac{1}{abc}}=9.
+\end{aligned} \]
+当且仅当 $a=b=c$ 时，“$=$”真！
+
+其中用到了不等式
+\[ \frac{a+b+c}{3}\geqslant\sqrt[3]{abc},\quad a,b,c>0. \]
+
+[例 12] 若 $a$，$b$，$c$，$\sin A$，$\sin B$，$\sin C>0$（这里 $a$、$b$、$c$，$A$、$B$、$C$ 不要求是 $\triangle ABC$ 的元），则
+\[ \text{①}\ \begin{cases}\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}(=k)\\ A+B+C=\pi\end{cases} \]
+\[ \Longleftrightarrow\ \text{②}\ \begin{cases}a^2=b^2+c^2-2bc\cos A\\ b^2=c^2+a^2-2ca\cos B\\ c^2=a^2+b^2-2ab\cos C\end{cases} \]
+\[ \Longleftrightarrow\ \text{③}\ \begin{cases}a=b\cos C+c\cos B\\ b=c\cos A+a\cos C\\ c=a\cos B+b\cos A\end{cases} \]
+
+\textbf{证明}\quad ①$\Longrightarrow$②：先化去 $A$，再引出 $B+C$，最后再出 $A$。
+\[ \begin{aligned}
+&\sin^2 B+\sin^2 C-2\sin B\sin C\cos A\\
+&=\sin^2 B+\sin^2 C+2\sin B\sin C(\cos C\cos B-\sin C\sin B)\\
+&=\sin^2 B(1-\sin^2 C)+\sin^2 C(1-\sin^2 B)\\
+&\quad+2\sin B\sin C\cos B\cos C\\
+&=\sin^2 B\cos^2 C+\sin^2 C\cos^2 B+2\sin B\cos C\sin C\cos B\\
+&=(\sin B\cos C+\cos B\sin C)^2=\sin^2 A.
+\end{aligned} \]
+$\therefore b^2+c^2-2bc\cos A=k^2\sin^2 A=a^2$，同理可证另二式。
+
+②$\Longrightarrow$③：消去 $B$、$C$。
+\[ b\cos C+c\cos B=b\frac{a^2+b^2-c^2}{2ab}+c\frac{a^2+c^2-b^2}{2ac}=a. \]
+
+③$\Longrightarrow$①：消去 $c$、$C$。
+\[ \begin{aligned}
+a^2&=ab\cos C+ac\cos B=b(b-c\cos A)+ac\cos B\\
+&=b^2+(a\cos B-b\cos A)(a\cos B+b\cos A)\\
+&=b^2+a^2\cos^2 B-b^2\cos^2 A.
+\end{aligned} \]
+$\therefore a^2\sin^2 B=b^2\sin^2 A$。
+$\therefore\dfrac{a}{\sin A}=\dfrac{b}{\sin B}$，同理 $\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$。
+
+注意，这里实际上证明了 6 个定理。
+
+\zxswsub{练习题六}
+
+1. 求证在 $\triangle ABC$ 中，
+\[ \frac{1}{a}+\frac{1}{b}=\frac{1}{t_c}\Longleftrightarrow C=\frac{2\pi}{3}. \]
+
+2. 求证在 $\triangle ABC$ 中，
+\[ \cos^2 A+\cos^2 B+\cos^2 C=1\Longleftrightarrow a^2+b^2+c^2=8R^2 \]
+\[ \Longleftrightarrow A=\frac{\pi}{2}\text{ 或 }B=\frac{\pi}{2}\text{ 或 }C=\frac{\pi}{2}. \]
+
+3. 求证在 $\triangle ABC$ 中，
+
+① $\cos^2 A=(1+\sin A)(1-\cos B)\Longleftrightarrow$
+
+② $\sin C=\dfrac{\sin A+\sin B}{\cos A+\cos B}\Longleftrightarrow$ ③ $R=\dfrac{c}{2}\Longleftrightarrow$
+
+④ $r=s-c\Longleftrightarrow$ ⑤ $ab=2rs\Longleftrightarrow$
+
+⑥ $h_c^2=ab\cos A\cos B\Longleftrightarrow$ ⑦ $C=\dfrac{\pi}{2}$。
+
+4. 求证在 $\triangle ABC$ 中，
+\[ \sin C=\cos A+\cos B\Longleftrightarrow A=\frac{\pi}{2}\text{ 或 }B=\frac{\pi}{2}. \]
+
+5. 求证在 $\triangle ABC$ 中，
+\[ \sin^2 A+\sin^2 B=1\Longleftrightarrow\frac{1}{a^2}+\frac{1}{b^2}=\frac{1}{h_c^2} \]
+\[ \Longleftrightarrow C=\frac{\pi}{2}\text{ 或 }A-B=\frac{\pi}{2}\text{ 或 }B-A=\frac{\pi}{2}. \]
+
+6. 求证在 $\triangle ABC$ 中，
+
+① $A=B\Longleftrightarrow$\qquad ② $a=b\Longleftrightarrow$
+
+③ $h_a=h_b\Longleftrightarrow$\qquad ④ $m_a=m_b\Longleftrightarrow$
+
+⑤ $r_a=r_b\Longleftrightarrow$\qquad ⑥ $t_a=t_b\Longleftrightarrow$
+
+⑦ $\sin C=2\sin A\cos B\Longleftrightarrow$\qquad ⑧ $\cos^2\dfrac{C}{2}=\sin A\sin B$.
+
+7. 求证在 $\triangle ABC$ 中，
+
+① $a=b=c$
+
+$\Longleftrightarrow$ ② $A+C=2B$ 且 $a+c=2b$
+
+$\Longleftrightarrow$ ③ $A+C=2B$ 且 $b^2=ac$
+
+$\Longleftrightarrow$ ④ $A+C=2B$ 且 $\dfrac{1}{a}+\dfrac{1}{c}=\dfrac{2}{b}$
+
+$\Longleftrightarrow$ ⑤ $\cos A+\cos B+\cos C=\dfrac{3}{2}$
+
+$\Longleftrightarrow$ ⑥ $\cos A\cos B\cos C=\dfrac{1}{8}$
+
+$\Longleftrightarrow$ ⑦ $\cos^2 A+\cos^2 B+\cos^2 C=\dfrac{3}{4}$
+
+$\Longleftrightarrow$ ⑧ $\sin^2\dfrac{A}{2}+\sin^2\dfrac{B}{2}+\sin^2\dfrac{C}{2}=\dfrac{3}{4}$
+
+$\Longleftrightarrow$ ⑨ $R=2r$.
+
+8. 求证在 $\triangle ABC$ 中，
+
+① $a+c=2b$
+
+$\Longleftrightarrow$ ② $\sin A+\sin C=2\sin B$
+
+$\Longleftrightarrow$ ③ $\cos\dfrac{A-C}{2}=2\cos\dfrac{A+C}{2}$
+
+$\Longleftrightarrow$ ④ $\sin^2\dfrac{A}{2}+\sin^2\dfrac{C}{2}=\cos B$
+
+$\Longleftrightarrow$ ⑤ $\ctg\dfrac{A}{2}+\ctg\dfrac{C}{2}=2\ctg\dfrac{B}{2}$
+
+$\Longleftrightarrow$ ⑥ $\ctg\dfrac{A}{2}\ctg\dfrac{C}{2}=3$
+
+$\Longleftrightarrow$ ⑦ $a\cos^2\dfrac{C}{2}+c\cos^2\dfrac{A}{2}=\dfrac{3b}{2}$
+
+$\Longleftrightarrow$ ⑧ $h_b=3r$
+
+$\Longleftrightarrow$ ⑨ $\cos A+\cos C=4\sin^2\dfrac{B}{2}$
+
+$\Longleftrightarrow$ ⑩ $(\sin B-\sin C)x^2+(\sin C-\sin A)x+\sin A-\sin B=0$ 有等根。
+
+9. 求证在 $\triangle ABC$ 中，
+
+① $\dfrac{1}{a}+\dfrac{1}{c}=\dfrac{2}{b}$
+
+$\Longleftrightarrow$ ② $\ctg^2\dfrac{A}{2}+\ctg^2\dfrac{C}{2}=2\ctg^2\dfrac{B}{2}$
+
+$\Longleftrightarrow$ ③ $\csc^2\dfrac{A}{2}+\csc^2\dfrac{C}{2}=2\csc^2\dfrac{B}{2}$
+
+$\Longleftrightarrow$ ④ $(2\sin A-\sin B)(2\sin C-\sin B)=\sin^2 B$.
+
+10. 求证在 $\triangle ABC$ 中，
+\[ a^2+c^2=2b^2\Longleftrightarrow\ctg A+\ctg C=2\ctg B. \]
+
+% <<<PART_END>>>

@@ -1,0 +1,133 @@
+% <<<PART_START>>> book=03 part=part_00 pdf=1-5
+\definecolor{zxswcZeroBg}{HTML}{1F4E46}
+\definecolor{zxswcZeroPanel}{HTML}{2A6359}
+\definecolor{zxswcZeroDeep}{HTML}{143631}
+\definecolor{zxswcZeroGold}{HTML}{E8C57A}
+\definecolor{zxswcZeroCream}{HTML}{F7F3E4}
+\definecolor{zxswcZeroMint}{HTML}{9ED3C5}
+\definecolor{zxswcZeroCoral}{HTML}{E58B6B}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1mm,y=1mm]
+      \fill[zxswcZeroBg] (0,0) rectangle (130,184);
+      \fill[zxswcZeroDeep] (0,0) rectangle (130,30);
+
+      % 背景淡网格（代数恒等变形的方格意象）
+      \foreach \gx in {10,20,...,120} {
+        \draw[zxswcZeroMint,opacity=0.07,line width=0.4pt] (\gx,32) -- (\gx,178);
+      }
+      \foreach \gy in {40,50,...,170} {
+        \draw[zxswcZeroMint,opacity=0.07,line width=0.4pt] (6,\gy) -- (124,\gy);
+      }
+
+      % 复古双线框与丛书名
+      \draw[zxswcZeroGold,line width=0.8pt] (5,5) rectangle (125,179);
+      \draw[zxswcZeroGold,line width=0.35pt,opacity=0.7] (6.6,6.6) rectangle (123.4,177.4);
+
+      \node[text=zxswcZeroGold,font=\heiti\fontsize{11bp}{15bp}\selectfont] at (65,170)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcZeroGold,line width=0.6pt] (18,170) -- (31,170);
+      \draw[zxswcZeroGold,line width=0.6pt] (99,170) -- (112,170);
+
+      % 配方几何示意：$(x+a)^2 = x^2 + 2ax + a^2$，虚线小方块表示“配”上的 $a^2$
+      \begin{scope}[shift={(65mm,127mm)}]
+        \fill[zxswcZeroPanel] (-24,-24) rectangle (12,12);
+        \fill[zxswcZeroGold,opacity=0.22] (12,-24) rectangle (24,12);
+        \fill[zxswcZeroGold,opacity=0.22] (-24,12) rectangle (12,24);
+        \fill[zxswcZeroCoral,opacity=0.85] (12,12) rectangle (24,24);
+
+        \draw[zxswcZeroCream,line width=1.1pt] (-24,-24) rectangle (12,12);
+        \draw[zxswcZeroCream,line width=0.8pt] (12,-24) -- (24,-24) -- (24,12) -- (-24,12);
+        \draw[zxswcZeroCream,line width=0.8pt] (12,-24) -- (12,12);
+        \draw[zxswcZeroGold,line width=0.9pt] (-24,12) rectangle (24,24);
+        \draw[zxswcZeroCoral,line width=1.3pt,dash pattern=on 3pt off 2pt] (12,12) rectangle (24,24);
+
+        \node[text=zxswcZeroCream,font=\fontsize{12bp}{14bp}\selectfont] at (-6,-6) {$x^{2}$};
+        \node[text=zxswcZeroGold,font=\fontsize{11bp}{13bp}\selectfont] at (18,-6) {$ax$};
+        \node[text=zxswcZeroGold,font=\fontsize{11bp}{13bp}\selectfont] at (-6,18) {$ax$};
+        \node[text=zxswcZeroDeep,font=\fontsize{9bp}{11bp}\selectfont] at (18,18) {$a^{2}$};
+
+        \draw[zxswcZeroMint,line width=0.6pt] (-24,-28) -- (12,-28);
+        \draw[zxswcZeroMint,line width=0.6pt] (-24,-29.5) -- (-24,-26.5);
+        \draw[zxswcZeroMint,line width=0.6pt] (12,-29.5) -- (12,-26.5);
+        \node[text=zxswcZeroMint,font=\fontsize{10bp}{12bp}\selectfont] at (-6,-33) {$x$};
+
+        \draw[zxswcZeroGold,line width=0.6pt] (12,-28) -- (24,-28);
+        \node[text=zxswcZeroGold,font=\fontsize{10bp}{12bp}\selectfont] at (18,-33) {$a$};
+
+        \draw[zxswcZeroMint,line width=0.6pt] (-28,-24) -- (-28,12);
+        \draw[zxswcZeroMint,line width=0.6pt] (-29.5,-24) -- (-26.5,-24);
+        \draw[zxswcZeroMint,line width=0.6pt] (-29.5,12) -- (-26.5,12);
+        \node[text=zxswcZeroMint,font=\fontsize{10bp}{12bp}\selectfont] at (-33,-6) {$x$};
+
+        \draw[zxswcZeroGold,line width=0.6pt] (-28,12) -- (-28,24);
+        \node[text=zxswcZeroGold,font=\fontsize{10bp}{12bp}\selectfont] at (-33,18) {$a$};
+      \end{scope}
+
+      \node[text=zxswcZeroGold,font=\fontsize{12.5bp}{16bp}\selectfont] at (65,88)
+        {$x^{2}+2ax+a^{2}=(x+a)^{2}$};
+
+      % 书名与作者
+      \node[text=zxswcZeroCream,font=\heiti\bfseries\fontsize{25bp}{32bp}\selectfont] at (65,68)
+        {怎样用配方法解题};
+      \draw[zxswcZeroGold,line width=1pt] (47,56.5) -- (83,56.5);
+      \fill[zxswcZeroGold] (65,56.5) circle[radius=1mm];
+
+      \node[text=zxswcZeroCream,font=\zhsong\fontsize{12.5bp}{18bp}\selectfont] at (65,45)
+        {奚\quad 定\quad 华};
+
+      \node[text=zxswcZeroGold,font=\heiti\fontsize{11bp}{15bp}\selectfont] at (65,15)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+\makezxswtitlepage{怎样用配方法解题}{奚\quad 定\quad 华}{上海教育出版社}
+
+% 版权页（原书 PDF 第 3 页下半部分）
+\thispagestyle{empty}%
+\clearpage
+\vspace*{\fill}
+\begin{center}
+  \begin{minipage}{0.92\textwidth}
+    \centering
+    {\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont 中学生文库　怎样用配方法解题\par}
+    \vspace{6bp}
+    {\zhsong\fontsize{10bp}{15bp}\selectfont 奚\quad 定\quad 华\par}
+    \vspace{10bp}
+    {\color{zxswrule}\hrule height 0.8pt}
+    \vspace{10bp}
+    {\fontsize{8.5bp}{14bp}\selectfont
+      上海教育出版社出版\par
+      （上海永福路123号）\par
+      上海商务印刷厂印刷　新华书店上海发行所发行\par
+      开本 $787\times1092$ $1/32$　印张 $3$　字数 $60{,}000$\par
+      1982年5月第1版　1982年5月第1次印刷\par
+      印数 $1$—$114{,}000$ 本\par}
+    \vspace{10bp}
+    {\color{zxswrule}\hrule height 0.8pt}
+    \vspace{8bp}
+    {\fontsize{8.5bp}{14bp}\selectfont
+      统一书号：$7150\cdot2691$\qquad 定价：$0.24$元\par}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+配方法是一种恒等变形的方法。它在中学数学中应用比较广泛。学生最初在初中代数中学到配方法，之后，不时应用到这个方法。但是，他们所获得的这方面的知识比较零碎。本书主要在学生原有知识的基础上，介绍配方法和中学数学课程中需要应用配方法来解的各类问题，并附有练习题供读者自习之用。目的在使读者通过阅读，获得有关配方法的比较全面完整的知识，并能更自觉地、灵活地运用这个方法来解有关问题，从而提高他们综合运用数学知识来解决问题的能力。
+
+\clearpage
+\zxswfrontsec{前\quad 言}
+
+在中学数学里，我们已经学习过配方法，并且在解题的过程中也经常用到这种方法。但是，对于什么是配方法，它在中学数学里究竟有哪些用处，还缺乏一个比较全面完整的了解。在这本小册子里，我们将向读者介绍配方法和它在分解因式、化简二次根式、证明等式和不等式、解方程、求函数的极值、化简一般二元二次方程等方面的应用。
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>
+% PART_END_P5

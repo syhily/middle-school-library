@@ -1,0 +1,468 @@
+% <<<PART_START>>> book=33 part=part_01 pdf=7-33
+\zxswchapter{1\quad 基本概念}
+
+\zxswsec{第一节\quad 极坐标系}
+
+在理论和实践中，常常需要确定平面上点的位置，最常用的方法，就是在平面上建立直角坐标系，这是读者熟悉的。下面介绍另一种确定平面上点的位置的方法，这就是极坐标法。
+
+如图 1.1 所示，在平面上取某一点 $O$，称它为极点；从 $O$ 点引出任一条射线 $OX$，称它为极轴；以及单位长度和极轴 $OX$ 绕极点 $O$ 旋转而成的角 $\theta$，称 $\theta$ 为极角。同时规定，按逆时针方向绕极点 $O$ 旋转而成的角为正角，按顺时针方向绕极点 $O$ 旋转而成的角为负角，这样建立的坐标系称为极坐标系。我们约定，今后把前一种旋转简称为正旋转，而后一种旋转简称为负旋转。
+
+\zxswfig{0.38}{figures/p0007_622_449.png}{图 1.1}
+
+现在让我们用极坐标系来确定平面上某一点 $M$ 的位置。如图 1.1 所示，平面上异于极点 $O$ 的任一点都在由极点 $O$ 出发的某一条射线上。设点 $M$ 在射线 $OM$ 上，但射线 $OM$ 的位置，可以用它和极轴的夹角即极角 $\theta$ 来确定，点 $M$ 在射线 $OM$ 上的位置可以用点 $M$ 与极点 $O$ 的距离 $\rho$ 来确定，称它为极径。我们把极径看成是极坐标系中的第一个坐标，一般用字母 $\rho$、$\gamma$ 等来表示；把极角看成是极坐标系中的第二个坐标，一般用字母 $\theta$、$\alpha$ 等来表示。极角确定已知点所在的那条射线的位置，极径确定已知点在所在的那条射线上的位置。点 $M$ 的极坐标记为 $M(\rho,\theta)$。
+
+我们规定，当点 $M$ 与极点 $O$ 重合时，$\rho=0$，$\theta$ 为任意角。根据上述定义，点 $M$ 的极坐标 $\theta$ 和 $\rho$ 满足下列条件：
+\[-\pi<\theta\leqslant\pi,\quad \rho\geqslant0.\]
+
+容易看出，在这样的条件下，任意给定数偶 $\rho$、$\theta$，在平面上就有唯一的点 $M$ 与之对应；反之，在平面上除极点 $O$ 外的任一点 $M$，必有唯一的数偶 $\rho$、$\theta$ 与它对应。这样一来，在平面上除极点 $O$ 外的点与数偶 $\rho$、$\theta$ 就建立了一一对应关系。
+
+在实际应用时，为了方便，我们常常取消上述对 $\theta$ 和 $\rho$ 的限制。
+
+当去掉条件 $-\pi<\theta\leqslant\pi$ 时，$\theta$ 可以为任何实数。如果点 $M$ 在平面上的位置是确定的，那么它的极角 $\theta$ 也是确定的，由于 $\theta+2k\pi$（$k$ 为任意整数）与 $\theta$ 角的终边重合，因而点 $M$ 的极坐标 $(\rho,\theta)$ 也可以记为 $(\rho,2k\pi+\theta)$。
+
+\zxswfig{0.38}{figures/p0008_062_652.png}{图 1.2}
+
+如图 1.2 所示，在极坐标系中，记号 $M\left(2,\dfrac{\pi}{4}\right)$ 表明点 $M$ 的极径等于 $2$，极角等于 $\dfrac{\pi}{4}$。而点 $M$ 的极坐标 $\left(2,\dfrac{\pi}{4}\right)$ 也可以记为 $\left(2,2k\pi+\dfrac{\pi}{4}\right)$，它表明极径等于 $2$，而极角等于 $2k\pi+\dfrac{\pi}{4}$。
+
+在上面所引入的极坐标系中，极径 $\rho\geqslant0$。但是，在实际问题中，极径往往为负值，因而，我们应该去掉条件 $\rho\geqslant0$ 的限制，允许 $\rho$ 为任何实数，这样的极坐标系称为广义极坐标系。
+
+显然，在广义极坐标系中，数偶 $\rho$、$\theta$ 可以是任何实数。我们规定，对于数偶 $\rho$、$\theta$（其中 $\rho<0$），有坐标为 $(-\rho,\theta+\pi)$ 的点与之对应。因为对应于极角 $\theta$ 和 $\theta+\pi$ 的两条射线中，一条是另一条的反向射线，根据规定，为了找出坐标为 $(\rho,\theta)$ 的点（其中 $\rho<0$），应该在对应于极角 $\theta$ 的射线的反向射线上，从极点开始截取长度为 $|\rho|$ 的线段，异于极点 $O$ 的另一端点就是所找的点。
+
+如图 1.3 所示，为了找出坐标为 $\left(-2,\dfrac{\pi}{4}\right)$ 的点，应该在对应于极角为 $\dfrac{\pi}{4}$ 的射线 $OA$ 的反向射线 $OB$ 上，从极点 $O$ 开始截取长度为 $|-2|$ 的线段，其端点 $M'$ 为所求的点。可见，若点 $M$ 的广义极坐标为 $\left(2,\dfrac{\pi}{4}\right)$，当把它的极角写成 $\dfrac{\pi}{4}+\pi$ 时，我们就应该认为它的极径等于 $-2$。
+
+\zxswfig{0.38}{figures/p0009_593_367.png}{图 1.3}
+
+因此，在广义极坐标系中，我们能够把每一点的坐标表示成正的或负的极径，以及相应的不同极角。
+
+综上所述，如果异于极点的某点的极坐标为 $(\rho,\theta)$，则它的极坐标可以写成 $(-\rho,\theta+\pi)$ 的形式；也可以写成 $(\rho,2k\pi+\theta)$ 或者 $(-\rho,(2k+1)\pi+\theta)$ 的形式。
+
+在广义极坐标系中，每一点都有无穷多个数偶与它对应，这是与直角坐标系不同的；但是任一数偶只能确定平面上的一个点，这是与直角坐标系相同的。
+
+在以后的论证中，都是指广义极坐标系，并简称为极坐标系。
+
+例\quad 在极坐标系中，作出下列各点：$M_{1}\left(3,\dfrac{\pi}{4}\right)$，$M_{2}\left(-3,\dfrac{\pi}{4}\right)$，$M_{3}\left(3,-\dfrac{\pi}{4}\right)$，$M_{4}\left(-3,-\dfrac{\pi}{4}\right)$，$M_{5}\left(3,\dfrac{5}{4}\pi\right)$，$M_{6}\left(3,\dfrac{401}{4}\pi\right)$，$M_{7}\left(3,-\dfrac{401}{4}\pi\right)$。
+
+\zxswfig{0.52}{figures/p0010_253_350.png}{图 1.4}
+
+\zxswsec{第二节\quad 函数的图象及其变换}
+
+在这里，我们不准备系统地研究函数的图象及其变换，仅根据本书的需要，讨论几种简单的函数图象及其变换，侧重于它的变换。
+
+在直角坐标系中，函数 $y=f(x)$ 的图象，是由以自变量 $x$ 为横坐标和相应的函数值 $y$ 为纵坐标的点所组成的集合。如图 1.5 所示，函数 $y=a$（其中 $a$ 为常数）的图象是平行于横轴的一条直线，特别当 $a=0$ 时，$y=0$ 的图象就是横轴。
+
+\zxswfigpair{figures/p0011_173_195.png}{图 1.5}{figures/p0011_526_230.png}{图 1.6}
+
+在极坐标系中，函数 $\rho=\varphi(\theta)$ 的图象，是由以自变量 $\theta$ 为极角和相应的函数值 $\rho$ 为极径的点所组成的集合。如图 1.6 所示，函数 $\rho=a$（其中 $a$ 为常数）的图象是以极点 $O$ 为圆心、$|a|$ 为半径的一个圆。显然，函数 $\rho=a$ 和 $\rho=-a$ 表示同一个圆。
+
+在直角坐标系中，函数 $y=x$ 的图象是位于第一、三象限内的直线，它与 $x$ 轴的夹角为 $\dfrac{\pi}{4}$，如图 1.7 所示。在极坐标系中，函数 $\rho=\theta$ 的图象是阿基米德螺线，它是由下表所列的坐标确定的点连接而成的平滑曲线，如图 1.8 所示，其中 $(a)$ 图表示 $\theta\geqslant0$，$(b)$ 图表示 $\theta\leqslant0$，$(c)$ 图表示把两支曲线描在同一个图中。
+
+\zxswfig{0.4}{figures/p0011_543_584.png}{图 1.7}
+
+\begin{zxswsmalltable}
+\fontsize{7.5bp}{11bp}\selectfont
+\begin{tabular}{cccccccccccc}
+\toprule
+$\theta$ & $\cdots$ & $-2\pi$ & $-\dfrac{3}{2}\pi$ & $-\pi$ & $-\dfrac{\pi}{2}$ & $0$ & $\dfrac{\pi}{2}$ & $\pi$ & $\dfrac{3}{2}\pi$ & $2\pi$ & $\cdots$ \\
+\midrule
+$\rho$ & $\cdots$ & $-2\pi$ & $-\dfrac{3}{2}\pi$ & $-\pi$ & $-\dfrac{\pi}{2}$ & $0$ & $\dfrac{\pi}{2}$ & $\pi$ & $\dfrac{3}{2}\pi$ & $2\pi$ & $\cdots$ \\
+\bottomrule
+\end{tabular}
+\end{zxswsmalltable}
+
+\zxswfig{0.68}{figures/p0012_186_205.png}{图 1.8}
+
+不难看出，若 $\theta_{1}$ 和 $\rho_{1}$ 满足 $\rho=\theta$ 时，则 $-\theta_{1}$ 和 $-\rho_{1}$ 也满足 $\rho=\theta$，因为点 $(\rho_{1},\theta_{1})$ 和 $(-\rho_{1},-\theta_{1})$ 关于过极点且垂直极轴的直线对称，所以函数 $\rho=\theta$ 的图象关于过极点且垂直于极轴的直线对称。
+
+下面重点讨论函数图象的变换。为了便于理解，我们与直角坐标系中函数图象的变换对比着进行讨论。
+
+如图 1.9 所示，在直角坐标系中，函数 $y=f(x)$ 和 $y=-f(x)$ 的图象关于横轴对称。
+
+\zxswfigpair{figures/p0013_198_054.png}{图 1.9}{figures/p0013_538_054.png}{图 1.10}
+
+在极坐标系中，函数 $\rho=\varphi(\theta)$ 和 $\rho=-\varphi(\theta)$ 的图象关于极点 $O$ 成中心对称。事实上，如图 1.10 所示，对于自变量 $\theta$ 的某一确定值 $\theta'$，在函数 $\rho=\varphi(\theta)$ 和 $\rho=-\varphi(\theta)$ 的图象上存在两个对应点 $M(\varphi(\theta'),\theta')$ 和 $M'(-\varphi(\theta'),\theta')$，它们的极角相等为 $\theta'$，而极径 $OM=\varphi(\theta')$，$OM'=-\varphi(\theta')$，且 $|OM|=|OM'|$，所以上述结论成立，简称为图形变换（1）。
+
+如图 1.11 所示，在直角坐标系中，若 $y=f(x)$ 是偶函数，则它的图象即函数 $y=f(x)$ 和 $y=f(-x)$ 的图象关于纵轴对称。
+
+在极坐标系中，若 $\rho=\varphi(\theta)$ 是偶函数，则它的图象关于极轴所在的直线对称。事实上，如图 1.12 所示，对于自变量 $\theta$ 的某两个确定的值 $\theta'$ 和 $-\theta'$，在函数 $\rho=\varphi(\theta)$ 和 $\rho=\varphi(-\theta)$ 的图象上存在两个对应点 $M(\varphi(\theta'),\theta')$ 和 $M'(\varphi(-\theta'),-\theta')$，因为 $\rho=\varphi(\theta)$ 是偶函数，所以 $OM=\varphi(\theta')=\varphi(-\theta')=OM'$，又因为由极角 $\theta'$ 和 $-\theta'$ 确定的两条射线 $OM$ 和 $OM'$ 关于极轴所在的直线对称，所以点 $M$ 和 $M'$ 关于极轴所在的直线对称，所以上述结论成立，简称为图形变换（2）。
+
+\zxswfigpair{figures/p0013_176_676.png}{图 1.11}{figures/p0013_575_678.png}{图 1.12}
+
+如图 1.13 所示，在直角坐标系中，若 $y=f(x)$ 是奇函数，则它的图象关于坐标原点成中心对称。
+
+在极坐标系中，若 $\rho=\varphi(\theta)$ 是奇函数，则它的图象关于通过极点 $O$ 且垂直于极轴 $OX$ 的直线对称。事实上，如图 1.14 所示，由图形变换（2），函数 $\rho=\varphi(\theta)$ 和 $\rho=\varphi(-\theta)$ 的图象关于极轴所在的直线对称，再由图形变换（1），函数 $\rho=\varphi(-\theta)$ 和 $\rho=-\varphi(-\theta)$ 的图象关于极点成中心对称，所以函数 $\rho=\varphi(\theta)$ 和 $\rho=-\varphi(-\theta)$ 的图象关于过极点且垂直于极轴的直线对称，上述结论成立，简称为图形变换（3）。
+
+\zxswfigpair{figures/p0014_136_597.png}{图 1.13}{figures/p0014_513_587.png}{图 1.14}
+
+在直角坐标系中，当 $0<k<1$ 时，函数 $y=kf(x)$ 的图象可以由函数 $y=f(x)$ 的图象沿纵向作压缩变换得到，图 1.15 所表示的是 $k=\dfrac{1}{2}$ 的情况；当 $k>1$ 时，函数 $y=kf(x)$ 的图象可以由函数 $y=f(x)$ 的图象沿纵向作伸长变换得到，图 1.16 所表示的是 $k=2$ 的情况。
+
+\zxswfig{0.66}{figures/p0015_178_170.png}{}
+
+在极坐标系中，函数 $\rho=k\varphi(\theta)$ 的图象可以由函数 $\rho=\varphi(\theta)$ 的图象作相似中心变换得到，其相似中心为极点，相似系数为 $k$。由于对自变量 $\theta$ 的每一个确定值 $\theta'$，$M(\varphi(\theta'),\theta')$ 是函数 $\rho=\varphi(\theta)$ 的图象上的一点，因此极径等于 $k\varphi(\theta')$ 的点 $M'(k\varphi(\theta'),\theta')$ 必在函数 $\rho=k\varphi(\theta)$ 的图象上。上述结论成立，简称为图形变换（4）。当 $0<k<1$ 时，图象沿极径方向作压缩变换，图 1.17 所表示的是 $k=\dfrac{1}{2}$ 的情况；当 $k>1$ 时，图象沿极径方向作伸长变换，图 1.18 所表示的是 $k=2$ 的情况。
+
+\zxswfigpair{figures/p0016_215_095.png}{图 1.17}{figures/p0016_523_047.png}{图 1.18}
+
+在直角坐标系中，如图 1.19 所示，当 $a>0$ 时，函数 $y=f(x+a)$ 的图象可以由函数 $y=f(x)$ 的图象沿横轴方向向左移动 $a$ 个单位得到；如图 1.20 所示，当 $a<0$ 时，函数 $y=f(x+a)$ 的图象可以由函数 $y=f(x)$ 的图象沿横轴方向向右移动 $|a|$ 个单位得到。
+
+\zxswfig{0.52}{figures/p0016_260_334.png}{图 1.19}
+
+在极坐标系中，当 $\alpha>0$ 时，函数 $\rho=\varphi(\theta-\alpha)$ 的图象，可以由函数 $\rho=\varphi(\theta)$ 的图象作正旋转角 $\alpha$ 得到。事实上，如图 1.21 所示，设 $\theta_{1}$ 为 $\rho=\varphi(\theta)$ 定义域内的任一值，与它对应的函数值为 $\rho_{1}$，即 $\rho_{1}=\varphi(\theta_{1})$。令 $\theta_{2}=\theta_{1}+\alpha$ 为函数 $\rho=\varphi(\theta-\alpha)$ 定义域内的一值，与它对应的函数值为 $\rho_{2}$，则 $\rho_{2}=\varphi(\theta_{2}-\alpha)=\varphi(\theta_{1}+\alpha-\alpha)=\varphi(\theta_{1})=\rho_{1}$。这说明，对于函数 $\rho=\varphi(\theta)$ 的图象上的每一点 $M(\varphi(\theta_{1}),\theta_{1})$，在函数 $\rho=\varphi(\theta-\alpha)$ 的图象上必有一点 $M'(\varphi(\theta_{1}+\alpha),\theta_{1}+\alpha)$ 与之对应，它们的极径相等，而极角分别为 $\theta_{1}$ 和 $\theta_{1}+\alpha$，因此，点 $M'$ 可以由点 $M$ 的极径作正旋转角 $\alpha$ 得到。上述结论成立，简称为图形变换（5）。
+
+\zxswfig{0.52}{figures/p0017_243_038.png}{图 1.20}
+
+如图 1.22 所示，当 $\alpha>0$ 时，函数 $\rho=\varphi(\theta+\alpha)$ 的图象可以由函数 $\rho=\varphi(\theta)$ 的图象作负旋转角 $\alpha$ 得到，简称这个结论为图形变换（6）。
+
+\zxswfigpair{figures/p0017_037_412.png}{图 1.21}{figures/p0017_476_425.png}{图 1.22}
+
+\zxswsec{第三节\quad 三角函数的定义}
+
+在定义三角函数之前，先介绍几个概念。
+
+〔定义 1〕如图 1.23 和 1.24 所示，数轴 $X'X$ 在平面内绕原点 $O$ 旋转，从正半轴 $OX$ 的位置到终止位置 $OT$ 所形成的几何图形称为角，记作 $\angle XOT$ 和 $\alpha$。作正旋转所成的角为正角，如图 1.23；作负旋转所成的角为负角，如图 1.24。
+
+\zxswfigpair{figures/p0018_066_050.png}{}{figures/p0018_511_042.png}{}
+
+这样定义角是为了叙述上的方便，显然，它与一般三角学中定义的角并不矛盾。
+
+〔定义 2〕直径为单位长的圆称为标准圆。
+
+〔定义 3〕如图 1.25 所示，在极坐标系中，以 $S\left(\dfrac{1}{2},\dfrac{\pi}{2}\right)$、$S'\left(\dfrac{1}{2},\dfrac{3}{2}\pi\right)$、$C\left(\dfrac{1}{2},0\right)$ 和 $C'\left(\dfrac{1}{2},\pi\right)$ 为圆心的四个标准圆分别称为正弦圆、负正弦圆、余弦圆和负余弦圆，加上以极点 $O$ 为圆心的单位圆统称为三角函数构造圆，简称构造圆。点 $A\left(1,\dfrac{\pi}{2}\right)$、$A'\left(1,\dfrac{3}{2}\pi\right)$、$B'(1,\pi)$ 和 $B(1,0)$ 分别称为上点、下点、左点和右点。过点 $A$、$A'$、$B$ 和 $B'$ 的圆 $S$、$S'$、$C$ 和 $C'$ 的切线数轴 $X'_{1}X_{1}$、$X'_{2}X_{2}$、$Y'_{1}Y_{1}$ 和 $Y'_{2}Y_{2}$ 分别称为余割直线、负余割直线、正割直线和负正割直线。这样建立的一套几何图形称为三角函数构造系，简称构造系。
+
+\zxswfig{0.55}{figures/p0018_240_554.png}{图 1.25}
+
+下面给出三角函数的定义。
+
+〔定义 4〕如图 1.26 所示，$\alpha$ 角的终边数轴 $T'T$ 与正弦圆、余弦圆、正割直线和余割直线的交点 $M$、$N$、$P$ 和 $Q$ 分别称为正弦点、余弦点、正切割点和余切割点；极径 $OM$、$ON$、$OP$ 和 $OQ$ 分别称为 $\alpha$ 角的正弦线、余弦线、正割线和余割线；有向线段 $BP$ 和 $AQ$ 分别称为 $\alpha$ 角的正切线和余切线；点 $M$、$N$、$P$ 和 $Q$ 在数轴 $T'T$ 上的坐标 $m$、$n$、$p$ 和 $q$，以及点 $P$ 和 $Q$ 在数轴 $Y'_{1}Y_{1}$ 和 $X'_{1}X_{1}$ 上的坐标 $t$ 和 $g$，分别称为 $\alpha$ 角的正弦函数、余弦函数、正割函数、余割函数、正切函数和余切函数，简称为正弦、余弦、正割、余割、正切和余切。分别记作
+\[\begin{aligned}
+\sin\alpha&=OM=m, & \cos\alpha&=ON=n,\\
+\sec\alpha&=OP=p, & \csc\alpha&=OQ=q,\\
+\tg\alpha&=BP=t, & \ctg\alpha&=AQ=g.
+\end{aligned}\]
+
+\zxswfig{0.62}{figures/p0020_173_049.png}{图 1.26}
+
+$OM$、$ON$、$OP$、$OQ$、$BP$ 和 $AQ$ 统称为 $\alpha$ 角的三角函数线。正弦和余弦、正切和余切、正割和余割分别称为弦函数、切函数和割函数，它们统称为三角函数。
+
+用直角三角形和单位圆法不难验证，上述三角函数的定义法与传统的定义方法是一致的。
+
+关于三角函数，我国古代有八线之说，除了上述 $6$ 个函数之外，还有正矢和余矢。如图 1.26 所示，若 $D$ 是 $\alpha$ 角的终边数轴 $T'T$ 与单位圆 $O$ 的交点，则正矢和余矢分别为
+\[\begin{aligned}
+\sin VerS\,\alpha&=ND=1-\cos\alpha,\\
+\cos VerS\,\alpha&=MD=1-\sin\alpha.
+\end{aligned}\]
+
+因为正矢和余矢一般不用，另外它们可用弦函数的简单代数式表示，所以在三角学中不研究它们。又因为割函数的应用也较少，所以本书重点讨论弦函数和切函数。
+
+例 1\quad 设 $\alpha$ 为锐角，求证
+\[\frac{\sin\alpha}{1-\cos\alpha}=\frac{1+\cos\alpha}{\sin\alpha}.\]
+
+证明\quad 如图 1.27 所示，设 $M$ 和 $N$ 分别是 $\alpha$ 角的正弦点和余弦点，则
+\[\sin\alpha=OM,\quad \cos\alpha=ON.\]
+设 $D$ 和 $D'$ 是 $\alpha$ 角的终边数轴 $T'T$ 与单位圆的两个交点，则
+\[1-\cos\alpha=ND,\quad 1+\cos\alpha=ND'.\]
+因为 $D'D\perp BL$，所以 $BN=NL$，且 $BN\cdot LN=DN\cdot D'N$。易证 $BN=LN=OM$，于是
+\[\frac{BN}{DN}=\frac{D'N}{LN},\quad\text{亦即}\quad\frac{OM}{ND}=\frac{D'N}{OM}.\]
+
+\zxswfig{0.5}{figures/p0021_245_028.png}{图 1.27}
+
+故
+\[\frac{\sin\alpha}{1-\cos\alpha}=\frac{1+\cos\alpha}{\sin\alpha}.\]
+
+例 2\quad 设 $\alpha$ 是锐角，化简
+\[\csc\alpha\cdot\tg\alpha\cdot\sec\alpha\cdot\sin\alpha\cdot\cos\alpha\cdot\ctg\alpha.\]
+
+解\quad 如图 1.28 所示，设 $M$、$N$、$P$ 和 $Q$ 分别是 $\alpha$ 角的正弦点、余弦点、正切割点和余切割点，则
+\[\begin{aligned}
+\sin\alpha&=OM, & \cos\alpha&=ON,\\
+\tg\alpha&=BP, & \ctg\alpha&=AQ,\\
+\sec\alpha&=OP, & \csc\alpha&=OQ.
+\end{aligned}\]
+因为 $\mathrm{Rt}\triangle OMA\backsim\mathrm{Rt}\triangle OAQ$，$\mathrm{Rt}\triangle ONB\backsim\mathrm{Rt}\triangle OBP$，$\mathrm{Rt}\triangle OBP\backsim\mathrm{Rt}\triangle QAO$，于是
+\[\begin{gathered}
+OM\cdot OQ=1,\quad ON\cdot OP=1,\\
+BP\cdot AQ=1.
+\end{gathered}\]
+故
+\[\csc\alpha\cdot\tg\alpha\cdot\sec\alpha\cdot\sin\alpha\cdot\cos\alpha\cdot\ctg\alpha=1.\]
+
+\zxswfig{0.56}{figures/p0022_196_036.png}{图 1.28}
+
+例 3\quad 若 $\alpha$ 是锐角，求证
+\[\begin{gathered}
+\sqrt{\csc^{2}\alpha-1}-\frac{1}{\sqrt{\sec^{2}\alpha-1}}\\
+=\sqrt{1-\cos^{2}\alpha}-\tg\alpha\cdot\sqrt{1-\sin^{2}\alpha}.
+\end{gathered}\]
+
+证明\quad 如图 1.28 所示，有
+\[\begin{aligned}
+&\sqrt{\csc^{2}\alpha-1}-\frac{1}{\sqrt{\sec^{2}\alpha-1}}\\
+&\quad=\sqrt{OQ^{2}-OA^{2}}-\frac{1}{\sqrt{OP^{2}-OB^{2}}}\\
+&\quad=AQ-\frac{1}{BP}=0.
+\end{aligned}\]
+\[\begin{aligned}
+&\sqrt{1-\cos^{2}\alpha}-\tg\alpha\cdot\sqrt{1-\sin^{2}\alpha}\\
+&\quad=\sqrt{OB^{2}-ON^{2}}-BP\cdot\sqrt{OA^{2}-OM^{2}}\\
+&\quad=BN-\frac{BP}{OB}\cdot AM=BN-\frac{BN}{ON}\cdot AM\\
+&\quad=BN-\frac{BN}{AM}\cdot AM=0.
+\end{aligned}\]
+证完。
+
+\zxswsec{第四节\quad 三角函数值的符号}
+
+因为三角函数是用坐标或极径定义的，所以它的值可正可负。迅速而正确地判断它的符号，对化简三角函数式和计算三角函数值有重要作用。
+
+我们先给出各象限角的一般表达式。设 $k$ 为整数，且 $0<\theta<\dfrac{\pi}{2}$，则
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|cccc}
+\hline
+象限 & I & II & III & IV \\
+\hline
+角 & $2k\pi+\theta$ & $(2k+1)\pi-\theta$ & $(2k+1)\pi+\theta$ & $2k\pi-\theta$ \\
+ & $(2k+\dfrac{1}{2})\pi-\theta$ & $(2k+\dfrac{1}{2})\pi+\theta$ & $(2k+\dfrac{3}{2})\pi-\theta$ & $(2k+\dfrac{3}{2})\pi+\theta$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+根据三角函数的定义，容易判断它在各象限的符号。
+
+设 $M$、$N$、$P$ 和 $Q$ 分别是 $\alpha$ 角的正弦点、余弦点、正切割点和余切割点。
+
+如图 1.26 所示，若 $\alpha$ 是第一象限的角时，则 $M$、$N$、$P$ 和 $Q$ 都在正半轴 $OT$ 上，同时 $P$ 和 $Q$ 又分别在正半轴 $BY_{1}$ 和 $AX_{1}$ 上。因此
+\[m>0,\quad n>0,\quad p>0,\quad q>0,\quad t>0,\quad g>0.\]
+故
+\[\begin{gathered}
+\sin\alpha>0,\ \cos\alpha>0,\ \sec\alpha>0,\\
+\csc\alpha>0,\ \tg\alpha>0,\ \ctg\alpha>0.
+\end{gathered}\]
+
+如图 1.29 所示，若 $\alpha$ 是第二象限的角时，则 $M$ 和 $Q$ 在正半轴 $OT$ 上，$N$ 和 $P$ 在负半轴 $OT'$ 上，同时 $P$ 和 $Q$ 又分别在负半轴 $BY'_{1}$ 和 $AX'_{1}$ 上。因此
+\[m>0,\quad n<0,\quad p<0,\quad q>0,\quad t<0,\quad g<0.\]
+故
+\[\begin{gathered}
+\sin\alpha>0,\ \cos\alpha<0,\ \sec\alpha<0,\\
+\csc\alpha>0,\ \tg\alpha<0,\ \ctg\alpha<0.
+\end{gathered}\]
+
+\zxswfig{0.78}{figures/p0024_079_039.png}{图 1.29}
+
+如图 1.30 所示，若 $\alpha$ 是第三象限的角时，则 $M$、$N$、$P$ 和 $Q$ 都在负半轴 $OT'$ 上，同时 $P$ 和 $Q$ 又分别在正半轴 $BY_{1}$ 和 $AX_{1}$ 上。因此
+\[m<0,\quad n<0,\quad p<0,\quad q<0,\quad t>0,\quad g>0.\]
+故
+\[\begin{gathered}
+\sin\alpha<0,\ \cos\alpha<0,\ \sec\alpha<0,\\
+\csc\alpha<0,\ \tg\alpha>0,\ \ctg\alpha>0.
+\end{gathered}\]
+
+\zxswfig{0.52}{figures/p0024_263_643.png}{图 1.30}
+
+如图 1.31 所示，若 $\alpha$ 是第四象限的角时，则 $M$ 和 $Q$ 在负半轴 $OT'$ 上，$N$ 和 $P$ 在正半轴 $OT$ 上，同时 $P$ 和 $Q$ 又分别在负半轴 $BY'_{1}$ 和 $AX'_{1}$ 上。因此
+\[m<0,\quad n>0,\quad p>0,\quad q<0,\quad t<0,\quad g<0.\]
+故
+\[\begin{gathered}
+\sin\alpha<0,\ \cos\alpha>0,\ \sec\alpha>0,\\
+\csc\alpha<0,\ \tg\alpha<0,\ \ctg\alpha<0.
+\end{gathered}\]
+
+\zxswfig{0.68}{figures/p0025_158_218.png}{图 1.31}
+
+为帮助记忆列表如下
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|cccc|c}
+\hline
+象限 & I & II & III & IV & 函数 \\
+\hline
+\begin{tabular}{@{}c@{}}$m$\\$(q)$\end{tabular} & $+$ & $+$ & $-$ & $-$ & \begin{tabular}{@{}c@{}}$\sin\alpha$\\$(\csc\alpha)$\end{tabular} \\
+\hline
+\begin{tabular}{@{}c@{}}$n$\\$(p)$\end{tabular} & $+$ & $-$ & $-$ & $+$ & \begin{tabular}{@{}c@{}}$\cos\alpha$\\$(\sec\alpha)$\end{tabular} \\
+\hline
+\begin{tabular}{@{}c@{}}$t$\\$(g)$\end{tabular} & $+$ & $-$ & $+$ & $-$ & \begin{tabular}{@{}c@{}}$\tg\alpha$\\$(\ctg\alpha)$\end{tabular} \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+例 1\quad 已知 $\sin\alpha=\dfrac{1}{2}$，求作角 $\alpha$。
+
+解\quad 因为 $\sin\alpha=\dfrac{1}{2}>0$，所以 $\alpha$ 是第一或第二象限的角。如图 1.32 所示，以 $O$ 为圆心、以 $\dfrac{1}{2}$ 为半径画弧，交正弦圆于 $M_{1}$ 和 $M_{2}$ 两点，连结 $OM_{1}$ 和 $OM_{2}$，则 $\angle XOM_{1}$ 和 $\angle XOM_{2}$ 就是所求的小于 $2\pi$ 的两个正角。
+
+\zxswfigpair{figures/p0026_126_227.png}{图 1.32}{figures/p0026_496_207.png}{图 1.33}
+
+例 2\quad 已知 $\tg\alpha=-2$，求作角 $\alpha$。
+
+解\quad 因为 $\tg\alpha=-2$，所以 $\alpha$ 是第二或第四象限的角。如图 1.33 所示，在正割直线的负半轴 $BY'_{1}$ 上截取 $|BP_{1}|=2$，连结 $P_{1}O$ 并延长到 $P_{2}$，则 $\angle BOP_{2}$ 和 $\angle BOP_{1}$ 是所求的小于 $2\pi$ 的两个正角。
+
+\zxswsec{第五节\quad 某些特殊角的三角函数值}
+
+在化简三角函数式和计算三角函数值时，常常用到某些特殊角的三角函数值，本节就来研究这个问题。
+
+设 $M$、$N$、$P$ 和 $Q$ 分别是角 $\alpha$ 的正弦点、余弦点、正切割点和余切割点。
+
+（1）当 $\alpha=0$ 时，$M$ 与 $O$ 点重合，$N$ 和 $P$ 与 $B$ 点重合。因此
+\[m=0,\quad n=1,\quad p=1,\quad t=0.\]
+故
+\[\sin 0=0,\ \cos 0=1,\quad \sec 0=1,\ \tg 0=0.\]
+因为 $Q$ 点不确定，所以 $\csc 0$ 和 $\ctg 0$ 不存在。
+
+（2）当 $\alpha=\dfrac{\pi}{6}$ 时，如图 1.34 所示，根据平面几何的知识容易求得：
+
+在 $\mathrm{Rt}\triangle OAM$ 中，$OM=\dfrac{1}{2}$；在 $\mathrm{Rt}\triangle OBN$ 中，$ON=\dfrac{\sqrt{3}}{2}$；在 $\mathrm{Rt}\triangle OBP$ 中，$BP=\dfrac{\sqrt{3}}{3}$，$OP=\dfrac{2\sqrt{3}}{3}$；在 $\mathrm{Rt}\triangle OAQ$ 中，$AQ=\sqrt{3}$，$OQ=2$。
+
+故
+\[\begin{gathered}
+\sin\frac{\pi}{6}=\frac{1}{2},\quad \cos\frac{\pi}{6}=\frac{\sqrt{3}}{2},\quad \tg\frac{\pi}{6}=\frac{\sqrt{3}}{3},\\
+\ctg\frac{\pi}{6}=\sqrt{3},\quad \sec\frac{\pi}{6}=\frac{2\sqrt{3}}{3},\quad \csc\frac{\pi}{6}=2.
+\end{gathered}\]
+
+\zxswfig{0.5}{figures/p0028_260_054.png}{图 1.34}
+
+（3）当 $\alpha=\dfrac{\pi}{4}$ 时，如图 1.35 所示，$M$ 与 $N$ 重合，$P$ 与 $Q$ 重合，易求
+\[\begin{gathered}
+OM=ON=\frac{\sqrt{2}}{2},\quad BP=AQ=1,\\
+OP=OQ=\sqrt{2}.
+\end{gathered}\]
+故
+\[\begin{gathered}
+\sin\frac{\pi}{4}=\frac{\sqrt{2}}{2},\quad \cos\frac{\pi}{4}=\frac{\sqrt{2}}{2},\quad \tg\frac{\pi}{4}=1,\\
+\ctg\frac{\pi}{4}=1,\quad \sec\frac{\pi}{4}=\sqrt{2},\quad \csc\frac{\pi}{4}=\sqrt{2}.
+\end{gathered}\]
+
+\zxswfig{0.44}{figures/p0028_295_374.png}{图 1.35}
+
+（4）当 $\alpha=\dfrac{\pi}{3}$ 时，类似于 $\dfrac{\pi}{6}$ 角的三角函数值的求法，有
+\[\begin{gathered}
+\sin\frac{\pi}{3}=\frac{\sqrt{3}}{2},\quad \cos\frac{\pi}{3}=\frac{1}{2},\\
+\tg\frac{\pi}{3}=\sqrt{3},\quad \ctg\frac{\pi}{3}=\frac{\sqrt{3}}{3},\\
+\sec\frac{\pi}{3}=2,\quad \csc\frac{\pi}{3}=\frac{2\sqrt{3}}{3}.
+\end{gathered}\]
+
+（5）当 $\alpha=\dfrac{\pi}{2}$ 时，$M$ 与 $A$ 点重合，$N$ 与 $O$ 点重合，$Q$ 与 $A$ 点重合。因此
+\[m=1,\quad n=0,\quad q=1,\quad g=0.\]
+故
+\[\sin\frac{\pi}{2}=1,\ \cos\frac{\pi}{2}=0,\quad \csc\frac{\pi}{2}=1,\ \ctg\frac{\pi}{2}=0.\]
+因为 $P$ 点不确定，所以 $\sec\dfrac{\pi}{2}$ 和 $\tg\dfrac{\pi}{2}$ 不存在。
+
+（6）当 $\alpha=\pi$ 时，$M$ 与 $O$ 点重合，$N$ 和 $P$ 与 $B$ 点重合，并注意到正负，则
+\[m=0,\quad n=-1,\quad p=-1,\quad t=0.\]
+故
+\[\sin\pi=0,\quad \cos\pi=-1,\quad \sec\pi=-1,\quad \tg\pi=0.\]
+因为 $Q$ 点不确定，所以 $\csc\pi$ 和 $\ctg\pi$ 不存在。
+
+（7）当 $\alpha=\dfrac{3}{2}\pi$ 时，$M$ 和 $Q$ 与 $A$ 点重合，$N$ 与 $O$ 点重合，并注意到正负，则
+\[m=-1,\quad n=0,\quad q=-1,\quad g=0.\]
+故
+\[\begin{gathered}
+\sin\frac{3}{2}\pi=-1,\quad \cos\frac{3}{2}\pi=0,\\
+\csc\frac{3}{2}\pi=-1,\quad \ctg\frac{3}{2}\pi=0.
+\end{gathered}\]
+因为 $P$ 点不确定，所以 $\sec\dfrac{3}{2}\pi$ 和 $\tg\dfrac{3}{2}\pi$ 不存在。
+
+（8）当 $\alpha=2\pi$ 时，由定义可知，$\alpha=2\pi$ 的三角函数值与 $\alpha=0$ 的三角函数值相等。
+
+为便于记忆，列表如下：
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|cccccc}
+\hline
+函数 角 & $\sin\alpha$ & $\cos\alpha$ & $\tg\alpha$ & $\ctg\alpha$ & $\sec\alpha$ & $\csc\alpha$ \\
+\hline
+$0$ & $0$ & $1$ & $0$ & 不存在 & $1$ & 不存在 \\
+\hline
+$\dfrac{\pi}{6}$ & $\dfrac{1}{2}$ & $\dfrac{\sqrt{3}}{2}$ & $\dfrac{\sqrt{3}}{3}$ & $\sqrt{3}$ & $\dfrac{2\sqrt{3}}{3}$ & $2$ \\
+\hline
+$\dfrac{\pi}{4}$ & $\dfrac{\sqrt{2}}{2}$ & $\dfrac{\sqrt{2}}{2}$ & $1$ & $1$ & $\sqrt{2}$ & $\sqrt{2}$ \\
+\hline
+$\dfrac{\pi}{3}$ & $\dfrac{\sqrt{3}}{2}$ & $\dfrac{1}{2}$ & $\sqrt{3}$ & $\dfrac{\sqrt{3}}{3}$ & $2$ & $\dfrac{2\sqrt{3}}{3}$ \\
+\hline
+$\dfrac{\pi}{2}$ & $1$ & $0$ & 不存在 & $0$ & 不存在 & $1$ \\
+\hline
+$\pi$ & $0$ & $-1$ & $0$ & 不存在 & $-1$ & 不存在 \\
+\hline
+$\dfrac{3}{2}\pi$ & $-1$ & $0$ & 不存在 & $0$ & 不存在 & $-1$ \\
+\hline
+$2\pi$ & $0$ & $1$ & $0$ & 不存在 & $1$ & 不存在 \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+例 1\quad 求 $\cos\dfrac{\pi}{3}-\tg^{2}\dfrac{\pi}{4}+\dfrac{3}{4}\tg^{2}\dfrac{\pi}{6}+\cos^{2}\dfrac{\pi}{6}-\sin\dfrac{\pi}{6}$ 的值。
+
+解
+\[\begin{aligned}
+&\cos\frac{\pi}{3}-\tg^{2}\frac{\pi}{4}+\frac{3}{4}\tg^{2}\frac{\pi}{6}+\cos^{2}\frac{\pi}{6}-\sin\frac{\pi}{6}\\
+&\quad=\frac{1}{2}-1^{2}+\frac{3}{4}\times\left(\frac{\sqrt{3}}{3}\right)^{2}+\left(\frac{\sqrt{3}}{2}\right)^{2}-\frac{1}{2}\\
+&\quad=\frac{1}{2}-1+\frac{1}{4}+\frac{3}{4}-\frac{1}{2}=0.
+\end{aligned}\]
+
+例 2\quad 化简 $p^{2}\sin\dfrac{\pi}{2}-2pq\cos 0-q^{2}\cos\pi+p\tg 2\pi-q\ctg\dfrac{3}{2}\pi$.
+
+解
+\[\begin{aligned}
+&p^{2}\sin\frac{\pi}{2}-2pq\cos 0-q^{2}\cos\pi+p\tg 2\pi-q\ctg\frac{3}{2}\pi\\
+&\quad=p^{2}\times 1-2pq\times 1-q^{2}\times(-1)+p\times 0-q\times 0\\
+&\quad=(p-q)^{2}.
+\end{aligned}\]
+
+例 3\quad 求满足下式的 $0$ 到 $\dfrac{\pi}{2}$ 的角 $\alpha$：
+\[2\sin^{2}x-\sin x=0.\]
+
+解　$2\sin^{2}x-\sin x=0$
+\[\sin x(2\sin x-1)=0\]
+则 $\sin x=0$ 或 $\sin x=\dfrac{1}{2}$。
+
+故
+
+满足 $\sin x=0$ 的 $0$ 到 $\dfrac{\pi}{2}$ 的 $\alpha$ 角是 $0$；
+
+满足 $\sin x=\dfrac{1}{2}$ 的 $0$ 到 $\dfrac{\pi}{2}$ 的 $\alpha$ 角是 $\dfrac{\pi}{6}$。
+
+\zxswsec{第六节\quad 三角函数值的变化}
+
+三角函数的值随着角的变化而变化，掌握它的变化规律，可帮助认识三角函数的性质。我们以第二象限为例，详细地讨论一下它的变化规律。
+
+为了叙述方便，我们用 $\nearrow$ 表示值逐渐增大，用 $\searrow$ 表示值逐渐减小。
+
+在上节中已经讨论，当 $\alpha=\dfrac{\pi}{2}$ 时，有 $\sin\dfrac{\pi}{2}=1$，$\cos\dfrac{\pi}{2}=0$，$\tg\dfrac{\pi}{2}$ 不存在，$\ctg\dfrac{\pi}{2}=0$，$\sec\dfrac{\pi}{2}$ 不存在，$\csc\dfrac{\pi}{2}=1$。
+
+如图 1.36 所示，当 $\alpha$ 角从 $\dfrac{\pi}{2}$ 开始 $\nearrow\pi$ 时，它的终边 $T'T$ 从 $Y'Y$ 的位置开始旋转，顺次经过 $T'_{1}T_{1}$、$T'_{2}T_{2}$、$T'_{3}T_{3}$、$\cdots$ 的位置，旋转到 $X'X$ 的位置时，角 $\alpha$ 从 $\dfrac{\pi}{2}\nearrow\pi$。
+
+在这种变化过程中，正弦点 $M$ 在正弦圆 $S$ 上从 $A$ 点开始移动，顺次经过 $M_{1}$、$M_{2}$、$M_{3}$、$\cdots$ 的位置到达 $O$ 点。因为 $A$、$M_{1}$、$M_{2}$、$M_{3}$、$\cdots$、$O$ 点都在正弦圆 $S$ 和终边的正半轴上，所以 $\sin\alpha$ 从 $1\searrow0$。
+
+类似的，余弦点 $N$ 在余弦圆 $C$ 上从 $O$ 点开始移动，顺次经过 $N_{1}$、$N_{2}$、$N_{3}$、$\cdots$ 的位置到达 $B$ 点。因为 $O$、$N_{1}$、$N_{2}$、$N_{3}$、$\cdots$、$B$ 都在余弦圆 $C$ 和终边的负半轴上，所以 $\cos\alpha$ 从 $0\searrow-1$。
+
+同时，正切割点 $P$ 在正割直线 $Y'_{1}Y_{1}$ 上从 $-\infty$ 开始移动，顺次经过 $P_{1}$、$P_{2}$、$P_{3}$、$\cdots$ 的位置到达 $B$ 点。因为 $-\infty$、$P_{1}$、$P_{2}$、$P_{3}$、$\cdots$、$B$ 点既在负半轴 $BY'_{1}$ 上，又在终边的负半轴上，所以 $\tg\alpha$ 从 $-\infty\nearrow0$，而 $\sec\alpha$ 从 $-\infty\nearrow-1$。
+
+\zxswfig{0.64}{figures/p0032_138_522.png}{图 1.36}
+
+类似地余切割点 $Q$ 在余割直线 $X'_{1}X$ 上从 $A$ 点开始移动，顺次经过 $Q_{1}$、$Q_{2}$、$Q_{3}$、$\cdots$ 的位置到达 $-\infty$ 点。因为 $A$、$Q_{1}$、$Q_{2}$、$Q_{3}$、$\cdots$、$-\infty$ 既在负半轴 $AX'_{1}$ 上，又在终边的正半轴上，所以 $\ctg\alpha$ 从 $0\searrow-\infty$，而 $\csc\alpha$ 从 $1\nearrow+\infty$。
+
+当 $\alpha$ 角在其他象限时，同理可以得到：
+
+当 $\alpha$ 角从 $0\nearrow\dfrac{\pi}{2}$ 时，有 $\sin\alpha$ 从 $0\nearrow1$，$\cos\alpha$ 从 $1\searrow0$，$\tg\alpha$ 从 $0\nearrow+\infty$，$\ctg\alpha$ 从 $+\infty\searrow0$，$\sec\alpha$ 从 $1\nearrow+\infty$，$\csc\alpha$ 从 $+\infty\searrow1$。
+
+其变化规律可以列表如下：
+
+\begin{zxswsmalltable}
+\fontsize{6.5bp}{9bp}\selectfont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{c|ccccccccc}
+\hline
+增减 & $0$ & $\nearrow$ & $\dfrac{\pi}{2}$ & $\nearrow$ & $\pi$ & $\nearrow$ & $\dfrac{3}{2}\pi$ & $\nearrow$ & $2\pi$ \\
+\hline
+$\sin\alpha$ & $0$ & $\nearrow$ & $1$ & $\searrow$ & $0$ & $\searrow$ & $-1$ & $\nearrow$ & $0$ \\
+\hline
+$\cos\alpha$ & $1$ & $\searrow$ & $0$ & $\searrow$ & $-1$ & $\nearrow$ & $0$ & $\nearrow$ & $1$ \\
+\hline
+$\tg\alpha$ & $0$ & $\nearrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\nearrow$ & $0$ & $\nearrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\nearrow$ & $0$ \\
+\hline
+$\ctg\alpha$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\end{tabular} & $\searrow$ & $0$ & $\searrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\searrow$ & $0$ & $\searrow$ & \begin{tabular}{@{}c@{}}不存在\\$-\infty$\end{tabular} \\
+\hline
+$\sec\alpha$ & $1$ & $\nearrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\nearrow$ & $-1$ & $\searrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\searrow$ & $1$ \\
+\hline
+$\csc\alpha$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\end{tabular} & $\searrow$ & $1$ & $\nearrow$ & \begin{tabular}{@{}c@{}}$+\infty$\\不存在\\$-\infty$\end{tabular} & $\nearrow$ & $-1$ & $\searrow$ & \begin{tabular}{@{}c@{}}不存在\\$-\infty$\end{tabular} \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+当 $\alpha$ 角从 $\pi\nearrow\dfrac{3}{2}\pi$ 时，有 $\sin\alpha$ 从 $0\searrow-1$，$\cos\alpha$ 从 $-1\nearrow0$，$\tg\alpha$ 从 $0\nearrow+\infty$，$\ctg\alpha$ 从 $+\infty\searrow0$，$\sec\alpha$ 从 $-1\searrow-\infty$，
+% <<<PART_END>>>

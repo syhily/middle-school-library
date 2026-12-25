@@ -1,0 +1,732 @@
+% <<<PART_START>>> book=11 part=part_02 pdf=32-61
+应用这种方法，可将许多不等式的适用范围加以扩展，得出更一般性的结论。下面试举一例。
+
+[例 4] 已知：$a>b>0$，$a$、$b$、$m$ 是正实数。
+
+求证：$a^{m}>b^{m}$。
+
+当 $m$ 是正整数时，它就是不等式的性质 (ii) $5^{\circ}$，现在要证这个不等式对 $m$ 为正实数时仍成立，可以从不等式在 $m$ 是正整数时成立，先推广到 $m$ 是正有理数时成立，再从 $m$ 是正有理数成立过渡到 $m$ 为正无理数时成立。前一步比较容易，后一步需运用有理数逼近无理数的知识，在此，先作些这方面的介绍。
+
+无理数就是无限不循环小数，如果取它小数表示法中的任意有限位数，而把后面的小数部分舍去，那么得到的有理数就是它的不足近似值；如果把某一位之后的小数部分进为这个位上的一个单位值，那么得到的有理数就是它的过剩近似值。
+
+例如，$\sqrt{2}=1.4142\cdots$
+
+它的不足近似值分别是
+
+$1.4,\ 1.41,\ 1.414,\ 1.4142,\ \cdots$
+
+它的过剩近似值分别是
+
+$1.5,\ 1.42,\ 1.415,\ 1.4143,\ \cdots$
+
+由于这里的有限位的位数可以任意选取，所以逼近也可以达到任意的精确程度。
+
+此外，还可以证明由上述这种不足近似值组成的数列以无理数 $\sqrt{2}$ 为它的极限，同样由过剩近似值组成的数列的极限也是 $\sqrt{2}$。
+
+据此，在证明某些关于实数的不等关系时，若能先证得对有理数的情形不等式成立，就可设法用极限的方法证明对无理数的情形不等式也成立。从而证明了不等式对于任意实数都成立。
+
+现在回到我们要证的例 4。
+
+\textbf{证明}\quad i) 当 $m$ 为正整数时，从 $a>b>0$ 直接得 $a^{m}>b^{m}$。
+
+ii) 当 $m$ 为正有理数时，设 $m=\dfrac{q}{p}$。其中 $p$、$q \in N$ 且 $p$、$q$ 互质。
+
+\[\because a>b>0,\quad \therefore a^{q}>b^{q}>0.\]
+
+两边开方，得
+\[\sqrt[p]{a^{q}}>\sqrt[p]{b^{q}},\]
+即
+\[a^{\frac{q}{p}}>b^{\frac{q}{p}}.\]
+\[\therefore a^{m}>b^{m}.\]
+
+iii) 当 $m$ 为正无理数时，设有理数数列：
+
+$m_{1}$、$m_{2}$、$\cdots$、$m_{n}$、$\cdots$ 满足条件
+\[\lim_{n \to \infty} m_{n}=m.\]
+
+由 ii) 可知
+\[\begin{gathered}
+a^{m_{1}}>b^{m_{1}},\\
+a^{m_{2}}>b^{m_{2}},\\
+\cdots\cdots\\
+a^{m_{n}}>b^{m_{n}},\\
+\cdots\cdots
+\end{gathered}\]
+
+由指数函数连续性知
+\[\lim_{m_{n} \to m} a^{m_{n}}=a^{m},\ \lim_{m_{n} \to m} b^{m_{n}}=b^{m}.\]
+
+再由极限性质
+\[\begin{aligned}
+&\because a^{m_{i}}>b^{m_{i}},\ (i=1,\ 2,\ \cdots,\ n,\ \cdots)\\
+&\therefore \lim_{n \to \infty} a^{m_{n}} \geqslant \lim_{n \to \infty} b^{m_{n}},
+\end{aligned}\]
+即
+\[a^{m} \geqslant b^{m}.\]
+
+但这里等号不可能成立，否则由 $a^{m}=b^{m}$ 可得 $a=b$，这与已知 $a>b$ 相矛盾。
+\[\therefore a^{m}>b^{m}.\]
+
+综上所述，对于任意正实数 $m$，都有 $a^{m}>b^{m}$ 成立。
+
+注：以上证明中用到了极限和连续的有关性质，为以后使用方便，在此罗列几条：
+
+i) 函数 $y=f(x)$ 在点 $x=x_{0}$ 连续是指下列等式成立：
+\[\lim_{x \to x_{0}} f(x)=f(x_{0}).\]
+
+ii) 如果两数列 $\{x_{n}\}$ 和 $\{y_{n}\}$ 的对应项有不等关系：$x_{n}>y_{n}$，且 $\lim\limits_{n \to \infty} x_{n}=a$、$\lim\limits_{n \to \infty} y_{n}=b$，
+
+则
+\[a \geqslant b.\]
+
+iii) 如果数列 $\{x_{n}\}$、$\{y_{n}\}$、$\{z_{n}\}$ 的对应项有不等关系：
+
+$x_{n} \leqslant z_{n} \leqslant y_{n}$，且 $\lim\limits_{n \to \infty} x_{n}=\lim\limits_{n \to \infty} y_{n}=A$，
+
+则
+\[\lim_{n \to \infty} z_{n}=A.\]
+
+到此为止，我们对于较简单的不等式的各种证明方法都作了些介绍，下面再小结一下必须注意的几点。
+
+(i) 不等式的证明（不论不等式两边是什么样的解析式），归根结底总是讨论两个实数的大小关系。因此，证明时必须紧紧抓住“不等”的基本概念。应用比较法，应用不等式的基本性质，对不等式进行代数运算等，都是体现这一思想。对于一些超越不等式（如指、对数不等式），它们的基本关系仍然离不开上述思想。当然还应考虑它们的特殊性，特别是超越函数的增减性，对这一点后面还将列节讨论。
+
+(ii) 证明一个不等式，倒底应该选用什么方法？这个问题没有一个简单的答案。首先，仔细分析求证的不等式两边解析式的特点，然后对它进行变形或运算，转化为已知的不等式。其次，要熟悉各种证明方法的特点，以及在应用这些方法证题时，题目所需具备的条件，根据题目的特点选用适当的证题方法。有些较复杂的变形技巧，将在下一节中介绍。此外，应注意基本不等式的运用，许多不等式的证明可归结为对基本不等式进行变形或运算，转化为要证的不等式，这构成了证明不等式的一种重要方法。
+
+(iii) 一个不等式的证明往往不只是采用一种方法所能奏效的，而需要几种方法穿插、结合运用，防止思考方式的单一化。
+
+上面各种证法在证题中如何灵活选用和综合运用，我们再来剖析、证明两例。
+
+[例 5] 已知：$0<x<y$，求证：$\dfrac{x}{1+x}<\dfrac{y}{1+y}$。
+
+我们用四种方法加以证明。
+
+\textbf{证法 1}\quad 分析法、综合法。
+
+\textbf{分析}\quad 将 $\dfrac{x}{1+x}<\dfrac{y}{1+y}$ 去分母，转化为
+\[x(1+y)<y(1+x),\]
+即 $x+xy<y+xy$，也即 $x<y$，为已知条件。
+
+\textbf{证明}\quad $\because x<y,\ \therefore x+xy<y+xy$。
+
+两边除以 $(1+x)(1+y)$，得
+\[\frac{x(1+y)}{(1+x)(1+y)}<\frac{y(1+x)}{(1+x)(1+y)}.\]
+即
+\[\frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 2}\quad 用相减比较法。
+\[\begin{aligned}
+\frac{x}{1+x}-\frac{y}{1+y} &= \frac{x(1+y)-y(1+x)}{(1+x)(1+y)}\\
+&= \frac{x-y}{(1+x)(1+y)}<0.
+\end{aligned}\]
+\[\therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 3}\quad 用相除比较法。
+\[\frac{\dfrac{x}{1+x}}{\dfrac{y}{1+y}}=\frac{x(1+y)}{y(1+x)}=\frac{x+xy}{y+xy}.\]
+\[\because 0<x<y,\quad \therefore 0<x+xy<y+xy,\]
+\[\therefore \frac{x+xy}{y+xy}<1,\quad \therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 4}\quad 用反证法。
+
+若
+\[\frac{x}{1+x} \geqslant \frac{y}{1+y},\]
+则
+\[\frac{x}{1+x}-1 \geqslant \frac{y}{1+y}-1,\]
+即
+\[\frac{-1}{1+x} \geqslant \frac{-1}{1+y}.\]
+$\because \dfrac{-1}{1+x}$ 与 $\dfrac{-1}{1+y}$ 同号，利用倒数关系，得
+\[-(1+x) \leqslant -(1+y),\quad \text{即}\quad -x \leqslant -y.\]
+$\therefore x \geqslant y$，与已知 $x<y$ 相矛盾。
+\[\therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+[例 6] 已知：$x$、$y$、$a$、$b$、$c$、$d$ 是正数，且 $x^{2}=a^{2}+b^{2}$、$y^{2}=c^{2}+d^{2}$。
+
+求证：$xy \geqslant \sqrt{(ac+bd)(ad+bc)}$。
+
+\textbf{分析}\quad 要证 $xy \geqslant \sqrt{(ac+bd)(ad+bc)}$，
+
+就要证 $x^{2}y^{2} \geqslant (ac+bd)(ad+bc)$。
+
+若直接用 $\begin{cases} x^{2}=a^{2}+b^{2},\\ y^{2}=c^{2}+d^{2} \end{cases}$ 代入相乘，得
+\[(a^{2}+b^{2})(c^{2}+d^{2}) \geqslant (ac+bd)(ad+bc),\]
+这一不等式不易证得。
+
+若能证得 $xy \geqslant ac+bd$、$xy \geqslant ad+bc$，则两式相乘即可证得所需证的不等式。这两式相类似，只要找出证其中一个的方法就行了。
+
+要证 $xy \geqslant ac+bd$，只要证 $x^{2}y^{2} \geqslant (ac+bd)^{2}$，这时若将 $\begin{cases} x^{2}=a^{2}+b^{2},\\ y^{2}=c^{2}+d^{2} \end{cases}$ 代入，再用比较法和基本不等式就可证得了。
+
+\textbf{证明}
+\[\begin{aligned}
+&x^{2}y^{2}-(ac+bd)^{2}\\
+={}&(a^{2}+b^{2})(c^{2}+d^{2})-(ac+bd)^{2}\\
+={}&(a^{2}c^{2}+b^{2}c^{2}+a^{2}d^{2}+b^{2}d^{2})\\
+&-(a^{2}c^{2}+2abcd+b^{2}d^{2})\\
+={}&b^{2}c^{2}+a^{2}d^{2}-2abcd \geqslant 0.
+\end{aligned}\]
+$(\because b^{2}c^{2}+a^{2}d^{2} \geqslant 2(bc)(ad)=2abcd)$
+\[\therefore x^{2}y^{2} \geqslant (ac+bd)^{2},\quad \therefore xy \geqslant ac+bd.\]
+
+同理可得
+\[xy \geqslant ad+bc.\]
+\[\therefore x^{2}y^{2} \geqslant (ac+bd)(ad+bc),\]
+即得
+\[xy \geqslant \sqrt{(ac+bd)(ad+bc)}.\]
+
+这个题是分析法、比较法和基本不等式的一个综合应用例子。
+
+\zxswsub{练习题二}
+
+1. 已知 $a>0$，求证：$1+a^{2}+a^{4}+a^{6} \geqslant 4a^{3}$。
+
+2. 已知 $a$、$b$ 是正数，求证：$\dfrac{b^{n-1}}{a^{n}}+\dfrac{a^{n-1}}{b^{n}} \geqslant \dfrac{1}{a}+\dfrac{1}{b}$。
+
+3. 已知 $A$、$B$、$C$ 是小于 $180^{\circ}$ 的正角，求证：$\sin A+\sin B+\sin C>\sin(A+B+C)$。
+
+4. 已知 $a$、$b$、$x$、$y$ 是正数，$a+b=1$。求证：
+\[(ax+by)(ay+bx) \geqslant xy.\]
+
+5. 已知 $x>0$。求证：
+\[1+x+x^{2}+\cdots+x^{2n} \geqslant (2n+1)x^{n}.\]
+
+6. 设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，三内角为 $A$、$B$、$C$。求证：$\dfrac{\pi}{3} \leqslant \dfrac{a\cdot A+b\cdot B+c\cdot C}{a+b+c} \leqslant \dfrac{\pi}{2}$。
+
+7. 设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，三内角为 $A$、$B$、$C$。求证：$\dfrac{1}{2}\left(\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\right) \leqslant \dfrac{\cos A}{a}+\dfrac{\cos B}{b}+\dfrac{\cos C}{c}<\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}$。
+
+8. 已知 $a$、$b$ 为正数，且 $a>b$、$\theta$ 为锐角。
+
+求证：$a\sec\theta-b\tg\theta \geqslant \sqrt{a^{2}-b^{2}}$。
+
+9. 已知 $a>0$、$a^{2}-2ab+c^{2}=0$、$bc>a^{2}$。求证：$b>c>a$。
+
+10. 用反证法证明：
+
+(1) 若对任意正数 $\varepsilon$ 总有 $a \leqslant b+\varepsilon$，则 $a \leqslant b$；
+
+(2) 若 $x$、$y$ 是正数，且 $x+y>2$，则 $\dfrac{1+y}{x}<2$ 和 $\dfrac{1+x}{y}<2$ 至少有一个成立。
+
+\zxswsec{三、较复杂不等式的证明}
+
+对于一些较复杂的不等式，只运用前面介绍过的基本方法还不能解决问题。通常还需要对不等式进行变形，通过添项、拆项、配方（简称为“凑配”）及替代等手段，将较复杂的不等式转化成简单的不等式，从而得到证明。
+
+\zxswsub{1\quad 通过凑配变形证明不等式}
+
+[例 1] 已知 $x$、$y$ 是实数，求证：
+
+(1) $x^{2}-3xy+3y^{2} \geqslant 0$，
+
+(2) $x^{2}-xy+y^{2}-2x-y+3>0$。
+
+(1) \textbf{分析}\quad 不等式 (1) 的左边是二次三项式，根据实数平方非负的性质，设法把左边的二次三项式配成含有完全平方式的多项式，再判断这个式子的取值范围。
+
+\textbf{证明}
+\[\begin{aligned}
+&x^{2}-3xy+3y^{2}\\
+={}&x^{2}-3xy+\left(\frac{3}{2}y\right)^{2}-\left(\frac{3}{2}y\right)^{2}+3y^{2}\\
+={}&\left(x-\frac{3}{2}y\right)^{2}+\frac{3}{4}y^{2}.
+\end{aligned}\]
+$\because x$、$y$ 是实数，
+\[\therefore \left(x-\frac{3}{2}y\right)^{2} \geqslant 0,\quad \text{又}\quad y^{2} \geqslant 0,\]
+\[\therefore \left(x-\frac{3}{2}y\right)^{2}+\frac{3}{4}y^{2} \geqslant 0,\]
+即
+\[x^{2}-3xy+3y^{2} \geqslant 0.\]
+
+(2) \textbf{分析}\quad 不等式 (2) 的左边虽然也含有 $x$、$y$ 的二次三项式，但还含有一次项和常数项，它就不能象 (1) 那样进行配方。不妨将左边整理成按一个字母 $x$（或 $y$）的二次三项式，然后进行配方，再判断这个式子的取值范围。
+
+\textbf{证明}
+\[\begin{aligned}
+&x^{2}-xy+y^{2}-2x-y+3\\
+={}&x^{2}-(y+2)x+y^{2}-y+3\\
+={}&x^{2}-(y+2)x+\left(\frac{y+2}{2}\right)^{2}\\
+&-\left(\frac{y+2}{2}\right)^{2}+y^{2}-y+3\\
+={}&\left(x-\frac{y+2}{2}\right)^{2}+\frac{3}{4}y^{2}-2y+2.
+\end{aligned}\]
+
+此时对 $\dfrac{3}{4}y^{2}-2y+2$ 配方，得
+\[\begin{aligned}
+&\left(x-\frac{y+2}{2}\right)^{2}+\frac{3}{4}\left(y^{2}-\frac{8}{3}y+\frac{16}{9}\right)-\frac{4}{3}+2\\
+={}&\left(x-\frac{y+2}{2}\right)^{2}+\frac{3}{4}\left(y-\frac{4}{3}\right)^{2}+\frac{2}{3}.
+\end{aligned}\]
+$\because x$、$y$ 是实数，
+\[\therefore \left(x-\frac{y+2}{2}\right)^{2} \geqslant 0,\ \left(y-\frac{4}{3}\right)^{2} \geqslant 0,\]
+\[\therefore \left(x-\frac{y+2}{2}\right)^{2}+\frac{3}{4}\left(y-\frac{4}{3}\right)^{2}+\frac{2}{3}>0.\]
+即
+\[x^{2}-xy+y^{2}-2x-y+3>0.\]
+
+[例 2] 在 $\triangle ABC$ 中，求证 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2} \leqslant \dfrac{1}{8}$。
+
+\textbf{分析}\quad 本题是三角不等式，通常先对它进行三角恒等变换，并注意结合三角形中三内角和为 $180^{\circ}$ 的特点运用三角公式变形。
+\[\begin{aligned}
+&\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+={}&-\frac{1}{2}\left(\cos\frac{A+B}{2}-\cos\frac{A-B}{2}\right)\sin\frac{C}{2}\\
+={}&-\frac{1}{2}\left(\cos\frac{A+B}{2}-\cos\frac{A-B}{2}\right)\cdot\cos\frac{A+B}{2}.
+\end{aligned}\]
+
+这是关于 $\cos\dfrac{A+B}{2}$ 的二次式，可以试用上述配方法进行证明。
+
+\textbf{证明}
+\[\begin{aligned}
+&\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+={}&-\frac{1}{2}\Bigl[\cos^{2}\frac{A+B}{2}-\cos\frac{A-B}{2}\cos\frac{A+B}{2}\\
+&+\left(\frac{1}{2}\cos\frac{A-B}{2}\right)^{2}\Bigr]+\frac{1}{8}\cos^{2}\frac{A-B}{2}\\
+={}&-\frac{1}{2}\left[\cos\frac{A+B}{2}-\frac{1}{2}\cos\frac{A-B}{2}\right]^{2}\\
+&+\frac{1}{8}\cos^{2}\frac{A-B}{2}.
+\end{aligned}\]
+$\because \cos\dfrac{A+B}{2}$、$\cos\dfrac{A-B}{2}$ 为实数，
+\[\therefore -\frac{1}{2}\left[\cos\frac{A+B}{2}-\frac{1}{2}\cos\frac{A-B}{2}\right]^{2} \leqslant 0,\]
+\[\therefore \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} \leqslant \frac{1}{8}\cos^{2}\frac{A-B}{2}.\]
+
+又 $\because$
+\[\cos^{2}\frac{A-B}{2} \leqslant 1,\]
+\[\therefore \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} \leqslant \frac{1}{8}.\]
+
+容易看出，仅当
+\[\begin{cases}
+\cos^{2}\dfrac{A-B}{2}=1,\\[4pt]
+\cos\dfrac{A+B}{2}=\dfrac{1}{2}\cos\dfrac{A-B}{2}
+\end{cases}\]
+时，等号才成立。
+
+这时 $A=B=60^{\circ}$，$\triangle ABC$ 为正三角形。
+
+从上面几例可知，如果要证的不等式中出现二次式时，可以试用配方法，配成一些完全平方式，根据这些平方式非负的性质，把问题转化成对其余式子取值范围的讨论，使复杂的式子转化为较简单的式子，从而容易作出判断。
+
+[例 3] 已知 $a^{2}+b^{2}=1$，求证
+\[\left(a^{2}+\frac{1}{a^{2}}\right)\left(b^{2}+\frac{1}{b^{2}}\right) \geqslant \frac{25}{4}.\]
+
+\textbf{分析}\quad 若将不等式的左边展开，得 $a^{2}b^{2}+\dfrac{b^{2}}{a^{2}}+\dfrac{a^{2}}{b^{2}}+\dfrac{1}{a^{2}b^{2}}$。此时若用基本不等式，可得 $a^{2}b^{2}+\dfrac{1}{a^{2}b^{2}} \geqslant 2$、$\dfrac{b^{2}}{a^{2}}+\dfrac{a^{2}}{b^{2}} \geqslant 2$，相加后只能得出左边的式子 $\geqslant 4$，而不能推出要证的结论。这是由于没有充分运用条件 $a^{2}+b^{2}=1$ 的缘故。
+
+为了运用这个条件证题，设法凑配出关于 $a^{2}+b^{2}$ 的式子，再讨论其余式子的取值范围。
+
+\textbf{证明}
+\[\begin{aligned}
+\left(a^{2}+\frac{1}{a^{2}}\right)\left(b^{2}+\frac{1}{b^{2}}\right) &= \frac{a^{4}+1}{a^{2}}\cdot\frac{b^{4}+1}{b^{2}}\\
+&= \frac{a^{4}b^{4}+a^{4}+b^{4}+1}{a^{2}b^{2}}\\
+&= \frac{a^{4}+2a^{2}b^{2}+b^{4}+a^{4}b^{4}-2a^{2}b^{2}+1}{a^{2}b^{2}}\\
+&= \frac{(a^{2}+b^{2})^{2}+(a^{2}b^{2}-1)^{2}}{a^{2}b^{2}}\\
+&= \frac{1+(1-a^{2}b^{2})^{2}}{a^{2}b^{2}}.
+\end{aligned}\]
+\[\because a^{2}+b^{2}=1,\]
+\[\therefore \sqrt{a^{2}b^{2}} \leqslant \frac{a^{2}+b^{2}}{2}=\frac{1}{2},\]
+\[\therefore a^{2}b^{2} \leqslant \frac{1}{4},\]
+而
+\[1-a^{2}b^{2} \geqslant 1-\frac{1}{4}=\frac{3}{4}.\]
+
+当 $\dfrac{1+(1-a^{2}b^{2})^{2}}{a^{2}b^{2}}$ 的分母取最大值 $\dfrac{1}{4}$ 时，分子同时取得最小值 $1+\left(\dfrac{3}{4}\right)^{2}$，此时分式也取得最小值。
+\[\begin{aligned}
+\therefore \left(a^{2}+\frac{1}{a^{2}}\right)\left(b^{2}+\frac{1}{b^{2}}\right) &= \frac{1+(1-a^{2}b^{2})^{2}}{a^{2}b^{2}}\\
+&\geqslant \frac{1+\left(1-\dfrac{1}{4}\right)^{2}}{\dfrac{1}{4}}=\frac{25}{4}.
+\end{aligned}\]
+
+本题若以三角不等式形式出现可表示为求证：
+\[\left(\sin^{2}\alpha+\frac{1}{\sin^{2}\alpha}\right)\left(\cos^{2}\alpha+\frac{1}{\cos^{2}\alpha}\right) \geqslant \frac{25}{4}.\]
+
+它的证明方法与上面的完全相同。
+
+这个例题仍然是运用配方的手段去证明的，但与前面几例不同，它还结合了分子、分母取值的变化引起分数值变化的讨论。这种放缩分子、分母的值从而引起分数值放缩的方法在证不等式时也是一种常用的手段。但必须注意，本题中分子取得最小值的同时，分母恰好取得最大值，因此这时分数值为最小。如不是同时出现，就不能随便下这个结论，否则会出现错误的推断。例如，对于 $\dfrac{1-\cos x}{\sin x}$，分子的最小值可以为 $0$，分母的最大值为 $1$，若根据这个条件就断言 $\dfrac{1-\cos x}{\sin x}$ 有最小值 $0$，那就错了。事实上，
+\[\frac{1-\cos x}{\sin x}=\tg\frac{x}{2}\]
+根本没有最小值。
+
+[例 4] 求证：$\dfrac{1}{2}\cdot\dfrac{3}{4}\cdot\dfrac{5}{6}\cdots\cdots\dfrac{99}{100}<\dfrac{1}{10}$。
+
+\textbf{分析}\quad 不等式左边的式子是许多个因数的积，不便于计算。设法乘上一些类似的因数，相约后，那么剩下部分的乘积就较容易估计它的大小了。
+
+\textbf{证明}\quad 设 $x=\dfrac{1}{2}\cdot\dfrac{3}{4}\cdot\dfrac{5}{6}\cdots\cdots\dfrac{99}{100}$，取
+\[y=\frac{2}{3}\cdot\frac{4}{5}\cdot\frac{6}{7}\cdots\cdots\frac{98}{99}\cdot\frac{100}{101},\]
+显然 $y$ 也是 $50$ 个分数相乘的积，且 $x<y$。
+\[\therefore x^{2}<xy.\]
+
+而
+\[xy=\frac{1}{2}\cdot\frac{2}{3}\cdot\frac{3}{4}\cdot\frac{4}{5}\cdot\frac{5}{6}\cdot\frac{6}{7}\cdots\cdots\frac{99}{100}\cdot\frac{100}{101}=\frac{1}{101},\]
+\[\therefore x^{2}<\frac{1}{101}.\]
+\[\therefore x<\frac{1}{\sqrt{101}}<\frac{1}{10},\]
+即
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{99}{100}<\frac{1}{10}.\]
+
+注：此不等式可推广为一般情形，即
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n}<\frac{1}{\sqrt{2n+1}}.\]
+
+这个不等式还可强化为
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n} \leqslant \frac{1}{\sqrt{3n+1}}.\]
+
+相应的，原题不等式可强化为
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{99}{100}<\frac{1}{\sqrt{151}}<\frac{1}{12}.\]
+
+这个强化的不等式的证明，留待后面再介绍。
+
+\zxswsub{2\quad 运用替代的方法证明不等式}
+
+所谓“替代”是指在证明一些较复杂的不等式时，不等式的两边不易直接比较。这时设法找到一个中间量，使它比原不等式中较小的量大而又比较大的量小。然后用中间量代替较小的量（或代替较大的量）去证明它比另
+一个量小（或比另一个量大）。最后根据不等式传递性推得要证明的不等式。这个中间量必然是把较小的量适当地放大一点，或是把较大的量适当地缩小一些。这种处理不等式的方法，用处很广。
+
+[例 1] 已知 $A$、$B$、$C$ 是锐角 $\triangle ABC$ 的三个内角。
+
+求证：$\sin A+\sin B+\sin C>2$。
+
+\textbf{分析}\quad 若将不等式左边式子和差化积，可得
+\[\sin A+\sin B+\sin C=4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\]
+这就无法判断它是否比 $2$ 大。但可联想到，有关三角形内角的三角函数有另一个关系式：
+\[\sin^{2}A+\sin^{2}B+\sin^{2}C=2+2\cos A\cos B\cos C.\]
+
+由于 $A$、$B$、$C$ 都是锐角，显然
+\[2+2\cos A\cos B\cos C>2.\]
+
+因此，可试用 $\sin^{2}A+\sin^{2}B+\sin^{2}C$ 替代 $\sin A+\sin B+\sin C$ 来加以证明。
+
+\textbf{证明}\quad $\because 0<\sin A<1$，$\therefore \sin^{2}A<\sin A$。
+
+同理，$\sin^{2}B<\sin B$、$\sin^{2}C<\sin C$。
+\[\begin{aligned}
+\therefore\ &\sin A+\sin B+\sin C>\sin^{2}A+\sin^{2}B+\sin^{2}C\\
+&= \frac{1-\cos 2A}{2}+\frac{1-\cos 2B}{2}+\frac{1-\cos 2C}{2}\\
+&= \frac{3}{2}-\frac{1}{2}\left[2\cos\frac{2A+2B}{2}\cos\frac{2A-2B}{2}\right.\\
+&\quad\left.+2\cos^{2}\frac{(A+B)}{2}-1\right]\\
+&= 2-\cos(A+B)\left[\cos(A-B)+\cos(A+B)\right]\\
+&= 2+\cos C\cdot 2\cos\frac{2A}{2}\cos\frac{-2B}{2}\\
+&= 2+2\cos A\cos B\cos C>2.
+\end{aligned}\]
+$(\because A$、$B$、$C$ 是锐角，$\therefore \cos A\cos B\cos C>0)$
+
+由证明还可看出，若 $\triangle ABC$ 是直角三角形，结论仍成立，但对钝角三角形则得不出肯定的结论。
+
+[例 2] 已知 $a$、$b$ 是实数，求证：
+\[\frac{|a+b|}{1+|a+b|} \leqslant \frac{|a|}{1+|a|}+\frac{|b|}{1+|b|}.\]
+
+\textbf{分析}\quad 如果不等式左边式子用 $\dfrac{|a|+|b|}{1+|a|+|b|}$ 加以替代，则
+\[\frac{|a|+|b|}{1+|a|+|b|} \leqslant \frac{|a|}{1+|a|}+\frac{|b|}{1+|b|}\]
+就很容易证明了。
+
+关键是如何证明
+\[\frac{|a+b|}{1+|a+b|} \leqslant \frac{|a|+|b|}{1+|a|+|b|}.\]
+
+这个式子就是我们在第二节里证明过的不等式：
+\[\frac{x}{1+x}<\frac{y}{1+y}\quad (0<x<y)\]
+的一种特殊情形。
+
+此处对这一不等式再补充用放缩替代来证明的两种方法。
+
+\textbf{证明}\quad $\because 0 \leqslant |a+b| \leqslant |a|+|b|$，
+\[\begin{aligned}
+\therefore \frac{|a+b|}{1+|a+b|} &= 1-\frac{1}{1+|a+b|}\\
+&< 1-\frac{1}{1+|a|+|b|}\\
+&= \frac{|a|+|b|}{1+|a|+|b|}.
+\end{aligned}\]
+（对减数的分母进行放大，减数变小，差变大）
+
+\textbf{另一证法：}
+\[\begin{aligned}
+\frac{|a+b|}{1+|a+b|} &= \frac{1}{\dfrac{1}{|a+b|}+1}\\
+&\leqslant \frac{1}{\dfrac{1}{|a|+|b|}+1}\quad\text{（分母的值变小，分数放大）}\\
+&= \frac{|a|+|b|}{1+|a|+|b|}.
+\end{aligned}\]
+\[\therefore \frac{|a+b|}{1+|a+b|} \leqslant \frac{|a|+|b|}{1+|a|+|b|}.\]
+（当 $|a+b|=|a|+|b|$ 时等号成立）
+
+由此可得
+\[\begin{aligned}
+\frac{|a+b|}{1+|a+b|} &\leqslant \frac{|a|+|b|}{1+|a|+|b|}\\
+&= \frac{|a|}{1+|a|+|b|}+\frac{|b|}{1+|a|+|b|}\\
+&\leqslant \frac{|a|}{1+|a|}+\frac{|b|}{1+|b|}.
+\end{aligned}\]
+（分母缩小，分数放大）
+
+[例 3] 求证：$\dfrac{1}{1!}+\dfrac{1}{2!}+\dfrac{1}{3!}+\cdots+\dfrac{1}{n!}<2$。$(n \in N)$
+
+\textbf{分析}\quad 不等式左边的数列无法直接求和，设法用一可求和的数列来替代它，而且要比原来的和适当地放大些，再用新的数列与 $2$ 比较大小。
+
+由于 $n!=1\cdot 2\cdot 3\cdots\cdots n \geqslant 1\cdot\overbrace{2\cdot 2\cdots\cdots 2}^{\text{($n-1$)个}2}=2^{n-1}$。（$n=1$、$2$ 时等号成立）
+
+可用 $2^{n-1}$ 来替代 $n!$。
+
+\textbf{证明}
+\[\begin{aligned}
+&\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{n!}\\
+\leqslant{}&\frac{1}{1!}+\frac{1}{2}+\frac{1}{2^{3}}+\cdots+\frac{1}{2^{n-1}}\\
+={}&1+\frac{\dfrac{1}{2}\left[1-\left(\dfrac{1}{2}\right)^{n-1}\right]}{1-\dfrac{1}{2}}\\
+={}&1+1-\frac{1}{2^{n-1}}<2.
+\end{aligned}\]
+\[\therefore \frac{1}{1!}+\frac{1}{2!}+\cdots+\frac{1}{n!}<2.\]
+
+至此我们可以解决本书第一节中提出的问题，证明数列 $\left\{\left(1+\dfrac{1}{n}\right)^{n}\right\}$ 的极限存在。
+
+[例 4] 求证：数列 $\left\{a_{n}=\left(1+\dfrac{1}{n}\right)^{n}\right\}$ 是递增有界数列。
+
+即证 (1) $a_{n}<3$；(2) $a_{n}<a_{n+1}(n \in N)$。
+
+\textbf{证明}\quad (1)
+\[\begin{aligned}
+\left(1+\frac{1}{n}\right)^{n} &= 1+C_{n}^{1}\cdot\frac{1}{n}+C_{n}^{2}\cdot\frac{1}{n^{2}}+\cdots\\
+&\quad+C_{n}^{n-1}\cdot\frac{1}{n^{n-1}}+C_{n}^{n}\cdot\frac{1}{n^{n}}\\
+&= 1+n\cdot\frac{1}{n}+\frac{n(n-1)}{2!}\cdot\frac{1}{n^{2}}+\cdots\\
+&\quad+\frac{n(n-1)\cdots\cdots 2}{(n-1)!}\cdot\frac{1}{n^{n-1}}+\frac{n!}{n!}\cdot\frac{1}{n^{n}}\\
+&= 1+1+\frac{1}{2!}\cdot\frac{n(n-1)}{n^{2}}+\cdots\\
+&\quad+\frac{1}{(n-1)!}\cdot\frac{n(n-1)\cdots\cdots 2}{n^{n-1}}+\frac{1}{n!}\cdot\frac{n!}{n^{n}}\\
+&< 1+1+\frac{1}{2!}+\cdots+\frac{1}{(n-1)!}+\frac{1}{n!}\\
+&\quad\left(\because \frac{n(n-1)\cdots\cdots(n-k+1)}{n^{k}}<1\right)\\
+&< 1+2=3.
+\end{aligned}\]
+
+(2)
+\[\begin{aligned}
+a_{n} &= 1+1+\frac{1}{2!}\cdot\frac{n(n-1)}{n^{2}}+\cdots+\frac{1}{n!}\cdot\frac{n!}{n^{n}};\\
+a_{n+1} &= 1+1+\frac{1}{2!}\cdot\frac{(n+1)\cdot n}{(n+1)^{2}}+\cdots\\
+&\quad+\frac{1}{n!}\cdot\frac{(n+1)\cdot n\cdots\cdots 2}{(n+1)^{n}}\\
+&\quad+\frac{1}{(n+1)!}\cdot\frac{(n+1)!}{(n+1)^{n+1}}
+\end{aligned}\]
+
+比较 $a_{n}$、$a_{n+1}$ 的第三项及其后面的各对应项：
+
+$a_{n}$ 中的第 $(k+1)$（$k=2,3,\cdots,n$）项为
+\[\begin{aligned}
+T_{k+1} &= \frac{1}{k!}\cdot\frac{n(n-1)\cdots\cdots(n-k+1)}{n^{k}}\\
+&= \frac{1}{k!}\left[\frac{n}{n}\cdot\frac{n-1}{n}\cdot\frac{n-2}{n}\cdots\cdots\frac{n-k+1}{n}\right]\\
+&= \frac{1}{k!}\left[\frac{n}{n}\cdot\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)\cdots\cdots\left(1-\frac{k-1}{n}\right)\right]
+\end{aligned}\]
+
+$a_{n+1}$ 中的第 $(k+1)$（$k=2,3,\cdots,n$）项为
+\[\begin{aligned}
+T'_{k+1} &= \frac{1}{k!}\left[\frac{n+1}{n+1}\cdot\left(1-\frac{1}{n+1}\right)\left(1-\frac{2}{n+1}\right)\cdots\right.\\
+&\quad\left.\cdot\left(1-\frac{k-1}{n+1}\right)\right]
+\end{aligned}\]
+\[\begin{gathered}
+\because 1-\frac{1}{n}<1-\frac{1}{n+1},\\
+1-\frac{2}{n}<1-\frac{2}{n+1},\\
+\cdots\cdots\\
+1-\frac{k-1}{n}<1-\frac{k-1}{n+1}.
+\end{gathered}\]
+\[\therefore T_{k+1}<T'_{k+1}(k=2,\ 3,\ \cdots,\ n).\]
+
+而
+\[\begin{aligned}
+a_{n} &= 1+1+T_{3}+T_{4}+\cdots+T_{n},\\
+a_{n+1} &= 1+1+T'_{3}+T'_{4}+\cdots+T'_{n}+T'_{n+1}.
+\end{aligned}\]
+
+其中 $T'_{n+1}=\dfrac{1}{(n+1)!}\cdot\dfrac{(n+1)!}{(n+1)^{n+1}}>0$，
+\[\therefore a_{n}<a_{n+1}.\]
+
+因为数列 $\left\{a_{n}=\left(1+\dfrac{1}{n}\right)^{n}\right\}$ 是递增有界数列，所以 $\lim\limits_{n \to \infty}\left(1+\dfrac{1}{n}\right)^{n}$ 存在，把它记为 $e$，即
+\[e=\lim_{n \to \infty}\left(1+\frac{1}{n}\right)^{n}.\]
+
+这就是常用的重要无理数 $e$ 的由来。
+
+我们利用不等式知识，还可得到数 $e$ 的计算展开式。
+
+由上面得到
+\[\begin{aligned}
+a_{n} &= \left(1+\frac{1}{n}\right)^{n}\\
+&= 1+1+\frac{1}{2!}\left(1-\frac{1}{n}\right)+\frac{1}{3!}\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)+\cdots\\
+&\quad+\frac{1}{k!}\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)\cdots\cdots\left(1-\frac{k-1}{n}\right)+\cdots\\
+&\quad+\frac{1}{n!}\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)\cdots\cdots\left(1-\frac{n-1}{n}\right).
+\end{aligned}\]
+
+对任意的 $k$（$k<n$），舍去第 $(k+1)$ 项后的一切项，得
+\[\begin{aligned}
+a_{n}>{}&1+1+\frac{1}{2!}\left(1-\frac{1}{n}\right)+\frac{1}{3!}\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)+\cdots\\
+&+\frac{1}{k!}\left(1-\frac{1}{n}\right)\left(1-\frac{2}{n}\right)\cdots\cdots\left(1-\frac{k-1}{n}\right).
+\end{aligned}\]
+
+两边取极限，得
+\[\lim_{n \to \infty} a_{n}=e \geqslant 1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{k!}.\]
+
+另一方面，显然有
+\[\begin{aligned}
+&\left(1+\frac{1}{k}\right)^{k}\\
+={}&1+1+\frac{1}{2!}\left(1-\frac{1}{k}\right)+\frac{1}{3!}\left(1-\frac{1}{k}\right)\left(1-\frac{2}{k}\right)+\cdots\\
+&+\frac{1}{k!}\left(1-\frac{1}{k}\right)\left(1-\frac{2}{k}\right)\cdots\cdots\left(1-\frac{k-1}{k}\right)\\
+<{}&1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{k!}.
+\end{aligned}\]
+
+由此得到
+\[\left(1+\frac{1}{k}\right)^{k}<1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{k!} \leqslant e.\]
+
+但
+
+\[\lim_{k \to \infty}\left(1+\frac{1}{k}\right)^{k}=e,\quad \lim_{k \to \infty} e=e,\]
+
+所以由极限定理知（见第二节所引的定理）
+\[\lim_{k \to \infty}\left(1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{k!}\right)=e,\]
+
+即 $e$ 的计算展开式是
+\[e=1+1+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{n!}+\cdots\]
+
+利用这个展开式，可计算 $e$ 的任何精确度的近似值。
+
+[例 5] 求证：$10<1+\dfrac{1}{2}+\dfrac{1}{3}+\cdots+\dfrac{1}{10^{6}}<20$。
+
+\textbf{分析}\quad $1+\dfrac{1}{2}+\dfrac{1}{3}+\cdots+\dfrac{1}{n}$ 这个数列是无法求和的，设法将它放大或缩小成可求和的数列。
+
+将 $\dfrac{1}{3}$ 放大为 $\dfrac{1}{2}$，
+
+$\dfrac{1}{5}$、$\dfrac{1}{6}$、$\dfrac{1}{7}$ 都放大为 $\dfrac{1}{4}$，
+
+$\dfrac{1}{9}$、$\dfrac{1}{10}$、$\dfrac{1}{11}$、$\cdots$、$\dfrac{1}{15}$ 都放大为 $\dfrac{1}{8}$，
+
+$\cdots\cdots$
+
+这样就得到一个新的数列
+\[\begin{gathered}
+1+\underbrace{\frac{1}{2}+\frac{1}{2}}_{\text{2个}}+\underbrace{\frac{1}{4}+\frac{1}{4}+\frac{1}{4}+\frac{1}{4}}_{\text{4个}}+\underbrace{\frac{1}{8}+\frac{1}{8}+\cdots+\frac{1}{8}}_{\text{8个}}\\
++\underbrace{\frac{1}{16}+\cdots+\frac{1}{16}}_{\text{16个}}+\cdots
+\end{gathered}\]
+
+注意数列的末项：由于 $\dfrac{1}{2^{20}}<\dfrac{1}{10^{6}}<\dfrac{1}{2^{19}}$，将 $\dfrac{1}{10^{6}}$ 放大为 $\dfrac{1}{2^{19}}$ 后，最后一组少于 $2^{19}$ 项，可以将这一组再放大成含有 $2^{19}$ 项，以便于求和。
+
+\textbf{证明}
+\[\begin{aligned}
+&1+\frac{1}{2}+\frac{1}{3}+\frac{1}{4}+\cdots+\frac{1}{10^{6}}\\
+<{}&1+\underbrace{\frac{1}{2}+\frac{1}{2}}_{\text{2个}}+\underbrace{\frac{1}{4}+\frac{1}{4}+\frac{1}{4}+\frac{1}{4}}_{\text{4个}}\\
+&+\underbrace{\frac{1}{8}+\frac{1}{8}+\cdots+\frac{1}{8}}_{\text{8个}}+\underbrace{\frac{1}{16}+\cdots+\frac{1}{16}}_{\text{16个}}+\cdots\\
+&+\underbrace{\frac{1}{2^{19}}+\frac{1}{2^{19}}+\cdots+\frac{1}{2^{19}}}_{2^{19}\text{个}}\\
+={}&1+\underbrace{1+1+1+\cdots+1}_{\text{19个}}=20.
+\end{aligned}\]
+
+类似地，可用缩小了的数列替代原数列。
+\[\begin{aligned}
+&1+\frac{1}{2}+\frac{1}{3}+\frac{1}{4}+\cdots+\frac{1}{10^{6}}\\
+>{}&1+\frac{1}{2}+\underbrace{\frac{1}{4}+\frac{1}{4}}_{\text{2个}}+\underbrace{\frac{1}{8}+\frac{1}{8}+\frac{1}{8}+\frac{1}{8}}_{\text{4个}}\\
+&+\underbrace{\frac{1}{16}+\cdots+\frac{1}{16}}_{\text{8个}}+\cdots+\underbrace{\frac{1}{2^{19}}+\frac{1}{2^{19}}+\cdots+\frac{1}{2^{19}}}_{2^{18}\text{个}}\\
+&+\left(\frac{1}{2^{19}+1}+\frac{1}{2^{19}+2}+\cdots+\frac{1}{10^{6}}\right)\\
+>{}&1+\underbrace{\frac{1}{2}+\frac{1}{2}+\cdots+\frac{1}{2}}_{\text{19个}}\quad\text{（舍去最后括号内的项）}\\
+={}&10\frac{1}{2}>10.
+\end{aligned}\]
+\[\therefore 10<1+\frac{1}{2}+\frac{1}{3}+\cdots+\frac{1}{10^{6}}<20.\]
+
+从上述各例可以看到，在用替代法证明关于数列的不等式时，要注意两个方面：一是利用数列的通项公式考虑如何把它放大或缩小，常用手段是将分数的分母（或分子）缩小或放大，从而使分数的值变大或变小；二是在放大或缩小后，必须使所得的新数列容易求和，并且求和结果与所要证的结果能进行比较。下面试再举一例。
+
+[例 6] 求证：$1+\dfrac{1}{\sqrt{2}}+\dfrac{1}{\sqrt{3}}+\cdots+\dfrac{1}{\sqrt{n}}>2(\sqrt{n+1}-1)$。
+
+\textbf{分析}\quad 通项 $a_{n}=\dfrac{1}{\sqrt{n}}$，设法放大分母，并使分母经过有理化后不含有 $\sqrt{n}$，便可求和。
+\[\begin{aligned}
+\frac{1}{\sqrt{n}} &= \frac{2}{2\sqrt{n}}>\frac{2}{\sqrt{n+1}+\sqrt{n}}\\
+&= \frac{2(\sqrt{n+1}-\sqrt{n})}{(\sqrt{n+1}+\sqrt{n})(\sqrt{n+1}-\sqrt{n})}\\
+&= 2(\sqrt{n+1}-\sqrt{n}),
+\end{aligned}\]
+
+至此可以替代了。
+
+\textbf{证明}
+\[\begin{aligned}
+&1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{n}}\\
+={}&2\left[\frac{1}{2\sqrt{1}}+\frac{1}{2\sqrt{2}}+\frac{1}{2\sqrt{3}}+\cdots+\frac{1}{2\sqrt{n}}\right]\\
+>{}&2\left[\frac{1}{\sqrt{2}+\sqrt{1}}+\frac{1}{\sqrt{3}+\sqrt{2}}\right.\\
+&\left.+\frac{1}{\sqrt{4}+\sqrt{3}}+\cdots+\frac{1}{\sqrt{n+1}+\sqrt{n}}\right]\\
+={}&2\left[(\sqrt{2}-\sqrt{1})+(\sqrt{3}-\sqrt{2})\right.\\
+&\left.+(\sqrt{4}-\sqrt{3})+\cdots+(\sqrt{n+1}-\sqrt{n})\right]\\
+={}&2\left[\sqrt{n+1}-\sqrt{1}\right].
+\end{aligned}\]
+\[\therefore 1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{n}}>2(\sqrt{n+1}-1).\]
+
+除了以上的替代方法外，数学中的变量代换也可以应用于证明不等式，下面试举两例。
+
+[例 7] 已知 $x^{2}+y^{2} \leqslant 1$，求证 $|x^{2}+2xy-y^{2}| \leqslant \sqrt{2}$。
+
+\textbf{分析}\quad 本题要证的是一个绝对值不等式，不等式左边的式子 $|x^{2}+2xy-y^{2}|$ 较难和已知条件 $x^{2}+y^{2}$ 联系起来。为解决这一问题，要寻求能分别表示这两个式子的参变量。可以看到条件 $x^{2}+y^{2} \leqslant 1$ 的几何意义，是表示平面上点 $(x,y)$ 到原点的距离小于或等于 $1$，也就是说这个点在以原点为圆心的单位圆上或内部。由此可用点到原点的距离和它们的连线与 $x$ 轴的夹角的三角函数来表示点的坐标（即极坐标）。然后用新的变量表示要证的不等式再找出本题的证明。
+
+\textbf{证明}\quad 设
+\[x=r\cos\alpha,\ y=r\sin\alpha.\]
+
+其中
+\[r>0,\quad 0 \leqslant \alpha<2\pi.\]
+
+则由 $x^{2}+y^{2} \leqslant 1$，可得
+\[r^{2}\cos^{2}\alpha+r^{2}\sin^{2}\alpha \leqslant 1,\]
+
+即
+\[r^{2} \leqslant 1.\]
+
+\[\begin{aligned}
+&|x^{2}+2xy-y^{2}|\\
+={}&|r^{2}\cos^{2}\alpha+2r\cos\alpha\cdot r\sin\alpha-r^{2}\sin^{2}\alpha|\\
+={}&r^{2}|\cos^{2}\alpha-\sin^{2}\alpha+2\sin\alpha\cos\alpha|\\
+={}&r^{2}|\sin 2\alpha+\cos 2\alpha|\\
+={}&r^{2}\cdot\left|\sqrt{2}\sin\left(2\alpha+\frac{\pi}{4}\right)\right| \leqslant \sqrt{2}r^{2} \leqslant \sqrt{2}.
+\end{aligned}\]
+\[\therefore |x^{2}+2xy-y^{2}| \leqslant \sqrt{2}.\]
+
+[例 8] 若 $0<\theta_{i}<\pi(i=1,2,3,4)$。
+
+求证：
+\[\begin{aligned}
+&\sin\frac{\theta_{1}+\theta_{2}}{2} \geqslant \frac{\sin\theta_{1}+\sin\theta_{2}}{2},\\
+&\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}+\theta_{4}}{4} \geqslant \frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}+\sin\theta_{4}}{4},\\
+&\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3} \geqslant \frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}}{3}.
+\end{aligned}\]
+
+\textbf{分析}\quad 前面两式由三角恒等式变形即可证得。
+\[\begin{aligned}
+\frac{\sin\theta_{1}+\sin\theta_{2}}{2} &= \frac{1}{2}\cdot 2\sin\frac{\theta_{1}+\theta_{2}}{2}\cos\frac{\theta_{1}-\theta_{2}}{2}\\
+&\leqslant \sin\frac{\theta_{1}+\theta_{2}}{2},
+\end{aligned}\]
+（由 $0<\theta_{i}<\pi(i=1,2)$，知 $0<\cos\dfrac{\theta_{1}-\theta_{2}}{2} \leqslant 1$）
+
+\[\begin{aligned}
+&\frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}+\sin\theta_{4}}{4}\\
+={}&\frac{1}{2}\left[\frac{\sin\theta_{1}+\sin\theta_{2}}{2}+\frac{\sin\theta_{3}+\sin\theta_{4}}{2}\right]\\
+\leqslant{}&\frac{1}{2}\left[\sin\frac{\theta_{1}+\theta_{2}}{2}+\sin\frac{\theta_{3}+\theta_{4}}{2}\right].
+\end{aligned}\]
+
+而由
+\[0<\theta_{i}<\pi\quad (i=1,2,3,4),\]
+
+可知 $0<\dfrac{\theta_{1}+\theta_{2}}{2}<\pi$，$0<\dfrac{\theta_{3}+\theta_{4}}{2}<\pi$。
+
+再用上面证得的关系，得
+\[\begin{aligned}
+&\frac{1}{2}\left[\sin\frac{\theta_{1}+\theta_{2}}{2}+\sin\frac{\theta_{3}+\theta_{4}}{2}\right]\\
+\leqslant{}&\sin\frac{\dfrac{\theta_{1}+\theta_{2}}{2}+\dfrac{\theta_{3}+\theta_{4}}{2}}{2}=\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}+\theta_{4}}{4}.
+\end{aligned}\]
+\[\therefore \begin{aligned}
+&\frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}+\sin\theta_{4}}{4}\\
+&\leqslant \sin\frac{\theta_{1}+\theta_{2}+\theta_{3}+\theta_{4}}{4}.
+\end{aligned}\]
+
+但第三式无法直接用上法证得。可设法通过代换将 $\dfrac{\theta_{1}+\theta_{2}+\theta_{3}}{3}$ 转化成 $\dfrac{\alpha_{1}+\alpha_{2}+\alpha_{3}+\alpha_{4}}{4}$ 的情形，然后利用上面证得的结果来证明。
+
+若取
+\[\alpha_{1}=\theta_{1},\ \alpha_{2}=\theta_{2},\ \alpha_{3}=\theta_{3},\]
+使 $\dfrac{\theta_{1}+\theta_{2}+\theta_{3}}{3}=\dfrac{\alpha_{1}+\alpha_{2}+\alpha_{3}+\alpha_{4}}{4}$，就可解出 $\alpha_{4}$。即
+\[\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3}=\frac{\theta_{1}+\theta_{2}+\theta_{3}+\alpha_{4}}{4},\]
+得 $\alpha_{4}=\dfrac{\theta_{1}+\theta_{2}+\theta_{3}}{3}$。用这样代替就可完成转化的任务，从而得到证明的方法。
+
+\textbf{证明}
+\[\begin{aligned}
+&\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3}=\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}+\dfrac{\theta_{1}+\theta_{2}+\theta_{3}}{3}}{4}\\
+&\quad \geqslant \frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}+\sin\dfrac{\theta_{1}+\theta_{2}+\theta_{3}}{3}}{4}.
+\end{aligned}\]
+\[\therefore 4\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3} \geqslant \sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}+\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3}.\]
+
+即
+\[3\sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3} \geqslant \sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3},\]
+\[\therefore \sin\frac{\theta_{1}+\theta_{2}+\theta_{3}}{3} \geqslant \frac{\sin\theta_{1}+\sin\theta_{2}+\sin\theta_{3}}{3}.\]
+
+注：本题也可利用凸函数的性质加以证明，并且还可推广为一般情形，后面将再作介绍。
+
+从上面两例可以看出，用变量代换证明不等式要解决两个问题：一、将要证的不等式的一边变为容易化简、计算的形式。二、将要证的不等式转化成已证明或可证明的不等式。
+
+以上介绍了较为复杂的不等式的证题技巧。概括地说，就是通过对原不等式进行变换，使原来被外表所掩盖起来的大小关系得以揭示；或是使新的不等式变得简单和便于运算，从而可以比较两边的大小。在变形过程中，灵活地运用不等式的递推性质是证明不等式的关键。对分子、分母、加数等的放大、缩小，是证明不等式的常用手段之一。如何进行凑配、如何进行代换，必须从题目的特点出发进行分析、思考而得出。
+
+下面几节中，我们将从另一个角度来讨论不等式的证明。
+
+\zxswsub{练习题三}
+
+1. 已知 $a \geqslant b>0$，求证：
+\[7(a-b)b^{6} \leqslant a^{7}-b^{7} \leqslant 7(a-b)a^{6}.\]
+
+2. 求证：
+
+(1) $n^{2} \geqslant k(2n-k)$。其中 $1 \leqslant k<2n$，$k$、$n \in N$；
+
+(2) $n^{n}>1\cdot 3\cdot 5\cdots\cdots(2n-1)$。
+
+3. 求证：$\dfrac{1}{2}<\dfrac{1}{n+1}+\dfrac{1}{n+2}+\cdots+\dfrac{1}{2n}<1$。其中 $n \in N$，$n \geqslant 2$。
+
+4. 求证：$\dfrac{3\cdot 7\cdot 11\cdots\cdots(4n-1)}{5\cdot 9\cdot 13\cdots\cdots(4n+1)}<\sqrt{\dfrac{3}{4n+3}}$。
+
+5. 已知 $a>0$、$b>0$、$a+b=1$，求证：
+\[\left(a+\frac{1}{a}\right)^{2}+\left(b+\frac{1}{b}\right)^{2} \geqslant \frac{25}{2}.\]
+
+6. 求证：在 $\triangle ABC$ 中，
+\[\sin A+\sin B+\sin C>\sin 2A+\sin 2B+\sin 2C.\]
+
+7. 求证：$\left(\dfrac{1}{\sin^{4}\alpha}-1\right)\left(\dfrac{1}{\cos^{4}\alpha}-1\right) \geqslant 9$。
+
+% <<<PART_END>>>

@@ -1,0 +1,40 @@
+name: build-latex
+
+on:
+  push:
+    paths:
+      - "Makefile"
+      - "styles/**"
+      - "scripts/**"
+      - "books/**"
+  pull_request:
+    paths:
+      - "Makefile"
+      - "styles/**"
+      - "scripts/**"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Make target (for example 01, 02 or all)"
+        required: true
+        default: "01"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Python and Ghostscript
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y python3 ghostscript
+      - name: Build
+        run: make ${{ github.event.inputs.target || '01' }}
+      - name: Upload PDF artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: retypeset-pdfs
+          path: output/*.pdf
+          if-no-files-found: error

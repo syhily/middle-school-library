@@ -1,0 +1,457 @@
+% <<<PART_START>>> book=05 part=part_01 pdf=6-29
+\def\zxswpeq{\mathrel{\underline{\parallel}}}
+\def\zxswlbl#1{{\heiti\bfseries #1}}
+
+\zxswsec{一、简单问题}
+
+我们知道，在证明几何题的时候，一般总是凭着给出的图形（要是题目中没有给出图形，那就按照已知条件作出图形来），从所求的结论出发，并根据学过的定义、公理、定理等来探求证题的途径，然后把题目证出来。例如：在 $\triangle ABC$ 中，已知 $AD$ 是中线，$DE$ 是 $AD$ 的延长线，并且 $DE=AD$。求证：$BE \zxswpeq AC$（图 1）。
+
+这里容易知道，要证明 $BE \parallel AC$，可以从证明 $\angle EBC=\angle ACB$，或者 $\angle BEA=\angle CAE$ 着手。要证明 $BE=AC$，可以从证明 $\triangle BED \cong \triangle CAD$ 着手。而根据两个全等三角形的对应角相等，从后者的证明中就可以得到 $\angle EBC=\angle ACB$，或者 $\angle BEA=\angle CAE$。因此这里只要设法证明 $\triangle BED \cong \triangle CAD$。
+
+\zxswfig{0.32}{figures/p0006_718_411.png}{图 1}
+
+写出证明如下：
+
+$\because$ $AD$ 是 $\triangle ABC$ 的中线，$\therefore\ BD=DC$。又 $DE$ 是 $AD$ 的延长线，$\therefore\ \angle ADC=\angle BDE$，并且 $DE=AD$，
+\[\therefore\ \triangle BED \cong \triangle CAD,\quad \therefore\ BE=AC,\ \angle EBD=\angle ACD,\]
+\[\therefore\ BE \parallel AC.\]
+
+从上例看到，我们根据题设条件，凭着给出的图形，顺利地证得了所求的结论。但是在很多情况下，光凭所给的图形还不能证得所求的结论，这时就需要添置辅助线了。就本题而论，如果连结 $CE$ 这条辅助线，就得到 $\square ABEC$，同样可以证得 $BE \zxswpeq AC$。可见证题步骤适当地简化了。下面我们再来看一些比较简单的例子。
+
+\zxswsub{含有中线的问题}
+
+\zxswlbl{[例1]}\quad 如图 2，在 $\triangle ABC$ 中，$AD$ 是 $\triangle ABC$ 的中线。求证：$AD<\dfrac{1}{2}(AB+AC)$。
+
+\zxswfig{0.35}{figures/p0007_605_333.png}{图 2}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $AD<\dfrac{1}{2}(AB+AC)$，就是要证明 $2AD<AB+AC$。根据“三角形的两边之和大于第三边”这个性质，如果 $AB$、$AC$、$2AD$ 是一个三角形的三条边，那就可以了。但是，在给出的图形中，不存在这样一个三角形，那末必须添置怎样的辅助线呢？
+
+上面的例子启发我们：如果延长 $AD$ 到 $E$，使 $DE=AD$（图 3），并且连结 $BE$，那末 $BE=AC$。这样，从 $AB+BE>AE$，就可以证得所求的结论了。
+
+\zxswfig{0.35}{figures/loc_p0007_609_542.png}{图 3}
+
+\zxswlbl{证明一}\quad 延长 $AD$ 到 $E$，使 $DE=AD$。连结 $BE$。
+
+在 $\triangle ADC$ 和 $\triangle EDB$ 中，
+\begin{gather*}
+AD=DE,\quad CD=BD,\quad \angle ADC=\angle EDB,\\
+\therefore\ \triangle ADC \cong \triangle EDB.\\
+\therefore\ BE=AC.
+\end{gather*}
+
+在 $\triangle ABE$ 中，$AB+BE>AE$，
+\[\therefore\ AB+AC>2AD,\]
+即
+\[AD<\frac{1}{2}(AB+AC).\]
+
+注：例题的“已知”和“求证”部分从略，下文相同。
+
+这个证法，我们是把中线 $AD$ 延长到 $E$，使 $DE=AD$，再连结 $BE$，$DE$、$BE$ 成了添置的辅助线，然后证得结论成立的。添置 $DE$、$BE$ 这两条辅助线，可以有多种方法。例如我们可以把 $AC$ 平行移动到 $BE$ 的位置上（参见图 3），连结 $DE$，这时，只要证明 $A$、$D$、$E$ 三点在一条直线上，并且 $DE=AD$ 就可以了。
+
+\zxswlbl{证明二}\quad 从 $B$ 作 $BE \zxswpeq AC$，连结 $DE$。
+
+$\because\ BE \parallel AC$，$\therefore\ \angle ACB=\angle EBC$。
+
+又 $BE=AC$，$BD=DC$，$\therefore\ \triangle BED \cong \triangle CAD$。
+
+$\therefore\ \angle BDE=\angle CDA$，$DE=AD$。
+
+又 $\angle BDE+\angle EDC=180^\circ$，$\angle CDA+\angle EDC=180^\circ$，所以 $A$、$D$、$E$ 在一条直线上，并且 $AE=2AD$。
+
+在 $\triangle ABE$ 中，$AB+BE>AE$，$\therefore\ 2AD<AB+AC$。
+
+读者不妨试一试，如果将 $\triangle ADC$ 绕 $D$ 点旋转 $180^\circ$，能否证出所求的结论？所添的辅助线是否相同？
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $AD<\dfrac{1}{2}(AB+AC)$，就是要证明 $AD<\dfrac{1}{2}AB+\dfrac{1}{2}AC$，为此我们可以先作出 $\dfrac{1}{2}AB$ 和 $\dfrac{1}{2}AC$，再设法证明它们的和大于 $AD$。容易看到，如图 4，如果取 $AB$ 的中点 $E$，那末 $AE$ 就是 $\dfrac{1}{2}AB$。而 $D$ 是 $BC$ 的中点，如果连结 $DE$，那末 $DE=\dfrac{1}{2}AC$。这样就把问题转化为求证 $AE+ED>AD$ 了。这从 $\triangle AED$ 中可以得到证明。
+
+\zxswfig{0.35}{figures/loc_p0008_633_713.png}{图 4}
+
+\zxswlbl{证明}\quad 从略。
+
+上面的两种证法，由于思考的途径不同，所添置的辅助线也不同。证法一是借助于全等三角形的对应部分相等，根据中线所蕴含的性质来添置辅助线的。采取的方法是：可将中线延长一倍，或将某直线平移，或将三角形旋转，将图形改变位置，使分散的条件，集中在一起，得到由 $AB$、$AC$ 和 $2AD$ 构成的三角形 $ABE$，从而证得所求的结论。证法二是借助于中位线的性质来添置辅助线的。得到由 $\dfrac{1}{2}AB$、$\dfrac{1}{2}AC$ 和 $AD$ 构成的三角形 $AED$，从而证得所求的结论。
+
+\zxswlbl{[例2]}\quad 如图 5，$AM$ 是 $\triangle ABC$ 的中线，四边形 $ABGF$ 和 $ACDE$ 是正方形。求证：$EF=2AM$。
+
+\zxswfig{0.4}{figures/p0009_583_496.png}{图 5}
+
+\zxswlbl{分析与思考}\quad 要证明 $EF=2AM$，可以先延长 $AM$ 到 $N$，使 $AN=2AM$，然后设法证明 $EF=AN$。要证明 $EF=AN$，可以从证明两个分别含有这两条线段的三角形全等着手。连结 $BN$，只要证明 $\triangle ABN \cong \triangle FAE$ 就可以了，因为 $BN \zxswpeq AC$。$\angle ABN+\angle BAC=180^\circ$，而 $\angle BAF+\angle CAE=180^\circ$，所以 $\angle ABN=\angle FAE$。$AB=FA$，$BN=AE$，容易证得 $\triangle ABN \cong \triangle FAE$，从而就可以证明 $EF=2AM$ 了。
+
+\zxswlbl{证明}\quad 从略。
+
+从例 1 的证法一和例 2 的证明可以看到，如果在题目中含有三角形的中线的已知条件，比较多的情况是将中线延长一倍，添了这一条辅助线，便可得到两个全等的三角形，或平行四边形，这样有利于把条件与结论之间的关系建立起来。
+
+\zxswsub{练\quad 习}
+
+1. 已知 $\triangle ABC$，$AM$ 是中线，$AB>AC$。求证：$\angle CAM>\angle BAM$。
+
+2. 已知 $\triangle ABC$，$AM$ 是中线，$\angle A>90^\circ$。求证：$\angle BAM>\angle ABM$。
+
+3. 在 $\triangle ABC$ 中，$AD$ 是中线，也是角平分线。求证：$AD \perp BC$。
+
+\zxswsub{含有中点的问题}
+
+\zxswlbl{[例3]}\quad 如图 6，在 $\triangle ABC$ 中，$E$ 为 $AC$ 的中点，$D$ 在 $BC$ 上，且 $BD=\dfrac{1}{3}BC$。求证：$AD$ 平分 $BE$。
+
+\zxswfig{0.35}{figures/p0010_670_561.png}{图 6}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $DP$ 平分 $BE$，可以从三角形中位线定理的逆定理证得，设法作一个以 $DP$ 为中位线的三角形就可以了。要使 $D$ 点为三角形一边的中点，可在 $DC$ 上取 $DF=BD$。连结 $EF$，如果能证明 $EF \parallel PD$，那末 $P$ 点平分 $BE$。在 $\triangle ACD$ 中，因为 $E$ 是 $AC$ 的中点，只要证明 $F$ 也是 $DC$ 的中点就可以了。根据题设条件，显然 $F$ 为 $DC$ 的中点。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $BP=PE$（图 7），$BP$ 是 $\triangle BDP$ 的一条边，如果能作一个以 $PE$ 为一边的三角形，与三角形 $BDP$ 全等就可证得 $BP=PE$。假设三角形 $PEG$ 已作出，并且 $\triangle PEG \cong \triangle PBD$。要使 $\triangle PEG \cong \triangle PBD$，便要有 $\angle BDP=\angle EGP$，$\angle DBP=\angle PEG$ 及 $BD=EG$。为此，便要有 $EG \parallel BC$，及 $EG=\dfrac{1}{3}BC=\dfrac{1}{2}DC$，于是 $EG$ 必须是 $\triangle ACD$ 的中位线。因此，$EG$ 可以作出，从而可证明 $BP=PE$。
+
+\zxswfig{0.33}{figures/p0011_635_161.png}{图 7}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例4]}\quad 如图 8，四边形 $ABCD$，$AC=BD$，$M$、$N$ 为 $AB$、$CD$ 的中点。求证：$AC$、$BD$、$MN$ 相交成一个等腰 $\triangle PQR$。
+
+\zxswfig{0.33}{figures/p0011_638_499.png}{图 8}
+
+\zxswlbl{分析与思考}\quad 要证 $\triangle PQR$ 是等腰三角形，可从证明 $\angle PQR=\angle PRQ$ 着手，要证明 $\angle PQR=\angle PRQ$，图中没有直接关系，必须添辅助线把它们移动到容易建立关系的适当的位置上去。由于 $M$、$N$ 是 $\triangle ABD$、$\triangle ACD$ 一边的中点，便自然想到取另一边 $AD$ 的中点 $T$，作中位线 $MT$、$NT$，要证明 $\angle PQR=\angle PRQ$ 就转换成证明 $\angle TMN=\angle TNM$。由题设 $AC=BD$，于是可以证得 $TM=TN$，从而证得 $PQ=PR$。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例5]}\quad 求证连结梯形两对角线中点的线段平行且等于两底差的一半。
+
+如图 9，本题求证 $MN \parallel BC$，及 $MN=\dfrac{1}{2}(BC-AD)$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $MN \parallel BC$，根据已知条件 $N$ 是 $AC$ 的中点，只要证明 $MN$ 是 $\triangle ACB$ 的中位线的一部分。设 $NM$ 的延长线与 $AB$ 交于 $L$，只要证明 $L$ 是 $AB$ 的中点就可以了。另一方面要证明 $MN=\dfrac{1}{2}(BC-AD)$，就是要证明 $NL-ML=\dfrac{1}{2}BC-\dfrac{1}{2}AD$，也就是要证明 $NL=\dfrac{1}{2}BC$，$ML=\dfrac{1}{2}AD$。这样便归结为要证明 $L$ 是 $AB$ 的中点。为此，不妨先取 $AB$ 的中点 $L$，然后证明 $L$、$M$、$N$ 三点共线。连结 $ML$、$NL$，由于 $LN \parallel BC$，$LM \parallel AD$ 及 $AD \parallel BC$，所以三点共线是容易证明的。
+
+\zxswfig{0.33}{figures/p0012_673_187.png}{图 9}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 10，要证明 $MN \parallel BC$，及 $MN=\dfrac{1}{2}(BC-AD)$，如果在 $BC$ 上截去 $AD$，即取 $CE=AD$，就是要证明 $MN \zxswpeq \dfrac{1}{2}BE$。也就是要证明 $MN$ 是 $\triangle DBE$ 的中位线。但 $D$、$N$、$E$ 不一定共线，所以必须证明 $D$、$N$、$E$ 共线。这由 $\triangle ADN \cong \triangle CEN$，可得 $\angle AND=\angle CNE$，所以不难证得 $D$、$N$、$E$ 三点共线。同时，也可得 $DN=NE$，于是 $MN$ 便是 $\triangle DBE$ 的中位线。
+
+\zxswfig{0.33}{figures/p0012_679_652.png}{图 10}
+
+\zxswlbl{证明一}\quad 根据分析思路逆推来写（从略）。
+
+\zxswlbl{证明二}\quad 连结 $DN$ 并且延长，交 $BC$ 于 $E$。
+\begin{gather*}
+\because\ AD \parallel BC,\\
+\therefore\ \angle DAN=\angle ECN,\ \angle ADN=\angle CEN,\\
+\text{且 } AN=NC,\\
+\therefore\ \triangle ADN \cong \triangle ECN,\\
+\therefore\ DN=NE,\ AD=CE.
+\end{gather*}
+
+又 $\because\ DM=MB$，$\therefore\ MN$ 是 $\triangle DBE$ 的中位线，$\therefore\ MN \parallel BC$，
+
+并且 $MN=\dfrac{1}{2}BE=\dfrac{1}{2}(BC-CE)=\dfrac{1}{2}(BC-AD)$。
+
+这两种证法都是根据中位线定理来证明的。但是采取的途径有所不同。证法一是先从要证明的结论“平行”问题着手，进行分析，即从“三角形的中位线平行于第三边”的性质来考虑，取 $AB$ 边中点 $L$，添辅助线 $NL$；证法二是先从要证明的结论“两底差的一半”问题着手进行分析，即从“三角形中位线等于第三边一半”的性质来考虑，在 $BC$ 上截去 $AD$，然后添辅助线 $DN$、$NE$，证明 $D$、$N$、$E$ 共线（证明一），或连结 $DN$ 并延长交 $BC$ 于 $E$，证明 $CE=AD$（证明二）。
+
+在证法一中，证明 $N$、$M$、$L$ 三点共线，与证法二的证明一中证明 $D$、$N$、$E$ 三点共线，这一步决不能忽略，初学者往往“想当然”地不加证明，这是错误的。
+
+\zxswlbl{[例6]}\quad 如图 11，四边形 $ABCD$，$E$、$F$ 为 $AB$、$CD$ 的中点。求证：$EF \leqslant \dfrac{1}{2}(AD+BC)$。
+
+\zxswfig{0.33}{figures/p0013_630_669.png}{图 11}
+
+\zxswlbl{分析与思考}\quad 如果 $AD \parallel BC$，则这个四边形是梯形。所以 $EF=\dfrac{1}{2}(AD+BC)$，即梯形的中位线定理。
+
+如果 $AD \nparallel BC$，那么 $EF$ 与两底 $AD$、$BC$ 间不能直接建立关系。而要证明 $EF<\dfrac{1}{2}(AD+BC)$，则必须在图中寻找与 $\dfrac{1}{2}AD$ 及 $\dfrac{1}{2}BC$ 分别相等的线段，根据中点的条件，自然会想到与 $AD$、$BC$ 为底边的三角形中位线联系起来。因此必须添辅助线构成两个分别以 $E$ 与 $F$ 为一边中点、以 $BC$ 与 $AD$ 为底边的三角形。连结对角线 $AC$（或 $BD$）便得到需要的三角形 $\triangle ABC$ 和 $\triangle CAD$。然后取 $AC$ 的中点 $G$，添中位线 $EG$、$FG$，便能证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+从例 3 到例 6 的已知条件中都含有三角形或多边形边的中点。证题方法都是添置中位线作为辅助线，然后应用三角形的中位线性质来证明。如果图形中已存在三角形或梯形，中位线可以马上作出（如例 3、例 4 及例 5 的证法一）；如果图形中不存在现成的，或适用的三角形，则要先构造出三角形，然后添置中位线证明（如例 5 的证法二和例 6）。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，$D$ 为 $AB$ 的中点，$E$ 在 $AC$ 上，且 $AE=\dfrac{2}{3}AC$，$BE$ 交 $CD$ 于 $O$，求证：$OE=\dfrac{1}{4}BE$。
+
+2. 若四边形的两对角线互相垂直，则两组对边的中点连线相等。
+
+3. 在 $\triangle ABC$ 中，$E$、$F$ 分别为 $BC$、$AB$ 的中点，$M$、$N$ 在 $AC$ 上，且 $AM=MN=NC$，$FM$、$EN$ 的延长线交于 $D$，求证：四边形 $ABCD$ 为平行四边形。
+
+\zxswsub{含有角平分线的问题}
+
+\zxswlbl{[例7]}\quad 如图 12，在 $\triangle ABC$ 中，$\angle A=2\angle B$，$CD$ 平分 $\angle C$，求证：$BC=AC+AD$。
+
+\zxswfig{0.45}{figures/p0015_565_226.png}{图 12}
+
+\zxswlbl{分析与思考}\quad 要证明 $BC=AC+AD$，设想能否将 $BC$ 分成与 $AC$、$AD$ 相等的两线段。这里 $CD$ 是 $\angle C$ 的平分线，如果以 $CD$ 为轴，将 $\triangle ACD$ 翻折过来，那么 $A$ 点一定落在 $BC$ 上，得 $E$ 点。也就是 $CE=CA$，$DE=DA$。如果能证明 $BE=DE$，就可证得 $BE=DA$。由于 $\angle A=\angle CED=2\angle B$，就可证得结论成立。
+
+\zxswlbl{证明}\quad 因为 $CD$ 平分 $\angle C$，以 $CD$ 为轴将 $\triangle ACD$ 翻折过来，$A$ 点落在 $CB$ 上，得 $E$ 点，连结 $ED$，则 $ED=AD$，$\angle DAC=\angle DEC$。
+
+又 $\angle A=2\angle B$，$\therefore\ \angle DEC=2\angle B$。
+
+而 $\angle DEC=\angle B+\angle BDE$，$\therefore\ \angle BDE=\angle B$，
+\begin{gather*}
+\therefore\ BE=DE=DA,\\
+\therefore\ BC=AC+AD.
+\end{gather*}
+
+注：本题也可以在 $CB$ 上截取一段 $CE$，使 $CE=AC$，连结 $DE$，从证明 $\triangle ACD \cong \triangle ECD$ 着手。
+
+\zxswlbl{[例8]}\quad 如图 13，在 $\triangle ABC$ 中，$AB>AC$，$AD$ 是 $\angle A$ 的平分线，$E$ 是 $AD$ 上的点。求证：$AB-AC>EB-EC$。
+
+\zxswfig{0.33}{figures/p0015_651_733.png}{图 13}
+
+\zxswlbl{分析与思考}\quad 要证明 $AB-AC>EB-EC$，可在 $AB$ 上截去 $AC$ 后，比较剩下的线段与 $EB$ 减去 $EC$ 所得的差的大小，或在 $EB$ 上截去 $EC$ 后，比较剩下的线段与 $AB$ 减 $AC$ 所得的差的大小。根据题设条件，$AD$ 是 $\angle A$ 的平分线，利用角平分线具有对称轴的性质，将 $\triangle ACE$ 沿 $AD$ 翻折，那末 $AF=AC$，$EF=EC$。这样就将问题转化为要求证明 $FB>EB-EC$ 了。显然，从 $\triangle BFE$ 中可以证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+注：本题也可以在 $AB$ 上取一段 $AF$，使 $AF=AC$，连结 $EF$，从证明 $\triangle FAE \cong \triangle CAE$ 着手。
+
+上面这两个例子的已知条件中都含有角平分线，角平分线具有对称轴的性质，在证明过程中通常利用这个性质，将图形沿角平分线翻折或借助于全等三角形对应元素相等来添置辅助线，使已知条件与结论联系在一起，从而证得结论成立。
+
+\zxswlbl{[例9]}\quad 如图 14，在 $\triangle ABC$ 中，$AT$ 是 $\angle A$ 的平分线，$AM$ 是中线，$BE \perp AT$ 于 $E$，$CF \perp AT$ 于 $F$。求证：$ME=MF$。
+
+\zxswfig{0.38}{figures/p0016_666_534.png}{图 14}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $ME=MF$，可以从证明 $\angle MEF=\angle MFE$ 来考虑。这里 $\angle MEF=\angle MFE$ 没有直接的关系，必须寻找与 $\angle MEF$、$\angle MFE$ 分别相等的角。已知 $M$ 是 $BC$ 的中点，将 $CF$ 延长交 $AB$ 于 $C'$，如能证得 $F$ 点为 $CC'$ 的中点，那么 $MF \parallel AB$，$\angle MFE=\angle BAT$。现在来考虑 $F$ 点是否为 $CC'$ 的中点？因为 $AT$ 是 $\angle A$ 的平分线，并且 $CF \perp AT$，所以 $F$ 点为 $CC'$ 的中点。按同样的思路可证得 $\angle MEF=\angle CAT$，从而可证得 $\angle MEF=\angle MFE$。
+
+\zxswlbl{证明}\quad 延长 $CF$ 交 $AB$ 于 $C'$，$\because\ \angle CAF=\angle FAC'$，$CF \perp AF$，
+\[\therefore\ \triangle ACF \cong \triangle AC'F,\quad \therefore\ CF=FC',\]
+$F$ 为 $CC'$ 的中点，又已知 $M$ 是 $BC$ 的中点，
+\[\therefore\ FM \parallel AB,\quad \therefore\ \angle MFE=\angle BAT.\]
+
+延长 $BE$ 交 $AC$ 延长线于 $B'$，同理可得 $ME \parallel CB'$，$\angle MEF=\angle CAT$，
+\begin{gather*}
+\because\ \angle BAT=\angle CAT,\\
+\therefore\ \angle MFE=\angle MEF,\quad \therefore\ ME=MF.
+\end{gather*}
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 14，要证明 $ME=MF$，也可以从证明 $ME$、$MF$ 都和某一条线段相等着手。这里，$M$ 是 $BC$ 的中点，如果延长 $CF$ 交 $AB$ 于 $C'$，可知 $C'F=FC$，$F$ 为 $CC'$ 的中点。从而证得 $FM \parallel C'B$，并且 $FM=\dfrac{1}{2}C'B$。同理，证得 $ME \parallel CB'$，并且 $ME=\dfrac{1}{2}CB'$。如能证得 $C'B=CB'$，就可证得 $ME=MF$ 了。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例10]}\quad 如图 15，在 $\triangle ABC$ 中，$AD$ 平分 $\angle A$，并且 $AD=AB$，$CM$ 垂直于 $AD$ 的延长线。求证：$AM=\dfrac{1}{2}(AB+AC)$。
+
+\zxswfig{0.3}{figures/p0017_636_705.png}{图 15}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $AM=\dfrac{1}{2}(AB+AC)$，就是要证明 $2AM=AB+AC$。可以延长 $AM$ 到 $N$，使 $AN=2AM$，然后设法证明 $AN=AB+AC$。因为 $AB=AD$，所以要证明 $AN=AB+AC$ 就只要证明 $AN=AD+AC$，这样，就将问题转化为要求证明 $DN=AC$ 了。又因为 $CM \perp AM$，所以 $AC=CN$，这就将问题转化为要求证明 $DN=CN$ 了。因为 $\angle 2=\angle 3$，而 $\angle 1=\angle 2$，所以 $\angle 1=\angle 3$。由此可得 $\angle B=\angle DCN$，而 $\angle B=\angle ADB=\angle CDN$，所以 $\angle CDN=\angle DCN$，$DN=CN$。从而就可以证得 $AM=\dfrac{1}{2}(AB+AC)$。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 16，要证明 $AM=\dfrac{1}{2}(AB+AC)$，可以先作出一条线段，使它的长等于 $\dfrac{1}{2}(AB+AC)$，然后设法证明这条线段和 $AM$ 相等就可以了。因为 $AD$ 是 $\angle A$ 的平分线，如果以 $AD$ 为轴，将 $\triangle ACM$ 翻折，$AC$ 一定落在 $AB$（这里不妨设 $AC>AB$）的延长线上，设 $AE=AC$。因为 $CM \perp AM$，所以 $M$ 是 $EC$ 的中点。这样，只要延长 $EA$ 到 $F$，使 $AF=EA$，那末 $AM=\dfrac{1}{2}FC$，由此可知要证明 $AM=\dfrac{1}{2}(AB+AC)$ 就只要证明 $FC=AB+AC$。又因为 $BF=BA+AF=BA+AC$，所以要证明 $FC=AB+AC$，就只要证明 $BF=FC$。要证明 $BF=FC$，可以从证明 $\angle FBC=\angle FCB$ 着手，这里 $AM \parallel FC$（为什么？）$\angle 2=\angle FCB$，而 $\angle 1=\angle 2$，所以 $\angle 1=\angle FCB$，由此可得 $FB=FC$，从而就可以证得所求的结论了。
+
+\zxswfig{0.3}{figures/loc_p0018_663_475.png}{图 16}
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 参照证法二，也可以设法找到另一条等于 $\dfrac{1}{2}(AB+AC)$ 的线段，然后证明它与 $AM$ 相等。如图 17，延长 $CM$ 与 $AB$ 的延长线交于 $E$，得 $AC=AE$，$BE=AE-AB=AC-AB=AC+AB-2AB=AC+AB-2AD$，即 $BE+2AD=AC+AB$，要证 $AM=\dfrac{1}{2}(AB+AC)$，只要证 $AM=\dfrac{1}{2}BE+AD$。由于 $AM=AD+DM$，所以只要证明 $DM=\dfrac{1}{2}BE$ 就可以了。而 $M$ 是 $CE$ 的中点，过 $M$ 作中位线 $MN$ 后，问题就转化为证明 $DM=NM$ 了。要证明 $DM=NM$，这可以从 $\angle DNM=\angle ABC=\angle ADB=\angle MDN$ 得到解决。
+
+\zxswfig{0.36}{figures/loc_p0019_586_169.png}{图 17}
+
+\zxswsub{证法四}
+
+\zxswlbl{分析与思考}\quad 顺着证法三的思路，设法直接作出 $\dfrac{1}{2}(AB+AC)$ 的线段。已知 $AM$ 为 $\angle A$ 的平分线，沿 $AM$ 将 $\triangle ACM$ 翻折，使 $\triangle ACM$ 落在 $\triangle AEM$ 的位置上，取 $BE$ 的中点 $N$，则 $AN$ 就是所要作的线段 $\dfrac{1}{2}(AB+AC)$ 了（图 18）。已知 $CM \perp AM$，$M$ 便是 $EC$ 的中点，$NM \parallel BC$，因此不难证得 $AM=AN$，$AM=\dfrac{1}{2}(AB+AC)$。
+
+\zxswfig{0.36}{figures/loc_p0019_563_535.png}{图 18}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法五}
+
+\zxswlbl{分析与思考}\quad 要证明 $AM=\dfrac{1}{2}(AB+AC)$，即 $2AM=AB+AC$。也可以先作出 $AB+AC$，即延长 $BA$ 到 $E$，使 $AE=AC$，则 $BE=AB+AC$，再设法证明 $BE=2AM$。（以下分析过程，请读者参见图 19，自己完成）
+
+\zxswfig{0.3}{figures/loc_p0020_693_126.png}{图 19}
+
+\zxswlbl{证明}\quad 从略。
+
+例 9 和例 10 这两题的已知条件中都含有角平分线，且同时都有与角平分线垂直的线段（例 9 中的 $BE \perp AT$，例 10 中的 $CM \perp AD$）。我们通常可以利用角平分线具有对称轴的性质及等腰三角形的三线合一性质，添有关辅助线，使与某些线段构成一个等腰三角形。借助等腰三角形的性质，便把角的相等关系转换到线段相等的关系上来。这样便把条件（角平分线及线段垂直关系）与结论（线段相等关系）联系起来，易于证得所要证的结论。如例 9 和例 10 的证法二、证法三、证法四采用的是同样的方法，即延长与角平分线垂直的这条直线，使构成一个等腰三角形，于是它的垂足就是底边的中点。然后利用中位线定理证题。
+
+在三角形中含有角平分线条件的证题，通常也可以过其它顶点（或角平分线与对边的交点）作角平分线的平行线或其它边的平行线。因为添了这样的辅助线也可与某些线段构成一个等腰三角形，利用等腰三角形的性质可以把条件与结论很好地联系起来。如例 10 的证法一的辅助线的作法也可改为“作 $CN \parallel AB$ 交 $AM$ 的延长线于 $N$”，然后证明 $AN=2AM$；证法五的辅助线作法也可改为“作 $CE \parallel AM$ 交 $BA$ 的延长线于 $E$”，然后证明 $AE=AC$。
+
+\zxswsub{练\quad 习}
+
+1. 在 $\triangle ABC$ 中，$AB>AC$，$AT$ 是角平分线，$AD$ 是高。求证：$\angle DAT=\dfrac{1}{2}(\angle C-\angle B)$。
+
+2. 在 $\triangle ABC$ 中，$AC=3AB$，$AM$ 是角平分线，$CD$ 垂直 $AM$ 于 $D$。求证：$AM=DM$。
+
+3. 在 $\triangle ABC$ 中，$BD$ 平分 $\angle B$，$CE$ 平分 $\angle C$，$AD \perp BD$，$AE \perp CE$。求证：$DE \parallel BC$。
+
+4. 在 $\triangle ABC$ 中，$AT$ 是 $\angle A$ 的外角平分线，$BE \perp AT$ 于 $E$，$CF \perp AT$ 于 $F$，$M$ 为 $BC$ 的中点，求证：$ME=MF=\dfrac{1}{2}(AB+AC)$。
+
+\zxswsub{关于梯形、正方形和正三角形问题}
+
+\zxswlbl{[例11]}\quad 求证对角线相等的梯形是等腰梯形。
+
+已知：梯形 $ABCD$，$AD \parallel BC$，$AC=BD$。
+
+求证：$AB=DC$。
+
+\zxswlbl{分析与思考}\quad 如图 20，要证明 $AB=CD$，只要证 $\triangle ABC \cong \triangle DBC$，因为已有 $AC=BD$，及 $BC=BC$，两个条件，只要再证夹角 $\angle 1$ 与 $\angle 2$ 相等，但在现在这个位置，$\angle 1=\angle 2$ 是无法求得的。因此必须把 $AC$（或 $BD$）移动到一个新的位置，再建立 $AC$、$BD$、$\angle 1$、$\angle 2$ 之间的关系。这里有两种方法可以考虑：
+
+\zxswfig{0.32}{figures/p0021_613_732.png}{图 20}
+
+（1）如图 20，如果把 $AC$ 平移到 $DE$ 的位置，便可得到平行四边形 $ACED$ 和等腰 $\triangle DBE$，从而可证得 $\angle 2=\angle E=\angle 1$。
+
+（2）如图 21，如果从 $A$、$D$ 分别作 $BC$ 的垂线 $AE$、$DF$，则 $AE \zxswpeq DF$，于是 $\mathrm{Rt}\triangle ACE \cong \mathrm{Rt}\triangle DBF$，从而也可以证得 $\angle 1=\angle 2$。
+
+\zxswfig{0.33}{figures/p0022_707_140.png}{图 21}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例12]}\quad 如图 22，在正方形 $ABCD$ 中，$E$、$F$、$G$、$H$ 分别为各边上的点，且 $EG \perp HF$。
+
+求证：$EG=HF$。
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $EG=HF$，便要充分利用正方形各边相等，各角是直角的性质，构造出两个分别以 $EG$、$HF$ 为对应边的全等三角形来证明。如图 22，将 $AB$、$BC$ 平移到 $HN$、$EM$ 的位置，这样便可构成 $\triangle EMG$ 和 $\triangle HNF$，容易证得这两个三角形全等。
+
+\zxswfig{0.33}{figures/p0022_701_352.png}{图 22}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $EG=HF$，也可以将 $EG$、$HF$ 平移到 $BP$、$AQ$ 的位置，造成两个全等三角形 $\triangle PBC$ 和 $\triangle QAB$。（图 23）
+
+\zxswfig{0.33}{figures/p0022_702_733.png}{图 23}
+
+\zxswlbl{证明}\quad 从略。
+
+上面两种证法都是根据正方形的性质，将有关线段进行平移后，使条件与结论的关系集中到两个全等三角形中，从而证得结论成立。
+
+\zxswlbl{[例13]}\quad 如图 24，$P$ 是正方形 $ABCD$ 的对角线 $BD$ 上的一点，$PE$ 垂直 $CD$ 于 $E$，$PF$ 垂直 $BC$ 于 $F$。
+
+求证：（1）$AP=EF$。
+
+\quad\quad\quad\quad （2）$AP \perp EF$。
+
+\zxswfig{0.33}{figures/p0023_602_158.png}{图 24}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $AP=EF$，可设法使 $AP$ 和 $EF$ 分别成为两全等三角形中的两对应线段。图形上明显地有一个以 $EF$ 为斜边的 $\mathrm{Rt}\triangle PEF$，因此需要在适当位置作一个以 $AP$ 为斜边的直角三角形。延长 $EP$ 与 $AB$ 相交于 $H$，得 $\mathrm{Rt}\triangle PAH$，只要证明 $\triangle PAH \cong \triangle FEP$，就能证得 $AP=EF$。要证明 $AP \perp EF$，必须先延长 $AP$ 与 $EF$ 相交于 $G$，只需证明 $\angle 2+\angle 4=90^\circ$ 就可以了。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 要证明 $AP=EF$，因为 $A$、$C$ 关于对角线 $BD$ 成轴对称，连结 $PC$，因此 $AP=CP$（图 25）。要证 $AP=EF$，只要证明 $CP=EF$，由于 $CP$ 和 $EF$ 是矩形 $PFCE$ 的对角线，显然相等。要证 $AP \perp EF$，必须先延长 $AP$ 与 $EF$、$BC$ 交于 $G$、$H$，要证 $GH \perp EF$，只要证 $\angle 3+\angle 5=90^\circ$，而 $\angle 5=\angle 2=\angle 1$，所以只要证 $\angle 3+\angle 1=90^\circ$，而 $\triangle ABH$ 是直角三角形，便可证得结论成立。
+
+\zxswfig{0.33}{figures/p0023_592_649.png}{图 25}
+
+\zxswlbl{证明}\quad 从略。
+
+上述两种证法，都是根据正方形各角是直角，关于对角线成轴对称图形等特有的性质来添辅助线的，使构成两直角三角形来证明有关的线段相等或角相等。
+
+\zxswlbl{[例14]}\quad 如图 26，$P$ 是等边三角形 $ABC$ 外接圆 $\overset{\frown}{BC}$ 上的一点。
+
+求证：$PA=PB+PC$。
+
+\zxswfig{0.3}{figures/p0024_687_169.png}{图 26}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 如图 26，要证 $PA=PB+PC$，可在 $PA$ 上取一段 $PD$，使 $PD=PB$，然后证明 $DA=PC$。要证明 $DA=PC$，可以连结 $BD$，从证明 $\triangle ABD \cong \triangle CBP$ 着手。而 $\triangle ABD$ 可由 $\triangle BPC$ 以 $B$ 点为中心，按逆时针方向旋转 $60^\circ$ 后得到，于是就不难证得结论成立了。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 如图 27，要证 $PA=PB+PC$，如果延长 $BP$ 至 $D$，使 $PD=PC$，那末只要证明 $BD=AP$ 就可以了。要证明 $BD=AP$，可以连结 $CD$，从证明 $\triangle CBD \cong \triangle CAP$ 着手。而 $\triangle CBD$ 可由 $\triangle CAP$ 以 $C$ 点为中心，按逆时针方向旋转 $60^\circ$ 后得到。
+
+\zxswfig{0.3}{figures/p0024_680_414.png}{图 27}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 如图 28，要证 $PA=PB+PC$，如果延长 $PC$ 至 $D$，使 $CD=BP$，那末只要证明 $PD=PA$ 就可以了。要证明 $PD=PA$，连结 $AD$，可从证明 $\triangle APD$ 为正三角形着手。要证明 $\triangle APD$ 是正三角形，可以从证明 $\triangle APD$ 为等腰三角形，其中有一个内角为 $60^\circ$ 而证得。$\triangle ACD$ 可由 $\triangle ABP$ 以 $A$ 点为中心，按逆时针方向旋转 $60^\circ$ 后得到。
+
+\zxswfig{0.34}{figures/p0024_632_673.png}{图 28}
+
+以上三种证法，都是利用正三角形各边相等与各角都相等这一性质，将图形中一小三角形绕着正三角形某一顶点旋转 $60^\circ$ 后，添置辅助线构成一对全等三角形，从而把分散的线段集中在一起，证得命题成立。由于选择不同的小三角形，绕着不同的顶点旋转，因此产生了多种证法，但本题证法的基本思路是相一致的。
+
+\zxswlbl{[例15]}\quad 如图 29，$E$ 是正方形 $ABCD$ 中 $BC$ 边上的一点，$F$ 是 $\angle DAE$ 的平分线与 $CD$ 的交点。
+
+求证：$AE=FD+BE$。
+
+\zxswfig{0.35}{figures/p0025_612_446.png}{图 29}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AE=FD+BE$，不妨在 $FD$ 延长线上取 $DG=BE$，然后设法证明 $GF=AE$。连结 $AG$，$\triangle ADG$ 可由 $\triangle ABE$ 以 $A$ 点为中心，按逆时针方向旋转 $90^\circ$ 而得。这里 $AG=AE$，要证明 $GF=AE$，就转为证明 $AG=GF$。要证明 $AG=GF$，只要证明 $\angle GAF=\angle GFA$，由于 $AF$ 是 $\angle DAE$ 的平分线，容易证得结论成立。
+
+\zxswlbl{证明}\quad 从略。
+
+例 11 到例 15 的证题思路，都是根据正方形、正三角形与平行四边形的特有性质，将部分图形进行适当的变换后，通过全等三角形的对应元素相等，使题目的条件与证题的结论联系起来，从而证得结论成立。例 11、12，都是将某一线段平行移到另一个适当位置，用平移变换\footnote{关于平移变换、对称变换、旋转变换的详细内容请参阅本社于1981年出版的《几何变换》一书。}的方法来添置辅助线的；例 13 连同前面的例 7 到例 10 是根据轴对称图形的性质，将某一图形变到与某一直线成轴对称的图形，用对称变换的方法来添置辅助线的；例 14、15 都是将某一图形以某一点为中心，旋转一个适当的角度，用旋转变换的方法来添置辅助线的。
+
+上述三种几何变换添辅助线的方法在几何证题中是经常用到的。
+
+\zxswsub{练\quad 习}
+
+1. 在梯形 $ABCD$ 中，$AB \parallel CD$，$AB>CD$，$AD>BC$。求证：$\angle A<\angle B$。
+
+2. 在梯形 $ABCD$ 中，$AB \parallel CD$，$AC \perp BD$，求证：$AC^2+BD^2=(AB+CD)^2$。
+
+3. $C$ 在线段 $AB$ 上，以 $AC$、$BC$ 为边向同侧作正 $\triangle ACD$ 和正 $\triangle BCE$，$AE$、$CD$ 交于 $P$，$BD$、$CE$ 交于 $Q$，求证：$CP=CQ$。
+
+4. 已知 $\triangle ABC$，以 $AB$、$BC$ 为边向形外作正方形 $ABFG$ 和正方形 $BCDE$，$AE$ 与 $CF$ 交于 $H$。求证：$BH$ 平分 $\angle EHF$。
+
+\zxswsub{三角形内的特殊点问题}
+
+\zxswlbl{[例16]}\quad 如图 30，$G$、$I$ 分别为任意 $\triangle ABC$ 的重心和内心，且 $GI \parallel BC$。求证：$AB+AC=2BC$。
+
+\zxswfig{0.33}{figures/p0027_596_111.png}{图 30}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证明 $AB+AC=2BC$，就是要证明 $BC=\dfrac{1}{2}AB+\dfrac{1}{2}AC$，也就是将 $BC$ 分成 $\dfrac{1}{2}AB$ 和 $\dfrac{1}{2}AC$ 的两段。那么如何作出这个分点呢？又 $G$ 和 $I$ 分别为三角形的重心和内心，根据重心的性质，作中线 $AGM$，那么 $M$ 是 $BC$ 的中点，因 $\triangle ABC$ 三边不等，$BM \neq \dfrac{1}{2}AB$、$CM \neq \dfrac{1}{2}AC$。作角平分线 $AI$，并延长交 $BC$ 于 $N$，根据角平分线性质定理，有 $\dfrac{AB}{BN}=\dfrac{AC}{NC}$，如果这个比为 $2:1$，那么点 $N$ 就是所要作的分点了。连结 $CI$，$CI$ 也是角平分线，在 $\triangle ACN$ 中，也有 $\dfrac{AC}{NC}=\dfrac{AI}{IN}$，因此要证 $\dfrac{AC}{NC}=\dfrac{2}{1}$，只要证 $\dfrac{AI}{IN}=\dfrac{2}{1}$。在 $\triangle AMN$ 中，已知 $GI \parallel MN$，又 $G$ 为三角形的重心，$\dfrac{AG}{GM}=\dfrac{2}{1}$，所以不难证得 $\dfrac{AI}{IN}=\dfrac{2}{1}$。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例17]}\quad 如图 31，$H$、$O$ 分别为 $\triangle ABC$ 的垂心和外心，$M$ 为 $BC$ 的中点。
+
+求证：$AH=2OM$。
+
+\zxswfig{0.31}{figures/p0027_629_648.png}{图 31}
+
+\zxswsub{证法一}
+
+\zxswlbl{分析与思考}\quad 要证 $AH=2OM$，可以作出长度等于 $2OM$ 的线段，再证明它与 $AH$ 相等，或者作出长度等于 $\dfrac{1}{2}AH$ 的线段，再证明它与 $OM$ 相等。要作出长度等于 $2OM$ 的线段，最简单的方法是把 $OM$ 或 $MO$ 延长一倍，如图 31 中的 $ON$ 或 $ML$；要作出长度等于 $\dfrac{1}{2}AH$ 的线段，最简单的办法是取 $AH$ 中点 $K$。然后设法证明 $ON=AH$，或 $ML=AH$，或 $OM=AK$，或 $OM=KH$。但从 $N$、$L$ 或 $K$ 点的位置来看，这些都是难于证明的。
+
+那末要作等于 $2OM$ 的线段，便得从另外角度去考虑了。鉴于 $M$ 为 $BC$ 的中点，根据三角形中位线定理，如果能作出一个以 $OM$ 为中位线的三角形来，则它的底边长就等于 $2OM$ 了（图 32）。这样，连结 $BO$，并延长使 $OD=BO$，连结 $DC$，那么 $\triangle BDC$ 便是需要的三角形。现在只要证明 $DC=AH$ 就可以了。
+
+\zxswfig{0.31}{figures/p0028_690_434.png}{图 32}
+
+根据外心和垂心的性质，$OM \perp BC$，$AH \perp BC$，所以 $AH \parallel DC$。要证明 $DC=AH$，只要证明四边形 $AHCD$ 为平行四边形，即证明 $CH \parallel DA$ 就可以了。根据垂心性质 $CH \perp AB$，因此，只要证明 $DA \perp AB$，即证 $\angle BAD$ 为直角。又根据外心性质及 $BO=OD$，$BD$ 为外接圆的直径，于是就可证得 $\angle BAD$ 为直角了。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法二}
+
+\zxswlbl{分析与思考}\quad 同证法一那样，可从中位线定理着手作一个三角形，使它的底边为 $AH$，于是它的中位线是 $\dfrac{1}{2}AH$。如图 33，连结 $CH$，取 $AC$、$CH$ 的中点 $P$、$Q$，连结 $PQ$，那么 $PQ=\dfrac{1}{2}AH$。现在只要证明 $OM=PQ$ 问题就解决了。这里，$PQ \parallel AH \parallel OM$，因此只要证明四边形 $POMQ$ 是平行四边形就可以了。因为 $MQ \parallel BH$，$BH \perp AC$ 及 $OP \perp AC$，于是就不难证得 $OP \parallel MQ$。
+
+\zxswfig{0.32}{figures/p0029_635_111.png}{图 33}
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswsub{证法三}
+
+\zxswlbl{分析与思考}\quad 要证 $AH=2OM$，即证 $\dfrac{AH}{OM}=\dfrac{2}{1}$，这样就转化为证明比例线段的问题了。因此，如果能作出以 $AH$ 及 $OM$ 为对应边的两个相似三角形，然后证明它们的相似比为 $2:1$ 就可以了。如图 34，连结 $CH$，便得到 $\triangle ACH$，根据三角形的垂心及外心的性质，可知 $AH \parallel OM$。为了作出与 $\triangle ACH$ 相似的三角形，可取 $AB$ 的中点 $N$，连结 $ON$、$NM$ 得 $\triangle OMN$，根据三角形中位线定理及垂心和外心的性质，便可证明 $\triangle OMN \sim \triangle HCA$。并且相似比 $\dfrac{AC}{MN}=\dfrac{2}{1}$ 也随之而得到了。
+
+\zxswfig{0.32}{figures/p0029_637_445.png}{图 34}
+
+\zxswlbl{证明}\quad 从略。
+
+内心、外心、重心、垂心是三角形内的特殊点，它们各有自己固有的性质。如果题目的题设或结论中出现这些特殊点时，在证题中便要添置能显示它们特性的辅助线。如内心要作
+
+% <<<PART_END>>>

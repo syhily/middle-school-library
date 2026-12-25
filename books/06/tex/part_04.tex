@@ -1,0 +1,239 @@
+% <<<PART_START>>> book=05 part=part_04 pdf=78-92
+\def\zxswlbl#1{{\heiti\bfseries #1}}
+\def\zxswpeq{\mathrel{\underline{\parallel}}}
+
+\zxswlbl{证明}\quad 从略。
+
+例 9、例 10 是证明圆内线段相等和圆内角相等的问题。由于条件和结论之间的关系比较隐蔽，因此要分别证明它们相等是比较困难的。如果说例 7、例 8 的困难是如何把一个复杂的问题分解为几个简单的问题；那么例 9、例 10 的困难则在于如何把条件与结论间非常隐蔽的关系，逐步转化为比较明朗的关系。而要完成这些比较复杂的转化，常常要找出它们和“中介角”、“中介线段”的关系，而往往在寻找这些“中介”关系的过程中需要作出辅助线。如例 9 先是为了证明 $AM=AN$，而添置 $OM$、$ON$ 这两条辅助线，继而又为了证明 $OM=ON$，而添置 $OC$、$OD$，最后为了找寻 $\angle OMC$ 与 $\angle OND$ 的等量关系，分别过 $O$、$C$、$A$、$M$ 及 $O$、$D$、$N$、$A$ 作了两个辅助圆。例 10 先是为了寻找 $\angle 1=\angle 2$ 的中介角，而添置 $OC$、$OD$ 这两条辅助线，后来又为了证明 $\angle 1=\angle 4$、$\angle 2=\angle 3$，考虑过 $O$、$C$、$P$、$D$ 作辅助圆，为了要证得这四个点共圆，才添置半径 $OA$，构造出直角三角形 $PAO$。可以看到这是在一环紧扣一环、一步深入一步的分析、思考过程中逐步添出辅助线的，经过推理论证，使条件逐渐向结论转化。
+
+\zxswlbl{[例11]}\quad 证明同圆或等圆中任意两个内接三角形的面积比等于三边长连乘积的比。
+
+\zxswfig{0.35}{figures/p0078_661_640.png}{图 97}
+
+\zxswlbl{分析与思考}\quad 如图 97，设等圆 $\odot O$、$\odot O'$ 中，两内接三角形为 $\triangle ABC$ 和 $\triangle A'B'C'$，其各边分别为 $a$、$b$、$c$ 及 $a'$、$b'$、$c'$。结论要证明 $\dfrac{S_{\triangle ABC}}{S_{\triangle A'B'C'}}=\dfrac{a\cdot b\cdot c}{a'\cdot b'\cdot c'}$。可先作出 $BC$ 及 $B'C'$ 上的高 $AD$、$A'D'$。要证 $\dfrac{S_{\triangle ABC}}{S_{\triangle A'B'C'}}=\dfrac{abc}{a'b'c'}$，就是要证 $\dfrac{\frac{1}{2}AD\cdot a}{\frac{1}{2}A'D'\cdot a'}=\dfrac{abc}{a'b'c'}$，也就是要证 $\dfrac{AD}{A'D'}=\dfrac{bc}{b'c'}$。联想到“简单问题”中的例 22：“三角形两边乘积等于第三边上的高与外接圆直径的乘积”，如果添置两圆的直径 $AE$ 和 $A'E'$，那么，$AE=A'E'$，也就很容易地证得 $\dfrac{AD}{A'D'}=\dfrac{bc}{b'c'}$。
+
+\zxswlbl{证明}\quad 从略。
+
+\zxswlbl{[例12]}\quad 如图 98，两圆 $\odot O_{1}$、$\odot O_{2}$ 外切于 $P$。$AB$ 为两圆的一条外公切线。$AC$ 为 $\odot O_{1}$ 的直径。从 $C$ 作 $\odot O_{2}$ 的切线 $CD$，切点为 $D$。求证：$AC=CD$。
+
+\zxswfig{0.3}{figures/p0079_600_365.png}{图 98}
+
+\zxswlbl{分析与思考}\quad 要证 $AC=CD$，图中现在所处的位置，是难以找到这种关系的，必须设法证明 $AC$ 和 $CD$ 分别等于第三个量。由于 $CD$ 是 $\odot O_{2}$ 的切线，必然会想到应用切割线定理去解决。但图中无现成的割线，必须添置辅助线。观察图中 $C$、$P$、$B$ 三点的位置，假如这三点在一条直线上，那么就有 $CD^{2}=CP\cdot CB$，从而只要证明 $AC^{2}=CP\cdot CB$ 就可以了。要证 $C$、$P$、$B$ 三点共线，只要证明 $\angle APC+\angle APB=180^\circ$，由于 $AC$ 是 $\odot O_{1}$ 的直径，显然 $\angle APC=90^\circ$，因此只要再证明 $\angle APB=90^\circ$，也就是证明 $\triangle APB$ 是直角三角形。利用“简单问题”中例 32 的结论可以证得 $\angle APB=90^\circ$。现在再需证明 $AC^{2}=CP\cdot CB$。易知，这个结论在直角 $\triangle ACB$ 中，可由射影定理证得。
+
+\zxswlbl{证明}\quad 从略。
+
+从例 1 到例 10，都是多次应用证明“简单问题”的分析、思考方法及添辅助线的方法去解决的。例 11 和例 12，则是通过剖析，分解出一类与“简单问题”完全一样的命题，直接应用“简单问题”的现成结论去证明的。这样，证明过程往往可简化。所以说，解决“简单问题”时采用的思考途径和添线方法是证明复杂问题的基础，并且有些命题的结论也是证明“复杂问题”的理论依据。但是这不是绝对的，有时候复杂问题中的命题的结论却是证明“简单问题”的理论依据。例如，“简单问题”中的例 14“$P$ 是等边三角形 $ABC$ 外接圆 $\overset{\frown}{BC}$ 上的一点，求证 $PA=PB+PC$”（图 99）。我们观察图形，发现 $ABPC$ 是一个圆内接四边形，并且结论是求证对角线 $PA$ 等于两条边 $PB$、$PC$ 的和，使我们立刻会想到“比较复杂问题”中例 7 的 Ptolemy 定理，即“圆内接四边形两组对边乘积的和等于对角线的乘积”。直接应用这条定理，不必添任何辅助线也就可以证出它的结论。我们在 $PA\cdot BC=PC\cdot AB+PB\cdot AC$ 的两边，分别除以等边三角形的边长，就可以直接得到 $PA=PB+PC$ 的结论。
+
+\zxswfig{0.28}{figures/p0080_693_350.png}{图 99}
+
+添辅助线问题，讲到这里也需告一段落了。从上面可以看到，几何证题的知识是非常丰富的，证题的方法是非常灵活的。简单问题与复杂问题的证明思路往往是互相渗透、相辅相成的，一般来说，没有一个标准，一定要把某几个问题划为简单问题，其余的都归结为复杂问题。在这本小册子里，为了便于由浅入深地、比较方便地讲清一些问题证明的思考方法才这样做了。目的是让读者领悟怎样将复杂问题剖析、转化为简单问题去解决的思想方法，从而在这过程中逐渐获得了添辅助线的各种方法。
+
+\zxswfrontsec{练\quad 习\quad 题\quad 二}
+
+1. 在 $\triangle ABC$ 中，$\angle B=2\angle C$，$AD$ 为 $BC$ 边上的高，求证：$CD=AB+BD$。
+
+2. $BE$ 为 $\triangle ABC$ 的中线，从 $A$ 引 $\angle EBC$ 的平分线的垂线，分别交 $BE$、$BC$ 于 $P$、$Q$。求证：$PE=\dfrac{1}{2}QC$。
+
+\zxswfigpair{figures/p0081_181_314.png}{（第 2 题图）}{figures/p0081_558_309.png}{（第 3 题图）}
+
+3. 在 $\triangle ABC$ 的边 $AB$、$AC$ 上各取一点 $D$、$E$，使 $BD=CE$，$M$、$N$ 为 $BE$、$CD$ 的中点，延长 $MN$ 交 $AB$、$AC$ 于 $P$、$Q$。求证：$AP=AQ$。
+
+4. 如图，以 $\triangle ABC$ 的边 $AB$、$AC$ 为边作正方形 $ABDE$、$ACFG$，$M$、$N$ 为这两个正方形的对角线的交点，$K$、$H$ 分别为 $EG$、$BC$ 的中点。求证四边形 $HMKN$ 为正方形。
+
+\zxswfigpair{figures/p0081_186_692.png}{（第 4 题图）}{figures/p0081_595_668.png}{（第 5 题图）}
+
+5. 如图，延长半径 $OA$ 到 $B$，使 $AB=OA$，过圆上 $T$ 点的切线 $TC$ 与线段 $AB$ 不相交，作 $BC \perp TC$ 于 $C$。求证：$\angle CAO=3\angle ACB$。
+
+6. 圆外一直线 $l$ 与直径 $AB$ 的延长线垂直，垂足为 $C$。过 $C$ 引割线交圆于 $D$、$E$，延长 $AE$、$AD$ 分别交 $l$ 于 $N$、$M$。求证：$MD\cdot CN=CD\cdot NE$。
+
+\zxswfigpair{figures/p0082_201_213.png}{（第 6 题图）}{figures/p0082_612_196.png}{（第 7 题图）}
+
+7. 如图，$BC$ 为半圆的直径，$\triangle ABC$ 为正三角形，$D$、$E$ 将半圆三等分。连 $AD$、$AE$ 交 $BC$ 于 $F$、$G$。求证：$F$、$G$ 将 $BC$ 三等分。
+
+8. 在 $\triangle ABC$ 中，$AB>AC$，$AF \perp BC$ 于 $F$，$D$、$E$ 为 $BC$、$AC$ 的中点，过 $D$ 作 $\odot DFE$ 的切线 $DT$，交 $AB$ 于 $T$。求证：$\angle TDB=\angle C-\angle B$。
+
+\zxswfigpair{figures/p0082_198_595.png}{（第 8 题图）}{figures/p0082_604_568.png}{（第 9 题图）}
+
+9. 自同心圆 $O$ 外一点 $P$，引外圆切线 $PA$，内圆切线 $PB$、$PC$（$A$、$B$、$C$ 均为切点）。求证：$OA$ 平分 $\angle BAC$。
+
+10. $M$ 为 $\odot O$ 弦 $AB$ 的中点，$C$ 为圆上任意一点。切线 $AD$ 交 $CB$ 的延长线于 $D$，延长 $DM$ 交 $AC$ 于 $E$。求证：$\dfrac{AD^{2}}{BD^{2}}=\dfrac{CE}{AE}$。
+
+\zxswfigpair{figures/p0083_197_076.png}{（第 10 题图）}{figures/p0083_552_084.png}{（第 11 题图）}
+
+11. $P$ 为 $\odot O$ 外直线 $l$ 上的一点，从 $P$ 作 $\odot O$ 的两切线 $PA$、$PB$，$A$、$B$ 为切点，作 $OM \perp l$ 于 $M$，$OM$ 交 $AB$ 于 $N$。求证：$OA^{2}=OM\cdot ON$。
+
+12. $P$ 为等边三角形 $ABC$ 内的一点。求证：$PA+PB+PC<2BC$。
+
+\zxswfigpair{figures/p0083_178_434.png}{（第 12 题图）}{figures/p0083_528_432.png}{（第 13 题图）}
+
+13. $\triangle ABC$ 的内切圆 $O$ 与 $BC$、$CA$ 分别切于 $D$、$E$。$AO$ 与 $ED$ 的延长线相交于 $G$。求证：$AG \perp BG$。
+
+14. 如图，在 $\odot O$ 的弦 $AB$ 两端的延长线上取 $AC=BD$。从 $C$、$D$ 在 $AB$ 的两侧各作切线 $CE$、$DF$。求证：$EF$ 平分 $AB$。
+
+\zxswfigpair{figures/p0083_188_773.png}{（第 14 题图）}{figures/p0083_542_774.png}{（第 15 题图）}
+
+15. $AB$ 是半圆的直径，过 $A$、$B$ 的两弦 $AC$ 和 $BD$ 相交于 $E$。求证：$AB^{2}=AE\cdot AC+BE\cdot BD$。
+
+16. 证明不内接于圆的四边形 $ABCD$ 中，$AB\cdot CD+AD\cdot BC>AC\cdot BD$。
+
+17. $O$ 为 $\triangle ABC$ 的外心。$AO$、$BO$、$CO$ 的延长线交对边于 $L$、$M$、$N$。求证：$\dfrac{1}{AL}+\dfrac{1}{BM}+\dfrac{1}{ON}=\dfrac{2}{AO}$。
+
+18. $P$ 为 $\triangle ABC$ 内的任意一点，连结 $AP$、$BP$、$CP$，并延长交对边于 $D$、$E$、$F$。求证：$\dfrac{PD}{AD}+\dfrac{PE}{BE}+\dfrac{PF}{CF}=1$。
+
+19. 两圆相交于 $A$、$B$ 两点。$CD$ 是两圆的一条外公切线。求证：$\dfrac{AC}{BC}=\dfrac{AD}{BD}$。
+
+\zxswfigpair{figures/p0084_228_510.png}{（第 19 题图）}{figures/p0084_604_466.png}{（第 20 题图）}
+
+20. 互相外切的三圆 $O_{1}$、$O_{2}$、$O_{3}$，切点分别为 $A$、$B$、$C$，连结 $AB$、$AC$ 并延长交 $\odot O_{3}$ 于 $P$、$Q$。求证：$PQ$ 为 $\odot O_{3}$ 的直径。
+
+\zxswsec{练习题解答概要和提示}
+
+\zxswsub{练\quad 习\quad 题\quad 一}
+
+1. 延长 $AE$ 到 $F$，使 $EF=EA$，证明 $\triangle AOD \cong \triangle AFD$。
+
+2. 证明三角形两边的和大于第三边上中线的二倍。
+
+3. 在 $BA$ 延长线上取 $C$ 点关于 $AP$ 的对称点 $C'$，连结 $PC'$，证明 $PB+PC'>BC'$。
+
+4. 作 $AB$ 上高 $CD$，证明 $\angle DCE=\angle MOE$。
+
+5. 作 $BC$ 上高 $AD$，用勾股定理证明。
+
+6. 平移对边间线段，使一端点落在矩形顶点上，然后用三角形边角不等关系来证。
+
+7. 过 $C$ 点作 $CM \parallel EA$ 交 $AB$ 于 $M$，证明 $CM$ 为 $BF$ 的垂直平分线。
+
+8. 连结 $AD$，应用直角三角形的比例中项定理去证明。
+
+9. 设三角形为 $ABC$，垂心为 $H$，$H$ 关于 $AC$ 的对称点为 $F$，证明 $\angle AFB=\angle ACB$。
+
+10. 连结 $PA$、$MA$，证明 $\angle BPA=\angle TPA=\angle BAP$。
+
+11. 连结 $PB$、$PQ$，证明 $QH \parallel BP$，或连结 $AQ$、$BQ$，证明 $\angle HQA+\angle HAQ=90^\circ$。
+
+12. 作公切线。
+
+13. 作公切线 $PQ$ 交 $AD$ 于 $Q$，证明 $\angle A+\angle D=\angle BPC$。
+
+14. 作公共弦 $AB$，连结 $BC$、$BD$，证明 $\angle CBD+\angle P=180^\circ$。
+
+15. 连结 $DE$、$DF$，从 $\triangle BDF \sim \triangle ABC$，得 $\dfrac{BC}{AC}=\dfrac{BF}{DF}$；从 $\triangle ABC \sim \triangle CDF$，得 $\dfrac{BC}{AC}=\dfrac{DF}{CF}$；从 $\triangle ABC \sim \triangle ADE$，得 $\dfrac{BC}{AC}=\dfrac{DE}{AE}=\dfrac{CF}{AE}$。三式相乘得 $\dfrac{BC^{3}}{AC^{3}}=\dfrac{BF}{AE}$。
+
+16. 延长 $BD$ 交 $AC$ 于 $E$。
+
+17. 作 $FH \perp BC$ 于 $H$，证明 $AE=AF=FH$ 及 $\triangle AEG \cong \triangle FHC$。
+
+18. 延长 $FH$ 与 $AC$ 的延长线相交于 $G$，作 $CK \parallel AB$ 交 $FG$ 于 $K$。证明 $\triangle BFM \cong \triangle CKM$。
+
+19. 延长 $AF$ 与 $BC$ 的延长线交于 $E$。证明 $\triangle ADF \cong \triangle ECF$ 及 $\triangle BAE$ 为等腰三角形。然后证明 $BF$、$AF$ 为角平分线。
+
+20. 构成一个等腰三角形，使 $\angle B$ 等于它的顶角的外角，有多种证法。
+
+21. 连结 $MF$，$MF \parallel AE$，$\therefore BG=GM$，$MF=\dfrac{1}{2}AE=2GE$，$\therefore AE=2MF=4GE=\dfrac{4}{3}AG$，$\therefore AG:MF=3:2$，又 $\triangle MFH \sim \triangle AGH$，$\therefore GH:HM=AG:MF=3:2$，$\therefore BG:GH:HM=5:3:2$。
+
+22. 连结 $PM$、$QM$，从证明 $\triangle PDM \cong \triangle QEM$ 着手。
+
+23. 延长 $FE$ 与 $CB$ 的延长线交于 $M$，则 $\triangle AEF \cong \triangle BEM$，$\therefore BM=AF$。又 $\triangle AFG \sim \triangle CMG$，$\dfrac{CG}{AG}=\dfrac{CM}{AF}=\dfrac{CM}{BM}=\dfrac{4}{1}$，$\therefore \dfrac{AC}{AG}=\dfrac{5}{1}$。
+
+24. 连结 $BD$，$\triangle AEH \sim \triangle ABD$，$EH \parallel BD$，且 $EH=\dfrac{2}{3}BD$，同理 $\triangle CGF \sim \triangle CDB$，$GF \parallel BD$，且 $GF=\dfrac{2}{3}BD$，$\therefore EH \zxswpeq GF$，四边形 $EFGH$ 为平行四边形。
+\[\frac{S_{\triangle AEH}}{S_{\triangle ABD}}=\left(\frac{2}{3}\right)^{2}=\frac{4}{9},\quad \frac{S_{\triangle CGF}}{S_{\triangle CDB}}=\frac{4}{9}.\]
+\[\therefore\quad S_{\triangle AEH}+S_{\triangle CGF}=\frac{4}{9}S_{ABCD}.\]
+同理，$S_{\triangle BEF}+S_{\triangle DHG}=\dfrac{1}{9}S_{ABCD}$，
+\[\therefore\quad S_{EFGH}=\left(1-\frac{4}{9}-\frac{1}{9}\right)S_{ABCD}=\frac{4}{9}S_{ABCD}.\]
+
+25. 连结 $PG$、$GQ$，连结 $AP$、$AG$、$AQ$ 并延长交 $BC$ 于 $M$、$N$、$L$，则 $\dfrac{AP}{PM}=\dfrac{AG}{GN}=\dfrac{AQ}{QL}=\dfrac{2}{1}$，$\therefore PG \parallel BC$，$GQ \parallel BC$，$\therefore P$、$G$、$Q$ 共线。又 $\dfrac{GP}{MN}=\dfrac{AG}{AN}=\dfrac{2}{3}$，$\dfrac{GQ}{NL}=\dfrac{2}{3}$，$\therefore \dfrac{GP}{GQ}=\dfrac{MN}{NL}=\dfrac{BN-BM}{CN-CL}=\dfrac{BC-BD}{BC-CD}=\dfrac{CD}{BD}$。
+
+26. 连结 $BE$、$AC$，证明 $\triangle ABF \sim \triangle ABE$。
+
+27. 过 $B$、$D$、$H$、$F$ 作辅助圆，证明 $\angle HFD=\angle HBD$ 及 $\angle ABE=\angle HDF$。过 $A$、$B$、$D$、$E$ 作辅助圆，证明 $\angle EBD=\angle EAD$ 及 $\angle ABE=\angle EDA$，然后证明 $\triangle ADE \sim \triangle DFH$。
+
+28. 连结 $BI$、$CI$，证明 $\triangle BEI \sim \triangle CFI$。
+
+29. 作公切线 $PT$，连结 $PB$，证明 $\triangle APD \sim \triangle CPB$。
+
+30. 作两圆公切线 $AB$，证明以连心线为直径的圆与 $AB$ 相切，即证明连心线中点到 $AB$ 的距离等于连心线的一半。
+
+31. 连结 $CA$、$CB$，证明 $CA$、$CB$ 是 $\triangle PCD$ 的顶角的内、外角平分线。再用三角形内、外角平分线性质定理去证明。
+
+32. 过 $I$ 作 $GO$ 延长线的垂线 $IO$，则 $\triangle ICO \cong \triangle ABO$。在 $\mathrm{Rt}\triangle IGO$ 中，用勾股定理证明。
+
+33. 证法一：分别作 $\triangle ABF$、$\triangle ACE$ 的高 $AM$、$AN$，先证明 $\triangle ABF \cong \triangle ACE$，得 $BF=CE$。再根据面积公式证明 $AM=AN$，证明 $\triangle AMO \cong \triangle ANO$，得 $\angle AOF=\angle AOE$。
+
+证法二：证明 $\triangle ABF \cong \triangle ACE$，得 $\angle AFO=\angle ACO$ 和 $\angle AEO=\angle ABO$。$\therefore A$、$O$、$C$、$F$ 及 $A$、$O$、$B$、$E$ 分别四点共圆，$\therefore \angle AOF=\angle ACF=60^\circ$，$\angle AOE=\angle ABE=60^\circ$。
+
+34. 连结 $DM$、$MF$、$FN$、$ND$，证明四边形 $DMFN$ 为菱形。
+
+35. （1）连结 $OB$，作 $OM \perp BC$，则 $OM=\dfrac{1}{2}AH=\dfrac{1}{2}AO=\dfrac{1}{2}BO$，$\therefore \mathrm{Rt}\triangle OBM$ 中，$\angle BOM=60^\circ$，$\therefore \angle BAC=\angle BOM=60^\circ$。
+
+（2）作 $OM \perp BC$，连结 $BO$，则 $OM=\dfrac{1}{2}AH=\dfrac{1}{2}BC=BM$；$\therefore \mathrm{Rt}\triangle OBM$ 中，$\angle BOM=45^\circ$，$\therefore \angle BAC=\angle BOM=45^\circ$。
+
+36. 连结 $OD$、$BD$，$\angle B=\dfrac{1}{2}\angle AOD$，$\angle BDC=\angle ACD-\angle B=\angle AOD-\angle B=\dfrac{1}{2}\angle AOD$，$\therefore \angle B=\angle BDC$，$\therefore CB=CD$。
+
+37. 连结 $OB$、$OC$、$OM$、$ON$，$\because O$、$A$、$C$、$N$ 四点共圆，$\therefore \angle ACO=\angle ANO$。又 $O$、$A$、$M$、$B$ 四点共圆，$\therefore \angle ABO=\angle AMO$，而 $\angle ANO=\angle AMO$，$\therefore \triangle OBC$ 是等腰三角形。$\therefore AB=AC$。
+
+38. 连结 $ED$、$AC$、$DF$、$BC$，$\because C$、$D$、$B$、$F$ 四点共圆，$\therefore \angle FCB=\angle FDB$，$\therefore C$、$D$、$A$、$E$ 四点共圆，$\angle CAD=\angle CED$，而 $\angle FCB=\angle CAD$，$\therefore \angle FDB=\angle CED$，又 $\angle FBD=90^\circ=\angle ECD$，$\therefore \triangle FDB \sim \triangle ECD$，
+\[\therefore\quad \frac{BD}{CE}=\frac{BF}{CD}=\frac{DF}{ED};\quad (1)\]
+同理可证，$\triangle CDF \sim \triangle AED$，
+\[\therefore\quad \frac{CF}{AD}=\frac{CD}{AE}=\frac{DF}{DE}.\quad (2)\]
+由（1）、（2）得 $\dfrac{BD}{CE}=\dfrac{CF}{AD}$，$\therefore CE\cdot CF=AD\cdot BD$，又 $\dfrac{BF}{CD}=\dfrac{CD}{AE}$，$\therefore CD^{2}=AE\cdot BF$。
+
+39. 连结 $O_{1}O_{2}$、$O_{1}A$、$O_{2}B$，作 $O_{1}D \perp O_{2}B$ 于 $D$，交 $TC$ 于 $E$，则 $ET \parallel DO_{2}$，$\therefore \dfrac{TE}{O_{2}D}=\dfrac{O_{1}T}{O_{1}O_{2}}$，即
+\[\frac{TC-O_{1}A}{O_{2}B-O_{1}A}=\frac{O_{1}T}{O_{1}T+O_{2}T},\quad \frac{TC-\frac{1}{2}d_{1}}{\frac{1}{2}d_{2}-\frac{1}{2}d_{1}}=\frac{\frac{1}{2}d_{1}}{\frac{1}{2}(d_{1}+d_{2})},\]
+\[\frac{2TC-d_{1}}{d_{2}-d_{1}}=\frac{d_{1}}{d_{1}+d_{2}}=\frac{2TC}{2d_{2}}=\frac{TC}{d_{2}},\]
+\[\therefore\quad d_{1}d_{2}=TC(d_{1}+d_{2}),\quad \therefore\quad \frac{1}{TC}=\frac{1}{d_{1}}+\frac{1}{d_{2}}.\]
+
+\zxswsub{练\quad 习\quad 题\quad 二}
+
+1. 在 $DC$ 上取 $DE=BD$，连结 $AE$，则 $AB=AE=EC$。
+
+2. 作 $CF \parallel BE$ 交 $AQ$ 延长线于 $F$，证明 $\triangle CQF$ 为等腰三角形。
+
+3. 取 $BC$ 的中点 $R$，连结 $RM$、$RN$，证明 $\triangle RMN$ 为等腰三角形，再证 $\angle APQ=\angle MNR$，$\angle AQP=\angle NMR$。
+
+4. 连结 $BG$、$CE$，$\triangle ABG \cong \triangle AEC$，$\therefore BG=CE$，$MK \zxswpeq \dfrac{1}{2}BG$，$HN \zxswpeq \dfrac{1}{2}BG$，$\therefore MK \zxswpeq HN$，$\therefore MHNK$ 为菱形，又 $BG \perp CE$，$\therefore MHNK$ 为正方形。
+
+5. 连结 $TA$ 并延长交 $CB$ 的延长线于 $D$，连结 $OT$，$OT \parallel CD$，$\triangle OAT \cong \triangle BAD$，$AT=AD=AO$，$\angle OAT=\angle OTA=\angle D=\angle ACB$，$\therefore \angle CAO=3\angle ACB$。
+
+6. 证法一：连结 $BD$，$C$、$B$、$D$、$M$ 四点共圆，$\angle CMD=\angle ABD=\angle CEN$，$\therefore \triangle CDM \sim \triangle CNE$，$\therefore \dfrac{MD}{CD}=\dfrac{NE}{CN}$。
+
+证法二：连结 $BE$，$N$、$E$、$B$、$C$ 四点共圆，$\angle CNE=\angle ABE=\angle ADE=\angle CDM$，$\triangle CDM \sim \triangle CNE$。
+
+7. 连结 $BD$，证 $BD \parallel AC$，$\triangle BDF \sim \triangle CAF$，
+\[\frac{BF}{CF}=\frac{BD}{AC}=\frac{\frac{1}{2}BC}{AC}=\frac{1}{2},\quad BF=\frac{1}{3}BC.\]
+
+8. 连结 $DE$、$EF$，$\angle TDB=\angle DEF=\angle EFC-\angle EDC=\angle C-\angle B$。
+
+9. 连结 $PO$、$OB$、$OC$，证明 $B$、$A$、$P$、$O$ 四点共圆及 $P$、$C$、$O$、$A$ 四点共圆。
+
+10. 作 $BF \parallel DE$ 交 $AC$ 于 $F$，$AD^{2}=DB\cdot DC$，
+\[\frac{AD^{2}}{BD^{2}}=\frac{CD}{BD}=\frac{CE}{EF}=\frac{CE}{AE}.\]
+
+11. 连结 $OB$、$OP$、$AM$，证明 $A$、$O$、$M$、$P$ 四点共圆，$\angle AMO=\angle APO$，又 $O$、$A$、$P$、$B$ 四点共圆，$\therefore \angle APO=\angle ABO=\angle BAO$，$\therefore \angle AMO=\angle BAO$，$\therefore \triangle AON \sim \triangle AMO$。
+
+12. 过 $P$ 作 $MN \parallel BC$ 交 $AB$、$AC$ 于 $M$、$N$，$\because BM+PM>PB$，$CN+PN>PC$，$AN>PA$，相加后即证得。
+
+13. 连结 $OD$、$OB$，$\angle AGE=\angle OED-\angle OAG=\dfrac{1}{2}(180^\circ-C)-\dfrac{1}{2}A=90^\circ-\dfrac{1}{2}C-\dfrac{1}{2}A=\dfrac{1}{2}B=\angle OBD$，$\therefore O$、$B$、$G$、$D$ 四点共圆，$\therefore \angle BGA=\angle BDO=90^\circ$。
+
+14. 设 $EF$ 与 $AB$ 相交于 $M$，连结 $OM$、$OE$、$OF$、$OC$、$OD$，易证 $OC=OD$，$\mathrm{Rt}\triangle OEC \cong \mathrm{Rt}\triangle OFD$，$\therefore \angle EOC=\angle FOD$，$\therefore \angle COD=\angle EOF$，$\angle OCM=\angle OEM$，$\therefore$ 四边形 $OECM$ 内接于圆。$\therefore \angle OMC=\angle OEC=90^\circ$，$\therefore OM \perp AB$，$AM=MB$。
+
+15. 过 $C$、$E$、$B$ 三点作圆交 $AB$ 于 $F$，$\therefore AE\cdot AC=AF\cdot AB$，且 $\angle AFE=\angle ACB=90^\circ=\angle ADB$，$\therefore A$、$D$、$E$、$F$ 四点共圆，$\therefore BE\cdot BD=BF\cdot AB$，$\therefore AE\cdot AC+BE\cdot BD=AB(AF+BF)=AB^{2}$。
+
+16. 作 $AE$，使 $\angle BAE=\angle DAC$，作 $BE$，使 $\angle ABE=\angle DCA$，并且 $AE$ 和 $BE$ 相交于 $E$，连结 $DE$，从证明 $\triangle ABE \sim \triangle ACD$ 及 $\triangle ABC \sim \triangle ADE$ 着手。
+
+17. 过 $O$ 作 $BC$ 的平行线交 $AB$、$AC$ 于 $E$、$F$，则 $\dfrac{AF}{AC}=\dfrac{EF}{BC}=\dfrac{AO}{AL}$，$\dfrac{BO}{BM}=\dfrac{BC-OF}{BC}$，$\dfrac{CO}{CN}=\dfrac{BC-OE}{BC}$，
+\[\therefore\quad \frac{AO}{AL}+\frac{BO}{BM}+\frac{CO}{CN}=\frac{2BC}{BC}=2.\]
+
+18. 证法一：过 $P$ 作 $ST \parallel BC$ 分别交 $AB$、$AC$ 于 $S$、$T$，
+\[\frac{PE}{BE}=\frac{PT}{BC},\quad \frac{PF}{CF}=\frac{PS}{BC},\]
+\[\frac{PD}{AD}=\frac{AD-AP}{AD}=1-\frac{AP}{AD}=1-\frac{AT}{AC}=1-\frac{ST}{BC},\]
+\[\therefore\quad \frac{PE}{BE}+\frac{PF}{CF}+\frac{PD}{AD}=\frac{PT}{BC}+\frac{PS}{BC}+1-\frac{ST}{BC}=1.\]
+
+证法二：作 $PM \perp BC$ 于 $M$，作 $AN \perp BC$ 于 $N$，$\dfrac{PD}{AD}=\dfrac{PM}{AN}=\dfrac{S_{\triangle CPB}}{S_{\triangle ABC}}$，同理 $\dfrac{PE}{BE}=\dfrac{S_{\triangle CPA}}{S_{\triangle ABC}}$，$\dfrac{PF}{CF}=\dfrac{S_{\triangle APB}}{S_{\triangle ABC}}$，
+\[\frac{PD}{AD}+\frac{PE}{BE}+\frac{PF}{CF}=\frac{S_{\triangle CPB}+S_{\triangle CPA}+S_{\triangle APB}}{S_{\triangle ABC}}=\frac{S_{\triangle ABC}}{S_{\triangle ABC}}=1.\]
+
+19. 连结 $BA$ 并延长交 $CD$ 于 $M$。证明 $\triangle CMA \sim \triangle CBM$ 及 $\triangle DMA \sim \triangle DBM$，得 $\dfrac{AC}{BC}=\dfrac{CM}{MB}$，及 $\dfrac{AD}{BD}=\dfrac{DM}{MB}$。又由 $MC^{2}=MA\cdot MB=MD^{2}$，$\therefore MC=MD$，$\therefore \dfrac{AC}{BC}=\dfrac{AD}{BD}$。
+
+20. 连结 $O_{1}O_{2}$、$O_{1}O_{3}$、$O_{2}O_{3}$，则 $O_{1}O_{2}$、$O_{1}O_{3}$、$O_{2}O_{3}$ 必过 $A$、$B$、$C$。$\therefore \angle O_{1}AB=\angle O_{1}BA=\angle PBO_{3}=\angle BPO_{3}$，$\therefore AO_{1} \parallel PO_{3}$，同理，$AO_{2} \parallel QO_{3}$，$\therefore P$、$O_{3}$、$Q$ 三点共线，$\therefore PQ$ 为 $\odot O_{3}$ 的直径。
+
+% <<<PART_END>>>

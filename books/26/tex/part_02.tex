@@ -1,0 +1,1084 @@
+% <<<PART_START>>> book=25 part=part_02 pdf=33-61
+\[
+|(l\alpha - m_l) - (k\alpha - m_k)| < \frac{1}{n},
+\]
+即
+\[
+|(l - k)\alpha - (m_l - m_k)| < \frac{1}{n}.
+\]
+置 $a = l - k$，$b = m_l - m_k$，它们都是整数，并且 $0 < a = l - k \leqslant l \leqslant n$，还使得
+\[
+|a\alpha - b| < \frac{1}{n}.
+\]
+用正数 $a$ 去除上式的两边，这就证得了：
+\[
+\left|\alpha - \frac{b}{a}\right| < \frac{1}{na}.
+\]
+由于 $a \geqslant 1$，故有 $\left|\alpha - \dfrac{b}{a}\right| < \dfrac{1}{n}$，我们可以把 $n$ 取得充分大，以使 $\dfrac{1}{n}$ 足够小；不等式 $a \leqslant n$ 表明，可以控制有理数 $\dfrac{b}{a}$ 的分母不致过大。从这两个意义上来说，我们已经实现了用比较简单的分数来比较精确地逼近一个实数。
+
+\zxswsec{六、不定方程}
+
+从一个具体的例子谈起。
+
+“百钱买百鸡”是我国古代《张丘建算经》中的名题。用现代汉语叙述乃是：
+
+\textbf{[例 1]}\quad 小鸡一元钱三只，母鸡三元钱一只，公鸡五元钱一只。用一百元钱去买一百只鸡，问小鸡、母鸡、公鸡各买几只？
+
+\textbf{解}\quad 用 $x$、$y$、$z$ 分别代表小鸡、母鸡、公鸡的只数，根据题设条件，容易写出下面两个方程式
+\begin{align}
+x + y + z &= 100, \tag{1}\\
+\frac{1}{3}x + 3y + 5z &= 100. \tag{2}
+\end{align}
+在这里，未知数的数目比方程式的数目多 $1$。这里，我们是要寻求它们的非负整数解，而不是一般的解。
+
+用 $3$ 去乘(2)式的两边，从所得结果中减去(1)式，得
+\[
+8y + 14z = 200,
+\]
+这也就是
+\begin{equation}
+4y + 7z = 100, \tag{3}
+\end{equation}
+这样就消去了一个未知量 $x$。由(3)式可以得出
+\begin{equation}
+7z = 4(25 - y). \tag{4}
+\end{equation}
+由(4)式可见 $7 \mid 4(25 - y)$。但是，$7$ 为素数，且除不尽 $4$，故有 $7 \mid (25 - y)$。即有整数 $t$，使 $25 - y = 7t$。这样一来，应有
+\[
+\begin{aligned}
+y &= 25 - 7t,\\
+z &= 4t,
+\end{aligned}
+\]
+我们需要的是非负整数解，故必须 $0 \leqslant t < \dfrac{25}{7}$，即 $t$ 只能取如下四个整数值：$0, 1, 2, 3$，对应的四组解是
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$t$ & $x$ & $y$ & $z$ \\
+\hline
+$0$ & $75$ & $25$ & $0$ \\
+\hline
+$1$ & $78$ & $18$ & $4$ \\
+\hline
+$2$ & $81$ & $11$ & $8$ \\
+\hline
+$3$ & $84$ & $4$ & $12$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+“百钱买百鸡”提供了所谓不定方程的比较简单的例子。不定方程乃是指未知数的数目多于方程的数目，而且未知数须受某种限制（如整数，正整数或有理数等）的方程。关于不定方程，在我国古代有过丰富的研究，“百钱买百鸡”仅是这种研究成果之一例。
+
+\textbf{[例 2]}\quad 证明：方程
+\begin{equation}
+x^2 + y^2 + z^2 = 2xyz \tag{5}
+\end{equation}
+除 $x = y = z = 0$ 而外，无其他整数解。
+
+\textbf{证明}\quad 若三整数 $x$、$y$、$z$ 适合方程(5)。这时，(5)式的右边为偶数，从而 $x^2 + y^2 + z^2$ 也为偶数；这样，就立即排除了 $x$、$y$、$z$ 三个都是奇数，以及其中是两偶一奇的情况。这是因为，在这两种情况下，$x^2 + y^2 + z^2$ 显然都是奇数。我们说：两奇一偶的情况也不能出现。这是因为，假设 $x = 2k$，$y = 2m + 1$，$z = 2n + 1$，其中 $k$，$m$ 和 $n$ 都是整数，于是
+\[
+x^2 + y^2 + z^2 = 4k^2 + 4m^2 + 4n^2 + 4m + 4n + 1 + 1,
+\]
+从而
+\[
+x^2 + y^2 + z^2 \equiv 2 \pmod{4}.
+\]
+可是，(5)式的右边
+\[
+2xyz \equiv 4kyz \equiv 0 \pmod{4},
+\]
+于是(5)式自然不能成立了。这就是说，只须考察 $x$、$y$、$z$ 都是偶数的情况。设
+\begin{equation}
+x = 2x_1, \quad y = 2y_1, \quad z = 2z_1, \tag{6}
+\end{equation}
+其中 $x_1$、$y_1$、$z_1$ 都是整数。将(6)式代入(5)式，并化简，得
+\begin{equation}
+x_1^2 + y_1^2 + z_1^2 = 4x_1y_1z_1. \tag{7}
+\end{equation}
+重复同样的推理过程，可以说明 $x_1$、$y_1$、$z_1$ 都是偶数。设
+\begin{equation}
+x_1 = 2x_2, \quad y_1 = 2y_2, \quad z_1 = 2z_2, \tag{8}
+\end{equation}
+其中 $x_2$，$y_2$，$z_2$ 均为整数。将(8)式代入(7)式，并化简，得
+\[
+x_2^2 + y_2^2 + z_2^2 = 8x_2y_2z_2,
+\]
+\[
+\cdots\cdots
+\]
+
+这种处理可以无止境地进行下去，这就表明：整数 $x$、$y$ 和 $z$ 中都包含着无穷多个因子 $2$。这只在 $x = y = z = 0$ 时才有可能。
+
+至于 $x = y = z = 0$ 适合方程(5)，那是明显的。
+
+例 2 是一个最特殊、最简单的题目。一般来说，决定一个不定方程有没有整数解，决非易事，其复杂性由所谓希尔伯特第十问题及其解决的过程可见。1900年，德国大数学家希尔伯特（David Hilbert）提出了著名的二十三个数学问题。其中的第十个问题是：是不是可以设计一种算法，一种计算的步骤，来决定一个任意指定的整系数的多项式方程是否具有整数解？问题的回答是否定的，这个答案是经过了很长一段时间才获得的、它是积累了美国数学家鲁宾逊（1952）、戴维斯（1953）、普特曼（1961）和年青的苏联数学家马蒂加斯维克（1970）等人努力的结果。据报道，在证明的过程中，在技巧上巧妙地使用了“孙子定理”（又称中国剩余定理）、“斐波那契数”和“佩尔方程”的一些理论。
+
+下一节，我们正好要来讨论佩尔（Pell）方程。佩尔方程是一种特殊类型的二元二次不定方程，在讨论它的过程中，我们反复地用到了抽屉原则。
+
+\zxswsec{七、佩尔方程}
+
+考察不定方程
+\begin{equation}
+x^2 - dy^2 = 1, \tag{1}
+\end{equation}
+其中 $d$ 为正整数。如果 $d$ 是某一整数 $p$ 的平方，即 \zxswerrata{$d = p^3$}{原书此处误植为 $p^3$，应为 $p^2$。}，则方程(1)可以写为
+\begin{equation}
+(x - py)(x + py) = 1. \tag{2}
+\end{equation}
+当 $x$、$y$ 为方程(1)的整数解时，$x - py$ 和 $x + py$ 都是整数，故由(2)式推出
+\[
+\begin{cases}
+x - py = 1,\\
+x + py = 1,
+\end{cases}
+\qquad \text{和} \qquad
+\begin{cases}
+x - py = -1,\\
+x + py = -1.
+\end{cases}
+\]
+由此推得
+\[
+\begin{cases}
+x = 1,\\
+y = 0,
+\end{cases}
+\qquad \text{和} \qquad
+\begin{cases}
+x = -1,\\
+y = 0.
+\end{cases}
+\]
+所以，当 $d$ 是一平方数时，方程(1)只有整数解 $(1, 0)$ 和 $(-1, 0)$。
+
+在 $d$ 不等于某一自然数的平方的条件下，方程(1)称为佩尔方程。读者自然要问，佩尔方程除了显然的解 $(1, 0)$ 和 $(-1, 0)$ 之外，还有没有其他的整数解？
+
+答案是肯定的。
+
+本节通过初等但冗长的计算和推理，证明佩尔方程有无穷多整数解，并求出它的全部整数解的表达式。
+
+\textbf{定理一}\quad 当 $d$ 不是某一自然数的平方数时，有无穷多对整数 $(x_i, y_i)$，适合
+\[
+|x_i^2 - dy_i^2| < 2\sqrt{d} + 1, \quad (i = 1, 2, 3, \cdots)
+\]
+
+\textbf{证明}\quad 首先，由于 $d$ 是一个非平方的整数，由第五节的定理一得知，$\sqrt{d}$ 是一个无理数。依第五节的定理三，对于任意给定的自然数 $n_1$，有一对整数 $(x_1, y_1)$，使
+\[
+|x_1 - \sqrt{d}y_1| < \frac{1}{n_1},
+\]
+其中 $1 \leqslant y_1 \leqslant n_1$，因此
+\[
+\begin{aligned}
+|x_1^2 - dy_1^2| &= |x_1 - \sqrt{d}y_1| \cdot |x_1 + \sqrt{d}y_1|\\
+&< \frac{1}{n_1}|x_1 + \sqrt{d}y_1|\\
+&= \frac{1}{n_1}|(x_1 - \sqrt{d}y_1) + 2\sqrt{d}y_1|\\
+&\leqslant \frac{1}{n_1}(|x_1 - \sqrt{d}y_1| + 2\sqrt{d}y_1) < \frac{1}{n_1}\left(\frac{1}{n_1} + 2\sqrt{d}y_1\right)\\
+&= \frac{1}{n_1^2} + 2\sqrt{d}\frac{y_1}{n_1} \leqslant 1 + 2\sqrt{d}.
+\end{aligned}
+\]
+由于 $\sqrt{d}$ 为无理数，$x_1 - \sqrt{d}y_1 \neq 0$，所以
+\[
+|x_1 - \sqrt{d}y_1| > 0,
+\]
+可取自然数 $n_2$ 适当大，使得
+\begin{equation}
+\frac{1}{n_2} < |x_1 - \sqrt{d}y_1|, \tag{3}
+\end{equation}
+对于这个 $n_2$，又依第五节的定理三，可求得一对整数 $(x_2, y_2)$，使
+\begin{equation}
+|x_2 - \sqrt{d}y_2| < \frac{1}{n_2}, \tag{4}
+\end{equation}
+其中 $1 \leqslant y_2 \leqslant n_2$。仿前，仍可推出
+\[
+|x_2^2 - dy_2^2| < 2\sqrt{d} + 1.
+\]
+由(3)式和(4)式，知
+\[
+|x_1 - \sqrt{d}y_1| > |x_2 - \sqrt{d}y_2|.
+\]
+续行此法以至无穷，可知有 $(x_i, y_i)$，使得：
+\[
+|x_i^2 - dy_i^2| < 2\sqrt{d} + 1, \qquad (i = 1, 2, 3, \cdots)
+\]
+其中 $y_i \geqslant 1$。并且，还有
+\begin{equation}
+|x_1 - \sqrt{d}y_1| > |x_2 - \sqrt{d}y_2| > |x_3 - \sqrt{d}y_3| > \cdots. \tag{5}
+\end{equation}
+由(5)式可见，只要 $i \neq j$，就有
+\[
+(x_i, y_i) \neq (x_j, y_j).
+\]
+这就是说，适合条件的整数对 $(x_i, y_i)$，$i = 1, 2, 3, \cdots$，确有无穷多，证完。
+
+\textbf{定理二}\quad 存在一个非零的整数 $k$，使不定方程
+\begin{equation}
+x^2 - dy^2 = k \tag{6}
+\end{equation}
+有无穷多整数解。
+
+\textbf{证明}\quad 由定理一得知，有无穷多对整数 $(x_i, y_i)$ 适合不等式
+\[
+-(2\sqrt{d} + 1) < x_i^2 - dy_i^2 < 2\sqrt{d} + 1, \quad (i = 1, 2, 3, \cdots)
+\]
+但是，在 $-(2\sqrt{d} + 1)$ 与 $2\sqrt{d} + 1$ 之间，只隔着有穷个整数，依原则三，在整数列
+\[
+x_1^2 - dy_1^2, \quad x_2^2 - dy_2^2, \quad x_3^2 - dy_3^2, \quad \cdots
+\]
+中，必有无穷项实际上是同一个整数，我们用 $k$ 来记它。$k$ 是一定不会等于零的，这是因为，假若 $k = 0$，将得出 $\sqrt{d}$ 为有理数。正是这个 $k$ 值，使得方程(6)有无穷多解，证完。
+
+\textbf{定理三}\quad 佩尔方程(1)除了显然解 $(\pm 1, 0)$ 之外，还有其他整数解。
+
+\textbf{证明}\quad 如果 $(x, y)$ 是方程(6)的解，显然 $(|x|, |y|)$ 也是方程(6)的解。所以，定理二实际上可以说成：存在无穷多对正整数 $(\xi_l, \eta_l)$ 和非零整数 $k$，使
+\[
+\xi_l^2 - d\eta_l^2 = k. \qquad (l = 1, 2, \cdots)
+\]
+遵照证明第四节例 2 时采用过的办法，把整数对 $(x, y)$ 按其各个坐标关于模 $|k|$ 的剩余分类，可把全部整数对分成 $|k| \times |k| = k^2$ 个互不相交的集合。无穷多个正整数对 $(\xi_l, \eta_l)$ 被分配在有限个集合之中，依抽屉原则三，一定至少有两对不同的正整数，如 $(\xi_i, \eta_i)$ 和 $(\xi_j, \eta_j)$，属于同一集合，即有
+\begin{equation}
+\left\{
+\begin{aligned}
+\xi_i &\equiv \xi_j \pmod{|k|},\\
+\eta_i &\equiv \eta_j \pmod{|k|}
+\end{aligned}
+\right\} \tag{7}
+\end{equation}
+同时成立。这时
+\[
+\begin{aligned}
+k^2 &= (\xi_i^2 - d\eta_i^2)(\xi_j^2 - d\eta_j^2)\\
+&= (\xi_i\xi_j - d\eta_i\eta_j)^2 - d(\xi_i\eta_j - \xi_j\eta_i)^2.
+\end{aligned}
+\]
+由于 $k \neq 0$，即得
+\begin{equation}
+\left(\frac{\xi_i\xi_j - d\eta_i\eta_j}{k}\right)^2 - d\left(\frac{\xi_i\eta_j - \xi_j\eta_i}{k}\right)^2 = 1. \tag{8}
+\end{equation}
+下面来证明两件事
+
+(i) $\dfrac{\xi_i\xi_j - d\eta_i\eta_j}{k}$ 和 $\dfrac{\xi_i\eta_j - \xi_j\eta_i}{k}$ 都是整数；
+
+(ii) $\dfrac{\xi_i\eta_j - \xi_j\eta_i}{k} \neq 0$。
+
+这两件事与(8)式合在一起，正好表明找到了佩尔方程的非显然解。
+
+先来证(i)。利用(7)式以及第四节中提到的同余式的性质，便可得到
+\[
+\begin{aligned}
+\xi_i\xi_j - d\eta_i\eta_j &\equiv \xi_i\xi_i - d\eta_i\eta_i \equiv \xi_i^2 - d\eta_i^2\\
+&\equiv k \equiv 0 \pmod{|k|},
+\end{aligned}
+\]
+以及
+\[
+\xi_i\eta_j - \xi_j\eta_i \equiv 0 \pmod{|k|}.
+\]
+这样就证完了(i)。再来证(ii)，假若
+\[
+\frac{\xi_i\eta_j - \xi_j\eta_i}{k} = 0,
+\]
+由此得到
+\[
+\frac{\xi_i}{\xi_j} = \frac{\eta_i}{\eta_j}.
+\]
+用 $\lambda$ 来记这个公共值，于是有
+\[
+\xi_i^2 - d\eta_i^2 = \lambda^2(\xi_j^2 - d\eta_j^2),
+\]
+此即 $k = \lambda^2 k$。由于 $k \neq 0$，故 $\lambda^2 = 1$，从而 $\lambda = \pm 1$。但因 $\xi_i$、$\xi_j$ 均为正数，只能是 $\lambda = 1$，由此得 $\xi_i = \xi_j$ 和 $\eta_i = \eta_j$，这与 $(\xi_i, \eta_i)$ 和 $(\xi_j, \eta_j)$ 是两对不同的正整数的事实相矛盾，这样就证完了(ii)。
+
+注意到(8)式，即知我们已经获得了佩尔方程的异于 $(\pm 1, 0)$ 的整数解。定理三到此证毕。
+
+下面求佩尔方程通解的表示法。
+
+\textbf{定理四}\quad 若 $(x_1, y_1)$ 和 $(x_2, y_2)$ 都是佩尔方程(1)的整数解，那么，由等式
+\begin{equation}
+x_3 + y_3\sqrt{d} = (x_1 + y_1\sqrt{d})(x_2 + y_2\sqrt{d}) \tag{9}
+\end{equation}
+所确定的整数对 $(x_3, y_3)$ 也是方程(1)的整数解。
+
+\textbf{证明}\quad 事实上，由(9)可得
+\[
+\begin{aligned}
+x_3 &= x_1x_2 + dy_1y_2,\\
+y_3 &= x_1y_2 + x_2y_1.
+\end{aligned}
+\]
+所以有
+\begin{equation}
+x_3 - y_3\sqrt{d} = (x_1 - y_1\sqrt{d})(x_2 - y_2\sqrt{d}). \tag{10}
+\end{equation}
+由(9)式和(10)式，可得
+\[
+\begin{aligned}
+x_3^2 - dy_3^2 &= (x_3 + y_3\sqrt{d})(x_3 - y_3\sqrt{d})\\
+&= (x_1 + y_1\sqrt{d})(x_1 - y_1\sqrt{d})\\
+&\quad \times (x_2 + y_2\sqrt{d})(x_2 - y_2\sqrt{d})\\
+&= (x_1^2 - dy_1^2)(x_2^2 - dy_2^2) = 1 \times 1 = 1.
+\end{aligned}
+\]
+这就证得了 $(x_3, y_3)$ 也是佩尔方程(1)的整数解，证毕。
+
+如果 $(x, y)$ 是佩尔方程(1)的整数解，并且 $x > 0$，$y > 0$，则称 $(x, y)$ 是方程(1)的正解。设 $(x_0, y_0)$ 是一切正解 $(x, y)$ 中使得数 $x + y\sqrt{d}$ 为最小的那个正解，我们有
+
+\textbf{定理五}\quad 佩尔方程的全部正解 $(x, y)$ 中的 $x$ 和 $y$，由公式
+\begin{equation}
+x + y\sqrt{d} = (x_0 + y_0\sqrt{d})^n \tag{11}
+\end{equation}
+确定（其中 $n = 1, 2, 3, \cdots$）。
+
+\textbf{证明}\quad 因为 $(x_0, y_0)$ 是方程(1)的一个正解，反复运用定理四，便可知由公式(11)确定的 $(x, y)$ 是方程(1)的正解。
+
+反过来，设 $(x, y)$ 是方程(1)的任何一个正解。因为 $x_0 \geqslant 1$，$y_0 \geqslant 1$，所以 $x_0 + y_0\sqrt{d} > x_0 \geqslant 1$，从而数列
+\begin{equation}
+x_0 + y_0\sqrt{d}, \quad (x_0 + y_0\sqrt{d})^2, \quad (x_0 + y_0\sqrt{d})^3, \quad \cdots \tag{12}
+\end{equation}
+严格上升而趋向于正无穷大。现在，由于
+\[
+x + y\sqrt{d} \geqslant x_0 + y_0\sqrt{d},
+\]
+可知 $x + y\sqrt{d}$ 一定会夹在数列(12)中的某两项之间，亦即有一自然数 $n$，使得
+\[
+(x_0 + y_0\sqrt{d})^n \leqslant x + y\sqrt{d} < (x_0 + y_0\sqrt{d})^{n+1},
+\]
+也就是
+\begin{equation}
+1 \leqslant \frac{x + y\sqrt{d}}{(x_0 + y_0\sqrt{d})^n} < x_0 + y_0\sqrt{d}. \tag{13}
+\end{equation}
+将上式中间那一项改写为
+\[
+\begin{aligned}
+&(x + y\sqrt{d})[(x_0 + y_0\sqrt{d})^{-1}]^n\\
+&= (x + y\sqrt{d})(x_0 - y_0\sqrt{d})^n,
+\end{aligned}
+\]
+并记之为 $x' + y'\sqrt{d}$。由于 $(x_0, -y_0)$ 和 $(x, y)$ 是方程(1)的整数解，反复运用定理四，可以得知 $(x', y')$ 也是方程(1)的整数解。在新的记号下，(13)式就是
+\begin{equation}
+1 \leqslant x' + y'\sqrt{d} < x_0 + y_0\sqrt{d}. \tag{14}
+\end{equation}
+在(14)式中，取倒数，得
+\begin{equation}
+0 < x_0 - y_0\sqrt{d} < x' - y'\sqrt{d} \leqslant 1. \tag{15}
+\end{equation}
+由(14)式和(15)式，可以推出
+\[
+2x' = (x' + y'\sqrt{d}) + (x' - y'\sqrt{d}) > 1 + 0 = 1,
+\]
+\[
+2y'\sqrt{d} = (x' + y'\sqrt{d}) - (x' - y'\sqrt{d}) \geqslant 1 - 1 = 0.
+\]
+由上述两式可见：$x' > 0$，$y' \geqslant 0$。如果 $y' > 0$，那么 $(x', y')$ 是方程(1)的正解，由(14)式可见，这与 $x_0$ 及 $y_0$ 为使 $x + y\sqrt{d}$ 最小的那个正解相矛盾。因此只能是 $y' = 0$；由(14)式与(15)式又得 $x' \geqslant 1 \geqslant x'$，这只能是 $x' = 1$，这也就是说(13)式的中间那一项实际上等于 $1$，即
+\[
+x + y\sqrt{d} = (x_0 + y_0\sqrt{d})^n.
+\]
+定理五证完。
+
+\textbf{定理六}\quad 佩尔方程的全部整数解 $(x, y)$，由方程
+\[
+x + y\sqrt{d} = \pm(x_0 + y_0\sqrt{d})^n \qquad (n = 0, \pm 1, \pm 2, \cdots)
+\]
+所确定。
+
+这一定理的证明是很明显的。$n = 0$ 时，决定着佩尔方程的显然解 $(\pm 1, 0)$，而当 $n$ 为自然数时，
+\[
+\begin{array}{r l}
++(x_0 + y_0\sqrt{d})^n & \text{决定着方程(1)的全部正解；}\\
+-(x_0 + y_0\sqrt{d})^n & \text{决定着方程(1)的全部负解；}
+\end{array}
+\]
+当 $n$ 为负整数时，由等式
+\[
+(x_0 + y_0\sqrt{d})^n = [(x_0 + y_0\sqrt{d})^{-n}]^{-1}
+\]
+可见，$(x_0 + y_0\sqrt{d})^n$ 决定着第四象限中双曲线(1)上的全部整点，$-(x_0 + y_0\sqrt{d})^n$ 则决定着第二象限中双曲线(1)上的全部整点。
+
+最后，看一个例子：佩尔方程
+\[
+x^2 - 3y^2 = 1
+\]
+有正解 $(x_0, y_0) = (2, 1)$，按定理六，其全部整数解 $(x, y)$ 由等式
+\[
+x + y\sqrt{3} = \pm(2 + \sqrt{3})^n \quad (n = 0, \pm 1, \pm 2, \cdots)
+\]
+所确定。
+
+例如，令 $n = 4$，因为
+\[
+(2 + \sqrt{3})^4 = 97 + 56\sqrt{3},
+\]
+所以 $(97, 56)$ 就是原方程的一个整数解，这是可以直接代入原方程来验证的。
+
+\zxswsec{八、面积的重迭原则}
+
+抽屉原则又称为重迭原则。实际上，第二节中所叙述的原则一、原则二和原则三，都是最简单的重迭原则。现在，要叙述另外一种重迭原则，这就是关于面积的重迭原则。
+
+假定平面上有 $n$ 个区域（所谓区域，是指由一条平面封闭曲线所围成的内部，例如一个圆或长方形的内部都可以叫做区域），它们的面积分别是 $A_1, A_2, \cdots, A_n$。如果我们把这 $n$ 个区域按任何方式一一搬到某一个面积为 $A$ 的固定区域内部去，那末，当面积的和 $A_1 + A_2 + \cdots + A_n$ 大于 $A$ 时，至少有两个区域具有公共点。
+
+这个原则同样是很明显的，也可用反证法加以证明：假如它们搬到固定区域的内部而可以没有公共点，那么，它们的面积的和 $A_1 + A_2 + \cdots + A_n$ 顶多等于固定区域的面积 $A$，这跟假设不符合。
+
+自然，对于体积也有类似的重迭原则。
+
+现在，运用关于面积的重迭原则，来证明一个重要而有趣的定理。
+
+\zxswfig{0.34}{figures/p0044_109_635.png}{图 7}
+
+\textbf{定理一}\quad 以原点 $O$ 为对称中心，任意画一个长方形 $ABCD$（图 7）。如果这长方形的面积大于 $4$，那么，在它里面除了 $O$ 点外，一定还有其他的整点。
+
+\textbf{证明}\quad 以那些坐标为偶数的整点 $(2k, 2l)$ 为中心，作出一系列边长为 $2$ 的正方形。长方形 $ABCD$ 必定被某些这样的 $2 \times 2$ 的正方形所盖住。把这些正方形一个一个地剪下来，并把它们平行地移到和中心在 $O$ 的那个 $2 \times 2$ 的正方形 $1234$ 相重合的位置上去。自然，这时长方形 $ABCD$ 也被剪碎成好几片移到正方形 $1234$ 里面去了。
+
+注意：正方形 $1234$ 的面积等于 $4$，而长方形 $ABCD$ 的面积是大于 $4$ 的。根据面积的重迭原则，至少有两个碎片会有公共点。设一个公共点的坐标是 $(s, t)$，其中 $-1 \leqslant s \leqslant 1$，$-1 \leqslant t \leqslant 1$。这就意味着，在原来的长方形 $ABCD$ 内有一个点 $P$，它的坐标是 $(2m + s, 2n + t)$；还有一个点 $Q$，它的坐标是 $(2m' + s, 2n' + t)$（图 8）。
+
+\zxswfig{0.34}{figures/p0045_610_332.png}{图 8}
+
+考察点 $Q$ 关于原点 $O$ 的对称点 $Q'$。由于已知长方形 $ABCD$ 关于原点对称，得知 $Q'$ 必然也在此长方形内。由对称性可知 $Q'$ 的坐标是 $(-2m' - s, -2n' - t)$。既然 $P$ 和 $Q'$ 是长方形 $ABCD$ 之内的两个点，那么 $P$ 和 $Q'$ 的联线上的中点 $R$，也一定在这个长方形内。可以算出 $R$ 的两个坐标分别是
+\[
+\frac{(2m + s) + (-2m' - s)}{2} = m - m'
+\]
+和
+\[
+\frac{(2n + t) + (-2n' - t)}{2} = n - n',
+\]
+这表明 $R$ 是包含在长方形 $ABCD$ 中的一个整点，并且，$R$ 和原点 $O$ 显然是不同的，这是因为，若 $R = O$，即得 $m = m'$，$n = n'$，也就是 $P = Q$，这是不可能的。定理一证毕。
+
+定理一是数论的一个分支：“数的几何”中的一个基本定理的一个特例。如果读者希望学习这一基本定理，可参阅《格点和面积》一书（闵嗣鹤著，人民教育出版社 1964 年版）。
+
+利用定理一，我们来解决一个非常有趣的几何问题。
+
+\textbf{[例 1]}\quad 设有一座圆形的公园，中心为 $O$，半径等于 $50$ 米。以点 $O$ 为坐标原点，选取过 $O$ 的互相垂直的两条直线为坐标轴；建立平面直角坐标系。并选取单位长度为 $1$ 米，如果在圆内除 $O$ 以外的每个整点处都种上一棵小树，那么，当这些小树长得足够粗的时候，从园子的中心 $O$ 环顾四周，视线都会被树干所遮断，使人看不到园子的边缘。现在问，当树干长到多粗时，才会发生所说的这种情况？
+
+我们的答案是：当树干的半径大于 $\dfrac{1}{50}$ 米（即 $2$ 厘米）时，从点 $O$ 朝任何方向看去，视线都会被遮断；而当树干的半径小于 $\dfrac{1}{\sqrt{2501}}$ 米时，至少在一个方向上视线不会被遮断。
+
+\textbf{证明}\quad 先证答案的第一部分。我们用 $\rho$ 表示树干的半径，并设 $\rho > \dfrac{1}{50}$。显然，还必须认为 $\rho \leqslant \dfrac{1}{2}$。
+
+在圆 $O$ 中，取任一直径 $AB$（如图 9）。过 $A$ 和 $B$ 两点分别作圆 $O$ 的切线，并作两直线 $FG$ 和 $EH$ 平行于 $AB$，且与 $AB$ 的距离均为 $\rho$。这样就得到了一个长方形 $EFGH$，显然，长方形 $EFGH$ 的面积：
+
+\zxswfig{0.36}{figures/p0046_109_634.png}{图 9}
+
+\[
+100 \times 2\rho > 100 \times 2 \times \frac{1}{50} = 4.
+\]
+因此，根据定理一，在这个长方形内有一个整点 $R$。实际上，$R$ 不但在这长方形内，而且还在公园内部，对于这一点，可以证明如下：设 $R = (m, n)$，其中 $m$ 和 $n$ 均为整数。显然
+\[
+\begin{aligned}
+m^2 + n^2 &= OR^2 \leqslant OE^2\\
+&= (50)^2 + \rho^2 \leqslant (50)^2 + \frac{1}{4}.
+\end{aligned}
+\]
+由于 $m^2 + n^2$ 是一个整数，上不等式实际上是
+\[
+m^2 + n^2 \leqslant (50)^2,
+\]
+即是说，$R$ 还在公园之内。$R$ 的关于 $O$ 的对称点 $R'$ 应在此长方形内，并且也在公园之内。
+
+既然 $R$ 和 $R'$ 都是公园内的整点，这两点都不与 $O$ 重合，因此，这些点上是种了树的。很明显，以 $R$ 和 $R'$ 为中心、以 $\rho$ 为半径作出的两个小圆一定和直径 $AB$ 在 $O$ 的两边相交。这就是说，当 $\rho > \dfrac{1}{50}$ 时，$OA$ 和 $OB$ 两个方向的视线都会被树干遮断。由于直径 $AB$ 是任意作的，所以，这时站在 $O$ 点无论朝哪一个方向上看去，都将看不到公园的边界。
+
+现在证明答案的第二部分。在坐标为 $(50, 0)$ 的点 $P$ 处作圆 $O$ 的切线，在这切线上取坐标为 $(50, 1)$ 的整点 $Q$（图 10）。很明显，在线段 $OQ$ 上不再会有整点了。在圆内的整点中，离直线 $OQ$ 最近的整点是 $R(49, 1)$。作 \zxswerrata{$BS \perp OQ$}{原书此处误植为 $BS \perp OQ$，应为 $RS \perp OQ$。}。由于
+
+\zxswfig{0.36}{figures/p0047_623_698.png}{图 10}
+
+\[
+\triangle OPQ \backsim \triangle QSR,
+\]
+故有
+\[
+\frac{RQ}{QO} = \frac{RS}{QP}.
+\]
+因此
+\[
+\begin{aligned}
+RS &= QP \cdot \frac{RQ}{QO}\\
+&= 1 \cdot \frac{1}{\sqrt{(50)^2 + 1}} = \frac{1}{\sqrt{2501}}.
+\end{aligned}
+\]
+所以，当 $\rho < \dfrac{1}{\sqrt{2501}}$ 时，$R$ 那一点上的树干不会遮断 $OQ$ 方向的视线，其余整点上种的树，就更不可能干扰视线 $OQ$ 了！
+
+讨论完毕。
+
+显然，如果 $n$ 个区域的面积之和小于固定区域的面积，即
+\[
+A_1 + A_2 + \cdots + A_n < A,
+\]
+那么，把这 $n$ 个区域任意搬到固定区域内部之后，固定区域一定不能被这 $n$ 个区域完全盖住，即固定区域中至少有一个点不属于这 $n$ 个区域中的任何一个区域。
+
+用这样一个至为明显的道理，也可以去解一些有趣的题目。
+
+\textbf{[例 2]}\quad 在一个 $20 \times 25$ 的长方形中任意放进 $120$ 个 $1 \times 1$ 的小正方形。证明：在这个长方形中，一定还可以放下一个直径为 $1$ 的圆，使之不和这 $120$ 个小正方形中的任何一个相交。
+
+\textbf{解}\quad 我们用反证法来证明。假设按某一种方式放进 $120$ 个 $1 \times 1$ 的小正方形之后，再也放不进一个直径为 $1$ 的圆，我们将从中引出矛盾。
+
+从长方形 $ABCD$（图 11）的每一边剪去一个宽为 $\dfrac{1}{2}$ 的长条，余下一个 $19 \times 24$ 的长方形 $A'B'C'D'$。可以算出，长方形 $A'B'C'D'$ 的面积是 $456$。
+
+\zxswfig{0.85}{figures/part02_fig11.png}{图 11}
+
+如果 $P$ 为 $A'B'C'D'$ 内的任一点，以点 $P$ 为中心，以 $\dfrac{1}{2}$ 为半径，作一个圆，它一定会全部在长方形 $ABCD$ 之内。依假定，它一定会和某一个 $1 \times 1$ 的小正方形 $EFGH$ 互相交，这就是说，$P$ 到 $EFGH$ 的（最短）距离不超过 $\dfrac{1}{2}$。
+
+在 $EFGH$ 的四条边上各安装一个 $\dfrac{1}{2} \times 1$ 的长条：$EE_2F_1F$，$FF_2G_1G$，$GG_2H_1H$，$HH_2E_1H$；再在四个角上各安装四分之一个半径为 $\dfrac{1}{2}$ 的圆。这样便得到一个图形 $E_1E_2F_1F_2G_1G_2H_1H_2$，这个图形的面积是
+\[
+1 + 4 \times \frac{1}{2} + \frac{\pi}{4} = \frac{12 + \pi}{4}.
+\]
+由于 $P$ 到 $EFGH$ 的距离不超过 $\dfrac{1}{2}$，故 $P$ 必落入这一图形中。因为点 $P$ 是在 $A'B'C'D'$ 中任意选取的，我们便可得到这样的结论：长方形 $A'B'C'D'$ 能被 $120$ 个 $E_1E_2F_1F_2G_1G_2H_1H_2$ 那种样子的图形完全盖住。
+
+但是，这是根本不可能的！因为，一方面
+\[
+\text{$A'B'C'D'$ 的面积} = 456,
+\]
+另一方面，$120$ 个那种图形的面积的总和为
+\[
+120 \times \frac{12 + \pi}{4},
+\]
+但是
+\[
+120 \times \frac{12 + \pi}{4} < 120 \times \frac{12 + 3.2}{4} = 30 \times 15.2 = 456.
+\]
+这个矛盾表明：在长方形 $ABCD$ 中任意放进 $120$ 个 $1 \times 1$ 的正方形之后，一定还有一块空地可以放进一个直径为 $1$ 的完整的圆。
+
+\zxswsec{练\quad 习\quad 题}
+
+运用抽屉原则，解下列各题：(1～7)
+
+\textbf{1.}\quad 从全世界任选六个人，其中一定可以找出三个人来，使得他们互相都认识，或者互相都不认识。
+
+\textbf{2.}\quad 下图中画出 $3$ 行 $9$ 列共 $27$ 个小方格，将每一个小方格涂上红色或者蓝色。证明：不论如何涂色，其中必至少有两列，它们的涂色的方式相同。
+
+\zxswfig{0.55}{figures/p0051_326_349.png}{（第 2 题图）}
+
+\textbf{3.}\quad 在半径为 $1$ 的圆周上任取 $n + 1$ 个点，求证：其中至少有两个点，它们之间的距离不超过 $2\sin\dfrac{\pi}{n}$。
+
+\textbf{4.}\quad 有一个生产天平上用的铁盘的车间，由于工艺上的原因，只能控制盘子的重量在指定的 $a$ 克到 $(a + 0.1)$ 克之间。现在需要重量相差不超过 $0.005$ 克的两只铁盘来装配一架天平，问最少要有多少盘子，才能从中挑出符合要求的两只铁盘？
+
+\textbf{5.}\quad 用 $N$ 来表示平面上两个坐标都为正整数的点的一个无穷集合，求证：$N$ 中一定有两点 $(\alpha, \beta)$ 和 $(\xi, \eta)$，使得
+\[
+\alpha \leqslant \xi, \quad \beta \leqslant \eta.
+\]
+
+\textbf{6.}\quad 在平面上给出了无限多个矩形，它们顶点的直角坐标是 $(0, 0)$、$(0, m)$，$(n, 0)$，$(n, m)$，其中 $m$、$n$ 是正整数，证明：在这些矩形中，总存在两个矩形，其中的一个完全落在另一个之内。
+
+\textbf{7.}\quad 设有三个由自然数组成的数列：
+\[
+\begin{aligned}
+&a_1, a_2, \cdots, a_n, \cdots,\\
+&b_1, b_2, \cdots, b_n, \cdots,\\
+&c_1, c_2, \cdots, c_n, \cdots.
+\end{aligned}
+\]
+证明：一定存在一对正整数 $p$ 和 $q$，使得 $a_p \geqslant a_q$，$b_p \geqslant b_q$，$c_p \geqslant c_q$ 都成立。（1961 年第一届全俄数学竞赛试题）
+
+\textbf{8.}\quad 如果正整数 $n \geqslant 2$，求证和数
+\[
+1 + \frac{1}{2} + \cdots + \frac{1}{n}
+\]
+一定不是整数。
+
+\textbf{9.}\quad 证明函数 $[x]$ 的下列性质：
+
+(i) $[x] + [y] \leqslant [x + y]$；
+
+(ii) 若 $n$ 为正整数，则 $n[x] \leqslant [nx]$；
+
+(iii) 若 $n$ 为正整数，则 $\left[\dfrac{[nx]}{n}\right] = [x]$；
+
+(iv) $[2x] + [2y] \geqslant [x] + [x + y] + [y]$。
+
+\textbf{10.}\quad 若 $n$ 为正整数，求证
+\[
+[x] + \left[x + \frac{1}{n}\right] + \cdots + \left[x + \frac{n - 1}{n}\right] = [nx].
+\]
+
+\textbf{11.}\quad 证明：任何奇数的平方，关于模 $8$ 与 $1$ 同余。
+
+\textbf{12.}\quad 求证：在数列
+\[
+11, 111, 1111, \cdots
+\]
+中，没有完全平方数。
+
+\textbf{12.}\footnote{原书此处题号重印为「12.」，依前后顺序应为「13.」。}\quad 求出一个具有下述性质的自然数：个位数字为 $2$；将这个 $2$ 移到该数最高位数字的左边，得出的新数是原数的两倍。
+
+\textbf{14.}\quad 证明：
+
+(i) 一个整数能被 $3$ 整除，必须而且只须它的各位数字之和能被 $3$ 整除；
+
+(ii) 一个整数能被 $9$ 整除，必须而且只须它的各位数字之和能被 $9$ 整除。
+
+\textbf{15.}\quad 设 $3^{10000}$ 的各位数字之和为 $a$，$a$ 的各位数字之和为 $b$，$b$ 的各位数字之和为 $c$，试求出 $c$。
+
+\textbf{16.}\quad 设 $p_n = 1^n + 2^n + 3^n + 4^n$（这里 $n = 1, 2, 3, \cdots$），问对怎样的自然数 $n$，$5$ 可以整除 $p_n$？
+
+运用抽屉原则，并结合剩余类的方法，解下列各题：(17～22)
+
+\textbf{17.}\quad 已知 $a_1$、$a_2$、$\cdots$、$a_7$ 是正整数，任意改变这七个数的顺序后记为 $b_1, b_2, \cdots, b_7$。证明 $A = (a_1 - b_1)(a_2 - b_2)\cdots(a_7 - b_7)$ 是偶数。
+
+\textbf{18.}\quad 求证：对任一自然数，必有其某一整倍数，使之包含着 $0, 1, 2, \cdots, 9$ 中的每一个数字。
+
+\textbf{19.}\quad 对于任一 $30$ 位的整数 $M$，可以选得一个数 $X$，使能被 $1979$ 整除，且 $X$ 的最后 $30$ 位数字是 $M$。
+
+\textbf{20.}\quad 证明：对于 $n + 1$ 个不同的自然数 $a_i$，如果每一个均小于 $2n$，那么可以从中选出 $3$ 个，使其中的 $2$ 个之和等于第 $3$ 个。
+
+\textbf{21.}\quad 任给五个整数，证明从中必能选出三个，使此三数之和能被 $3$ 整除。（安徽省 1978 年中学生数学竞赛试题）
+
+\textbf{22.}\quad 设 $m$ 为任一偶数，$m$ 个整数 $a_1, a_2, \cdots, a_m$ 适合下面两条件：
+\[
+1 \leqslant a_1 \leqslant a_2 \leqslant \cdots \leqslant a_m \leqslant m, \qquad a_1 + a_2 + \cdots + a_m = 2m.
+\]
+求证：一定可以把这 $m$ 个数分为两组，使得每组中各数之和相等，即都等于 $m$。
+
+\zxswwrapr{0.30}{figures/p0053_673_385.png}{（第 23 题图）}\textbf{23.}\quad 如右图：一枚棋子放在七角棋盘的第 $0$ 格上，现依反时针方向按照下述规则来移动这颗棋子：第一次移动 $1$ 格，第二次移动 $2$ 格，第三次移动 $3$ 格，……，如此等等。证明：不论把棋子移动多少次，第 $2$、$4$、$5$ 号三个位置上总没有停棋的可能。
+
+\textbf{24.}\quad 设 $a_1, a_2, \cdots, a_{2n+1}$ 是 $2n + 1$ 个有理数，它们具有以下性质：从中任意取出 $2n$ 个，必能分成两组，每组中含有 $n$ 个数，且各组数字之和相等。求证：
+\[
+a_1 = a_2 = \cdots = a_{2n+1}.
+\]
+
+\textbf{25.}\quad 证明不定方程 $x^2 - 4y^2 = 3$ 没有整数解。
+
+\textbf{26.}\quad 证明不定方程
+\[
+x^2 + 1 - 3y^n = 0 \qquad \text{（$n$ 为任一自然数）}
+\]
+没有整数解。
+
+\textbf{27.}\quad 求方程组
+\[
+\begin{cases}
+x + y + z = 0,\\
+x^3 + y^3 + z^3 = -18
+\end{cases}
+\]
+的全部整数解。（1978 年全国部分省市中学生数学竞赛试题）
+
+运用面积的重迭原则，解下列各题：(28～29)
+
+\textbf{28.}\quad 把 $66$ 个直径为 $\sqrt{2}$ 的圆任意放到一个边长为 $10$ 的正方形内，求证必有两个圆有公共点。
+
+\textbf{28.}\footnote{原书此处题号重印为「28.」，依前题及解答应为「29.」。}\quad 在一个半径等于 $6$ 的圆内任意地放 $6$ 个半径为 $1$ 的小圆。证明：其中总还有一块空位置，可以完整地放下另一个半径为 $1$ 的小圆。
+
+\zxswsec{练习题解答概要}
+
+\textbf{1.}\quad 把每一个人用一个点代表。若某两个人是互相认识的，则在其“代表点”之间用红边相联；若某两人是互相不认识的，则在其“代表点”之间用蓝边相联。然后，运用第二节例 2 的结论，即可得证。
+
+\textbf{2.}\quad 每列中只有三个小方格，每个小方格只有两种不同的涂色方法，因此，每一列只可能有 $2 \times 2 \times 2 = 8$ 种不同的涂色方式。今有 $9$ 列这样的格子，根据原则一，必至少有两列的涂色方式相同。
+
+\textbf{3.}\quad 把这个圆周分成 $n$ 等份。根据原则一，至少有两个点在同一段小弧上。显然，这两点之间距离小于圆内接正 $n$ 边形的边长，即 $2\sin\dfrac{\pi}{n}$。
+
+\textbf{4.}\quad 把重量在 $a$ 克到 $(a + 0.1)$ 克的盘子，依重量来分类，使得重量不到 $(a + 0.005)$ 克的为第一类，重量不小于 $(a + 0.005)$ 克但又不到 $(a + 0.005 \times 2)$ 克的为第二类，如此等等，这样一共可分为 $20$ 类。依抽屉原则一，$21$ 个盘子中必至少有两个属于同一类中，它们的重量即相差不超过 $0.005$ 克，用它们即可装配一架天平。
+
+\textbf{5.}\quad 从 $N$ 中任取一点 $(x_0, y_0)$，把 $N$ 中的每一个点 $(x, y)$ 按照下列条件
+\begin{align*}
+&\text{(1)}\quad x > x_0, \quad y > y_0;\\
+&\text{(2)}\quad x > x_0, \quad y \leqslant y_0;\\
+&\text{(3)}\quad x \leqslant x_0, \quad y > y_0;\\
+&\text{(4)}\quad x \leqslant x_0, \quad y \leqslant y_0
+\end{align*}
+分在四个互不相交的类中。
+
+如果第(1)类中至少有 $N$ 的一个点 $(\xi, \eta)$，则取 $\alpha = x_0$，$\beta = y_0$，那么适合要求的两点 $(\alpha, \beta)$ 和 $(\xi, \eta)$ 就被找到了。同理，若第(4)类中至少有 $N$ 的一个点 $(\alpha, \beta)$，则取 $\xi = x_0$，$\eta = y_0$，适合要求的两点又被找到了。
+
+所以，只须考察 $N$ 的一切点全部在第(2)类和第(3)类中的情况。
+
+首先，把第(2)类中的点 $(x, y)$ 按下列条件：
+\[
+\begin{aligned}
+&x > x_0, &&y = 1;\\
+&x > x_0, &&y = 2;\\
+&\cdots\cdots\cdots &&\cdots\cdots\\
+&x > x_0, &&y = y_0
+\end{aligned}
+\]
+分成 $y_0$ 个更小的类。同样，再把第(3)类中的点 $(x, y)$ 按下列条件：
+\[
+\begin{aligned}
+&x = 1, &&y > y_0;\\
+&x = 2, &&y > y_0;\\
+&\cdots\cdots\cdots &&\cdots\cdots\\
+&x = x_0, &&y > y_0
+\end{aligned}
+\]
+分成 $x_0$ 个更小的类。这样一来，$N$ 中的点被分配在这 $x_0 + y_0$ 个互不相交的小类之中。$N$ 中的点的个数是无穷的，而小类的个数是有穷的，因此，按原则三，必有一个小类中含有 $N$ 中的无穷个点，显然，其中任何两个点都适合要求。
+
+\textbf{6.}\quad 试与第 5 题比较。
+
+\textbf{7.}\quad 参考第 5 题之解法。
+
+\textbf{8.}\quad 把 $1, 2, \cdots, n$ 分解为
+\[
+i = 2^{l_i} p_i \qquad (i = 1, 2, \cdots, n)
+\]
+的形式，其中 $p_i$ 为奇数，整数 $l_i \geqslant 0$。令 $l$ 是 $l_1, l_2, \cdots, l_n$ 中的最大者，$p = p_1 p_2 \cdots p_n$。设法证明 $l_1, l_2, \cdots, l_n$ 中只有一个数为 $l$，其余数均小于 $l$，于是
+\[
+2^{l - 1} p\left(1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n}\right) = \text{整数} + \frac{1}{2} \times \text{奇数},
+\]
+故 $1 + \dfrac{1}{2} + \cdots + \dfrac{1}{n}$ 必不能为整数。
+
+\textbf{9.}\quad (i) 由定义，有
+\[
+[x] \leqslant x, \quad [y] \leqslant y,
+\]
+据此，得 $[x] + [y] \leqslant x + y$。故 $[x] + [y]$ 是一个不超过 $x + y$ 的整数，自然不大于 $[x + y]$。
+
+(ii) 由(i)，用数学归纳法即得。
+
+(iii) 先设 $0 \leqslant \alpha < 1$，于是 $0 \leqslant n\alpha < n$，从而有
+\[
+\begin{aligned}
+&[n\alpha] \leqslant n\alpha < n,\\
+&0 \leqslant \frac{[n\alpha]}{n} < 1.
+\end{aligned}
+\]
+故
+\[
+\left[\frac{[n\alpha]}{n}\right] = 0 = [\alpha].
+\]
+再令 $[x] = m$，于是 $x = m + \alpha$，其中 $0 \leqslant \alpha < 1$。于是
+\[
+\begin{aligned}
+&nx = nm + n\alpha,\\
+&[nx] = nm + [n\alpha],\\
+&\frac{[nx]}{n} = m + \frac{[n\alpha]}{n}.
+\end{aligned}
+\]
+故得
+\[
+\left[\frac{[nx]}{n}\right] = \left[m + \frac{[n\alpha]}{n}\right] = m + \left[\frac{[n\alpha]}{n}\right] = m + 0 = m = [x].
+\]
+
+(iv) 令 $[x] = m$，$[y] = n$，故
+\[
+x = m + \alpha, \quad 0 \leqslant x < 1;
+\]
+\[
+y = n + \beta, \quad 0 \leqslant \beta < 1.
+\]
+于是
+\[
+\begin{aligned}
+&[x + y] = [m + n + \alpha + \beta] = m + n + [\alpha + \beta],\\
+&[2x] = [2m + 2\alpha] = 2m + [2\alpha],\\
+&[2y] = 2n + [2\beta].
+\end{aligned}
+\]
+故原不等式等价于
+\[
+[\alpha + \beta] \leqslant [2\alpha] + [2\beta],
+\]
+其中 $0 \leqslant \alpha < 1$，$0 \leqslant \beta < 1$\footnote{原书在上方 $x = m + \alpha$ 后的不等式印作「$0 \leqslant x < 1$」，系误植，应为 $0 \leqslant \alpha < 1$。}。而这个不等式是显然的。
+
+\textbf{10.}\quad 设 $[x] = m$，$x = m + \alpha$，其中 $0 \leqslant \alpha < 1$，因此
+\[
+\begin{aligned}
+&[x] = m,\\
+&\left[x + \frac{1}{n}\right] = m + \left[\alpha + \frac{1}{n}\right],\\
+&\left[x + \frac{2}{n}\right] = m + \left[\alpha + \frac{2}{n}\right],\\
+&\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\\
+&\left[x + \frac{n - 1}{n}\right] = m + \left[\alpha + \frac{n - 1}{n}\right].
+\end{aligned}
+\]
+而 $[nx] = nm + [n\alpha]$，故原等式等价于等式
+\[
+\left[\alpha + \frac{1}{n}\right] + \left[\alpha + \frac{2}{n}\right] + \cdots + \left[\alpha + \frac{n - 1}{n}\right] = [n\alpha],
+\]
+其中 $0 \leqslant \alpha < 1$，由于
+\[
+0 < \frac{1}{n} \leqslant \alpha + \frac{1}{n} < \alpha + \frac{n - 1}{n} < 1 + \frac{n - 1}{n} < 2,
+\]
+故前述等式左边每一个整数非 $0$ 即 $1$。
+
+分两种情况继续讨论。首先，若 $\alpha + \dfrac{1}{n} \geqslant 1$，则上式左边 $= n - 1$，而此时又有 $n - 1 \leqslant n\alpha < n$，故：上式右边 $= n - 1$。
+
+其次，若有自然数 $k$，使
+\[
+\alpha + \frac{k}{n} < 1, \quad \text{但} \quad \alpha + \frac{k + 1}{n} \geqslant 1.
+\]
+于是，上等式左边 $= n - k - 1$；而此时又有
+\[
+n - k - 1 \leqslant n\alpha < n - k,
+\]
+故上式右边为：$[n\alpha] = n - k - 1$。
+
+\textbf{11.}\quad 任何奇数均可表为 $2k + 1$ 的形式，其中 $k$ 为整数。因为
+\[
+(2k + 1)^2 = 4k(k + 1) + 1,
+\]
+由于 $k(k + 1)$ 可被 $2$ 整除，因此 $4k(k + 1) \equiv 0 \pmod{8}$。于是
+\[
+(2k + 1)^2 \equiv 1 \pmod{8}.
+\]
+
+\textbf{12.}\quad 假若此数列中有平方数，那么它必为奇数之平方，由前题可知，它关于模 $4$ 也与 $1$ 同余。但是，对任意大于 $2$ 的自然数 $p$，有
+\[
+\underbrace{11\cdots111}_{p \text{ 个 } 1} = \underbrace{11\cdots100}_{p - 2 \text{ 个 } 1} + 11 = \underbrace{11\cdots1}_{p - 2 \text{ 个 } 1} \times 25 \times 4 + 11,
+\]
+所以
+\[
+11\cdots11 \equiv 11 \equiv 3 \pmod{4},
+\]
+这是矛盾的。
+
+\textbf{13.}\quad 设此数为 $m$，且
+\[
+m = \underbrace{\square\cdots\square}_{s \text{ 位}} 2,
+\]
+把 $m$ 去掉个位数字 $2$ 后所得到的数记为 $a$，于是
+\[
+m = a \times 10 + 2.
+\]
+设新数为 $n$，依条件 $n = 2 \times 10^s + a$，并且 $n = 2m$，即
+\[
+\begin{aligned}
+&2 \times 10^s + a = 20 \times a + 4,\\
+&19a = 2 \times (10^s - 2).
+\end{aligned}
+\]
+由此可知，必须有 $19 \mid (10^s - 2)$，即应选取 $s$，使
+\[
+10^s \equiv 2 \pmod{19}.
+\]
+由于
+\[
+10^2 \equiv 5 \pmod{19},
+\]
+故
+\[
+\begin{aligned}
+10^4 &\equiv 25 \equiv 6 \pmod{19},\\
+10^8 &\equiv 36 \equiv -2 \pmod{19},\\
+10^{16} &\equiv 4 \pmod{19},\\
+10^{17} &\equiv 40 \equiv 2 \pmod{19}.
+\end{aligned}
+\]
+故 $s = 17$ 是一个解，所以，原数为 $105263157894736842$。
+
+\textbf{14.}\quad 只证(ii)
+
+设 $m = a_0 10^n + a_1 10^{n - 1} + \cdots + a_{n - 1} 10 + a_n$，其中 $a_0 \geqslant 1$，$0 \leqslant a_i \leqslant 9$，$i = 1, 2, \cdots, n$。
+
+由于
+\[
+10 \equiv 1 \pmod{9},
+\]
+故对任何正整数 $k$，有
+\[
+10^k \equiv 1 \pmod{9}.
+\]
+因此
+\[
+m \equiv a_0 + a_1 + a_2 + \cdots + a_n \pmod{9},
+\]
+故 $9 \mid m$ 必须且只须 $9 \mid (a_0 + a_1 + \cdots + a_n)$。
+
+\textbf{15.}\quad 由于 $3^2 = 9 < 10$，故
+\[
+3^{10000} = 9^{5000} < 10^{5000},
+\]
+我们知道，$10^{5000}$ 是最小的五千零一位数。可见 $3^{10000}$ 至多是一个五千位数，所以
+\[
+\begin{aligned}
+&a \leqslant 9 \times 5000 = 45000 < 99999,\\
+&b < 5 \times 9 = 45 < 99,\\
+&c < 2 \times 9 = 18,
+\end{aligned}
+\]
+由于 $3^{10000}$ 可被 $9$ 整除，因此，反复用 14 题(ii)之结果，得知 $c$ 是一个能被 $9$ 整除的正数，故只能是 $c = 9$。
+
+\textbf{16.}\quad 由于 $3 \equiv -2 \pmod{5}$，$4 \equiv -1 \pmod{5}$，故
+\[
+p_n \equiv 1^n + 2^n + (-2)^n + (-1)^n \pmod{5}.
+\]
+当 $n$ 为奇数的时候，显然 $p_n \equiv 0 \pmod{5}$。今设 $n$ 为偶数：$n = 2s$，此时
+\[
+p_{2s} \equiv 2(1 + 2^{2s}) \equiv 2(1 + 4^s) \equiv 2(1 + (-1)^s) \pmod{5},
+\]
+由此可见，当 $s$ 为奇数时，$5 \mid p_{2s}$；当 $s$ 为偶数时，
+\[
+p_{2s} \equiv 4 \pmod{5}.
+\]
+综合上两结果，可知当 $n$ 不是 $4$ 的整倍数时，$5 \mid p_n$。
+
+\textbf{17.}\quad 七个数分成奇数、偶数两类时，按原则二，必有一类至少有四个数。因而，在乘积 $A$ 的七个因数中，至少有一个因数，它的相减的两数在同一类中（即同奇偶），这一因数即是偶数，从而可推知 $A$ 为偶数。
+
+\textbf{18.}\quad 令 $A = 1234567890$，考察数列
+\[
+A, \quad AA, \quad AAA, \quad AAAA, \quad \cdots, \quad \underbrace{AA\cdots A}_{m + 1 \text{ 个}}
+\]
+于是，对任何自然数 $m$，上数列中必至少有两数属于关于模 $m$ 的同一剩余类。而这两数之差，即为 $m$ 的整倍数，它包含 $0, 1, 2, \cdots, 9$ 中每一数字。
+
+\textbf{19.}\quad 考察数列 $\{m_i\}$：
+\[
+m_1 = M, \; m_2 = MM, \; \cdots, \; M_i = \underbrace{MM\cdots M}_{i \text{ 个}}, \; \cdots, \; M_{1979} = \underbrace{MM\cdots M}_{1979 \text{ 个}}.
+\]
+上述 $1979$ 个数中，假若有一为 $1979$ 的倍数，那么结论便得证了；如果无一被 $1979$ 整除，则必有两数，它们关于模 $1979$ 同余（设为 $M_k, M_l$，并设 $k > l$）。那么 $1979 \mid (M_k - M_l)$，其中
+\[
+M_k - M_l = \underbrace{MM\cdots M}_{k - l \text{ 个}}\underbrace{00\cdots00}_{30l \text{ 个}},
+\]
+把 $M_k - M_l$ 的尾数的 $30l$ 个零截去，又得一新数 $X$，可以证明 $X$ 具有所要求的性质。这是因为 $1979 \mid (M_k - M_l)$，即 $1979 \mid X \times 10^{30l}$，而 $1979$ 与 $10^{30l}$ 互素，故 $1979 \mid X$。
+
+\textbf{20.}\quad 不妨设这 $n + 1$ 个自然数已排成上升数列：
+\[
+a_0 < a_1 < a_2 < \cdots < a_n.
+\]
+令 $b_i = a_i - a_0$（其中 $i = 1, 2, \cdots, n$）。那么，显然有
+\[
+0 < b_1 < b_2 < \cdots < b_n < a_n < 2n.
+\]
+考察 $2n$ 个自然数：$a_1, a_2, \cdots, a_n, b_1, b_2, \cdots, b_n$。显然它们都小于 $2n$。由原则一，其中必有两数相等，即有 $a_k = b_l$。于是有 $a_l = a_0 + a_k$，并由此可知 $l \neq k$。故三个不同的数 $a_0, a_k, a_l$ 符合题目要求。
+
+\textbf{21.}\quad 如果在以 $3$ 为模的三个不同的剩余类中，每一类都有这五个整数中的某些数，那么从各类都抽一个数出来，三数之和当然能被 $3$ 整除。若五个整数只分布在两个剩余类中，那么根据原则二，必有一类中至少含三个整数，而此三数之和必定是 $3$ 的整倍数。
+
+\textbf{22.}\quad 令
+\[
+s_1 = a_1, \quad s_2 = a_1 + a_2, \quad \cdots, \quad s_m = a_1 + a_2 + \cdots + a_m = 2m,
+\]
+又作一整数 $(a_1 - a_m)$，考察下列 $m + 1$ 个整数
+\[
+s_1, s_2, \cdots, s_m, (a_1 - a_m),
+\]
+根据抽屉原则，它们之中一定有两个数关于模 $m$ 同余。分两种情况来讨论。
+
+(1) 如果有整数足标 $i, j$ 适合 $1 \leqslant i < j \leqslant m$ 并使得 $s_j \equiv s_i \pmod{m}$，即
+\[
+m \mid (s_j - s_i),
+\]
+由于 $1 \leqslant (s_j - s_i) < s_j \leqslant s_m = 2m$，所以 $m \mid (s_j - s_i)$ 只能是 $s_j - s_i = m$，亦即
+\[
+a_{i + 1} + \cdots + a_j = m,
+\]
+由此可见，把 $\{a_{i + 1}, a_{i + 2}, \cdots, a_j\}$ 当成一组，余下的整数全归为另一组，那么这两组中数字之和将都是 $m$；
+
+(2) 假如某一个 $s_i$（$i = 1, 2, \cdots, m$）与 $(a_1 - a_m)$ 同余，即 $m \mid (s_i - a_1 + a_m)$，这时再细分为三种情况。
+
+(i) 如果 $i = 1$，就是 $m \mid a_m$，但因 $1 \leqslant a_m \leqslant m$，故只能是 $a_m = m$，这时两组数
+\[
+\{a_1, a_2, \cdots, a_{m - 1}\}, \quad \{a_m\}
+\]
+有相同的和数；
+
+(ii) 如果 $i = m$，这时 $s_i - a_1 + a_m = s_m - a_1 + a_m = 2m + a_m - a_1$，而 $m \mid (2m + a_m - a_1)$ 相当于 $m \mid (a_m - a_1)$，但因 $0 \leqslant a_m - a_1 < a_m \leqslant m$，故只能是 $a_m - a_1 = 0$，即 $a_1 = a_m$，由题设条件知
+\[
+a_1 = a_2 = \cdots = a_m = 2,
+\]
+这时从中任取 $\dfrac{m}{2}$ 个数为一组，其余 $\dfrac{m}{2}$ 个数为另一组，显然这两组数的和相等；
+
+(iii) 设 $2 \leqslant i \leqslant m - 1$，于是
+\[
+s_i - a_1 + a_m = a_2 + \cdots + a_i + a_m,
+\]
+但因 $1 < a_2 + \cdots + a_i + a_m < s_m = 2m$，故只能得
+\[
+a_2 + \cdots + a_i + a_m = m,
+\]
+这时取 $\{a_2, \cdots, a_i, a_m\}$ 为一组，其余各数归为另一组，显然这两组数符合题目的要求（证完）。
+
+顺便指出，在本题中，即使 $m$ 为一奇数，只要排除 $a_1 = a_2 = \cdots = a_m = 2$ 这一极特殊的情况，本题的结论仍然是成立的。
+
+\textbf{23.}\quad 移动 $n$ 次，共走过
+\[
+1 + 2 + 3 + \cdots + n = \frac{n(n + 1)}{2} \quad \text{（格）},
+\]
+实际上，棋子所在的位置应是此数关于模 $7$ 的余数。设
+\[
+n \equiv r \pmod{7}, \qquad 0 \leqslant r \leqslant 6,
+\]
+易证：
+\[
+\frac{n(n + 1)}{2} \equiv \frac{r(r + 1)}{2} \pmod{7}.
+\]
+对于 $r = 0, 1, 2, \cdots, 6$，直接算出停棋位置，可以发现正好不停在第 $2$、$4$、$5$ 号格。
+
+\textbf{24.}\quad 容易知道，如果 $a_1, a_2, \cdots, a_{2n + 1}$ 具有题中所描述性质，那么对任何整数 $c$，数列
+\[
+a_1 + c, \quad a_2 + c, \quad \cdots, \quad a_{2n + 1} + c
+\]
+以及
+\[
+ca_1, \quad ca_2, \quad \cdots, \quad ca_{2n + 1}
+\]
+也将具有题中所述性质。
+
+不妨设数列 $a_1, a_2, \cdots, a_{2n + 1}$ 已按从小到大的顺序排列：
+\[
+a_1 \leqslant a_2 \leqslant a_3 \leqslant \cdots \leqslant a_{2n + 1},
+\]
+由于它们都是有理数，用它们的分母的正的最小公倍数遍乘各项，得出的数列
+\[
+b_1 \leqslant b_2 \leqslant b_3 \leqslant \cdots \leqslant b_{2n + 1}
+\]
+是一整数列，并具有同一性质。将 $(-b_1)$ 加到每一项上，又得到数列
+\[
+0 \leqslant c_2 \leqslant c_3 \leqslant \cdots \leqslant c_{2n + 1},
+\]
+它仍是一整数列，还具有同一性质，可以证明，这时 $c_2, c_3, \cdots, c_{2n + 1}$ 必须全为偶数。因此，数列
+\[
+0 \leqslant \frac{c_2}{2} \leqslant \frac{c_3}{2} \leqslant \cdots \leqslant \frac{c_{2n + 1}}{2}
+\]
+为整数列，并且具有同一性质；再由此推得
+\[
+\begin{aligned}
+&0, \quad \frac{c_2}{2}, \quad \frac{c_3}{2}, \quad \cdots, \quad \frac{c_{2n + 1}}{2};\\
+&0, \quad \frac{c_2}{2^2}, \quad \frac{c_3}{2^2}, \quad \cdots, \quad \frac{c_{2n + 1}}{2^2}
+\end{aligned}
+\]
+都是偶数，这样反复推断下去，自然可知
+\[
+c_2 = c_3 = \cdots = c_{2n + 1} = 0.
+\]
+于是
+\[
+b_1 = b_2 = \cdots = b_{2n + 1},
+\]
+亦即
+\[
+a_1 = a_2 = \cdots = a_{2n + 1}.
+\]
+
+\textbf{25.}\quad 若方程 $x^2 - 4y^2 = 3$ 有整数解 $(x, y)$，那么
+\[
+x^2 \equiv 3 \pmod{4}.
+\]
+显然，$x$ 不能是偶数；再由第 11 题，任何奇数的平方关于模 $4$ 与 $1$ 同余，故知 $x$ 也不能是奇数，这是矛盾的。
+
+\textbf{26.}\quad 若方程 \zxswerrata{$x^2 + 1 = 5y^n$}{原书此处误植为 $5y^n$，应为 $3y^n$。} 有整数解 $(x, y)$，那么
+\[
+x^2 + 1 \equiv 0 \pmod{3}.
+\]
+上述同余式是不能被任何整数 $x$ 所满足的。
+
+\textbf{27.}\quad 因为有恒等式
+\[
+x^3 + y^3 + z^3 - 3xyz = (x + y + z)(x^2 + y^2 + z^2 - yz - zx - xy),
+\]
+于是，当 $x + y + z = 0$ 时，就有
+\[
+x^3 + y^3 + z^3 = 3xyz.
+\]
+但 $x^3 + y^3 + z^3 = -18$，故 $xyz = -6$，因此只能是如下六种情况：
+\[
+\left.\begin{array}{c} x \\ y \\ z \end{array}\right\}
+= \left\{
+\begin{array}{c} 1 \\ 2, \\ -3 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 1 \\ -3, \\ 2 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 2 \\ 1, \\ -3 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 2 \\ -3, \\ 1 \end{array}
+\right\}
+\left\{
+\begin{array}{c} -3 \\ 1, \\ 2 \end{array}
+\right\}
+\left\{
+\begin{array}{c} -3 \\ 2. \\ 1 \end{array}
+\right\}
+\]
+
+\textbf{28.}\quad 每一个圆的面积为 $\pi\left(\dfrac{\sqrt{2}}{2}\right)^2 = \dfrac{1}{2}\pi$，$66$ 个小圆的面积的总和为
+\[
+66 \times \frac{1}{2}\pi = 33 \times \pi = 33 \times 3.1415\cdots > 33 \times 3.1 = 102.3.
+\]
+这个数字大于正方形的面积 $10 \times 10 = 100$。由面积的重迭原则，知必有两个圆有公共点。
+
+\textbf{29.}\quad 证明的思想方法和第八节中例 2 的证法完全相同。可用反证法。假若在大圆中放下 $6$ 个小圆之后再也找不到放另外一个小圆的地方，那么 $6$ 个半径等于 $1 + 1 = 2$ 的圆将完全盖住一个半径等于 $6 - 1 = 5$ 的圆。这是不可能的，因为
+\[
+6\pi \times 2^2 = 24\pi < 25\pi = \pi \times 5^2.
+\]
+% <<<PART_END>>>

@@ -1,0 +1,436 @@
+% <<<PART_START>>> book=38 part=part_04 pdf=63-80
+
+\zxswsec{附录 I\quad 从运动微分方程导出两个守恒定律}
+
+为了建立人造地球卫星的运动微分方程，先在轨道平面上建立直角坐标系 $O\text{-}xy$，如图 I·1，其中 $O$ 为地球中心，$Ox$ 与 $Oy$ 轴互相垂直。
+
+\zxswfig{0.56}{figures/part04_p063_figI1.png}{图 I·1 轨道平面中的直角坐标系}
+
+设某时刻人造卫星处于 $W$ 点，其坐标为 $(x, y)$，此时地球对人造卫星的引力记为 $\boldsymbol{F}$。根据第二节中的万有引力定律，$\boldsymbol{F}$ 的大小为
+\[ F = \frac{\mu m}{r^2},\quad (r = |\overrightarrow{OW}| = \sqrt{x^2 + y^2}), \]
+其中 $m$ 为人造卫星的质量，$\mu$ 为地球引力常数。$\boldsymbol{F}$ 的方向是从卫星的位置 $W$ 指向地球中心 $O$，即与 $\overrightarrow{WO}$ 的方向相同，因此可将力 $\boldsymbol{F}$ 用向量的坐标形式表示如下：
+\[ \boldsymbol{F} = \left(-\frac{\mu m}{r^3} x,\ -\frac{\mu m}{r^3} y\right),\ \text{其中 } r = \sqrt{x^2 + y^2}. \tag{I$\cdot$1} \]
+设人造卫星的位置随时间 $t$ 的变化规律为
+\[ \begin{cases} x = x(t), \\ y = y(t), \end{cases} \tag{I$\cdot$2} \]
+我们知道，速度是位置关于时间的一阶导数，所以速度向量 $\boldsymbol{u}$ 的坐标形式为
+\[ \boldsymbol{u} = \left(\frac{dx}{dt},\ \frac{dy}{dt}\right), \tag{I$\cdot$3} \]
+而加速度又是位置关于时间的二阶导数，所以加速度向量 $\boldsymbol{a}$ 的坐标形式为
+\[ \boldsymbol{a} = \left(\frac{d^2 x}{dt^2},\ \frac{d^2 y}{dt^2}\right). \tag{I$\cdot$4} \]
+根据牛顿第二定律（即动力学基本定律），力等于质量与加速度之乘积，故必有
+\[ \boldsymbol{F} = m\boldsymbol{a}, \tag{I$\cdot$5} \]
+由（I·1）和（I·2）式就可得到上式在坐标轴上的投影方程，即人造卫星的运动方程：
+\[ \begin{cases} -\dfrac{\mu m}{r^3} x = m\dfrac{d^2 x}{dt^2}, \\[8pt] -\dfrac{\mu m}{r^3} y = m\dfrac{d^2 y}{dt^2}, \end{cases} \tag{I$\cdot$6} \]
+即
+\begin{gather}
+\frac{d^2 x}{dt^2} = -\frac{\mu}{r^3} x, \tag{I$\cdot$7} \\
+\frac{d^2 y}{dt^2} = -\frac{\mu}{r^3} y. \tag{I$\cdot$8}
+\end{gather}
+
+现在，我们要从这两个方程出发，直接导出两个守恒定律来。先将（I·8）式乘以 $x$，将（I·7）式乘以 $y$，然后两式相减，可得
+\[ x\frac{d^2 y}{dt^2} - y\frac{d^2 x}{dt^2} = 0, \tag{I$\cdot$9} \]
+因为根据求导数的法则可得\footnote{原书此式左端微分记号分母误印为 $dx$，应为 $dt$。}
+\[ \begin{aligned} \frac{d}{dx}\left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) &= \frac{dx}{dt}\cdot\frac{dy}{dt} + x\frac{d^2 y}{dt^2} - \frac{dy}{dt}\cdot\frac{dx}{dt} - y\frac{d^2 x}{dt^2} \\ &= x\frac{d^2 y}{dt^2} - y\frac{d^2 x}{dt^2}, \end{aligned} \]
+所以（I·9）式就是
+\[ \frac{d}{dt}\left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) = 0, \tag{I$\cdot$10} \]
+将上式积分一次就得
+\[ x\frac{dy}{dt} - y\frac{dx}{dt} = C_1, \tag{I$\cdot$11} \]
+其中 $C_1$ 是个积分常数。
+
+再将（I·7）式乘以 $\dfrac{dx}{dt}$，（I·8）式乘以 $\dfrac{dy}{dt}$，然后将两式相加，可得
+\[ \begin{aligned} \frac{dx}{dt}\cdot\frac{d^2 x}{dt^2} + \frac{dy}{dt}\cdot\frac{d^2 y}{dt^2} &= -\frac{\mu}{r^3}\left(x\frac{dx}{dt} + y\frac{dy}{dt}\right), \end{aligned} \tag{I$\cdot$12} \]
+我们知道
+\[ \begin{aligned} \frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] &= 2\frac{dx}{dt}\cdot\frac{d^2 x}{dt^2} + 2\frac{dy}{dt}\cdot\frac{d^2 y}{dt^2}, \\ \frac{d}{dt}(r^2) &= \frac{d}{dt}(x^2 + y^2) = 2x\frac{dx}{dt} + 2y\frac{dy}{dt}, \end{aligned} \]
+所以（I·12）式也就是
+
+\[ \frac{1}{2}\frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] + \frac{\mu}{2r^3}\cdot\frac{d}{dt}(r^2) = 0, \tag{I$\cdot$13} \]
+又由于
+\[ \begin{aligned} \frac{d}{dt}(r^2) &= 2r\frac{dr}{dt}, \\ \frac{\mu}{r^2}\,\frac{dr}{dt} &= \frac{d}{dt}\left(-\frac{\mu}{r}\right), \end{aligned} \]
+所以（I·13）式可进一步写成
+\[ \frac{1}{2}\frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] + \frac{d}{dt}\left(-\frac{\mu}{r}\right) = 0. \tag{I$\cdot$14} \]
+再对上式积分一次，便得
+\[ \frac{1}{2}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] - \frac{\mu}{r} = C_2, \tag{I$\cdot$15} \]
+其中 $C_2$ 也是一个积分常数。
+
+容易知道，（I·15）就是直角坐标下的能量守恒定律，因为动能
+\[ T = \frac{1}{2} m u^2 = \frac{1}{2} m\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right], \]
+而势能
+\[ V = -\frac{\mu m}{r} + \text{常数}. \]
+不过，在第四节中所列出的能量守恒定律采用极坐标的形式，因而速度 $u$ 的平方表示式应改写为
+\[ u^2 = \left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2. \tag{I$\cdot$16} \]
+
+下面我们要说明（I·10）式实际上就是面积守恒定律在直角坐标下的形式。为此在轨道平面上引入极坐标，并以 $x$ 轴为极轴，设卫星位置 $W$ 的极坐标为 $(r, \theta)$，则两个坐标间的变换关系式为
+\[ \begin{cases} x = r\cos\theta, \\ y = r\sin\theta \end{cases} \tag{I$\cdot$17} \]
+将上两式对时间求导一次，即得
+\[ \begin{cases} \dfrac{dx}{dt} = \dfrac{dr}{dt}\cos\theta - r\dfrac{d\theta}{dt}\sin\theta, \\[8pt] \dfrac{dy}{dt} = \dfrac{dr}{dt}\sin\theta + r\dfrac{d\theta}{dt}\cos\theta. \end{cases} \tag{I$\cdot$18} \]
+将（I·17）和（I·18）式代入（I·10）式，可得
+\[ \begin{aligned} &r\cdot\cos\theta\left(\frac{dr}{dt}\sin\theta + r\frac{d\theta}{dt}\cos\theta\right) \\ &\quad - r\cdot\sin\theta\left(\frac{dr}{dt}\cos\theta - r\frac{d\theta}{dt}\sin\theta\right) = C_1, \end{aligned} \]
+经整理便有
+\[ r^2\frac{d\theta}{dt} = C_1. \tag{I$\cdot$19} \]
+这就是第四节中的面积速度守恒定律。
+
+利用（I·18）式通过计算也可得到（I·16）式，这里从略。
+
+至此，我们可以说，从动力学基本定律与万有引力定律出发，就能导出卫星绕地球运动的开普勒三个定律，以及卫星运动规律。而行星绕太阳的运动规律实际上也是相同的。
+
+\zxswsec{附录 II\quad 两个不定积分的计算}
+
+\zxswsub{（一）第 23 页上的一个不定积分}
+
+\[ I_1 = \int \frac{C_1\,dr}{r^2\sqrt{2C_2 + \dfrac{2\mu}{r} - \dfrac{C_1^2}{r^2}}}, \]
+其中 $\mu, C_1, C_2$ 皆为常数。
+
+利用变量代换 $\rho = \dfrac{C_1}{r}$，就有 $d\rho = -\dfrac{C_1}{r^2}\,dr$，代入 $I_1$ 中，并对被积函数作配方，可得
+\[ I_1 = -\int\frac{d\rho}{\sqrt{2C_2 + \dfrac{2\mu}{C_1}\rho - \rho^2}} = -\int\frac{d\rho}{\sqrt{2C_2 + \left(\dfrac{\mu}{C_1}\right)^2 - \left(\rho - \dfrac{\mu}{C_1}\right)^2}}, \]
+记
+\[ C_3 = \sqrt{2C_2 + \left(\frac{\mu}{C_1}\right)^2}, \]
+这是一个常数，于是就可求出：
+\[ \begin{aligned} I_1 &= -\int\frac{d\rho}{\sqrt{C_3^2 - \left(\rho - \dfrac{\mu}{C_1}\right)^2}} = \operatorname{arc\,cos}\frac{\rho - \dfrac{\mu}{C_1}}{C_3} + C \\ &= \operatorname{arc\,cos}\frac{\dfrac{C_1}{r} - \dfrac{\mu}{C_1}}{C_3} + C, \end{aligned} \]
+其中 $C$ 为积分常数。
+
+\zxswsub{（二）第 28 页上的一个不定积分}
+
+\[ I_2 = \int \frac{d\theta}{(1 + e\cos\theta)^2}, \]
+其中 $e$ 为常数，且 $0 < e < 1$。
+
+利用分部积分公式以及一些技巧，可得
+\[ \begin{aligned} I_2 &= \int \frac{\sin^2\theta + \cos^2\theta}{(1 + e\cdot\cos\theta)^2}\,d\theta \\ &= \frac{1}{e}\int \sin\theta\cdot d\left(\frac{1}{1 + e\cos\theta}\right) + \int\frac{\cos^2\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e}\int\frac{\cos\theta}{1 + e\cos\theta}\,d\theta + \int\frac{\cos^2\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e}\int\frac{\cos\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e^2}\int\frac{1 + e\cos\theta - 1}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e^2}I_3 + \frac{1}{e^2}I_2, \end{aligned} \]
+其中，我们记 $I_3 = \displaystyle\int\frac{1}{1 + e\cos\theta}\,d\theta$，
+
+因此，我们有
+\[ I_2 = -\frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} + \frac{1}{1 - e^2}I_3, \]
+
+利用变量代换 $\tg\dfrac{\theta}{2} = t$，
+
+不难算得（其过程从略）
+\[ I_3 = \frac{2}{(1 - e^2)^{1/2}}\cdot\arctg\left[\frac{1 - e}{(1 - e^2)^{1/2}}\cdot\tg\frac{\theta}{2}\right] + C, \]
+
+因此便得
+\[ \begin{aligned} I_2 = &-\frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} \\ &+ \frac{2}{(1 - e^2)^{3/2}}\arctg\left[\frac{1 - e}{(1 - e^2)^{1/2}}\tg\frac{\theta}{2}\right] + C, \end{aligned} \]
+式中 $C$ 是积分常数。
+
+\zxswsec{附录 III\quad 有关人造卫星的若干资料}
+
+\zxswsub{（一）我国人造地球卫星一览表}
+
+\begin{center}
+\rotatebox{90}{%
+\fontsize{6.8bp}{9bp}\selectfont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+序号 & 卫星名称 & 发射日期 & \shortstack{质量\\$m$（千克）} & \shortstack{倾角\\$A$（度）} & \shortstack{周期\\$\tau$（分）} & \shortstack{近地点\\$h$（千米）} & \shortstack{远地点\\$h_2$（千米）} & \shortstack{偏心率\\$e$} & 附\qquad 注 \\
+\hline
+1 & 东方红-1 & 1970.4.24. & 173 & 68.5 & 114 & 439 & 2384 & 0.125 & \shortstack{外形为球形多面体，\\直径为 1 米} \\
+2 & 科学实验 & 1971.3.3. & 221 & 69.9 & 106 & 206 & 1826 & 0.105 & \\
+3 & & 1975.7.26. & & 69.0 & 91 & 186 & 464 & 0.021 & 1975.9.14.陨落 \\
+4 & & 1975.11.26. & & 63.0 & 91 & 173 & 483 & 0.023 & \shortstack{1975.12.29.陨落\\1975.12.2.回收密封舱} \\
+5 & & 1975.12.16. & & 69.0 & 90 & 190 & 373 & 0.014 & 1976.1.20.陨落 \\
+6 & & 1976.8.30. & & 69.2 & 109 & 199 & 2157 & 0.130 & \\
+7 & & 1976.12.7. & & 59.5 & 91 & 172 & 479 & 0.033 & \shortstack{1977.1.2.陨落\\1976.12.10.回收密封舱} \\
+8 & & 1978.1.26. & & 57.0 & 91 & 159 & 482 & 0.024 & \shortstack{1978.2.8.陨落，\\密封舱已回收} \\
+9 & & 1981.9.20. & & & & & & & \\
+10 & & 1981.9.20. & & & & & & & \shortstack{由一枚火箭同时发射\\的三颗空间物理探测卫星} \\
+11 & & 1981.9.20. & & & & & & & \\
+\hline
+\end{tabular}}
+\end{center}
+{\fontsize{8bp}{12bp}\selectfont 注：本表根据《人民日报》和《天文爱好者》1978 年第 2 期。\par}
+
+\zxswsub{（二）国外一些人造地球卫星主要参数表}
+
+\begin{center}
+\rotatebox{90}{%
+\fontsize{6.4bp}{8.4bp}\selectfont
+\setlength{\tabcolsep}{1.3pt}
+\renewcommand{\arraystretch}{1.0}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+国别 & 卫星名称 & 发射日期 & \shortstack{质量\\$m$（千克）} & \shortstack{倾角\\$A$（度）} & \shortstack{周期\\$\tau$（分）} & \shortstack{近地点\\$h_1$（千米）} & \shortstack{远地点\\$h_2$（千米）} & \shortstack{偏心率\\$e$} & 附\qquad 注 \\
+\hline
+美 & 探险者-1 & 1958.1.31. & 8.3 & 33.34 & 114.8 & 360.4 & 2531.4 & 0.140 & 美国第一颗卫星 \\
+美 & 辛卡姆-3 & 1964.8.19. & 30 & 0.10 & 1407.4 & 34191 & 36271 & 0.025 & 通讯卫星，赤道同步轨道 \\
+美 & ERTS-1 & 1972.7.23. & & 99.1 & 103.2 & 905 & 918 & 0.002 & 地球资源技术卫星 \\
+美 & 大鸟 & 1977.7.27. & $11\times 10^3$ & 96.9 & 88.4 & 158 & 241 & 0.007 & 侦察卫星 \\
+美 & ISEE-1 & 1977.10.22. & 340 & 29 & 3440 & 340 & 13800 & 0.178 & 研究电离层 \\
+美 & 子午仪 & 1977.10.28. & & 89.92 & 107.03 & 1069 & 1107 & 0.003 & 导航卫星 \\
+美 & NOSS-2 & 1977.12.8. & & 63.43 & 107.50 & 1054 & 1169 & 0.015 & 海洋测量卫星 \\
+美 & TIROS-N & 1978.10.13. & 47.7 & 98.92 & 102.13 & 849 & 864 & 0.004 & 气象卫星 \\
+美 & 天空实验室 & 1973.5.14. & $77.5\times 10^3$ & 50 & 93.1 & 427 & 440 & 0.001 & 1979.7.11.坠毁 \\
+美 & HEAO-2 & 1978.11.13. & 3150 & 23.51 & 95.08 & 523 & 542 & 0.005 & 高能天文观测卫星 \\
+苏 & 卫星-1 & 1957.10.4. & 83.54 & 65 & 96.17 & 228 & 947 & 0.052 & 人类第一颗人造地球卫星 \\
+苏 & 宇宙-949 & 1977.9.6. & & 62.8 & 89.5 & 177 & 325 & 0.011 & 30 天回收试验 \\
+苏 & 宇宙-955 & 1977.9.20. & & 81.2 & 97.5 & 630 & 641 & 0.001 & 侦察卫星 \\
+苏 & 礼炮-6 & 1977.9.29. & 18900 & 51.6 & 89.1 & 214 & 256 & 0.006 & 空间实验室 \\
+苏 & 闪电 & 1977.10.28. & & 62.8 & 735 & 428 & 40769 & 0.748 & 半同步通讯卫星 \\
+苏 & 宇宙-976 & 1978.1.10. & & 74 & 116 & 1465 & 1520 & 0.003 & 小型通讯卫星 \\
+苏 & 前进-1 & 1978.1.20. & 7020 & 51.6 & 88.7 & 173 & 256 & 0.006 & 遥控供应船 \\
+苏 & 宇宙-997 & 1978.3.23. & & 82.9 & 104.8 & 957 & 1010 & 0.004 & 导航卫星 \\
+法 & A-1 & 1965.11.26. & 38 & 34.2 & 108.6 & 526.2 & 1808.9 & 0.085 & 法国第一颗卫星 \\
+法 & EOLE-1 & 1971.8.16. & & 50.1 & 100.6 & 676 & 904 & 0.016 & \\
+日 & 大隅 & 1970.2.11. & 23.8 & 31.2 & 144.4 & 351 & 5142 & 0.263 & 日本第一颗卫星 \\
+日 & 向日葵 & 1977.6.14. & & 1.1 & 1436.2 & 35771 & 35804 & 0.0004 & 赤道同步卫星 \\
+英 & 幸运 & 1971.10.23. & 65.8 & 82.1 & 106.5 & 547 & 1532 & 0.070 & 英国第一颗卫星 \\
+\hline
+\end{tabular}}
+\end{center}
+{\fontsize{8bp}{12bp}\selectfont 注：本表根据《Space World》、《Spaceflight》（1978）等，偏心率按公式计算。\par}
+
+\zxswsub{（三）我国“东方红一号”卫星 1970 年 4 月 27 日飞经祖国和世界各大城市时间表（19:58—23:53）}
+
+\begin{zxswsmalltable}
+\fontsize{8.8bp}{14.5bp}\selectfont
+\setlength{\LTleft}{0pt plus 1fil}\setlength{\LTright}{0pt plus 1fil}
+\begin{longtable}{|c|l|c|c|}
+\hline
+\shortstack{时\quad 间\\（北京时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endfirsthead
+\hline
+\shortstack{时\quad 间\\（北京时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endhead
+\hline
+\endfoot
+19:58 & 乌兰巴托（蒙古） & 48.0 & 106.8 \\
+20:01 & 北京 & 39.9 & 116.4 \\
+ & 天津 & 39.1 & 117.2 \\
+ & 石家庄 & 38.0 & 114.5 \\
+ & 旅大 & 36.9 & 121.6 \\
+ & 济南 & 36.7 & 117.0 \\
+20:02 & 青岛 & 36.1 & 120.4 \\
+20:03 & 南京 & 32.1 & 118.8 \\
+ & 上海 & 31.2 & 121.5 \\
+ & 杭州 & 30.3 & 120.2 \\
+20:04 & 福州 & 26.0 & 119.3 \\
+20:05 & 台北 & 25.1 & 121.5 \\
+20:20 & 墨尔本（澳大利亚） & $-37.8$ & 144.9 \\
+20:52 & 圣地亚哥（智利） & $-33.5$ & $-70.7$ \\
+20:54 & 布宜诺斯艾利斯（阿根廷） & $-34.6$ & $-58.5$ \\
+21:00 & 利马（秘鲁） & $-12.1$ & $-77.0$ \\
+21:07 & 波哥大（哥伦比亚） & 4.5 & $-74.0$ \\
+21:10 & 加拉加斯（委内瑞拉） & 10.5 & $-66.5$ \\
+21:14 & 圣多明各（多米尼加） & 19.0 & $-70.0$ \\
+21:56 & 乌鲁木齐 & 43.8 & 87.8 \\
+21:57 & 拉萨 & 29.9 & 91.9 \\
+22:01 & 康开（老挝） & 19.6 & 103.2 \\
+ & 万象（老挝） & 18.0 & 102.6 \\
+ & 仰光（缅甸） & 16.8 & 96.1 \\
+22:02 & 曼谷（泰国） & 12.7 & 101.0 \\
+22:03 & 金边（柬埔寨） & 11.8 & 104.7 \\
+ & 西贡（越南） & 10.8 & 106.7 \\
+22:05 & 新加坡 & 1.1 & 103.9 \\
+22:07 & 雅加达（印尼） & $-6.4$ & 107.0 \\
+23:06 & 危地马拉城（危地马拉） & 14.6 & $-90.4$ \\
+23:08 & 墨西哥城（墨西哥） & 19.5 & $-99.0$ \\
+23:10 & 哈瓦那（古巴） & 23.0 & $-82.5$ \\
+23:17 & 华盛顿（美国） & 38.9 & $-76.5$ \\
+23:18 & 纽约（美国） & 40.7 & $-73.9$ \\
+23:53 & 卡拉奇（巴基斯坦） & 25.0 & 67.1 \\
+\end{longtable}
+\end{zxswsmalltable}
+
+注：本表根据 1970 年 4 月 27 日《人民日报》，并由《世界地图册》查得经纬度值。
+
+\zxswsub{（四）我国“东方红一号”卫星 1970 年 4 月 29 日飞经祖国和世界各大城市时间表（19:32—23:15）}
+
+\begin{zxswsmalltable}
+\fontsize{8.8bp}{14.5bp}\selectfont
+\setlength{\LTleft}{0pt plus 1fil}\setlength{\LTright}{0pt plus 1fil}
+\begin{longtable}{|c|l|c|c|}
+\hline
+\shortstack{时\quad 间\\（北京时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endfirsthead
+\hline
+\shortstack{时\quad 间\\（北京时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endhead
+\hline
+\endfoot
+19:32 & 呼和浩特 & 40.8 & 111.5 \\
+19:33 & 北京 & 39.9 & 116.4 \\
+ & 天津 & 39.1 & 117.2 \\
+ & 沈阳 & 41.6 & 123.4 \\
+ & 石家庄 & 38.0 & 114.5 \\
+ & 旅大 & 38.9 & 121.6 \\
+19:34 & 济南 & 36.7 & 117.0 \\
+ & 青岛 & 36.1 & 120.4 \\
+19:35 & 南京 & 32.1 & 118.8 \\
+ & 上海 & 31.2 & 121.5 \\
+ & 杭州 & 30.3 & 120.2 \\
+19:37 & 台北 & 25.1 & 121.5 \\
+19:53 & 墨尔本（澳大利亚） & $-37.8$ & 144.9 \\
+20:26 & 布宜诺斯艾利斯（阿根廷） & $-34.6$ & $-53.3$ \\
+21:26 & 乌鲁木齐 & 43.8 & 87.8 \\
+21:30 & 拉萨 & 29.9 & 91.1 \\
+21:33 & 康开（老挝） & 19.6 & 103.2 \\
+21:35 & 金边（柬埔寨） & 11.8 & 104.7 \\
+22:43 & 哈瓦那（古巴） & 23.0 & $-82.5$ \\
+22:51 & 纽约（美国） & 40.7 & $-73.9$ \\
+23:15 & 莫斯科（苏联） & 55.7 & 37.7 \\
+\end{longtable}
+\end{zxswsmalltable}
+
+注：本表根据 1970 年 4 月 29 日《人民日报》，并由《世界地图册》查得经纬度值。
+
+\zxswsub{（五）苏联“卫星-1号”卫星 1957 年 10 月 5 日飞经世界各大城市时间表（12:04—22:32）}
+
+\begin{zxswsmalltable}
+\fontsize{8.8bp}{14.5bp}\selectfont
+\setlength{\LTleft}{0pt plus 1fil}\setlength{\LTright}{0pt plus 1fil}
+\begin{longtable}{|c|l|c|c|}
+\hline
+\shortstack{时\quad 间\\（莫斯科时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endfirsthead
+\hline
+\shortstack{时\quad 间\\（莫斯科时间）} & 卫星飞经的城市 & \shortstack{纬\quad 度\\（度）} & \shortstack{经\quad 度\\（度）} \\
+\hline
+\endhead
+\hline
+\endfoot
+12:04 & 约翰内斯堡（南非） & $-28$ & 24 \\
+14:52 & 哈利法克斯（美国） & 44.5 & $-63.8$ \\
+16:30 & 底特律（美国） & 42.5 & $-83$ \\
+16:31 & 华盛顿（美国） & 38.9 & $-76.5$ \\
+17:41 & 广州 & 23.1 & 113.3 \\
+17:52 & 马加丹（苏联） & 59.3 & 150.7 \\
+19:16 & 加尔各答（印度） & 22.4 & 83.5 \\
+19:25 & 乌兰巴托（蒙古） & 43.0 & 106.8 \\
+20:54 & 卡拉奇（巴基斯坦） & 25.0 & 67.1 \\
+20:58 & 阿拉木图（苏联） & 42.1 & 77.0 \\
+22:32 & 巴格达（伊拉克） & 33.2 & 44.3 \\
+\end{longtable}
+\end{zxswsmalltable}
+
+注：本表根据 1957 年 10 月 6 日《人民日报》，并由《世界地图册》查得经纬度值。
+
+\zxswsub{（六）参考书目}
+
+1. 戴文赛：星际旅行，科普出版社，1958.
+
+2. 汪家訸：人造卫星的运行理论，科学出版社，1959 年.
+
+3. 紫金山天文台编：人造卫星的观测和预报，科学出版社，1960 年.
+
+4. 上海天文台编：人造地球卫星，1970 年.
+
+5. 刘林等编：人造地球卫星运动理论，科学出版社，1974 年.
+
+6. 阿西摩夫著，王涛等译：宇宙、地球和大气，科学出版社，1976 年.
+
+7. 刘步林编：数学在天文学中的运用，科学出版社，1979 年.
+
+8. 孙广楷编：谈谈空间科学技术问题，上海科技出版社，1979 年.
+
+\zxswsec{练习题}
+
+1.\quad 我国“东方红一号”卫星在近地点与远地点处的地球引力为多大？
+
+\begin{flushright}
+答\quad 1483.9 牛顿，898.2 牛顿.
+\end{flushright}
+
+2.\quad 根据附录 III 中表（一）的有关数据，确定我国“科学实验号”卫星在轨道平面内的运动规律，复算其周期，并计算卫星在近地点与远地点的速度.
+
+答\quad $\theta(t) = 3.3980t + 0.2104\sin(3.3980t)$，
+\[ \begin{aligned} r(t) &= \frac{7335}{1 + 0.1052\cos[\theta(t)]}, \\ \tau &= 105.9\ \text{分}, \\ v_1 &= 8.15\ \text{千米/秒},\quad v_2 = 6.60\ \text{千米/秒}. \end{aligned} \]
+
+3.\quad 已知月球半径为 $R_m = 1738$ 千米，质量为 $M_m = 7.3554 \times 10^{22}$ 克. 一个在地球上重量为 600 牛顿的人，如果他到了月球上去，他的重量将变成多少？月球引力常数 $g_m$ 是多少？如在月球表面附近发射月球卫星，其最小速度 $v_0$ 应有多大？
+
+答\quad 99.49 牛顿，$g_m = 1.625$ 米/秒$^2$，
+\[ v_0 = 1.68\ \text{千米/秒}. \]
+
+4.\quad 在 500 米高度的悬崖边缘上有一颗一千克质量的炮弹，它相对于地面的重力势能是多少？如果该炮弹以 9 米/秒的速度从悬崖上射出，利用能量守恒定律计算炮弹落到地面上时的速度为多大？
+
+\begin{flushright}
+答\quad $V = 4900$ 焦耳，$u = 133.79$ 米/秒.
+\end{flushright}
+
+5.\quad 月亮绕地球运动的轨道近似于圆周，月亮中心与地球中心之间的距离为 $3.844 \times 10^5$ 千米，试计算月亮绕地球运动的周期，并与实际周期 27.32 日作比较.
+
+答\quad $\tau = 39530.61$ 分 $= 27.45$ 天，
+\begin{flushright}
+误差：$0.48\%$.
+\end{flushright}
+
+6.\quad 赤道同步卫星. 要求建立一个圆形轨道的正方向赤道卫星，使从固定在地球上的人看来卫星是不动的，试求这卫星轨道的半径 $r$ 应多大？离地面有多高？（提示：这种卫星的周期应等于地球自转一周的时间，即 23 小时 56 分 4 秒.）
+
+\begin{flushright}
+答\quad $r = 42164$ 千米，$h = 35786$ 千米.
+\end{flushright}
+
+7.\quad 经度相同的两地，如纬度相差 $1^\circ$，两地距离为多少？纬度为 $31.2^\circ$ 的两地，如经度相差 $1^\circ$，两地距离为多少？
+
+\begin{flushright}
+答\quad 110.95 千米，95.11 千米.
+\end{flushright}
+
+8.\quad 设已知我国“东方红一号”卫星在 1970 年 4 月 29 日 19 时 43.8 分飞过降交点，它恰为近地点，其经度为 $134.6^\circ$，问在轨道平面内转过角度 $582^\circ$ 后，是什么时间？卫星位于何处上空？
+
+答\quad 1970 年 4 月 29 日，22 时 51.4 分；
+\[ \varphi = 38.5^\circ\ \text{（北纬）},\quad \sigma = -74.1^\circ\ \text{（西经）}, \]
+是在纽约附近.
+
+9.\quad 设已知我国“东方红一号”卫星在 1970 年 4 月 27 日 20 时 01 分，于降段飞经北京上空，卫星的近地点恰在降交点. 问从北京上空至近地点需多少时间？近地点的经度为多少？
+
+\begin{flushright}
+答\quad $t = 10.8$ 分，$\sigma_0 = 132.9^\circ$（东经）.
+\end{flushright}
+
+10.\quad 试根据附录 III 中的有关数据，计算苏联“卫星-1号”卫星在轨道平面内近地点相对于降交点的转角 $\theta_0$ 的近似值，并求其近地点的纬度值 $\varphi_0$.
+
+\begin{flushright}
+答\quad $\theta_0 = 261^\circ$，$\varphi_0 = 66.8^\circ$（北纬）.
+\end{flushright}
+
+11.\quad 已知我国“东方红一号”卫星在 1970 年 4 月 27 日 20 时 01 分在降段飞经北京上空，设卫星轨道的近地点恰在降交点，试预报两个周期内卫星将飞经世界各地哪些主要城市，并和附录 III（三）作比较.
+
+答\quad 计算结果可整理为下表：
+
+\begin{zxswsmalltable}
+\begin{longtable}{|c|c|c|c|}
+\hline
+实际时间 & 转角 & 纬度 & 经度 \\
+$t_0$（时：分） & $\theta$（度） & $\varphi$（度） & $\sigma$（度） \\
+\hline
+\endfirsthead
+\hline
+实际时间 & 转角 & 纬度 & 经度 \\
+$t_0$（时：分） & $\theta$（度） & $\varphi$（度） & $\sigma$（度） \\
+\hline
+\endhead
+\hline
+\endfoot
+20:01 & $-43.58$ & 39.90 & 116.40 \\
+20:10 & $-7.40$ & 6.83 & 130.65 \\
+20:20 & 31.66 & $-29.23$ & 143.60 \\
+20:30 & 68.93 & $-60.25$ & 171.94 \\
+20:40 & 102.73 & $-65.17$ & $-112.50$ \\
+20:50 & 132.39 & $-43.41$ & $-73.53$ \\
+21:00 & 158.48 & $-19.95$ & $-67.38$ \\
+21:10 & 182.63 & 2.44 & $-60.70$ \\
+21:20 & 207.02 & 25.00 & $-53.59$ \\
+21:30 & 233.79 & 48.65 & $-40.09$ \\
+21:40 & 264.35 & 67.80 & 5.71 \\
+21:50 & 299.01 & 54.46 & 74.84 \\
+22:00 & 336.85 & 21.46 & 96.89 \\
+22:10 & 376.01 & $-14.87$ & 109.30 \\
+22:20 & 414.25 & $-49.04$ & 127.77 \\
+22:30 & 449.60 & $-68.50$ & $-172.83$ \\
+22:40 & 480.92 & $-52.95$ & $-115.69$ \\
+22:50 & 508.31 & $-29.26$ & $-99.49$ \\
+23:00 & 532.99 & $-6.52$ & $-91.82$ \\
+23:10 & 557.01 & 15.79 & $-85.36$ \\
+23:20 & 582.60 & 39.05 & $-75.68$ \\
+23:30 & 611.53 & 61.94 & $-49.11$ \\
+23:40 & 644.58 & 64.22 & 26.09 \\
+23:50 & 681.32 & 35.56 & 61.87 \\
+24:40 & 720.31 & $-0.19$ & 75.80 \\
+\end{longtable}
+\end{zxswsmalltable}
+
+（注：表中末行时间原书印作“24:40”，照录原样。）
+
+% <<<PART_END>>>

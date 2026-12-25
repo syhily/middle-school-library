@@ -1,0 +1,305 @@
+% <<<PART_START>>> book=40 part=part_05 pdf=95-110
+\zxswsec{斐波那契数列}
+
+“某人想知道一年后一对兔子可以繁殖成几对兔子，他筑了一道围墙，把一对兔子关在里面，已知一对兔子每一个月可以生一对小兔子，而每一对小兔子生下后第二个月就可以生兔子，问一对小兔子一年后能繁殖成几对兔子？”
+
+意大利数学家列奥那多·斐波那契（Fibonacci, 1170?～1250?）在 1202 年所著的《算盘书》中有这样一个题目。他是这样解的：设一对未成熟的兔子用“$\bigcirc$”表示，一对成熟的兔子用“$\triangle$”表示，则根据条件有：
+
+\zxswfig{0.88}{figures/part05_p095_fig115.png}{图 1-15}
+
+由图 1-15 看出，到第六个月围墙内有 13 对兔子；还可看出，从第三个月开始，每个数都是它相邻的前两个数的和，按这规律可写出数列：
+\[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377.\]
+可见一年后共有兔子 377 对。
+
+这是个有限项数列。按上述规律写出的无限项数列，就是斐波那契数列。
+
+如果设 $F_0=1$，$F_1=1$，$F_2=2$，$F_3=3$，$F_4=5$，$F_5=8$，$F_6=13$，$F_7=21$，$F_8=34$，$F_9=55$，$F_{10}=89$，…则此数列应有下面的递推关系：
+\[F_{n+2}=F_{n+1}+F_n. \quad (n=0,1,\cdots)\]
+这个关系可用数学归纳法来证明，且
+\[F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right].\]
+
+\textbf{证明}\quad 当 $n=0$，$n=1$ 时，
+\[F_0=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^1-\left(\frac{1-\sqrt{5}}{2}\right)^1\right]=1,\]
+\[\begin{aligned}
+F_1&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^2-\left(\frac{1-\sqrt{5}}{2}\right)^2\right]\\
+&=\frac{1}{\sqrt{5}}\left(\frac{1+2\sqrt{5}+5-1+2\sqrt{5}-5}{4}\right)\\
+&=\frac{1}{4\sqrt{5}}\cdot 4\sqrt{5}=1.
+\end{aligned}\]
+
+当 $n=2$ 时，
+\[\begin{aligned}
+F_2&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^3-\left(\frac{1-\sqrt{5}}{2}\right)^3\right]\\
+&=\frac{1}{\sqrt{5}}\left(\frac{1+3\sqrt{5}+15+5\sqrt{5}-1+3\sqrt{5}-15+5\sqrt{5}}{8}\right)\\
+&=\frac{1}{8\sqrt{5}}\cdot 16\sqrt{5}=2,
+\end{aligned}\]
+即
+\[F_2=F_1+F_0.\]
+结论正确。
+
+假设当 $n=k$ 及 $n=k+1$ 时有
+\[F_k=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\right],\]
+\[F_{k+1}=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+2}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+2}\right],\]
+证明当 $n=k+2$ 时等式的正确性。
+\[\begin{aligned}
+F_{k+1}+F_k&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+2}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+2}\right]\\
+&\quad+\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{1+\sqrt{5}}{2}+1\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{1-\sqrt{5}}{2}+1\right)\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{3+\sqrt{5}}{2}\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{3-\sqrt{5}}{2}\right)\right]\\
+\end{aligned}\]
+\[\begin{aligned}
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{6+2\sqrt{5}}{4}\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{6-2\sqrt{5}}{4}\right)\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{1+\sqrt{5}}{2}\right)^2\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{1-\sqrt{5}}{2}\right)^2\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+3}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+3}\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{(k+2)+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{(k+2)+1}\right]\\
+&=F_{k+2}.
+\end{aligned}\]
+
+因此，当 $n=k+2$ 时，$F_{k+2}=F_{k+1}+F_k$ 成立，这也就证明了对于任何自然数 $n$，等式均成立。
+
+斐波那契数列有广泛的应用价值，从叶子在植物梗子上的排列，花朵的花瓣数，蜜蜂的繁殖，人口年龄结构的预测，优选法，直到方程论，涉及面之广，引起了科学家的密切注意和极大兴趣。美国专门出版一份《斐波那契季刊》，登载斐波那契数列在应用上的新发现及有关理论。
+
+下面，我们来看些实例：
+
+从蜜蜂的繁殖来看，蜜蜂的生长规律是很有趣的，雄蜂只有母亲，没有父亲，因为蜂后产的卵，受精的孵化为雌蜂（即工蜂或蜂后），未受精的孵化为雄蜂，人们在追溯雄蜂的祖先时，发现一只雄蜂的第 $n$ 代的祖先数目刚好就是斐波那契数列的第 $n$ 项 $F_n$。如以 $\ast$ 表示雄蜂，$\times$ 表示雌蜂，就得雄蜂的家属结构图（图 1-16）。
+
+\zxswfig{0.86}{figures/loc_p0099_033_016.png}{}
+
+雄蜂第六代的排列情况与钢琴的 13 个半音阶排列完全吻合（图 1-17）。因此音调也与斐波那契数列有关。
+
+\zxswfig{0.38}{figures/part05_p099_fig117.png}{}
+
+由斐波那契数列还可以导出一个很有用的分数数列：
+
+在 $F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right]$ 中，设 $a=\left(\frac{1+\sqrt{5}}{2}\right)$，则
+\[-\frac{1}{a}=-\frac{2}{1+\sqrt{5}}=\frac{2(1-\sqrt{5})}{4}=\frac{1-\sqrt{5}}{2}.\]
+通项公式可简写成
+\[F_n=\frac{1}{\sqrt{5}}\left[a^{n+1}-\left(-\frac{1}{a}\right)^{n+1}\right].\]
+同样
+\[F_{n+1}=\frac{1}{\sqrt{5}}\left[a^{n+2}-\left(-\frac{1}{a}\right)^{n+2}\right],\]
+则
+\[\begin{aligned}
+\frac{F_n}{F_{n+1}}&=\frac{a^{n+1}-\left(-\frac{1}{a}\right)^{n+1}}{a^{n+2}-\left(-\frac{1}{a}\right)^{n+2}}
+=\frac{a^{n+1}\left[1-\frac{(-1)^{n+1}}{a^{2n+2}}\right]}{a^{n+1}\left[a-\frac{(-1)^{n+2}}{a^{2n+3}}\right]}\\
+&=\frac{1-\frac{(-1)^{n+1}}{a^{2n+2}}}{a-\frac{(-1)^{n+2}}{a^{2n+3}}}.
+\end{aligned}\]
+
+当 $n\to\infty$ 时，$\frac{(-1)^{n+1}}{a^{2n+2}}\to 0$，$\frac{(-1)^{n+2}}{a^{2n+3}}\to 0$。
+
+于是 $\lim\limits_{n\to\infty}\dfrac{F_n}{F_{n+1}}=\dfrac{1}{a}=\dfrac{\sqrt{5}-1}{2}$。
+
+这说明当 $n$ 无限大时，斐波那契数列前后两项比的极限为黄金分割点（黄金分割后面还作专门介绍）。因此，可以作出如下的数列：
+\[\frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \frac{8}{13},\ \frac{13}{21},\ \frac{21}{34},\cdots\]
+
+当需要进行某一种试验，在试验次数已知时，就可以用这一串分数中的某一个来安排试验，这就是优选法中所谓的“分数法”。
+
+例如，某产品 1 公斤需加入某种贵重金属 30 至 60 克。由于试验范围是 $60-30=30$，根据分数数列中的 $\frac{21}{34}$，30 接近于 34，则将试验范围扩大到 30 至 64 克，以 $\frac{21}{34}$ 来安排试验。
+
+第一次试验：
+\[30+(64-30)\times\frac{21}{34}=51,\]
+加入 51 克作第一次试验。
+
+第二次试验：
+\[30+64-51=43,\]
+加入 43 克作第二次试验。
+
+比较两次试验的结果，再按照“分数法”做下去，这样只要做七次试验就能得出最好点。
+
+美国数学家吉弗在 1953 年就用“分数法”安排试验。法国数学家鲁卡斯把斐波那契数列用于研究素数的分布，效益甚好，他还构造出一种类似斐波那契数列的鲁卡斯数列：
+\[1,3,4,7,11,18,29,\cdots\]
+
+从斐波那契数列的通项公式
+\[F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right]\]
+来看是无理式形式，但斐波那契数列中的每一项都是正整数，而且，由于 $-1<\dfrac{1-\sqrt{5}}{2}<0$，因此，在计算时可由下列方法得到：当 $n$ 是奇数时，则 $n+1$ 为偶数，后面一项是小于 $1$ 大于 $0$ 的数，$F_n$ 可以取 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^{n+1}$ 的整数部分；当 $n$ 是偶数时，则 $n+1$ 为奇数，后面一项是大于 $-1$ 小于 $0$ 的数，$F_n$ 可以取 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^{n+1}$ 的整数部分再加 $1$。
+
+这就是说，后面一项 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1-\sqrt{5}}{2}\right)^{n+1}$ 是不必计算出来的。
+
+最后我们还可看到，斐波那契数列有一个基本性质，即
+\[F_0+F_1+F_2+\cdots+F_{n-2}=F_n-1.\]
+如 $F_0=F_1=1$，$F_2=2$，$F_3=3$，$F_4=5$，$F_5=8$，$F_6=13$，…可以看出：
+\[F_0+F_1+F_2+F_3+F_4=1+1+2+3+5=12;\]
+又
+\[F_6-1=13-1=12,\]
+因此，$F_0+F_1+F_2+F_3+F_4=F_6-1$。
+
+同样，对于 $n$ 为任意正整数，
+\[F_0+F_1+F_2+\cdots+F_{n-2}=F_n-1.\]
+
+\zxswsec{阿尔·卡西等式}
+
+“$1^4+2^4+3^4+\cdots+n^4=\dfrac{6n^5+15n^4+10n^3-n}{30}$。”
+
+阿尔·卡西（Al-Kāshī, ?～约 1436）是中世纪末期阿拉伯杰出数学家之一，帖木耳帝国撒马尔罕天文台创建人。他的《算术之钥》和《圆书》两部著作在数学史上有较大的影响。
+
+阿尔·卡西等式即自然数四次方和公式，它是在自然数和公式、自然数平方和公式与自然数立方和公式基础上提出来的。自然数和公式、平方和公式与立方和公式利用“点子数”（参见本书“毕达哥拉斯的点子数问题”）很容易得出，古希腊的毕达哥拉斯、尼科马克以及印度数学家阿耶波多（Arybhata, 约 476～550）都得出过。在阿尔·卡西前，阿拉伯另一位数学家阿尔·卡尔希（Al-Karkhī, ?～约 1029）也得到了以下三个公式：
+\[1+2+\cdots+n=\frac{1}{2}n(n+1), \tag{1}\]
+\[1^2+2^2+\cdots+n^2=\frac{1}{6}n(n+1)(2n+1), \tag{2}\]
+\[1^3+2^3+\cdots+n^3=\left[\frac{1}{2}n(n+1)\right]^2. \tag{3}\]
+
+利用这三个公式就不难导出自然数四次方和公式。
+
+由 $(a+b)^5=a^5+5a^4b+10a^3b^2+10a^2b^3+5ab^4+b^5$ 可得
+\[\begin{aligned}
+2^5-1^5&=5\cdot 1^4+10\cdot 1^3+10\cdot 1^2+5\cdot 1+1,\\
+3^5-2^5&=5\cdot 2^4+10\cdot 2^3+10\cdot 2^2+5\cdot 2+1,\\
+4^5-3^5&=5\cdot 3^4+10\cdot 3^3+10\cdot 3^2+5\cdot 3+1,\\
+&\cdots\cdots\cdots\cdots\\
+n^5-(n-1)^5&=5(n-1)^4+10(n-1)^3+10(n-1)^2\\
+&\quad+5(n-1)+1,\\
+(n+1)^5-n^5&=5n^4+10n^3+10n^2+5n+1.
+\end{aligned}\]
+
+等式两端分别相加，得
+\[\begin{aligned}
+(n+1)^5-1&=5(1^4+2^4+\cdots+n^4)+10(1^3+2^3+\cdots+n^3)\\
+&\quad+10(1^2+2^2+\cdots+n^2)+5(1+2+\cdots+n)+n
+\end{aligned}\]
+
+将公式 (1)、(2)、(3) 代入上式，即得
+\[\begin{aligned}
+1^4+2^4+\cdots+n^4&=\frac{1}{5}\left[(n+1)^5-1-10\cdot\frac{1}{4}n^2(n+1)^2\right.\\
+&\quad\left.-10\cdot\frac{1}{6}n(n+1)(2n+1)-5\cdot\frac{n(n+1)}{2}-n\right]\\
+&=\frac{1}{5}\left(n^5+\frac{5}{2}n^4+\frac{5}{3}n^3-\frac{1}{6}n\right)\\
+&=\frac{1}{30}(6n^5+15n^4+10n^3-n).
+\end{aligned}\]
+
+据说，阿尔·卡西曾试图用完全归纳法对他的这一公式作出证明，但未成功，现用完全归纳法证明如下：
+
+(1) 验证阿尔·卡西等式对 $n=1$ 成立：
+
+左边 $=1^4=1$，
+\[\begin{aligned}
+\text{右边}&=\frac{6\cdot 1^5+15\cdot 1^4+10\cdot 1^3-1}{30}=\frac{1}{30}(6+15+10-1)\\
+&=\frac{30}{30}=1.
+\end{aligned}\]
+左边 $=$ 右边，等式成立。
+
+(2) 假设阿尔·卡西等式对 $n=k$ 成立，
+即
+\[1^4+2^4+3^4+\cdots+k^4=\frac{6k^5+15k^4+10k^3-k}{30},\]
+证明阿尔·卡西等式对 $n=k+1$ 成立，即证明
+\[1^4+2^4+3^4+\cdots+k^4+(k+1)^4\]
+\[=\frac{1}{30}\left[6(k+1)^5+15(k+1)^4+10(k+1)^3-(k+1)\right].\]
+
+左边 $=1^4+2^4+3^4+\cdots+k^4+(k+1)^4$
+\[\begin{aligned}
+&=\frac{1}{30}(6k^5+15k^4+10k^3-k)+(k+1)^4\\
+&=\frac{1}{30}\left[(6k^5+15k^4+10k^3-k)+30(k+1)^4\right].
+\end{aligned}\]
+
+现计算 $(k+1)^5$、$(k+1)^4$ 和 $(k+1)^3$：
+\[(k+1)^5=k^5+5k^4+10k^3+10k^2+5k+1,\]
+\[(k+1)^4=k^4+4k^3+6k^2+4k+1,\]
+\[(k+1)^3=k^3+3k^2+3k+1.\]
+
+右边 $=\frac{1}{30}\left[6(k+1)^5+15(k+1)^4+10(k+1)^3-(k+1)\right]$
+\[\begin{aligned}
+&=\frac{1}{30}\big[6(k^5+5k^4+10k^3+10k^2+5k+1)\\
+&\quad+15(k^4+4k^3+6k^2+4k+1)+10(k^3+3k^2+3k+1)\\
+&\quad-(k+1)\big]\\
+&=\frac{1}{30}\big[(6k^5+15k^4+10k^3-k)+15k^4+50k^3+60k^2\\
+&\quad+31k+6+15k^4+60k^3+90k^2+60k+15+10k^3\\
+&\quad+30k^2+30k+10-k-1\big]\\
+&=\frac{1}{30}\left[(6k^5+15k^4+10k^3-k)+30k^4+120k^3+180k^2\right.\\
+&\quad\left.+120k+30\right]\\
+&=\frac{1}{30}\left[(6k^5+15k^4+10k^3-k)+30(k^4+4k^3+6k^2\right.\\
+&\quad\left.+4k+1)\right]\\
+&=\frac{1}{30}\left[(6k^5+15k^4+10k^3-k)+30(k+1)^4\right].
+\end{aligned}\]
+
+左边 $=$ 右边，
+
+于是阿尔·卡西等式对 $n=k+1$ 成立。
+
+因此，由 (1)、(2)，可知阿尔·卡西等式对于任意正整数 $n$ 都成立。
+
+\zxswsec{贝努利的幂之和问题}
+
+“当幂指数 $p$ 为正整数时，求最初 $n$ 个自然数的 $p$ 次幂之和 $s$，即求 $s=1^p+2^p+3^p+\cdots+n^p$。”
+
+显然，这是包括阿尔·卡西等式在内的自然数的任意正整数次幂的求和问题，问题及其结果最先由瑞士数学家雅各·贝努利（Jacob Bernoulli, 1654～1705）得出，发表在 1713 年出版的《猜度术》一书中。数学史上把“贝努利的幂之和”称为“贝努利数”。雅各·贝努利曾求得过开头 1000 个自然数 10 次幂的总和，结果是一个 32 位数
+\[91,409,\cdots,500.\]
+
+贝努利幂之和问题解法如下：
+
+贝努利根据二项式定理引进参数 $t$，展开 $(x+t)^k$ 和 $[x+(t-1)]^k$，得
+\[(x+t)^k=x^k+C_k^1 x^{k-1}t+C_k^2 x^{k-2}t^2+\cdots\]
+\[[x+(t-1)]^k=x^k+C_k^1 x^{k-1}(t-1)+C_k^2 x^{k-2}(t-1)^2+\cdots\]
+两式相减，得
+\[\begin{aligned}
+(x+t)^k-[x+(t-1)]^k&=C_k^1 x^{k-1}+C_k^2 x^{k-2}\left[t^2-(t-1)^2\right]\\
+&\quad-C_k^3 x^{k-3}\left[t^3-(t-1)^3\right]+\cdots
+\end{aligned} \tag{I}\]
+
+在 (I) 中，令
+\[t^2=(t-1)^2, \tag{1}\]
+\[t^3=(t-1)^3, \tag{2}\]
+\[t^4=(t-1)^4, \tag{3}\]
+\[\cdots\cdots\cdots\cdots\cdots\]
+
+则 (I) 式右边含括号的项都为零，简化为
+\[kx^{k-1}=(x+t)^k-[x+(t-1)]^k. \tag{II}\]
+
+取 $x=1,2,3,\cdots,n$，代入 (II) 式，得
+\[k\cdot 1^{k-1}=(1+t)^k-t^k,\]
+\[k\cdot 2^{k-1}=(2+t)^k-(1+t)^k,\]
+\[\cdots\cdots\cdots\cdots\cdots\]
+\[k\cdot n^{k-1}=(n+t)^k-[(n-1)+t]^k.\]
+
+设 $k-1=p$，则 $k=p+1$，$n$ 个方程即为
+\[(p+1)\cdot 1^p=(1+t)^{p+1}-t^{p+1},\]
+\[(p+1)\cdot 2^p=(2+t)^{p+1}-(1+t)^{p+1},\]
+\[\cdots\cdots\cdots\cdots\cdots\]
+\[(p+1)\cdot n^p=(n+t)^{p+1}-[(n-1)+t]^{p+1}.\]
+
+将 $n$ 个方程相加，得
+\[(p+1)\left[1^p+2^p+\cdots+n^p\right]=(n+t)^{p+1}-t^{p+1},\]
+即
+\[(p+1)\cdot s=(n+t)^{p+1}-t^{p+1},\]
+\[s=\frac{(n+t)^{p+1}-t^{p+1}}{p+1}. \tag{III}\]
+
+(III) 即为所求的贝努利幂之和，其中参数 $t$ 的 $p+1$ 次幂均由 (1)，(2)，(3)，… 确定。
+
+由 (1)
+\[t^2=t^2-2t+1,\]
+\[-2t+1=0,\quad t=\frac{1}{2};\]
+
+由 (2)
+\[t^3=t^3-3t^2+3t-1,\]
+\[3t^2-\frac{1}{2}=0,\quad t^2=\frac{1}{6};\]
+
+由 (3)
+\[t^4=t^4-4t^3+6t^2-4t+1,\]
+\[-4t^3+1-2+1=0,\quad t^3=0.\]
+
+再由 $t^5=(t-1)^5$，得 $t^4=-\dfrac{1}{30}$。
+
+这样，可继续求得 $t^5$，$t^6$，…
+
+数 $t=\frac{1}{2}$，$t^2=\frac{1}{6}$，$t^3=0$，$t^4=-\frac{1}{30}$，等等都是贝努利数。
+
+利用 $1^p+2^p+3^p+\cdots+n^p=\dfrac{(n+t)^{p+1}-t^{p+1}}{p+1}$，当 $p$ 给定时，就可得到所需的求和公式。例如：
+
+当 $p=1$ 时，有
+\[1+2+3+\cdots+n=\frac{(n+t)^2-t^2}{2}=\frac{n^2+2nt}{2}=\frac{n(n+1)}{2}.\]
+
+当 $p=2$ 时，有
+\[\begin{aligned}
+1^2+2^2+3^2+\cdots+n^2&=\frac{(n+t)^3-t^3}{3}\\
+&=\frac{n^3+3n^2t+3nt^2+t^3-t^3}{3}\\
+&=\frac{n^3+3n^2t+3nt^2}{3}\\
+&=\frac{1}{6}n(n+1)(2n+1).
+\end{aligned}\]
+
+当 $p=3$ 时，有
+\[\begin{aligned}
+1^3+2^3+3^3+\cdots+n^3&=\frac{(n+t)^4-t^4}{4}\\
+&=\frac{n^4+4n^3t+6n^2t^2+4nt^3+t^4-t^4}{4}\\
+&=\frac{n^4+2n^3+n^2}{4}=\frac{(n^2+n)^2}{4}\\
+&=\left[\frac{n(n+1)}{2}\right]^2.
+\end{aligned}\]
+
+% <<<PART_END>>>

@@ -1,0 +1,930 @@
+% <<<PART_START>>> book=03 part=part_03 pdf=46-66
+\zxswsec{五、用配方法证明等式和不等式}
+
+我们先来研究怎样应用配方法证明恒等式和条件等式。用配方法证明等式一般有下面两种情形。
+
+一是通过配方直接证明等式成立。
+
+[例 1]\quad 求证：
+\[
+\begin{aligned}
+&(a^2+b^2+c^2)(x^2+y^2+z^2)-(ax+by+cz)^2\\
+&\quad =(bx-ay)^2+(cx-az)^2+(cy-bz)^2.
+\end{aligned}
+\]
+
+\textbf{证明}
+\[
+\begin{aligned}
+\hbox{左边}={}&(a^2x^2+a^2y^2+a^2z^2+b^2x^2+b^2y^2+b^2z^2\\
+&+c^2x^2+c^2y^2+c^2z^2)-(a^2x^2+b^2y^2+c^2z^2\\
+&+2axby+2axcz+2bycz)\\
+={}&b^2x^2-2axby+a^2y^2+c^2x^2-2axcz\\
+&+a^2z^2+c^2y^2-2bycz+b^2z^2\\
+={}&(bx-ay)^2+(cx-az)^2+(cy-bz)^2.
+\end{aligned}
+\]
+$\therefore$ 左边 $=$ 右边。
+
+这个恒等式可以推广到一般情形，就是：
+\[
+\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(x_1^2+x_2^2+\cdots+x_n^2)\\
+&\quad -(a_1x_1+a_2x_2+\cdots+a_nx_n)^2\\
+&\quad =(a_1x_2-a_2x_1)^2+(a_1x_3-a_3x_1)^2+\cdots\\
+&\quad\quad +(a_{n-1}x_n-a_nx_{n-1})^2.
+\end{aligned}
+\]
+
+同样，上面这个等式也可以通过配方来加以证明。
+\[
+\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(x_1^2+x_2^2+\cdots+x_n^2)\\
+&\quad -(a_1x_1+a_2x_2+\cdots+a_nx_n)^2\\
+&\quad =(a_1^2x_1^2+a_1^2x_2^2+\cdots+a_1^2x_n^2+\cdots+a_n^2x_n^2)\\
+&\quad\quad -(a_1^2x_1^2+a_2^2x_2^2+\cdots+a_n^2x_n^2+2a_1x_1a_2x_2\\
+&\quad\quad\quad +2a_1x_1a_3x_3+\cdots+2a_{n-1}x_{n-1}a_nx_n)\\
+&\quad =(a_1^2x_2^2-2a_1x_1a_2x_2+a_2^2x_1^2)\\
+&\quad\quad +(a_1^2x_3^2-2a_1x_1a_3x_3+a_3^2x_1^2)+\cdots\\
+&\quad\quad +(a_{n-1}^2x_n^2-2a_{n-1}x_{n-1}a_nx_n+a_n^2x_{n-1}^2)\\
+&\quad =(a_1x_2-a_2x_1)^2+(a_1x_3-a_3x_1)^2+\cdots\\
+&\quad\quad +(a_{n-1}x_n-a_nx_{n-1})^2.
+\end{aligned}
+\]
+
+这个恒等式叫做拉格朗日(Lagrange)恒等式，其中 $n$ 是自然数。它是一个重要的恒等式，在不少多项式的恒等变形中常要用到它。下面我们将应用它来证明一些不等式。
+
+[例 2]\quad 已知 $\sin x+\cos x=a$，求证：
+\[
+\sin^5x+\cos^5x=\frac{a(5-a^4)}{4}.
+\]
+
+证明
+\begin{align*}
+\begin{aligned}
+&\sin^5x+\cos^5x\\
+&\quad =(\sin x+\cos x)(\sin^4x-\sin^3x\cos x\\
+&\quad\quad +\sin^2x\cos^2x-\sin x\cos^3x+\cos^4x)\\
+&\quad =a(\sin^4x+2\sin^2x\cos^2x+\cos^4x\\
+&\quad\quad -\sin^3x\cos x-\sin^2x\cos^2x-\sin x\cos^3x)\\
+&\quad =a[(\sin^2x+\cos^2x)^2-\sin x\cos x(\sin^2x\\
+&\quad\quad +\sin x\cos x+\cos^2x)]\\
+&\quad =a[1-\sin x\cos x(1+\sin x\cos x)].
+\end{aligned}\tag{1}
+\end{align*}
+\[
+\begin{aligned}
+\because\quad 2\sin x\cos x
+&=(\sin x+\cos x)^2-(\sin^2x+\cos^2x)\\
+&=(\sin x+\cos x)^2-1=a^2-1,
+\end{aligned}
+\]
+\[
+\therefore\quad \sin x\cos x=\frac{a^2-1}{2}.
+\]
+代入(1)\footnote{校订注：上一页末行原书把“$(\sin x+\cos x)^2-1$”误印为“$(\sin x-\cos x)^2-1$”，此处已按推导改正。}，得
+\[
+\begin{aligned}
+\sin^5x+\cos^5x&=a\left[1-\frac{a^2-1}{2}\left(1+\frac{a^2-1}{2}\right)\right]\\
+&=a\left(1-\frac{a^2-1}{2}\cdot\frac{a^2+1}{2}\right)=\frac{a(5-a^4)}{4}.
+\end{aligned}
+\]
+
+二是通过配方，把已知等式化成为几个实数的平方和(一般地，也可以是几个实数的偶次幂的和)等于零的形式，就是：
+\[
+a_1^2+a_2^2+\cdots+a_n^2=0.
+\]
+因为任何一个实数的平方总是不小于零，也就是
+\[
+a_1^2\geqslant0,\quad a_2^2\geqslant0,\quad \cdots,\quad a_n^2\geqslant0,
+\]
+所以，要使这个等式成立，必须使这些数同时等于零。由此得出：
+\[
+a_1=a_2=\cdots=a_n=0.
+\]
+从而就可以证得所要求的等式成立。
+
+这是证明条件等式的一种常用的方法。下面我们举几个例子来加以说明。
+
+[例 3]\quad 已知 $a, b, c, x, y, z$ 都是非零实数，并且满足条件 $a^2+b^2+c^2=x^2+y^2+z^2=ax+by+cz$，求证：
+\[
+\frac{x}{a}=\frac{y}{b}=\frac{z}{c}.
+\]
+
+\textbf{证明}　由已知条件可以得到：
+\[
+a^2+b^2+c^2+x^2+y^2+z^2-2ax-2by-2cz=0.
+\]
+就是
+\[
+(x-a)^2+(y-b)^2+(z-c)^2=0.
+\]
+因为 $a, b, c, x, y, z$ 都是实数，所以
+\[
+\begin{cases}
+x-a=0,\\
+y-b=0,\\
+z-c=0.
+\end{cases}
+\]
+由此可得：
+\[
+\begin{cases}
+x=a,\\
+y=b,\\
+z=c.
+\end{cases}
+\]
+而 $a, b, c$ 都不等于零，所以
+\[
+\frac{x}{a}=\frac{y}{b}=\frac{z}{c}.
+\]
+
+[例 4]\quad 已知 $a, b, c, d$ 都是正数，并且
+\[
+a^4+b^4+c^4+d^4=4abcd,
+\]
+求证：
+\[
+a=b=c=d.
+\]
+
+证明
+\[
+\begin{aligned}
+\because\quad &a^4+b^4+c^4+d^4=4abcd,\\
+\therefore\quad &a^4+b^4+c^4+d^4-4abcd=0.
+\end{aligned}
+\]
+把等式的左边配方，得
+\[
+a^4-2a^2b^2+b^4+c^4-2c^2d^2+d^4+2a^2b^2+2c^2d^2-4abcd=0,
+\]
+就是
+\[
+(a^2-b^2)^2+(c^2-d^2)^2+2(ab-cd)^2=0.
+\]
+\[
+\therefore\quad
+\left\{
+\begin{aligned}
+&a^2-b^2=0, &&(1)\\
+&c^2-d^2=0, &&(2)\\
+&ab-cd=0. &&(3)
+\end{aligned}
+\right.
+\]
+而 $a, b, c, d$ 都是正数。
+
+由(1)，得
+\[
+a=b,
+\]
+由(2)，得
+\[
+c=d.
+\]
+代入(3)，得
+\[
+a^2-c^2=0.
+\]
+\[
+\therefore\quad a=c.
+\]
+由此可得：
+\[
+a=b=c=d.
+\]
+
+[例 5]\quad 如果 $(z-x)^2-4(x-y)(y-z)=0$，求证：$x, y, z$ 成等差数列。
+
+证明
+\[
+\begin{aligned}
+\because\quad &(z-x)^2-4(x-y)(y-z)\\
+&\quad =z^2-2zx+x^2-4xy+4zx+4y^2-4yz\\
+&\quad =x^2+4y^2+z^2-4xy-4yz+2zx\\
+&\quad =(x-2y+z)^2,\\
+&\therefore\quad (x-2y+z)^2=0,\\
+&\therefore\quad x-2y+z=0.
+\end{aligned}
+\]
+就是
+\[
+y=\frac{x+z}{2}.
+\]
+所以 $x, y, z$ 成等差数列。
+
+[例 6]\quad 如果实数 $a_1, a_2, a_3, a_4$ 都不等于零，并且满足
+\[
+(a_1^2+a_2^2)a_4^2-2a_2(a_1+a_3)a_4+a_2^2+a_3^2=0,
+\]
+求证：$a_1, a_2, a_3$ 成等比数列，并且公比是 $a_4$。
+
+\textbf{证明}　已知等式就是：
+\[
+\begin{aligned}
+&a_1^2a_4^2+a_2^2a_4^2-2a_1a_2a_4-2a_2a_3a_4+a_2^2+a_3^2=0,\\
+&(a_1a_4-a_2)^2+(a_2a_4-a_3)^2=0.\\
+\therefore\quad &
+\begin{cases}
+a_1a_4-a_2=0,\\
+a_2a_4-a_3=0.
+\end{cases}
+\end{aligned}
+\]
+而 $a_1\neq0,\ a_2\neq0$。
+\[
+\begin{aligned}
+\therefore\quad &a_4=\frac{a_2}{a_1},\\
+&a_4=\frac{a_3}{a_2}.
+\end{aligned}
+\]
+由此可得：
+\[
+\frac{a_2}{a_1}=\frac{a_3}{a_2}=a_4.
+\]
+这就是说，$a_1, a_2, a_3$ 成等比数列，并且公比是 $a_4$。
+
+配方法还是证明不等式的重要方法。如果通过配方，可以把所要求证明的不等式转化为下列不等式：
+\[
+\begin{gathered}
+a^2\geqslant0,\\
+a_1^2+a_2^2+\cdots+a_n^2\geqslant0,\\
+a^2+k>0,\\
+a_1^2+a_2^2+\cdots+a_n^2+k>0,
+\end{gathered}
+\]
+(这里，$a, a_1, a_2, \cdots, a_n$ 都是实数，$k$ 是正实数。)
+那么，根据任何一个实数的平方不小于零这个性质，就可以证得所要求证明的不等式成立。
+
+很明显，基本不等式
+\[
+\begin{aligned}
+&a^2+b^2\geqslant2ab,\\
+&\frac{a+b}{2}\geqslant\sqrt{ab}\quad(a>0,\ b>0),\\
+&\frac{b}{a}+\frac{a}{b}\geqslant2
+\end{aligned}
+\]
+（其中第三式 $a, b$ 同号），都可以用配方法加以证明。
+
+[例 7]\quad 已知 $a^2+b^2+c^2=1,\ x^2+y^2+z^2=1$，求证：
+\[
+ax+by+cz\leqslant1.
+\]
+
+证明
+\[
+\begin{aligned}
+\because\quad &1-(ax+by+cz)\\
+&=\frac{1}{2}[2-2(ax+by+cz)]\\
+&=\frac{1}{2}(a^2+b^2+c^2+x^2+y^2+z^2-2ax-2by-2cz)\\
+&=\frac{1}{2}[(a-x)^2+(b-y)^2+(c-z)^2],\\
+&\therefore\quad 1-(ax+by+cz)\geqslant0.
+\end{aligned}
+\]
+所以
+\[
+ax+by+cz\leqslant1.
+\]
+
+[例 8]\quad 求证：$(a_1b_1+a_2b_2)^2\leqslant(a_1^2+a_2^2)(b_1^2+b_2^2)$。
+
+证明
+\[
+\begin{aligned}
+\because\quad &(a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2\\
+&\quad =a_1^2b_1^2+a_1^2b_2^2+a_2^2b_1^2+a_2^2b_2^2\\
+&\quad\quad -a_1^2b_1^2-2a_1b_1a_2b_2-a_2^2b_2^2\\
+&\quad =a_1^2b_2^2+a_2^2b_1^2-2a_1b_1a_2b_2\\
+&\quad =(a_1b_2-a_2b_1)^2,
+\end{aligned}
+\]
+\[
+\therefore\quad (a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2\geqslant0.
+\]
+所以 $(a_1b_1+a_2b_2)^2\leqslant(a_1^2+a_2^2)(b_1^2+b_2^2)$。
+
+这个不等式可以推广到一般情形，就是：
+\[
+\begin{aligned}
+&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2\\
+&\quad \leqslant(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2).
+\end{aligned}
+\]
+
+根据拉格朗日恒等式，可以得到：
+\[
+\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+&\quad -(a_1b_1+a_2b_2+\cdots+a_nb_n)^2\\
+&\quad =(a_1b_2-a_2b_1)^2+(a_1b_3-a_3b_1)^2+\cdots\\
+&\quad\quad +(a_{n-1}b_n-a_nb_{n-1})^2.
+\end{aligned}
+\]
+
+由此可得：
+\[
+\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+&\quad -(a_1b_1+a_2b_2+\cdots+a_nb_n)^2\geqslant0,
+\end{aligned}
+\]
+从而就可以证得这个不等式成立。
+
+很明显，当
+\[
+a_1b_2-a_2b_1=a_1b_3-a_3b_1=\cdots=a_{n-1}b_n-a_nb_{n-1}=0,
+\]
+就是 $\dfrac{a_1}{b_1}=\dfrac{a_2}{b_2}=\cdots=\dfrac{a_n}{b_n}$ 时，等号成立。
+
+这个不等式叫做柯西(Cauchy)不等式。它是一个著名的不等式。在初等数学和高等数学中，我们经常借助它来证明很多其他不等式。这里，只介绍怎样借助柯西不等式来证
+明一些常用的不等式。
+
+在柯西不等式中，如果用 $\sqrt{a_1}$ 代替 $a_1$，$\sqrt{a_2}$ 代替 $a_2$，$\cdots$，$\sqrt{a_n}$ 代替 $a_n$，并用 $\dfrac{1}{\sqrt{a_1}}$ 代替 $b_1$，$\dfrac{1}{\sqrt{a_2}}$ 代替 $b_2$，$\cdots$，$\dfrac{1}{\sqrt{a_n}}$ 代替 $b_n$，就可以得到不等式：
+\[
+\begin{aligned}
+&[(\sqrt{a_1})^2+(\sqrt{a_2})^2+\cdots+(\sqrt{a_n})^2]
+\left[\left(\frac{1}{\sqrt{a_1}}\right)^2\right.\\
+&\quad \left.+\left(\frac{1}{\sqrt{a_2}}\right)^2+\cdots+\left(\frac{1}{\sqrt{a_n}}\right)^2\right]\\
+&\quad \geqslant\left(\sqrt{a_1}\cdot\frac{1}{\sqrt{a_1}}+\sqrt{a_2}\cdot\frac{1}{\sqrt{a_2}}+\cdots+\sqrt{a_n}\cdot\frac{1}{\sqrt{a_n}}\right)^2,
+\end{aligned}
+\]
+就是 $(a_1+a_2+\cdots+a_n)\left(\dfrac{1}{a_1}+\dfrac{1}{a_2}+\cdots+\dfrac{1}{a_n}\right)\geqslant n^2$。
+
+这里，当 $\dfrac{\sqrt{a_1}}{\dfrac{1}{\sqrt{a_1}}}=\dfrac{\sqrt{a_2}}{\dfrac{1}{\sqrt{a_2}}}=\cdots=\dfrac{\sqrt{a_n}}{\dfrac{1}{\sqrt{a_n}}}$ 时，也就是当 $a_1=a_2=\cdots=a_n$ 时，等号成立。
+
+从上述不等式又可以得到不等式：
+\[
+\frac{n}{\dfrac{1}{a_1}+\dfrac{1}{a_2}+\cdots+\dfrac{1}{a_n}}\leqslant\frac{a_1+a_2+\cdots+a_n}{n}.
+\]
+
+这个不等式的左边是 $a_1, a_2, \cdots, a_n$ 的调和平均数，通常记作 $H(a)$，右边是 $a_1, a_2, \cdots, a_n$ 的算术平均数，通常记作 $A(a)$，所以，它就是：
+\[
+H(a)\leqslant A(a).
+\]
+这是一个重要的不等式。
+
+在柯西不等式中，如果使 $b_1=b_2=\cdots=b_n=1$，那么
+\[
+(a_1+a_2+\cdots+a_n)^2\leqslant n(a_1^2+a_2^2+\cdots+a_n^2).
+\]
+
+两边同除以 $n^2$，得
+\[
+\left(\frac{a_1+a_2+\cdots+a_n}{n}\right)^2\leqslant\frac{a_1^2+a_2^2+\cdots+a_n^2}{n}.
+\]
+两边同开平方，得
+\[
+\frac{a_1+a_2+\cdots+a_n}{n}\leqslant\sqrt{\frac{a_1^2+a_2^2+\cdots+a_n^2}{n}}.
+\]
+
+这个不等式的左边是 $a_1, a_2, \cdots, a_n$ 的算术平均数 $A(a)$，右边是 $a_1, a_2, \cdots, a_n$ 的平方平均数，通常记作 $Q(a)$，所以，它就是：
+\[
+A(a)\leqslant Q(a).
+\]
+
+这也是一个重要的不等式。很多不等式的证明可以借助这两个不等式来加以解决，例如我们可以借助它们来证明下列不等式\footnote{校订注：第一式右端原书误印为“$\frac{9}{2}(a+b+c)$”，应为“$\frac{9}{2(a+b+c)}$”（如 $a=b=c=1$ 时左端为 $\frac{3}{2}$，右端应为 $\frac{3}{2}$），此处已改正。}：
+\[
+\frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a}\geqslant\frac{9}{2(a+b+c)}.
+\]
+
+（$a$、$b$、$c$ 都是正数）
+
+\[
+\frac{\sqrt{a_1}+\sqrt{a_2}+\cdots+\sqrt{a_n}}{n}\leqslant\sqrt{\frac{a_1+a_2+\cdots+a_n}{n}}.
+\]
+
+（$a_1$、$a_2$、$\cdots$、$a_n$ 都是正数）
+
+读者不妨自己试试看。
+
+[例 9]\quad 已知 $\alpha+\beta+\gamma=\dfrac{\pi}{2}$，求证：
+\[
+\sin\alpha\sin\beta\sin\gamma\leqslant\frac{1}{8}.
+\]
+
+\textbf{证明}
+\[
+\begin{aligned}
+&\sin\alpha\sin\beta\sin\gamma\\
+&\quad =\frac{1}{2}[\cos(\alpha-\beta)-\cos(\alpha+\beta)]\cos(\alpha+\beta)\\
+&=-\frac{1}{2}[\cos^2(\alpha+\beta)-\cos(\alpha-\beta)\cos(\alpha+\beta)\\
+&\quad +\frac{1}{4}\cos^2(\alpha-\beta)-\frac{1}{4}\cos^2(\alpha-\beta)]\\
+&=-\frac{1}{2}\left[\cos(\alpha+\beta)-\frac{1}{2}\cos(\alpha-\beta)\right]^2\\
+&\quad\quad +\frac{1}{8}\cos^2(\alpha-\beta),\\
+\therefore\quad &\sin\alpha\sin\beta\sin\gamma\leqslant\frac{1}{8}\cos^2(\alpha-\beta).
+\end{aligned}
+\]
+由此可得：
+\[
+\sin\alpha\sin\beta\sin\gamma\leqslant\frac{1}{8}.
+\]
+
+[例 10]\quad 在 $\triangle ABC$ 中，求证：
+\[
+\tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}\geqslant1.
+\]
+
+\textbf{证明}　根据三角形中有关角的恒等式
+\[
+\tg\frac{A}{2}\tg\frac{B}{2}+\tg\frac{B}{2}\tg\frac{C}{2}+\tg\frac{C}{2}\tg\frac{A}{2}=1,
+\]
+我们可以得到：
+\[
+\begin{aligned}
+&\tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}-1\\
+&\quad =\tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}\\
+&\quad\quad -\left(\tg\frac{A}{2}\tg\frac{B}{2}+\tg\frac{B}{2}\tg\frac{C}{2}+\tg\frac{C}{2}\tg\frac{A}{2}\right).
+\end{aligned}
+\]
+配方，得
+\[
+\begin{aligned}
+&\tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}-1\\
+&\quad =\frac{1}{2}\left(\tg^2\frac{A}{2}-2\tg\frac{A}{2}\tg\frac{B}{2}+\tg^2\frac{B}{2}\right)\\
+&\quad\quad +\frac{1}{2}\left(\tg^2\frac{B}{2}-2\tg\frac{B}{2}\tg\frac{C}{2}+\tg^2\frac{C}{2}\right)\\
+&\quad\quad +\frac{1}{2}\left(\tg^2\frac{C}{2}-2\tg\frac{C}{2}\tg\frac{A}{2}+\tg^2\frac{A}{2}\right)\\
+&\quad =\frac{1}{2}\left[\left(\tg\frac{A}{2}-\tg\frac{B}{2}\right)^2+\left(\tg\frac{B}{2}-\tg\frac{C}{2}\right)^2\right.\\
+&\quad\quad \left.+\left(\tg\frac{C}{2}-\tg\frac{A}{2}\right)^2\right].
+\end{aligned}
+\]
+\[
+\therefore\quad \tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}-1\geqslant0.
+\]
+所以 $\tg^2\frac{A}{2}+\tg^2\frac{B}{2}+\tg^2\frac{C}{2}\geqslant1$。
+
+[例 11]\quad 已知 $AD, BE, CF$ 是 $\triangle ABC$ 的三个内角的平分线，$O$ 是内心，求证：
+\[
+\frac{AO}{OD}+\frac{BO}{OE}+\frac{CO}{OF}\geqslant6.
+\]
+
+证明\footnote{校订注：本例证明原书有数处字母与符号误植，已按题意与上下文推导改正：其一，“设 $BO=a$”应为“设 $BC=a$”；其二，“$BO$ 是 $\angle B$ 的平分线”应为“$AD$ 是 $\angle A$ 的平分线”；其三，根据等比定理所得式子的分子原书误印为“$AB-OA$”，应为“$AB+CA$”；其四，下一页求和式中第三个括号前的“$-$”应为“$+$”。} 如图1，设 $BC=a$，$CA=b$，$AB=c$。
+\zxswfig{0.34}{figures/p0056_174_558.png}{图1}
+$\because$ $AD$ 是 $\angle A$ 的平分线，
+\[
+\therefore\quad \frac{AO}{OD}=\frac{AB}{BD}.
+\]
+同理可得：
+\[
+\frac{AO}{OD}=\frac{CA}{DC}.
+\]
+根据等比定理，得
+\[
+\frac{AO}{OD}=\frac{AB+CA}{BD+DC}.
+\]
+就是
+\[
+\frac{AO}{OD}=\frac{AB+CA}{BC}.
+\]
+\[
+\therefore\quad \frac{AO}{OD}=\frac{c}{a}+\frac{b}{a}.
+\]
+同理可得：
+\[
+\frac{BO}{OE}=\frac{a}{b}+\frac{c}{b},
+\]
+\[
+\frac{CO}{OF}=\frac{b}{c}+\frac{a}{c}.
+\]
+\[
+\begin{aligned}
+\therefore\quad &\frac{AO}{OD}+\frac{BO}{OE}+\frac{CO}{OF}\\
+&=\left(\frac{c}{a}+\frac{b}{a}\right)+\left(\frac{a}{b}+\frac{c}{b}\right)+\left(\frac{b}{c}+\frac{a}{c}\right)\\
+&=\left(\frac{a}{b}+\frac{b}{a}\right)+\left(\frac{b}{c}+\frac{c}{b}\right)+\left(\frac{c}{a}+\frac{a}{c}\right).
+\end{aligned}
+\]
+把右边配方，得
+\[
+\begin{aligned}
+&\frac{AO}{OD}+\frac{BO}{OE}+\frac{CO}{OF}\\
+&\quad =\left(\frac{a}{b}-2+\frac{b}{a}\right)+\left(\frac{b}{c}-2+\frac{c}{b}\right)\\
+&\quad\quad +\left(\frac{c}{a}-2+\frac{a}{c}\right)+6\\
+&\quad =\left(\sqrt{\frac{a}{b}}-\sqrt{\frac{b}{a}}\right)^2+\left(\sqrt{\frac{b}{c}}-\sqrt{\frac{c}{b}}\right)^2\\
+&\quad\quad +\left(\sqrt{\frac{c}{a}}-\sqrt{\frac{a}{c}}\right)^2+6
+\end{aligned}
+\]
+而 $\left(\sqrt{\dfrac{a}{b}}-\sqrt{\dfrac{b}{a}}\right)^2\geqslant0$，$\left(\sqrt{\dfrac{b}{c}}-\sqrt{\dfrac{c}{b}}\right)^2\geqslant0$，
+\[
+\left(\sqrt{\frac{c}{a}}-\sqrt{\frac{a}{c}}\right)^2\geqslant0.
+\]
+\[
+\therefore\quad \frac{AO}{OD}+\frac{BO}{OE}+\frac{CO}{OF}\geqslant6.
+\]
+
+[例 12]\quad 如果 $A, B, C, D$ 是空间的四个点，求证：
+\[
+AC^2+BD^2+AD^2+BC^2\geqslant AB^2+CD^2.
+\]
+
+\textbf{证明}　如图2，取 $CD$ 的中点 $M$，并且连结 $AM$ 和 $BM$。
+\zxswfig{0.35}{figures/p0058_687_106.png}{图2}
+在 $\triangle ACD$ 中，$AM$ 是 $CD$ 边上的中线，所以
+\[
+AC^2+AD^2=2AM^2+\frac{1}{2}CD^2.
+\]
+同理可得，$BC^2+BD^2=2BM^2+\frac{1}{2}CD^2$。
+\[
+\begin{aligned}
+\therefore\quad &AC^2+BD^2+AD^2+BC^2\\
+&\quad =2(AM^2+BM^2)+CD^2\\
+&\quad =(AM^2+2AM\cdot BM+BM^2)\\
+&\quad\quad +(AM^2-2AM\cdot BM+BM^2)+CD^2\\
+&\quad =(AM+BM)^2+(AM-BM)^2+CD^2.
+\end{aligned}
+\]
+而 $(AM+BM)^2>AB^2$。
+\[
+\begin{aligned}
+\therefore\quad &AC^2+BD^2+AD^2+BC^2\\
+&\quad >AB^2+CD^2+(AM-BM)^2
+\end{aligned}
+\]
+所以 $AC^2+BD^2+AD^2+BC^2\geqslant AB^2+CD^2$。
+
+\zxswsub{练\quad 习\quad 五}
+
+1.\quad 已知 $\dfrac{x}{a}+\dfrac{y}{b}+\dfrac{z}{c}=1$，并且 $\dfrac{a}{x}+\dfrac{b}{y}+\dfrac{c}{z}=0$，求证：
+\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1.
+\]
+
+2.\quad 求证：$\sin^6\alpha+\cos^6\alpha=1-3\sin^2\alpha\cos^2\alpha$。
+
+3.\quad 已知 $a, b, c$ 都是实数，并且 $(a+b+c)^2=3(a^2+b^2+c^2)$，求证：
+\[
+a=b=c.
+\]
+
+4.\quad 如果 $a, b, c$ 都是实数，$x, y, z$ 都是不等于零的实数，并且 $(a^2+b^2+c^2)(x^2+y^2+z^2)=(ax+by+cz)^2$，那么
+\[
+\frac{a}{x}=\frac{b}{y}=\frac{c}{z}.
+\]
+
+5.\quad 已知 $a, b, c$ 是 $\triangle ABC$ 的三条边，并且它们满足等式
+\[
+a^4+b^4+c^4=a^2b^2+b^2c^2+c^2a^2,
+\]
+那么 $\triangle ABC$ 是什么三角形？
+
+6.\quad 已知 $a, b, c, d$ 都是不等于零的实数，并且
+\[
+(a^2+b^2)(c^2+d^2)=4abcd,
+\]
+求证：$a=\pm b,\ c=\pm d$。
+
+7.\quad 已知 $a_1, a_2, \cdots, a_n$ 都是实数，$n$ 是自然数，并且
+\[
+n(a_1^2+a_2^2+\cdots+a_n^2)=(a_1+a_2+\cdots+a_n)^2,
+\]
+求证：$a_1=a_2=\cdots=a_n$。
+
+8.\quad 已知 $x, y, z$ 都是实数，并且 $x^2+y^2+z^2=1$，求证：
+\[
+-\frac{1}{2}\leqslant xy+yz+zx\leqslant1.
+\]
+
+9.\quad 已知 $a, b$ 都是实数，求证：
+\[
+(a^4+b^4)(a^2+b^2)\geqslant(a^3+b^3)^2.
+\]
+
+10.\quad 已知 $a_1, a_2, \cdots, a_n$ 是不全相等的正数，$n$ 是自然数，试证明
+\[
+\frac{n-1}{2}(a_1+a_2+\cdots+a_n)>\sqrt{a_1a_2}+\sqrt{a_1a_3}+\cdots+\sqrt{a_{n-1}a_n}.
+\]
+
+11.\quad 已知 $x, y$ 都是实数，并且 $2x+4y=1$，求证：
+\[
+x^2+y^2\geqslant\frac{1}{20}.
+\]
+
+12.\quad 已知 $a, b$ 都是正数，并且 $a+b=1$，求证：
+\[
+a^4+b^4\geqslant\frac{1}{8}.
+\]
+
+13.\quad 已知 $a, b, c, d$ 都是实数，并且 $ad-bc=1$，求证：
+\[
+a^2+b^2+c^2+d^2+ab+cd\neq1.
+\]
+
+14.\quad 求证：$\left(\dfrac{1}{\sin^4\alpha}-1\right)\left(\dfrac{1}{\cos^4\alpha}-1\right)\geqslant9$。
+
+15.\quad 在 $\triangle ABC$ 中，求证：
+\[
+\cos A\cos B\cos C\leqslant\frac{1}{8}.
+\]
+
+16.\quad 设 $A, B, C$ 是 $\triangle ABC$ 的三个内角，$x, y, z$ 是任意实数，试证明
+\[
+x^2+y^2+z^2\geqslant2yz\cos A+2zx\cos B+2xy\cos C.
+\]
+
+17.\quad 求证：三角形三边的平方和不小于它的面积的 $4\sqrt{3}$ 倍。
+
+\zxswsec{六、用配方法解方程}
+
+我们知道，用配方法来解一元二次方程 $ax^2+bx+c=0$，可以先通过配方，把方程左边的二次三项式分解成两个一次因式，然后把二次方程变形成为两个一次方程，从而求得原方程的解。
+
+[例 1]\quad 解方程：$4x^2+16x+9=0$。
+
+解　通过配方把方程的左边分解因式，得
+\[
+4\left(x^2+4x+4-4+\frac{9}{4}\right)=0,
+\]
+\[
+4\left[(x+2)^2-\frac{7}{4}\right]=0,
+\]
+\[
+(2x+4+\sqrt{7})(2x+4-\sqrt{7})=0.
+\]
+这个二次方程可以变形成为两个一次方程：
+\[
+2x+4+\sqrt{7}=0,\quad 2x+4-\sqrt{7}=0.
+\]
+解这两个方程，得
+\[
+x_1=-2-\frac{\sqrt{7}}{2},\quad x_2=-2+\frac{\sqrt{7}}{2}.
+\]
+
+这种解法的基本思想是，通过用配方法把方程左边的多项式分解因式，从而把解方程 $f(x)=0$ 的问题，转化为求解次数较低的方程问题。据此可知，某些特殊的高次方程也可以用这种方法来解。
+
+下面我们来看几个例子。
+
+[例 2]\quad 解方程：$x^4-15x^2+10x+21=0$。\footnote{校订注：本题题干常数项原书印为“21”，但下解中配方后的方程常数项为“24”，且分解因式 $(x^2+5x+4)(x^2-5x+6)$ 与四个根均对应常数项“24”，可知题干“21”系“24”之误（原书题干系数项亦有个别笔画印浅，已按解答改正）。}
+
+分析：把方程的左边的 $-15x^2$ 项拆成 $10x^2$ 和 $-25x^2$ 两项，就可以使它成为两个完全平方的差。
+
+解　$x^4-15x^2+10x+24=0$。
+
+就是 $(x^4+10x^2+25)-(25x^2-10x+1)=0$，
+\[
+(x^2+5)^2-(5x-1)^2=0,
+\]
+\[
+(x^2+5+5x-1)(x^2+5-5x+1)=0,
+\]
+\[
+(x^2+5x+4)(x^2-5x+6)=0.
+\]
+所以 $x^2+5x+4=0$，或者 $x^2-5x+6=0$。
+
+由 $x^2+5x+4=0$，得
+\[
+x=-1,\quad x=-4.
+\]
+由 $x^2-5x+6=0$，得
+\[
+x=2,\quad x=3.
+\]
+所以，原方程的四个根是：$x_1=-1$，$x_2=-4$，$x_3=2$，$x_4=3$。
+
+[例 3]\quad 解方程：
+\[
+x^4-2x^3-24x^2+80x-64=0.
+\]
+
+分析：把方程的左边的 $-24x^2$ 项拆成 $x^2$ 和 $-25x^2$ 两项，就可以使它成为两个完全平方的差。
+
+解　$x^4-2x^3-24x^2+80x-64=0$。
+
+就是 $(x^4-2x^3+x^2)-(25x^2-80x+64)=0$，
+\[
+(x^2-x)^2-(5x-8)^2=0,
+\]
+\[
+(x^2-x+5x-8)(x^2-x-5x+8)=0,
+\]
+\[
+(x^2+4x-8)(x^2-6x+8)=0.
+\]
+所以 $x^2+4x-8=0$，或者 $x^2-6x+8=0$。
+
+解这两个二次方程，得到原方程的四个根是：
+\[
+x_1=-2+2\sqrt{3},\quad x_2=-2-2\sqrt{3},\quad x_3=2,\quad x_4=4.
+\]
+
+由例2和例3可以看到，有些四次方程的求解，可以通过把原方程的左边配成两个完全平方的差，使问题转化为解两个二次方程，从而得到解的。那么，对于一般的四次方程能不能也用这样的方法来求出它的解呢？
+
+[例 4]\quad 解方程：
+\[
+x^4+8x^3+12x^2-11x+2=0.
+\]
+
+分析：如果象例3那样，把方程的左边的 $12x^2$ 项拆成 $16x^2$ 和 $-4x^2$ 两项，那么，$x^4+8x^3$ 加上 $16x^2$ 后是一个完全平方式，但 $-11x+2$ 加上 $-4x^2$ 后却不是一个完全平方式，这时，要使方程的左边变形成两个完全平方的差，就需要再进行配方。
+
+解　$x^4+8x^3+12x^2-11x+2=0$。
+
+
+就是 $x^4+8x^3+16x^2-4x^2-11x+2=0$，
+\[
+(x^2+4x)^2-(4x^2+11x-2)=0.
+\]
+
+因为 $4x^2+11x-2$ 不是完全平方，所以需要把方程的左边再配方。这里，可以把 $(x^2+4x)^2$ 看作“$a^2$”，加上“$2ab+b^2$”后配成一个新的完全平方式，就是：
+\[
+\begin{aligned}
+&(x^2+4x)^2+2(x^2+4x)\cdot\frac{t}{2}+\left(\frac{t}{2}\right)^2-(4x^2+11x-2)\\
+&\quad -2(x^2+4x)\cdot\frac{t}{2}-\left(\frac{t}{2}\right)^2=0,
+\end{aligned}
+\]
+\begin{align*}
+\left(x^2+4x+\frac{t}{2}\right)^2-\left[(t+4)x^2+(4t+11)x+\frac{t^2}{4}-2\right]=0.\tag{1}
+\end{align*}
+
+要使 $(t+4)x^2+(4t+11)x+\dfrac{t^2}{4}-2$ 是一个完全平方式，就必须使它的判别式 $\Delta=0$，也就是 $t$ 必须满足方程：
+\[
+(4t+11)^2-4(t+4)\left(\frac{t^2}{4}-2\right)=0,
+\]
+就是 $t^3-12t^2-96t-153=0$。\footnote{校订注：判别式展开原书印为“$t^3-12t^2-96t-153=0$”（常数项符号有印误），该三次方程的有理根为 $t=-3$（$t=-3$ 代入原判别式 $(4t+11)^2-4(t+4)\left(\frac{t^2}{4}-2\right)$ 恰为零）。}
+
+解这个三次方程，得其中一个根是有理根，就是：
+\[
+t=-3.
+\]
+代入方程(1)，得
+\[
+\left(x^2+4x-\frac{3}{2}\right)^2-\left(x^2-x+\frac{1}{4}\right)=0,
+\]
+\[
+\left(x^2+4x-\frac{3}{2}\right)^2-\left(x-\frac{1}{2}\right)^2=0.
+\]
+就是 $(x^2+5x-2)(x^2+3x-1)=0$。
+
+所以 $x^2+5x-2=0$，或者 $x^2+3x-1=0$。
+
+解这两个二次方程，得到原方程的四个根是：
+\[
+x_1=\frac{-5+\sqrt{33}}{2},\quad x_2=\frac{-5-\sqrt{33}}{2},
+\]
+\[
+x_3=\frac{-3+\sqrt{13}}{2},\quad x_4=\frac{-3-\sqrt{13}}{2}.
+\]
+
+上面这种解四次方程的方法叫做费拉利(\zxswerrata{Forrari}{原书印为“Forrari”，系 Ferrari 之误。})解法。它可以用来解任何一个一元四次方程。费拉利解法的关键是，要通过两次配方，把四次方程变形成为两个二次方程来解。
+
+应用配方法还可以解一些三角方程。
+
+[例 5]\quad 解方程：
+\[
+\sin^4x+\cos^4x+\sin2x-1=0.
+\]
+
+解　把方程左边的 $\sin^4x+\cos^4x$ 配成完全平方式，得
+\[
+\begin{aligned}
+&\sin^4x+2\sin^2x\cos^2x+\cos^4x\\
+&\quad -2\sin^2x\cos^2x+\sin2x-1=0,
+\end{aligned}
+\]
+就是 $(\sin^2x+\cos^2x)^2-\dfrac{1}{2}\sin^22x+\sin2x-1=0$，
+
+化简，得
+\[
+\sin^22x-2\sin2x=0,
+\]
+\[
+\sin2x(\sin2x-2)=0.
+\]
+$\sin2x=0$，或者 $\sin2x=2$（舍去）。
+\[
+\therefore\quad 2x=n\pi.
+\]
+所以 $x=\dfrac{n\pi}{2}$（$n$ 是整数）。
+
+在有些情形下，要求得出方程的实数解，这时，我们可以把方程化成为左边是平方和，右边是零的形式，就是：
+\[
+a_1^2+a_2^2+\cdots+a_n^2=0,
+\]
+然后根据任何一个实数的平方不小于零这个性质，得出：
+\[
+a_1=a_2=\cdots=a_n=0,
+\]
+由此就可以求出方程的实数解。
+
+[例 6]\quad 求方程
+\[
+\frac{18}{\sqrt{x+2}}+\frac{25}{\sqrt{y-1}}=22-2\sqrt{x+2}-\sqrt{y-1}
+\]
+的实数解。
+
+解　原方程就是：
+\[
+\frac{18}{\sqrt{x+2}}+2\sqrt{x+2}+\frac{25}{\sqrt{y-1}}+\sqrt{y-1}-22=0.
+\]
+把方程的左边配成两个完全平方式的和，得
+\[
+\begin{aligned}
+&2\left(\frac{9}{\sqrt{x+2}}-6+\sqrt{x+2}\right)+\left(\frac{25}{\sqrt{y-1}}-10+\sqrt{y-1}\right)=0,\\
+&2\left(\sqrt[4]{x+2}-\frac{3}{\sqrt[4]{x+2}}\right)^2+\left(\sqrt[4]{y-1}-\frac{5}{\sqrt[4]{y-1}}\right)^2=0.
+\end{aligned}
+\]
+因为 $x$ 和 $y$ 都是实数，所以
+\[
+\begin{cases}
+\sqrt[4]{x+2}-\dfrac{3}{\sqrt[4]{x+2}}=0,\\[8bp]
+\sqrt[4]{y-1}-\dfrac{5}{\sqrt[4]{y-1}}=0.
+\end{cases}
+\]
+也就是
+\[
+\begin{cases}
+\sqrt{x+2}=3,\\
+\sqrt{y-1}=5.
+\end{cases}
+\]
+解这个方程组，得
+\[
+\begin{cases}
+x=7,\\
+y=26.
+\end{cases}
+\]
+经过检验，可以知道，它们是原方程的实数解。
+
+[例 7]\quad 求方程
+\[
+\lg(x^2+1)+\lg(y^2+4)=\lg8+\lg x+\lg y
+\]
+的实数解。
+
+解　根据对数的运算法则，原方程可以变形成为
+\[
+\lg(x^2+1)(y^2+4)=\lg8xy,
+\]
+\[
+(x^2+1)(y^2+4)=8xy.
+\]
+就是 $x^2y^2+4x^2+y^2-8xy+4=0$。
+
+把方程的左边配成两个完全平方式的和，得
+\[
+\begin{aligned}
+&(x^2y^2-4xy+4)+(4x^2-4xy+y^2)=0,\\
+&(xy-2)^2+(2x-y)^2=0.
+\end{aligned}
+\]
+因为 $x$ 和 $y$ 都是实数，所以
+\[
+\begin{cases}
+xy-2=0,\\
+2x-y=0.
+\end{cases}
+\]
+解这个方程组，得
+\[
+\begin{cases}
+x=1,\\
+y=2,
+\end{cases}
+\qquad
+\begin{cases}
+x=-1,\\
+y=-2.
+\end{cases}
+\]
+经过检验，可以知道，$\begin{cases}x=1,\\y=2\end{cases}$ 是原方程的实数解。
+
+\zxswsub{练\quad 习\quad 六}
+
+解下列各方程：
+
+1.\quad $8x^3-12x^2+6x-9=0$。
+
+2.\quad $x^4-12x+323=0$。
+
+3.\quad $x^4+4a^3x-a^4$（$a>0$）。
+
+4.\quad $x^4-2x^3+x-6=0$。
+
+5.\quad $32x^4-48x^3-10x^2+21x+5=0$。
+
+6.\quad $x^4-4x^3+x^2+4x+1=0$。
+
+求下列各方程的实数解：
+
+7.\quad $xy+2x+18y-18\sqrt{xy}+9=0$。
+
+8.\quad $x^2+y^2+z^2-2x-4y+6z+14=0$。
+
+9.\quad 解方程组：
+\[
+\begin{cases}
+x+y+z=0,\\
+x^2+y^2-z^2=20,\\
+x^4+y^4-z^4=560.
+\end{cases}
+\]
+
+10.\quad 解方程组：
+\[
+\begin{cases}
+\dfrac{2x^2}{1+x^2}=y,\\[8bp]
+\dfrac{2y^2}{1+y^2}=z,\\[8bp]
+\dfrac{2z^2}{1+z^2}=x.
+\end{cases}
+\]
+
+% <<<PART_END>>>

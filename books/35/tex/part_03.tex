@@ -1,0 +1,663 @@
+% <<<PART_START>>> book=34 part=part_03 pdf=54-78
+\textbf{证明}\quad 假设 $\angle A \leqslant 45^\circ$，则 $\angle B+\angle C \geqslant 135^\circ$.
+
+又
+\[\begin{aligned}
+\because\quad & \angle B=2\angle C,\\
+\therefore\quad & \angle C \geqslant 45^\circ,\ \angle B \geqslant 90^\circ.
+\end{aligned}\]
+
+于是 $\triangle ABC$ 是钝角三角形或直角三角形，这与已知 $\triangle ABC$ 是锐角三角形矛盾.
+\[\therefore\ \angle A>45^\circ.\]
+
+\textbf{[例16]}\quad 已知：如图，凸四边形 $ABCD$ 中，
+\[AB+BD \leqslant AC+CD.\]
+求证：$AB<AC$.
+
+\zxswfig{0.32}{figures/p0054_692_338.png}{}
+
+\textbf{证明}\quad 假设 $AB \geqslant AC$，
+\[\therefore\ \angle 1 \geqslant \angle 2.\]
+于是 $\angle BCD>\angle 1 \geqslant \angle 2>\angle DBC$.
+\[\therefore\ BD>DC.\]
+于是有 $AB+BD>AC+CD$. 这与已知条件矛盾.
+\[\therefore\ AB<AC.\]
+
+\textbf{[例17]}\quad 已知：四边形 $ABCD$ 中，$E$、$F$ 分别是 $AD$、$BC$ 的中点，
+\[EF=\frac{1}{2}(AB+CD).\]
+求证：$AB \parallel CD$.
+
+\zxswfig{0.32}{figures/p0054_076_593.png}{}
+
+\textbf{证明}\quad 假设 $AB$ 不平行于 $CD$.
+
+如图，连结 $AC$，取 $AC$ 的中点 $G$，连结 $EG$、$FG$.
+
+$\because\ E$、$F$、$G$ 分别是 $AD$、$BC$、$AC$ 的中点，
+\[\begin{aligned}
+\therefore\quad & GE \parallel CD,\ GE=\frac{1}{2}CD,\\
+& GF \parallel AB,\ GF=\frac{1}{2}AB.
+\end{aligned}\]
+
+$\because\ AB$ 不平行于 $CD$，
+$\therefore\ GE$ 和 $GF$ 不共线，$GE$、$GF$、$EF$ 组成一个三角形.
+\[\therefore\ GE+GF>EF. \tag{①}\]
+但
+\[GE+GF=\frac{1}{2}(AB+CD)=EF. \tag{②}\]
+①与②矛盾.
+\[\therefore\ AB \parallel CD.\]
+
+\textbf{[例18]}\quad 直线 $PO$ 与平面 $\alpha$ 相交于 $O$，过点 $O$ 在平面 $\alpha$ 内引直线 $OA$、$OB$、$OC$，
+\[\angle POA=\angle POB=\angle POC.\]
+求证：$PO \perp \alpha$.
+
+\zxswfig{0.36}{figures/p0055_634_318.png}{}
+
+\textbf{证明}\quad 假设 $PO$ 不垂直于平面 $\alpha$.
+
+作 $PH \perp \alpha$ 并与平面 $\alpha$ 相交于 $H$，此时 $H$、$O$ 不重合，连结 $OH$.
+
+由 $P$ 作 $PE \perp OA$ 于 $E$，$PF \perp OB$ 于 $F$，
+
+根据三垂线定理可知，$HE \perp OA$，$HF \perp OB$.
+
+$\because\ \angle POA=\angle POB$，$PO$ 是公共边，
+\[\therefore\ \mathrm{Rt}\triangle POE \cong \mathrm{Rt}\triangle POF.\]
+\[\therefore\ OE=OF.\]
+又
+\[OH=OH,\]
+\[\therefore\ \mathrm{Rt}\triangle OFH \cong \mathrm{Rt}\triangle OEH.\]
+\[\therefore\ \angle FOH=\angle EOH.\]
+因此，$OH$ 是 $\angle AOB$ 的平分线.
+
+同理可证 $OH$ 是 $\angle AOC$ 的平分线.
+
+但是，$OB$ 和 $OC$ 是两条不重合的直线，$OH$ 不可能同时是 $\angle AOB$ 和 $\angle AOC$ 的平分线，产生矛盾.
+
+\[\therefore\ PO \perp \alpha.\]
+
+\textbf{[例19]}\quad 已知 $A$、$B$、$C$、$D$ 是空间的四个点，$AB$、$CD$ 是异面直线.
+
+求证：$AC$ 和 $BD$ 是异面直线.
+
+\textbf{证明}\quad 假设 $AC$ 和 $BD$ 不是异面直线，那么 $AC$ 和 $BD$ 在同一平面内.
+
+\zxswfig{0.32}{figures/p0056_094_215.png}{}
+
+因此，$A$、$C$、$B$、$D$ 四点在同一平面内. 这样，$AB$、$CD$ 就分别有两个点在这个平面内，则 $AB$、$CD$ 在这个平面内，即 $AB$ 和 $CD$ 不是异面直线. 这与已知条件产生矛盾.
+
+所以，$AC$ 和 $BD$ 是异面直线.
+
+上面所举的五个例题，用直接证法证明都比较困难，尤其是证两条直线是异面直线，常采用反证法证明.
+
+\textbf{(2) 证明“唯一性”问题}
+
+在几何中需要证明符合某种条件的点、线、面只有一个时，称为“唯一性”问题.
+
+\textbf{[例20]}\quad 已知线段 $AB$，$k$ 是已知数. 点 $M$ 在 $AB$ 上，且适合于条件 $AM:MB=k$，则点 $M$ 是唯一的.
+
+\begin{center}
+\begin{tikzpicture}[baseline=-0.5ex]
+\draw[thick] (0,0) -- (4.8,0);
+\draw (0,0.08) -- (0,-0.08) node[below] {$A$};
+\draw (3.75,0.08) -- (3.75,-0.08) node[below] {$M'$};
+\draw (4.0,0.08) -- (4.0,-0.08) node[below] {$M$};
+\draw (4.8,0.08) -- (4.8,-0.08) node[below] {$B$};
+\end{tikzpicture}
+\end{center}
+
+\textbf{证明}\quad 假设还有一个不同于 $M$ 的点 $M'$，也满足条件 $AM':M'B=k$.（如右图）
+
+$\because\ AM:MB=k$，$\therefore\ AM':M'B=AM:MB$.
+
+利用合比定理，得
+\[(AM'+M'B):M'B=(AM+MB):MB,\]
+即
+\[AB:M'B=AB:MB.\]
+\[\therefore\ M'B=MB.\]
+
+这与假设 $M'$ 与 $M$ 是不同的点相矛盾.
+
+所以，点 $M$ 是唯一的.
+
+\textbf{[例21]}\quad 过平面 $\alpha$ 上的点 $A$ 的直线 $a$，$a \perp \alpha$.
+
+求证：$a$ 是唯一的.
+
+\textbf{证明}\quad 假设 $a$ 不是唯一的，则过 $A$ 至少还有一条直线 $b$，$b \perp \alpha$.
+
+\zxswfig{0.32}{figures/p0057_663_255.png}{}
+
+$\because\ a$、$b$ 是相交直线，
+$\therefore\ a$、$b$ 可以确定一个平面 $\beta$.
+
+设 $\alpha$ 和 $\beta$ 相交于过点 $A$ 的直线 $c$.
+
+$\because\ a \perp \alpha$，$b \perp \alpha$，
+\[\therefore\ a \perp c,\ b \perp c.\]
+
+这样在平面 $\beta$ 内，过点 $A$ 就有两条直线垂直于 $c$，这与定理产生矛盾.
+
+所以，$a$ 是唯一的.
+
+\textbf{[例22]}\quad 试证明：在平面上所有通过点 $(\sqrt{2}, 0)$ 的直线中，至少通过两个有理点（有理点指坐标 $x$、$y$ 均为有理数的点）的直线有一条且只有一条.
+
+\textbf{证明}\quad 先证存在性.
+
+因为直线 $y=0$，显然通过点 $(\sqrt{2}, 0)$，且直线 $y=0$ 至少通过两个有理点，例如它通过 $(0, 0)$ 和 $(1, 0)$. 这说明满足条件的直线有一条.
+
+再证唯一性.
+
+假设除了直线 $y=0$ 外还存在一条直线 $y=kx+b$（$k \neq 0$ 或 $b \neq 0$）通过点 $(\sqrt{2}, 0)$，且该直线通过有理点 $A(x_1, y_1)$ 与 $B(x_2, y_2)$，其中 $x_1$、$x_2$、$y_1$、$y_2$ 均为有理数.
+
+因为直线 $y=kx+b$ 通过点 $(\sqrt{2}, 0)$，所以 $b=-k\sqrt{2}$，于是 $y=k(x-\sqrt{2})$，且 $k \neq 0$. 又直线通过 $A(x_1, y_1)$ 和 $B(x_2, y_2)$ 两点，所以
+\[y_1=k(x_1-\sqrt{2}), \tag{①}\]
+\[y_2=k(x_2-\sqrt{2}). \tag{②}\]
+①$-$②，得
+\[y_1-y_2=k(x_1-x_2). \tag{③}\]
+因为 $A$、$B$ 是两个不同的点，且 $k \neq 0$，所以
+\[x_1 \neq x_2,\ y_1 \neq y_2.\]
+由③，得
+\[k=\frac{y_1-y_2}{x_1-x_2},\]
+且 $k$ 是不等于零的有理数.
+
+由①，得
+\[\sqrt{2}=x_1-\frac{y_1}{k}.\]
+此式的左边是无理数，右边是有理数，出现了矛盾.
+
+所以，平面上通过点 $(\sqrt{2}, 0)$ 的直线中，至少通过两个有理点的直线只有一条.
+
+综上所述，满足上述条件的直线有一条且只有一条.
+
+关于唯一性的问题，在几何中有，在代数、三角等学科中也有. 这类题目用直接证法证明相当困难，因此一般情况下都采用间接证法. 即用反证法或同一法证明. 用反证法证明有时比同一法更方便.
+
+\textbf{(3) 证明不可能问题}
+
+在几何中也存在不可能问题，即证明具有某种性质的图形不可能存在.
+
+\textbf{[例23]}\quad 求证：在空间中不可能有这样的多面体，它们有奇数个面，而它们的面又都有奇数条边.
+
+\textbf{证明}\quad 假设存在这样的多面体，它有 $n$ 个面（$n$ 为奇数），每个面的边数分别为 $s_1, s_2, \cdots, s_n$（$s_1, s_2, \cdots, s_n$ 都是奇数）. 并设多面体的总边数是 $s$. 因为每条边都是两个面公有的，所以
+\[s_1+s_2+\cdots+s_n=2s.\]
+上式的左边是奇数个奇数的和，仍是奇数，而右边是偶数，产生矛盾.
+
+所以，奇数个面，又每个面都是奇数条边的多面体不存在.
+
+\textbf{[例24]}\quad 已知：平面上任意三点 $A$、$B$、$C$，它们的坐标是 $(x_1, y_1)$、$(x_2, y_2)$、$(x_3, y_3)$，其中 $x_1$、$x_2$、$x_3$、$y_1$、$y_2$、$y_3$ 都是整数.
+
+求证：$\triangle ABC$ 不是正三角形.
+
+\textbf{证明}\quad 假设 $\triangle ABC$ 是正三角形，则它的面积是
+\[S_{\triangle ABC}=\frac{\sqrt{3}}{4}|AB|^2=\frac{\sqrt{3}}{4}\left[(x_2-x_1)^2+(y_2-y_1)^2\right].\]
+$\sqrt{3}$ 是无理数，$(x_2-x_1)^2+(y_2-y_1)^2$ 是有理数，$S_{\triangle ABC}$ 是一个无理数.
+
+另一方面，$\triangle ABC$ 的面积还可以利用公式计算，即
+\[S_{\triangle ABC}=\frac{1}{2}\begin{vmatrix} x_1 & y_1 & 1 \\ x_2 & y_2 & 1 \\ x_3 & y_3 & 1 \end{vmatrix}\ \text{的绝对值}.\]
+这表明 $S_{\triangle ABC}$ 是一个有理数. 与上面的结果产生矛盾.
+
+所以 $\triangle ABC$ 不是正三角形.
+
+\textbf{[例25]}\quad 求证：抛物线没有渐近线.
+
+\textbf{证明}\quad 设抛物线的方程是 $y^2=2px$（$p \neq 0$）.
+
+假设抛物线有渐近线，渐近线的方程是 $y=ax+b$，易知 $a$、$b$ 都不为 $0$. 因为渐近线与抛物线相切于无穷远点，于是方程组
+\[\begin{cases} y^2=2px, & \text{①} \\ y=ax+b & \text{②} \end{cases}\]
+的两组解的倒数都是 $0$.
+
+将②代入①，得
+\[a^2x^2+2(ab-p)x+b^2=0. \tag{③}\]
+设 $x_1$、$x_2$ 是③的两个根，由韦达定理，可知
+\[x_1+x_2=-\frac{2(ab-p)}{a^2},\quad x_1 \cdot x_2=\frac{b^2}{a^2},\]
+则
+\[\frac{1}{x_1}+\frac{1}{x_2}=\frac{x_1+x_2}{x_1 \cdot x_2}=\frac{-2(ab-p)}{b^2}=0, \tag{④}\]
+\[\frac{1}{x_1} \cdot \frac{1}{x_2}=\frac{a^2}{b^2}=0. \tag{⑤}\]
+由④、⑤，可推得 $p=0$.
+
+这与假设 $p \neq 0$ 矛盾.
+
+所以，抛物线没有渐近线.
+
+\textbf{[例26]}\quad 已知平面上有六个圆，圆心分别是 $O_1$、$O_2$、$O_3$、$O_4$、$O_5$、$O_6$，并且每个圆心都在其余各圆的外部.
+
+\zxswfig{0.32}{figures/p0060_097_703.png}{}
+
+求证：平面上任一点都不可能同时在这六个圆的内部.
+
+\textbf{证明}\quad 假设平面上有一点 $M$，同时在这六个圆的内部. 连结 $O_1M$、$O_2M$、$O_3M$、$O_4M$、$O_5M$、$O_6M$（如图），则
+\[\angle O_1MO_2+\angle O_2MO_3+\cdots+\angle O_6MO_1=360^\circ,\]
+并且这六个角中至少有一个角不大于 $60^\circ$（这一结论用反证法容易证明）. 不妨设 $\angle O_2MO_3 \leqslant 60^\circ$.
+
+在 $\triangle O_2MO_3$ 中，
+\[\begin{aligned}
+&\because\ \angle O_2MO_3+\angle MO_2O_3+\angle MO_3O_2=180^\circ,\\
+&\therefore\ \angle MO_2O_3+\angle MO_3O_2 \geqslant 120^\circ.
+\end{aligned}\]
+于是这两个角中，必有一个不小于 $60^\circ$（这一结论也可用反证法证明），不妨设 $\angle MO_3O_2 \geqslant 60^\circ$.
+\[\therefore\ \angle MO_3O_2 \geqslant \angle O_2MO_3.\]
+\[\therefore\ O_2O_3 \leqslant O_2M.\]
+因为 $M$ 在六个圆的内部，所以 $O_2M$ 小于圆 $O_2$ 的半径 $r_2$. 由此可知 $O_2O_3<r_2$. 这说明圆心 $O_3$ 在圆 $O_2$ 的内部，这与已知条件矛盾.
+
+所以，平面上任一点都不会同时在这六个圆的内部.
+
+关于不可能问题是几何中最常见也是非常重要的一种类型. 由于它的结论是以否定形式出现，采用直接证法有困难，所以这类问题一般都使用反证法加以证明.
+
+从上述解题过程，我们可以得到以下一些启示：如果涉及到一元二次方程根的问题，可考虑应用韦达定理；如果涉及到三角形，尤其是特殊三角形，应用面积公式也是一条重要途径；如果用一次反证法不够，则可反复使用（如例26就三次利用反证法）.
+
+例26所证实的两个结论：六个角之和是 $360^\circ$，则至少有一个角不大于 $60^\circ$（$60^\circ$ 是这六个角度数的算术平均数）；两个角之和是 $120^\circ$，则有一个角不小于 $60^\circ$（$60^\circ$ 是这两个角的算术平均数）. 这个事实可以归纳成一个法则：
+
+如果 $n$ 个数 $a_1$、$a_2$、$a_3$、$\cdots$、$a_n$ 的算术平均数是 $a$，那么这 $n$ 个数中，至少有一个数不小于 $a$，也至少有一个数不大于 $a$.
+
+这个法则称为平均数法则，可用反证法证明. 请读者自己证明.
+
+\textbf{(4) 证明“至少存在”和“不多于”问题}
+
+和代数部分类似，在几何中也有这样的问题.
+
+\textbf{[例27]}\quad 在平面上，如果一个圆的圆心坐标至少有一个是无理数. 证明这个圆上至多有两个点，它们的坐标都是有理数.
+
+\textbf{证明}\quad 这个圆的方程可设为
+\[x^2+y^2+Ax+By+C=0. \tag{①}\]
+假设在圆①上有三个点 $A_1(x_1, y_1)$、$A_2(x_2, y_2)$、$A_3(x_3, y_3)$，其中 $x_1$、$x_2$、$x_3$、$y_1$、$y_2$、$y_3$ 都是有理数. 把 $A_1$、$A_2$、$A_3$ 三点的坐标分别代入方程①，得
+\[\begin{cases}
+Ax_1+By_1+C+x_1^2+y_1^2=0,\\
+Ax_2+By_2+C+x_2^2+y_2^2=0,\\
+Ax_3+By_3+C+x_3^2+y_3^2=0.
+\end{cases} \tag{②}\]
+因为圆上任意三个不同点不共线，所以行列式
+\[\begin{vmatrix} x_1 & y_1 & 1 \\ x_2 & y_2 & 1 \\ x_3 & y_3 & 1 \end{vmatrix} \neq 0.\]
+由此可知方程组②有关于 $A$、$B$、$C$ 的唯一解，且 $A$、$B$、$C$ 都是有理数.
+
+由①，可知其圆心坐标是 $\left(-\dfrac{A}{2}, -\dfrac{B}{2}\right)$，根据上面的结论，可知 $-\dfrac{A}{2}$、$-\dfrac{B}{2}$ 都是有理数，这与已知条件圆心坐标至少有一个是无理数相矛盾.
+
+所以，这个圆上至多有两个点，它们的坐标都是有理数.
+
+\textbf{[例28]}\quad 已知：四边形 $ABCD$ 中，对角线 $AC=BD=1$.
+
+求证：四边形中至少有一条边不小于 $\dfrac{\sqrt{2}}{2}$.
+
+\textbf{证明}\quad 假设四边形的四条边都小于 $\dfrac{\sqrt{2}}{2}$，由于四边形中至少有一个角不是钝角（这一结论可用反证法证明，请读者自己证明），不妨设
+\[\angle A \leqslant 90^\circ.\]
+
+\zxswfig{0.24}{figures/p0063_750_254.png}{}
+
+根据余弦定理，得
+\[BD^2=AD^2+AB^2-2AD \cdot AB \cdot \cos A.\]
+\[\therefore\ BD^2 \leqslant AD^2+AB^2,\]
+即
+\[BD \leqslant \sqrt{AD^2+AB^2}<\sqrt{\left(\frac{\sqrt{2}}{2}\right)^2+\left(\frac{\sqrt{2}}{2}\right)^2}=1.\]
+这与已知条件 $BD=1$ 矛盾.
+
+所以，四边形中至少有一条边不小于 $\dfrac{\sqrt{2}}{2}$.
+
+在证明“不多于”问题时，如例27，一般都先假设这个圆上至少有三个点，它们的坐标都是有理数，在其中任取三点，然后再推出矛盾. 而例27的证明，直接假设在“圆上有三点，它们的坐标都是有理数”，这是一种简化写法. 理由是假设三点就能推出矛盾，三点以上就更能推出矛盾. 因此这类问题可采用简化写法.
+
+\zxswsub{3. 三角问题}
+
+\textbf{(1) 研究三角函数的周期性}
+
+\textbf{[例29]}\quad 试证：$y=\sin x$ 的最小正周期是 $2\pi$.
+
+\textbf{证明}\quad 假设 $y=\sin x$ 的最小正周期是 $l$，并且 $0<l<2\pi$. 于是，根据周期函数的定义，对于一切 $x$，下面等式成立：
+\[\sin(x+l)=\sin x.\]
+当 $x=\dfrac{\pi}{2}$ 时，
+\[\sin\left(\frac{\pi}{2}+l\right)=\sin\frac{\pi}{2},\]
+即
+\[\cos l=1.\]
+\[\because\ 0<l<2\pi,\quad \therefore\ \cos l \neq 1.\]
+这与上式矛盾.
+
+所以，$y=\sin x$ 的最小正周期是 $2\pi$.
+
+\textbf{[例30]}\quad 证明：$\cos\sqrt{x}$ 不是周期函数.
+
+\textbf{证明}\quad 假设 $\cos\sqrt{x}$ 是周期函数，则存在一个常数 $T$（$T>0$），使得对于任意 $x \geqslant 0$，有
+\[\cos\sqrt{x+T}=\cos\sqrt{x}. \tag{①}\]
+在①中，令 $x=0$，则
+\[\cos\sqrt{T}=\cos 0=1. \tag{②}\]
+由此可得
+\[\sqrt{T}=2k\pi \quad (k\text{ 为任意整数}) \tag{③}\]
+在①中，令 $x=T$，则
+\[\cos\sqrt{2T}=\cos\sqrt{T}.\]
+由②可知
+\[\cos\sqrt{2T}=1.\]
+由此可得
+\[\sqrt{2T}=2n\pi \quad (n\text{ 为任意整数}) \tag{④}\]
+$\because\ T>0$，$\therefore\ \sqrt{T}$、$\sqrt{2T}$ 都不是零.
+
+$\therefore\ k$、$n$ 也不是零.
+
+用③式去除④式，得
+\[\sqrt{2}=\frac{n}{k}. \tag{⑤}\]
+⑤式的左边是无理数，右边是有理数，产生矛盾.
+
+所以，$\cos\sqrt{x}$ 不是周期函数.
+
+关于函数的周期问题，通常用反证法加以证明. 在这类问题的证明过程中，充分利用对于任意 $x$ 都成立，从而取 $x$ 的某一特殊值，是从中导出矛盾的一般思想方法.
+
+\textbf{(2) 证三角恒等式和三角不等式}
+
+\textbf{[例31]}\quad 已知：$\alpha$、$\beta$ 为锐角，并且
+\[3\sin^2\alpha+2\sin^2\beta=1, \tag{①}\]
+\[3\sin 2\alpha-2\sin 2\beta=0. \tag{②}\]
+求证：$\alpha+2\beta=\dfrac{\pi}{2}$.
+
+\textbf{证明}\quad 由①，得
+\[3\sin^2\alpha=\cos 2\beta. \tag{③}\]
+由②，得
+\[\sin 2\beta=\frac{3}{2}\sin 2\alpha=3\sin\alpha\cos\alpha. \tag{④}\]
+假设
+\[\alpha+2\beta \neq \frac{\pi}{2},\]
+\[\therefore\ \cos(\alpha+2\beta) \neq 0,\]
+即
+\[\cos\alpha\cos 2\beta-\sin\alpha\sin 2\beta \neq 0. \tag{⑤}\]
+把③、④代入⑤，得
+\[\cos\alpha(3\sin^2\alpha)-\sin\alpha(3\sin\alpha\cos\alpha) \neq 0.\]
+整理得
+\[0 \neq 0.\]
+这显然是不可能的.
+
+\[\therefore\ \alpha+2\beta=\frac{\pi}{2}.\]
+
+例31也可以用直接证法证明，但运算比较复杂.
+
+\textbf{[例32]}\quad 已知：$0<\alpha<\pi$.
+
+求证：$1+\ctg\alpha \leqslant \ctg\dfrac{\alpha}{2}$.
+
+\textbf{证明}\quad 假设有某一 $\alpha \in (0, \pi)$ 使得不等式
+\[1+\ctg\alpha>\ctg\frac{\alpha}{2}\]
+成立，则
+\[\begin{aligned}
+&1+\ctg\alpha-\ctg\frac{\alpha}{2}=1+\ctg\alpha-\frac{1+\cos\alpha}{\sin\alpha}\\
+&\quad =1+\ctg\alpha-\frac{1}{\sin\alpha}-\ctg\alpha=1-\frac{1}{\sin\alpha}>0.
+\end{aligned}\]
+\[\because\ \alpha \in (0, \pi),\]
+\[\therefore\ 1-\frac{1}{\sin\alpha}=\frac{\sin\alpha-1}{\sin\alpha} \leqslant 0.\]
+产生矛盾.
+\[\therefore\ 1+\ctg\alpha \leqslant \ctg\frac{\alpha}{2}.\]
+
+\textbf{[例33]}\quad 求证：对于任何 $x$ 值，不等式
+\[\frac{1}{3} \leqslant \frac{\tg 3x}{\tg x} \leqslant 3\]
+都不成立.
+
+\textbf{证明}\quad 假设有一个 $\alpha$，使不等式成立，即有
+\[\frac{1}{3} \leqslant \frac{\tg 3\alpha}{\tg\alpha} \leqslant 3. \tag{①}\]
+由正切的定义，可知这个 $\alpha$ 要满足下列条件：
+\[\alpha \neq k\pi \quad (k\text{ 为任意整数}) \tag{②}\]
+\[3\alpha \neq (2k+1)\frac{\pi}{2}. \quad (k\text{ 为任意整数}) \tag{③}\]
+
+再由三倍角公式，知
+\[\frac{\tg 3\alpha}{\tg\alpha}=\frac{\dfrac{3\tg\alpha-\tg^3\alpha}{1-3\tg^2\alpha}}{\tg\alpha}=\frac{3-\tg^2\alpha}{1-3\tg^2\alpha}.\]
+所以①式可写成
+\[\frac{1}{3} \leqslant \frac{3-\tg^2\alpha}{1-3\tg^2\alpha} \leqslant 3. \tag{④}\]
+而④式相当于下列不等式组：
+\[\begin{cases}
+\dfrac{3-\tg^2\alpha}{1-3\tg^2\alpha} \geqslant \dfrac{1}{3}, & \text{⑤}\\[8pt]
+\dfrac{3-\tg^2\alpha}{1-3\tg^2\alpha} \leqslant 3. & \text{⑥}
+\end{cases}\]
+由⑤，得
+\[\frac{3-\tg^2\alpha}{1-3\tg^2\alpha}-\frac{1}{3} \geqslant 0,\quad \text{即}\quad \frac{8}{3(1-3\tg^2\alpha)} \geqslant 0.\]
+\[\therefore\ 1-3\tg^2\alpha>0. \tag{⑦}\]
+由⑥，得
+\[\frac{3-\tg^2\alpha}{1-3\tg^2\alpha}-3 \leqslant 0,\quad \text{即}\quad \frac{\tg^2\alpha}{1-3\tg^2\alpha} \leqslant 0.\]
+\[\therefore\ \tg^2\alpha=0 \quad \text{或}\quad 1-3\tg^2\alpha<0.\]
+由②，知 $\tg\alpha \neq 0$，故只有
+\[1-3\tg^2\alpha<0. \tag{⑧}\]
+⑦与⑧自相矛盾.
+
+所以，对于任何 $x$ 值，不等式 $\dfrac{1}{3} \leqslant \dfrac{\tg 3x}{\tg x} \leqslant 3$ 都不成立.
+
+证明三角函数恒等式或不等式，在一般情况下，通常用直接证法. 这里所举的例31和例32，用直接证法证明也并不十分麻烦. 我们举例的目的是想说明反证法是证明等式和不等式的基本方法之一. 对三角函数恒等式或不等式也同样适用. 但例33就只能用反证法，用直接证法是行不通的.
+
+\textbf{(3) 证明三角方程无解或有唯一解}
+
+\textbf{[例34]}\quad 求证：方程 $2\sin x=5x^2+2x+3$ 无实数解.
+
+\textbf{证明}\quad
+\[\begin{aligned}
+5x^2+2x+3 &= (x^2+2x+1)+4x^2+2\\
+&= (x+1)^2+4x^2+2.
+\end{aligned}\]
+假设方程 $2\sin x=5x^2+2x+3$ 有实数解，并设其解为 $x_1$，则下列等式成立：
+\[2\sin x_1=(x_1+1)^2+4x_1^2+2. \tag{①}\]
+等式的左边，
+\[\because\ |\sin x_1| \leqslant 1,\quad \therefore\ 2\sin x_1 \leqslant 2.\]
+等式的右边，不论 $x_1$ 是什么样实数，$4x_1^2 \geqslant 0$，$(x_1+1)^2 \geqslant 0$，且 $(x_1+1)^2$ 与 $4x_1^2$ 中至少有一个为正值，
+\[\therefore\ (x_1+1)^2+4x_1^2+2>2.\]
+于是等式①不能成立，自相矛盾.
+
+所以，方程 $2\sin x=5x^2+2x+3$ 无实数解.
+
+\textbf{[例35]}\quad 求证：三角方程 $x=\sin x+c$（$c$ 为常数）有唯一解.
+
+\textbf{证明}\quad (i) 直线 $y=x-c$ 与正弦曲线 $y=\sin x$ 必有交点. 因为不论 $c$ 值是正是负，$y=x-c$ 都是一条从左下方斜穿到右上方的一条直线，$y=\sin x$ 是从左方波动地横过到右方的一条曲线，且这两条线都是无限的，因此它们必相交，交点的坐标，就是方程的解. 因此方程 $x=\sin x+c$ 有解.
+
+(ii) 假设方程的解不是唯一的，即至少存在两个不同的解，令它们是 $x_1$、$x_2$，且 $x_1 \neq x_2$.
+
+由于 $x_1$、$x_2$ 是方程的解，所以下面两个等式成立：
+\[x_1=\sin x_1+c, \tag{①}\]
+\[x_2=\sin x_2+c. \tag{②}\]
+①$-$②，得
+\[x_1-x_2=\sin x_1-\sin x_2,\]
+即
+\[x_1-x_2=2\cos\frac{x_1+x_2}{2}\sin\frac{x_1-x_2}{2}. \tag{③}\]
+但
+\[\left|\sin\frac{x_1-x_2}{2}\right|<\left|\frac{x_1-x_2}{2}\right|,\]
+\[\begin{aligned}
+\therefore\ |x_1-x_2| &= 2\left|\cos\frac{x_1+x_2}{2}\right| \cdot \left|\sin\frac{x_1-x_2}{2}\right|\\
+&< 2\left|\cos\frac{x_1+x_2}{2}\right| \cdot \frac{|x_1-x_2|}{2}.
+\end{aligned}\]
+即
+\[|x_1-x_2|<\left|\cos\frac{x_1+x_2}{2}\right| \cdot |x_1-x_2|. \tag{④}\]
+由假设 $x_1 \neq x_2$，$\therefore\ |x_1-x_2|>0$.
+
+用 $|x_1-x_2|$ 去除④两边，得
+\[\left|\cos\frac{x_1+x_2}{2}\right|>1.\]
+这显然是不可能的.
+
+因此，由 (i)、(ii) 可知，三角方程 $x=\sin x+c$ 有唯一解.
+
+从例12、例13、例34、例35可以看到，不论是三角方程还是代数方程，要证明它无解或证明它有唯一解，最有效的方法是应用反证法.
+
+\zxswsub{4. 其他问题}
+
+反证法的应用是极为广泛的，不仅限于代数、几何、三角三个方面，还有大量的所谓“杂题”的证明可以使用反证法. 下面介绍几个有代表性的问题.
+
+\textbf{[例36]}\quad 如图 (1)，由14个大小相同的正方形组成的图形. 试证明：不论如何用剪刀沿着图中直线进行裁剪，总剪不出七个由相邻两个小正方形组成的矩形来.
+
+\zxswfigpair{figures/p0070_205_233.png}{(1)}{figures/p0070_523_233.png}{(2)}
+
+\textbf{分析：}这个命题如果用直接证法，那么就得列举出所有可能剪法，然后再证明每一种剪法都不能剪出七个由相邻两个小正方形组成的矩形. 因为各种剪法繁多，用直接证法是异常困难的. 因此可考虑采用反证法.
+
+\textbf{证明}\quad 如图 (2) 涂色. 若有一种剪法能剪出七个由相邻两个小正方形组成的矩形，那么每个矩形一定由一个涂色的小正方形和一个不涂色的小正方形构成. 因此应该有七个涂色和七个不涂色的小正方形，但图 (2) 中有八个涂色小正方形，六个不涂色的小正方形，产生矛盾.
+
+因此，适合题意的剪法不存在.
+
+\textbf{[例37]}\quad 有39本笔记本，要分成20份，试证明：不论怎么分，至少有5份的笔记本的本数一样多.
+
+\textbf{分析：}与上例相似，如用直接证法，就必须把各种分法一一列出，然后再证明至少有5份的笔记本的本数一样多. 因为各种分法繁多，列举十分麻烦，因此可考虑采用反证法.
+
+\textbf{证明}\quad 假设至多有4份的笔记本的本数一样多. 这时最经济的分法是
+
+4份得0本，4份得1本，4份得2本，……，4份得4本，共计20份. 这20份的本数总和是
+\[4(0+1+2+3+4)=40>39.\]
+这说明要想做到最多有4份的笔记本的本数一样多，最经济的分法需要40本笔记本，而实际上只有39本，产生矛盾.
+
+因此，至少有5份的笔记本的本数一样多.
+
+用反证法证明这类问题时，通常是计算最经济的分法所需要的最低数量，与题目给定的数量产生矛盾. 使问题得证.
+
+\textbf{[例38]}\quad 已知数轴上三条射线把整个数轴覆盖. 求证：可以从中找出两条射线，覆盖整个数轴.
+
+\textbf{证明}\quad 设 $l_1$、$l_2$、$l_3$ 是三条射线，并覆盖整个数轴. 假设其中任意两条射线都不能覆盖整个数轴.
+
+如果 $l_2$、$l_3$ 不能覆盖整个数轴，那么在数轴上必有一点 $P_1$ 不在 $l_2$ 和 $l_3$ 上.
+
+$\because\ l_1$、$l_2$、$l_3$ 能覆盖整个数轴，
+
+$\therefore\ P_1$ 必在 $l_1$ 上.
+
+同理可证 $P_2$ 在 $l_2$ 上，$P_3$ 在 $l_3$ 上.
+
+考虑 $P_1$、$P_2$、$P_3$ 在数轴上的位置关系，则必定有一点在其他两点之间. 不妨设 $P_2$ 在 $P_1$ 和 $P_3$ 之间. 根据射线的定义，那么射线 $l_2$ 必还要包含 $P_1$、$P_3$ 中的某一点，不妨设 $l_2$ 包含 $P_1$，这与上面 $P_1$ 不在 $l_2$ 上相矛盾.
+
+因此，$l_1$、$l_2$、$l_3$ 中必能找出两条射线覆盖整个数轴.
+
+例38是覆盖问题中最简单的问题. 覆盖问题是数学中很有趣的一类问题，反证法是解决这类问题的有效方法之一. 要详细了解这方面情况，可阅读单墫著《覆盖》一书（上海教育出版社出版）.
+
+\textbf{[例39]}\quad 试证明抽屉原则，即
+
+(1) 把多于 $n$ 个的元素按任一确定的方式分成 $n$ 个集合，那么一定有一个集合中含有两个或两个以上的元素.
+
+(2) 把多于 $m \cdot n$ 个的元素按任一确定的方式分成 $n$ 个集合，那么一定有一个集合中含有 $m+1$ 个或 $m+1$ 个以上的元素.
+
+(3) 把无穷个元素按任一确定的方式分成有穷个集合，那么至少有一个集合仍含有无穷多个元素.
+
+\textbf{证明}\quad (1) 假设任一集合中的元素的个数都少于2个，即只有1个或1个没有，则这 $n$ 个集合中的元素个数不超过 $n$ 个. 这与已知条件多于 $n$ 个元素相矛盾.
+
+因此，一定有一个集合中含有两个或两个以上的元素.
+
+(2)、(3) 请读者仿 (1) 证明.
+
+抽屉原则是一个非常重要的原则，它在初等数学乃至高等数学中有着很多应用，巧妙地应用抽屉原则，将使一些繁难的问题得到解决. 关于抽屉原则的详细情况，可阅读常庚哲著《抽屉原则及其他》一书（上海教育出版社出版）.
+
+反证法不仅在初等数学中有着广泛应用，在高等数学中，应用也极为广泛，遍及各个分支. 下面我们从初等微积分中选择三例加以介绍.
+
+\textbf{[例40]}\quad 如果 $\lim_{x \to a} f(x)$ 的极限存在，那么其极限是唯一的.
+
+\textbf{证明}\quad 设 $\lim_{x \to a} f(x)=A$. 假设它的极限不唯一，至少还有一个极限，设为 $B$，则 $\lim_{x \to a} f(x)=B$ 且 $A \neq B$. 则有两种可能 (i) $A<B$；(ii) $A>B$.
+
+(i) 假设 $A<B$，对于 $\varepsilon=\dfrac{B-A}{2}>0$，一定存在 $\delta_1>0$，使得当 $0<|x-a|<\delta_1$ 时，有
+\[|f(x)-A|<\frac{B-A}{2},\]
+即
+\[A-\frac{B-A}{2}<f(x)<A+\frac{B-A}{2}=\frac{A+B}{2}. \tag{①}\]
+对于 $\varepsilon=\dfrac{B-A}{2}>0$，一定存在 $\delta_2>0$，使得当 $0<|x-a|<\delta_2$ 时，有
+\[|f(x)-B|<\frac{B-A}{2},\]
+即
+\[\frac{A+B}{2}=B-\frac{B-A}{2}<f(x)<B+\frac{B-A}{2}. \tag{②}\]
+令 $\delta$ 等于 $\delta_1$、$\delta_2$ 中较小的，则当 $0<|x-a|<\delta$ 时，上面的①和②同时成立，则有
+\[f(x)<\frac{A+B}{2},\quad f(x)>\frac{A+B}{2}.\]
+出现自相矛盾.
+
+(ii) $A>B$ 时，同理可证，出现自相矛盾.
+
+因此，如果 $\lim_{x \to a} f(x)$ 存在，则其极限是唯一的.
+
+\textbf{[例41]}\quad 设函数 $f(x)$ 在点 $x_0$ 有导数，$g(x)$ 在点 $x_0$ 没有导数，则它们的和 $F(x)=f(x)+g(x)$ 在点 $x_0$ 没有导数.
+
+\textbf{证明}\quad 假设 $F(x)$ 在点 $x_0$ 有导数.
+
+由 $F(x)=f(x)+g(x)$，得
+\[g(x)=F(x)-f(x).\]
+因为 $F(x)$、$f(x)$ 在 $x_0$ 处有导数，可知它们的差在点 $x_0$ 有导数，即 $g(x)$ 在点 $x_0$ 有导数. 这与已知条件 $g(x)$ 在点 $x_0$ 没有导数相矛盾.
+
+因此，$F(x)$ 在点 $x_0$ 处没有导数.
+
+\textbf{[例42]}\quad 已知：$f(x)$ 是 $[a, b]$ 上的可积函数.
+
+求证：$f(x)$ 一定是 $[a, b]$ 上的有界函数.
+
+\textbf{证明}\quad 假设 $f(x)$ 在 $[a, b]$ 上无界，分割 $[a, b]$ 为 $n$ 个小区间 $[x_{i-1}, x_i]$，其长度为 $\Delta x_i$（$i=1, 2, \cdots, n$），其中至少存在某个小区间 $[x_{k-1}, x_k]$，$1 \leqslant k \leqslant n$，使 $f(x)$ 在 $[x_{k-1}, x_k]$ 上无界，因而在 $[x_{k-1}, x_k]$ 存在点 $\xi_k$，使 $|f(\xi_k)|$ 任意大，从而使和数
+\[\sigma=\sum_{i=1}^{n} f(\xi_i)\Delta x_i.\]
+可任意大，则 $\sigma$ 不可能存在极限，但由已知条件 $f(x)$ 是 $[a, b]$ 上的可积函数，即 $\sigma$ 有极限. 出现矛盾.
+
+因此，$f(x)$ 在 $[a, b]$ 上是有界函数.
+
+\zxswsub{5. 哪些问题的证明适宜用反证法}
+
+学习反证法以后，大家会提出这样的问题，哪些问题适宜用反证法呢？根据反证法的定义和我们解题的经验，证明下列几种类型的问题可考虑用反证法.
+
+\textbf{(1) 每个数学分支的起始命题.}
+
+由于证明起始命题可以应用的已知的定义、定理很少，因此常常是很难找到直接证法的，在这种情况下可考虑使用反证法. 例如，平面几何中平行线部分的证明和立体几何中关于平面基本性质、异面直线的证明，本书“三、怎样推出矛盾”中的例2、例4，“四、反证法的应用”中的例19等.
+
+\textbf{(2) 逆命题正确的命题.}
+
+如果一个命题的逆命题是正确的，证明这个命题时，可考虑用反证法. 例如，证明勾股定理的逆定理，三垂线定理的逆定理，圆内接四边形的对角互补的逆定理，本书“三、怎样推出矛盾”中的例7、例8.
+
+\textbf{(3) 从已知条件出发，推出结果甚少的命题.}
+
+有些命题，仅从已知条件出发，只能推出很少的结果，如果采用反证法，添加了否定结论这个新的假设，就可以推出较多的结论，从而使命题获证，这种情况下可考虑用反证法. 本书中，这方面列举了大量的例题. 例如，“三、怎样推出矛盾”中的例1、例5，“四、反证法的应用”中的例6、例7、例8、例16、例17、例18、例29、例38等.
+
+\textbf{(4) 结论涉及无限的命题.}
+
+有些命题的结论涉及到各种无限形式，由于我们直接证明无限的方法很少，在这种情况下，常常使用反证法. 例如，本书“四、反证法的应用”中的例1、例2、例3、例5等.
+
+\textbf{(5) 以否定判断为结论的命题.}
+
+有些命题以否定判断作为结论，这些命题结论的反面是肯定判断，有利于论证. 这种情况下可考虑用反证法. 本书列举了很多例题，例如，“三、怎样推出矛盾”中的例3、例6，“四、反证法的应用”中的例9、例10、例11、例12、例23、例24、例25、例26、例36、例41等.
+
+\textbf{(6) 结论唯一的命题.}
+
+有些命题的结论是唯一的，可考虑用反证法. 例如，本书“四、反证法的应用”中的例20、例21、例22、例35、例40.
+
+\textbf{(7) 结论含有至少或至多的命题.}
+
+有些命题的结论中含有“至少、至多存在”或“不多于”等词语，这种命题的证明可考虑用反证法. 例如，本书“四、反证法的应用”中的例13、例14、例27、例28、例37.
+
+上面介绍了七种类型的问题，可以考虑用反证法，当然也不是绝对的. 至于其他类型的问题，要作具体分析. 只要是用直接证法无法入手或难以奏效的问题，一般可考虑用反证法证明. 例如，本书“四、反证法的应用”中的例36、例38、例39.
+
+\zxswsub{6. 使用反证法的几点注意}
+
+在使用反证法时，以下几点值得注意：
+
+(1) 推理过程必须完全正确，否则即使推出矛盾，也不能作出否定结论 $\bar{B}$ 是错误的判断.
+
+(2) 推理过程中一定要用上已知条件，如果没用上本题的已知条件，要么推不出矛盾，要么不能判定所推出的结论是错误的.
+
+(3) 在应用穷举法时，注意否定结论所包含的各个简单命题，它们之间要彼此互斥，且其总和恰是否定结论，要真正做到不重不漏.
+
+(4) 在解题过程中，要按反证法解题的一般步骤进行，每一步都不能省略.
+
+(5) 在使用反证法证明过程中，究竟能推出前面所介绍的三种情形的矛盾中哪一种情形，这要由问题的本身所决定，不是由我们事先任意选择或指定的.
+
+(6) 要注意反证法证明过程中的画图. 用直接证法证题时，要求画出比较准确的图形，因为通过直观图形，有利于找到解题的途径. 但用反证法证题时，因为无法画出正确的图形，所以在证明过程中，我们常常故意画出某些不正确的图形，甚至是不可能存在的图形，这样做的目的，是为了能更清楚地说明问题.
+
+(7) 要注意反证法的局限性. 反证法不是万能的，如果用反证法证明某一问题比较麻烦，那么可以考虑用直接证法去解决. 也有一些问题，一部分结论使用反证法比较容易，而另一部分使用直接证法比较容易，这时可以考虑直接证法和反证法合用，例如，本书“四、反证法的应用”中的例22，存在性的证明是应用直接证法，唯一性的证明是应用反证法. 下面再补充两例来说明.
+
+\textbf{[例43]}\quad 已知：$m$ 和 $n$ 是自然数.
+
+求证：$m^3-n^3$ 是偶数的充要条件是 $m-n$ 是偶数.
+
+\textbf{证明}\quad (i) 充分性（直接证法证明）
+\[m^3-n^3=(m-n)(m^2+mn+n^2),\]
+$\because\ m-n$ 是偶数，
+
+$\therefore\ m^3-n^3$ 是偶数.
+
+(ii) 必要性（反证法证明）
+
+假设 $m-n$ 是奇数，则 $m$ 和 $n$ 中必定有一个是奇数，另一个是偶数，于是 $mn$ 是偶数，$m^2$ 和 $n^2$ 中必定一个是奇数，一个是偶数. 由此推出 $m^2+mn+n^2$\footnote{原书此处 $m^{2}+mn+n^{2}$ 误印为 $m^{3}+mn+n^{3}$，下行括号内首项 $m^{2}$ 亦误印为 $m^{3}$，均已校订。} 一定是奇数. $(m-n)(m^2+mn+n^2)$ 这个乘积也一定是奇数.
+
+但是 $(m-n)(m^2+mn+n^2)=m^3-n^3$，$m^3-n^3$ 是偶数. 出现矛盾.
+
+所以 $m-n$ 是偶数.
+
+综上所述，$m^3-n^3$ 是偶数的充要条件是 $m-n$ 是偶数.
+
+\textbf{[例44]}\quad 已知：$AD$、$BE$、$CF$ 分别是 $\triangle ABC$ 中 $\angle A$、$\angle B$、$\angle C$ 的平分线，且 $AD \leqslant 1$、$BE \leqslant 1$、$CF \leqslant 1$.
+
+求证：$S_{\triangle ABC}<1$.
+
+\textbf{证明}\quad 设 $AD$、$BE$、$CF$ 交于 $O$.
+
+\zxswfig{0.28}{figures/p0078_071_381.png}{}
+
+$\because\ AD \leqslant 1$，$BE \leqslant 1$，
+\[\therefore\ AD+BE \leqslant 2.\]
+$\because\ AD+BE>AO+BO>AB$，
+\[\therefore\ AB<2.\]
+同理可证 $BC<2$.
+
+$\triangle ABC$ 中至少有一个内角不大于 $60^\circ$（这一结论可用反证法证明，详见本书第30页例5，这里省略），不妨设 $\angle B \leqslant 60^\circ$. 于是
+\[\angle ABE=\angle CBE=\frac{1}{2}\angle B \leqslant 30^\circ.\]
+\[\begin{aligned}
+\therefore\ S_{\triangle ABC} &= S_{\triangle ABE}+S_{\triangle CBE}\\
+&= \frac{1}{2}AB \cdot BE\sin\angle ABE+\frac{1}{2}BC \cdot BE\sin\angle CBE\\
+&< \frac{1}{2}\times 2\times 1\times\sin 30^\circ+\frac{1}{2}\times 2\times 1\times\sin 30^\circ\\
+&= 1.
+\end{aligned}\]
+\[\therefore\ S_{\triangle ABC}<1.\]
+
+% <<<PART_END>>>

@@ -1,0 +1,144 @@
+% <<<PART_START>>> book=14 part=part_00 pdf=1-8
+\definecolor{zxswcovNavy14}{HTML}{162F4C}
+\definecolor{zxswcovPanel14}{HTML}{0F2238}
+\definecolor{zxswcovTeal14}{HTML}{2E7D7B}
+\definecolor{zxswcovCoral14}{HTML}{D96B52}
+\definecolor{zxswcovGold14}{HTML}{DDB56E}
+\definecolor{zxswcovCream14}{HTML}{F6F0E2}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxswcovNavy14] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovGold14, line width=1pt] (16,16) rectangle (352.5,505.57);
+      \draw[zxswcovGold14, line width=0.4pt] (20.5,20.5) rectangle (348,501.07);
+
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovCream14] at (184.25,478)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovGold14, line width=0.7pt] (44,478) -- (88,478);
+      \draw[zxswcovGold14, line width=0.7pt] (280.5,478) -- (324.5,478);
+      \node[font=\sffamily\fontsize{7bp}{10bp}\selectfont, text=zxswcovGold14] at (184.25,459)
+        {ZHONG XUESHENG WENKU};
+
+      \node[font=\zhsong\bfseries\fontsize{32bp}{38bp}\selectfont, text=zxswcovCream14] at (184.25,410)
+        {数\hspace{3bp}学\hspace{3bp}万\hspace{3bp}花\hspace{3bp}镜};
+      \node[font=\zhsong\fontsize{11bp}{15bp}\selectfont, text=zxswcovCream14] at (184.25,374)
+        {〔波〕史坦因豪斯\hspace{4bp}著\qquad 裘光明\hspace{4bp}译};
+
+      \fill[zxswcovPanel14] (62.25,122) rectangle (306.25,342);
+      \draw[zxswcovGold14, line width=0.8pt] (62.25,122) rectangle (306.25,342);
+      \draw[zxswcovGold14, line width=0.35pt] (66.25,126) rectangle (302.25,338);
+
+      \begin{scope}[shift={(184.25,232)}]
+        \foreach \k in {0,...,11} {
+          \begin{scope}[rotate={30*\k}]
+            \fill[zxswcovTeal14, opacity=0.72] (0,0) -- (-21,52) -- (0,86) -- (21,52) -- cycle;
+            \draw[zxswcovGold14, line width=0.5pt] (0,0) -- (-21,52) -- (0,86) -- (21,52) -- cycle;
+          \end{scope}
+          \begin{scope}[rotate={30*\k+15}]
+            \fill[zxswcovCoral14, opacity=0.58] (0,0) -- (-13,36) -- (0,60) -- (13,36) -- cycle;
+            \draw[zxswcovCream14, line width=0.35pt] (0,0) -- (-13,36) -- (0,60) -- (13,36) -- cycle;
+          \end{scope}
+        }
+        \foreach \k in {0,...,11} {
+          \fill[zxswcovGold14] ({88*cos(30*\k+15)},{88*sin(30*\k+15)}) circle (1.7bp);
+        }
+        \draw[zxswcovCream14, line width=0.6pt] (0,0) circle (36bp);
+        \foreach \k in {0,...,5} {
+          \draw[zxswcovGold14, line width=0.7pt]
+            ({30*cos(60*\k)},{30*sin(60*\k)}) -- ({30*cos(60*\k+120)},{30*sin(60*\k+120)});
+        }
+        \fill[zxswcovGold14] (0,0) circle (5bp);
+      \end{scope}
+
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovCream14] at (184.25,54)
+        {上海教育出版社};
+      \draw[zxswcovGold14, line width=0.6pt] (142.25,82) -- (226.25,82);
+      \fill[zxswcovGold14] (184.25,85.5) -- (187.75,82) -- (184.25,78.5) -- (180.75,82) -- cycle;
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{数学万花镜}{史坦因豪斯}{上海教育出版社}
+
+% 版权页与内容提要（原书 PDF 第 2–3 页）
+\thispagestyle{empty}
+\begingroup
+\pagestyle{empty}%
+\setlength{\parindent}{0pt}%
+\vspace*{4bp}
+\begin{center}
+  {\fontsize{9.5bp}{14bp}\selectfont
+    H. STEINHAUS\par
+    Mathematical Snapshots\par
+    (New edition\quad Revised and enlarged)\par
+    New York\quad OXFORD UNIVERSITY PRESS\quad 1960\par}
+  \vspace{12bp}
+  {\heiti\fontsize{10.5bp}{15bp}\selectfont 中学生文库\quad 数学万花镜\par}
+  \vspace{3bp}
+  {\rule{0.92\textwidth}{1pt}}\par
+  \vspace{5bp}
+  {\zhsong\fontsize{9.5bp}{14bp}\selectfont 〔波〕史坦因豪斯\quad 著\qquad 裘光明\quad 译\par}
+  {\zhsong\fontsize{9.5bp}{14bp}\selectfont 上海教育出版社出版（上海永福路123号）\par}
+  {\zhsong\fontsize{9.5bp}{14bp}\selectfont 上海中华印刷厂印刷\qquad 新华书店上海发行所发行\par}
+  {\fontsize{9bp}{13.5bp}\selectfont 开本 $787\times1092$ $1/32$\quad 印张 $7.75$\quad 字数 $165{,}000$\par}
+  {\zhsong\fontsize{9bp}{13.5bp}\selectfont 1981年9月第1版\quad 1981年9月第1次印刷\quad 印数 $1$—$81{,}500$ 本\par}
+  \vspace{4bp}
+  {\rule{0.92\textwidth}{1pt}}\par
+  \vspace{4bp}
+  {\heiti\fontsize{9.5bp}{14bp}\selectfont 统一书号：7150$\cdot$2498\qquad 定价：0.56元\par}
+\end{center}
+\vspace{14bp}
+\begin{center}
+  {\heiti\bfseries\fontsize{13bp}{18bp}\selectfont 内\quad 容\quad 提\quad 要\par}
+\end{center}
+\vspace{2bp}
+{\zhsong\fontsize{10.5bp}{17bp}\selectfont
+本书以图形、图片和模型（照片）等为主，辅以必要的文字说明，生动、具体地叙述了数学一些领域里的事实和问题。这些事实和问题将会引起读者对数学的兴趣和思考。\par}
+\endgroup
+
+\zxswfrontmatter
+
+\zxswfrontsec{译\quad 者\quad 的\quad 话}
+
+波兰数学家史坦因豪斯的这本《数学万花镜》是一本独特的介绍数学知识的书。它以图形，图片和模型（照片）等为主，辅以必要的说明，生动地讲到了数学各个领域里的事实和问题。使抽象的难以理解的数学理论，通过具体的可以捉摸的实物，而易于被人们所接受。
+
+史坦因豪斯的这一著作，译者曾在1951年根据1949年的俄文版译出，由开明书店（后改由中国青年出版社）出版。以后，作者在1950年和1960年的两次英文版中又作了大量的增补，内容也重新作了安排。现在这个译本是根据1960年的英文版译出的，与原来的译本相比，篇幅增加了一倍以上。因此，读过旧译本的读者将会看到，这可以说完全是一本新书了。
+
+\zxswsignature{裘\quad 光\quad 明\\1980年5月于郑州}
+
+\clearpage
+\zxswfrontsec{1950年版序}
+
+本书是我所著《数学万花镜》的增订版。与已经不再印刷的第一个英译本相比，这一版不仅增加了插图数（前一版的一倍半），还插进了一些很初等的数学解说。《万花镜》的主要目的是使数学具体化，这在新的译本里都保持了，但是当一些有趣的事物需要文字上的解说时，只好请读者原谅作者在这些方面作些停留。
+
+避免使用隐藏在好多页之前的论断和定义的原则，也仍然保留了；这使读者可以跳过他不想看的那些页。第一版上的立体图换成了照片，向读者提出的问题有时很容易回答；有时连作者也不知道如何回答。在某些情况下，所叙述的论断并无已知的证明；这就是要读者去否定它或证明它。在第223—235页的注解中可以找到图形的来源和关于正文的一些说明。
+
+感谢柯克色特尔（H.S.M. Coxeter）教授和罗宾（Robbins）教授指出原稿中的一些错误并阅读了书中的证明。
+
+没有摄影师、模型制作者和设计师的帮助，这本书是不可能产生的。除在第一版中提到过的人外，还必须加上库庇克（B. Kupiec），诺瓦可夫斯基（R. Nowakowski），弗多维亚克（W. Wdowiak），特洛雅诺夫斯基（A. Trojanowski），格洛贝尔纳（M. Grobelna）和瓦特尔（R. Walter）等人；他们的功绩几乎在本书每一页上都有所体现。
+
+最后，让我向设在纽约的牛津大学出版社的瓦德林（Philip Vaudrin）先生表示谢意，当我在美国时，他鼓励我对很难定义但看来又令人惊异的事物重复我过去的试验，这些事物是可以叫做数学对象的。
+
+\zxswsignature{史坦因豪斯\quad 1948年3月3日\\于波兰弗罗茨瓦夫}
+
+\zxswfrontsec{增\quad 订\quad 版\quad 序}
+
+《数学万花镜》的上一个美国版到现在已有10年。这些年来非常自然地产生了一些关于数学对象的新经验，和一些新的设想和思想。这些是我试图用图向读者介绍的，并作了必要的文字上的解说，因而这一版比1950年版大约增加百分之二十五的篇幅。
+
+给我帮助的人自然也增加了，我在这里只提出其中的两位：弗罗卡（J. Wloka）博士协助作了新版的翻译工作，富斯腾伯尔格（H. Furstenberg）教授使一些本来不够清楚的地方成为正确的。
+
+我必须再一次向读者声明，《万花镜》不是数学教科书。它的目的是指出和说明这样一些事物，这些事物是或应是能使一般程度的读者感到兴趣的，而且它无疑也可以供学数学的大学生或高级专门人员阅读（我建议他们读这本书并注意其中的设想）。
+
+书中有一些问题，大多数用疑问句“为什么？”表示。这些问题提请读者回答，但是读者不必把它看做是测验题。其中有些很简单，但有些即使对于专家来说也是很困难的，因为它们尚未解决。
+
+作者想用本书证明些什么？这有两点：（1）数学是和现实世界而不是和纯属人为的疑难问题相联系的；（2）数学是广泛的普遍的；不管如何遥远，在现实世界中都不存在这样的角落，真正的数学会拒绝把人们引向那个地方。
+
+\zxswsignature{史坦因豪斯\quad 1960年4月1日\\于波兰弗罗茨瓦夫}
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>

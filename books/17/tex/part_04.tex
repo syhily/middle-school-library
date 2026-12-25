@@ -1,0 +1,696 @@
+% <<<PART_START>>> book=16 part=part_04 pdf=73-102
+类似地，可以讨论点 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 外部其他区域的情形，以及 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 的某条边上或与某个顶点重合的情形，在所有情形下都得到
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}.\]
+同理可证
+\[\begin{gathered}
+S_{2}=S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\\
+S_{3}=S_{1}\cos\theta_{31}+S_{2}\cos\theta_{32}+S_{4}\cos\theta_{34},\\
+S_{4}=S_{1}\cos\theta_{41}+S_{2}\cos\theta_{42}+S_{3}\cos\theta_{43}.
+\end{gathered}\]
+\zxswfig{0.3}{figures/p0073_563_211.png}{图 4.5}
+
+显然，例 3 的结论，是三角形的射影定理的一种推广.
+
+[例4] 证明：四面体中，任何三个面的面积的和，必定大于第四个面的面积.
+
+证明　沿用上题的记号，有
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}.\tag{1}\]
+但是 $\theta_{12}$、$\theta_{13}$ 和 $\theta_{14}$ 都大于 $0$ 和小于 $\pi$，所以
+\[\cos\theta_{12}<1,\ \cos\theta_{13}<1,\ \cos\theta_{14}<1,\]
+因而从 (1) 式得到
+\[S_{1}<S_{2}+S_{3}+S_{4},\]
+即
+\[S_{2}+S_{3}+S_{4}>S_{1}.\]
+同理
+\[\begin{gathered}
+S_{1}+S_{3}+S_{4}>S_{2},\\
+S_{1}+S_{2}+S_{4}>S_{3},\\
+S_{1}+S_{2}+S_{3}>S_{4}.
+\end{gathered}\]
+
+例 4 的结论，类似于三角形中任意两边之和大于第三边.
+
+[例5] 四面体 $A_{1}A_{2}A_{3}A_{4}$ 中，恒成立
+\[\begin{aligned}
+S_{1}^{2}&=S_{2}^{2}+S_{3}^{2}+S_{4}^{2}-2S_{2}S_{3}\cos\theta_{23}\\
+&\quad-2S_{2}S_{4}\cos\theta_{24}-2S_{3}S_{4}\cos\theta_{34},
+\end{aligned}\]
+这里 $S_{j}$ 表示顶点 $A_{j}$ 所对的面的面积，$\theta_{jk}$ 表示面积分别为 $S_{j}$ 和 $S_{k}$ 的两个面所成的二面角的大小.
+
+证明　利用例 3 的结果，有
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14},\]
+因而
+\[S_{1}^{2}=S_{1}S_{2}\cos\theta_{12}+S_{1}S_{3}\cos\theta_{13}+S_{1}S_{4}\cos\theta_{14}.\tag{1}\]
+由于
+\[S_{2}=S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\]
+其中 $\theta_{21}=\theta_{12}$，所以
+\[\begin{aligned}
+S_{1}S_{2}\cos\theta_{12}&=S_{2}(S_{2}-S_{3}\cos\theta_{23}-S_{4}\cos\theta_{24})\\
+&=S_{2}^{2}-S_{2}S_{3}\cos\theta_{23}-S_{2}S_{4}\cos\theta_{24}.
+\end{aligned}\]
+同理
+\[\begin{aligned}
+S_{1}S_{3}\cos\theta_{13}&=S_{3}^{2}-S_{2}S_{3}\cos\theta_{23}-S_{3}S_{4}\cos\theta_{34},\\
+S_{1}S_{4}\cos\theta_{14}&=S_{4}^{2}-S_{2}S_{4}\cos\theta_{24}-S_{3}S_{4}\cos\theta_{34}.
+\end{aligned}\]
+把上面三个等式代入 (1) 式，整理后，就得到
+\[\begin{aligned}
+S_{1}^{2}&=S_{2}^{2}+S_{3}^{2}+S_{4}^{2}-2S_{2}S_{3}\cos\theta_{23}\\
+&\quad-2S_{2}S_{4}\cos\theta_{24}-2S_{3}S_{4}\cos\theta_{34}.
+\end{aligned}\]
+
+例 5 的结论，类似于三角形的余弦定理：
+\[a^{2}=b^{2}+c^{2}-2bc\cos A.\]
+
+作为例 5 结论的特例，如果三面角 $A_{1}$ 是直三面角，那么
+\[\theta_{23}=\theta_{24}=\theta_{34}=\frac{\pi}{2},\]
+这时例 5 的结论简化为
+\[S_{1}^{2}=S_{2}^{2}+S_{3}^{2}+S_{4}^{2},\]
+这就是例 1 的结论.
+
+[例6] 四面体 $ABCD$ 中，二面角 $C-AB-D$ 的分角面交棱 $CD$ 于点 $E$，则
+\[\frac{CE}{ED}=\frac{S_{\triangle ABC}}{S_{\triangle ABD}}.\]
+\zxswfig{0.25}{figures/p0075_604_320.png}{图 4.6}
+
+证明　如图 4.6，考虑三面角 $A-BCD$，由于 $BAE$ 是二面角 $C-AB-D$ 的分角面，利用第三节例 7 的结论，得到
+\[\frac{\sin\angle CAE}{\sin\angle EAD}=\frac{\sin\angle BAC}{\sin\angle BAD}.\]
+因而
+\[\begin{aligned}
+\frac{S_{\triangle ABC}}{S_{\triangle ABD}}
+&=\frac{\frac{1}{2}AB\cdot AC\cdot\sin\angle BAC}{\frac{1}{2}AB\cdot AD\cdot\sin\angle BAD}\\
+&=\frac{AC}{AD}\cdot\frac{\sin\angle BAC}{\sin\angle BAD}
+ =\frac{AC}{AD}\cdot\frac{\sin\angle CAE}{\sin\angle EAD}\\
+&=\frac{\frac{1}{2}AC\cdot AE\cdot\sin\angle CAE}{\frac{1}{2}AD\cdot AE\cdot\sin\angle EAD}
+ =\frac{S_{\triangle ACE}}{S_{\triangle AED}}.
+\end{aligned}\]
+把 $CE$ 和 $ED$ 分别看成 $\triangle ACE$ 和 $\triangle AED$ 的底边，
+那么这两个三角形的高相等，因而它们的面积比等于底边的比：
+\[\frac{S_{\triangle ACE}}{S_{\triangle AED}}=\frac{CE}{ED}.\]
+\[\therefore\quad \frac{CE}{ED}=\frac{S_{\triangle ABC}}{S_{\triangle ABD}}.\]
+
+例 6 的结论，类似于三角形的角平分线的性质：三角形中，一个角的平分线把对边分成的两条线段的比，等于角的两边的比. 在这样类比时，图 4.6 中的二面角 $C-AB-D$ 对应于三角形的一个角，二面角的平分面对应于角平分线，二面角的两个面对应于角的两边，二面角所对的棱对应于角的对边，二面角的两个面的面积比对应于角的两边长度的比.
+
+[例7] 设在四面体 $ABCD$ 中，二面角 $A-CD-B$ 的大小为 $\theta$；棱 $AB$ 与面 $ACD$、$BCD$ 的夹角分别为 $\alpha$、$\beta$；点 $A$、$B$ 到棱 $CD$ 的距离分别为 $b$、$a$，则
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+\zxswfig{0.28}{figures/loc_p0076_625_637.png}{图 4.7}
+
+证明　如图 4.7，作 $AH\perp$ 平面 $BCD$，垂足为 $H$；连 $BH$，则由题设知
+\[\begin{aligned}
+&\angle ABH=\beta,\\
+\therefore\quad &AH=AB\sin\beta.
+\end{aligned}\tag{1}\]
+又在平面 $BCD$ 内作 $HE\perp CD$，垂足为 $E$；连 $AE$，则由三垂线定理得 $AE\perp CD$. 因而，由题设得
+\[AE=b.\]
+这时 $\angle AEH$ 等于 $\theta$ 或 $\pi-\theta$，因而
+\[\sin\angle AEH=\sin\theta.\]
+\[\therefore\quad AH=AE\sin\angle AEH=b\sin\theta.\tag{2}\]
+由 (1) 式和 (2) 式得
+\[AB\sin\beta=b\sin\theta,\]
+\[\therefore\quad \frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+同理
+\[\frac{a}{\sin\alpha}=\frac{AB}{\sin\theta}.\]
+\[\therefore\quad \frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+
+例 7 的结论，可以看成正弦定理在立体几何中的一种“非对称式”推广：三角形的两条边换成四面体的两个面 $ACD$ 和 $BCD$，三角形的第三边换成四面体的棱 $AB$.
+
+[例8] 设在四面体 $ABCD$ 中，棱 $AB$ 与面 $ACD$、$BCD$ 的夹角分别为 $\alpha$、$\beta$，则
+\[\frac{S_{\triangle BCD}}{\sin\alpha}=\frac{S_{\triangle ACD}}{\sin\beta}.\]
+
+证明　沿用上题记号，有
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta},\]
+因而
+\[\frac{\frac{1}{2}CD\cdot a}{\sin\alpha}=\frac{\frac{1}{2}CD\cdot b}{\sin\beta},\]
+即
+\[\frac{S_{\triangle BCD}}{\sin\alpha}=\frac{S_{\triangle ACD}}{\sin\beta}.\]
+
+例 8 的结论可以看成正弦定理在立体几何中的部分推广.
+
+[例9] 设四面体 $ABCD$ 的体积为 $V$，$\triangle DBC$、$\triangle DCA$、$\triangle DAB$ 的面积为 $S_{1}$、$S_{2}$、$S_{3}$，棱 $DA$、$DB$、$DC$ 上的二面角为 $\alpha$、$\beta$、$\gamma$，则
+\[\begin{aligned}
+&\frac{S_{1}}{\sin\alpha}\cdot AD=\frac{S_{2}}{\sin\beta}\cdot BD\\
+={}&\frac{S_{3}}{\sin\gamma}\cdot CD=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+\zxswfig{0.28}{figures/p0078_604_329.png}{图 4.8}
+
+证明　如图 4.8，作 $AH\perp$ 面 $BCD$，垂足为 $H$；在面 $BCD$ 内作 $HE\perp DC$，垂足为 $E$；连 $AE$，则 $AE\perp DC$. 因而
+\[AH=AE\sin\angle AEH=AE\sin\gamma.\]
+又由
+\[S_{\triangle ACD}=\frac{1}{2}CD\cdot AE,\]
+注意 $S_{\triangle ACD}=S_{2}$，得
+\[AE=\frac{2S_{2}}{CD}.\]
+所以
+\[\begin{aligned}
+V&=\frac{1}{3}\cdot S_{\triangle BCD}\cdot AH=\frac{1}{3}S_{1}\cdot AE\sin\gamma\\
+&=\frac{1}{3}S_{1}\cdot\frac{2S_{2}}{CD}\cdot\sin\gamma=\frac{2S_{1}S_{2}}{3CD}\sin\gamma,\\
+\therefore\quad &\frac{S_{3}}{\sin\gamma}\cdot CD=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+同理可证
+\[\begin{aligned}
+\frac{S_{1}}{\sin\alpha}\cdot AD&=\frac{2S_{1}S_{2}S_{3}}{3V},\\
+\frac{S_{2}}{\sin\beta}\cdot BD&=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+因而
+\[\begin{aligned}
+\frac{S_{1}}{\sin\alpha}\cdot AD&=\frac{S_{2}}{\sin\beta}\cdot BD=\frac{S_{3}}{\sin\gamma}\cdot CD\\
+&=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+
+例 9 的结论也很像三角形的正弦定理，不过在例 9 的等式中，三个比 $\dfrac{S_{1}}{\sin\alpha}$、$\dfrac{S_{2}}{\sin\beta}$、$\dfrac{S_{3}}{\sin\gamma}$ 各乘上一个因子，所以例 9 可看成正弦定理在立体几何中的加权推广.
+
+例 7～例 9 表明，同一个平面几何定理，从不同角度进行推广，可能得到多种不同的立体几何定理.
+
+下面考虑三角形的另外一些重要性质在四面体中的推广.
+
+例如，可以考虑三角形的五心：外心，内心，旁心，重心，垂心.
+
+三角形的外接圆，可以推广为四面体的外接球；三角形的内切圆，可以推广为四面体的内切球；三角形的旁切圆，可以推广为四面体的旁切球. 这些都是显而易见的.
+
+三角形的重心是三条中线的公共点. 四面体中有没有类似的特殊点呢？
+
+[例10] 将四面体的每个顶点和对面的重心相连接，所得四条线段交于一点，并且其中每条线段被交点分成的两段的比都是 $3:1$.
+
+证明　如图 4.9，设在四面体 $ABCD$ 中，面 $BCD$、$CDA$、$DAB$、$ABC$ 的重心顺次为 $E$、$F$、$G$、$H$. 取 $CD$ 的中点 $M$，连 $AM$、$BM$，则由 $\triangle ACD$ 知道点 $F$ 在 $AM$ 上，并且
+\[AF=2FM;\]
+由 $\triangle BCD$ 知道点 $E$ 在 $BM$ 上，并且
+\[BE=2EM.\]
+现在在平面 $ABM$ 内应用梅涅劳斯定理（第三节例 9）. 设 $AE$ 与 $BF$ 相交于 $O$，对于 $\triangle AEM$ 和截线 $BOF$ 应用梅涅劳斯定理，得
+\[\frac{AO}{OE}\cdot\frac{EB}{BM}\cdot\frac{MF}{FA}=1,\]
+式中 $\dfrac{EB}{BM}=\dfrac{2}{3}$，$\dfrac{MF}{FA}=\dfrac{1}{2}$，
+\[\begin{gathered}
+\frac{AO}{OE}\cdot\frac{2}{3}\cdot\frac{1}{2}=1,\\
+\therefore\quad AO:OE=3:1.
+\end{gathered}\tag{1}\]
+同理 $AE$ 与 $CG$ 交于点 $O'$，使得
+\[AO':O'E=3:1,\]
+因而 $O'$ 与 $O$ 重合，即 $CG$ 过点 $O$. 同理 $DH$ 也通过点 $O$. 并且，仿照 (1) 式可得
+\[\begin{gathered}
+BO:OF=3:1,\\
+CO:OG=3:1,\\
+DO:OH=3:1.
+\end{gathered}\]
+\zxswfig{0.28}{figures/p0080_604_214.png}{图 4.9}
+
+例 10 中的 $O$ 点是三角形的重心在立体几何中的推广，称为四面体 $ABCD$ 的重心. 如果四面体 $ABCD$ 是用六根均匀铁丝 $AB$、$BC$、$CA$、$AD$、$BD$、$CD$ 焊接而成的模型，并且在顶点 $A$、$B$、$C$、$D$ 各焊上一个重量相等的金属球，那么这个四面体金属模型的物理重心恰好与几何上的重心 $O$ 重合.
+
+五心当中，就剩下垂心了. 四面体的四条高线是否总是交于一点呢？
+
+[例11] 举出一个反例，说明四面体的四条高线未必交于同一点.
+
+解　如图 4.10，作正三角形 $ABC$，设它的三边上的高是 $AE$、$BF$、$CG$. 作 $AD\perp$ 平面 $ABC$，并且取 $AD=AE$，连 $DB$、$DC$、$DE$，取 $DE$ 的中点 $H$，连 $AH$. 那么在四面体 $ABCD$ 中，$DA$ 是面 $ABC$ 上的高.
+\zxswfig{0.28}{figures/p0081_558_479.png}{图 4.10}
+
+由于 $DA\perp CG$，$AB\perp CG$，所以 $CG\perp$ 平面 $ADB$，即 $CG$ 是面 $ADB$ 上的高. 同理 $BF$ 是面 $ACD$ 上的高.
+
+又由 $AD=AE$，$H$ 是 $DE$ 的中点，得 $AH\perp DE$. 再从 $BC\perp AE$，$BC\perp AD$，得 $BC\perp$ 平面 $ADE$，因而 $BC\perp AH$. 所以 $AH\perp$ 平面 $BCD$，即 $AH$ 是面 $BCD$ 上的高. 四面体的四条高里，$AH$ 与 $AD$ 交于 $A$，$BF$ 与 $CD$\footnote{原书此处印作“$CD$”，按几何关系应为“$CG$”。} 交于正三角形 $ABC$ 的中心 $O$，$O$ 和 $A$ 是不同的两点.
+
+上面的这个反例表明，存在着四条高线不交于同一点的四面体.
+
+这样一来，就不能一般地讨论任意四面体的垂心了. 毕竟空间图形比平面图形复杂得多，不能指望平面图形的所有性质都能转移到空间图形中来.
+
+四面体的四条高线有没有什么一般性质呢？下面的例子提供了一条有趣的性质：
+
+[例12] 求证：如果四面体的两条高相交，那么另两条高也相交.
+
+证明　如图 4.11，设四面体 $ABCD$ 的两条高 $AE$ 和 $BF$ 相交，交点为 $S$. 由 $AE\perp$ 平面 $BCD$，得 $AE\perp CD$. 由 $BF\perp$ 平面 $ACD$，得 $BF\perp CD$. $CD$ 垂直于平面 $ABS$ 内两条相交直线 $AE$ 和 $BF$，所以 $CD\perp$ 平面 $ABS$. 由此推出
+\[CD\perp AB.\]
+\zxswfig{0.26}{figures/p0082_613_428.png}{图 4.11}
+
+进而，由于 $CD\perp AB$，所以可通过 $CD$ 作平面 $CDN$，使 $AB\perp$ 平面 $CDN$（图 4.12）. 设平面 $CDN$ 交棱 $AB$ 于 $N$. 作 $\triangle CDN$ 的高 $CG$ 和 $DH$，则 $CG$ 和 $DH$ 相交.
+
+由于 $CG\perp DN$，$CG\perp AB$，所以 $CG\perp$ 平面 $ADB$，即 $CG$ 是 $ADB$ 面上的高. 同理 $DH$ 是 $ABC$ 面上的高. 这样就证明了，四面体 $ABCD$ 的另两条高 $CG$ 和 $DH$ 也相交.
+\zxswfig{0.27}{figures/p0083_565_189.png}{图 4.12}
+
+现在考虑三角形的面积公式，看看它们能否以适当方式推广到四面体的体积计算中来.
+
+关于三角形的面积，有三个常用公式：
+\[S=\frac{1}{2}ah_{a},\tag{1}\]
+\[S=\frac{1}{2}bc\sin A,\tag{2}\]
+\[S=\sqrt{s(s-a)(s-b)(s-c)},\tag{3}\]
+其中 $s=\dfrac{1}{2}(a+b+c)$.
+
+与三角形的面积公式 (1) 相对应，可以把四面体看成一个三棱锥，因而它的体积 $V$ 可用棱锥体积公式计算：
+\[V=\frac{1}{3}Sh,\]
+其中 $S$ 是底面积，$h$ 是高.
+
+对于三角形的面积公式 (2) 和 (3)，有没有相应的计算四面体体积的公式呢？
+
+[例13] 设四面体的任意两个面的面积分别是 $S_{1}$ 和 $S_{2}$，这两个面所成的二面角的大小是 $\theta$，这两个面的公共棱的长度是 $l$，四面体的体积是 $V$，那么
+\[V=\frac{2}{3l}S_{1}S_{2}\sin\theta.\]
+\zxswfig{0.27}{figures/p0083_571_557.png}{图 4.13}
+
+证明　如图 4.13，设在四面体 $ABCD$ 中，
+\[S_{\triangle DBC}=S_{1},\ S_{\triangle DCA}=S_{2},\ CD=l,\]
+二面角 $A-CD-B=\theta$；又记
+\[S_{\triangle DAB}=S_{3},\]
+则由本节例 9，得
+\[\begin{aligned}
+&\frac{S_{3}}{\sin\theta}\cdot l=\frac{2S_{1}S_{2}S_{3}}{3V},\\
+\therefore\quad &V=\frac{2}{3l}S_{1}S_{2}\sin\theta.
+\end{aligned}\]
+
+上面这个四面体体积公式，类似于三角形的面积公式 (2).
+
+最后看三角形的面积公式 (3). 这个公式就是著名的海伦——秦九韶公式，它告诉我们，怎样根据三角形三边的长度计算三角形的面积.
+
+如果已知四面体的各条棱的长度，能不能根据它们求出四面体的体积来呢？
+
+[例14] 设在四面体 $ABCD$ 中，$BC=a$，$CA=b$，$AB=c$，$DA=x$，$DB=y$，$DC=z$，则其体积 $V$ 可按下式计算：
+\[V=\frac{1}{12}\sqrt{LMN+(2xyz)^{2}-(xL)^{2}-(yM)^{2}-(zN)^{2}},\]
+其中
+\[\begin{gathered}
+L=y^{2}+z^{2}-a^{2},\quad M=z^{2}+x^{2}-b^{2},\\
+N=x^{2}+y^{2}-c^{2}.
+\end{gathered}\]
+
+证明　如图 4.14，设二面角 $A-CD-B=\theta$，
+\[S_{\triangle DBC}=S_{1},\quad S_{\triangle DCA}=S_{2},\]
+则由例 13 得
+\[V=\frac{2}{3z}S_{1}S_{2}\sin\theta.\tag{1}\]
+又记
+\[\begin{gathered}
+\angle BDC=\alpha,\quad \angle CDA=\beta,\\
+\angle ADB=\gamma,
+\end{gathered}\]
+则
+\[S_{1}=\frac{1}{2}yz\sin\alpha,\quad S_{2}=\frac{1}{2}zx\sin\beta,\]
+代入 (1) 式，得
+\[V=\frac{1}{6}xyz\sin\alpha\sin\beta\sin\theta.\tag{2}\]
+将 (2) 式两边同乘以 6，平方后，得
+\[36V^{2}=x^{2}y^{2}z^{2}\sin^{2}\alpha\sin^{2}\beta\sin^{2}\theta.\tag{3}\]
+对于三面角 $D-ABC$，应用三面角的余弦公式（第三节例 3），得
+\[\cos\theta=\frac{\cos\gamma-\cos\alpha\cos\beta}{\sin\alpha\sin\beta}.\tag{4}\]
+又由 $\triangle DBC$、$\triangle DCA$、$\triangle DAB$ 应用余弦定理，得
+\[\begin{aligned}
+\cos\alpha&=\frac{y^{2}+z^{2}-a^{2}}{2yz}=\frac{L}{2yz},\\
+\cos\beta&=\frac{z^{2}+x^{2}-b^{2}}{2zx}=\frac{M}{2zx},\\
+\cos\gamma&=\frac{x^{2}+y^{2}-c^{2}}{2xy}=\frac{N}{2xy}.
+\end{aligned}\]
+因而
+\[\begin{aligned}
+\sin^{2}\alpha\sin^{2}\beta\sin^{2}\theta
+&=\sin^{2}\alpha\sin^{2}\beta(1-\cos^{2}\theta)\\
+&=\sin^{2}\alpha\sin^{2}\beta-(\cos\gamma-\cos\alpha\cos\beta)^{2}\\
+&=\left(1-\frac{L^{2}}{4y^{2}z^{2}}\right)\left(1-\frac{M^{2}}{4z^{2}x^{2}}\right)\\
+&\quad-\left(\frac{N}{2xy}-\frac{L}{2yz}\cdot\frac{M}{2zx}\right)^{2}\\
+&=\left(1-\frac{L^{2}}{4y^{2}z^{2}}-\frac{M^{2}}{4z^{2}x^{2}}+\frac{L^{2}M^{2}}{16x^{2}y^{2}z^{4}}\right)\\
+&\quad-\left(\frac{N^{2}}{4x^{2}y^{2}}+\frac{L^{2}M^{2}}{16x^{2}y^{2}z^{4}}-\frac{LMN}{4x^{2}y^{2}z^{2}}\right)\\
+&=\frac{1}{4x^{2}y^{2}z^{2}}\Bigl(4x^{2}y^{2}z^{2}-x^{2}L^{2}-y^{2}M^{2}\\
+&\qquad -z^{2}N^{2}+LMN\Bigr).
+\end{aligned}\]
+代入 (3) 式，得
+\[36V^{2}=\frac{1}{4}\left(4x^{2}y^{2}z^{2}-x^{2}L^{2}-y^{2}M^{2}-z^{2}N^{2}+LMN\right).\]
+上式两边同除以 36，然后开平方，就得到
+\[V=\frac{1}{12}\sqrt{LMN+(2xyz)^{2}-(xL)^{2}-(yM)^{2}-(zN)^{2}}.\]
+
+\zxswsub{练\quad 习\quad 四}
+
+1. 长方体 $ABCD-A'B'C'D'$ 中，$AB=a$，$BC=b$，$BB'=c$，求顶点 $B'$ 到截面 $A'C'B$ 的距离.
+
+2. 设四面体的三双对棱分别相等，一个面与其余三个面所成的二面角分别为 $\alpha$、$\beta$、$\gamma$，则
+\[\cos\alpha+\cos\beta+\cos\gamma=1.\]
+
+3. 设四面体 $ABCD$ 中，$BC=AD=a$，$CA=BD=b$，$AB=CD=c$，在长度为 $a$、$b$、$c$ 的棱上的二面角分别是 $\alpha$、$\beta$、$\gamma$，则
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{c}{\sin\gamma}.\]
+
+4. 设在四面体 $ABCD$ 中，通过棱 $BC$ 的截面 $BCE$ 交对棱 $AD$ 于 $E$，并设二面角 $E-BC-A$ 和 $E-BC-D$ 分别为 $\alpha$、$\beta$，则
+\[\frac{\sin(\alpha+\beta)}{S_{\triangle EBC}}=\frac{\sin\alpha}{S_{\triangle DBC}}+\frac{\sin\beta}{S_{\triangle ABC}}.\]
+
+5. 四面体中，如果一个顶点在对面内的射影是这个三角形的垂心，则四面体的三组对棱分别互相垂直.
+
+6. 四面体中，如果一个顶点在它对面内的射影是这个面的垂心，那么其余顶点在各自对面内的射影也分别是这些面的垂心.
+
+7. 熟知三角形的三边确定它的面积. 试问：四面体四个面的面积能不能确定它的体积？
+
+8. 若四面体某一个面的三条棱长为 $a$、$b$、$c$，它们的对棱的长分别为 $x$、$y$、$z$，记
+\[\begin{aligned}
+P_{1}&=(ax)^{2}(b^{2}+c^{2}+y^{2}+z^{2}-a^{2}-x^{2}),\\
+P_{2}&=(by)^{2}(c^{2}+a^{2}+z^{2}+x^{2}-b^{2}-y^{2}),\\
+P_{3}&=(cz)^{2}(a^{2}+b^{2}+x^{2}+y^{2}-c^{2}-z^{2}),\\
+Q&=(abc)^{2}+(ayz)^{2}+(bzx)^{2}+(cxy)^{2},
+\end{aligned}\]
+那么这个四面体的体积为
+\[V=\frac{1}{12}\sqrt{P_{1}+P_{2}+P_{3}-Q}.\]
+
+\zxswsec{五\quad 借助向量进行推广}
+
+在前面几节里，已经把平面几何的很多定理、问题、思考方法和解题经验推广到了立体几何. 虽然举出的例子在几何学宝库中只占极小的一角，却已经能够看出，这种推广工作是大有作为的. 要能使推广工作进行得更快、更方便、更富有成效，就要对推广所用的工具和方法加以改进. 在这一节里，我们将要简单地介绍利用向量进行推广的方法.
+
+先简单扼要地介绍一下向量的知识.
+
+在物理学中，有很多常见物理量既要考虑大小，又要考虑方向，如力、速度、加速度等. 既有大小、又有方向的量，叫做向量. 在几何上，用一条带有方向的线段来表示向量. 线段的长度表示向量的大小，线段的方向指明向量的方向. 如果这条有向线段的始点是 $A$，终点是 $B$，就把它所表示的向量记成 $\overrightarrow{AB}$. 有时也用一个字母来记向量，如 $\vec{a}$、$\vec{f}$（图 5.1），等等.
+\zxswfig{0.23}{figures/p0088_654_744.png}{图 5.1}
+
+在物理上，力和加速度虽然都是向量，性质却有所不同. 对于一个力，要考虑大小、方向和着力点三个要素；而对于加速度，却只要考虑大小和方向两个要素.
+
+在几何上，如果没有特别说明，一般总是只考虑向量的大小和方向，而不管它的起点位置如何. 例如，在图 5.2 中，向量 $\overrightarrow{AB}$ 和 $\overrightarrow{CD}$ 的大小相等，方向相同，所以 $\overrightarrow{AB}=\overrightarrow{CD}$. 向量 $\overrightarrow{AB}$ 和 $\overrightarrow{BC}$ 虽然长度相等，但是方向不同，这两个向量不能互相比较. 向量 $\overrightarrow{AC}$ 和 $\overrightarrow{DB}$ 大小相等，方向平行，但是指向相反，这时规定 $\overrightarrow{DB}=-\overrightarrow{AC}$. 一般地，对于任何向量 $\overrightarrow{AB}$，总有
+\[\overrightarrow{BA}=-\overrightarrow{AB}.\]
+\zxswfig{0.28}{figures/p0089_546_211.png}{图 5.2}
+
+也有些场合，向量的始点和终点的位置显得很重要. 例如在把向量 $\vec{a}$ 与向量 $\vec{b}$ 相加时，可以采用三角形法则：如图 5.3，把向量 $\vec{b}$ 的始点与 $\vec{a}$ 的终点重合，那么从 $\vec{a}$ 的始点指向 $\vec{b}$ 的终点的向量就是 $\vec{a}$ 与 $\vec{b}$ 的和，记为 $\vec{a}+\vec{b}$.
+\zxswfig{0.26}{figures/p0089_597_595.png}{图 5.3}
+
+根据向量加法法则，回顾图 5.2，可以看出，图中
+\[\begin{gathered}
+\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC},\\
+\overrightarrow{DB}+\overrightarrow{BC}=\overrightarrow{DC}.
+\end{gathered}\]
+
+一般地，任意给定三点 $M$、$N$、$P$，用不着看图，就能写出向量加法的等式：
+\[\overrightarrow{MN}+\overrightarrow{NP}=\overrightarrow{MP}.\]
+
+这样的向量等式对各种情况都是适用的（图 5.4）. 因此，在几何中应用向量，常可用一个统一的向量等式代替对各种不同相关位置的逐一讨论.
+\zxswfig{0.28}{figures/p0090_622_225.png}{图 5.4}
+
+有时需要把向量 $\overrightarrow{AB}$ 与 $\overrightarrow{BA}$ 相加. 这时认为向量加法的三角形法则仍然适用，不过结果所得向量的始点和终点重合于同一点 $A$.
+
+始点和终点重合的向量叫做零向量，记为 $\vec{0}$. 零向量的大小为 $0$，方向不确定.
+
+用记号 $|\vec{a}|$ 表示向量 $\vec{a}$ 的大小. 容易知道
+\[|\vec{a}|\geqslant 0,\]
+其中的等号当且仅当 $\vec{a}$ 为零向量时成立.
+
+对于任意实数 $p$ 和一个给定的向量 $\vec{a}$，可以作出一个新的向量，记为 $p\vec{a}$，使得：
+
+当 $p>0$ 时，$p\vec{a}$ 与 $\vec{a}$ 同方向，且 $p\vec{a}$ 的长度是 $\vec{a}$ 的长度的 $p$ 倍；
+
+当 $p<0$ 时，$p\vec{a}$ 与 $\vec{a}$ 反方向，且 $p\vec{a}$ 的长度是 $\vec{a}$ 的长度的 $|p|$ 倍；
+
+当 $p=0$ 时，$p\vec{a}$ 是零向量.
+
+例如，在图 5.5 中画出了向量 $\vec{a}$、$3\vec{a}$ 和 $-2\vec{a}$.
+\zxswfig{0.24}{figures/p0090_675_754.png}{图 5.5}
+
+由 $p\vec{a}$ 的意义知道，对于任一向量 $\vec{a}$ 和任意实数 $p$、$q$，总有
+\[p\vec{a}+q\vec{a}=(p+q)\vec{a}.\]
+
+向量的加法运算满足交换律和结合律：
+\[\begin{gathered}
+\vec{a}+\vec{b}=\vec{b}+\vec{a},\\
+(\vec{a}+\vec{b})+\vec{c}=\vec{a}+(\vec{b}+\vec{c}).
+\end{gathered}\]
+这两个运算律的几何意义如图 5.6 和 5.7 所示.
+\zxswfigpair{figures/p0091_191_311.png}{图 5.6}{figures/p0091_526_304.png}{图 5.7}
+
+向量的减法规定为向量加法的逆运算. 就是说，如果
+\[\vec{c}+\vec{b}=\vec{a},\]
+那么规定
+\[\vec{a}-\vec{b}=\vec{c}.\]
+容易验证
+\[\vec{a}-\vec{b}=\vec{a}+(-\vec{b}).\]
+
+在平面直角坐标系 $xOy$ 中，一个向量 $\vec{a}$ 可分解成平行于 $x$ 轴的向量 $\vec{a}_{x}$ 与平行于 $y$ 轴的向量 $\vec{a}_{y}$ 的和（图 5.8）. 设 $x$ 轴和 $y$ 轴正方向上的单位向量分别是 $\vec{i}$ 和 $\vec{j}$，那么可写
+\[\vec{a}_{x}=a_{1}\vec{i},\ \vec{a}_{y}=a_{2}\vec{j},\]
+\zxswfig{0.24}{figures/p0091_604_606.png}{图 5.8}
+
+因而有向量分解式
+\[\vec{a}=a_{1}\vec{i}+a_{2}\vec{j},\]
+上式中的实数 $a_{1}$、$a_{2}$ 叫做向量 $\vec{a}$ 的分量. 上式也可简写成
+\[\vec{a}=\{a_{1},a_{2}\}.\]
+
+如果另有一个向量 $\vec{b}=\{b_{1},b_{2}\}$，那么为了使 $\vec{a}=\vec{b}$，必须且只需 $a_{1}=b_{1}$，且 $a_{2}=b_{2}$.
+
+此外还有
+\[\begin{gathered}
+p\vec{a}=\{pa_{1},pa_{2}\},\\
+\vec{a}+\vec{b}=\{a_{1}+b_{1},a_{2}+b_{2}\},\\
+\vec{a}-\vec{b}=\{a_{1}-b_{1},a_{2}-b_{2}\},\\
+|\vec{a}|=\sqrt{a_{1}^{2}+a_{2}^{2}}.
+\end{gathered}\]
+
+对于任意两个向量 $\vec{a}$ 和 $\vec{b}$，规定一种乘法运算，叫做 $\vec{a}$ 与 $\vec{b}$ 的内积，记为 $\vec{a}\cdot\vec{b}$，其结果是一个实数，由下式确定：
+\[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}.\]
+
+内积有下列性质：
+\[\begin{gathered}
+\vec{b}\cdot\vec{a}=\vec{a}\cdot\vec{b},\\
+\vec{a}\cdot(p\vec{b}+q\vec{c})=p\vec{a}\cdot\vec{b}+q\vec{a}\cdot\vec{c},\\
+\vec{a}\cdot\vec{a}=|\vec{a}|^{2}.
+\end{gathered}\]
+
+通常把 $\vec{a}\cdot\vec{a}$ 简单地写成 $\vec{a}^{2}$.
+
+[例1] 根据图 5.9，求 $\vec{a}$、$\vec{b}$、$\vec{a}+\vec{b}$、$\vec{a}\cdot\vec{b}$、$\vec{a}^{2}$、$|\vec{a}|$ 和 $|\vec{b}|$.
+\zxswfig{0.27}{figures/p0092_570_650.png}{图 5.9}
+
+解　由图示尺寸得
+\[\vec{a}=\{3,4\},\quad \vec{b}=\{5,1\},\]
+因而
+\[\begin{gathered}
+\vec{a}+\vec{b}=\{3+5,4+1\}=\{8,5\},\\
+\vec{a}\cdot\vec{b}=3\cdot 5+4\cdot 1=19,\\
+\vec{a}^{2}=\vec{a}\cdot\vec{a}=3^{2}+4^{2}=25,\\
+|\vec{a}|=\sqrt{3^{2}+4^{2}}=5,\\
+|\vec{b}|=\sqrt{5^{2}+1}=\sqrt{26}.
+\end{gathered}\]
+
+[例2] 证明等式
+\[(\vec{a}+\vec{b})^{2}+(\vec{a}-\vec{b})^{2}=2(\vec{a}^{2}+\vec{b}^{2}),\]
+并说明其几何意义.
+
+证明　
+\[\begin{aligned}
+&(\vec{a}+\vec{b})^{2}+(\vec{a}-\vec{b})^{2}\\
+&\quad=(\vec{a}^{2}+2\vec{a}\cdot\vec{b}+\vec{b}^{2})\\
+&\qquad+(\vec{a}^{2}-2\vec{a}\cdot\vec{b}+\vec{b}^{2})\\
+&\quad=2(\vec{a}^{2}+\vec{b}^{2}).
+\end{aligned}\]
+\zxswfig{0.25}{figures/p0093_603_275.png}{图 5.10}
+
+如图 5.10，设 $\overrightarrow{AB}=\vec{b}$，$\overrightarrow{AD}=\vec{a}$，作平行四边形 $ABCD$，则
+\[\overrightarrow{AC}=\vec{a}+\vec{b},\quad \overrightarrow{BD}=\vec{a}-\vec{b}.\]
+本题向量等式的几何意义是
+\[AC^{2}+BD^{2}=AD^{2}+BC^{2}+AB^{2}+CD^{2},\]
+即：平行四边形对角线的平方和等于各边的平方和.
+
+[例3] 设 $\vec{a}$ 和 $\vec{b}$ 都不是零向量，它们的夹角为 $\theta$，则
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\]
+
+证明　如图 5.11，设
+\[\overrightarrow{MP}=\vec{a},\ \overrightarrow{MN}=\vec{b},\]
+则
+\[\overrightarrow{NP}=\vec{a}-\vec{b}.\]
+\zxswfig{0.24}{figures/part04_p093_fig511.png}{图 5.11}
+
+如果 $M$、$N$、$P$ 三点不在一直线上，那么由 $\triangle MNP$，应用余弦定理，得
+\[\begin{aligned}
+\cos\theta
+&=\frac{MP^{2}+MN^{2}-NP^{2}}{2MP\cdot MN}\\
+&=\frac{|\vec{a}|^{2}+|\vec{b}|^{2}-|\vec{a}-\vec{b}|^{2}}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}^{2}+\vec{b}^{2}-(\vec{a}-\vec{b})^{2}}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}^{2}+\vec{b}^{2}-(\vec{a}^{2}-2\vec{a}\cdot\vec{b}+\vec{b}^{2})}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.
+\end{aligned}\]
+
+如果 $M$、$N$、$P$ 三点在一直线上，那么
+\[\vec{a}=p\vec{b},\]
+其中 $p$ 是某个实数，$p\neq 0$. 因而
+\[\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}
+=\frac{p\vec{b}\cdot\vec{b}}{|p\vec{b}|\cdot|\vec{b}|}
+=\frac{p|\vec{b}|^{2}}{|p|\cdot|\vec{b}|\cdot|\vec{b}|}
+=\frac{p}{|p|}.\]
+当 $\vec{a}$ 与 $\vec{b}$ 同向时，$p>0$，$\dfrac{p}{|p|}=1$，而这时 $\vec{a}$ 与 $\vec{b}$ 的夹角 $\theta=0$，$\cos\theta$ 也等于 1；当 $\vec{a}$ 与 $\vec{b}$ 反向时，$p<0$，$\dfrac{p}{|p|}=-1$，这时 $\theta=\pi$，因而 $\cos\theta$ 也等于 $-1$. 所以，在各种情形下，都有
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\]
+
+在证明例 3 时，只用到向量的内积和长度的性质，没有用到向量沿坐标轴方向的分解式.
+
+如果利用向量在平面直角坐标系中的分解式
+\[\vec{a}=\{a_{1},a_{2}\},\ \vec{b}=\{b_{1},b_{2}\},\]
+那么可得到平面向量 $\vec{a}$、$\vec{b}$ 的夹角余弦的计算公式：
+\[\cos\theta=\frac{a_{1}b_{1}+a_{2}b_{2}}{\sqrt{a_{1}^{2}+a_{2}^{2}}\sqrt{b_{1}^{2}+b_{2}^{2}}}.\]
+
+由于余弦值在 $-1$ 与 $1$ 之间，上式右边的值也应该在 $-1$ 与 $1$ 之间. 这样就引出一个不等式问题.
+
+[例4] 设 $a_{1}$、$a_{2}$ 和 $b_{1}$、$b_{2}$ 是任意实数，证明：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2},\]
+当且仅当 $a_{1}$、$a_{2}$ 与 $b_{1}$、$b_{2}$ 成比例时，上式中的等号成立.
+
+证明　
+\[\begin{aligned}
+&(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})-(a_{1}b_{1}+a_{2}b_{2})^{2}\\
+&\quad=(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}+a_{2}^{2}b_{2}^{2})\\
+&\qquad-(a_{1}^{2}b_{1}^{2}+2a_{1}b_{1}a_{2}b_{2}+a_{2}^{2}b_{2}^{2})\\
+&\quad=a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}-2a_{1}b_{1}a_{2}b_{2}\\
+&\quad=(a_{2}b_{1}-a_{1}b_{2})^{2}\geqslant 0.
+\end{aligned}\]
+为了使上式中的等号成立，即
+\[a_{2}b_{1}-a_{1}b_{2}=0,\]
+必须且只需
+\[a_{1}:b_{1}=a_{2}:b_{2}.\]
+
+现在开始把视线从平面图形转向空间图形.
+
+在空间里，仍然可以像在平面上那样用有向线段表示向量，有向线段的大小表示向量的长度，仍然可以按照三角形法则把两个向量相加. 所以，关于向量的长度和加法的那些考虑，以及得到的那些性质，只要不涉及沿坐标轴方向的分解，无论对于平面里的向量，或是对于空间中的向量，都同样适用.
+
+当涉及沿坐标轴方向的分解时，空间向量要比平面向量稍许复杂些. 在空间指明一点的位置时，不但要说明它相对于某个参照物的前后、左右的距离，还要说明上下的高度. 因此，空间一点仅有两个坐标 $x$ 和 $y$ 是不够的，还需要引进它的第三个坐标.
+
+如图 5.12，在空间取定一个平面 $Oxy$，在这平面内按通常方式建立平面直角坐标系 $Oxy$. 然后过 $O$ 点作直线 $Oz\perp$ 平面 $Oxy$，并且在 $Oz$ 上选取正方向，使得按 $Ox$、$Oy$、$Oz$ 顺序构成右手系，就是说，设想把右手的大姆指竖起来，用其余四个指头握住直线 $Oz$，那么当其余四指沿着从 $Ox$ 的正方向旋转 $90^{\circ}$ 到达 $Oy$ 的正方向时，大姆指恰好指着 $Oz$ 的正方向. 又在 $Oz$ 上选取长度单位，使它与 $Ox$、$Oy$ 的长度单位相同. 这样就得到空间直角坐标系 $Oxyz$，它有三个坐标轴 $Ox$、$Oy$、$Oz$，有三个坐标平面 $Oxy$、$Oyz$、$Ozx$.
+\zxswfig{0.29}{figures/p0096_588_203.png}{图 5.12}
+
+对于平面 $Oxy$ 内的点 $N$，如果它在平面直角坐标系 $Oxy$ 中的坐标是 $(x,y)$，就规定它在空间直角坐标系 $Oxyz$ 中的坐标是 $(x,y,0)$.
+
+对于不在平面 $Oxy$ 内的点 $M$，作 $MN\perp$ 平面 $Oxy$，垂足为 $N$. 如果 $N$ 的坐标是 $(x,y,0)$，那么 $M$ 的坐标就是 $(x,y,z)$，这里
+\[|z|=NM,\]
+$z$ 的符号依 $\overrightarrow{NM}$ 的方向而定：当 $\overrightarrow{NM}$ 的方向与 $Oz$ 轴正方向相同时，$z>0$，相反时，$z<0$.
+
+设 $Ox$ 轴、$Oy$ 轴、$Oz$ 轴正方向上的单位向量分别是 $\vec{i}$、$\vec{j}$、$\vec{k}$，
+与平面内的情形相类似，空间中的任一向量 $\vec{a}$ 可以沿着平行于坐标轴的方向分解，得到分解式
+\[\vec{a}=a_{1}\vec{i}+a_{2}\vec{j}+a_{3}\vec{k},\]
+其中 $a_{1}$、$a_{2}$、$a_{3}$ 是实数，叫做向量 $\vec{a}$ 的分量. 上式也可简单地写成
+\[\vec{a}=\{a_{1},a_{2},a_{3}\}.\]
+这时
+\[\begin{gathered}
+|\vec{a}|=\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}},\\
+p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
+\end{gathered}\]
+其中 $p$ 是任意实数. 设另有一个向量
+\[\vec{b}=\{b_{1},b_{2},b_{3}\},\]
+那么
+\[\begin{gathered}
+\vec{a}+\vec{b}=\{a_{1}+b_{1},a_{2}+b_{2},a_{3}+b_{3}\},\\
+\vec{a}-\vec{b}=\{a_{1}-b_{1},a_{2}-b_{2},a_{3}-b_{3}\}.
+\end{gathered}\]
+
+向量 $\vec{a}$ 与 $\vec{b}$ 的内积 $\vec{a}\cdot\vec{b}$ 由下式定义：
+\[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}.\]
+
+容易验证，关于平面内两个向量的内积的那些性质，对于空间向量的内积仍然适用. 特别，例 3 中关于两个非零向量的夹角的公式，对于空间向量同样适用.
+
+这样就产生一个想法：如果一个平面几何命题的正确性可以利用向量证明，那么就可利用类似的向量证法研究相应的立体几何命题.
+
+在例 2 中，曾经用向量的运算证明，平行四边形的对角线的平方和，等于各边的平方和. 能不能用类似的方法来研究平行六面体的对角线的平方和呢？
+
+[例5] 平行六面体的对角线的平方和与各棱的平方和之间有什么关系？
+
+解　如图 5.13，设在平行六面体 $ABCD-EFGH$ 中，
+\[\begin{gathered}
+\overrightarrow{AB}=\vec{a},\\
+\overrightarrow{AD}=\vec{b},\\
+\overrightarrow{AE}=\vec{c},
+\end{gathered}\]
+\zxswfig{0.34}{figures/part04_p098_fig513.png}{图 5.13}
+
+那么平行六面体的对角线可表示为：
+\[\begin{aligned}
+\overrightarrow{AG}&=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CG}=\vec{a}+\vec{b}+\vec{c},\\
+\overrightarrow{BH}&=\overrightarrow{BA}+\overrightarrow{AD}+\overrightarrow{DH}=-\vec{a}+\vec{b}+\vec{c},\\
+\overrightarrow{DF}&=\overrightarrow{DA}+\overrightarrow{AE}+\overrightarrow{EF}=-\vec{b}+\vec{c}+\vec{a},\\
+\overrightarrow{EC}&=\overrightarrow{EA}+\overrightarrow{AB}+\overrightarrow{BC}=-\vec{c}+\vec{a}+\vec{b}.
+\end{aligned}\]
+因而平行六面体的对角线平方和为
+\[\begin{aligned}
+&AG^{2}+BH^{2}+DF^{2}+EC^{2}\\
+&\quad=(\vec{a}+\vec{b}+\vec{c})^{2}+(-\vec{a}+\vec{b}+\vec{c})^{2}\\
+&\qquad+(-\vec{b}+\vec{c}+\vec{a})^{2}+(-\vec{c}+\vec{a}+\vec{b})^{2}\\
+&\quad=(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}+2\vec{a}\cdot\vec{b}+2\vec{a}\cdot\vec{c}+2\vec{b}\cdot\vec{c})\\
+&\qquad+(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}-2\vec{a}\cdot\vec{b}-2\vec{a}\cdot\vec{c}+2\vec{b}\cdot\vec{c})\\
+&\qquad+(\vec{b}^{2}+\vec{c}^{2}+\vec{a}^{2}-2\vec{b}\cdot\vec{c}-2\vec{a}\cdot\vec{b}+2\vec{a}\cdot\vec{c})\\
+&\qquad+(\vec{c}^{2}+\vec{a}^{2}+\vec{b}^{2}-2\vec{a}\cdot\vec{c}-2\vec{b}\cdot\vec{c}+2\vec{a}\cdot\vec{b})\\
+&\quad=4(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2})\\
+&\quad=(AB^{2}+DC^{2}+HG^{2}+EF^{2})\\
+&\qquad+(AD^{2}+BC^{2}+FG^{2}+EH^{2})\\
+&\qquad+(AE^{2}+BF^{2}+CG^{2}+DH^{2}).
+\end{aligned}\]
+所以，平行六面体的对角线的平方和，等于各棱的平方和.
+
+[例6] 设 $A$、$B$、$C$、$D$ 是空间任意四点，证明：
+\[AB^{2}+BC^{2}+CD^{2}+DA^{2}\geqslant AC^{2}+BD^{2}.\]
+什么时候等号成立？
+
+解　如图 5.14，设
+\[\begin{gathered}
+\overrightarrow{DA}=\vec{a},\\
+\overrightarrow{DB}=\vec{b},\\
+\overrightarrow{DC}=\vec{c},
+\end{gathered}\]
+则
+\[\begin{gathered}
+\overrightarrow{AB}=\vec{b}-\vec{a},\\
+\overrightarrow{BC}=\vec{c}-\vec{b},\quad \overrightarrow{CA}=\vec{a}-\vec{c}.
+\end{gathered}\]
+\zxswfig{0.32}{figures/part04_p099_fig514.png}{图 5.14}
+
+因而
+\[\begin{aligned}
+&(AB^{2}+BC^{2}+CD^{2}+DA^{2})-(AC^{2}+BD^{2})\\
+&\quad=(\vec{b}-\vec{a})^{2}+(\vec{c}-\vec{b})^{2}+\vec{c}^{2}+\vec{a}^{2}-(\vec{a}-\vec{c})^{2}-\vec{b}^{2}\\
+&\quad=(\vec{b}^{2}-2\vec{a}\cdot\vec{b}+\vec{a}^{2})+(\vec{c}^{2}-2\vec{b}\cdot\vec{c}+\vec{b}^{2})+\vec{c}^{2}+\vec{a}^{2}\\
+&\qquad-(\vec{a}^{2}-2\vec{a}\cdot\vec{c}+\vec{c}^{2})-\vec{b}^{2}\\
+&\quad=\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}-2\vec{a}\cdot\vec{b}-2\vec{b}\cdot\vec{c}+2\vec{a}\cdot\vec{c}\\
+&\quad=(\vec{a}-\vec{b}+\vec{c})^{2}\geqslant 0,\\
+\therefore\quad &AB^{2}+BC^{2}+CD^{2}+DA^{2}\geqslant AC^{2}+BD^{2}.
+\end{aligned}\]
+要使上式中的等号成立，必须且只需
+\[\vec{a}-\vec{b}+\vec{c}=\vec{0},\]
+即
+\[\vec{b}=\vec{a}+\vec{c}.\]
+这时 $ABCD$ 是平行四边形. 因而，当且仅当 $ABCD$ 是平行四边形时，不等式中的等号成立.
+
+从例 6 的解答过程看出，无论四点 $A$、$B$、$C$、$D$ 在不在同一个平面内，向量方法的叙述都同样适用. 这也反映出
+向量方法的一个优点：有许多几何问题，无论涉及的图形在不在同一个平面内，都可以借助向量，归结成同一个代数问题. 解决了这个代数问题，回到几何，如果局限在一个平面内考虑，就得到相应的平面几何问题的解答；如果着眼于空间图形，则得到相应的立体几何问题的解答.
+
+以上所说的，是用向量解几何题对几何带来的好处. 这是说代数怎样帮助几何.
+
+利用向量解几何题时，要把几何问题归结成代数问题，以便用代数方法解决，所得到的这些代数问题未必都是原先熟知的. 因此，从代数的眼光看来，就会感到，借助几何直观，发现了有价值的代数问题. 这样一来，几何又可以帮助代数.
+
+前面已经有了一个几何帮助代数的例子. 在例 4 中，曾经通过几何的考虑，引出一个不等式：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2}.\]
+这个不等式的几何意义是：平面内两个向量的夹角的余弦在 $-1$ 与 $1$ 之间.
+
+从几何上，立刻就能发现，这个结论可以推广为：空间中两个向量的夹角的余弦在 $-1$ 与 $1$ 之间. 从这个推广后的几何结论，能够引出怎样的不等式呢？
+
+无论在平面内，或是在空间中，两个任意非零向量 $\vec{a}$、$\vec{b}$ 的夹角 $\theta$ 总可用下面的公式计算：
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\tag{1}\]
+
+在空间中，利用向量沿坐标轴方向的分解，可设
+\[\begin{gathered}
+\vec{a}=\{a_{1},a_{2},a_{3}\},\\
+\vec{b}=\{b_{1},b_{2},b_{3}\}.
+\end{gathered}\]
+把向量运算用分量 $a_{1}$、$a_{2}$、$a_{3}$ 和 $b_{1}$、$b_{2}$、$b_{3}$ 表达出来，(1) 式成为
+\[\cos\theta=\frac{a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}}{\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}\sqrt{b_{1}^{2}+b_{2}^{2}+b_{3}^{2}}}.\tag{2}\]
+从 (2) 式立刻看出相应的不等式，并且能猜出其中等号成立的条件. 这些将在下面的例 7 中讨论.
+
+[例7] 设 $a_{1}$、$a_{2}$、$a_{3}$ 和 $b_{1}$、$b_{2}$、$b_{3}$ 是任意实数，则
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2};\]
+当且仅当有序数组 $(a_{1},a_{2},a_{3})$ 和 $(b_{1},b_{2},b_{3})$ 中的各数对应成比例时，上式中的等号成立.
+
+证明　
+\[\begin{aligned}
+&(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})-(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}\\
+&\quad=(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{1}^{2}+a_{3}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}+a_{2}^{2}b_{2}^{2}+a_{3}^{2}b_{2}^{2}\\
+&\qquad+a_{1}^{2}b_{3}^{2}+a_{2}^{2}b_{3}^{2}+a_{3}^{2}b_{3}^{2})\\
+&\qquad-(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{2}^{2}+a_{3}^{2}b_{3}^{2}+2a_{1}b_{1}a_{2}b_{2}\\
+&\qquad+2a_{1}b_{1}a_{3}b_{3}+2a_{2}b_{2}a_{3}b_{3})\\
+&\quad=(a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}-2a_{1}b_{1}a_{2}b_{2})\\
+&\qquad+(a_{3}^{2}b_{1}^{2}+a_{1}^{2}b_{3}^{2}-2a_{1}b_{1}a_{3}b_{3})\\
+&\qquad+(a_{3}^{2}b_{2}^{2}+a_{2}^{2}b_{3}^{2}-2a_{2}b_{2}a_{3}b_{3})\\
+&\quad=(a_{2}b_{1}-a_{1}b_{2})^{2}+(a_{3}b_{1}-a_{1}b_{3})^{2}\\
+&\qquad+(a_{2}b_{3}-a_{3}b_{2})^{2}\\
+&\quad\geqslant 0,
+\end{aligned}\]
+所以
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}.\]
+为了使上式中的等号成立，必须且只需下列三式同时成立：
+\[\begin{gathered}
+a_{2}b_{1}-a_{1}b_{2}=0,\\
+a_{3}b_{1}-a_{1}b_{3}=0,\\
+a_{2}b_{3}-a_{3}b_{2}=0.
+\end{gathered}\]
+这三个等式可以合并写成
+\[\frac{a_{1}}{b_{1}}=\frac{a_{2}}{b_{2}}=\frac{a_{3}}{b_{3}},\]
+所以当且仅当 $(a_{1},a_{2},a_{3})$ 和 $(b_{1},b_{2},b_{3})$ 中的各数对应成比例时，不等式中的等号成立.
+
+经验表明，一个代数命题如果对于 $n=2$ 和 $n=3$ 时都成立，那么很可能对于任意正整数 $n$ 都成立. 例 4 的不等式是：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2}.\]
+例 7 的不等式是：
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}.\]
+由此猜想一般形式下的不等式，得到下面的例 8.
+
+[例8] 设 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 和 $b_{1}$、$b_{2}$、$\cdots$、$b_{n}$ 是 $2n$ 个任意实数（$n>1$），那么
+\[\begin{gathered}
+(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\\
+\geqslant(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2};
+\end{gathered}\]
+当且仅当有序数组 $(a_{1},a_{2},\cdots,a_{n})$ 和 $(b_{1},b_{2},\cdots,b_{n})$ 中的各数对应成比例时，上式中的等号成立.
+
+% <<<PART_END>>>

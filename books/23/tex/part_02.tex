@@ -1,0 +1,345 @@
+% <<<PART_START>>> book=22 part=part_02 pdf=31-52
+
+\def\zxswsubpartb#1{\par\addvspace{10bp plus 2bp}\Needspace{3\baselineskip}\noindent{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont #1\par}\addvspace{4bp plus 1bp}}
+\def\zxswfigpartb#1#2#3{\par\addvspace{6bp plus 2bp}\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\end{center}\addvspace{4bp plus 2bp}}
+
+命题 4 说明可以把圆分成三个直径较小的部分。
+
+任给一个图形 $\mathscr{D}$，把它分成直径较小的几部分。这几部分合起来当然覆盖 $\mathscr{D}$（实际上就是 $\mathscr{D}$）。反过来，如果能用 $m$ 个直径较小的图形覆盖 $\mathscr{D}$，当然同时也就把 $\mathscr{D}$ 分成了 $m$ 个直径较小的部分。这样，我们得到了覆盖问题的等价提法：
+
+\textbf{分割问题}\quad 把直径为 $D$ 的图形分成直径小于 $D$ 的部分，至少要分成几部分？
+
+由覆盖定理，任何直径为 $D$ 的图形都可以分成直径小于 $D$ 的三部分。
+
+\zxswsubpartb{习题二}
+
+1. 证明椭圆是凸图形。
+
+2. 作 $n$ 个点形成的图形，其直径（1）只有一条，（2）有 $n$ 条。
+
+3. 证明：$n \geqslant 4$ 时平面上不存在 $n$ 个点形成的图形，各点相互之间等距离。
+
+\zxswsec{三、承托直线与凸包}
+
+这一节要介绍图形的“切线”——承托直线，以及把非凸图形转化为凸图形的方法——取凸包。
+
+\zxswsubpartb{承托直线}
+
+一只鸡蛋放在托盘里，这时候蛋壳与盘面是接触到的，并且整个鸡蛋位于托盘的一侧。把这画到平面上来就象图 26 那样，一条直线和一个卵形的边界相接触，并使整个卵形位于直线的一侧。
+
+\zxswfigpair{figures/part02_p032_fig26.png}{图 26}{figures/part02_p032_fig27.png}{图 27}
+
+\textbf{定义}\quad 设 $\mathscr{D}$ 是任意图形，$l$ 是直线。若（1）$\mathscr{D}$ 在 $l$ 的一侧，（2）$\mathscr{D}$ 与 $l$ 有公共点，则称 $l$ 为 $\mathscr{D}$ 的承托直线。
+
+这里，有必要对这两个条件解释一下。什么叫 $\mathscr{D}$ 在 $l$ 的一侧？就是：$\mathscr{D}$ 整个地在 $l$ 所分成的两个半平面之一内，或者说，$l$ 不能穿过 $\mathscr{D}$ 的内部，即 $l$ 上不能有 $\mathscr{D}$ 的内点。如图 27，如果 $l$ 上有 $\mathscr{D}$ 的内点，$\mathscr{D}$ 就要被 $l$ 分成两部分，分别在 $l$ 的两侧。这样，条件（2）中 $\mathscr{D}$ 与 $l$ 的公共点只能是 $\mathscr{D}$ 的边界点。于是对有内点的图形 $\mathscr{D}$ 也可以说，如果 $\mathscr{D}$ 与 $l$ 有且仅有的公共点是 $\mathscr{D}$ 的边界点，则称 $l$ 为 $\mathscr{D}$ 的承托直线。
+
+显然，承托直线是圆的切线概念的推广。切线是承托直线，而承托直线不一定是切线。一点处的切线如果存在，总是唯一的，而承托直线可以不唯一。圆的切线与圆的公共点只有一个，而 $\mathscr{D}$ 的承托直线与 $\mathscr{D}$ 的公共部分可以是一条线段甚至一条直线。
+
+例如，过三角形顶点可以作三角形的无数条承托直线，三角形各边所在的直线也都是承托直线，它们与三角形的公共部分是线段（就是三角形的边，图 28），带形的承托直线只有两条，就是带形的两条边。
+
+\zxswfigpair{figures/part02_p033_fig28.png}{图 28}{figures/part02_p033_fig29.png}{图 29}
+
+任给一个图形，承托直线不一定在它的边界上处处存在。如图 29，在 $P$ 处就不存在承托直线。从上面对定义的解释可知，要使 $\mathscr{D}$ 的边界点 $P$ 处有承托直线，$P$ 应属于 $\mathscr{D}$。而从上面的例子可以猜想到，要使承托直线存在，$\mathscr{D}$ 应该是凸的。下面证明确实如此。
+
+\zxswsubpartb{承托直线的存在性}
+
+\textbf{定理 1}\quad 若 $\mathscr{D}$ 是有内点的凸图形，点 $P$ 不属于 $\mathscr{D}$，则过 $P$ 存在直线 $l$，使 $\mathscr{D}$ 在 $l$ 的一侧。
+
+证明\quad 过 $P$ 的每一条直线被 $P$ 分成两条射线。这两条射线上不能同时有 $\mathscr{D}$ 的点，否则，$P$ 在 $\mathscr{D}$ 的两点的连线上，由 $\mathscr{D}$ 的凸性，$P$ 将属于 $\mathscr{D}$。因此，所有从 $P$ 出发的、与 $\mathscr{D}$ 相交的射线形成一个角形，其角至多为平角，该角形的边界不会穿过 $\mathscr{D}$ 的内部。当为锐角时（图 30），满足定理要求的直线有无数条。当为平角时（图 31），边界就是满足定理要求的（唯一的）直线。$\square$
+
+\zxswfigpair{figures/part02_p034_fig30.png}{图 30}{figures/part02_p034_fig31.png}{图 31}
+
+这个定理里作出的直线 $l$ 不一定是 $\mathscr{D}$ 的承托直线，因为，虽然它满足定义的条件（1），但不一定满足（2）。如图 31，$P$ 不属于 $\mathscr{D}$，$l$ 与 $\mathscr{D}$ 没有公共点。
+
+一方面，要使这里的 $l$ 成为承托直线，$P$ 应属于 $\mathscr{D}$。另一方面，定理又规定 $P$ 不属于 $\mathscr{D}$ 才存在这样的 $l$。这个矛盾是通过对 $\mathscr{D}$ 的内部应用这个定理来解决的。$\mathscr{D}$ 的内部是凸图形（引理 2 推论），而 $\mathscr{D}$ 的边界点 $P$ 当然不属于 $\mathscr{D}$ 的内部。于是，根据这个定理，过 $P$ 点存在直线 $l$，使 $\mathscr{D}$ 的内部在 $l$ 的一侧，即在 $l$ 上没有 $\mathscr{D}$ 的内点，也就是 $\mathscr{D}$ 在 $l$ 的一侧。这样 $l$ 就成为 $\mathscr{D}$ 的承托直线，即有：
+
+\textbf{推论 1}\quad 设 $P$ 是凸图形 $\mathscr{D}$ 的边界点，$P$ 属于 $\mathscr{D}$，则过 $P$ 点可作 $\mathscr{D}$ 的承托直线。
+
+因为闭图形包含所有边界点，故由推论 1 得：
+
+\textbf{推论 2}\quad 闭凸图形的边界上处处存在承托直线。
+
+当凸图形没有内点时，它是线段，射线或直线，它所在的直线就是承托直线，所以这两个推论对没有内点的凸图形也成立。
+
+推论 2 的逆命题是成立的：
+
+\textbf{命题 11}\quad 若 $\mathscr{D}$ 是有内点的闭图形，则 $\mathscr{D}$ 是凸图形的充分必要条件是在它的边界上处处存在承托直线。
+
+证明\quad 必要性就是推论 2。为证明充分性，只要证明 $\mathscr{D}$ 不凸时，在它的边界上存在一点，通过它没有承托直线。为此参看命题 9 的证明及那里的图 20，其中点 $P_2$ 就是这样的点。过 $P_2$ 的直线不是承托直线，因为它通过图形的内点 $A$。其它过 $P_2$ 的直线也都不是承托直线，因为 $\mathscr{D}$ 中的点 $A$，$B$ 分别位于它的两侧。$\square$
+
+\zxswsubpartb{沿给定方向的承托直线}
+
+这是以后经常用到的一个命题。
+
+\textbf{命题 12}\quad 平行于任意给定的方向，对有内点的有界闭凸图形 $\mathscr{D}$ 恰好作两条承托直线。
+
+证明\quad 如图 32 所示，过 $\mathscr{D}$ 的每一点 $P$ 作平行于给定方向的直线 $l_p$。所有这些直线与垂直于给定方向的直线 $m$ 必相交，全体交点组成一个凸图形 $\mathscr{F}$，它有界（因为 $\mathscr{D}$ 有界），没有内点（因为它含于 $m$，而 $m$ 没有内点）。由命题 7，$\mathscr{F}$ 是线段。设它的端点分别为 $A$，$B$，则 $\mathscr{D}$ 中必有两点 $P_1$，$P_2$，使 $A$，$B$ 分别是直线 $l_{p_1}$，$l_{p_2}$ 与 $m$ 的交点。$l_{p_1}$，$l_{p_2}$ 就是所求的两条承托直线。$\square$
+
+\zxswfigpartb{0.42}{figures/part02_p036_fig32.png}{图 32}
+
+\zxswsubpartb{凸包}
+
+我们看到，尽管凸图形要比圆复杂多了，但我们还能把握它的特征。所以，考虑非凸的图形时，当然希望能把它以适当的凸图形来代替，也就是要使非凸的图形“凸化”。
+
+例如，对于非凸图形的覆盖问题，可以这样考虑：如果我们能使非凸的图形 $\mathscr{D}$ 含于某个凸图形 $\mathscr{C}$，而且两者的直径 $D$ 相等，那么，$\mathscr{C}$ 由直径小于 $D$ 的三个图形覆盖时，就能够说 $\mathscr{D}$ 也由直径小于 $D$ 的三个图形覆盖。这里（1）$\mathscr{C}$ 是凸的，（2）$\mathscr{C}$ 包含 $\mathscr{D}$，（3）$\mathscr{C}$ 与 $\mathscr{D}$ 的直径相等，这三个条件缺一不可。少了一个，就不能说 $\mathscr{D}$ 由直径小于 $D$ 的三个图形覆盖。这三个条件也就是使 $\mathscr{D}$ 凸化的要求。
+
+这样的 $\mathscr{C}$ 是不是存在呢？存在的。下面证明的命题 13 说明，满足这三个要求的 $\mathscr{C}$ 必定是包含 $\mathscr{D}$ 的最小凸图形。
+
+\textbf{定义}\quad 包含图形 $\mathscr{D}$ 的最小凸图形叫 $\mathscr{D}$ 的凸包。这里的“最小”是指它能包含于任何其他包含 $\mathscr{D}$ 的凸图形内。
+
+我们先求最简单的图形的凸包。
+
+对只由两点 $A$，$B$ 组成的 $\mathscr{D}$，显然，满足上面三个要求的 $\mathscr{C}$ 就是线段 $AB$。其它包含 $A$，$B$ 的凸图形也包含线段 $AB$，所以 $AB$ 是 $\mathscr{D}$ 的凸包。
+
+$\mathscr{D}$ 由三点 $A$，$B$，$C$ 组成时，凸包按这三点的分布分成两种情形：
+
+当三点共线时，连结它们的线段就是凸包；
+
+当三点不共线时，以它们为顶点的三角形就是凸包。
+
+$\mathscr{D}$ 由四点组成时，凸包有三种情形：线段（四点共线时），三角形（一点在另三点为顶点的三角形内时），四边形。这三种情形见图 33。
+
+\zxswfigpartb{0.88}{figures/part02_p037_fig33.png}{图 33}
+
+一般地，有限个点组成的图形 $\mathscr{D}$ 的凸包总是一个凸多边形或线段。至于得到几边形，要看这些点的分布情况而定。
+
+下面证明这样定义的凸包的直径与 $\mathscr{D}$ 的直径相等。证明中要用到下述方法：要证明两数 $a$，$b$ 满足 $b \leqslant a$，可以证明对满足 $a < r$ 的任意数 $r$ 有 $b \leqslant r$。事实上，如果证得了后者且有 $b > a$，则对 $r = \dfrac{a + b}{2}$ 有 $r > a$，$r < b$，矛盾，因此只有 $b \leqslant a$。
+
+\textbf{命题 13}\quad 图形 $\mathscr{D}$ 及其凸包 $\mathscr{C}$ 的直径相等。
+
+证明\quad 设 $\mathscr{D}$ 的直径是 $a$，$\mathscr{C}$ 的直径是 $b$。
+
+$\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下面要证明 $b \leqslant a$，合起来得到 $a = b$。
+
+设 $r$ 是大于 $a$ 的任意一个数。从上面的说明，为了证明 $b \leqslant a$，我们只要证明 $b \leqslant r$，即证明 $\mathscr{C}$ 中任意两点 $P$，$Q$ 的距离 $PQ \leqslant r$。
+
+任取 $\mathscr{D}$ 的一点 $O$，以 $O$ 为心 $r$ 为半径作圆。因为 $a < r$，故圆 $O$ 包含 $\mathscr{D}$，从而包含 $\mathscr{C}$（因为圆 $O$ 是包含 $\mathscr{D}$ 的凸图形，而 $\mathscr{C}$ 是包含 $\mathscr{D}$ 的最小凸图形）。因此 $P$ 属于圆 $O$，$OP \leqslant r$，$O$ 也属于以 $P$ 为心，$r$ 为半径的圆（图 34）。由于 $O$ 是 $\mathscr{D}$ 的任意点，所以圆 $P$ 包含 $\mathscr{D}$，从而包含 $\mathscr{C}$，$PQ \leqslant r$。$\square$
+
+\zxswfigpartb{0.32}{figures/part02_p038_fig34.png}{图 34}
+
+如果 $\mathscr{D}$ 本身是凸的，它的凸包就是它自己。
+
+凸包是唯一的：如果 $\mathscr{D}$ 有两个不同的凸包 $\mathscr{C}_1$，$\mathscr{C}_2$，则 $\mathscr{C}_1$ 与 $\mathscr{C}_2$ 的公共部分是比 $\mathscr{C}_1$ 小的、包含 $\mathscr{D}$ 的凸集，与 $\mathscr{C}_1$ 的最小性矛盾。
+
+\zxswsubpartb{凸包的结构}
+
+现在考虑如何求任意图形的凸包，基本想法是归结为上面解决过的有限个点的情形。
+
+\textbf{引理 8}\quad $\mathscr{D}$ 的凸包由 $\mathscr{D}$ 中所有任意有限个点的凸包合并而成。
+
+熟悉集合论术语的读者可以看出，这里的“合并”就是取集合的“并”。
+
+证明\quad 设 $\mathscr{D}$ 的凸包是 $\mathscr{C}$，而 $\mathscr{D}$ 中所有任意有限个点的凸包合并而得的图形为 $\mathscr{K}$。我们要证明 $\mathscr{K}$ 就是 $\mathscr{C}$，即它们是互相包含的。
+
+一方面，$\mathscr{D}$ 中任意有限个点的凸包都在 $\mathscr{C}$ 内，所以 $\mathscr{K}$ 也含于 $\mathscr{C}$。
+
+另一方面，我们证明 $\mathscr{K}$ 是包含 $\mathscr{D}$ 的凸图形，从而包含 $\mathscr{C}$。事实上，若 $A$，$B$ 是 $\mathscr{K}$ 的两个点，则 $A$ 在 $\mathscr{D}$ 的某 $n$ 个点 $P_1$，$P_2$，$\cdots$，$P_n$ 的凸包中，$B$ 在 $\mathscr{D}$ 的某 $m$ 个点 $Q_1$，$Q_2$，$\cdots$，$Q_m$ 的凸包中。于是 $A$，$B$ 在 $P_1$，$P_2$，$\cdots$，$P_n$，$Q_1$，$Q_2$，$\cdots$，$Q_m$ 这 $n + m$ 个点的凸包中，从而线段 $AB$ 也在这个凸包中（图 35 以 $n = 4$，$m = 3$ 为例）。这个凸包是 $\mathscr{K}$ 的一部分，所以 $AB$ 含于 $\mathscr{K}$，即 $\mathscr{K}$ 是凸的。$\mathscr{K}$ 包含 $\mathscr{D}$ 是明显的。$\square$
+
+\zxswfigpair{figures/part02_p039_fig35.png}{图 35}{figures/part02_p039_fig36.png}{图 36}
+
+由于有限个点的凸包是凸多边形或线段。当为多边形时，它总可以划分成许多小三角形，这些小三角形的顶点全是这个多边形的顶点。当为线段时，也可以说它是线段上三个点的凸包：两个端点加上其它任何一点（参看图 33）。这样，有限个点的凸包，是由这有限个点中任意三点的凸包合并而成的。于是，上述引理可进一步明确为
+
+\textbf{定理 2}\quad $\mathscr{D}$ 的凸包由 $\mathscr{D}$ 的所有任意三点的凸包合并而成。
+
+因此，要求一个图形的凸包，只要在图形中任取三点求凸包（即作小三角形或线段），然后把它们统统合并起来便可。实际做的时候，$\mathscr{D}$ 的凸的部分的边界也是凸包的边界，只要对图形不凸的部分找“凸出”的点用线段连接。这个过程如图 36 的虚线所示。
+
+\zxswsubpartb{习题三}
+
+1. 证明：平面上任意 $k \geqslant 4$ 个点总可以适当地分成两部分，使它们的凸包有公共点。
+
+2. 设 $\mathscr{D}_1$，$\mathscr{D}_2$ 凸，证明：连接 $\mathscr{D}_1$ 与 $\mathscr{D}_2$ 的所有点得到的线段形成的图形是凸的。
+
+3. 证明：$\mathscr{C}$ 是 $\mathscr{D}$ 的凸包当且仅当 $\mathscr{C}$ 是包含 $\mathscr{D}$ 的所有凸图形的公共部分。
+
+\zxswsec{四、海莱定理}
+
+这一节，先证明海莱定理，对矩形考虑了定理的一种特殊情形，然后给出定理的两个应用：用凸图形的宽度估计其内切圆的半径，以及把图形平移的一种情况。
+
+\zxswsubpartb{海莱定理的证明}
+
+\textbf{海莱定理}\quad 若 $n$（$\geqslant 3$）个凸图形中任意三个都有公共点，则这 $n$ 个凸图形有公共点。
+
+证明\quad 对个数 $n$ 用数学归纳法。$n = 3$ 时条件就说明结论成立。$n = 4$ 时可仿照命题 1 证明。设 $n = k$ 时成立，要证明 $n = k + 1$ 时成立。
+
+设 $\mathscr{D}_1$，$\cdots$，$\mathscr{D}_{k+1}$ 是凸图形，其中任意三个都有公共点。特别地，$\mathscr{D}_k$ 与 $\mathscr{D}_{k+1}$ 有公共点。设 $\mathscr{D}_k$ 与 $\mathscr{D}_{k+1}$ 的公共部分为 $\mathscr{D}$，则 $\mathscr{D}_1$，$\cdots$，$\mathscr{D}_{k-1}$，$\mathscr{D}$ 是 $k$ 个凸图形。我们现在要证明其中任意三个都有公共点，这只要证：对 $1 \leqslant i \leqslant k - 1$，$1 \leqslant j \leqslant k - 1$，$i \neq j$ 时 $\mathscr{D}_i$，$\mathscr{D}_j$，$\mathscr{D}$ 有公共点即可。因为 $\mathscr{D}_i$，$\mathscr{D}_j$，$\mathscr{D}_k$，$\mathscr{D}_{k+1}$ 是四个三三相交的凸图形，由 $n = 4$ 时的结论，它们有公共点，即 $\mathscr{D}_i$，$\mathscr{D}_j$，$\mathscr{D}$ 有公共点。
+
+这样就可用归纳假设，$\mathscr{D}_1$，$\cdots$，$\mathscr{D}_{k-1}$，$\mathscr{D}$ 有公共点。这个公共点当然也就是 $\mathscr{D}_1$，$\cdots$，$\mathscr{D}_{k-1}$，$\mathscr{D}_k$，$\mathscr{D}_{k+1}$ 的公共点。$\square$
+
+海莱定理中的条件“$n$ 个”可以改成“任意个”，即可以是一族无限个凸图形。不过，推广到无限个时，它不对任意凸图形成立，而只对有界闭凸图形成立。
+
+\textbf{海莱定理}\quad 若一族有界闭凸图形中任意三个都有公共点，则这族图形有公共点。
+
+这个定理的证明需要点集论的一些知识，限于篇幅，这里不证了，只举个例子说明，对无限个无界图形，海莱定理不成立。
+
+考虑如图 37 所示的一列半平面 $\mathscr{D}_1$，$\mathscr{D}_2$，$\cdots$，$\mathscr{D}_n$，$\cdots$。这列半平面的边互相平行，前一个包含后一个，即 $i < j$ 时 $\mathscr{D}_i$ 包含 $\mathscr{D}_j$，随着 $n$ 的增大，$\mathscr{D}_n$ 将向上无限制地推移。这列半平面中任意三个都有公共点，但就整体来说没有。事实上，在 $\mathscr{D}_1$ 内任取一点 $P$，总有某一个 $\mathscr{D}_n$ 不包含 $P$。
+
+\zxswfigpartb{0.24}{figures/part02_p042_fig37.png}{图 37}
+
+在下面应用海莱定理时，我们不区分图形个数是有限个还是无限个，也不验证它们是不是闭图形，这是为了不致在细节上造成阅读时的麻烦。
+
+\zxswsubpartb{“三”减少为“二”}
+
+对于边互相平行的矩形，海莱定理中的“三”可以减少为“二”。
+
+\textbf{命题 14}\quad 若一族矩形的边互相平行，且其中任意两个有公共点，则整族矩形有公共点。
+
+之所以能有这个结论，是因为边互相平行的矩形有下列性质：
+
+若边互相平行的三个矩形两两相交，则它们有公共点。
+
+有了这个性质，再应用海莱定理便得命题 14。
+
+证明\quad 如图 38，有三个边互相平行的矩形 $R_1$，$R_2$，$R_3$，每两个有公共点。
+
+在 $R_1$ 与 $R_2$，$R_2$ 与 $R_3$，$R_3$ 与 $R_1$ 内取它们的公共点 $A$，$B$，$C$，则线段 $AB$ 在 $R_2$ 内，$BC$ 在 $R_3$ 内，$CA$ 在 $R_1$ 内。
+
+1）$A$，$B$，$C$ 在一直线上时请读者考虑。
+
+2）$A$，$B$，$C$ 不在一直线上，设是如图的分布。分别以 $AB$，$BC$，$CA$ 为对角线作三个小矩形，使其边与原矩形的边平行（图 39）。矩形 $ADCE$ 在 $R_1$ 内（习题 1），故 $D$ 在 $R_1$ 内。类似地，$D$ 也在 $R_2$，$R_3$ 内。$\square$
+
+如果在上述命题中让矩形的高都趋于零，就变成一族平行线段。这时，要两条线段有公共点，除非它们落在同一直线上。因此得到：
+
+\zxswfigpair{figures/part02_p043_fig38.png}{图 38}{figures/part02_p043_fig39.png}{图 39}
+
+\textbf{推论 1}\quad 若直线上的一族线段中任意两条都相交，则它们有公共点。
+
+虽然圆弧不是凸图形，但容易证明：
+
+\textbf{推论 2}\quad 若同一圆周上的一族圆弧两两相交，则它们或有公共点，或覆盖整个圆周。
+
+证明\quad 若不覆盖整个圆周，则圆周上有一个点不在任何一条圆弧上。设想把圆周在这一点剪断，拉直为一条线段，便化为推论 1。$\square$
+
+\zxswsubpartb{凸图形的内切圆}
+
+三角形有外接圆与内切圆，类似地可以定义有界闭凸图形的外接圆与内切圆。前者在第五节考虑，这里讲内切圆。
+
+设 $\mathscr{D}$ 是有界闭凸图形，$\mathscr{D}$ 所包含的圆中面积最大的叫 $\mathscr{D}$ 的内切圆。它的半径叫 $\mathscr{D}$ 的内径，我们以 $r$ 表示。
+
+这个定义是仿照三角形的内切圆得到的，因为三角形的内切圆就是含于该三角形的最大的圆。
+
+“内切”这个名字是根据下列事实：如果圆 $O$ 含于有界闭凸图形 $\mathscr{D}$ 且与 $\mathscr{D}$ 有公共的边界点 $P$，则过 $P$ 的切线也就是 $\mathscr{D}$ 的唯一的承托直线。
+
+事实上，如图 40，如果在切线 $l$ 的另一侧有 $\mathscr{D}$ 的点 $A$，则自 $A$ 作圆 $O$ 的两条切线 $AB$，$AC$ 后，$P$ 总在 $\triangle BAC$ 内，但这样 $P$ 将是 $\mathscr{D}$ 的内点（因为 $\mathscr{D}$ 凸，而 $B$，$C$ 属于 $\mathscr{D}$，故 $AB$ 与 $AC$ 在 $\mathscr{D}$ 中），与 $P$ 是 $\mathscr{D}$ 的边界点矛盾。因此 $l$ 是 $\mathscr{D}$ 的承托直线。过 $P$ 的其它直线都通过圆 $O$ 的内部，当然更通过 $\mathscr{D}$ 的内部，故不可能是 $\mathscr{D}$ 的承托直线。
+
+由于 $\mathscr{D}$ 内面积最大的圆总与 $\mathscr{D}$ 有公共的边界点，所以我们可以认为 $\mathscr{D}$ 的边界与圆周 $O$ 在 $P$ 处“相切”。因而才有内切圆的说法。
+
+\zxswfigpair{figures/part02_p045_fig40.png}{图 40}{figures/part02_p045_fig41.png}{图 41}
+
+三角形的内切圆是唯一的。一般说来，$\mathscr{D}$ 的内切圆不是唯一的。例如非正方形的矩形的内切圆就有无数个（图 41）。
+
+还需注意，$\mathscr{D}$ 的内切圆应该是 $\mathscr{D}$ 内最大的圆。图 40 里的圆不能叫 $\mathscr{D}$ 的内切圆。这个定义中，“有界”是必需的，对无界图形（例如角形）最大的圆就找不到了。在 $\mathscr{D}$ 有界时，可以证明这样的圆一定存在，这里不打算深入讨论了。
+
+\zxswsubpartb{凸图形的宽度}
+
+虽说 $\mathscr{D}$ 有界时内切圆存在，但在哪儿？半径有多大？除了三角形，矩形等特殊图形外，一般却没有办法确定。这样一来，内切圆岂非不可捉摸了？不然！可以把它的大小大致地估计出来。
+
+从图 41 可见，矩形的内切圆的大小当然与矩形的宽度有密切关系：如果宽度为 $d$，则 $r = \dfrac{d}{2}$。一般地，也可以寻找 $r$ 与 $\mathscr{D}$ 的“宽度”的关系。为此要先定义什么是 $\mathscr{D}$ 的宽度。
+
+给你一个鸡蛋，要你量一量它的宽度，你大概不会没有办法吧。例如，如果你有卡钳，你会把它沿几个方向平行地推一下，然后以某个方向上卡钳张开的宽度作为蛋的宽度。在这个方向上，卡钳张开的宽度比在别的方向上的都小。这个过程反映到平面上，就相当于沿各个方向作卵形的平行的承托直线，然后把承托直线间的最小的距离作为宽度（图 42）。
+
+\zxswfigpair{figures/part02_p046_fig42.png}{图 42}{figures/part02_p046_fig43.png}{图 43}
+
+一般地，设 $\mathscr{D}$ 是有界闭凸图形。$\mathscr{D}$ 的沿 $l$ 方向的两条承托直线间的距离叫作 $\mathscr{D}$ 沿方向 $l$ 的宽度，记为 $d_l$。$d_l$ 的最小值叫 $\mathscr{D}$ 的宽度，记为 $d$。（可以证明，$d_l$ 的最大值就是 $\mathscr{D}$ 的直径。）
+
+现在，设 $l_0$ 是 $\mathscr{D}$ 有宽度 $d$ 的方向，$l_1$，$l_2$ 是 $l_0$ 方向的两条承托直线，$l_1$，$l_2$ 与 $\mathscr{D}$ 的公共部分记为 $m_1$，$m_2$。
+
+如果把 $m_1$ 沿垂直于 $l_0$ 的方向投影到 $l_2$ 上，则 $m_1$ 的投影必然与 $m_2$ 相交。事实上，如果不是这样，在 $l_2$ 上将有一点 $Q$ 隔开 $m_1$ 的投影与 $m_2$。过 $Q$ 作垂线交 $l_1$ 于 $P$（图 43）。$Q$、$P$ 在 $\mathscr{D}$ 外。于是，同时绕 $P$，$Q$ 旋转 $l_1$，$l_2$ 可使它们到达与 $\mathscr{D}$ 不相交的位置 $l_1'$，$l_2'$。它们之间的距离比 $d$ 小，与 $d$ 的定义矛盾。
+
+特别地，若 $l_1$，$l_2$ 各与 $\mathscr{D}$ 只交于一点 $A$，$B$，根据上述结论，$A$ 点的投影应与 $B$ 重合，即线段 $AB$ 与 $l_1$，$l_2$ 垂直。这与圆的情况一样（图 44）。
+
+\zxswfigpartb{0.36}{figures/part02_p047_fig44.png}{图 44}
+
+\zxswsubpartb{内径与宽度的关系}
+
+我们要证明 $\dfrac{1}{2}d \geqslant r \geqslant \dfrac{1}{3}d$。$\dfrac{1}{2}d \geqslant r$ 是显然的，而 $r \geqslant \dfrac{1}{3}d$ 是下述命题的结果。
+
+\textbf{命题 15}\quad 宽度为 $d$ 的任何有界闭凸图形 $\mathscr{D}$ 内包含半径为 $d/3$ 的圆。
+
+我们知道，圆由圆心及半径唯一确定。现在半径已经告诉我们，还要确定圆心，这就是下列引理的内容。
+
+\textbf{引理 4}\quad 有界闭凸图形 $\mathscr{D}$ 中必有一点 $O$，使对 $\mathscr{D}$ 的过 $O$ 的任意弦 $AB$，总有
+\[
+\frac{1}{3} \leqslant \frac{OA}{AB}, \qquad \frac{OB}{AB} \leqslant \frac{2}{3}.
+\]
+
+证明\quad 任取 $\mathscr{D}$ 的边界点 $A$ 为收缩中心，收缩比为 $2/3$，把 $\mathscr{D}$ 收缩为图形 $\mathscr{D}_A$（图 45）。$\mathscr{D}_A$ 仍是凸图形（在 $\mathscr{D}_A$ 中任取两点 $P$，$Q$，设它们分别是 $\mathscr{D}$ 中的点 $P'$，$Q'$ 收缩而得的。由于 $\mathscr{D}$ 凸，线段 $P'Q'$ 在 $\mathscr{D}$ 内，故由它收缩而得的线段 $PQ$ 在 $\mathscr{D}_A$ 内）。同时，对 $\mathscr{D}_A$ 内任一点 $O$，过 $A$，$O$ 的弦 $AB$ 满足 $\dfrac{OA}{AB} \leqslant \dfrac{2}{3}$。
+
+当 $A$ 在 $\mathscr{D}$ 的边界上变动时，收缩得到的是一族凸图形。这族凸图形每三个有公共点（证明在下面），从而由海莱定理，它有公共点 $O$。对 $\mathscr{D}$ 的每一条过 $O$ 点的弦 $AB$，因为 $O$ 既在以 $A$ 为收缩中心收缩出的凸图形内，又在以 $B$ 为收缩中心收缩出的凸图形内，所以
+\[
+\frac{OA}{AB} \leqslant \frac{2}{3}, \qquad \frac{OB}{AB} \leqslant \frac{2}{3}.
+\]
+\[
+\because \quad AB = OA + OB,
+\]
+\[
+\therefore \quad \frac{OB}{AB} \geqslant \frac{1}{3}, \qquad \frac{OA}{AB} \geqslant \frac{1}{3}.
+\]
+
+\zxswfigpair{figures/part02_p048_fig45.png}{图 45}{figures/part02_p048_fig46.png}{图 46}
+
+剩下来还要证明这族凸图形每三个有公共点。任取三个点 $A$、$B$、$C$ 收缩出图形 $\mathscr{D}_A$，$\mathscr{D}_B$，$\mathscr{D}_C$，如图 46。设 $P$，$M$，$N$ 分别是线段 $AB$，$BC$，$CA$ 的中点，$Q$ 是 $\triangle ABC$ 的重心，$D$ 是 $AM$ 与 $\mathscr{D}$ 的边界的交点，则 $\dfrac{AQ}{AD} \leqslant \dfrac{AQ}{AM} = \dfrac{2}{3}$，这说明 $Q$ 在 $\mathscr{D}_A$ 内。同理，$Q$ 在 $\mathscr{D}_B$，$\mathscr{D}_C$ 内。$\square$
+
+\textbf{命题 15 的证明}\quad 我们证明上述引理中得到的点 $O$ 与 $\mathscr{D}$ 的边界点的距离都 $\geqslant d/3$，从而以 $O$ 为心，$d/3$ 为半径的圆在 $\mathscr{D}$ 内。
+
+任取边界点 $A$，作承托直线 $l_1$，再作与 $l_1$ 平行的承托直线 $l_2$，在 $l_2$ 上任取 $\mathscr{D}$ 的边界点 $B$。连 $BO$ 并延长交 $\mathscr{D}$ 的边界及 $l_1$ 于 $C$，$D$（图 47）。
+
+\[
+\because \quad CO \geqslant \frac{1}{3}CB.
+\]
+\[
+\therefore \quad DO = CO + CD \geqslant \frac{1}{3}(CB + 3CD) \geqslant \frac{1}{3}DB.
+\]
+
+\zxswfigpartb{0.32}{figures/part02_p049_fig47.png}{图 47}
+
+过 $O$ 作 $l_1$，$l_2$ 的垂线交 $l_1$，$l_2$ 于 $E$，$F$。$\because \triangle ODE \backsim \triangle OBF$，
+
+$\therefore OE \geqslant \dfrac{1}{3}EF = \dfrac{d}{3}$，$\therefore OA \geqslant OE \geqslant \dfrac{1}{3}d$。$\square$
+
+引理 4 中的等号当且仅当 $\mathscr{D}$ 为三角形时成立（习题四，8）。对有对称中心的凸图形来说，对称中心当然就是引理中的 $O$ 点，这时，$1/3$，$2/3$ 都换成 $1/2$，且有 $r = d/2$。
+
+\zxswsubpartb{图形的平移}
+
+\textbf{命题 16}\quad 若有界闭凸图形 $\mathscr{D}$ 可以被平移而含于（相交于、包含）一族有界闭凸图形中的任意三个，则 $\mathscr{D}$ 可平移而含于（相交于、包含）族中一切图形。
+
+证明\quad 我们只就含于的情况来证，另两种情况留给读者。在 $\mathscr{D}$ 中取定一点 $P$，那么平移后 $\mathscr{D}$ 的位置完全由平移后点 $P$ 的位置所确定。设 $\mathscr{F}$ 是任一凸图形，它包含 $\mathscr{D}$ 的平移图形，把 $\mathscr{F}$ 所含的 $P$ 的一切平移象记作 $\mathscr{F}^*$，如图 48，则 $\mathscr{F}^*$ 在含有两点 $A$，$B$ 的同时也含有线段 $AB$，所以 $\mathscr{F}^*$ 也是凸图形。对题设中的图形族的每个 $\mathscr{F}$，都构作相应的 $\mathscr{F}^*$。这些 $\mathscr{F}^*$ 组成一个有界闭凸图形族，由假设，其中任意三个有公共点，所以一切图形 $\mathscr{F}^*$ 有公共点 $Q$。把 $\mathscr{D}$ 平移得使点 $P$ 与点 $Q$ 重合，这时 $\mathscr{D}$ 就被含于每个 $\mathscr{F}$ 中。$\square$
+
+\zxswfigpartb{0.78}{figures/part02_p050_fig48.png}{图 48}
+
+\zxswsubpartb{习题四}
+
+1. 证明：若点 $E$，$G$ 在矩形 $ABCD$ 内，则以 $EG$ 为对角线，边平行于 $AB$，$BC$ 的矩形 $EFGH$ 在矩形 $ABCD$ 内。
+
+2. 在凸四边形 $ABCD$ 的边 $AB$ 上任取点 $M_1$，$M_2$，$\cdots$，$M_n$；在 $BC$ 边上取 $N_1$，$N_2$，$\cdots$，$N_n$；在 $CD$ 边上取 $P_1$，$P_2$，$\cdots$，$P_n$；$DA$ 边上取 $Q_1$，$Q_2$，$\cdots$，$Q_n$。所取的点都不与顶点 $A$，$B$，$C$，$D$ 重合。证明：存在点 $K$，在所有四边形 $M_1 N_1 P_1 Q_1$，$M_2 N_2 P_2 Q_2$，$\cdots$，$M_n N_n P_n Q_n$ 中。
+
+3. 证明：若同一圆周上的一族圆弧两两相交，且各条弧的长度小于 $1/3$ 圆周长，则它们有公共点。
+
+4. 证明：若同一圆周上的一族劣弧中，每三条有公共点，则这族劣弧有公共点。
+
+5. 举例说明上题中的条件“劣弧”不能去掉，“三”也不能改为“二”。
+
+6. 设 $\mathscr{D}$ 是有界闭凸图形，$\mathscr{D}$ 的所有平行承托直线间的最大距离就是 $\mathscr{D}$ 的直径。此时，该承托直线与 $\mathscr{D}$ 的直径垂直。
+
+7. 证明上题的逆命题：若 $AB$ 是有界闭凸图形的直径，则垂直于 $AB$ 而分别过 $A$，$B$ 点的两条直线都是 $\mathscr{D}$ 的承托直线。
+
+8. 以三角形为例说明引理 4 中的 $1/3$ 不能加大，$2/3$ 不能减小。
+
+9. 证明：在有界闭凸图形 $\mathscr{D}$ 的内切圆 $O$ 上，或者存在 $\mathscr{D}$ 的两个边界点，它们的连线是该圆的直径，或者存在 $\mathscr{D}$ 的三个边界点，它们组成锐角三角形。在后一种情形，内切圆是唯一的。
+
+10. 用习题 9 给出 $r \geqslant \dfrac{1}{3}d$ 的另一种证明方法（从而命题 15 作为推论）。
+
+\zxswsec{五、覆盖定理}
+
+在这一节，我们先考虑有界图形 $\mathscr{D}$ 的“外接圆”——覆盖圆，得到覆盖圆的半径与 $\mathscr{D}$ 的直径之间的关系，然后寻找覆盖 $\mathscr{D}$ 的面积较小的图形，证明覆盖定理。最后考虑寻找 $\mathscr{D}$ 内的面积比内切圆大的中心对称图形问题。
+
+\zxswsubpartb{覆盖圆}
+
+包含有界图形 $\mathscr{D}$ 的面积最小的圆叫 $\mathscr{D}$ 的覆盖圆。它的半径叫 $\mathscr{D}$ 的围径，以 $R$ 表示。
+
+与内切圆不同，$\mathscr{D}$ 的覆盖圆是唯一的。事实上，若 $\mathscr{D}$ 有两个不重合的覆盖圆 $O_1$，$O_2$，则它们的公共部分也覆盖 $\mathscr{D}$（图 49）。于是以公共弦为直径的圆覆盖 $\mathscr{D}$，而且比圆 $O_1$，$O_2$ 小，与覆盖圆的定义矛盾。
+
+\zxswfigpartb{0.32}{figures/part02_p052_fig49.png}{图 49}
+
+内径 $r$ 与宽度有关，相应地，可以猜想得到，围径 $R$ 应与直径 $D$ 有关。例如，从定义就可以知道，覆盖圆的直径不能比 $D$ 小，即有 $R \geqslant D/2$，另一方面，$R$ 不会无限制地大，总有个 $\lambda$，使 $R \leqslant \lambda D$。这个 $\lambda$ 是多大呢？下面就来探究这个问题。还是从最简单的情况想起。
+
+% <<<PART_END>>>

@@ -1,0 +1,443 @@
+% <<<PART_START>>> book=31 part=part_02 pdf=32-56
+
+动幅度大小，滚珠沿摆线槽每来回摆动一次所用的时间都是 $4\pi\sqrt{\dfrac{r}{g}}$。
+
+\zxswsec{16. 利用摆线板画摆线}
+
+如图 16.1，木板 $OAB$ 的轮廓线，在 $OA$ 部分是摆线的半拱弧，$AB$ 为拱高。用一段没有伸缩性的柔软细线绷紧在摆线弧 $\overset{\frown}{OA}$ 上。
+
+现在把线的一端固定在 $O$ 点，另一端系一个小环，用笔尖套在 $A$ 端的小环里拉紧细线，并且移动笔尖，使细线从 $A$ 端开始逐渐离开摆线板而伸直，一直到整个细线刚好完全伸直为止。这时笔尖将画出图 16.1 中虚线所示的曲线弧 $\overset{\frown}{AK}$。这 $\overset{\frown}{AK}$ 是一条什么曲线呢？
+
+\zxswfigpair{figures/p0032_203_575.png}{图 16.1}{figures/p0032_531_551.png}{图 16.2}
+
+如图 16.2 选取坐标系，半拱摆线弧 $\overset{\frown}{OA}$ 的方程是
+\[ x = r(\theta - \sin\theta),\quad y = r(1 - \cos\theta), \]
+其中 $0 \leqslant \theta \leqslant \pi$。设当笔尖从 $A$ 移到点 $N(X, Y)$ 时，细线被拉直的部分是 $MN$，弯曲部分是 $\overset{\frown}{OM}$，这时 $M(x, y)$ 是摆线上的点，$MN$ 是摆线的切线，并且线段 $MN$ 的长度等于摆线弧 $\overset{\frown}{MA}$ 的弧长 $s$。设切线 $MN$ 与 $x$ 轴的夹角为 $\alpha$，则因为 $\overrightarrow{ON} = \overrightarrow{OM} + \overrightarrow{MN}$，所以 $N$ 点的坐标为
+\[
+\begin{gathered}
+X = x + MN\cos\alpha, \\
+Y = y + MN\sin\alpha,
+\end{gathered}
+\]
+并且
+\[
+\begin{aligned}
+\tg\alpha &= \frac{dy}{dx} = \frac{y'\,d\theta}{x'\,d\theta} = \frac{r\sin\theta}{r(1 - \cos\theta)} \\
+&= \ctg\frac{\theta}{2} = \tg\left(\frac{\pi}{2} - \frac{\theta}{2}\right), \\
+\therefore\quad &\alpha = \frac{\pi}{2} - \frac{\theta}{2};
+\end{aligned}
+\]
+\[
+\begin{aligned}
+MN = s &= \int_{\theta}^{\pi} \sqrt{x'^{2} + y'^{2}}\,d\theta \\
+&= \int_{\theta}^{\pi} \sqrt{r^{2}(1 - \cos\theta)^{2} + r^{2}\sin^{2}\theta}\,d\theta \\
+&= \int_{\theta}^{\pi} 2r\sin\frac{\theta}{2}\,d\theta = \left.-4r\cos\frac{\theta}{2}\right|_{\theta}^{\pi} = 4r\cos\frac{\theta}{2}.
+\end{aligned}
+\]
+综合上列各式，得到
+\[
+\begin{aligned}
+X &= r(\theta - \sin\theta) + 4r\cos\frac{\theta}{2}\cos\left(\frac{\pi}{2} - \frac{\theta}{2}\right) \\
+&= r(\theta - \sin\theta) + 4r\cos\frac{\theta}{2}\sin\frac{\theta}{2} \\
+&= r(\theta - \sin\theta) + 2r\sin\theta \\
+&= r(\theta + \sin\theta), \\
+Y &= r(1 - \cos\theta) + 4r\cos\frac{\theta}{2}\sin\left(\frac{\pi}{2} - \frac{\theta}{2}\right) \\
+&= r(1 - \cos\theta) + 4r\cos^{2}\frac{\theta}{2} \\
+&= r(1 - \cos\theta) + 2r(1 + \cos\theta) \\
+&= 2r + r(1 + \cos\theta).
+\end{aligned}
+\]
+下面我们来证明 $N$ 点的轨迹也是摆线。令
+\[ \theta = \theta_{1} + \pi,\quad (0 \leqslant \theta \leqslant \pi) \]
+$N$ 点的坐标 $X$ 和 $Y$ 化为
+\[ X = \pi r + r(\theta_{1} - \sin\theta_{1}),\quad Y = 2r + r(1 - \cos\theta_{1}). \]
+把坐标原点平移到点 $(\pi r, 2r)$（图 16.3），则点 $(X, Y)$ 在新坐标系中的坐标 $(X', Y')$ 由下式决定：
+\[ X' = X - \pi r,\quad Y' = Y - 2r. \]
+
+\zxswfig{0.35}{figures/p0034_171_426.png}{图 16.3}
+
+因而曲线弧 $\overset{\frown}{AK}$ 在新坐标系中的方程是
+\[
+\begin{gathered}
+X' = r(\theta_{1} - \sin\theta_{1}), \\
+Y' = r(1 - \cos\theta_{1}),
+\end{gathered}
+\]
+其中 $-\pi \leqslant \theta_{1} \leqslant 0$。这说明 $\overset{\frown}{AK}$ 也是摆线的半拱弧，并且其拱高与原摆线 $\overset{\frown}{OA}$ 的拱高相等，都是 $2r$，区别只在于 $\overset{\frown}{OA}$ 是前半拱，$\overset{\frown}{KA}$ 是后半拱，并且位置不同。
+
+\zxswsec{17. 摆线时钟}
+
+我们已经从“滚珠荡秋千”的游戏中认识到摆线的等时性，又通过“利用摆线板画摆线”的问题知道了怎样利用绷紧在摆线板上的细线画出新的摆线。把这两项知识结合起来，就可以理解著名的摆线时钟问题了。
+
+钟摆在滴答声中来回摆动一次，每次摆动所用的时间必须严格地相等，才能保证计时的准确性。通常时钟的钟摆是把摆锤挂在摆杆上，沿圆弧来回摆动。由于各种因素的影响，钟摆每次摆动的幅度不可能保持绝对不变。而当摆锤沿圆弧摆动时，来回摆动一次所用的时间与摆动幅度有关：摆幅越小，摆动一次的时间越短。能不能设计一种钟摆，使它每摆动一次所用的时间不受摆幅大小的影响，始终保持常数呢？
+
+\zxswwrapr{0.32}{figures/p0035_598_660.png}{图 17.1}同“滚珠荡秋千”的游戏比较，滚珠相当于这里的摆锤，所以只要设法让摆锤不是沿圆弧摆动，而是沿摆线弧摆动，就能使摆动周期严格保持一定，不受摆幅变化的影响。又根据“利用摆线板画摆线”问题的答案，只要像图 17.1 那样把摆锤悬挂在长为 $4r$（摆线半拱的弧长）的能弯曲但不能伸长的细线上，悬挂点的两边各放一块摆线挡板，使挡板的曲线轮廓是拱高为 $2r$ 的半拱摆线，这样就能保证摆锤沿着图中虚线所示的摆线弧摆动。无论摆幅大小如何，摆锤沿这摆线弧来回摆动一次，所用的时间都是 $4\pi\sqrt{\dfrac{r}{g}}$。
+
+十七世纪物理学家惠更斯发现了摆线的等时性以后，就用它来设计出这种巧妙的摆线时钟。“摆线”这个名称，正是由于这种曲线被应用于改进钟摆而得来的。
+
+\zxswsec{18. 短幅摆线和长幅摆线}
+
+当动圆 $C$ 沿着定直线 $l$ 滚动时，固定在圆 $C$ 的平面内但不在圆周上的一点 $M$ 所画出的曲线叫做变幅摆线。变幅摆线可以分成两类：当 $M$ 点固定在圆 $C$ 内部时，曲线称为短幅摆线（图 18.1，上）；当 $M$ 点在圆 $C$ 外部时，曲线称为长幅摆线，又叫做余摆线（图 18.1，下）。
+
+\zxswfig{0.52}{figures/p0036_236_569.png}{图 18.1}
+
+设圆 $C$ 的半径是 $r$，$M$ 点到圆心 $C$ 的距离是 $a$。取定直线 $l$ 为 $x$ 轴，并使动圆位于 $x$ 轴上方。又选取原点的位置，使得当动圆的圆心移动到 $y$ 轴上时，$M$ 点运动到最低位置。利用图 18.1 容易求得变幅摆线的参数方程是
+\[ x = rt - a\sin t,\quad y = r - a\cos t. \]
+当 $a < r$ 时得到短幅摆线，$a > r$ 时得到长幅摆线。又若令 $a = r$，就回到普通摆线的方程。
+
+由于 $|\cos t| \leqslant 1$，所以当 $a < r$ 时恒有 $y > 0$，即短幅摆线与 $x$ 轴无公共点。当 $a > r$ 时 $y$ 的值可以为零，也可以为负，这意味着长幅摆线与 $y$ 轴相交，并且有一部分弧出现在 $y$ 轴下方。从图 18.1 看出，长幅摆线自己绕成许多小圈，叫做绕扣，每个绕扣都被 $x$ 轴分成上下两截，并且长幅摆线与 $x$ 轴的任何交点都在绕扣上。
+
+在日常生活中很容易找到变幅摆线的实例。还是以自行车为例，当一个人推着自行车慢慢往前走时，旁观者就可以看到车轮钢圈内侧的彩色气门帽慢慢地描绘出一条短幅摆线。
+
+\zxswsec{19. 直线运动和旋转运动的合成}
+
+在摆线和变幅摆线的定义中，$M$ 点的运动是由两种简单运动合成的：一个是圆心 $C$ 沿着 $l$ 的一条平行线作直线运动，另一个是线段 $CM$ 绕 $C$ 点旋转。设直线运动的速度是 $u$，旋转的角速度是 $\omega$，那么由于动圆 $C$ 沿定直线 $l$ 滚动时没有滑动，这里的 $u$ 和 $\omega$ 总是满足关系式 $u = \omega r$。
+
+在日常生活和工农业生产中，还容易看到很多物体，它们一面绕自己的旋转轴作旋转运动，一面又随着汽车、轮船、拖拉机、自行车等作直线运动。这些同时作旋转运动和直线运动的物体，促使我们考虑一个更复杂的轨迹问题：
+
+动点 $C$ 沿直线 $m$ 匀速运动，速度为 $u$，同时有一定长线段 $CM$ 绕 $C$ 点匀速旋转，角速度为 $\omega$，求 $M$ 的轨迹。
+
+注意，这个问题与摆线中 $M$ 点运动的区别在于直线运动的速度 $u$ 和旋转的角速度 $\omega$ 是互相独立的，并不一定满足 $u = \omega r$。通俗地讲，就是在试图形成摆线的过程中，圆 $C$ 与直线产生了滑动。
+
+\zxswfig{0.32}{figures/p0038_156_308.png}{图 19.1}
+
+如图 19.1，选取定直线 $m$ 为 $x$ 轴，$C$ 点前进的方向为 $x$ 轴的正向，并且这样选择计算时间 $t$ 的起点：使当 $t = 0$ 时 $C$ 在原点 $O$，同时 $M$ 在 $y$ 轴的负半轴上的点 $A$ 处。记 $CM = a$。
+
+又设在时刻 $t$，向量 $\overrightarrow{OA}$ 运动到了图中 $\overrightarrow{CM}$ 的位置。这时 $OC = ut$，$\theta = \omega t$。设 $M$ 点的坐标为 $(x, y)$，则由 $\overrightarrow{OM} = \overrightarrow{OC} + \overrightarrow{CM}$ 及 $\alpha = \dfrac{3}{2}\pi - \theta$ 得
+\[
+\begin{aligned}
+(x, y) &= (ut, 0) + (CM\cos\alpha,\ CM\sin\alpha) \\
+&= (ut - a\sin\theta,\ -a\cos\theta).
+\end{aligned}
+\]
+记 $\dfrac{u}{\omega} = r$（注意，这里的 $r$ 不一定等于图 19.1 中的辅助圆的半径），则 $ut = \omega rt = r\theta$，于是 $M$ 点的坐标化为
+\[ x = r\theta - a\sin\theta,\quad y = -a\cos\theta. \]
+再把 $x$ 轴向下方平移 $r$（图 19.2），则点 $M$ 在新坐标系中的坐标 $(x', y')$ 为
+\[ x' = x,\quad y' = y + r, \]
+因而曲线方程化为
+\[
+\begin{gathered}
+x' = r\theta - a\sin\theta, \\
+y' = r - a\cos\theta.
+\end{gathered}
+\]
+从方程看出，所求的曲线仍为摆线或变幅摆线。式中 $r$ 是辅助量，定义为直线运动速度 $u$ 与旋转角速度 $\omega$ 之比。因而结论是：当 $a = \dfrac{u}{\omega}$ 时，轨迹是摆线；当 $a < \dfrac{u}{\omega}$ 时，轨迹是短幅摆线；当 $a > \dfrac{u}{\omega}$ 时，轨迹是长幅摆线。
+
+\zxswfig{0.3}{figures/p0039_622_067.png}{图 19.2}
+
+\zxswsec{20. 农业机械中的长幅摆线}
+
+很多农业机械在工作时，都有一些部件在绕着自己的轴旋转，这些部件又随着整个机具一起向前作匀速直线运动。根据第 19 节的讨论，在这些一边旋转一边前进的部件上，每个点都在空中画出一条摆线或变幅摆线。
+
+农业机械里经常要用到长幅摆线，而且主要应用它的绕扣部分。例如，图 20.1 是卧式旋耕机的工作原理示意图。从图中可以看出，卧式旋耕机的每把刀片画出一条长幅摆线，它的绕扣部分很大。调整旋转轴的高度，可以使刀片在绕扣最宽的地方入土，翻松绕扣下半截的泥土后，再露出地面。四把刀片画出的四条长幅摆线顺次错开，绕扣部分互相重迭，实现了连续翻耕土地的动作。在这种机具上只有利用长幅摆线才行。如果刀尖的运动轨迹不是长幅摆线，而是普通摆线或短幅摆线，那么就不能进行翻土的动作。
+
+又如联合收割机的拨禾板，一面跟随联合收割机前进，一面绕自己的轴旋转。拨禾板要能沿竖直方向插入禾丛，把禾杆引向切割器，并把割断的禾杆向后推送，所以拨禾板的外端也应该描绘长幅摆线，并且在绕扣部分的下半截曲线弧上进行工作。
+
+\zxswfig{0.32}{figures/p0040_531_108.png}{图 20.1}
+
+\zxswsec{21. 熊猫走钢丝}
+
+图 21.1 所画的场面，并不是马戏团表演镜头的真实写照，而只是根据数学原理设计的一个小玩具。玩具的底座上有一个圆洞，洞内有一块圆板，熊猫的模型通过细杆连接在圆板边缘上。把圆板沿圆洞边缘滚动（注意不要有滑动），就会看到细杆上端的熊猫一边沿钢丝滑动，一边还转动着肥胖的身体，非常有趣。
+
+\zxswfig{0.32}{figures/p0040_151_551.png}{图 21.1}
+
+如果想自己动手做一个这样的玩具，必须注意两个关键：第一，圆洞的直径要正好等于圆板直径的 2 倍；第二，牵钢丝的两根柱子竖立在底座上的位置，应该位于圆洞的一条直径的延长线上。换句话说，钢丝在底座平面内的正射影应该是圆洞的一条直径。这个玩具的基本原理，就是下面的轨迹定理：
+
+当半径为 $r$ 的动圆 $C$ 在半径为 $2r$ 的定圆 $O$ 内无滑动地滚动时，动圆圆周上一点 $M$ 的轨迹是圆 $O$ 的一条直径。
+
+\zxswfig{0.32}{figures/p0041_580_120.png}{图 21.2}
+
+现在证明上述事实。如图 21.2，取 $O$ 为坐标原点，并且选取 $x$ 轴，使得动圆的圆心落在 $x$ 轴正半轴上时，动圆 $C$ 上的 $M$ 点到 $O$ 的距离最远，即这时 $M(x, y)$ 将落在圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 处。设动圆 $C$ 继续滚动到图中实线所示位置，这时的圆心为 $C(a, b)$，切点为 $B$，$\angle AOB = \theta$，则
+\[ a = r\cos\theta,\quad b = r\sin\theta. \]
+又因为滚动时没有滑动，所以小圆的 $\overset{\frown}{BM}$ 与大圆的 $\overset{\frown}{BA}$ 长度相等。所以，如果记 $\angle BCM = \phi$，就有
+\[ r\phi = (2r)\cdot\theta, \]
+\[ \therefore\quad \phi = 2\theta. \]
+另一方面，$\angle COM = \angle CMO = \dfrac{1}{2}\phi = \theta$，所以 $M$ 点必落在 $x$ 轴上，且 $\overrightarrow{CM}$ 的幅角为 $-\theta$，由 $\overrightarrow{OM} = \overrightarrow{OC} + \overrightarrow{CM}$ 得
+\[
+\begin{aligned}
+(x, y) &= (r\cos\theta,\ r\sin\theta) + (r\cos(-\theta),\ r\sin(-\theta)) \\
+&= (2r\cos\theta,\ 0).
+\end{aligned}
+\]
+这样就证明了点 $M(x, y)$ 的轨迹是 $x$ 轴上的线段 $-2r \leqslant x \leqslant 2r$，即定圆 $O$ 的直径 $GA$。
+
+\zxswsec{22. 卡丹的转盘问题}
+
+意大利数学家卡丹（1501～1576）曾经提出如下的转盘问题：当一个圆盘沿着一个半径是它的两倍的圆盘内壁无滑动地旋转时，小圆盘上一点画出怎样的图形？
+
+根据第 21 节的讨论，我们可以知道，小圆盘边缘上任一点的轨迹是大圆盘的一条直径。现在进而证明，小圆盘内部任一点的轨迹是一个椭圆。
+
+\zxswfig{0.34}{figures/p0042_153_403.png}{图 22.1}
+
+如图 22.1，设动圆 $C$ 的半径是 $r$，定圆 $O$ 的半径是 $2r$，$N$ 是圆 $C$ 内部与圆 $C$ 固定连结的点，$CN = h$，射线 $CN$ 交圆 $C$ 于 $M$。设在圆 $C$ 滚动的某一瞬间，$M$ 落到圆 $O$ 上的 $A$ 点。取 $OA$ 为 $x$ 轴正方向，$O$ 为原点。当圆 $C$ 继续滚动到图中位置时，由 21 节知，$\overrightarrow{CN}$ 的幅角为 $-\theta$，所以由 $\overrightarrow{ON} = \overrightarrow{OC} + \overrightarrow{CN}$ 可得向量 $\overrightarrow{ON}$ 的坐标表示式为：
+\[
+\begin{aligned}
+(x, y) &= (r\cos\theta,\ r\sin\theta) + (h\cos(-\theta),\ h\sin(-\theta)) \\
+&= ((r + h)\cos\theta,\ (r - h)\sin\theta)
+\end{aligned}
+\]
+所以 $N$ 点的坐标为
+\[
+\begin{gathered}
+x = (r + h)\cos\theta, \\
+y = (r - h)\sin\theta.
+\end{gathered}
+\]
+由于点 $N$ 在圆 $C$ 内部，所以 $h < r$，可从上式消去 $\theta$，得到
+\[ \frac{x^{2}}{(r + h)^{2}} + \frac{y^{2}}{(r - h)^{2}} = 1, \]
+这说明 $N$ 的轨迹是一个椭圆。
+
+顺便看出，若 $N$ 在圆 $C$ 外部，即 $h > r$，则上列推理全部适用，最后得到 $N$ 的轨迹仍为椭圆，其方程为
+\[ \frac{x^{2}}{(h + r)^{2}} + \frac{y^{2}}{(h - r)^{2}} = 1. \]
+由于卡丹的转盘问题主要研究两个圆，其中的小圆在大圆内部无滑动地滚动，并且大圆半径恰好是小圆半径的两倍，所以有时也把这样的一对圆叫做卡丹圆偶。
+
+\zxswsec{23. 机器的“护身符”}
+
+卡丹圆偶可以使转动变成往返直线运动，而且从 $x = 2r\cos\theta$ 看出，这种往返直线运动是遵循余弦规律的。这一特点可应用于机械设计。
+
+我们知道对于沿一线段 $AG$ 作往返直线运动的物体，在它到达行程的端点 $A$ 或 $G$ 时，速度要改变方向，因而产生撞击力。在端点的速度越大，撞击力越强。特别是当机器运转很快时，这种撞击力的影响尤其明显，可以造成机器的某些部件迅速损坏。所以在设计机器时，对于作往返直线运动的部件，尤其是高速运动的部件，常需设法使它在行程端点的速度尽量小些，最好在端点的速度为零。
+
+对于由卡丹圆偶产生的往返直线运动，位移规律是
+\[ x = 2r\cos\omega t, \]
+这里 $t$ 是时间，$\omega = \dfrac{\theta}{t}$ 是动圆圆心 $C$ 绕定圆圆心 $O$ 旋转的角速度。现在我们来看看它是否能满足上述要求。
+
+将上式对 $t$ 求导两次，顺次得到在时刻 $t$ 的速度 $v$ 和加速度 $a$ 分别是
+\[
+\begin{aligned}
+v &= x' = -2r\omega\sin\omega t, \\
+a &= v' = -2r\omega^{2}\cos\omega t.
+\end{aligned}
+\]
+在行程的中点处 $x = 0$，因而 $\cos\omega t = 0$，$\sin\omega t = \pm 1$，这时 $a = 0$，$|v|$ 最大。随着动点逐渐向行程端点移动，$\cos\omega t$ 的绝对值逐渐增大，$\sin\omega t$ 的绝对值逐渐减小，因而速度 $v$ 逐渐减慢。直至到达行程端点时，$x = \pm 2r$，$\cos\omega t = \pm 1$，因而 $\sin\omega t = 0$，$v = 0$。这时加速度最大，速度为零，因而使撞击力大大削弱。由此看来，这“$\cos$”还是机器的“护身符”呢。
+
+在机械设计中有很多种获得按余弦规律作往返直线运动的方法，利用卡丹圆偶只是其中的一种方法。
+
+\zxswsec{24. 内摆线}
+
+已知半径为 $R$ 的定圆 $O$ 和半径为 $r$ 的动圆 $O_{1}$，这里 $r < R$。当圆 $O_{1}$ 在圆 $O$ 内无滑动地滚动时，圆 $O_{1}$ 上一点 $M$ 的轨迹叫做内摆线。
+
+\zxswfig{0.35}{figures/p0045_541_110.png}{图 24.1}
+
+\zxswfig{0.48}{figures/p0045_309_438.png}{图 24.2}
+
+现在推导内摆线的方程。如图 24.1，选取直角坐标系，使定圆的圆心 $O$ 为原点，并且使圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 是轨迹上的一点。当圆 $O_{1}$ 滚动到图中的任意位置时，点 $M$ 从初始位置 $A(R, 0)$ 移到位置 $(x, y)$。设这时两圆接触点为 $N$，则因为 $r < R$，点 $O_{1}$ 必在线段 $ON$ 上。记 $\angle NO_{1}M = t$，则大圆的 $\overset{\frown}{NA}$ 和小圆的 $\overset{\frown}{NM}$ 的长度都是 $rt$。$\angle AON = \dfrac{rt}{R}$，$\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{rt}{R} - t$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$，得到向量 $\overrightarrow{OM}$ 的坐标表示式为
+
+\[
+\begin{aligned}
+(x, y) ={}& ((R - r)\cos\angle AON,\ (R - r)\sin\angle AON) \\
+& + (r\cos\alpha,\ r\sin\alpha) \\
+={}& \left((R - r)\cos\frac{r}{R}t + r\cos\left(t - \frac{r}{R}t\right),\right. \\
+& \left.(R - r)\sin\frac{r}{R}t - r\sin\left(t - \frac{r}{R}t\right)\right)
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到内摆线的参数方程是
+\[
+\begin{aligned}
+x &= (R - mR)\cos mt + mR\cos(t - mt), \\
+y &= (R - mR)\sin mt - mR\sin(t - mt).
+\end{aligned}
+\qquad (0 < m < 1)
+\]
+当 $m$ 取 $0$ 与 $1$ 之间的不同数值时，可以得到各种不同形状的内摆线。图 24.2 画出了其中的几种情形。图中 $m = \dfrac{1}{2}$ 的情形在第 21 节已详细讨论过。
+
+\zxswsec{25. 曲线之星}
+
+当 $r = \dfrac{1}{4}R$ 时的内摆线有四个尖角，如图 25.1，像夜空中一颗光芒四射的星，因此叫做星形线。
+
+根据第 24 节，内摆线的参数方程是
+\[
+\begin{aligned}
+x &= (R - mR)\cos mt + mR\cos(t - mt), \\
+y &= (R - mR)\sin mt - mR\sin(t - mt),
+\end{aligned}
+\]
+其中 $m = \dfrac{r}{R}$。以 $m = \dfrac{1}{4}$ 代入，就得到星形线的参数方程
+\[
+\begin{aligned}
+x &= \frac{3}{4}R\cos\frac{t}{4} + \frac{R}{4}\cos\frac{3t}{4}, \\
+y &= \frac{3}{4}R\sin\frac{t}{4} - \frac{R}{4}\sin\frac{3t}{4}.
+\end{aligned}
+\]
+令 $t = 4\varphi$，并且利用三倍角公式
+\[
+\begin{gathered}
+\cos 3\varphi = 4\cos^{3}\varphi - 3\cos\varphi, \\
+\sin 3\varphi = 3\sin\varphi - 4\sin^{3}\varphi,
+\end{gathered}
+\]
+可将星形线的参数方程简化成
+\[ x = R\cos^{3}\varphi,\quad y = R\sin^{3}\varphi. \]
+由此又可消去参数 $\varphi$，得到星形线的直角坐标方程
+\[ x^{\frac{2}{3}} + y^{\frac{2}{3}} = R^{\frac{2}{3}}. \]
+
+\zxswfig{0.26}{figures/p0047_619_071.png}{图 25.1}
+
+设星形线在任意点 $P(x, y)$ 的切线斜率为 $k$，则
+\[ k = \frac{dy}{dx} = \frac{y'\,d\varphi}{x'\,d\varphi} = \frac{3R\cos\varphi\sin^{2}\varphi}{-3R\sin\varphi\cos^{2}\varphi} = -\tg\varphi. \]
+利用点斜式写出过 $P$ 的切线的方程，得到
+\[ Y - R\sin^{3}\varphi = -\tg\varphi\,(X - R\cos^{3}\varphi), \]
+这里 $X$、$Y$ 是切线上任意点的坐标。化简得
+\[ X\tg\varphi + Y = R\sin\varphi. \]
+两边同除以 $R\sin\varphi$，化为截距式
+\[ \frac{X}{R\cos\varphi} + \frac{Y}{R\sin\varphi} = 1. \]
+由此知道切线在两个坐标轴上的截距分别是
+\[ p = R\cos\varphi,\quad q = R\sin\varphi. \]
+因而切线夹在两坐标轴间的线段长为
+\[ d = \sqrt{p^{2} + q^{2}} = \sqrt{(R\cos\varphi)^{2} + (R\sin\varphi)^{2}} = R. \]
+这样就证明了，星形线 $x = R\cos^{3}\varphi$，$y = R\sin^{3}\varphi$ 的任意切线夹在两坐标轴间的线段等于定长 $R$。由此可得到星形线的一种简便画法：
+
+如图 25.2，任意作若干条长度为 $R$ 的线段，使它们的两端分别在 $x$ 轴和 $y$ 轴上；然后在每个象限里画一段光滑曲线弧，使它们与这些线段相切，就得到所要画的星形线。
+
+如果一条曲线弧与一族直线中的每条直线都相切，并且曲线弧上每一点都是一个切点，就说这曲线弧是这族直线的包络。本书第 1、2、8、9 节画出的抛物线和椭圆，以及图 25.2 所画出的星形线，都是某一直线族的包络。
+
+\zxswfig{0.3}{figures/p0048_148_083.png}{图 25.2}
+
+\zxswsec{26. 公共汽车的门与星形线}
+
+普通房门是完整的一扇，大门是对开的两扇。唯有公共汽车的门最特殊：它不但是对开的两扇，而且每一扇都由相同的两半用绞链绞接而成。开门和关门时，靠门轴的半扇绕着门轴旋转，另外半扇的外端沿着连接两个门轴的滑槽滑动。开门时一扇车门折拢成为半扇，关门时又重新伸展成为一扇。
+
+公共汽车采用这种折迭式的车门，有一个明显的优点，就是车门开、关所需的活动范围比较小，因而在乘车高峰时能够多载运乘客。要计算采用折迭式车门究竟节省多少地方，就必须同星形线打交道了。
+
+\zxswfig{0.28}{figures/p0048_567_642.png}{图 26.1}
+
+如图 26.1，设折线 $OAB$ 是一扇折迭式车门，$O$ 是门轴，$OA = AB = a$。取 $O$ 为坐标原点，滑槽 $OB$ 为 $x$ 轴。延长 $BA$ 交 $y$ 轴于 $C$。在 $\triangle AOB$ 中，$AO = AB$，所以 $\angle AOB = \angle B$。又因为 $\angle BOC$ 是直角，所以 $\triangle BOC$ 是直角三角形，由此推出
+\[ \angle AOC = 90^{\circ} - \angle AOB = 90^{\circ} - \angle B = \angle C, \]
+所以从 $\triangle AOC$ 得到 $AC = AO = a$，因而
+\[ CB = 2a. \quad \text{（定长）} \]
+根据第 25 节星形线的画法，当定长线段 $BC$ 的两端分别沿 $x$ 轴和 $y$ 轴滑动时，其一切位置的包络是星形线
+\[ x = 2a\cos^{3}\varphi,\quad y = 2a\sin^{3}\varphi. \]
+由于车门只在第一象限活动，所以动线段 $BC$ 的包络只是这个星形线位于第一象限内的一段。这段弧又被第一象限的分角线分成上下两部分，根据对称性，半截车门 $AB$ 活动时的包络只是这星形线弧的下半部分。
+
+\zxswfig{0.3}{figures/p0049_593_492.png}{图 26.2}
+
+由此知道，一扇折迭式车门所需要的活动范围，在水平面内的投影，是由图 26.2 中的圆弧 $\overset{\frown}{MN}$、星形线弧 $\overset{\frown}{NP}$ 和坐标轴围成的区域。这个区域可以划分成三个较简单的部分：扇形 $OMN$、等腰直角三角形 $OQN$ 和曲边三角形 $QNP$。把这三部分的面积顺次记成 $S_{1}$、$S_{2}$、$S_{3}$，三部分面积的和记成 $S$。由于 $ON = a$，$\angle MON = 45^{\circ}$，容易得到
+\[ S_{1} = \frac{1}{8}\pi a^{2},\quad S_{2} = \frac{1}{2}\left(\frac{\sqrt{2}}{2}a\right)^{2} = \frac{1}{4}a^{2}. \]
+星形线弧 $\overset{\frown}{NP}$ 的两个端点的坐标是 $N\left(\dfrac{\sqrt{2}}{2}a,\ \dfrac{\sqrt{2}}{2}a\right)$，$P(2a, 0)$。代入星形线的方程
+\[ x = 2a\cos^{3}\varphi,\quad y = 2a\sin^{3}\varphi, \]
+求得点 $N$ 的参数值是 $\varphi = \dfrac{\pi}{4}$，$P$ 的参数值是 $\varphi = 0$。所以
+\[
+\begin{aligned}
+S_{3} &= \int_{\frac{\sqrt{2}}{2}a}^{2a} y\,dx = \int_{\frac{\pi}{4}}^{0} 2a\sin^{3}\varphi\cdot(-6a)\cos^{2}\varphi\sin\varphi\,d\varphi \\
+&= 12a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{4}\varphi\cos^{2}\varphi\,d\varphi \\
+&= 3a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi\sin^{2}\varphi\,d\varphi \\
+&= \frac{3}{2}a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi(1 - \cos 2\varphi)\,d\varphi \\
+&= \frac{3}{2}a^{2}\left[\int_{0}^{\frac{\pi}{4}} \frac{1 - \cos 4\varphi}{2}\,d\varphi - \frac{1}{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi\,d(\sin 2\varphi)\right] \\
+&= \frac{3}{2}a^{2}\left[\frac{1}{2}\varphi - \frac{1}{8}\sin 4\varphi - \frac{1}{2}\cdot\frac{\sin^{3}2\varphi}{3}\right]_{0}^{\frac{\pi}{4}} \\
+&= \frac{3}{2}a^{2}\left[\frac{\pi}{8} - \frac{1}{6}\right] = \frac{3}{16}\pi a^{2} - \frac{1}{4}a^{2}
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\therefore\quad S &= S_{1} + S_{2} + S_{3} = \frac{1}{8}\pi a^{2} + \frac{1}{4}a^{2} + \left(\frac{3}{16}\pi a^{2} - \frac{1}{4}a^{2}\right) \\
+&= \frac{5}{16}\pi a^{2}.
+\end{aligned}
+\]
+这就是说，一扇总宽度为 $2a$ 的折迭式车门，所需的活动面积为 $\dfrac{5}{16}\pi a^{2}$。而一扇宽度为 $2a$ 的普通门所需的面积为 $\pi a^{2}$（圆的 $\dfrac{1}{4}$），因而一扇折迭式活门所占的地方只有普通门的 $\dfrac{5}{16}$。
+
+\zxswsec{27. 外摆线}
+
+已知半径为 $R$ 的定圆 $O$ 和半径为 $r$ 的动圆 $O_{1}$。当圆 $O_{1}$ 在圆 $O$ 外无滑动地滚动时，圆 $O_{1}$ 上一点 $M$ 的轨迹叫做外摆线。
+
+\zxswfig{0.32}{figures/p0051_572_310.png}{图 27.1}
+
+现在推导外摆线的方程。如图 27.1，选取直角坐标系，使定圆的圆心 $O$ 为原点，并且使圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 是轨迹上的一点。当圆 $O_{1}$ 滚动到图中的任意位置时，点 $M$ 从初始位置 $A(R, 0)$ 移到位置 $(x, y)$。设这时两圆接触点为 $N$，记 $\angle NO_{1}M = t$，则 $\overset{\frown}{NA}$ 和 $\overset{\frown}{NM}$ 的长度都是 $rt$，因而 $\angle AON = \dfrac{rt}{R}$，$\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - \pi + t$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$ 可得向量 $\overrightarrow{OM}$ 的坐标表示式为
+
+\[
+\begin{aligned}
+(x, y) ={}& ((R + r)\cos\angle AON,\ (R + r)\sin\angle AON) \\
+& + (r\cos\alpha,\ r\sin\alpha) \\
+={}& \left((R + r)\cos\frac{r}{R}t - r\cos\left(t + \frac{r}{R}t\right),\right. \\
+& \left.(R + r)\sin\frac{r}{R}t - r\sin\left(t + \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到外摆线的参数方程是
+\[
+\begin{aligned}
+x &= (R + mR)\cos mt - mR\cos(t + mt), \\
+y &= (R + mR)\sin mt - mR\sin(t + mt).
+\end{aligned}
+\]
+其中 $m$ 可取任意正数。当 $m$ 取不同数值时，得到不同形状的外摆线。图 27.2 画出其中 $m = 2$ 和 $m = \dfrac{3}{5}$ 的两种情形。$m = \dfrac{3}{5}$ 时的外摆线构成一幅美丽的图案。
+
+\zxswfig{0.55}{figures/part02_p052_fig27_2.png}{图 27.2}
+
+\zxswsec{28. 曲线之心}
+
+当动圆半径与定圆半径相等时，外摆线的形状像一颗心脏（图 28.1），叫做心脏线。心脏线的发现者是荷兰数学家考尔斯玛（十七世纪末），命名者是意大利学者卡斯提龙（十八世纪）。
+
+用手指按住一枚分币不动，并使另一枚同样大小的分币绕着它滚动，第二枚分币边缘上的每一点都画出一条心脏线。
+
+在第 27 节导出的外摆线的参数方程中令 $R = r$，$m = 1$，就得到心脏线的参数方程：
+\[ x = 2r\cos t - r\cos 2t,\quad y = 2r\sin t - r\sin 2t. \]
+心脏线的方程可以化成很简单的形式。为此，首先平移坐标轴，把坐标原点移到点 $A(r, 0)$。因而曲线上任意点 $M(x, y)$ 在新坐标系中的坐标成为 $(X, Y)$，这里
+\[
+\begin{aligned}
+X = x - r &= 2r\cos t - r\cos 2t - r \\
+&= 2r\cos t - 2r\cos^{2}t \\
+&= 2r\cos t(1 - \cos t), \\
+Y = y &= 2r\sin t - r\sin 2t \\
+&= 2r\sin t - 2r\sin t\cos t \\
+&= 2r\sin t(1 - \cos t).
+\end{aligned}
+\]
+由此得到
+\[
+\begin{gathered}
+\frac{Y}{X} = \tg t, \\
+X^{2} + Y^{2} = 4r^{2}(1 - \cos t)^{2}.
+\end{gathered}
+\]
+再化到极坐标 $(\rho, \theta)$，由于
+\[ \tg\theta = \frac{Y}{X},\quad \rho = \sqrt{X^{2} + Y^{2}}, \]
+就得到心脏线的极坐标方程是
+\[ \rho = 2r(1 - \cos\theta). \]
+这时极坐标系的极点是图 28.1 中的尖点 $A$，极轴是图中的射线 $Ax$。
+
+有时也把极轴旋转 $180^{\circ}$，即极点还是 $A$，极轴改为射线 $AO$。这时要把 $\theta$ 换成 $\pi + \theta$，因而 $\cos\theta$ 换成 $-\cos\theta$，心脏线的极坐标方程变成
+\[ \rho = 2r(1 + \cos\theta). \]
+从极坐标方程可得到心脏线的一种简便画法。如图 28.2，作圆 $C$，使它的半径为 $r$。在圆周上取一个定点 $A$。过 $A$ 任意作直线，交圆 $C$ 于点 $P$。在直线 $AP$ 上向 $P$ 点两侧取 $PM = PN = AB$，这里 $AB$ 是圆 $C$ 的直径，则 $M$ 和 $N$ 是心脏线上的两个点。继续这样作出若干个点，便可根据它们描出心脏线来。
+
+\zxswfigpair{figures/part02_p054_fig28_1.png}{图 28.1}{figures/p0054_541_065.png}{图 28.2}
+
+\zxswsec{29. 利用三角板画心脏线}
+
+只要先画一个辅助圆，就能利用三角板画出一条心脏线来。
+
+如图 29.1，设辅助圆为圆 $C$。在圆周上任取一点 $O$。让三角板的一条直角边通过 $O$ 点，另一条直角边与圆 $C$ 相切，这时三角板的直角顶点 $M$ 就是心脏线上的一个点。继续这样作出心脏线上的若干个点，最后只要用光滑曲线把这些点连起来就行了（但 $O$ 点处有一个尖角）。
+
+\zxswfig{0.28}{figures/p0055_169_102.png}{图 29.1}
+
+为了证明上述画法的正确性，我们取 $O$ 为极点，$OC$ 为极轴，并设圆 $C$ 的半径为 $2r$。设三角板的一条直角边沿 $MN$ 与圆 $C$ 相切，切点是 $N$。作 $CB \perp OM$，垂足为 $B$（图 29.1），则 $CBMN$ 是矩形。因而
+
+\[
+\begin{aligned}
+\rho &= OM = OB + BM \\
+&= OC\cos\theta + CN \\
+&= 2r\cos\theta + 2r,
+\end{aligned}
+\]
+即
+\[ \rho = 2r(1 + \cos\theta), \]
+这正是心脏线的极坐标方程（见第 28 节）。
+
+利用第 10 节中介绍的垂足曲线概念，上面所证明的事实可以叙述成：心脏线是一个圆关于圆周上一点的垂足曲线。
+
+\zxswsec{30. 帕斯卡的蜗牛}
+
+在用英语写就的数学书里，有一种曲线被叫做 Pascal's limaçon，但是这里的 limaçon 却不是一个英语单词，而是一个法语单词，意思是“蜗牛”。蜗牛是法国人爱吃的一种佳肴，这里是指曲线的形状像蜗牛。这里的 Pascal 不是十七世纪著名的法国数学家和物理学家布来兹·帕斯卡，而是他的父亲爱田·帕斯卡。如果从字面上直译，这种曲线的名称就成为“帕斯卡的蜗牛”，不过作为数学术语，却要把它译成帕斯卡蜗线，简称蜗线；也有很多人把它译成“蚶线”。这种曲线的极坐标方程可以写成
+\[ \rho = 2r\cos\theta + l, \]
+其中 $r$ 和 $l$ 是两个正数。当 $l = 2r$ 时，上述方程就成为 $\rho = 2r(1 + \cos\theta)$，这是心脏线的方程（见第 28 节），所以心脏线是蜗线的特例。
+
+蜗线可以用下面的几何方式来定义：已知半径为 $r$ 的定圆，$O$ 是这个圆上的一个定点。过 $O$ 点任意作直线交这圆于第二点 $N$，在直线 $ON$ 上向 $N$ 点两侧截取 $NM = NM_{1} = l$，其中 $l$ 为定长，则点 $M$ 和 $M_{1}$ 的轨迹叫做帕斯卡蜗线。
+
+\zxswfigtriple{figures/p0056_229_326.png}{图 30.1}{figures/p0056_414_322.png}{图 30.2}{figures/p0056_614_326.png}{图 30.3}
+
+当 $l < 2r$ 时，曲线的形状如图 30.1，带有一个绕扣。当 $l = 2r$ 时，曲线化为心脏线（图 30.2），带有一个尖点。当 $l > 2r$ 时，曲线的形状如图 30.3，既没有绕扣，也没有尖点。
+
+\zxswfig{0.24}{figures/p0056_169_600.png}{图 30.4}
+
+机器上的凸轮机构有时采用蜗线作为凸轮的轮廓曲线（图 30.4）。采用这样的凸轮轮廓曲线，当凸轮以角速度 $\omega$ 匀速旋转时，有
+\[ \rho = 2r\cos\omega t + l, \]
+因而带动图中上部的从动杆沿着它所在的直线按余弦规律往返运动。在第 23 节中已经证明过，按余弦规律的往返直线运动可以减小撞击力。
+
+% <<<PART_END>>>

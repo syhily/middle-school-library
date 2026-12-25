@@ -1,0 +1,526 @@
+% <<<PART_START>>> book=02 part=part_03 pdf=55-79
+\zxswsec{十、证明三点共线与三线共点}
+
+在平面几何中，关于三点共线的证明题常被认为是较难入手的，而运用面积关系证明这类问题，有一个明确的方向：只要证明以这三点为顶点所组成的三角形面积为 $0$ 就可以了。但这三点所组成三角形的面积有时不便于直接计算，不妨适当地选取另一点，用下面间接的方法达到目的。
+
+\textbf{[证题术 6]}\quad 要证 $P$ 点在线段 $BC$ 上，可在线段 $BC$ 外适当选取另一点 $A$，证明
+\[\triangle ABC = \triangle ABP + \triangle ACP;\]
+或直接应用“张角关系”证明。
+
+下面，便是直接应用张角关系证明三点共线的一例。
+
+\textbf{[例 1]}\quad 设正三角形 $ABC$ 内接于 $\odot O$，点 $D$、$E$ 分别为 $\overset{\frown}{AB}$、$\overset{\frown}{AC}$ 的中点。在 $\overset{\frown}{BC}$ 上任取一点 $P$，连结 $PD$、$PE$ 分别交 $AB$、$AC$ 于 $F$、$G$。求证：$F$、$G$、$O$ 共线。（图 32）
+
+\zxswfig{0.3}{figures/part03_p055_fig32.png}{图 32}
+
+\textbf{分析}\quad 要证明 $F$、$G$、$O$ 共线，根据张角关系，只须证明
+\[\frac{\sin\angle FPG}{PO} = \frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF}\]
+就可以了。
+
+\textbf{证明}\quad 令 $\angle APO = \alpha$，$\odot O$ 的直径 $2PO = d$，那末
+\[\frac{\sin\angle FPG}{PO} = \frac{2\sin 60^{\circ}}{d} = \frac{\sqrt{3}}{d}.\]
+\[\begin{aligned}
+&\frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF}\\
+={}& \frac{\sin(30^{\circ}+\alpha)}{PG} + \frac{\sin(30^{\circ}-\alpha)}{PF}.
+\end{aligned}\tag{1}\]
+由 $P$ 点出发的三射线 $PA$、$PG$、$PC$，$A$、$G$、$C$ 共线，根据张角关系，得
+\[\frac{\sin 60^{\circ}}{PG} = \frac{\sin 30^{\circ}}{PC} + \frac{\sin 30^{\circ}}{PA}.\tag{2}\]
+利用直径与弦的关系，得
+\[PC = d\sin(30^{\circ}+\alpha),\quad PA = d\cos\alpha.\]
+代入 (2)，得
+\[\frac{1}{PG} = \frac{1}{2\sin 60^{\circ}}\left[\frac{1}{d\sin(30^{\circ}+\alpha)} + \frac{1}{d\cos\alpha}\right].\tag{3}\]
+同理，得
+\[\frac{1}{PF} = \frac{1}{2\sin 60^{\circ}}\left[\frac{1}{d\sin(30^{\circ}-\alpha)} + \frac{1}{d\cos\alpha}\right].\tag{4}\]
+把 (3)、(4) 代入 (1) 式，得
+\[\begin{aligned}
+&\frac{\sin(30^{\circ}+\alpha)}{PG} + \frac{\sin(30^{\circ}-\alpha)}{PF}\\
+={}& \frac{1}{2d\sin 60^{\circ}}\left[2 + \frac{\sin(30^{\circ}+\alpha)+\sin(30^{\circ}-\alpha)}{\cos\alpha}\right]\\
+={}& \frac{3}{2d\sin 60^{\circ}} = \frac{\sqrt{3}}{d},
+\end{aligned}\]
+所以
+\[\frac{\sin\angle FPG}{PO} = \frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF},\]
+因此 $F$、$G$、$O$ 三点共线。$\square$
+
+下面一例是 1959 年国际数学竞赛的一道题。常见的题解都是用解析几何方法来证的，这里我们提供一个不同的证法。
+
+\textbf{[例 2]}\quad 在线段 $AB$ 上取内分点 $M$，使 $AM \leqslant BM$。分别以 $MA$、$MB$ 为边，在 $AB$ 的同侧作正方形 $AMCD$ 和 $MBEF$。$\odot P$ 和 $\odot Q$ 分别是这两个正方形的外接圆，两圆交于 $M$、$N$。求证：$B$、$C$、$N$ 三点共线。（图 33）
+
+\zxswfig{0.32}{figures/part03_p057_fig33.png}{图 33}
+
+\textbf{分析}\quad 要证明 $B$、$C$、$N$ 共线，只须证明
+\[\triangle MBC + \triangle MNC = \triangle MNB\]
+就可以了。
+
+\textbf{证明}\quad 设 $\odot P$、$\odot Q$ 的半径分别为 $r_1$、$r_2$，那末 $MC = \sqrt{2}r_1$，$MB = \sqrt{2}r_2$，显然有
+\[PM \perp MQ,\quad MN \perp PQ,\quad \angle PQM = \angle PMN.\]
+令 $\angle PQM = \angle PMN = \alpha$，由面积公式，得
+\[\begin{aligned}
+\triangle MNB &= \frac{1}{2}MN \cdot MB\sin\angle BMN\\
+&= \frac{1}{2} \cdot 2r_1\cos\alpha \cdot \sqrt{2}r_2\sin(90^{\circ}+45^{\circ}-\alpha)\\
+&= \sqrt{2}r_1r_2\cos\alpha\cos(45^{\circ}-\alpha);
+\end{aligned}\]
+\[\begin{aligned}
+\triangle MNC &= \frac{1}{2}MN \cdot MC\sin\angle CMN\\
+&= \frac{1}{2} \cdot 2r_2\sin\alpha \cdot \sqrt{2}r_1\sin(45^{\circ}-\alpha)\\
+&= \sqrt{2}r_1r_2\sin\alpha\sin(45^{\circ}-\alpha).
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\quad &\triangle MNB - \triangle MNC\\
+={}& \sqrt{2}r_1r_2[\cos\alpha\cos(45^{\circ}-\alpha)-\sin\alpha\sin(45^{\circ}-\alpha)]\\
+={}& \sqrt{2}r_1r_2\cos 45^{\circ} = r_1r_2 = \triangle MBC.
+\end{aligned}\]
+\[\therefore\quad \triangle MBC + \triangle MNC = \triangle MNB. \qquad \square\]
+
+下面一例是著名的“西姆松 (Simson) 定理”，它是平面几何中难度较大的题目之一。
+
+\textbf{[例 3]}\quad $P$ 是 $\triangle ABC$ 外接圆上任意一点；自点 $P$ 向 $\triangle ABC$ 的三边作垂线，垂足分别为 $Q$、$R$、$S$。求证：$Q$、$R$、$S$ 共线。（图 34）
+
+\zxswfig{0.3}{figures/part03_p058_fig34.png}{图 34}
+
+\textbf{分析}\quad 要证明 $Q$、$R$、$S$ 共线，只要证明
+\[\triangle PRS = \triangle PRQ + \triangle PSQ\]
+就可以了。
+
+\textbf{证明}
+\[\triangle PRS = \frac{1}{2}PR \cdot PS\sin\angle RPS,\tag{1}\]
+\[\begin{aligned}
+&\triangle PRQ + \triangle PSQ\\
+={}& \frac{1}{2}[PR \cdot PQ\sin\angle RPQ + PS \cdot PQ\sin\angle SPQ].
+\end{aligned}\tag{2}\]
+令 $\angle RPQ = \alpha$、$\angle SPQ = \beta$，那末 $\angle RPS = \alpha + \beta$，令圆的半径为 $r$，$\angle PCQ = \angle 1$、$\angle PBQ = \angle 2$。由于点 $P$ 在圆周上，所以 $\angle 1 + \angle 2 = A$。又因为 $\angle PQC$、$\angle PRC$、$\angle PSB$、$\angle PQB$ 均为直角，所以
+\[\alpha = \angle ACB,\quad \beta = \angle ABC,\quad \alpha + \beta = 180^{\circ} - A.\]
+又由弦、圆周角和半径的关系，得
+\[PR = PC\sin\angle PCR = 2r\sin\angle 2\sin(\alpha+\angle 1),\tag{3}\]
+\[PS = PB\sin\angle PBS = 2r\sin\angle 1\sin(\alpha+\angle 1),\tag{4}\]
+\[PQ = PC\sin\angle 1 = 2r\sin\angle 1\sin\angle 2.\tag{5}\]
+把 (3)、(4)、(5) 式代入 (1)、(2)，可发现所欲证的等式等价于下列等式
+\[\sin(\alpha+\beta)\sin(\alpha+\angle 1) = \sin\alpha\sin\angle 2 + \sin\beta\sin\angle 1.\]
+由于 $\alpha + \beta + \angle 1 + \angle 2 = 180^{\circ}$，这正是我们在第 23 页用面积关系证明过的恒等式，所以
+\[\triangle PRS = \triangle PRQ + \triangle PSQ,\]
+$Q$、$R$、$S$ 三点共线。$\square$
+
+\textbf{[例 4]}\quad 在 $\triangle ABC$ 的两边 $AB$、$AC$ 上分别取 $F$、$E$ 两点，在 $BC$ 的延长线上取 $D$ 点，使
+\[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1.\]
+求证：$D$、$E$、$F$ 三点共线。（图 35）
+
+\zxswfig{0.3}{figures/part03_p059_fig35.png}{图 35}
+
+\textbf{证明}\quad 设 $\triangle ABD = s$，$\dfrac{AF}{BF} = \lambda$，$\dfrac{BD}{CD} = \mu$，那末 $\dfrac{AE}{CE} = \lambda\mu$。于是由比例定理，得
+\[\triangle BDF = \frac{1}{1+\lambda}s,\quad \triangle BED = \frac{1}{1+\lambda\mu}s,\]
+\[\begin{aligned}
+\triangle BEF &= \frac{1}{1+\lambda}\triangle ABE = \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu}\triangle ABC\\
+&= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu} \cdot \frac{\mu-1}{\mu}s,
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\quad \triangle BEF + \triangle BED &= \left(\frac{\lambda}{1+\lambda} \cdot \frac{\mu-1}{1+\lambda\mu} + \frac{1}{1+\lambda\mu}\right)s\\
+&= \frac{s}{1+\lambda} = \triangle BDF.
+\end{aligned}\]
+$\therefore$ $D$、$E$、$F$ 三点共线。$\square$
+
+在上题中，如果 $D$、$E$、$F$ 三点分别在 $\triangle ABC$ 三边的延长线上，结论仍成立。如果三点分别在三边上，或有且仅有一点在某边上，结论显然不能成立。为了用统一的简洁语言表达这些事实，我们用有向线段的比代替线段的比，例如，当 $F$ 点在 $AB$ 上时，比值 $\dfrac{\overline{AF}}{\overline{BF}} < 0$，因为 $\overline{AF}$ 与 $\overline{BF}$ 反向；如果 $F$ 点在 $AB$ 的延长线上，那末 $\overline{AF}$ 与 $\overline{BF}$ 同向，所以 $\dfrac{\overline{AF}}{\overline{BF}} > 0$。这样，当 $F$、$E$、$D$ 三点共线时，题中出现的三个比值，如果用有向线段的比来代替，乘积恒为正，结合练习题八第 2 题的类似推广，可得
+
+\textbf{梅内劳斯 (Menelaus) 定理}\quad 在 $\triangle ABC$ 三边所在直线 $BC$、$CA$、$AB$ 上分别取点 $D$、$E$、$F$。那末这三点共线的充分必要条件是
+\[\frac{\overline{AF}}{\overline{BF}} \cdot \frac{\overline{BD}}{\overline{CD}} \cdot \frac{\overline{CE}}{\overline{AE}} = 1.\]
+
+证明三直线共点，不象证明三点共线那样容易。但是，我们可以把它转化为三点共线的问题去解决。
+
+\textbf{[证题术 7]}\quad 欲证 $l_1$、$l_2$、$l_3$ 三直线交于一点，可先定出 $l_1$、$l_2$ 的交点 $P$，在 $l_3$ 上再选两点 $A$、$B$，然后证明 $P$、$A$、$B$ 三点共线。
+
+\textbf{[例 5]}\quad $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上各有一点 $D$、$E$、$F$，使
+\[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1,\]
+求证：$AD$、$BE$、$CF$ 交于一点。（图 36）
+
+\zxswfig{0.3}{figures/part03_p061_fig36.png}{图 36}
+
+\textbf{分析}\quad 要证明 $AD$、$BE$、$CF$ 交于一点，设 $AD$、$BE$ 交于 $O$，只要证明 $C$、$O$、$F$ 三点共线就可以了。
+
+\textbf{证明}\quad 令 $\triangle ABC$ 面积为 $s$，并设
+\[AF : BF = \lambda : 1,\quad BD : CD = \mu : 1,\]
+那末
+\[CE : AE = 1 : \lambda\mu.\]
+又
+\[\begin{aligned}
+\frac{\triangle BOC}{\triangle AOC} &= \frac{\triangle BOC}{\triangle AOB} \cdot \frac{\triangle AOB}{\triangle AOC} = \frac{1}{\lambda\mu} \cdot \frac{\mu}{1} = \frac{1}{\lambda},\\
+\frac{\triangle BOF}{\triangle AOF} &= \frac{1}{\lambda},
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\quad \triangle BOC + \triangle BOF &= \frac{1}{\lambda}(\triangle AOC + \triangle AOF)\\
+&= \frac{1}{\lambda}[s - \triangle BOC - \triangle BOF].
+\end{aligned}\]
+展开，得
+\[\begin{aligned}
+\triangle BOC + \triangle BOF &= \frac{1}{\lambda}s - \frac{1}{\lambda}\triangle BOC - \frac{1}{\lambda}\triangle BOF,\\
+\left(1+\frac{1}{\lambda}\right)(\triangle BOC + \triangle BOF) &= \frac{1}{\lambda}s,\\
+\therefore\quad \triangle BOC + \triangle BOF &= \frac{1}{1+\lambda}s = \triangle BCF.
+\end{aligned}\]
+这就证明了 $O$ 点在 $CF$ 上，即 $AD$、$BE$、$CF$ 共点。$\square$
+
+运用同样的方法可以证明：当 $F$、$D$、$E$ 三点中有两点外分 $\triangle ABC$ 的边时，这命题仍成立。综合多种情况，并结合第九节例 1，可以得到十分有用的塞瓦 (Ceva) 定理。
+
+\textbf{塞瓦定理}\quad 在 $\triangle ABC$ 的三边所在直线 $BC$、$CA$、$AB$ 上分别取点 $D$、$E$、$F$，那末
+\[\frac{\overline{AF}}{\overline{BF}} \cdot \frac{\overline{BD}}{\overline{CD}} \cdot \frac{\overline{CE}}{\overline{AE}} = -1\]
+是 $AD$、$BE$、$CF$ 交于一点的充要条件。
+
+请读者仿例题分多种情形证明这条定理。
+
+\textbf{[例 6]}\quad 以 $\triangle ABC$ 的三边为底，分别向形外作相似的等腰三角形，$\triangle BCD$、$\triangle ACE$ 和 $\triangle ABF$。求证：$AD$、$BE$、$CF$ 三直线交于一点。
+
+\textbf{证明}\quad 设边上所作的等腰三角形底角为 $\alpha$，$\triangle ABC$ 的最大角为 $A$，如果 $A + \alpha = 180^{\circ}$，那末 $AD$、$BE$、$CF$ 显然交于 $A$。所以我们只须证明 $A + \alpha < 180^{\circ}$［图 37（1）］和 $A + \alpha > 180^{\circ}$［图 37（2）］的两种情形。
+
+\zxswfig{0.72}{figures/part03_p062_fig37.png}{图 37}
+
+设 $AD$ 交 $BC$ 于 $M$、$BE$ 交 $AC$ 于 $N$、$CF$ 交 $AB$ 于 $L$，要证的即是 $AM$、$BN$、$CL$ 交于一点。
+
+如果以 $A$、$B$、$C$ 分别表示 $\triangle ABC$ 的三个角，$a$、$b$、$c$ 表示 $A$、$B$、$C$ 的对边，$r$、$s$、$t$ 分别表示 $a$、$b$、$c$ 边上的等腰三角形的腰。
+
+i) 图 37（1）的情形，有
+\[\begin{aligned}
+&\frac{LA}{LB} \cdot \frac{MB}{MC} \cdot \frac{NC}{NA} = \frac{\triangle AFC}{\triangle BFC} \cdot \frac{\triangle ADB}{\triangle ADC} \cdot \frac{\triangle CBE}{\triangle ABE}\\
+={}& \frac{bt\sin(A+\alpha)}{at\sin(B+\alpha)} \cdot \frac{cr\sin(B+\alpha)}{br\sin(C+\alpha)} \cdot \frac{as\sin(C+\alpha)}{cs\sin(A+\alpha)} = 1.
+\end{aligned}\]
+于是由例 5 可知，$AM$、$BN$、$CL$ 交于一点。
+
+ii) 图 37（2）的情形，有
+\[\begin{aligned}
+&\frac{LA}{LB} \cdot \frac{MB}{MC} \cdot \frac{NC}{NA} = \frac{\triangle AFC}{\triangle BFC} \cdot \frac{\triangle ADB}{\triangle ADC} \cdot \frac{\triangle CBE}{\triangle ABE}\\
+={}& \frac{bt\sin(360^{\circ}-A-\alpha)}{at\sin(B+\alpha)} \cdot \frac{cr\sin(B+\alpha)}{br\sin(C+\alpha)}\\
+&\cdot \frac{as\sin(C+\alpha)}{cs\sin(360^{\circ}-A-\alpha)} = 1.
+\end{aligned}\]
+由于 $M$、$N$、$L$ 中恰有两点外分 $\triangle ABC$ 的边，所以由例 5 后面的说明（或塞瓦定理）可知，$AM$、$BN$、$CL$ 共点，即 $AD$、$BE$、$CF$ 交于一点。$\square$
+
+\zxswsub{练习题九}
+
+1. 在例 1 中，如果 $P$ 为圆周上任一点，结论是否成立？
+
+2. 在例 2 中，把条件“$AMCD$ 和 $MBEF$ 为正方形”改为“$AMCD$ 和 $BEFM$ 为相似矩形”，试证明结论成立。
+
+3. $\triangle ABC$ 的外接圆的半径为 $R$，平面上任取一点 $T$，由 $T$ 向 $\triangle ABC$ 的三边作垂线，垂足为 $Q$、$P$、$S$。设 $T$ 到圆心的距离为 $d$。求证：
+\[\triangle QPS = \frac{1}{4R^2}|R^2 - d^2| \cdot \triangle ABC.\]
+
+4. 已知梯形 $ABCD$ 上、下底的和等于腰 $AB$。$\angle A$、$\angle B$ 的平分线交于 $E$。求证：$C$、$D$、$E$ 三点共线。
+
+5. 四边形 $ABCD$ 外切于 $\odot O$，$M$、$N$ 分别为 $AC$、$BD$ 的中点。求证：$M$、$N$、$O$ 三点共线。
+
+6. 用面积关系证明：三角形的三条高交于一点。
+
+7. 用塞瓦定理证明：三角形的三条中线、三条角平分线、三条高分别交于一点。
+
+8. 用面积关系证明：在 $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上分别作正三角形 $\triangle BCD$、$\triangle CAE$、$\triangle ABF$，求证 $AD$、$BE$、$CF$ 交于一点。（此点叫做 $\triangle ABC$ 的“费马 (Fermat) 点”。）
+
+9. 用面积关系证明：在 $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上分别作正方形，正方形中心顺次为 $D$、$E$、$F$，求证 $AD$、$BE$、$CF$ 交于一点。
+
+\zxswsec{十一、利用面积关系作几何计算}
+
+计算题和证明题是相通的。有些证明题，特别是应用面积关系来做的时候，其证明过程就很象在计算。而一个计算题，如果题目中预先给出了计算的结果，便成了证明题。
+
+利用面积关系作计算，基本方法仍然是列出面积方程。以下略举数例，读者不难触类旁通。
+
+\textbf{[例 1]}\quad 菱形 $BFDE$ 的三顶点 $D$、$E$、$F$ 分别在 $\triangle ABC$ 的 $AC$、$AB$、$BC$ 边上。已知 $AB = c$、$BC = a$。求菱形的周长。（图 38）
+
+\zxswfig{0.28}{figures/part03_p065_fig38.png}{图 38}
+
+\textbf{解}\quad 设菱形边长为 $x$，列出面积方程
+\[\triangle ABC = \triangle AED + \triangle DFC + S_{BFDE},\]
+由于 $\angle AED = \angle DFC = \angle B$，所以
+\[\begin{aligned}
+\frac{1}{2}ac\sin B &= \frac{1}{2}x(c-x)\sin B + \frac{1}{2}x(a-x)\sin B + x^2\sin B,\\
+ac &= x(c-x) + x(a-x) + 2x^2\\
+&= (a+c)x,\\
+\therefore\quad x &= \frac{ac}{a+c}.
+\end{aligned}\]
+所以菱形周长为 $\dfrac{4ac}{a+c}$。$\square$
+
+有些题目，未知量涉及的三角形比较多，在列面积方程时就应当有所选择，尽可能把那些同时联系着未知量和已知量的三角形列入方程。
+
+\textbf{[例 2]}\quad $\square ABCD$ 对角线的交点为 $O$。在 $AB$ 的延长线上任取一点 $E$，连结 $OE$ 交 $BC$ 于 $F$。已知 $AB = a$，$AD = c$，$BE = b$，求 $BF$。（图 39）
+
+\zxswfig{0.3}{figures/part03_p066_fig39.png}{图 39}
+
+\textbf{分析}\quad 和未知量 $x = BF$ 相联系的三角形颇多。有 $\triangle BFE$、$\triangle BOF$、$\triangle BOE$，而其中 $\triangle BOE$ 既有已知边 $b$，又和有已知边 $a$ 的 $\triangle OAB$ 共顶点；同时，$\triangle BOE$ 和 $\triangle COE$ 共底 $OE$，且已知线段 $BC = c$ 是它们的共线斜高的和。因此，我们可从 $\triangle OBE$ 入手。
+
+\textbf{解}
+\[\frac{\triangle OBE}{\triangle OCE} = \frac{BF}{FC} = \frac{x}{c-x},\]
+又
+\[\because\quad AO = CO,\]
+\[\therefore\quad \frac{\triangle OCE}{\triangle OBE} = \frac{\triangle AOE}{\triangle OBE} = \frac{AE}{BE} = \frac{a+b}{b},\]
+\[\therefore\quad \frac{x}{c-x} = \frac{b}{a+b}.\]
+解得
+\[x = \frac{bc}{a+2b}. \qquad \square\]
+
+下面的例题，初看似颇难下手，但用面积关系来做，却特别简便。
+
+\textbf{[例 3]}\quad 已知 $D$、$E$ 是 $AB$ 的三分点，即 $AD = DE = EB$；以 $DE$ 为直径作半圆，在半圆上任取一点 $C$。求证：
+\[\tg\angle ACD \cdot \tg\angle BCE = \frac{1}{4}.\]（图 40）
+
+\zxswfig{0.38}{figures/part03_p067_fig40.png}{图 40}
+
+\textbf{证明}\quad 令 $\angle ACD = \alpha$，$\angle BCE = \beta$，由于
+\[\triangle CAD = \frac{1}{2}AC \cdot DC\sin\alpha,\]
+\[\triangle CAE = \frac{1}{2}AC \cdot CE\sin(\alpha+90^{\circ}),\]
+又 $AE = 2AD$，所以 $\triangle CAE = 2\triangle CAD$，
+两式相比，得
+\[\begin{aligned}
+\frac{1}{2} = \frac{\triangle CAD}{\triangle CAE} &= \frac{DC\sin\alpha}{CE\sin(\alpha+90^{\circ})}\\
+&= \frac{DC\sin\alpha}{CE\cos\alpha} = \frac{DC}{CE}\tg\alpha.
+\end{aligned}\]
+同理
+\[\frac{1}{2} = \frac{\triangle CBE}{\triangle CDB} = \frac{CE}{DC}\tg\beta.\]
+两式相乘，得
+\[\frac{1}{4} = \frac{DC}{CE} \cdot \frac{CE}{DC}\tg\alpha \cdot \tg\beta = \tg\alpha \cdot \tg\beta. \qquad \square\]
+
+\textbf{[例 4]}\quad 在 $\triangle ABC$ 中，$\angle BAC = 60^{\circ}$。$\angle A$ 的平分线交对边 $BC$ 于 $D$。$AD$ 为 $BD$、$CD$ 的比例中项，求 $\angle ADB$、$\angle ADC$。（图 41）
+
+\zxswfig{0.24}{figures/part03_p068_fig41.png}{图 41}
+
+\textbf{解}\quad 令 $\angle ADC = t$，由面积公式
+\[\begin{aligned}
+2\triangle ABD &= AB \cdot AD \cdot \sin 30^{\circ}\\
+&= AB \cdot BD\sin B,\\
+2\triangle ACD &= AC \cdot AD\sin 30^{\circ}\\
+&= AC \cdot DC\sin C.
+\end{aligned}\]
+两式相乘，得
+\[\begin{aligned}
+&AB \cdot AC \cdot AD^2 \cdot \sin^2 30^{\circ}\\
+={}& AB \cdot AC \cdot BD \cdot DC \cdot \sin B\sin C.
+\end{aligned}\]
+由题设 $AD^2 = BD \cdot DC$，又 $B = t - 30^{\circ}$，$C = 180^{\circ} - (t + 30^{\circ})$，
+\[\begin{aligned}
+\therefore\quad \sin^2 30^{\circ} &= \sin(t-30^{\circ})\sin(t+30^{\circ})\\
+&= \sin^2 t \cdot \cos^2 30^{\circ} - \cos^2 t \cdot \sin^2 30^{\circ},
+\end{aligned}\]
+\[\therefore\quad \sin^2 t - \frac{1}{4} = \frac{1}{4}.\]
+解得 $\sin t = \dfrac{\sqrt{2}}{2}$。由此可见，$\angle ADC$ 与 $\angle ADB$ 中，一角为 $45^{\circ}$，另一角为 $135^{\circ}$，看 $AB$、$AC$ 谁大谁小而确定角的大小。$\square$
+
+下面的例题是 1960 年国际数学竞赛的试题，用面积关系来解似乎并不难。
+
+\textbf{[例 5]}\quad 已知直角 $\triangle ABC$ 斜边 $BC$ 被分成 $n$ 等分，$n$ 为奇数。$A$ 点对着含有斜边中点那一小段的张角为 $\alpha$，$h$ 为 $BC$ 上的高，斜边的长为 $a$。求证：$\tg\alpha = \dfrac{4nh}{(n^2-1)a}$。
+
+\zxswfig{0.28}{figures/part03_p068_fig42.png}{图 42}
+
+\textbf{解}\quad 我们先解如图 42 所示更为一般的问题：“已知 $\triangle APQ$ 的中线 $AM = l$，高 $AD = h$，以及 $PQ = 2d$，求 $\tg\angle PAQ$。”由面积公式，得
+\[2\triangle APQ = AP \cdot AQ\sin\angle PAQ = 2dh,\tag{1}\]
+再先后对 $\triangle APQ$、$\triangle APM$、$\triangle AQM$ 使用余弦定理，得
+\[\begin{aligned}
+&2AP \cdot AQ\cos\angle PAQ = AP^2 + AQ^2 - PQ^2\\
+={}& d^2 + l^2 - 2dl\cos\beta + d^2 + l^2 + 2dl\cos\beta - 4d^2\\
+={}& 2(l^2 - d^2),
+\end{aligned}\tag{2}\]
+由 (1)、(2) 相比，得
+\[\tg\angle PAQ = \frac{2dh}{l^2 - d^2}.\tag{3}\]
+把原题条件 $l = \dfrac{a}{2}$，$d = \dfrac{a}{2n}$ 代入 (3)，得
+\[\tg\alpha = \frac{\dfrac{a}{n} \cdot h}{\left(\dfrac{a}{2}\right)^2 - \dfrac{a^2}{4n^2}} = \frac{4ahn}{a^2(n^2-1)} = \frac{4nh}{a(n^2-1)}. \qquad \square\]
+
+下面，我们利用上节习题第 3 题的结果，导出关于三角形内心与外心距离的公式——欧拉 (Euler) 公式。
+
+设 $\triangle ABC$ 外接圆圆心为 $O$，内切圆圆心为 $I$，外接圆和内切圆的半径分别为 $R$、$r$。求证：$OI^2 = R^2 - 2Rr$。
+
+\textbf{解}\quad 设 $\odot I$ 切 $\triangle ABC$ 三边于 $Q$、$P$、$S$，则 $I$ 关于 $\triangle ABC$ 的垂足三角形为 $\triangle QPS$。由面积公式得
+\[\begin{aligned}
+\triangle QPS &= \frac{1}{2}r^2\sin(180^{\circ}-A) + \frac{1}{2}r^2\sin(180^{\circ}-B)\\
+&\quad + \frac{1}{2}r^2\sin(180^{\circ}-C)\\
+&= \frac{1}{2}r^2(\sin A + \sin B + \sin C)\\
+&= \frac{1}{2}r^2 \cdot \frac{1}{2R}(2R\sin A + 2R\sin B + 2R\sin C)\\
+&= \frac{r}{2R} \cdot \frac{r}{2}(a + b + c) = \frac{r}{2R}\triangle ABC.
+\end{aligned}\]
+将上述结果代入垂足三角形面积公式（练习题九第 3 题）得
+\[\triangle QPS = \frac{1}{4R^2}|R^2 - d^2| \cdot \triangle ABC.\]
+这里，$d^2 = OI^2$，而且显然 $R^2 - OI^2 > 0$，所以
+\[\frac{r}{2R} = \frac{1}{4R^2}(R^2 - OI^2),\]
+\[\therefore\quad OI^2 = R^2 - 2Rr. \qquad \square\]
+
+\zxswsub{练习题十}
+
+1. 在 $\triangle ABC$ 中，$BO$ 为 $\angle ABC$ 的平分线，在 $AB$ 的延长线上任取一点 $E$，连结 $OE$ 交 $BC$ 于 $F$。已知 $AB = c$，$BC = a$，$BE = d$。求 $BF$。
+
+2. 在 $\triangle ABC$ 中，已知 $\angle A$ 和 $a$。又 $BC$ 边上的中线 $AD$ 是 $AB$、$AC$ 的比例中项。试求 $AD$ 的长和 $\sin\angle ADC$。
+
+3. $ABCD$ 为等腰梯形。$\odot O$ 与梯形的上底及两腰相切。已知梯形的高为 $5$，下底为 $4$，$\odot O$ 的半径为 $1$。求梯形的腰与下底夹角的余弦。
+
+4. 在 $\triangle ABC$ 三边上分别取点 $D$、$E$、$F$，使 $BD = 2CD$、$CE = 2AE$、$AF = 2FB$，连结 $AD$、$BE$、$CF$ 分别交于 $P$、$Q$、$R$ 三点，求证：
+\[\triangle PQR = \frac{1}{7}\triangle ABC.\]
+
+\zxswfig{0.28}{figures/part03_p070_q4.png}{（第 4 题图）}
+
+5. 在上题中，设 $BD = \lambda CD$，$CE = \mu AE$，$AF = \rho BF$，求证：
+\[\triangle PQR = \frac{(1-\lambda\mu\rho)^2\triangle ABC}{(1+\mu+\lambda\mu)(1+\rho+\mu\rho)(1+\lambda+\lambda\rho)}.\]
+
+6. 在矩形 $ABCD$ 中，对角线 $BD$ 的延长线上取一点 $P$。已知 $\tg\angle APC = 0.6$，$AB = 1$，$AD = 2$，求 $PD$。
+
+7. 梯形对角线 $AC$ 与 $BD$ 相交于 $O$ 点，$AB$ 是梯形的一腰。如果 $\triangle AOD$ 和 $\triangle BOC$ 的面积分别为 $p^2$、$q^2$，求梯形的面积。
+
+8. 求 $\triangle ABC$ 的傍心到外心的距离。
+
+\zxswsec{十二、面积关系与几何不等式}
+
+前面所举的例子，还没涉及到几何不等式。但是，对几何不等式的研究，近代已引起人们的广泛兴趣；谈到几何证题而忽略了几何不等式，会使人感到不满足。这两节专门来谈面积关系在证明几何不等式时的运用。
+
+几何不等式五花八门、变化繁多。但究其根源，都是从最基本的代数不等式和最基本的几何不等式推演而得。
+
+最基本的代数不等式是 $x^2 \geqslant 0$，等号当且仅当 $x = 0$ 时成立，其几何意义可理解为“边长不为 $0$ 的正方形其面积恒为正。”从这个不等式向前再走一步，便得到平均不等式的一种形式：
+\[x^2 + y^2 \geqslant 2xy.\]
+
+众所熟知，这个不等式可以用面积关系说明，如图 43 所示，阴影部分面积恰为 $2xy$，所以 $x^2 + y^2$ 比 $2xy$ 多出了正方形 $*$ 之面积。
+
+\zxswfig{0.24}{figures/part03_p072_fig43.png}{图 43}
+
+另一方面，最基本的几何不等式是：“在任意三角形中，大边对大角，大角对大边。”这个事实也容易从面积关系导出。事实上，由三角形面积公式得
+\[\frac{1}{2}ab\sin C = \frac{1}{2}ac\sin B,\]
+约去 $\dfrac{a}{2}$，得 $b\sin C = c\sin B$。当 $b > c$ 时 $\sin B > \sin C$，反之亦成立。
+
+但是，$\sin B > \sin C$ 和 $B > C$ 是不是等价的呢？容易用面积包含关系证明。
+
+\textbf{[例 1]}\quad 如果 $\alpha > 0$，$\beta > 0$，$\alpha + \beta < \pi$，那末不等式 $\alpha > \beta$ 和 $\sin\alpha > \sin\beta$ 等价。
+
+\zxswfig{0.25}{figures/part03_p073_fig44.png}{图 44}
+
+\textbf{证明}\quad 如图 44，作顶角 $A = \alpha - \beta$ 的等腰 $\triangle ABC$，在 $CB$ 的延长线上取一点 $D$，使 $\angle DAB = \beta$。（为什么可能？）那末显然有
+\[\triangle ADC > \triangle ADB,\]
+即
+\[\frac{1}{2}AD \cdot AC\sin\alpha > \frac{1}{2}AD \cdot AB\sin\beta,\]
+由 $AB = AC$，即得 $\sin\alpha > \sin\beta$。又因当 $\alpha = \beta$ 时 $\sin\alpha = \sin\beta$，所以可知当 $\sin\alpha > \sin\beta$ 时必有 $\alpha > \beta$。$\square$
+
+请读者注意：$\alpha + \beta < \pi$ 这个条件不可少。并请想一想：在证明过程中，什么地方用到了条件 $\alpha + \beta < \pi$？
+
+从最基本的几何不等式“三角形中大边对大角、大角对大边”出发再走一步，便得到另一个简单而又用途广泛的命题“三角形两边之和大于第三边”。这个命题也可以由其它途径得到。例如，由余弦定理，得
+\[a^2 = b^2 + c^2 - 2bc\cos A < b^2 + c^2 + 2bc = (b+c)^2,\]
+\[\therefore\quad a < b + c.\]
+或者，用正弦定理，易知 $a < b + c$ 等价于
+\[\sin A < \sin B + \sin C,\]
+（为什么？）
+因为
+\[\sin A = \sin(B+C) = \sin B\cos C + \cos B\sin C < \sin B + \sin C,\]
+从而可证得所要的不等式。
+
+但是，在前面已经指出，正弦定理、和角公式、余弦定理都可以从面积关系导出，由此可见，基本的代数、几何、三角不等式，都是和面积关系相通的。因此，当我们看到许多其它的几何不等式可以利用面积关系加以证明时，就不应当惊奇了。
+
+应用面积关系证明不等式，大体上有两类方法：
+
+1. 面积模型法：把所要证的不等式的两端用两块面积表示，然后用割补法或面积包含关系证明一块比另一块大。如对不等式 $x^2 + y^2 \geqslant 2xy$ 的说明及例题 1，都用了面积模型法。
+
+2. 等式转化法：先利用面积关系导出一些等式，从这些等式出发，或者放大、缩小某一端，或者和某些已知的不等式配合，以导出所要的不等式。
+
+例如，前面用余弦定理证明“三角形两边之和大于第三边”，便是“等式转化法”的简单例子。绝大多数不等式可由等式转化而证得。
+
+用面积模型法证明的，一般都是一些简单的几何不等式，请看下面两例。
+
+\textbf{[例 2]}\quad 如果 $\dfrac{\pi}{2} > x_1 > x_2 > 0$，求证：
+\[\frac{\tg x_1}{x_1} > \frac{\tg x_2}{x_2}.\]
+
+\zxswfig{0.26}{figures/part03_p075_fig45.png}{图 45}
+
+\textbf{证明}\quad 作直角三角形 $OAC$ 使 $A = 90^{\circ}$，$\angle COA = x_1$，在 $AC$ 上取 $B$ 点，使 $\angle BOA = x_2$。过 $B$ 作以 $O$ 为圆心的圆弧交 $OC$ 于 $D$、交 $OA$ 的延长线于 $E$（图 45），于是
+\[\begin{aligned}
+\frac{\tg x_1}{\tg x_2} &= \frac{\triangle OAC}{\triangle OAB} = 1 + \frac{\triangle OBC}{\triangle OAB}\\
+&> 1 + \frac{\text{扇形 } OBD \text{ 面积}}{\text{扇形 } OEB \text{ 面积}} = 1 + \frac{x_1 - x_2}{x_2} = \frac{x_1}{x_2}. \qquad \square
+\end{aligned}\]
+
+\textbf{[例 3]}\quad 在 $\triangle ABC$ 内任取一点 $P$。连结 $AP$、$BP$、$CP$ 分别交对边于 $A'$、$B'$、$C'$。那末在比值 $\dfrac{AP}{PA'}$、$\dfrac{BP}{PB'}$、$\dfrac{CP}{PC'}$ 中，必有不大于 $2$ 者，也必有不小于 $2$ 者。（图 46）
+
+\zxswfig{0.26}{figures/part03_p075_fig46.png}{图 46}
+
+\textbf{证明}\quad 不妨设
+\[\triangle PAB \leqslant \triangle PBC \leqslant \triangle PCA,\]
+那末
+\[\triangle PAB \leqslant \frac{1}{3}\triangle ABC,\quad \triangle PCA \geqslant \frac{1}{3}\triangle ABC.\]
+\[\therefore\quad \frac{PC'}{CC'} = \frac{\triangle PAB}{\triangle ABC} \leqslant \frac{1}{3},\]
+即 $PC' \leqslant \dfrac{1}{3}CC'$，从而 $PC \geqslant \dfrac{2}{3}CC'$，
+\[\therefore\quad \frac{CP}{PC'} \geqslant 2.\]
+同样，$\dfrac{PB'}{BB'} = \dfrac{\triangle PCA}{\triangle ABC} \geqslant \dfrac{1}{3}$，即 $PB' \geqslant \dfrac{1}{3}BB'$，从而 $PB \leqslant \dfrac{2}{3}BB'$，所以 $\dfrac{BP}{PB'} \leqslant 2$。$\square$
+
+以上两题，证起来似乎很轻松。但却都是国外的中学生数学竞赛试题呢。应用面积模型，还可以毫不费力地证明不等式：
+\[\sin x < x < \tg x.\quad \left(0 < x < \frac{\pi}{2}\right)\]
+
+\zxswfig{0.26}{figures/part03_p076_fig47.png}{图 47}
+
+这只要分析一下图 47 就可证实了。图中 $\overset{\frown}{AC}$ 是以 $O$ 为心，半径为 $1$ 的弧，
+\[\triangle OAC = \frac{1}{2}\sin x,\]
+\[\text{扇形 } OAC \text{ 面积} = \frac{1}{2}x,\]
+\[\triangle OAB = \frac{1}{2}\tg x.\]
+这个不等式，是微积分学中一个重要的极限式
+\[\lim_{x \to 0}\frac{\sin x}{x} = 1\]
+的来源。\footnote{由 $\sin x < x$，得 $\dfrac{\sin x}{x} < 1$；由 $x < \tg x$，得 $\cos x < \dfrac{\sin x}{x}$，即当 $0 < x < \dfrac{\pi}{2}$ 时，$\cos x < \dfrac{\sin x}{x} < 1$，令 $x \to 0$，$\cos x \to 1$，即得 $\dfrac{\sin x}{x} \to 1$。}
+
+用等式转化法，证明不等式是比较灵活的。
+
+\textbf{[例 4]}\quad 设 $\triangle ABC$ 三边为 $a$、$b$、$c$，角平分线为 $p$、$q$、$r$，求证：$pqr \leqslant \dfrac{3\sqrt{3}}{8}abc$。
+
+\textbf{证明}\quad 如图 48 所示，$p = AD$、$q = BE$、$r = CF$；
+
+\zxswfig{0.26}{figures/part03_p077_fig48.png}{图 48}
+
+由于
+\[\triangle ABC = \triangle ABD + \triangle ACD,\]
+\[\begin{aligned}
+\therefore\quad &\frac{1}{2}bc\sin 2\alpha\\
+={}& \frac{1}{2}cp\sin\alpha + \frac{1}{2}bp\sin\alpha
+\end{aligned}\]
+整理，得
+\[2bc\cos\alpha = p(b+c).\]
+同理，得
+\[2ac\cos\beta = q(a+c),\]
+\[2ab\cos\gamma = r(a+b).\]
+三式相乘，得
+\[8(abc)^2\cos\alpha\cos\beta\cos\gamma = pqr(a+b)(b+c)(c+a),\tag{1}\]
+再利用平均不等式
+\[a+b \geqslant 2\sqrt{ab},\quad b+c \geqslant 2\sqrt{bc},\quad c+a \geqslant 2\sqrt{ac},\]
+将 (1) 式转化为
+\[\begin{aligned}
+pqr &\leqslant abc\cos\alpha\cos\beta\cos\gamma\\
+&\leqslant abc\left(\frac{\cos\alpha + \cos\beta + \cos\gamma}{3}\right)^3\\
+&\leqslant abc\cos^3\left(\frac{\alpha+\beta+\gamma}{3}\right) = \frac{3\sqrt{3}}{8}abc. \qquad \square
+\end{aligned}\]
+以上证明的最后一步，用到不等式
+\[\frac{\cos\alpha + \cos\beta + \cos\gamma}{3} \leqslant \cos\frac{\alpha+\beta+\gamma}{3},\]
+\[\left(0 \leqslant \alpha \leqslant \frac{\pi}{2},\quad 0 \leqslant \beta \leqslant \frac{\pi}{2},\quad 0 \leqslant \gamma \leqslant \frac{\pi}{2};\quad \alpha+\beta+\gamma \geqslant \frac{\pi}{2}\right)\]
+而它等价于
+\[\frac{\sin\lambda + \sin\mu + \sin\rho}{3} \leqslant \sin\frac{\lambda+\mu+\rho}{3}.\]
+\[(\lambda \geqslant 0,\ \mu \geqslant 0,\ \rho \geqslant 0,\ \lambda+\mu+\rho \leqslant \pi)\]
+这个不等式用面积模型来证明并不难，事实上，我们有更为一般的结论，即：
+
+\textbf{[例 5]}\quad 如果 $A > 0$，$B > 0$，$A + B \leqslant \pi$，又有 $A^{*} + B^{*} = A + B$，而且 $A \geqslant A^{*} \geqslant B^{*} \geqslant B$，那末必有
+\[\sin A + \sin B \leqslant \sin A^{*} + \sin B^{*}.\]
+
+\zxswfig{0.32}{figures/part03_p078_fig49.png}{图 49}
+
+\textbf{证明}\quad 在以 $O$ 为圆心，以 $\sqrt{2}$ 为半径的圆上，取 $M$、$N$、$P$、$Q$ 四点（图 49），并使
+\[\begin{aligned}
+\angle MOQ &= A^{*}, & \angle QON &= B^{*},\\
+\angle MOP &= A, & \angle PON &= B.
+\end{aligned}\]
+显然有
+\[\begin{aligned}
+\sin A^{*} + \sin B^{*} &= \triangle MOQ + \triangle QON\\
+&= \triangle MOP + \triangle PON + \triangle MQR - \triangle NPR\\
+&= \sin A + \sin B + (\triangle MQR - \triangle NPR).
+\end{aligned}\]
+由于 $\triangle MQR \backsim \triangle NPR$，而且 $A^{*} \geqslant B$，所以 $MQ \geqslant NP$，从而可得 $\triangle MQR - \triangle NPR \geqslant 0$（等号当且仅当 $P$、$Q$ 重合，即 $A^{*} = A$ 时成立）。于是
+\[\sin A^{*} + \sin B^{*} \geqslant \sin A + \sin B,\]
+等号仅当 $A$、$B$ 和 $A^{*}$、$B^{*}$ 一致时成立。$\square$
+
+在上述证明中可看到，当 $A^{*} = B^{*} = \dfrac{A+B}{2}$ 时，有
+\[\frac{1}{2}(\sin A + \sin B) \leqslant \sin\frac{A+B}{2}.\]
+连用这个命题 $(n-1)$ 次，可得到很有用的三角不等式
+\[\frac{1}{n}(\sin\alpha_1 + \cdots + \sin\alpha_n) \leqslant \sin\frac{1}{n}(\alpha_1 + \cdots + \alpha_n).\]
+\[(\alpha_i \geqslant 0;\ \alpha_1 + \alpha_2 + \cdots + \alpha_n \leqslant \pi)\]
+
+下面的例，是 1979 年美国数学奥林匹克赛题，用面积关系来证，相当容易。
+
+\textbf{[例 6]}\quad 在 $\angle A$ 内有一定点 $P$，过 $P$ 作直线交两边于 $B$、$C$，问 $\left(\dfrac{1}{PB} + \dfrac{1}{PC}\right)$ 何时取得最大值？
+
+\zxswfig{0.26}{figures/part03_p079_fig50.png}{图 50}
+
+\textbf{解}\quad 如图 50，令
+\[\angle PAB = \alpha,\quad \angle PAC = \beta,\]
+在 $BC$ 上取 $D$ 使 $AD \perp BC$，设 $AD = h$，并用 $\triangle_1$、$\triangle_2$ 分别表示 $\triangle ABP$、$\triangle ACP$ 的面积，根据面积公式有
+\[\begin{aligned}
+\frac{1}{PC} + \frac{1}{PB} &= \frac{h}{2}\left(\frac{1}{\triangle_1} + \frac{1}{\triangle_2}\right) = \frac{h}{2} \cdot \frac{\triangle ABC}{\triangle_1\triangle_2}\\
+&= \frac{h}{2} \cdot \frac{2AB \cdot AC \cdot \sin(\alpha+\beta)}{AB \cdot AC \cdot AP^2\sin\alpha \cdot \sin\beta}\\
+&= h \cdot \frac{\sin(\alpha+\beta)}{AP^2\sin\alpha \cdot \sin\beta}\\
+&\leqslant \frac{\sin(\alpha+\beta)}{AP\sin\alpha \cdot \sin\beta}.
+\end{aligned}\]
+上式右边为常数，所以，当 $h = AP$，即 $BC \perp AP$ 时，$\dfrac{1}{PC} + \dfrac{1}{PB}$ 取得最大值。$\square$
+
+另外，关于面积的一些不等式的证明离不开面积关系，限于篇幅，此处从略，有兴趣的读者可参看单墫著《几何不等
+
+% <<<PART_END>>>

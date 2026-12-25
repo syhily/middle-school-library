@@ -1,0 +1,705 @@
+% <<<PART_START>>> book=20 part=part_05 pdf=102-124
+
+件。
+
+2. 肯定后件就要肯定前件，但不能否定后件就否定前件。
+
+\zxswsec{第五节 充分必要条件假言推理的有效性}
+
+充分必要条件的假言推理是有一个充分必要条件的假言判断为大前提而构成的假言推理。
+
+充分必要条件的假言判断，它的前件既是后件的充分条件又是必要条件，因此，肯定了其中一个便要肯定另一个；否定了其中一个便要否定另一个。本节将结合实例，列出四种正确的推理形式。
+
+\zxswsub{一、肯定前件式}
+
+\textbf{例1}\quad 两个三角形相似，当且仅当，两个三角形对应角相等。
+
+两个三角形相似，
+
+所以，两个三角形的对应角相等。
+
+当用“$p$”、“$q$”分别表示充分必要条件假言判断的前后件“两个三角形相似”、“两个三角形对应角相等”，并用真值联结词等值“$\leftrightarrow$”表示普通联结词“当且仅当”时，充分必要条件假言推理肯定前件式的形式结构为：
+
+\[
+\begin{array}{l}
+p\leftrightarrow q \\
+p \\
+\hline
+\therefore q
+\end{array}
+\]
+
+与它相应的真值蕴涵式为：
+
+\[ ((p\leftrightarrow q)\land p)\to q. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $p\leftrightarrow q$ & \begin{tabular}[c]{@{}c@{}}$(p\leftrightarrow q)$\\ $\land p)$\end{tabular} & $((p\leftrightarrow q)\land p)\to q$ \\
+\hline
+T & T\footnotemark & T & T & T \\
+\hline
+T & F & F & F & T \\
+\hline
+F & T & F & F & T \\
+\hline
+F & F & T & F & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+\footnotetext{原书该真值表第一行 $q$ 列误印为 F，已按 $p\leftrightarrow q$ 校订为 T。}
+
+计算结果表明，蕴涵式 $((p\leftrightarrow q)\land p)\to q$ 恒真，为重言式，所以根据判定定理，充分必要条件假言推理肯定前件式是有效的。
+
+\zxswsub{二、肯定后件式}
+
+\textbf{例2}\quad 两个三角形相似，当且仅当，两个三角形对应角相等。
+
+两个三角形对应角相等，
+
+所以，两个三角形相似。
+
+利用上面同样的符号表示，它的形式结构为：
+
+\[
+\begin{array}{l}
+p\leftrightarrow q \\
+q \\
+\hline
+\therefore p
+\end{array}
+\]
+
+与它相应的真值蕴涵式为：
+
+\[ ((p\leftrightarrow q)\land q)\to p. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $p\leftrightarrow q$ & \begin{tabular}[c]{@{}c@{}}$(p\leftrightarrow q)$\\ $\land q$\end{tabular} & $((p\leftrightarrow q)\land q)\to p$ \\
+\hline
+T & T & T & T & T \\
+\hline
+T & F & F & F & T \\
+\hline
+F & T & F & F & T \\
+\hline
+F & F & T & F & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式 $((p\leftrightarrow q)\land q)\to p$ 恒真，它是重言式，所以，根据判定定理，充分必要条件假言推理肯定后件式也是有效的。
+
+\zxswsub{三、否定前件式}
+
+\textbf{例3}\quad 两个三角形相似，当且仅当，两个三角形对应角相等。
+
+两个三角形不相似，
+
+所以，两个三角形对应角不相等。
+
+利用上面同样的符号表示，它的形式结构为：
+
+
+\[
+\begin{array}{l}
+p\leftrightarrow q \\
+\neg p \\
+\hline
+\therefore\neg q
+\end{array}
+\]
+
+与它相应的真值蕴涵式为：
+
+\[ ((p\leftrightarrow q)\land\neg p)\to\neg q. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $\neg q$ & $p\leftrightarrow q$ & \begin{tabular}[c]{@{}c@{}}$(p\leftrightarrow q)$\\ $\land\neg p$\end{tabular} & \begin{tabular}[c]{@{}c@{}}$((p\leftrightarrow q)\land$\\ $\neg p)\to\neg q$\end{tabular} \\
+\hline
+T & T & F & F & T & F & T \\
+\hline
+T & F & F & T & F & F & T \\
+\hline
+F & T & T & F & F & F & T \\
+\hline
+F & F & T & T & T & T & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+从真值表可见，蕴涵式 $((p\leftrightarrow q)\land\neg p)\to\neg q$ 恒真，它是重言式，所以，根据判定定理，充分必要条件假言推理否定前件式也是有效的。
+
+\zxswsub{四、否定后件式}
+
+\textbf{例4}\quad 两个三角形相似，当且仅当，两个三角形对应角相等。
+
+两个三角形对应角不相等，
+
+所以，两个三角形不相似。
+
+利用上面同样的符号表示，它的形式结构为：
+
+\[
+\begin{array}{l}
+p\leftrightarrow q \\
+\neg q \\
+\hline
+\therefore\neg p
+\end{array}
+\]
+
+与它相应的真值蕴涵式为：
+
+\[ ((p\leftrightarrow q)\land\neg q)\to\neg p. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $\neg q$ & $p\leftrightarrow q$ & \begin{tabular}[c]{@{}c@{}}$(p\leftrightarrow q)$\\ $\land\neg q$\end{tabular} & \begin{tabular}[c]{@{}c@{}}$((p\leftrightarrow q)\land$\\ $\neg q)\to\neg p$\end{tabular} \\
+\hline
+T & T & F & F & T & F & T \\
+\hline
+T & F & F & T & F & F & T \\
+\hline
+F & T & T & F & F & F & T \\
+\hline
+F & F & T & T & T & T & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式 $((p\leftrightarrow q)\land\neg q)\to\neg p$ 为重言式，所以，根据判定定理，充分必要条件假言推理否定后件式也是有效的。
+
+综上，我们可以用自然语言写出充分必要条件假言推理的两条规则：
+
+1. 肯定前件要肯定后件；否定前件也要否定后件。
+
+2. 肯定后件要肯定前件；否定后件也要否定前件。
+
+\zxswsec{第六节 二难推理的有效性}
+
+成语“进退维谷”就是进退两难的意思，出自《诗·大雅·桑柔》：“人亦有言，进退维谷。”为什么进退维谷呢？因为周厉王行苛政，天下征役不息，故百姓生活非常痛苦。那时的知识分子处于进退维谷的困境：如果“进”而出来做官，则十分危险（政局不稳）；如果“退”而回家种田，则又因战祸不断，田园荒芜，无法温饱。所以，“进”或“退”都没有出路。这个进退两难的典故，包含了一个二难推理：
+
+如“进”，则“忧”，
+
+如“退”，则“荒”，
+
+或“进”，或“退”，
+
+所以，或“忧”，或“荒”。
+
+从这个例子中，我们可以看出：二难推理是由两个假言前提和一个选言前提组成的推理，所以，它是一种假言选言推理。
+
+在辩论中，常常用到二难推理。辩论的一方常常提出一个断定两种可能性的前提，对方不论肯定或否定其中的哪一种可能，结果都会陷入进退维谷的境地。二难推理之所以叫做“二难”，就是由于这个缘故。
+
+有时事物会出现三种、四种可能性，我们也可以用一个具有这三种或四种可能性的判断作为前提，对方不论肯定或否定其中哪一种可能，结果都会陷入“进退失据”的境地。这样的推理形式，可以分别叫做三难推理或四难推理。
+
+由于二难推理是由假言推理与选言推理联合而成的推理，所以，根据假言推理和选言推理的逻辑性质，具有以下四种形式：简单构成式、简单破坏式、复杂构成式、复杂破坏式。下面结合实例叙述它们的有效性。
+
+\zxswsub{一、简单构成式}
+
+例如：
+
+如果刺激老虎，那么它是要吃人的；
+
+如果不刺激老虎，那么它也是要吃人的；
+
+或者刺激老虎，或者不刺激老虎；
+
+所以，老虎总是要吃人的。
+
+这种形式有两个假言判断和一个选言判断为前提，两假言判断的前件，恰好由一个命题和它的否定组成，而结论是一个简单判断，因而我们把它称为简单构成式。
+
+当用“$p$”，“$q$”分别表示“刺激老虎”，“老虎要吃人”，并用真值联结词蕴涵“$\to$”，析取“$\vee$”分别表示普通联结词“如果……，那么……”，“……或……”，我们可以得到它的结构形式：
+
+\[
+\begin{array}{l}
+p\to q \\
+\neg p\to q \\
+p\vee\neg p \\
+\hline
+\therefore q
+\end{array}
+\]
+
+与简单构成式相当的真值蕴涵式为：
+
+\[ ((p\to q)\land(\neg p\to q)\land(p\vee\neg p))\to q. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{7.5bp}{10.5bp}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $p\to q$ & $\neg p\to q$ & $p\vee\neg p$ & \begin{tabular}[c]{@{}c@{}}$(p\to q)\land(\neg p\to$\\ $q)\land(p\vee\neg p)$\end{tabular} & 蕴涵式 \\
+\hline
+T & T & F & T & T & T & T & T \\
+\hline
+T & F & F & F & T & T & F & T \\
+\hline
+F & T & T & T & T & T & T & T \\
+\hline
+F & F & T & T & F & T & F & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式 $((p\to q)\land(\neg p\to q)\land(p\vee\neg p))\to q$ 恒真，它是重言式，所以，根据判定定理，二难推理的简单构成式是有效的。
+
+\zxswsub{二、简单破坏式}
+
+例如：
+
+如果你是一个好学生，那末你不会旷课；
+
+如果你是一个好学生，那末你不会打架；
+
+你或者旷课，或者打架；
+
+所以，你不是一个好学生。
+
+在本推理中，前提含两个假言判断和一个选言判断，是一个假言选言混合推理，它是通过否定前提中两个假言判断的不同后件，从而得到结论，否定它们的相同前件的。我们把它称为简单破坏式。当用“$p$”，“$q$”，“$r$”分别表示“你是一个好学生”，“你不会旷课”，“你不会打架”，并用真值联结词代替普通联结词时，可得它的形式结构为：
+
+\[
+\begin{array}{l}
+p\to q \\
+p\to r \\
+\neg q\vee\neg r \\
+\hline
+\therefore\neg p
+\end{array}
+\]
+
+与它相当的真值蕴涵式为：
+
+\[ ((p\to q)\land(p\to r)\land(\neg q\vee\neg r))\to\neg p. \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{7bp}{10bp}\selectfont
+\setlength{\tabcolsep}{1.8pt}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $r$ & $\neg p$ & $\neg q$ & $\neg r$ & $p\to q$ & $p\to r$ & \begin{tabular}[c]{@{}c@{}}$\neg q\vee$\\ $\neg r$\end{tabular} & \begin{tabular}[c]{@{}c@{}}$(p\to q)\land(p\to r)$\\ $\land(\neg q\vee\neg r)$\end{tabular} & 蕴涵式 \\
+\hline
+T & T & T & F & F & F & T & T & F & F & T \\
+\hline
+T & T & F & F & F & T & T & F & T & F & T \\
+\hline
+T & F & T & F & T & F & F & T & T & F & T \\
+\hline
+T & F & F & F & T & T & F & F & T & F & T \\
+\hline
+F & T & T & T & F & F & T & T & F & F & T \\
+\hline
+F & T & F & T & F & T & T & T & T & T & T \\
+\hline
+F & F & T & T & T & F & T & T & T & T & T \\
+\hline
+F & F & F & T & T & T & T & T & T & T & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式是重言式，所以，根据判定定理，二难推理的简单破坏式是有效的。
+
+\zxswsub{三、复杂构成式}
+
+例如：
+
+如果老师的意见是正确的，那么你应当接受；
+
+如果老师的意见是错误的，那么你应当表示反对；
+
+老师的意见或者是正确的，或者是错误的；
+
+所以，你或者应当接受或者应当表示反对。
+
+这也是一个二难推理，在前提中肯定两个不同假言判断的不同前件，结论肯定它们的不同后件。当用“$p$”、“$q$”、“$r$”分别表示“老师的意见是正确的”、“你应当接受”、“你应当表示反对”，并用真值联结词代替普通联结词时，它的形式结构为：
+
+\[
+\begin{array}{l}
+p\to q \\
+\neg p\to r \\
+p\vee\neg p \\
+\hline
+\therefore q\vee r
+\end{array}
+\]
+
+与它相应的真值蕴涵式为：
+
+\[ ((p\to q)\land(\neg p\to r)\land(p\vee\neg p))\to(q\vee r). \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{7bp}{10bp}\selectfont
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $r$ & $\neg p$ & $p\to q$ & $\neg p\to r$ & $p\vee\neg p$ & $q\vee r$ & \begin{tabular}[c]{@{}c@{}}$(p\to q)\land(\neg p\to r)\land$\\ $(p\vee\neg p))\to(q\vee r)$\end{tabular} \\
+\hline
+T & T & T & F & T & T & T & T & T \\
+\hline
+T & T & F & F & T & T & T & T & T \\
+\hline
+T & F & T & F & F & T & T & T & T \\
+\hline
+T & F & F & F & F & T & T & F & T \\
+\hline
+F & T & T & T & T & T & T & T & T \\
+\hline
+F & T & F & T & T & F & T & T & T \\
+\hline
+F & F & T & T & T & T & T & T & T \\
+\hline
+F & F & F & T & T & F & T & F & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式为重言式，所以，根据判定定理，二难推理的复杂构成式是有效的。
+
+前面提到的进退维谷的例子，也是二难推理复杂构成式，所以它也是有效的。
+
+\zxswsub{四、复杂破坏式}
+
+例如：
+
+如果某人态度好，他就能承认错误；
+
+如果某人觉悟高，他就能改正错误；
+
+某人或不承认错误，或不改正错误，
+
+所以，某人或态度不好或觉悟不高。
+
+这也是一种二难推理，在前提中否定两个不同假言判断的不同的后件，结论则否定两个不同的前件。
+
+当用“$p$”、“$q$”、“$r$”、“$s$”分别表示“某人态度好”、“某人觉悟高”、“能承认错误”、“能改正错误”，并用真值联结词代替普通联结词时，它的形式结构为：
+
+\[
+\begin{array}{l}
+p\to r \\
+q\to s \\
+\neg r\vee\neg s \\
+\hline
+\therefore\neg p\vee\neg q
+\end{array}
+\]
+
+相应的真值蕴涵式为：
+
+\[ ((p\to r)\land(q\to s)\land(\neg r\vee\neg s))\to(\neg p\vee\neg q). \]
+
+写出它的真值表，可以算出它是重言式（这里省略，读者可自己计算一下）。所以根据判定定理，二难推理复杂破坏式
+也是有效的。
+
+综上，我们可以得到二难推理的规则：二难推理的简单构成式，简单破坏式，复杂构成式，复杂破坏式都是有效的。
+
+\zxswsub{五、重言的等值式}
+
+从前面的许多叙述中，可以看到重言的蕴涵式十分重要，在讲了判定定理以后，正确的推理形式和重言的蕴涵式成了等价物。真值蕴涵符号可以代表推理，重言的蕴涵式也可以代表正确推理形式。由此可见，重言的蕴涵式是极为重要的重言式。例如前面说到过的，与充分条件假言推理肯定前件式相当的蕴涵式是：
+
+\[ ((p\to q)\land p)\to q. \]
+
+与充分条件假言推理否定后件式相当的蕴涵式是：
+
+\[ ((p\to q)\land\neg q)\to\neg p. \]
+
+它们都是重言式。这些重言式，在这里也可以代表正确的推理形式。除了蕴涵式外，在重言式中还有一种较为重要的，这就是重言的等值式。
+
+重言的等值式可以用符号写成：$A\leftrightarrow B$，断定其左右两端 $A$ 和 $B$ 等值。也就是说，不论其中命题变元取什么值，$A$ 和 $B$ 或者同真或者同假。重言的等值式，两端的表现形式可以不同，但是它们所表示的真假情况是完全相同的，即真值相同。重言的等值式表示逻辑中的规律，在推导中可以起杠杆作用。重言等值式也可通过真值表检验。
+
+\textbf{例1}\quad $p\leftrightarrow\neg\neg p$.
+
+它的真值表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|}
+\hline
+$p$ & $\neg p$ & $\neg\neg p$ \\
+\hline
+T & F & T \\
+\hline
+F & T & F \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+可见，$p$ 和 $\neg\neg p$ 同真同假。
+
+\textbf{例2}\quad $\neg(p\land q)\leftrightarrow(\neg p\lor\neg q)$.
+
+它的真值表为：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $\neg q$ & $p\land q$ & $\neg(p\land q)$ & $\neg p\lor\neg q$ \\
+\hline
+T & T & F & F & T & F & F \\
+\hline
+T & F & F & T & F & T & T \\
+\hline
+F & T & T & F & F & T & T \\
+\hline
+F & F & T & T & F & T & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+可见，不论其中变元取什么值，$\neg(p\land q)$ 和 $\neg p\lor\neg q$ 同真同假。
+
+至此，为节省篇幅，我们将不再详细论证地把一些重要的重言等值式列出如下：
+
+\begin{center}
+\begin{tabular}{@{}l@{\quad}l@{}}
+双重否定律： & $p\leftrightarrow\neg\neg p$ \\[3bp]
+假言易位律： & $(p\to q)\leftrightarrow(\neg q\to\neg p)$ \\[3bp]
+德摩根律： & $\neg(p\lor q)\leftrightarrow(\neg p\land\neg q)$ \\
+ & $\neg(p\land q)\leftrightarrow(\neg p\lor\neg q)$ \\[3bp]
+交换律： & $(p\land q)\leftrightarrow(q\land p)$ \\
+ & $(p\lor q)\leftrightarrow(q\lor p)$ \\[3bp]
+蕴涵析取等值律： & $(p\to q)\leftrightarrow\neg p\lor q$ \\[3bp]
+蕴涵的否定律： & $\neg(p\to q)\leftrightarrow(p\land\neg q)$ \\[3bp]
+条件律： & $(p\leftrightarrow q)\leftrightarrow(p\leftrightarrow q)\land(q\to p)$ \\
+ & $(p\leftrightarrow q)\leftrightarrow(p\land q)\lor(\neg p\land\neg q)$ \\
+\end{tabular}
+\end{center}
+
+\zxswchapter{第四章 简化真值表和真值树方法}
+
+\zxswsec{第一节 真值表方法评说}
+
+前面几章，我们分别讲述了概念、判断、推理、推理形式、有效性、可靠性、真值表、判定定理等基本概念、方法和基础理论。其中尤以复合推理有效性利用真值表方法的判定定理为中心。本章在叙述简化真值表方法、真值树方法之前，想先对真值表方法在总体上作一些评价。
+
+真值表方法应该是传统逻辑向现代逻辑发展的第一个台阶，它既是对传统逻辑的推理方法（特别是复合推理方法）的概括，又是现代逻辑发展的基础，起到了承上启下的作用。
+
+所谓传统逻辑大体上是指亚里士多德逻辑，或者说是在它的基础上，经过中世纪的补充一直沿用至今的那种逻辑。传统逻辑使用普通语言表达，表现力丰富、直观，容易让人接受，并且运用也方便。由于适应一定历史时期的生产水平，因此，在相当长的历史时期中，它一直起着重要的作用。
+
+但是随着人类社会的进步，仅限于三段论、主宾式结构的传统逻辑日益显示了不足，限制了逻辑学的发展。特别是，由于使用普通语言，有歧义，不可能精确地、定量地处理推理等问题；传统逻辑的研究方法是罗列式的逐个处理推理的有效性等问题，由于主要凭借经验，很少进行深刻的理性分析，使人不能信服方法的有效性。这样，势必导致死记硬背，不求理解，研究的问题过于简单。现代逻辑正是从克服传统逻辑的这种弱点开始的。用符号代表判断（或命题），用真值联结词代替普通联结词，恰能克服歧义性，只是在这个基础上，才能用真值形式去代表复合判断（或命题），才能建立真值表，才能利用真值表去判定复合推理的有效性。这种方法是形式化的方法，是定量的精确的方法，是现代逻辑的方法。作为现代逻辑的真值表方法与传统逻辑相比，至少有以下两大优点：
+
+第一，能统一地、有机地处理各种复合推理的有效性。传统逻辑中，复合推理的有效性是逐个处理的，它不仅逐个讲述联言推理、选言推理、假言推理、二难推理的有效性，而且在假言推理中还要讲述充分条件假言推理的肯定前件式、否定后件式，必要条件假言推理的否定前件式、肯定后件式等等的有效性。前后一算不下几十种，每种有效推理都有几条规则要遵守，这样要掌握复合推理的有效性，就得记住几十条以至上百条纷然杂陈的规则，这确实是过于繁琐了。而应用真值表方法，却只需一条判定定理，就能一举解决所有复合推理的有效性的判定，优点就十分明显了。
+
+对此还可以进一步作一些说明，传统逻辑中复合推理的有效性，只说其正确，但并不说其为什么正确。有点“只知其然而不知其所以然”。判定定理却能向人们展示那些复合推理有效的理由。这当然显得比传统逻辑优越。
+
+第二，正是由于真值表方法为判定复合推理的有效性提供了一般方法，因此现代逻辑所研究的复合推理的范围得到了扩大。它不仅包括联言推理、选言推理、假言推理、二难推理等传统逻辑所研究的对象，而且也包括诸如假言易位、假言三段论、归谬、反证等复合推理，甚至还可包括大量尚未命名的推理。
+
+关于第一点，本书大部分内容都是关于它的陈述。这里当然写得十分详尽，其实只需一条判定定理，就能概括其大部分内容。（之所以这样写，主要是让读者体味一下用真值表处理传统逻辑知识的优越性。）关于第二点，我们在这里想再补充作一点说明，以期获得一些直观的印象。
+
+让我们再来看前言中的一个例，原题要求证明以下定理：两条直线和第三条直线相交，若一对同位角相等，则此两条直线平行。
+
+而实际上证明的是它的逆否命题：两条直线和第三条直线相交，若两条直线不平行，则一对同位角不相等。
+
+为什么可以用证明逆否命题去代替原命题（定理）的证明呢？这个问题数学课本中并没有解释，我们这里试图给出解答。
+
+当我们用“$p$”、“$q$”分别代表“一对同位角相等”、“两条直线平行”时，“一对同位角不相等”就是“$\neg p$”，“两条直线不平行”就是“$\neg q$”，再用真值联结词蕴涵“$\to$”表示“若……，则……”时，原命题（定理）的真值形式是：
+
+\[ p\to q. \]
+
+逆否命题的真值形式为：
+
+\[ \neg q\to\neg p. \]
+
+用逆否命题的获证去代替原命题的获证，实际上相当于使用了如下推理形式：
+
+\[
+\begin{array}{l}
+\neg q\to\neg p, \\
+\therefore\ p\to q.
+\end{array}
+\]
+
+现在，我们用真值表方法也容易检验它的有效性。显然与上述推理形式相当的真值蕴涵式为：
+
+\[ (\neg q\to\neg p)\to(p\to q). \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $\neg q$ & $p\to q$ & $\neg q\to\neg p$ & $(\neg q\to\neg p)\to(p\to q)$ \\
+\hline
+T & T & F & F & T & T & T \\
+\hline
+T & F & F & T & F & F & T \\
+\hline
+F & T & T & F & T & T & T \\
+\hline
+F & F & T & T & T & T & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，该真值蕴涵式为重言式，所以根据判定定理，$\neg q\to\neg p;\ \therefore p\to q$ 是有效的。考虑到 $p\to q$，$\neg q\to\neg p$ 都是假言命题的符号表示，且两个假言命题的真值形式中 $p$、$q$ 关于蕴涵符号“$\to$”交换了一个位置，为此，人们一般把它们称为假言易位推理。由假言易位可知，如果非 $q$ 是非 $p$ 的充分条件，那么 $p$ 就是 $q$ 的充分条件，$q$ 是 $p$ 的必要条件。
+
+以下再看两个实例：归谬法、假言联锁推理。
+
+归谬法的形式结构是这样的：
+
+\[
+\begin{array}{l}
+p\to q \\
+p\to\neg q \\
+\hline
+\therefore\neg p
+\end{array}
+\]
+
+意思是指：如果 $p$ 那么 $q$，且如果 $p$ 那么 $\neg q$ 时，可推得 $\neg p$。这种推理方法有效吗？回答是肯定的。我们用真值表方法加以检验。与上列推理形式相当的真值蕴涵式为：
+
+\[ ((p\to q)\land(p\to\neg q))\to\neg p. \]
+
+写出真值表：
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $\neg p$ & $\neg q$ & $p\to q$ & $p\to\neg q$ & $\cdots$ & $((p\to q)\land(p\to\neg q))\to\neg p$ \\
+\hline
+T & T & F & F & T & F & & T \\
+\hline
+T & F & F & T & F & T & & T \\
+\hline
+F & T & T & F & T & T & & T \\
+\hline
+F & F & T & T & T & T & & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式为重言式（这里计算真值表时已稍有省略），所以根据判定定理，归谬法也是有效的。
+
+假言联锁推理的形式结构为：
+
+\[
+\begin{array}{l}
+p\to q \\
+q\to r \\
+\hline
+\therefore\ p\to r
+\end{array}
+\]
+
+意思是说：如果 $p$ 那么 $q$，如果 $q$ 那么 $r$；可推得如果 $p$ 那么 $r$。有人也把它称为假言三段论。它的有效性也可用真值表方法判定。我们知道与上述推理形式相当的真值蕴涵式为：
+
+\[ ((p\to q)\land(q\to r))\to(p\to r). \]
+
+写出它的真值表：
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $r$ & $p\to q$ & $q\to r$ & $p\to r$ & $\cdots$ & $((p\to q)\land(q\to r))\to(p\to r)$ \\
+\hline
+T & T & T & T & T & T & & T \\
+\hline
+T & T & F & T & F & F & & T \\
+\hline
+T & F & T & F & T & T & & T \\
+\hline
+T & F & F & F & T & F & & T \\
+\hline
+F & T & T & T & T & T & & T \\
+\hline
+F & T & F & T & F & T & & T \\
+\hline
+F & F & T & T & T & T & & T \\
+\hline
+F & F & F & T & T & T & & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+计算结果表明，蕴涵式为重言式，所以根据判定定理，假言联锁推理（即假言三段论）是有效的。
+
+本题只有两个假言前提，其实假言联锁推理可以具有两个以上的假言前提。可见就以假言联锁推理而言，它也已经包括许多复杂的、显然在传统逻辑中并不加以研究的推理，而对一般复合推理来说，超出传统逻辑研究范围的就更多了，可以说是数不胜数。
+
+真值表判定方法也有缺点，主要也有两点：
+
+第一，当推理形式中出现的命题变元不是 $2$ 个，而是 $3$ 个、$4$ 个……时，真值表的行数就要大为增加。$2$ 个变元是 $4$ 行，$3$ 个变元是 $8$ 行，$4$ 个变元是 $16$ 行，$n$ 个变元是 $2^n$ 行。变元以算术级数递增，行数以几何级数递增，所以当变元数稍增多时，书写真值表就很繁琐了。
+
+第二，真值表方法只能用来检验复合推理的有效性。在逻辑学中还有一大类推理——简单推理，它们的有效性不能用真值表方法判定。例如下列三段论：
+
+所有的科学规律是不以人们意志为转移的。
+
+逻辑学的规律是科学规律，
+
+所以，逻辑学的规律是不以人们意志为转移的。
+
+它的前提和结论中都不出现联结词，都是简单命题，只能用三个不同的符号 $p$、$q$、$r$ 表示它们，得如下形式结构：
+
+\[
+\begin{array}{l}
+p \\
+q \\
+\hline
+\therefore\ r
+\end{array}
+\]
+
+如果用真值表方法判定它的有效性的话，我们要写出与它相应的真值蕴涵式：
+
+\[ (p\land q)\to r. \]
+
+我们很快就可写出它的真值表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$p$ & $q$ & $r$ & $p\land q$ & $(p\land q)\to r$ \\
+\hline
+T & T & T & T & T \\
+\hline
+T & T & F & T & F \\
+\hline
+T & F & T & F & T \\
+\hline
+T & F & F & F & T \\
+\hline
+F & T & T & F & T \\
+\hline
+F & T & F & F & T \\
+\hline
+F & F & T & F & T \\
+\hline
+F & F & F & F & T \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+第 2 行的值为 F，即 $(p\land q)\to r$ 不是重言式，所以似乎上述推理不是正确的、有效的。其实不然，这个推理是正确的，问题在于它的有效性不是通过命题之间的联系，而是通过词项之间的联系才能显示的。真值表检验方法对这类推理并不适用。也就是说用真值表方法来判定推理有效性时是有局限性的。
+
+人们为克服冗长的计算，提出了简化真值表方法；人们为克服真值表方法的局限性，提出了真值树方法、公理方法等。本章以下两节介绍简化真值表方法和真值树方法。
+
+\zxswsec{第二节 简化真值表方法}
+
+简化真值表方法是建立在真值表方法基础上的一种有效判定方法，同真值表方法没有实质的区别，不过，它在一定程度上克服了真值表方法过于繁琐的缺点。
+
+我们在制作完全的真值表时，开始先要列出各种命题变项符号所有可能的真、假搭配情况，然后再用它们去逐步决定前提或前提组合和结论的各种可能的真假值，最后才对要求论证的命题求值，决定它是否为重言式。其实，在真值表上，只要有任意一行前提真而结论假，就已经足以表明与推理相当的真值蕴涵式不是重言式，所以推理形式无效。也就是说，在未作出完整的真值表以前，就已能知道它的无效性。由此，使我们想到，只要在制作真值表时，能做出一行使前提真而结论假，此时，不管表格是否作完，就可说已经完成了否定该真值形式为重言式的验证工作（真值表中，使前提真而结论假的行，可能不止一行，但是只要有一行已足够了）。但是，如果要肯定真值形式为重言式，则需对所有可能使前提真而结论假的方式，都要加以检验，加以否定。这样才能说该式是重言的，从而证明与它相当的推理形式是有效的。可见简化真值表的主要思想是，为了说明一个蕴涵式是重言式，我们要去证明，不论其中变项取什么值，公式不会假。我们知道：一个蕴涵式：$A\to B$，只有在前件真而后件假时，它才是假的，因此简化方法就是要证
+
+% <<<PART_END>>>

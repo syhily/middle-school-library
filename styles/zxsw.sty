@@ -1,0 +1,368 @@
+% zxsw.sty — 《中学生文库》重排版统一版式宏包
+% 用法：\documentclass[twoside,openany,fontset=none,UTF8]{ctexart} \usepackage{zxsw}
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zxsw}[2026/12/25 v1.2 Middle School Library retypeset style]
+
+\RequirePackage[UTF8,fontset=none,AutoFallBack=true]{ctex}
+\RequirePackage{xeCJKfntef}
+\RequirePackage{newunicodechar}
+\RequirePackage{geometry}
+\RequirePackage{fontspec}
+\RequirePackage{xcolor}
+\RequirePackage{fancyhdr}
+\RequirePackage{titlesec}
+\RequirePackage{graphicx}
+\RequirePackage{wrapfig}
+\RequirePackage{caption}
+\RequirePackage{booktabs}
+\RequirePackage{longtable}
+\RequirePackage{array}
+\RequirePackage{multirow}
+\RequirePackage{enumitem}
+\RequirePackage{amsmath}
+\RequirePackage{mathtools}
+\RequirePackage{amssymb}
+\RequirePackage{bm}
+\RequirePackage{newtxmath}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,positioning,decorations.pathmorphing,decorations.markings,shapes.geometric,intersections,through}
+\RequirePackage{etoolbox}
+\RequirePackage{needspace}
+\RequirePackage{hyperref}
+
+% ---------------- 颜色 ----------------
+\definecolor{zxswblue}{HTML}{18487A}
+\definecolor{zxswgray}{HTML}{5F646E}
+\definecolor{zxswrule}{HTML}{BFC1C5}
+\definecolor{coverbg}{HTML}{667F74}
+\definecolor{coverline}{HTML}{9CE0A6}
+\definecolor{coverdark}{HTML}{304139}
+\definecolor{covercream}{HTML}{FDFEF4}
+
+% ---------------- 字体 ----------------
+\setmainfont{texgyretermes-regular.otf}[BoldFont={texgyretermes-bold.otf},ItalicFont={texgyretermes-italic.otf},BoldItalicFont={texgyretermes-bolditalic.otf}]
+\setsansfont{lmsans10-regular.otf}[BoldFont={lmsans10-bold.otf},ItalicFont={lmsans10-oblique.otf}]
+\setmonofont{lmmono10-regular.otf}
+\xeCJKsetup{AutoFallBack=true}
+\IfFontExistsTF{SimSun}{%
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},ItalicFont={FandolKai-Regular.otf},FallBack={SimSun}]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={SimSun}]
+\newCJKfontfamily\heiti{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={SimSun}]
+\newCJKfontfamily\kaishu{FandolKai-Regular.otf}[BoldFont={FandolKai-Regular.otf},FallBack={SimSun}]
+\newCJKfontfamily\zhsong{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},FallBack={SimSun}]
+}{%
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},ItalicFont={FandolKai-Regular.otf},FallBack={FandolSong-Regular.otf}]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={FandolSong-Regular.otf}]
+\newCJKfontfamily\heiti{FandolHei-Regular.otf}[BoldFont={FandolHei-Bold.otf},FallBack={FandolSong-Regular.otf}]
+\newCJKfontfamily\kaishu{FandolKai-Regular.otf}[BoldFont={FandolKai-Regular.otf},FallBack={FandolSong-Regular.otf}]
+\newCJKfontfamily\zhsong{FandolSong-Regular.otf}[BoldFont={FandolSong-Bold.otf},FallBack={FandolSong-Regular.otf}]
+}
+\IfFontExistsTF{Source Han Serif CN}{\newfontfamily\zxswsymfont{Source Han Serif CN}}{%
+  \IfFontExistsTF{Noto Sans CJK SC}{\newfontfamily\zxswsymfont{Noto Sans CJK SC}}{\newfontfamily\zxswsymfont{DejaVuSans.ttf}}}
+
+
+\setCJKmonofont{FandolFang-Regular.otf}
+
+
+% Common math/circled symbols that OCR often leaves in text mode
+\newunicodechar{①}{\ensuremath{\text{\zxswsymfont ①}}}
+\newunicodechar{②}{\ensuremath{\text{\zxswsymfont ②}}}
+\newunicodechar{③}{\ensuremath{\text{\zxswsymfont ③}}}
+\newunicodechar{④}{\ensuremath{\text{\zxswsymfont ④}}}
+\newunicodechar{⑤}{\ensuremath{\text{\zxswsymfont ⑤}}}
+\newunicodechar{⑥}{\ensuremath{\text{\zxswsymfont ⑥}}}
+\newunicodechar{⑦}{\ensuremath{\text{\zxswsymfont ⑦}}}
+\newunicodechar{⑧}{\ensuremath{\text{\zxswsymfont ⑧}}}
+\newunicodechar{⑨}{\ensuremath{\text{\zxswsymfont ⑨}}}
+\newunicodechar{⑩}{\ensuremath{\text{\zxswsymfont ⑩}}}
+\newunicodechar{⑪}{\ensuremath{\text{\zxswsymfont ⑪}}}
+\newunicodechar{⑫}{\ensuremath{\text{\zxswsymfont ⑫}}}
+\newunicodechar{⑬}{\ensuremath{\text{\zxswsymfont ⑬}}}
+\newunicodechar{⑭}{\ensuremath{\text{\zxswsymfont ⑭}}}
+\newunicodechar{⑮}{\ensuremath{\text{\zxswsymfont ⑮}}}
+\newunicodechar{⑯}{\ensuremath{\text{\zxswsymfont ⑯}}}
+\newunicodechar{⑰}{\ensuremath{\text{\zxswsymfont ⑰}}}
+\newunicodechar{⑱}{\ensuremath{\text{\zxswsymfont ⑱}}}
+\newunicodechar{⑲}{\ensuremath{\text{\zxswsymfont ⑲}}}
+\newunicodechar{⑳}{\ensuremath{\text{\zxswsymfont ⑳}}}
+\newunicodechar{△}{\ensuremath{\triangle}}
+\newunicodechar{▲}{\ensuremath{\blacktriangle}}
+\newunicodechar{∠}{\ensuremath{\angle}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{∥}{\ensuremath{\parallel}}
+\newunicodechar{≌}{\ensuremath{\cong}}
+\newunicodechar{∽}{\ensuremath{\backsim}}
+\newunicodechar{⊙}{\ensuremath{\odot}}
+\newunicodechar{°}{\ensuremath{{}^{\circ}}}
+\newunicodechar{′}{\ensuremath{{}^{\prime}}}
+\newunicodechar{″}{\ensuremath{{}^{\prime\prime}}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{÷}{\ensuremath{\div}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{∵}{\ensuremath{\because}}
+\newunicodechar{∴}{\ensuremath{\therefore}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{→}{\ensuremath{\to}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{√}{\ensuremath{\surd}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{μ}{\ensuremath{\mu}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{φ}{\ensuremath{\varphi}}
+\newunicodechar{ω}{\ensuremath{\omega}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+
+% 旧数学符号兼容（老书用 tg/ctg/sh/ch/th 等）
+\providecommand{\tg}{\mathop{\mathrm{tg}}\nolimits}
+\providecommand{\ctg}{\mathop{\mathrm{ctg}}\nolimits}
+\providecommand{\sh}{\mathop{\mathrm{sh}}\nolimits}
+\providecommand{\ch}{\mathop{\mathrm{ch}}\nolimits}
+\providecommand{\thh}{\mathop{\mathrm{th}}\nolimits}
+\providecommand{\arctg}{\mathop{\mathrm{arctg}}\nolimits}
+\providecommand{\arcctg}{\mathop{\mathrm{arcctg}}\nolimits}
+
+% ---------------- 页面几何（统一开本 130mm x 184mm）----------------
+\geometry{
+  paperwidth=130mm, paperheight=184mm,
+  left=14mm, right=14mm, top=15.5mm, bottom=18.5mm,
+  headheight=8pt, headsep=4.2mm, footskip=9.5mm
+}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\AtBeginDocument{\fontsize{9.46bp}{16.32bp}\selectfont}
+
+% ---------------- 页眉页脚 ----------------
+\newcommand{\zxswbooktitle}{中学生文库}
+\providecommand{\zxswauthor}{}
+\providecommand{\zxswpublisher}{上海教育出版社}
+\hypersetup{unicode=true,colorlinks=false,pdfborder={0 0 0},bookmarksnumbered=true}
+
+% 奇数页：左=节标题，右=书名；偶数页：左=书名，右=节标题
+\fancypagestyle{zxswbody}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0.4pt}%
+  \renewcommand{\headrule}{{\color{zxswrule}\hrule width\headwidth height 0.4pt}}%
+  \fancyhead[LO]{\fontsize{7.5bp}{9bp}\selectfont\color{zxswgray}\strut\leftmark}%
+  \fancyhead[RO]{\fontsize{7.5bp}{9bp}\selectfont\color{zxswgray}\strut\zxswbooktitle}%
+  \fancyhead[LE]{\fontsize{7.5bp}{9bp}\selectfont\color{zxswgray}\strut\zxswbooktitle}%
+  \fancyhead[RE]{\fontsize{7.5bp}{9bp}\selectfont\color{zxswgray}\strut\leftmark}%
+  \fancyfoot[C]{\fontsize{7.5bp}{9bp}\selectfont\thepage}%
+}
+\fancypagestyle{zxswfront}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\fontsize{7.5bp}{9bp}\selectfont\thepage}%
+}
+\fancypagestyle{zxswplain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\fontsize{7.5bp}{9bp}\selectfont\thepage}%
+}
+\pagestyle{zxswplain}
+
+% ---------------- 标题与标准目录 ----------------
+\newif\ifzxswautotoc \zxswautotocfalse
+\newcommand{\zxsw@tocentry}[3]{%
+  \par\noindent
+  \hbox to \linewidth{\fontsize{9bp}{16.28bp}\selectfont
+    \hspace*{#1}\hbox{\color{zxswblue}#2}\nobreak
+    \leaders\hbox to 6bp{\hss{\rmfamily\color{black}.}\hss}\hskip 0pt plus 1fill\relax
+    \hbox{\color{black}#3}\par}%
+}%
+\makeatletter
+\newcommand*\l@zxswsec{\zxsw@tocentry{9.45bp}}%
+\newcommand*\l@zxswfront{\zxsw@tocentry{0bp}}%
+\newcommand*\l@zxswchapter{\zxsw@tocentry{0bp}}%
+\makeatother
+\pdfstringdefDisableCommands{\def\quad{ }}
+
+\newcommand{\zxswsec}[1]{%
+  \par\addvspace{21bp plus 4bp}%
+  \phantomsection
+  \begin{center}{\heiti\bfseries\fontsize{12bp}{16bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \addvspace{12bp plus 2bp}%
+  \ifzxswautotoc\addcontentsline{toc}{zxswsec}{#1}\fi
+  \markboth{#1}{#1}%
+}
+\newcommand{\zxswfrontsec}[1]{%
+  \par\addvspace{6bp plus 2bp}%
+  \phantomsection
+  \begin{center}{\heiti\bfseries\fontsize{15bp}{22bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \addvspace{8bp plus 2bp}%
+  \ifzxswautotoc\addcontentsline{toc}{zxswfront}{#1}\fi
+  \markboth{#1}{#1}%
+}
+\newcommand{\zxswchapter}[1]{%
+  \par\addvspace{24bp plus 4bp}%
+  \phantomsection
+  \begin{center}{\heiti\bfseries\fontsize{14bp}{20bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \addvspace{12bp plus 2bp}%
+  \ifzxswautotoc\addcontentsline{toc}{zxswchapter}{#1}\fi
+  \markboth{#1}{#1}%
+}
+\newcommand{\zxswsub}[1]{%
+  \par\addvspace{10bp plus 2bp}%
+  \needspace{3\baselineskip}%
+  \noindent{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont #1\par}%
+  \addvspace{4bp plus 1bp}%
+}
+\makeatother
+
+% ---------------- 封面辅助宏（供负责封面的子代理自行设计 TikZ 封面）----------------
+% 子代理可在 part_00.tex 里写自己的封面代码，也可调用以下任意一个：
+% 1) \makezxswcover{书名}{作者}{出版社} —— 简洁标准封面
+\newcommand{\makezxswcover}[3]{%
+  \begin{titlepage}
+  \thispagestyle{empty}%
+  \vspace*{20mm}
+  \begin{center}
+    {\heiti\fontsize{12bp}{16bp}\selectfont\color{zxswgray}中\quad 学\quad 生\quad 文\quad 库\par}
+    \vspace{14mm}
+    {\colorbox{coverbg}{\begin{minipage}[t][78mm][c]{92mm}\centering\color{white}\heiti\bfseries\fontsize{22bp}{34bp}\selectfont #1\end{minipage}}}\par
+    \vspace{12mm}
+    {\zhsong\fontsize{13bp}{20bp}\selectfont #2\par}
+    \vspace{34mm}
+    {\heiti\fontsize{11bp}{16bp}\selectfont #3\par}
+  \end{center}
+  \end{titlepage}%
+}
+% 2) \makezxswartcover{书名}{作者}{出版社}{TikZ图案代码（单位 bp，画布宽 368.5、高 521.57）}
+%    TikZ图案代码在灰绿背景上绘制，原点在左下角
+\newcommand{\makezxswartcover}[4]{%
+  \begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[coverbg] (current page.south west) rectangle (current page.north east);
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      #4
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{42mm}
+  \begin{center}
+    {\zhsong\bfseries\fontsize{24bp}{36bp}\selectfont\color{white}#1\par}
+  \end{center}
+  \vspace{4mm}
+  {\color{coverdark}\hrule width 68mm height 0.8pt}\par
+  \vspace{12mm}
+  \begin{center}
+    {\zhsong\fontsize{12bp}{18bp}\selectfont\color{coverdark}#2\par}
+  \end{center}
+  \vfill
+  \begin{center}
+    {\heiti\fontsize{10bp}{15bp}\selectfont\color{coverdark}#3\par}
+    \vspace{12mm}
+  \end{center}
+  \end{titlepage}%
+}
+% 3) \makezxswtitlepage{书名}{作者}{出版社} —— 扉页（对齐打版：丛书徽标 + 居中偏右标题区）
+\providecommand{\zxswlogofile}{zxsw_logo.pdf}
+\newcommand{\makezxswtitlepage}[3]{%
+  \clearpage
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.north west)},x=1bp,y=-1bp]
+      \node[anchor=center,font=\heiti\bfseries\fontsize{11.5bp}{16bp}\selectfont] at (215,101.5) {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[line width=0.6pt] (107.3,127.5) -- (322.73,127.5);
+      \node[anchor=north west,inner sep=0pt] at (39.685,129.9) {\includegraphics[width=50.6bp]{\zxswlogofile}};
+      \node[anchor=center,font=\zhsong\bfseries\fontsize{19bp}{28bp}\selectfont] at (215,174) {#1};
+      \node[anchor=center,font=\zhsong\fontsize{12bp}{18bp}\selectfont] at (215,208) {#2};
+      \node[anchor=center,font=\heiti\fontsize{10.5bp}{16bp}\selectfont] at (184.25,425) {#3};
+    \end{scope}
+  \end{tikzpicture}%
+  \null\newpage
+}%
+
+\newcommand{\zxswfrontmatter}{%
+  \clearpage\pagenumbering{Roman}\setcounter{page}{1}\pagestyle{zxswplain}\zxswautotoctrue
+}%
+\newcommand{\zxswmainmatter}{%
+  \clearpage\pagenumbering{arabic}\setcounter{page}{1}\pagestyle{zxswbody}\zxswautotoctrue
+}%
+\makeatletter
+\@ifundefined{toclevel@zxswsec}{\def\toclevel@zxswsec{0}}{}%
+\@ifundefined{toclevel@zxswfront}{\def\toclevel@zxswfront{0}}{}%
+\@ifundefined{toclevel@zxswchapter}{\def\toclevel@zxswchapter{0}}{}%
+\newcommand{\makezxswtoc}{%
+  \clearpage
+  \pagestyle{zxswbody}%
+  \markboth{目录}{目录}%
+  \begin{center}{\heiti\bfseries\fontsize{15bp}{22bp}\selectfont\color{zxswblue}目\quad 录}\end{center}%
+  \vspace*{4bp}%
+  \begingroup
+  \setlength{\parskip}{0pt}\setlength{\parindent}{0pt}%
+  \@starttoc{toc}%
+  \endgroup
+  \clearpage
+}%
+\makeatother
+
+\renewcommand{\footnotesize}{\fontsize{8bp}{11bp}\selectfont}
+\setlength{\footnotesep}{11bp}
+\setlength{\skip\footins}{8bp plus 2bp}
+
+% ---------------- 插图排版宏 ----------------
+\newcommand{\zxswfig}[3]{%
+  \par\addvspace{6bp plus 2bp}%
+  \begin{center}
+    \includegraphics[width=#1\linewidth]{#2}\\[2bp]
+    {\fontsize{7.5bp}{10bp}\selectfont #3}%
+  \end{center}
+  \addvspace{4bp plus 2bp}%
+}
+\newcommand{\zxswfigpair}[4]{%
+  \par\addvspace{6bp plus 2bp}%
+  \begin{center}
+    \begin{minipage}[b]{0.47\linewidth}\centering
+      \includegraphics[width=\linewidth]{#1}\\[3bp]{\fontsize{7.5bp}{10bp}\selectfont #2}\end{minipage}\hfill
+    \begin{minipage}[b]{0.47\linewidth}\centering
+      \includegraphics[width=\linewidth]{#3}\\[3bp]{\fontsize{7.5bp}{10bp}\selectfont #4}\end{minipage}%
+  \end{center}
+  \addvspace{4bp plus 2bp}%
+}
+\newcommand{\zxswfigtriple}[6]{%
+  \par\addvspace{6bp plus 2bp}%
+  \begin{center}
+    \begin{minipage}[b]{0.31\linewidth}\centering\includegraphics[width=\linewidth]{#1}\\[3bp]{\fontsize{7.5bp}{10bp}\selectfont #2}\end{minipage}\hfill
+    \begin{minipage}[b]{0.31\linewidth}\centering\includegraphics[width=\linewidth]{#3}\\[3bp]{\fontsize{7.5bp}{10bp}\selectfont #4}\end{minipage}\hfill
+    \begin{minipage}[b]{0.31\linewidth}\centering\includegraphics[width=\linewidth]{#5}\\[3bp]{\fontsize{7.5bp}{10bp}\selectfont #6}\end{minipage}%
+  \end{center}
+  \addvspace{4bp plus 2bp}%
+}
+% 注意：wrapfigure 必须紧跟至少 7-8 行的长段落（放在该段文字的最前面！），否则会被挤到后面独立成行。
+% 若后文段落较短，请改用 \zxswfig 居中图。
+\newcommand{\zxswwrapr}[3]{%
+  \begin{wrapfigure}{r}[0pt]{#1\linewidth}\centering\vspace{-4bp}%
+    \includegraphics[width=\linewidth]{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\vspace{-4bp}%
+  \end{wrapfigure}\ignorespaces
+}
+\newcommand{\zxswwrapl}[3]{%
+  \begin{wrapfigure}{l}[0pt]{#1\linewidth}\centering\vspace{-4bp}%
+    \includegraphics[width=\linewidth]{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\vspace{-4bp}%
+  \end{wrapfigure}\ignorespaces
+}
+\newcommand{\zxswsignature}[1]{%
+  \par\vspace{12bp plus 4bp}{\raggedleft\fontsize{10.5bp}{16bp}\selectfont #1\par}\vspace{8bp}%
+}
+\newcommand{\zxswerrata}[2]{#1\footnote{校订注：#2}}
+\newenvironment{zxswsmalltable}{\par\addvspace{6bp}\centering\fontsize{9bp}{15bp}\selectfont\setlength{\tabcolsep}{3.5pt}}{\par\addvspace{6bp}}
+\newcommand{\zxswemph}[1]{\CJKunderdot{#1}}
+\newcommand{\zxswuline}[1]{\CJKunderline{#1}}
+
+\endinput

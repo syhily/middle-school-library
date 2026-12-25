@@ -1,0 +1,561 @@
+% <<<PART_START>>> book=46 part=part_09 pdf=204-226
+\zxswsec{九、西摩松线}
+
+西摩松（R. Simson，1687—1768）是十八世纪一位不太著名的数学家，曾任格拉斯哥大学教授。但他发现的一条将圆、三角形和直线三者密切结合的定理，却出了名，因为这被看作是三角形研究中一项重要成就。
+
+\zxswsub{1. 西摩松定理}
+
+\textbf{定理1（西摩松）}\quad 过三角形外接圆上任一点作三边的垂线，三垂足共线。
+
+设 $P$ 为 $\triangle ABC$ 外接圆 $\odot O$ 上一点，$L$、$M$、$N$ 为三个垂足。为证此定理，可以有如下几条思路：比如，把 $L$、$M$、$N$ 看作 $\triangle ABC$ 三边分点，应用梅内劳斯定理，或就图 9-1 来说，证明 $\angle PNM=\angle PNL$，或证明 $\angle NML=180^{\circ}$，或证明 $MN$ 和 $ML$ 都平行于某一条直线（比如直线 $BK$），或者用解析法。我们具体地说一种：
+
+\zxswfig{0.32}{figures/loc_p0204_516_655.png}{}
+
+由于 $AMPN$、$NBLP$ 都是圆内接四边形，因此
+\[
+\angle PNM=\angle PAM=\angle PAC=\angle PBC=\angle PNL,
+\]
+所以 $M$、$N$、$L$ 共线。
+
+定理也可以说成：三角形外接圆上任何点在三边上的射影共线。这条线就叫做\textbf{西摩松线}（或\textbf{垂足线}），$P$ 称为\textbf{西摩松线的极}，如果 $P$ 在三角形顶点，那么得到的西摩松线就是三角形的高，西摩松线有丰富的性质。
+
+\textbf{性质 $1^{\circ}$}\quad 过三角形外接圆上一点作三角形一边的垂线，交外接圆于另一点，这点与这边所对顶点的连线平行于西摩松线。
+
+写来费解，可用图 9-2 一解释就很清楚：$P$ 在 $AB$、$BC$ 的射影为 $T_{2}$、$T_{1}$，延长 $PT_{1}$，交圆于 $K$，由于 $\angle 1=\angle 2=\angle 3$，则 $AK\parallel T_{1}T_{2}$。
+
+\textbf{性质 $2^{\circ}$}\quad 沿任一方向有且只有一条西摩松线。
+
+\zxswfigpair{figures/loc_p0205_247_676.png}{图 9-2}{figures/part09_p205_fig93.png}{图 9-3}
+
+过 $\triangle ABC$ 任一顶点，比如 $B$，作 $BK$ 指向已知方向（图 9-3）。过 $K$ 作 $KM\perp AC$ 于 $M$，延长之，交外接圆于 $P$，过 $P$ 再作 $PL\perp BC$ 于 $L$，易证过 $ML$ 的直线（即西摩松线）$l\parallel BK$，且 $P$ 和 $l$ 都是唯一的。
+
+\textbf{性质 $3^{\circ}$}\quad 垂心与极的连线被西摩松线平分。
+
+延长 $BE$，交 $\odot ABC$ 于 $T$（图 9-3）。过垂心 $H$，作 $HU\parallel BK$，交 $PK$ 于 $U$。则 $HU=BK=TP$，且 $HUPT$ 为等腰梯形。而 $E$ 为 $HT$ 中点（垂心性质，见第七章第 2 节九点圆性质 $3^{\circ}$），故 $M$ 为 $UP$ 中点，而 $MN\parallel HU$，因此 $MN$ 平分 $HP$。
+
+\textbf{性质 $4^{\circ}$}\quad 外接圆上任意两点的西摩松线间的夹角，等于此两点间弧的度数的一半。
+
+$P$、$P'$ 为 $\odot ABC$ 上的两个点（图 9-4）。过 $P$、$P'$ 作 $AC$ 垂线，交 $\odot ABC$ 于 $K$、$K'$，则 $P$、$P'$ 为极的西摩松线分别平行于 $BK$ 和 $BK'$，故其夹角
+\[
+\angle KBK'=\frac{1}{2}\overset{\frown}{KAK'}\text{度数}
+=\frac{1}{2}\overset{\frown}{PAP'}\text{度数}.
+\]
+
+\zxswfig{0.35}{figures/loc_p0206_099_524.png}{图 9-4}
+
+\textbf{性质 $5^{\circ}$}\quad 三角形外接圆直径两端点为极的西摩松线互相垂直，且垂足在九点圆上。
+
+由性质 $4^{\circ}$，立得前一结论；又，两条西摩松线 $l$ 和 $l'$ 分别过 $HP$ 和 $HP'$ 中点 $Q$ 和 $Q'$（性质 $3^{\circ}$），而 $Q$ 和 $Q'$ 在九点圆上（第七章第 2 节九点圆性质 $3^{\circ}$），而已知 $PP'$ 为 $\odot ABC$ 直径，因此 $PP'=2R$，$QQ'=R$ 为九点圆直径，所以 $l$、$l'$ 的垂直交点 $T$ 在九点圆上（图 9-4）。
+
+\zxswfig{0.30}{figures/loc_p0207_212_237.png}{图 9-5}
+
+\textbf{性质 $6^{\circ}$}\quad 圆上任一点对其两个内接三角形的西摩松线间的夹角为定值。
+
+由于 $P$ 对 $\triangle ABC$ 和 $\triangle A'B'C'$ 的西摩松线分别平行于 $BK$ 和 $B'K'$，因此它们间的夹角（图 9-5）：
+\[
+\begin{aligned}
+\angle K'TK
+&=\frac{1}{2}\left(\overset{\frown}{K'B}\text{度数}-\overset{\frown}{KB'}\text{度数}\right)\\
+&=\frac{1}{2}\left|\overset{\frown}{K'K}\text{度数}-\overset{\frown}{B'B}\text{度数}\right|,
+\end{aligned}
+\]
+但 $\overset{\frown}{B'B}$ 为定弧，$\overset{\frown}{K'K}$ 度数 $=2\angle K'PK=\overset{\frown}{A'A}+\overset{\frown}{C'C}$（度数），即 $\overset{\frown}{K'K}$ 为定弧，故 $\angle K'TK$ 与 $P$ 位置无关。
+
+【例1】\quad 过圆上一点画三条弦，则分别以此三弦为直径的圆两两相交于三个共线点。
+
+如图 9-6，$M$ 为 $\odot O$ 上一点，$MP\perp PA$ 和 $PB$，故 $P$、$A$、$B$ 共线。类似地，$Q$、$C$、$A$ 共线，$R$、$B$、$C$ 共线。考虑 $\triangle ABC$，应用西摩松定理，即得结论。
+
+\textbf{定理2（西摩松逆定理）}\quad 如果一点在三角形各边上的射影共线，则此点必在三角形外接圆上。
+
+如图 9-1，要证 $P$、$A$、$B$、$C$ 共圆，只要证 $\angle NAP=\angle PCB$，但 $N$、$A$、$M$、$P$ 共圆，故 $\angle NAP=\angle NMP$，又 $P$、$M$、$L$、$C$ 共圆，$\angle NMP=\angle PCB$。
+
+【例2】\quad 两两相交的四条直线，每次取三条所成的四个三角形，其外接圆共点。
+
+\zxswfig{0.85}{figures/loc_p0208_101_315.png}{图 9-6\hspace{32mm}图 9-7}
+
+$a$、$b$、$c$、$d$ 为所说四条直线，设 $\odot abc$（表示以 $a$、$b$、$c$ 为边的三角形的外接圆）与 $\odot adb$ 交于 $A$、$B$，设 $P$、$Q$、$R$、$S$ 分别为 $B$ 在 $a$、$b$、$c$、$d$ 上的射影，则四点共线，特别，$Q$、$R$、$S$ 共线，说明 $B$ 在 $\odot bcd$ 上。同理，知 $B$ 在 $\odot acd$ 上（图 9-7）。
+
+\zxswsub{2. 垂足三角形}
+
+设 $P$ 为 $\triangle ABC$ 所在平面上任一点，以 $P$ 在直线 $BC$、$CA$、$AB$ 上的射影 $D$、$E$、$F$ 为顶点的三角形：$\triangle DEF$（可能退化为线段）叫做 $P$（关于 $\triangle ABC$）的\textbf{垂足三角形}（或\textbf{射影三角形}），$P$ 称为 $\triangle DEF$ 的\textbf{极}。垂足三角形是 $\triangle ABC$ 的一种独特的相接三角形，它的性质同 $P$ 和 $\triangle ABC$ 都密切相关。
+
+先看看这种三角形的边长。
+
+\textbf{定理3}\quad 设 $P$ 关于 $\triangle ABC$ 的垂足 $\triangle DEF$ 的边为 $a_{1}$、$b_{1}$、$c_{1}$，则
+\[
+a_{1}=\frac{R_{1}a}{2R},\qquad b_{1}=\frac{R_{2}b}{2R},\qquad c_{1}=\frac{R_{3}c}{2R},\tag{1}
+\]
+其中 $R_{1}$、$R_{2}$、$R_{3}$ 分别为 $P$ 到 $A$、$B$、$C$ 的距离。
+
+应用正弦定理（图 9-8），有 $a_{1}=R_{1}\sin A=\dfrac{R_{1}a}{2R}$，可见 (1) 成立。
+
+\zxswfig{0.68}{figures/loc_p0209_322_550.png}{图 9-8}
+
+【例3】（托勒密定理）\quad 若四边形内接于圆，则两组对边乘积之和等于两对角线乘积。
+
+如图 9-9，极 $D$ 关于 $\triangle ABC$ 的垂足三角形 $LMN$ 就是西摩松线（的一部分），按定理 3：
+\[
+LM=\frac{CD\cdot AB}{2R},\quad MN=\frac{DA\cdot BC}{2R},\quad LN=\frac{BD\cdot AC}{2R},
+\]
+其中 $R$ 是 $\triangle ABC$ 外接圆半径。由于 $LM+MN=LN$，所以
+\[
+AB\cdot CD+DA\cdot BC=AC\cdot BD.
+\]
+
+\zxswfig{0.36}{figures/loc_p0210_109_204.png}{图 9-9}
+
+我们进而研究 $P$ 关于 $\triangle ABC$ 的垂足三角形的面积 $\Delta_{P}$。要尽可能把它和 $\triangle ABC$ 诸元素挂钩。有（图 9-10，类似于定理 3 推理）：
+\[
+\begin{aligned}
+\Delta_{P}
+&=\frac{1}{2}\,DE\cdot DF\sin\angle EDF\\
+&=\frac{1}{2}\,BP\sin B\cdot CP\sin C\cdot\sin\angle EDF.
+\end{aligned}
+\]
+
+\zxswfig{0.32}{figures/loc_p0210_562_512.png}{图 9-10}
+
+延长 $BP$，交 $\odot O$ 于 $K$；连结 $CK$，则 $\angle EDF=\angle PCK$。在 $\triangle PCK$ 中，用正弦定理：
+\[
+\begin{aligned}
+CP\cdot\sin\angle EDF
+&=CP\cdot\sin\angle PCK\\
+&=PK\cdot\sin K=PK\cdot\sin A,
+\end{aligned}
+\]
+\[\therefore\quad \Delta_{P}=\frac{1}{2}\,BP\cdot PK\cdot\sin A\sin B\sin C.\]
+过 $P$ 作 $\odot O$ 直径 $MN$，即知 $BP\cdot PK=MP\cdot PN=|R^{2}-d^{2}|$（其中 $d=OP$），应用 $\Delta=2R^{2}\sin A\sin B\sin C$，得
+\[
+\Delta_{P}=\frac{1}{2}\left|R^{2}-d^{2}\right|\cdot\frac{\Delta}{2R^{2}}
+=\frac{\Delta}{4R^{2}}\left[\pm\left(R^{2}-d^{2}\right)\right].\tag{2}
+\]
+(2) 中，当 $P$ 在 $\odot O$ 内时取“$+$”，在 $\odot O$ 外时取“$-$”，在 $\odot O$ 上时，取“$+$”、“$-$”均可。于是，得
+
+\textbf{定理4（程龙）}\quad $\triangle ABC$ 面积 $\Delta$、点 $P$ 关于 $\triangle ABC$ 的垂足三角形的面积 $\Delta_{P}$ 和 $d=OP$ 满足关系式
+\[
+d^{2}=R^{2}\left(1\pm\frac{4\Delta_{P}}{\Delta}\right),\tag{3}
+\]
+其中，$P$ 在 $\odot O$ 外或圆周上取“$+$”，否则取“$-$”。
+
+易见，西摩松定理及其逆定理都是程龙定理的推论。
+
+【例4】\quad 试求内、重、垂各心的垂足三角形的面积。
+
+由欧拉公式 $OI^{2}=R^{2}-2Rr$，因 $I$ 总在三角形内，由 (2)：
+\[
+\Delta_{I}=\frac{\Delta}{4R^{2}}\left(R^{2}-R^{2}+2Rr\right)=\frac{r\Delta}{2R}.
+\]
+由于 $AH=2R|\cos A|$，$BH=2R|\cos B|$，$CH=2R|\cos C|$（第七章定理 1 推论 4），用定理 3，知 $H$ 的垂足三角形边长为
+\[
+a_{1}=\frac{AH\cdot a}{2R}=a|\cos A|,\quad b_{1}=b|\cos B|,\quad c_{1}=c|\cos C|.
+\]
+又，其外接圆（即 $\triangle ABC$ 九点圆）半径 $R_{1}=\dfrac{R}{2}$，因此
+\[
+\begin{aligned}
+\Delta_{H}
+&=\frac{a_{1}b_{1}c_{1}}{4R_{1}}
+=\frac{abc}{2R}\left|\cos A\cos B\cos C\right|\\
+&=\pm 2\Delta\cos A\cos B\cos C
+\end{aligned}\tag{4}
+\]
+对锐角三角形取“$+$”，钝角三角形取“$-$”。因此，与 (3) 中的符号取法正相反。
+
+那么，由 (3)：
+\[
+\begin{aligned}
+OH^{2}
+&=R^{2}\left(1-\frac{8\Delta\cos A\cos B\cos C}{\Delta}\right)\\
+&=R^{2}\left[9-4\left(\sin^{2}A+\sin^{2}B+\sin^{2}C\right)\right]\\
+&=9R^{2}-\left(a^{2}+b^{2}+c^{2}\right).
+\end{aligned}
+\]
+由欧拉线性质（第七章定理 5 推论 1）：$OG=\dfrac{1}{3}OH$，故
+\[
+OG^{2}=R^{2}-\frac{1}{9}\left(a^{2}+b^{2}+c^{2}\right).
+\]
+从而得
+\[
+\Delta_{G}=\frac{a^{2}+b^{2}+c^{2}}{36R^{2}}\,\Delta.
+\]
+
+【例5】\quad 求证：当 $\triangle ABC$ 为锐角三角形时，$9\Delta_{G}-\Delta_{H}=2\Delta$。
+
+$\triangle ABC$ 为锐角三角形时，$H$ 和 $G$ 均在圆内，(3) 中取“$-$”，那么 $OH^{2}=R^{2}\left(1-\dfrac{4\Delta_{H}}{\Delta}\right)$，$OG^{2}=R^{2}\left(1-\dfrac{4\Delta_{G}}{\Delta}\right)$，$OH=3OG$，故
+\[
+R^{2}\left(1-\frac{4\Delta_{H}}{\Delta}\right)=9R^{2}\left(1-\frac{4\Delta_{G}}{\Delta}\right),
+\]
+整理即得。
+
+【例6】\quad 设 $\triangle I_{a}I_{b}I_{c}$ 面积为 $\Delta'$，求证
+\[
+\frac{\Delta}{\Delta'}=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}.\tag{5}
+\]
+对任何 $\triangle ABC$，$\angle AIB$、$\angle BIC$、$\angle CIA$ 总是钝角，因而由旁心构成的 $\triangle I_{a}I_{b}I_{c}$ 总是锐角三角形，且 $\angle I_{a}=90^{\circ}-\dfrac{A}{2}$，$\angle I_{b}=90^{\circ}-\dfrac{B}{2}$，$\angle I_{c}=90^{\circ}-\dfrac{C}{2}$，而 $\triangle ABC$ 就是 $I$ 关于 $\triangle I_{a}I_{b}I_{c}$ 的垂足三角形（$I$ 为 $\triangle I_{a}I_{b}I_{c}$ 的垂心），由 (4)：
+\[
+\begin{aligned}
+\Delta
+&=2\Delta'\cos I_{a}\cos I_{b}\cos I_{c}\\
+&=2\Delta'\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},
+\end{aligned}
+\]
+这就是要证明的。
+
+由于 $d^{2}\ge 0$，由 (3)：$1-\dfrac{4\Delta}{\Delta'}\ge 0$，即 $\Delta\le \dfrac{1}{4}\Delta'$，再用 (5)，就得重要三角形不等式
+\[
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\le \frac{1}{8}.
+\]
+由上足见，垂足三角形中“隐藏”的三角形的奥妙何其多！
+
+\zxswsub{3. 西摩松定理的推广（一）}
+
+西摩松定理发现以后的二百年来，人们对它进行了广泛的探索，除了发掘性质，寻求应用之外，还进行了多方面的推广。如卡诺（cornot，1753—1823）把向三边引垂线推广为向三边引“同向等角线”；奥倍尔则证明：过 $\triangle ABC$ 顶点 $A$、$B$、$C$ 引对边平行线分别交其外接圆于 $A'$、$B'$、$C'$，$P$ 为其外接圆上一点，则 $PA'$ 与 $BC$、$PB'$ 与 $CA$、$PC'$ 与 $AB$ 的交点 $D$、$E$、$F$ 共线；清宫俊雄在 16 岁时发现了如下定理：$P$、$Q$ 为 $\triangle ABC$ 外接圆上异于顶点的两点，$P$ 关于 $BC$、$CA$、$AB$ 的对称点为 $U$、$V$、$W$，则 $QU$ 同 $BC$、$QV$ 同 $CA$、$QW$ 同 $AB$ 的交点共线；他拿则应用“反演点”的概念，对西摩松定理进行推广。他们共同的局限是只在三角形和外接圆上做文章。郎古来比他们进了一步，他证明：圆周上四点 $A_{1}$，$A_{2}$，$A_{3}$，$A_{4}$，以其中任三点为顶点作三角形，那么由圆周上任一点 $P$ 分别向它关于四个三角形的西摩松线引垂线，则四个垂足共线。
+
+1984 年，当程李强还是合肥九中初中三年级学生的时候，发现并证明了如下两条定理，因而获得了全国第二届青少年创造发明一等奖。
+
+\textbf{定理5（程李强）}\quad 设 $A_{1}A_{2}A_{3}A_{4}$ 为 $\odot O$ 的内接四边形，$P$ 为圆周上任一点，过 $P$ 作边 $A_{1}A_{2}$、$A_{2}A_{3}$、$A_{3}A_{4}$、$A_{4}A_{1}$ 的垂线，垂足分别为 $B_{1}$、$B_{2}$、$B_{3}$、$B_{4}$，过 $P$ 作四边形 $B_{1}B_{2}B_{3}B_{4}$ 各边 $B_{1}B_{2}$、$B_{2}B_{3}$、$B_{3}B_{4}$、$B_{4}B_{1}$ 的垂线，则垂足 $C_{1}$、$C_{2}$、$C_{3}$、$C_{4}$ 四点共线。
+
+为了弄清程李强发现和证明定理的思维过程，我们边画图边叙述（建议读者边读边画图）：
+
+\zxswfig{0.36}{figures/loc_p0214_083_532.png}{图 9-11}
+
+作 $PQ_{1}\perp A_{1}A_{3}$ 于 $Q_{1}$，$PQ_{2}\perp A_{2}A_{4}$ 于 $Q_{2}$（图 9-11），由西摩松定理，$B_{4}$、$Q_{1}$、$B_{3}$ 共线，$Q_{1}$、$B_{1}$、$B_{2}$ 共线，故 $\triangle B_{4}B_{1}Q_{1}$ 三边分别落在四边形 $B_{1}B_{2}B_{3}B_{4}$ 的三边（所在直线）上，即 $P$ 在 $\triangle B_{4}B_{1}Q_{1}$ 三边的射影为 $C_{4}$、$C_{1}$、$C_{3}$，而 $B_{4}$、$B_{1}$、$Q_{1}$ 都在以 $A_{1}P$ 为直径的圆上，也就是 $P$ 在 $\triangle B_{4}B_{1}Q_{1}$ 的外接圆上，可见 $C_{4}$、$C_{1}$、$C_{3}$ 共线。同样可证 $C_{1}$、$C_{2}$、$C_{4}$ 共线，故 $C_{1}$、$C_{2}$、$C_{3}$、$C_{4}$ 共线。
+
+为了清楚地叙述程李强的结果，我们引入几个概念。顺次连结平面任一点 $P$ 在多边形各边所在直线上的射影得到的多边形 $B_{1}B_{2}\cdots B_{n}$ 称为 $P$（关于 $A_{1}A_{2}\cdots A_{n}$）的\textbf{一阶垂足多边形}，$P$ 关于 $B_{1}B_{2}\cdots B_{n}$ 的一阶垂足多边形叫做 $P$（关于 $A_{1}A_{2}\cdots A_{n}$）的\textbf{二阶垂足多边形}，一般地，$P$ 关于 $(k-1)$ 阶垂足多边形的一阶垂足多边形叫做 $P$（关于 $A_{1}A_{2}\cdots A_{n}$）的 \textbf{$k$ 阶垂足多边形}。
+
+\textbf{定理6（程李强）}\quad 五边形 $A_{1}A_{2}\cdots A_{5}$ 外接圆上任一点关于这五边形的三阶垂足五边形 $D_{1}D_{2}\cdots D_{5}$ 各顶点共线。
+
+这里来叙述程李强证明的巧妙构思，望读者顺叙述过程补画图形，弄清实质。设五边形 $A_{1}\cdots A_{5}$ 外接圆上一点 $P$ 关于这五边形的一、二、三阶垂足五边形分别为 $B_{1}\cdots B_{5}$，$C_{1}\cdots C_{5}$，$D_{1}\cdots D_{5}$。作 $PQ_{1}\perp A_{1}A_{3}$ 于 $Q_{1}$，$PQ_{2}\perp A_{1}A_{4}$ 于 $Q_{2}$，易知 $P$ 与 $B_{5}$、$B_{1}$、$Q_{1}$、$Q_{2}$ 同在 $PA_{1}$ 为直径的圆上，又对 $P$，关于 $\triangle A_{1}A_{4}A_{5}$、$\triangle A_{1}A_{2}A_{3}$ 应用西摩松定理，知 $B_{5}$、$Q_{2}$、$B_{4}$ 共线，$Q_{1}$、$B_{1}$、$B_{2}$ 共线，因此，自 $P$ 作四边形 $B_{5}B_{1}Q_{1}Q_{2}$ 各边垂线时，在 $B_{5}B_{1}$ 边垂足为 $C_{5}$，在 $B_{1}Q_{1}$ 边（与 $B_{1}B_{2}$ 同在一条直线上）为 $C_{1}$，在 $Q_{2}B_{5}$ 边（与 $B_{4}B_{5}$ 共线）为 $C_{4}$。设在 $Q_{1}Q_{2}$ 上垂足为 $R_{1}$，那么 $P$ 关于 $B_{5}B_{1}Q_{1}Q_{2}$ 的（一阶）垂足四边形为 $C_{4}C_{5}C_{1}R_{1}$。同样，知 $P$ 及 $\triangle Q_{2}B_{3}B_{4}$ 的顶点均在以 $PA_{4}$ 为直径的圆上，故 $C_{4}$、$R_{1}$、$C_{3}$ 共线，这就是说，$P$ 关于 $C_{4}C_{5}C_{1}R_{1}$ 的一阶垂足四边形（即 $P$ 关于 $B_{5}B_{1}Q_{1}Q_{2}$ 的二阶垂足四边形）为 $D_{1}D_{3}D_{4}D_{5}$，因 $P$ 在它的外接圆上，故 $D_{1}$、$D_{3}$、$D_{4}$、$D_{5}$ 共线。类似地，可证 $D_{2}$、$D_{4}$、$D_{5}$、$D_{1}$ 共线，因此 $D_{1}$、$\cdots$、$D_{5}$ 共线。
+
+根据 $n=3$、$4$、$5$ 的情况，程李强猜想：设 $P$ 与点 $A_{1}$、$A_{2}$、$\cdots$、$A_{n}$ 共圆，那么 $P$ 关于 $n$ 边形 $A_{1}A_{2}\cdots A_{n}$ 的 $n-2$ 阶垂足 $n$ 边形各顶点共线。由于从程李强定理证明中看出隐约的递推规律，中国科学技术大学数学系严镇军副教授建议用归纳法来证明程李强的猜想。可是，两年过去了，人们还是没有获得归纳的证明，这大约是越来越复杂的构图造成了不易克服的难关。直到 1986 年 2 月，安徽一位中学教师孙加荣发现了另一条思路，一举证明了这个猜想。
+
+\textbf{定理7（程李强—孙加荣）}\quad $n$ 边形 $A_{1}\cdots A_{n}$ 外接圆上任一点 $P$ 关于这 $n$ 边形的 $n-2$ 阶垂足 $n$ 边形的顶点共线。
+
+由于原证明中用了多值有向角这一概念，我们只能简述它的证明思路。首先，他研究了从一点向角两边引垂线时，角被划分的规律：
+
+\textbf{引理1}\quad 若 $\angle AOB\ne 0$，$P$ 为不在 $\angle AOB$ 的边或其反向延长线上的点。作 $PA_{1}\perp OA$ 于 $A_{1}$，$PB_{1}\perp OB$ 于 $B_{1}$，则有
+\[
+\begin{gathered}
+\angle AOP=\angle A_{1}B_{1}P,\quad \text{或}\quad \angle AOP+\angle A_{1}B_{1}P=180^{\circ}.\\
+\angle BOP=\angle B_{1}A_{1}P,\quad \text{或}\quad \angle BOP+\angle B_{1}A_{1}P=180^{\circ}.
+\end{gathered}
+\]
+这从全部七种情况的图形（图 9-12）中可以看得很清楚。
+
+\zxswfig{0.88}{figures/loc_p0217_184_126.png}{}
+
+然后研究平面上一点与多边形顶点连线，将其角内或外分成的两部分，同垂足多边形的角被分成的两部分的关系：
+
+\textbf{引理2}\quad 设 $P$ 不在 $n$ 边形 $A_{1}\cdots A_{n}$ 的边所在直线上。$PA_{i}$ 分 $\angle A_{i-1}A_{i}A_{i+1}$ 的两部分记作 $x_{i}+y_{i}$（多边形顶点按顺时针排列，$A_{n+1}\equiv A_{1}$；角的边按逆时针旋转时取正），则一阶垂足多边形的角正好为
+\[
+x_{1}+y_{2},\quad x_{2}+y_{3},\quad \cdots,\quad x_{n-1}+y_{n},\quad x_{n}+y_{1}.
+\]
+反复运用引理 2，知二阶垂足多边形的角为 $x_{1}+y_{3}$，$x_{2}+y_{4}$，$\cdots$，$x_{n-1}+y_{1}$，$x_{n}+y_{2}$。依次类推，$P$ 关于 $A_{1}\cdots A_{n}$ 的 $n-2$ 阶垂足多边形的角即为
+\[
+x_{1}+y_{n-1},\ x_{2}+y_{n},\ x_{3}+y_{1},\ \cdots,\ x_{n-1}+y_{n-3},\ x_{n}+y_{n-2}.\tag{6}
+\]
+那么，要证定理 7，只要证当 $P$ 在外接圆上时，(6) 中各个和为 $0^{\circ}$ 或 $180^{\circ}$ 就可以了。我们画一个六边形来看一看（图 9-13），事情很清楚：
+
+\zxswfig{0.36}{figures/loc_p0218_069_143.png}{}
+
+\[
+\begin{gathered}
+x_{1}+y_{5}=x_{2}+y_{6}=0,\\
+x_{3}+y_{1}=x_{4}+y_{2}=x_{5}+y_{3}=x_{6}+y_{4}=180^{\circ}.
+\end{gathered}
+\]
+
+在一般情形下的论证，自然还有一些细节问题要处理，但孙加荣的证明启示我们：方法的革新是突破难关的重要途径。
+
+\zxswsub{4. 西摩松定理的推广（二）}
+
+这一节我们通过解析方法来研究平面一点关于一个三角形的垂足三角形的面积问题，从而在另一方向上推广了西摩松定理。这些结果是 1984—1986 年期间相继做出的。先推导点在直线上的射影和对称点公式。
+
+设点 $P(x_{0},y_{0})$ 在直线 $l$：$Ax+By+C=0$ 上的射影为 $T(x_{t},y_{t})$，$P$ 关于 $l$ 的对称点为 $Q(x_{q},y_{q})$。那么，$l$ 也是线段 $PQ$ 的中垂线，因此 $l$ 的方程又可写为
+\[
+l:\ (x-x_{0})^{2}+(y-y_{0})^{2}=(x-x_{q})^{2}+(y-y_{q})^{2},
+\]
+即
+\[
+2(x_{q}-x_{0})x+2(y_{q}-y_{0})y-\left[(x_{q}^{2}-x_{0}^{2})+(y_{q}^{2}-y_{0}^{2})\right]=0.
+\]
+但同一条直线的一般方程间，对应项系数应相差一个非零常数因子 $k$：
+\[
+\left\{
+\begin{aligned}
+2(x_{q}-x_{0})&=kA,\\
+2(y_{q}-y_{0})&=kB,\\
+-\left[(x_{q}^{2}-x_{0}^{2})+(y_{q}^{2}-y_{0}^{2})\right]&=kC.
+\end{aligned}
+\right.\tag{7}
+\]
+(7) 中第一式乘以 $x_{0}$，第二式乘以 $y_{0}$，同第三式相加，得
+\[
+k(Ax_{0}+By_{0}+C)=-\frac{k^{2}}{4}\left(A^{2}+B^{2}\right).
+\]
+但 $k\ne 0$，故
+\[
+k=-\frac{4(Ax_{0}+By_{0}+C)}{A^{2}+B^{2}}=-4\sigma.
+\]
+再由 (7) 的前两式及中点坐标公式，
+\[
+\left\{
+\begin{aligned}
+x_{t}&=x_{0}-\sigma A,\\
+y_{t}&=y_{0}-\sigma B,
+\end{aligned}
+\right.\qquad
+\left\{
+\begin{aligned}
+x_{q}&=x_{0}-2\sigma A,\\
+y_{q}&=y_{0}-2\sigma B,
+\end{aligned}
+\right.\tag{8}
+\]
+其中
+\[
+\sigma=\frac{Ax_{0}+By_{0}+C}{A^{2}+B^{2}}.
+\]
+
+【例7】\quad 已知点 $A(0,0)$、$B(3,5)$、$C(5,-1)$，求 $P(x_{0},y_{0})$ 关于 $\triangle ABC$ 的垂足三角形和关于三边对称点组成的三角形的面积。
+
+写出 $\triangle ABC$ 三边方程为
+\[
+\begin{aligned}
+AB&:\quad x-y=0,\\
+BC&:\quad 2x+y-9=0,\\
+CA&:\quad x+5y=0.
+\end{aligned}
+\]
+设垂足三角形 $\triangle DEF$ 顶点坐标为 $D(x_{1},y_{1})$、$E(x_{2},y_{2})$、$F(x_{3},y_{3})$，由 (8)，
+
+\[
+\begin{gathered}
+\begin{cases}
+x_{1}=x_{0}-\dfrac{2}{5}\left(2x_{0}+y_{0}-9\right),\\[3bp]
+y_{1}=y_{0}-\dfrac{1}{5}\left(2x_{0}+y_{0}-9\right);
+\end{cases}\\[4bp]
+\begin{cases}
+x_{2}=x_{0}-\dfrac{1}{26}\left(x_{0}+5y_{0}\right),\\[3bp]
+y_{2}=y_{0}-\dfrac{5}{26}\left(x_{0}+5y_{0}\right);
+\end{cases}\\[4bp]
+\begin{cases}
+x_{3}=x_{0}-\dfrac{1}{2}\left(x_{0}-y_{0}\right),\\[3bp]
+y_{3}=y_{0}+\dfrac{1}{2}\left(x_{0}-y_{0}\right).
+\end{cases}
+\end{gathered}
+\]
+那么
+{\small
+\[
+\begin{aligned}
+\Delta_{P}
+&=\frac{1}{2}\left|
+\begin{matrix}
+x_{1} & y_{1} & 1\\
+x_{2} & y_{2} & 1\\
+x_{3} & y_{3} & 1
+\end{matrix}\right|\\
+&=\frac{1}{2}\left|
+\begin{matrix}
+x_{0}-\frac{2}{5}(2x_{0}+y_{0}-9) & y_{0}-\frac{1}{5}(2x_{0}+y_{0}-9) & 1\\
+x_{0}-\frac{1}{26}(x_{0}+5y_{0}) & y_{0}-\frac{5}{26}(x_{0}+5y_{0}) & 1\\
+x_{0}-\frac{1}{2}(x_{0}-y_{0}) & y_{0}+\frac{1}{2}(x_{0}-y_{0}) & 1
+\end{matrix}\right|\\
+&=\left|-\frac{9}{260}\left[(4x_{0}+2y_{0}-18)(3x_{0}+2y_{0})-(3x_{0}-y_{0}-6)(x_{0}+5y_{0})\right]\right|\\
+&=\left|-\frac{27}{260}\left(3x_{0}^{2}+3y_{0}^{2}-16x_{0}-2y_{0}\right)\right|\\
+&=\frac{81}{260}\left|\left(x_{0}-\frac{8}{3}\right)^{2}+\left(y_{0}-\frac{1}{3}\right)^{2}-\frac{25}{9}\right|\\
+&=\frac{81}{260}\left|f(x_{0},y_{0})\right|.
+\end{aligned}
+\]}
+由于 $P$ 关于 $\triangle ABC$ 各边对称点构成的 $\triangle D'E'F'$ 同 $\triangle DEF$ 是位似形，位似比是 $1:2$，因此
+\[
+S_{\triangle D'E'F'}=4\Delta_{P}=\frac{81}{65}\left|f(x_{0},y_{0})\right|.
+\]
+这里
+\[
+f(x,y)=\left(x-\frac{8}{3}\right)^{2}+\left(y-\frac{1}{3}\right)^{2}-\frac{25}{9}=0
+\]
+正好是 $\triangle ABC$ 外接圆的（标准）方程。真是一个出人意料的结果：垂足三角形面积竟然可以用三角形外接圆方程中的表达式来表示！
+
+这是偶然的巧合吗？还是在一般情况下也会有的规律：平面上任一点 $P$ 关于 $\triangle ABC$ 的垂足三角形的面积等于一个式子绝对值的常数倍，这式子就是 $\triangle ABC$ 外接圆标准方程中的表达式？事实确是如此，即我们证明了：
+
+\textbf{定理8}\quad 设 $\triangle PQR$ 三边方程分别为 $A_{i}x+B_{i}y+C_{i}=0$（这里 $i=1,2,3$），那么，同一平面上一点 $M(x,y)$ 关于 $\triangle PQR$ 的垂足三角形的面积 $S_{M}=k|f(x,y)|$，其中
+{\small
+\[
+k=\frac{\left|A_{1}^{2}B_{2}B_{3}\Delta_{1}+A_{2}^{2}B_{3}B_{1}\Delta_{2}+A_{3}^{2}B_{1}B_{2}\Delta_{3}\right|}{2\left(A_{1}^{2}+B_{1}^{2}\right)\left(A_{2}^{2}+B_{2}^{2}\right)\left(A_{3}^{2}+B_{3}^{2}\right)},
+\]}
+\[
+\Delta_{1}=\begin{vmatrix}A_{2} & B_{2}\\ A_{3} & B_{3}\end{vmatrix},\quad
+\Delta_{2}=\begin{vmatrix}A_{3} & B_{3}\\ A_{1} & B_{1}\end{vmatrix},\quad
+\Delta_{3}=\begin{vmatrix}A_{1} & B_{1}\\ A_{2} & B_{2}\end{vmatrix}.
+\]
+而 $f(x,y)=x^{2}+y^{2}+Dx+Ey+F=0$ 是 $\triangle PQR$ 外接圆方程。
+
+证明的大体思路如下：
+
+先计算三个垂足 $P'(x_{1},y_{1})$、$Q'(x_{2},y_{2})$、$R'(x_{3},y_{3})$ 的坐标：
+\[
+\left\{
+\begin{aligned}
+x_{i}&=x-A_{i}\sigma_{i},\\
+y_{i}&=y-B_{i}\sigma_{i},
+\end{aligned}
+\right.
+\]
+其中 $\sigma_{i}=\dfrac{A_{i}x+B_{i}y+C_{i}}{A_{i}^{2}+B_{i}^{2}}$，$i=1,2,3$。
+
+应用三角形面积公式，有
+\[
+\begin{aligned}
+S_{M}
+&=\frac{1}{2}\left|
+\begin{matrix}
+x-\sigma_{1}A_{1} & y-\sigma_{1}B_{1} & 1\\
+x-\sigma_{2}A_{2} & y-\sigma_{2}B_{2} & 1\\
+x-\sigma_{3}A_{3} & y-\sigma_{3}B_{3} & 1
+\end{matrix}\right|\\
+&=\frac{1}{2}\left|
+\begin{matrix}
+\sigma_{1}A_{1} & \sigma_{1}B_{1} & 1\\
+\sigma_{2}A_{2} & \sigma_{2}B_{2} & 1\\
+\sigma_{3}A_{3} & \sigma_{3}B_{3} & 1
+\end{matrix}\right|\\
+&=\frac{1}{2}\left|\sigma_{1}\sigma_{2}\Delta_{3}+\sigma_{3}\sigma_{1}\Delta_{2}+\sigma_{2}\sigma_{3}\Delta_{1}\right|.
+\end{aligned}
+\]
+设 $\triangle PQR$ 顶点为 $P(x_{p},y_{p})$、$Q(x_{q},y_{q})$、$R(x_{r},y_{r})$，那么 $(x_{p},y_{p})$ 为方程组
+\[
+\left\{
+\begin{aligned}
+A_{1}x+B_{1}y+C_{1}&=0,\\
+A_{2}x+B_{2}y+C_{2}&=0
+\end{aligned}
+\right.
+\]
+的解，因此 $A_{1}x_{p}+B_{1}y_{p}+C_{1}=A_{2}x_{p}+B_{2}y_{p}+C_{2}=0$，即（由公式 (8)）：
+\[
+\sigma_{1}(x_{p},y_{p})=\sigma_{2}(x_{p},y_{p})=0.
+\]
+这样，
+\[
+S_{P}=\frac{1}{2}\left|0\cdot 0\cdot \Delta_{3}+\sigma_{3}\cdot 0\cdot \Delta_{2}+0\cdot \sigma_{3}\cdot \Delta_{1}\right|=0.
+\]
+同样证明 $S_{Q}=S_{R}=0$。这就说明，如果记
+\[
+S_{M}=k|f(x,y)|,
+\]
+其中 $k$ 为正常数，那么 $\triangle PQR$ 顶点坐标满足方程 $f(x,y)=0$。剩下只要计算常数 $k$，并证明 $f(x,y)=0$ 确是圆的方程。
+
+我们有
+\[
+\begin{aligned}
+S_{M}
+&=\frac{1}{2}\left|
+\begin{matrix}
+\sigma_{1}A_{1} & \sigma_{1}B_{1} & 1\\
+\sigma_{2}A_{2} & \sigma_{2}B_{2} & 1\\
+\sigma_{3}A_{3} & \sigma_{3}B_{3} & 1
+\end{matrix}\right|\\
+&=\frac{1}{2\left(A_{1}^{2}+B_{1}^{2}\right)\left(A_{2}^{2}+B_{2}^{2}\right)\left(A_{3}^{2}+B_{3}^{2}\right)}\left|\varphi(x,y)\right|.
+\end{aligned}
+\]
+{\small
+\[
+\begin{aligned}
+&\varphi(x,y)\\
+&=\begin{vmatrix}
+(A_{1}x+B_{1}y+C_{1})A_{1} & (A_{1}x+B_{1}y+C_{1})B_{1} & A_{1}^{2}+B_{1}^{2}\\
+(A_{2}x+B_{2}y+C_{2})A_{2} & (A_{2}x+B_{2}y+C_{2})B_{2} & A_{2}^{2}+B_{2}^{2}\\
+(A_{3}x+B_{3}y+C_{3})A_{3} & (A_{3}x+B_{3}y+C_{3})B_{3} & A_{3}^{2}+B_{3}^{2}
+\end{vmatrix}.
+\end{aligned}
+\]}
+将行列式展开，整理，得
+\[
+\varphi(x,y)=Ax^{2}+Bxy+Cy^{2}+D'x+E'y+F',
+\]
+其中系数
+\[
+\begin{gathered}
+A=C=A_{1}^{2}B_{2}B_{3}\Delta_{1}+A_{2}^{2}B_{3}B_{1}\Delta_{2}+A_{3}^{2}B_{1}B_{2}\Delta_{3},\\
+B=0,
+\end{gathered}
+\]
+\[
+\begin{aligned}
+\therefore\quad S_{M}
+&=\frac{|A|}{2\left(A_{1}^{2}+B_{1}^{2}\right)\left(A_{2}^{2}+B_{2}^{2}\right)\left(A_{3}^{2}+B_{3}^{2}\right)}\\
+&\quad\cdot\left|x^{2}+y^{2}+\frac{D'}{A}x+\frac{E'}{A}y+\frac{F'}{A}\right|\\
+&=k|f(x,y)|.
+\end{aligned}
+\]
+
+因 $f(x,y)=0$ 至少有三组不同的实数解 $(x_{p},y_{p})$、$(x_{q},y_{q})$、$(x_{r},y_{r})$，所以 $f(x,y)=0$ 确实是圆的方程。
+
+此定理可以作出很多重要推论。
+
+\textbf{推论1（西摩松定理）}\quad 由 $\triangle PQR$ 外接圆上任一点向三边作垂线，三垂足共线。
+
+如果 $M$ 在外接圆上，则 $f(x_{M},y_{M})=0$，因此 $S_{M}=0$，说明 $P'$、$Q'$、$R'$ 共线。反之，若 $P'$、$Q'$、$R'$ 共线，则 $S_{M}=0$，因此 $f(x_{M},y_{M})=0$，说明点 $M$ 在 $\triangle PQR$ 外接圆上。从而有
+
+\textbf{推论2（西摩松逆定理）}\quad 若点 $M$ 在 $\triangle PQR$ 三边上的射影共线，则 $M$ 在 $\triangle PQR$ 的外接圆上。
+
+\textbf{推论3（斯坦纳定理）}\quad 由 $\triangle PQR$ 外接圆的同心圆上任一点向其三边引垂线，所得垂足三角形的面积为定值。反之亦然。
+
+设 $\triangle PQR$ 外接圆为 $C$，$f(x,y)=(x-a)^{2}+(y-b)^{2}-R^{2}=0$，那么 $C$ 的同心圆的方程为 $C_{1}$：$(x-a)^{2}+(y-b)^{2}=R_{1}^{2}$，当且仅当点 $M(x_{M},y_{M})$ 在 $C_{1}$ 上时，有 $(x_{M}-a)^{2}+(y_{M}-b)^{2}=R_{1}^{2}$，因此 $f(x_{M},y_{M})=R_{1}^{2}-R^{2}$，所以 $S_{M}=k|f(x_{M},y_{M})|=k|R_{1}^{2}-R^{2}|$（常数）。
+
+\textbf{推论4}\quad 三角形外接圆上任一点关于三角形三边的三个对称点，与三角形的\zxswerrata{重心}{应为“垂心”}共线。
+
+设 $M$ 关于 $\triangle PQR$ 三边的对称点为 $M_{1}$、$M_{2}$、$M_{3}$，则 $\triangle M_{1}M_{2}M_{3}$ 与垂足三角形 $\triangle P'Q'R'$ 为位似形，位似中心为 $M$，而位似系数为 $\dfrac{1}{2}$。因此，$\triangle M_{1}M_{2}M_{3}$ 的面积 $S'_{M}=2k|f(x_{M},y_{M})|$，当 $M$ 在 $\triangle PQR$ 外接圆上时，$S'_{M}=0$，$M_{1}$、$M_{2}$、$M_{3}$ 在同一条直线 $l$ 上，且 $l$ 同 $M$ 关于 $\triangle PQR$ 的西摩松线平行，再由西摩松线性质 $3^{\circ}$，知 $l$ 过 $\triangle PQR$ 垂心。
+
+通过把点的射影公式推广到空间，我们已得到西摩松定理向四面体的推广。
+
+\zxswsub{练习9}
+
+1. 设 $P$ 为 $\triangle ABC$ 外接圆上一点，如果 $\odot A$、$\odot B$、$\odot C$ 均过 $P$，则两两相交的另外三点共线。
+
+2. 四条直线两两相交，但三三不共点。每次取三条，得到四个三角形，求证这四个三角形的垂心为共线点。
+
+3. 三角形外接圆上三点 $P$、$Q$、$R$ 的西摩松线构成的三角形与 $\triangle PQR$ 相似。
+
+4. 如果 $\triangle ABC$ 外接圆 $\odot O$ 上一点 $P$ 的西摩松线平行于 $AO$，则 $PA\parallel BC$。
+
+5. 求证：延长 $\triangle ABC$ 的高 $AT_{1}$，交外接圆于 $P$，则 $P$ 的西摩松线与 $BC$ 成逆平行线。
+
+6. $\triangle ABC$ 外接圆上一点 $P$ 的西摩松线交 $BC$ 于 $L$，交 $BC$ 边的高 $AD$（或其延长线）于 $K$，则 $LH\parallel PK$。
+
+7. 三角形各边上外接圆弧中点的三条西摩松线构成的三角形，相似于内切圆同三边切点构成的三角形。
+
+8. 如果 $L$、$M$、$N$ 分别为 $\triangle ABC$ 外接圆上一点 $P$ 在边 $BC$，$CA$，$AB$ 上的射影，试证：
+
+(i) $\triangle PLM\backsim\triangle PCA$；
+
+(ii) $PL\cdot MN:PM\cdot NL:PN\cdot LM=BC:CA:AB$；
+
+(iii) $BC:PL$，$CA:PM$，$AB:PN$ 之一等于另外两比之和。
+
+9. 有同一外接圆和同一重心的一切三角形，对外接圆同一点的垂足线共点。
+
+10. $AD$、$BE$、$CF$ 为 $\triangle ABC$ 的高，那么，$D$ 在 $AB$、$BE$、$CF$、$AC$ 上的射影 $P$、$Q$、$R$、$S$ 共线。
+
+11. 设 $\triangle ABC$ 为锐角三角形，求证
+\[
+\Delta_{N}=\frac{a^{2}+b^{2}+c^{2}-5R^{2}}{16R^{2}}\Delta.
+\]
+
+12. 求证：若 $\triangle ABC$ 为钝角（或直角）三角形，则
+\[
+9\Delta_{G}+\Delta_{H}=2\Delta.
+\]
+
+13. 应用欧拉公式 $OI_{a}^{2}=R(R+2r_{a})$，推导 $\Delta_{I_{a}}$ 的公式，并证明 $\Delta_{I_{a}}+\Delta_{I_{b}}+\Delta_{I_{c}}-\Delta_{I}=2\Delta$。
+
+14. $\Delta_{O}=?$（$O$ 表示外心）
+
+15. 应用对称点公式，证明：$\triangle ABC$ 关于直线 $l$：
+\[
+Ax+By+C=0
+\]
+的对称图形仍是三角形，且同 $\triangle ABC$ 全等。
+
+% <<<PART_END>>>

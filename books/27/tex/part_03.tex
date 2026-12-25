@@ -1,0 +1,663 @@
+% <<<PART_START>>> book=26 part=part_03 pdf=49-76
+
+\textbf{解法 2}
+\[
+\begin{aligned}
+y &= (1+\sin x)(1+\cos x) \\
+  &= 1+(\sin x+\cos x)+\sin x\cos x \\
+  &= 1+\sqrt{2}\sin\left(x+\frac{\pi}{4}\right)+\frac{1}{2}\sin 2x.
+\end{aligned}
+\]
+由于 $\sin\left(x+\dfrac{\pi}{4}\right)$ 在 $x=2k\pi+\dfrac{\pi}{4}$ 时达到最大值 $1$；而 $\sin 2x$ 在 $x=k\pi+\dfrac{\pi}{4}$ 时达到最大值 $1$。所以，当 $\sin\left(x+\dfrac{\pi}{4}\right)$ 与 $\sin 2x$ 同时达到最大值时，即 $x=2k\pi+\dfrac{\pi}{4}$ 时，有
+\[
+y_{\max}=1+\sqrt{2}+\frac{1}{2}=\frac{3}{2}+\sqrt{2}.
+\]
+
+另一方面，显然 $1+\sin x \geqslant 0$，$1+\cos x \geqslant 0$，于是
+\[
+y=(1+\sin x)(1+\cos x) \geqslant 0,
+\]
+其中等号在 $\sin x=-1$ 或 $\cos x=-1$ 时成立。这就是说，当 $x=(2k+1)\pi+\dfrac{\pi}{2}$ 或 $x=(2k+1)\pi$ 时，有 $y_{\min}=0$。
+
+\textbf{[例 2]}\quad 求 $y=\cos(x+15^\circ)(\sin x-\cos x)$ 的最大值与最小值。
+
+这里，可以用加法定理，把 $\cos(x+15^\circ)$ 展开，得
+\[
+\begin{aligned}
+y &= (\cos 15^\circ \cos x-\sin 15^\circ \sin x)(\sin x-\cos x) \\
+  &= -\sin 15^\circ \sin^2 x+(\sin 15^\circ+\cos 15^\circ)\sin x\cos x \\
+  &\quad -\cos 15^\circ \cos^2 x.
+\end{aligned}
+\]
+这就化成了类型 ii 的形式，不难进而求出它的解答。此外，还可以利用和差化积，将目标函数变型为类型 iii。
+
+\textbf{解}\quad 由和差化积公式，易知 $\sin x-\cos x=\sin x-\sin(90^\circ-x)=\sqrt{2}\sin(x-45^\circ)$。于是
+\[
+y=\sqrt{2}\cos(x+15^\circ)\sin(x-45^\circ).
+\]
+
+这是类型 iii 的形式。由积化和差公式，可变形为
+\[
+\begin{aligned}
+y &= \frac{\sqrt{2}}{2}[\sin(2x-30^\circ)-\sin 60^\circ] \\
+  &= \frac{\sqrt{2}}{2}\sin(2x-30^\circ)-\frac{\sqrt{6}}{4}.
+\end{aligned}
+\]
+因此，当 $\sin(2x-30^\circ)=1$，即 $x=180^\circ \cdot k+60^\circ$ 时，有 $y_{\max}=\dfrac{\sqrt{2}}{2}-\dfrac{\sqrt{6}}{4}$；当 $\sin(2x-30^\circ)=-1$，即 $x=180^\circ \cdot k+150^\circ$ 时，有 $y_{\min}=-\left(\dfrac{\sqrt{2}}{2}+\dfrac{\sqrt{6}}{4}\right)$。
+
+\textbf{[例 3]}\quad 求函数 $y=(\ctg^2 x-1)(3\ctg^2 x-1)(\ctg 3x \cdot \tg 2x-1)$ 的最大值。
+
+本例的目标函数里含有正切和余切，为了利用有界性方法，可以考虑把目标函数变形为只含有正弦和余弦的三角式，并注意把不同角的化成同角的函数。
+
+\textbf{解}\quad 由于
+\[
+\ctg^2 x-1=\frac{\cos^2 x}{\sin^2 x}-1=\frac{\cos 2x}{\sin^2 x};
+\]
+\[
+3\ctg^2 x-1=\frac{3\cos^2 x}{\sin^2 x}-1=\frac{3\cos^2 x-\sin^2 x}{\sin^2 x};
+\]
+\[
+\ctg 3x \cdot \tg 2x-1=\frac{\cos 3x}{\sin 3x} \cdot \frac{\sin 2x}{\cos 2x}-1=\frac{-\sin x}{\sin 3x \cdot \cos 2x},
+\]
+又 $\sin 3x=\sin x(3\cos^2 x-\sin^2 x)$，所以
+\[
+\begin{aligned}
+y &= \frac{\cos 2x}{\sin^2 x} \cdot \frac{3\cos^2 x-\sin^2 x}{\sin^2 x} \cdot \frac{-\sin x}{\sin x(3\cos^2 x-\sin^2 x) \cdot \cos 2x} \\
+  &= -\frac{1}{\sin^4 x}.
+\end{aligned}
+\]
+根据有界性，这里应有 $0<\sin^4 x \leqslant 1$。所以，当 $\sin^4 x=1$ 时，$y$ 有最大值。即：当 $x=k\pi+\dfrac{\pi}{2}$ 时，有 $y_{\max}=-1$。
+
+\zxswsub{2. 代数方法}
+
+有很多三角函数的极值问题，可以归结为用代数方法来解。在具体解题时，应注意在众多的代数方法里，根据目标函数的形式，选用恰当的方法。
+
+i. 利用二次函数的方法。
+
+如果目标函数是二次函数 $f(t)=at^2+bt+c$ 和三角函数 $t=\varphi(x)$ 的复合函数 $y=f[\varphi(x)]=a[\varphi(x)]^2+b[\varphi(x)]+c$ 的形式，那么就可以用本书第 6 页所介绍的二次函数的方法来确定 $y$ 的极值。在具体解题时，一定要注意考察中间变量 $t$ 的取值范围。
+
+\textbf{[例 4]}\quad 求函数 $y=5\sin x+\cos 2x$ 的最大值与最小值。
+
+\textbf{解}\quad 由倍角公式 $\cos 2x=1-2\sin^2 x$，目标函数变形为
+\[
+y=-2\sin^2 x+5\sin x+1.
+\]
+这时，$y$ 可看作是关于 $\sin x$ 的二次函数。令 $t=\sin x$，由于 $-1 \leqslant \sin x \leqslant 1$，于是问题就变形为在 $t \in [-1, 1]$ 内求函数 $y=-2t^2+5t+1$ 的最大值与最小值了。由本书第 9 页的定理 2，因 $t=-\dfrac{b}{2a}=\dfrac{5}{2} \notin [-1, 1]$，所以只需考察端点处的函数值。
+
+当 $t=-1$ 时，$y=-6$；当 $t=1$ 时，$y=4$。所以，当 $\sin x=-1$，即 $x=(2k+1)\pi+\dfrac{\pi}{2}$ 时，有 $y_{\min}=-6$；当 $\sin x=1$，即 $x=2k\pi+\dfrac{\pi}{2}$ 时，有 $y_{\max}=4$。
+
+ii. 利用判别式的方法。
+
+当目标函数是分式三角式或根式三角式时，如果其表达式能满足本书第 13 页定理 3 的要求，那么就可以考虑应用判别式法来解。特别地，对于形如 $y=\dfrac{a+b\sin x}{c+d\cos x}$ 或 $y=\dfrac{a+b\cos x}{c+d\sin x}$（其中 $a$、$b$、$c$、$d$ 是常数）的三角式，用判别式法来确定其极值比较方便。
+
+\textbf{[例 5]}\quad 当 $x \in [0, 2\pi]$ 时，求函数 $y=\dfrac{1+\sin x}{2-\cos x}$ 的最大值与最小值。
+
+\textbf{解}\quad 去分母后，原式变形为
+\[
+(2-\cos x)y=1+\sin x.
+\]
+把 $1$ 移到左边，整理得
+\[
+(2y-1)-y\cos x=\sin x.
+\]
+两边平方，并以 $1-\cos^2 x$ 代替 $\sin^2 x$，整理后，得
+\[
+(y^2+1)\cos^2 x-2y(2y-1)\cos x+(4y^2-4y)=0.
+\]
+把上式看成 $\cos x$ 的二次方程，由判别式 $\Delta \geqslant 0$，即
+\[
+[-2y(2y-1)]^2-4(y^2+1)(4y^2-4y) \geqslant 0,
+\]
+化简后，得 $3y^2-4y \leqslant 0$，得解
+\[
+0 \leqslant y \leqslant \frac{4}{3}.
+\]
+
+注意，这时绝不能轻率地断言 $y_{\min}=0$ 和 $y_{\max}=\dfrac{4}{3}$。因为这里当作自变量的 $\cos x$ 的值被限制在 $[-1, 1]$ 内，而且在上面解答过程中又施行了“两边平方”运算。因此，我们不能断定其中的“等号”能否成立，必须通过检验。这时，将取等号的 $y$ 值直接代入到原函数式中来检验比较简单。
+
+将 $y=0$ 代入原来的函数表达式，得 $\dfrac{1+\sin x}{2-\cos x}=0$，即 $\sin x=-1$。由此可知，当 $x=\dfrac{3}{2}\pi$ 时，有 $y_{\min}=0$；把 $y=\dfrac{4}{3}$ 代入，得 $\dfrac{1+\sin x}{2-\cos x}=\dfrac{4}{3}$，这个三角方程在 $[0, 2\pi]$ 内有解 $x=\dfrac{\pi}{2}-\arcsin\left(\dfrac{4}{5}\right)$，所以当 $x=\dfrac{\pi}{2}-\arcsin\left(\dfrac{4}{5}\right)$ 时，有
+\[
+y_{\max}=\frac{4}{3}.
+\]
+
+iii. 利用不等式法。
+
+在熟知的众多三角公式中，有很多是涉及到等于定值的公式，例如，$\sin^2 x+\cos^2 x=1$，$\tg x \cdot \ctg x=1$，$2\sin^2 x+\cos 2x=1$，等等。这些都给利用不等式法（本书第 20、21 页的定理 4、5）来确定某些三角式的极值带来了方便。
+
+\textbf{[例 6]}\quad 求 $y=2\sin^4 x\cos^2 x$ 的最大值。
+
+\textbf{解}\quad 原式可写为
+\[
+y=\sin^2 x \cdot \sin^2 x \cdot 2\cos^2 x.
+\]
+显然 $\sin^2 x+\sin^2 x+2\cos^2 x=2$ 是定值，因此当 $\sin^2 x=2\cos^2 x=\dfrac{2}{3}$，即 $x=k\pi \pm \arccos\dfrac{\sqrt{3}}{3}$ 时，有 $y_{\max}=\left(\dfrac{2}{3}\right)^3=\dfrac{8}{27}$。
+
+\textbf{[例 7]}\quad 在 $\left(0, \dfrac{\pi}{2}\right)$ 内，求 $y=\tg^2 x+\ctg x$ 的最小值。
+
+\textbf{解}\quad 原式可写为
+\[
+y=\tg^2 x+\frac{1}{2}\ctg x+\frac{1}{2}\ctg x.
+\]
+由 $\tg^2 x \cdot \dfrac{1}{2}\ctg x \cdot \dfrac{1}{2}\ctg x=\dfrac{1}{4}$ 是定值，当 $\tg^2 x=\dfrac{1}{2}\ctg x=\sqrt[3]{\dfrac{1}{4}}$，即 $x=\operatorname{arc}\tg\sqrt[3]{\dfrac{1}{2}}$ 时，有 $y_{\min}=3 \cdot \sqrt[3]{\dfrac{1}{4}}=\dfrac{3}{2}\sqrt[3]{2}$。
+
+进一步，如果有一点幂平均的知识（参见本书第 104 页），那么凡形如：$y=a\sin^p x+b\cos^q x$，$y=a\sin^p x\cos^q x$，$y=a\tg^p x+b\ctg^q x$ 及 $y=a\tg^p x+b\sec^q x$（其中 $p$、$q$ 为实数，$a$、$b$ 为正实数，且 $x \in \left(0, \dfrac{\pi}{2}\right)$）等等函数的极值，都可以类似地解决。
+
+iv. 初等微分的方法。
+
+具体的解题步骤，在本书的第 30、32 页上已作了介绍。建议读者应用初等微分的方法，去解一下本节的例题。从中可以体会微分法的适用面较广，思路直捷，但有时候计算量较大。
+
+\zxswsub{3. 三角形中的一类问题}
+
+作为上两节方法的综合应用，本节来讨论在三角形的约束条件下，某些同名三角函数的和与积的极值问题。这类问题是三角函数极值问题中的重要类型，也是中学生经常遇到的问题。这类问题的最基本的形式是：
+
+在 $\triangle ABC$ 中（其三内角分别用 $A$、$B$、$C$ 表示，下同），试求
+\[
+(1)\quad \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2},
+\]
+\[
+(2)\quad \cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2},
+\]
+\[
+(3)\quad \sin\frac{A}{2} \cdot \sin\frac{B}{2} \cdot \sin\frac{C}{2},
+\]
+\[
+(4)\quad \cos\frac{A}{2} \cdot \cos\frac{B}{2} \cdot \cos\frac{C}{2}
+\]
+等的最大值。
+
+上述问题的解法很多，由于三角形的三个内角之和 $A+B+C=\pi$，即 $\dfrac{A}{2}+\dfrac{B}{2}+\dfrac{C}{2}=\dfrac{\pi}{2}$ 是定值，更兼三角函数是凸函数，这类问题用凸函数的方法来解就比较简捷。下面给出 (1)、(3) 的解题过程，(2)、(4) 的解答留给读者。
+
+\textbf{解}\quad (1) 由于正弦函数 $\sin x$ 在 $\left[0, \dfrac{\pi}{2}\right]$ 内是上凸函数，而 $\dfrac{A}{2}$、$\dfrac{B}{2}$、$\dfrac{C}{2}$ 都在 $\left[0, \dfrac{\pi}{2}\right]$ 内变化，且 $\dfrac{A}{2}+\dfrac{B}{2}+\dfrac{C}{2}=\dfrac{\pi}{2}$ 是定值，由本书第 28 页的定理 6 可知，当 $\dfrac{A}{2}=\dfrac{B}{2}=\dfrac{C}{2}$，即 $\triangle ABC$ 是正三角形时，$\sin\dfrac{A}{2}+\sin\dfrac{B}{2}+\sin\dfrac{C}{2}$ 达到最大值，最大值是
+\[
+3\sin\left(\frac{\frac{A}{2}+\frac{B}{2}+\frac{C}{2}}{3}\right)=3\sin\frac{\pi}{6}=\frac{3}{2}.
+\]
+
+(3) 这里 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$，从形式上看虽不能直接应用本书第 28 页的定理 6，但注意到 $\sin x$ 在 $\left[0, \dfrac{\pi}{2}\right]$ 内是非负的，因此，可由本书第 20 页的不等式 (I')，再结合凸函数的詹森不等式 (III)，可得
+\[
+\begin{aligned}
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} &\leqslant \left[\frac{\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}}{3}\right]^3 \\
+&\leqslant \left[\sin\left(\frac{\frac{A}{2}+\frac{B}{2}+\frac{C}{2}}{3}\right)\right]^3 \\
+&= \sin^3\frac{\pi}{6}=\frac{1}{8}.
+\end{aligned}
+\]
+
+上面联合使用的两个不等式的等号，都同时在 $\dfrac{A}{2}=\dfrac{B}{2}=\dfrac{C}{2}$ 时成立，这就是说，当 $\triangle ABC$ 是正三角形时，函数式 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 达到最大值 $\dfrac{1}{8}$。
+
+如果将 (1)～(4) 中的 $\dfrac{A}{2}$、$\dfrac{B}{2}$、$\dfrac{C}{2}$ 换为 $A$、$B$、$C$，于是问题变为求
+\[
+(5)\quad \sin A+\sin B+\sin C,
+\]
+\[
+(6)\quad \cos A+\cos B+\cos C \footnotemark,
+\]
+\footnotetext{由于余弦函数 $\cos x$ 仅在 $[0, \frac{\pi}{2}]$ 内是上凸函数（在 $[\frac{\pi}{2}, \pi]$ 是下凸的），而内角 $A$、$B$、$C$ 是在 $[0, \pi]$ 内变动，即角度变化范围不在余弦函数的同一凸性区间，因此，直接使用凸函数方法只能确定出“在锐角三角形的情况下，$\cos A+\cos B+\cos C$ 的最大值。”当 $\triangle ABC$ 是一般三角形时，求 (6) 式的最大值可借助于三角形的恒等式 $\cos A+\cos B+\cos C=1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}$，从而利用 (3) 的结果来确定 (6) 式的最大值。}
+\[
+(7)\quad \sin A \cdot \sin B \cdot \sin C,
+\]
+\[
+(8)\quad \cos A\cos B\cos C
+\]
+等的最大值。
+
+读者可以类似地用凸函数的方法得到：(5)～(8) 的最大值，仍当 $\triangle ABC$ 为正三角形时达到。
+
+用凸函数的方法求解此类问题时，要注意三角函数并不是对任意角度都保持同一的凸性（例如，$\sin x$ 在 $[0, \pi]$ 是上凸函数，而在 $[\pi, 2\pi]$ 是下凸函数，等等），因此，当问题里的角度变化范围不属于同一凸性区域时，就不能直接使用凸函数方法。
+
+\textbf{[例 8]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\cos 3A+\cos 3B+\cos 3C
+\]
+的最大值。
+
+显然，这里的角度 $3A$、$3B$、$3C$ 的变化范围是 $(0, 3\pi)$，不属于余弦函数的同一凸性区域。因此，不能使用凸函数方法来解。注意到本例的目标函数利用和差化积与倍角公式可以变形为关于某一三角函数的二次方程的形式，从而可以用判别式法来解。
+
+\textbf{解}\quad 由和差化积公式，有
+\[
+\cos 3A+\cos 3B=2\cos\frac{3}{2}(A+B)\cos\frac{3}{2}(A-B).
+\]
+由 $C=\pi-(A+B)$ 及倍角公式，有
+\[
+\begin{aligned}
+\cos 3C &= \cos 3[\pi-(A+B)]=-\cos 3(A+B) \\
+       &= 1-2\cos^2\frac{3}{2}(A+B).
+\end{aligned}
+\]
+于是
+\[
+L=-2\cos^2\frac{3}{2}(A+B)+2\cos\frac{3}{2}(A-B)\cos\frac{3}{2}(A+B)+1.
+\]
+从而得到关于 $\cos\dfrac{3}{2}(A+B)$ 的二次方程式
+\[
+\begin{aligned}
+& 2\cos^2\frac{3}{2}(A+B)-2\cos\frac{3}{2}(A-B)\cos\frac{3}{2}(A+B) \\
+& \quad +(L-1)=0.
+\end{aligned}
+\]
+由 $\Delta \geqslant 0$，即 $4\cos^2\dfrac{3}{2}(A-B)-8(L-1) \geqslant 0$，解得
+\[
+L \leqslant \frac{1}{2}\cos^2\frac{3}{2}(A-B)+1.
+\]
+由于 $\cos^2\dfrac{3}{2}(A-B) \leqslant 1$，其中等号在 $A=B$ 时成立，所以
+\[
+L \leqslant \frac{1}{2}\cos^2\frac{3}{2}(A-B)+1 \leqslant \frac{1}{2}+1=\frac{3}{2}.
+\]
+其中等号成立时，还应有
+\[
+\cos\frac{3}{2}(A+B)=-\frac{b}{2a}=-\frac{-2\cos\frac{3}{2}(A-B)}{4}=\frac{1}{2},
+\]
+从而得到 $\dfrac{3}{2}(A+B)=\dfrac{1}{3}\pi$，即 $A+B=\dfrac{2}{9}\pi$。由于同时还应有 $A=B$，这就得到：当 $A=B=\dfrac{1}{9}\pi$、$C=\dfrac{7}{9}\pi$ 时，$L$ 取得最大值，且 $L_{\max}=\dfrac{3}{2}$。
+
+本例的解法具有一定的普遍性。例如，象形如 $\cos nA+\cos nB+\cos nC$ 及 $\cos nA \cdot \cos nB \cdot \cos nC$（其中 $n$ 是正整数）等类型的极值问题，都可以通过三角式变形后，利用判别式法并结合有界性得到解决。
+
+\textbf{[例 9]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\sin 3A+\sin 3B+\sin 3C
+\]
+的最大值。
+
+本例的形式和例 7\footnote{原文如此，当为例 8。}类似，但用例 7 的方法却不能取得成功，这是因为这里的目标函数不能类似地变形为关于某个三角函数的二次方程的形式，因此得另选它法。下面我们利用不等式法并结合有界性来解决本例。
+
+\textbf{解}\quad 由和差化积公式，有
+\[
+\sin 3A+\sin 3B=2\sin\frac{3}{2}(A+B)\cos\frac{3}{2}(A-B).
+\]
+不失一般性，设 $\triangle ABC$ 中最小角是 $A$、最大角是 $C$，即 $A \leqslant B \leqslant C$。显然，$A+B \leqslant \dfrac{2}{3}\pi$，令 $\alpha=\dfrac{3}{2}(A+B) \leqslant \pi$。即 $\sin\alpha \geqslant 0$。又由余弦函数的有界性，有 $\cos\dfrac{3}{2}(A-B) \leqslant 1$（其中等号当且仅当 $A=B$ 时成立）。于是
+\[
+\sin 3A+\sin 3B \leqslant 2\sin\alpha,
+\]
+其中等号当且仅当 $A=B$ 时成立。
+
+另一方面，$\sin 3C=\sin 3(A+B)=\sin 2\alpha$，得
+\[
+\begin{aligned}
+L &= \sin 3A+\sin 3B+\sin 3C \\
+  &\leqslant 2\sin\alpha+\sin 2\alpha=2\sin\alpha(1+\cos\alpha).
+\end{aligned}
+\]
+由几何平均数不大于算术平均数，能够有
+\[
+\begin{aligned}
+& [2\sin\alpha(1+\cos\alpha)]^2 \\
+& \quad = 4\sin^2\alpha(1+\cos\alpha)^2=\frac{4}{3} \cdot 3(1-\cos\alpha)(1+\cos\alpha)^3 \\
+& \quad \leqslant \frac{4}{3}\left[\frac{3(1-\cos\alpha)+(1+\cos\alpha)+(1+\cos\alpha)+(1+\cos\alpha)}{4}\right]^4 \\
+& \quad = \frac{4}{3}\left(\frac{6}{4}\right)^4=\frac{27}{4}.
+\end{aligned}
+\]
+由于 $\sin\alpha \geqslant 0$（因 $\alpha \in (0, \pi]$），$1+\cos\alpha \geqslant 0$，所以
+\[
+2\sin\alpha(1+\cos\alpha) \leqslant \frac{3}{2}\sqrt{3},
+\]
+上式等号在 $3(1-\cos\alpha)=1+\cos\alpha$ 时成立。此时，$\cos\alpha=\dfrac{1}{2}$，解得 $\alpha=\dfrac{1}{3}\pi$，即 $\dfrac{3}{2}(A+B)=\dfrac{1}{3}\pi$，得 $A+B=\dfrac{2}{9}\pi$。
+
+综上讨论，可知 $L$ 的最大值是在 $A=B$ 及 $A+B=\dfrac{2}{9}\pi$，即 $A=B=\dfrac{1}{9}\pi$、$C=\dfrac{7}{9}\pi$ 时达到，且 $L_{\max}=\dfrac{3}{2}\sqrt{3}$。
+
+本例的解法还可用来解决形如 $\sin nA+\sin nB+\sin nC$ 及 $\sin nA \cdot \sin nB \cdot \sin nC$（$n$ 为正整数）一类函数的极值问题。
+
+\textbf{[例 10]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\sin^2\frac{3}{2}A+\sin^2\frac{3}{2}B+\sin^2\frac{3}{2}C
+\]
+的最小值。
+
+这里目标函数是二次的，用倍角公式降次后，目标函数即可变形为我们所熟悉的类型。
+
+\textbf{解}\quad 应用倍角公式，目标函数变形为
+\[
+\begin{aligned}
+L &= \frac{1}{2}(1-\cos 3A)+\frac{1}{2}(1-\cos 3B)+\frac{1}{2}(1-\cos 3C) \\
+  &= \frac{3}{2}-\frac{1}{2}(\cos 3A+\cos 3B+\cos 3C).
+\end{aligned}
+\]
+显然，当 $\cos 3A+\cos 3B+\cos 3C$ 达到最大值时，$L$ 达到最小值。由例 8 可知，当 $A=B=\dfrac{1}{9}\pi$，$C=\dfrac{7}{9}\pi$ 时，$L$ 取得最小值，且 $L_{\min}=\dfrac{3}{2}-\dfrac{1}{2}\times\dfrac{3}{2}=\dfrac{3}{4}$。
+
+对于形如 $\sin^2\dfrac{nA}{2}+\sin^2\dfrac{nB}{2}+\sin^2\dfrac{nC}{2}$ 及 $\cos^2\dfrac{nA}{2}+\cos^2\dfrac{nB}{2}+\cos^2\dfrac{nC}{2}$（其中 $n$ 是正整数）等一类问题，均可用类似于本例的方法，用倍角公式降次后变形为例 8 的类型而得到解决。
+
+\zxswsub{4. 三角代换方法的应用}
+
+对于某些代数函数的极值问题，如果根据其目标函数的自变量的取值范围，可以选取一个恰当的三角函数进行代换，从而能够把目标函数化成一个较简单的三角式，进而采用本章所述的方法来解，将会简单得多。例如，本书第 17 页所讨论的问题：求函数 $y=2x+\sqrt{5-x^2}$ 的最大值与最小值。
+
+\textbf{解}\quad 注意到目标函数的自变量的取值范围是 $x^2 \leqslant 5$，即 $-\sqrt{5} \leqslant x \leqslant \sqrt{5}$。因此，可令 $x=\sqrt{5}\sin\theta$，其中 $-\dfrac{\pi}{2} \leqslant \theta \leqslant \dfrac{\pi}{2}$。代入目标函数，得
+\[
+\begin{aligned}
+y &= 2\sqrt{5}\sin\theta+\sqrt{5(1-\sin^2\theta)} \\
+  &= 2\sqrt{5}\sin\theta+\sqrt{5}\cos\theta.
+\end{aligned}
+\]
+设辅助角 $\varphi$，令 $\cos\varphi=\dfrac{2}{5}\sqrt{5}$，$\sin\varphi=\dfrac{1}{5}\sqrt{5}$，于是
+\[
+y=5\sin(\theta+\varphi).
+\]
+
+由 $-\dfrac{\pi}{2} \leqslant \theta \leqslant \dfrac{\pi}{2}$，得 $-\dfrac{\pi}{2}+\varphi \leqslant \theta+\varphi \leqslant \dfrac{\pi}{2}+\varphi$，所以当 $\theta+\varphi=\dfrac{\pi}{2}$，即 $\theta=\dfrac{\pi}{2}-\varphi$ 时，$y$ 取得最大值，即 $y_{\max}=5\sin\dfrac{\pi}{2}=5$。取得最大值时的 $x=\sqrt{5}\sin\theta=\sqrt{5}\sin\left(\dfrac{\pi}{2}-\varphi\right)=\sqrt{5}\cos\varphi=\sqrt{5}\cdot\dfrac{2}{5}\sqrt{5}=2$。
+
+由于 $-\dfrac{\pi}{2}+\varphi \leqslant \theta+\varphi \leqslant \dfrac{\pi}{2}+\varphi$，即 $\sin(\theta+\varphi) \neq -1$。注意到 $\sin x$ 在 $\left[-\dfrac{\pi}{2}+\varphi, \dfrac{\pi}{2}\right]$ 内是增函数，所以 $y=5\sin(\theta+\varphi)$ 的最小值在端点处取得，即当 $\theta+\varphi=-\dfrac{\pi}{2}+\varphi$，也就是 $\theta=-\dfrac{\pi}{2}$ 时，有 $y_{\min}=5\sin\left(-\dfrac{\pi}{2}+\varphi\right)=-5\cos\varphi=-2\sqrt{5}$。取得这个最小值的 $x=\sqrt{5}\sin\theta=\sqrt{5}\sin\left(-\dfrac{\pi}{2}\right)=-\sqrt{5}$。
+
+上述结果与本书第 17 页的结果是一致的。但讨论过程要简单得多。
+
+在应用三角代换的方法解代数极值问题的时候，必须注意目标函数的定义域，应根据定义域的不同，选取不同的三角代换。同时还必须注意确定出三角变换中的角度的取值范围。例如，一般说来，当自变量 $x \in [-a, a]$ 时，可令代换 $x=a\sin\theta$，其中 $\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$；或 $x=a\cos\theta$，其中 $\theta \in [0, \pi]$。当自变量 $x \in [0, a]$ 时，可令 $x=a\sin\theta$，其中 $\theta \in \left[0, \dfrac{\pi}{2}\right]$；或令 $x=a\sin^2\theta$，其中 $\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$。当自变量 $x \geqslant a \geqslant 0$ 时，那么可令 $x=a\sec\theta$，其中 $\theta=\left[0, \dfrac{\pi}{2}\right)$。当 $x$ 为任意实数时，可令 $x=\tg\theta$，其中 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$。等等。
+
+\textbf{[例 11]}\quad 若 $x$ 是正变数，求函数 $y=\dfrac{x}{\sqrt{x^2-4}}+\dfrac{1}{2}x$ 的最小值。
+
+\textbf{解}\quad 由 $x$ 是正变数及目标函数中的根号，可知自变量的允许值是 $x>2$。因此，可令 $x=2\sec\theta$，其中 $\theta \in \left(0, \dfrac{\pi}{2}\right)$。代入目标函数，得
+\[
+\begin{aligned}
+y &= \frac{2\sec\theta}{\sqrt{4\sec^2\theta-4}}+\sec\theta \\
+  &= \csc\theta+\sec\theta=\sec\left(\frac{\pi}{2}-\theta\right)+\sec\theta.
+\end{aligned}
+\]
+因 $\sec x$ 在 $\left(0, \dfrac{\pi}{2}\right)$ 内是下凸函数，由本书第 28 页的定理 6 可知，当 $\dfrac{\pi}{2}-\theta=\theta$，即 $\theta=\dfrac{\pi}{4}$ 时（此时的 $x=2\sec\dfrac{\pi}{4}=2\sqrt{2}$），$y$ 有最小值
+\[
+y_{\min}=2\sec\left[\frac{\left(\frac{\pi}{2}-\theta\right)+\theta}{2}\right]=2\sec\frac{\pi}{4}=2\sqrt{2}.
+\]
+
+\textbf{[例 12]}\quad 求函数 $y=\dfrac{x-x^3}{1+2x^2+x^4}$ 的最大值与最小值。
+
+\textbf{解}\quad 易知目标函数的自变量的取值范围是一切实数，可令 $x=\tg\theta$，其中 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$。目标函数变为
+\[
+\begin{aligned}
+y &= \frac{x(1-x^2)}{(1+x^2)^2}=\frac{\tg\theta}{1+\tg^2\theta} \cdot \frac{1-\tg^2\theta}{1+\tg^2\theta} \\
+  &= \frac{1}{2}\sin 2\theta\cos 2\theta=\frac{1}{4}\sin 4\theta.
+\end{aligned}
+\]
+
+由 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$，知 $4\theta \in (-2\pi, 2\pi)$。因此，当 $\sin 4\theta=1$，这时 $\theta=\dfrac{\pi}{8}$ 或 $\theta=-\dfrac{3}{8}\pi$，即 $x=\tg\dfrac{\pi}{8}=\sqrt{2}-1$ 或 $x=\tg\left(-\dfrac{3}{8}\pi\right)=-\sqrt{2}-1$ 时，有
+\[
+y_{\max}=\frac{1}{4};
+\]
+当 $\sin 4\theta=-1$，这时 $\theta=\dfrac{3}{8}\pi$ 或 $\theta=-\dfrac{\pi}{8}$，即 $x=\tg\dfrac{3}{8}\pi=\sqrt{2}+1$ 或 $x=-\sqrt{2}+1$ 时，有
+\[
+y_{\min}=-\frac{1}{4}.
+\]
+
+这两道例题若用代数方法来解，计算量都是很大的。这里采用三角代换的方法，显得十分简捷。
+
+\zxswsub{练习二}
+
+1. 求下列各三角式的最大值与最小值。
+
+(i) $y=12\sin x+4\cos^2 x$；
+
+(ii) $y=\cos 2x+3\sin x$；
+
+(iii) $y=\sin^6 x+\cos^6 x$；
+
+(iv) $y=\sin^{10} x+10\sin^2 x\cos^2 x+\cos^{10} x$；
+
+(v) $y=\sin\left(3x+\dfrac{\pi}{6}\right)\cos\left(x+\dfrac{2}{9}\pi\right)$；
+
+(vi) $y=\dfrac{\sec^2 x-\tg x}{\sec^2 x+\tg x}$；
+
+(vii) $y=\dfrac{2\sin x+1}{3\sin x+4}$；
+
+(viii) $y=\dfrac{1+\sin x}{2+\cos x}$；
+
+(ix) $y=\dfrac{2\sin x-\cos 2x+3}{2\sin^2 x+2}$；
+
+(x) $y=\sqrt{a^2\cos^2 x+b^2\sin^2 x}+\sqrt{a^2\sin^2 x+b^2\cos^2 x}$（其中 $a$、$b$ 是常数）。
+
+2. 利用三角代换，用三角法求下列函数的最大值与最小值。并就此归纳此法的特点及简便程度。
+
+(i) $y=x-2+\sqrt{4-x^2}$；
+
+(ii) $y=\dfrac{\sqrt{3}x+1}{\sqrt{x^2+1}}+2$；
+
+(iii) $y=\dfrac{2(2+\sqrt{1-x^2})+x}{1+\sqrt{1-x^2}}+\dfrac{1-\sqrt{1-x^2}}{x}$。
+
+3. 当 $\triangle ABC$ 为何形状时，下列各式有最小值，最小值是多少？
+
+(i) $\cos 2A+\cos 2B+\cos 2C$；
+
+(ii) $\cos 4A+\cos 4B+\cos 4C$；
+
+(iii) $\sin^2\dfrac{A}{2}+\sin^2\dfrac{B}{2}+\sin^2\dfrac{C}{2}$；
+
+(iv) $\tg^2\dfrac{A}{2}+\tg^2\dfrac{B}{2}+\tg^2\dfrac{C}{2}$；
+
+(v) $\dfrac{\sin A+\sin B+\sin C}{\sin A \cdot \sin B \cdot \sin C}$。
+
+4. 当 $\triangle ABC$ 为何形状时，下列各式有最大值，最大值是多少？
+
+(i) $\sin 2A+\sin 2B+\sin 2C$；
+
+(ii) $\sin 2A \cdot \sin 2B \cdot \sin 2C$；
+
+(iii) $\cos 3A \cdot \cos 3B \cdot \cos 3C$；
+
+(iv) $\sin^2 3A+\sin^2 3B+\sin^2 3C$；
+
+(v) $\sin A+\sin B+\sin C-\cos A-\cos B-\cos C$。
+
+5. 复数 $z$ 满足 $\left|z+\dfrac{1}{z}\right|=1$，当 $z$ 的幅角为何值时，$|z|$ 有最大值。
+
+6. 怎样的直角三角形，比值 $\dfrac{r}{R}$ 最大？其中 $r$、$R$ 分别表示三角形的内切圆与外接圆的半径。
+
+7. 在定圆内的所有内接等腰三角形中，试求内接等腰三角形的底边与底边上之高的和的最大值。
+
+8. 如图所示，半圆 $O$ 的直径为 $2$，$A$ 为直径延长线上一点，且 $OA=2$。$B$ 为半圆周上动点。以 $AB$ 为一边，作等边三角形 $ABC$。问 $B$ 在什么位置时，四边形 $OACB$ 的面积最大，最大值是多少？
+
+\zxswfig{0.78}{figures/loc_p0064_239_750.png}{}
+
+9. 如图所示，$\angle AOB=90^\circ$，$OA=2a$，$OB=3a$。以 $OA$ 为直径的半圆上有动点 $P$，连结 $OP$ 并延长至 $C$，使 $PO=PA$，求 $\triangle OPA$ 与 $\triangle OBC$ 面积之和 $S$ 的最大值。
+
+10. 在 $\triangle ABC$ 中，$AB=AC=a$。以 $BC$ 向外作正三角形 $BCD$（如图）。试问当顶角 $A$ 为何值时，(i) $AD$ 最长；(ii) 四边形 $ABDC$ 的面积最大。
+
+\zxswfig{0.25}{figures/p0065_125_167.png}{(第 10 题图)}
+
+11. 在一半径为 $R$ 的已知球内作内接圆柱，试求圆柱全面积的最大值。
+
+12. 有一个半径为 $r$ 的球，试问外切于此球的圆锥中，当圆锥母线与底面夹角多大时，外切圆锥的全面积最小？
+
+13. 在一张半径为 $R$ 的圆桌的正中央上空挂一盏电灯，问电灯离桌面的高度是多少时，才能使桌子的边缘处最亮？（提示：照度 $I$ 与 $\sin\theta$ 成正比，而与距离 $l$ 的平方成反比。）
+
+14. 悬空垂直于地面的细棒 $AB=5$ 尺，下端 $B$ 距离人的眼睛的高度 $BC=4$ 尺。问人应站在离 $C$ 点多远时，才能使看细棒 $AB$ 的视角最大？（即 $\angle ADB$ 最大。）
+
+\zxswfigpair{figures/p0065_250_494.png}{(第 13 题图)}{figures/p0065_537_505.png}{(第 14 题图)}
+
+\zxswsec{四、几何极值问题}
+
+在给定的约束条件下，求关于几何图形中的某个确定的几何量（如长度、角度、面积或体积等）的最大值或最小值，这样一类极值问题叫做几何极值问题。这里主要介绍中学里常见的一些初等几何极值问题，以及解决这类问题的一些常用方法。
+
+\zxswsub{1. 最短线}
+
+在一定的约束条件下，长度最短的线叫做最短线。确定并求出最短线，是几何极值问题中最基本的问题。解决这类问题，主要依据下面的定理。
+
+\textbf{定理 1}\quad 连结 $A$、$B$ 两点的最短线是线段 $AB$。
+
+这个定理在直观上是很显然的。如图 4-1，$A$、$B$ 之间可以有很多连线。显然，其中曲线 $AnB$，折线 $ACDB$、$AEB$ 等都比线段 $AB$ 要长。
+
+\zxswfig{0.32}{figures/p0066_648_681.png}{图 4-1}
+
+看上去很简单的定理 1，却有着广泛的应用。它是解决涉及线段长度的一类极值问题的基础。
+
+\textbf{[例 1]}\quad 试在定圆 $O$ 的圆周上找一点 $P$，使 $P$ 到圆 $O$ 外的定点 $A$ 的距离 $AP$ 为：(i) 最短；(ii) 最长。
+
+\textbf{解}\quad 连结线段 $AO$。设 $AO$ 与圆周的交点为 $P$，那么 $P$ 点即为所求使 $AP$ 最短的点。设 $AO$ 的延长线与圆周的交点为 $P'$，那么 $P'$ 点即为所求使 $AP'$ 最长的点。
+
+\zxswfig{0.32}{figures/p0067_125_155.png}{图 4-2}
+
+为了证明上述的结论，只要在圆周上任取一点 $P''$，连 $AP''$、$P''O$。于是根据定理 1，$A$、$O$ 两点的最短线是线段 $AO$，即
+\[
+AP''+P''O \geqslant AO=AP+PO,
+\]
+其中 $PO$、$P''O$ 均为圆 $O$ 的半径。由上式即得
+\[
+AP'' \geqslant AP.
+\]
+上式等号当且仅当 $P''$ 点与 $P$ 点重合时成立。可见 $P$ 确是所求作的使 $AP$ 最短的点。
+
+类似地，
+\[
+AP'' \leqslant AO+OP''=AO+OP'=AP',
+\]
+上式等号当且仅当 $P$ 点与 $Q$ 点重合时成立。可见 $P'$ 确是所求作的使 $AP'$ 最长的点。
+
+在一个不等式中，其中等号在什么时候成立，往往就是极值点的位置，下面不再一一指明，请读者自己留意考察。
+
+例 1 实际上也给出了一条最短线，即由定点 $A$ 到定圆周上的最短线是图 4-2 中的 $AP$。这也是一条很有用处的最短线。
+
+\textbf{[例 2]}\quad 在直线 $MN$ 的同侧有定点 $A$ 及定圆 $O$（如图 4-3），试在 $MN$ 上求一点 $P$，在圆周上求一点 $Q$，使 $AP+PQ$ 最短。
+
+\zxswfig{0.32}{figures/p0067_574_746.png}{图 4-3}
+
+\textbf{解}\quad 假设 $P'$ 为 $MN$ 上任一点，$Q'$ 为圆周上任一点。作 $A$ 点关于 $MN$ 的对称点 $A'$。连结 $A'P'$。由对称性，可知 $A'P'=AP'$。于是
+\[
+AP'+P'Q'=A'P'+P'Q'.
+\]
+由例 1 可知，由定点 $A'$ 到定圆周的最短线是 $A'Q$（这里 $Q$ 是 $A'O$ 与圆周的交点）。设 $A'Q$ 与 $MN$ 的交点为 $P$，连结 $AP$。由对称性知 $AP=A'P$。于是 $AP+PQ=A'P+PQ=A'Q$ 为最短。
+
+本例所要求的最短线原是折线 $APQ$，这里采用对称的方法，把折线 $APQ$ 化成了我们已知的另一条最短线，即直线段 $A'Q$。这种方法称为最短线法，或形象地称为化直法。化直的方法很多，除了这里所采用的对称方法外，有时还需要用到平移、旋转、翻折等等。
+
+\textbf{[例 3]}\quad 已知四面体 $ABCD$ 的面 $ABC$ 及 $BCD$ 都是边长为 $a$ 等边三角形，棱 $AD=\sqrt{2}a$，点 $M$、$N$ 分别是棱 $AB$、$CD$ 的中点（图 4-4），试确定从点 $M$ 沿着四面体的表面到达点 $N$ 的最短线，并求最短线的长。
+
+\zxswfigpair{figures/p0068_260_633.png}{图 4-4}{figures/p0068_537_608.png}{图 4-5}
+
+\textbf{解}\quad 由题给条件，知 $AB=BD=DC=AC=a$ 及 $AD=\sqrt{2}a$。根据勾股定理的逆定理，知侧面 $\triangle ABD$ 及 $\triangle ACD$ 均为等腰直角三角形。为了便于考察由点 $M$ 沿四面体表面到达点 $N$ 的最短线，我们设想沿四面体的棱“剪开”，把侧面“摊平”在一个平面上（图 4-5）。易见，连结 $M$、$N$ 两点的线段共四条，现在需要考察所有可能的这些“相对短的”路线的长度，其中最短的就是问题的解。
+
+(i) 跨过 $AD$ 棱的路径。
+
+由于 $\triangle ADB$ 与 $\triangle ADC$ 是斜边相同的等腰直角三角形，因此 $ABDC$ 是正方形（图 4-5），而 $MN$ 是对边中点的连线，所以这时 $MN=a$。
+
+(ii) 跨过 $BD$ 棱的路径。
+
+这时 $BN$ 是正三角形 $BCD$ 的高，因此有 $BN=\dfrac{\sqrt{3}}{2}a$，且 $\angle MBN=90^\circ+30^\circ=120^\circ$，又 $BM=\dfrac{1}{2}a$。在 $\triangle MBN$ 中，由余弦定理，
+\[
+\begin{aligned}
+MN^2 &= BN^2+MB^2-2BN \cdot MB\cos 120^\circ \\
+     &= \frac{3}{4}a^2+\frac{1}{4}a^2-2 \cdot \frac{\sqrt{3}}{2}a \cdot \frac{1}{2}a \cdot \left(-\frac{1}{2}\right) \\
+     &= \left(1+\frac{\sqrt{3}}{4}\right)a^2,
+\end{aligned}
+\]
+即这时 $MN=\dfrac{1}{2}\sqrt{4+\sqrt{3}}a>a$。
+
+(iii) 跨过 $BC$ 棱的路径。
+
+由于 $\triangle ABC$ 与 $\triangle BCD$ 均为正三角形，因此 $ABDC$ 是菱形。易知 $MN$ 等于菱形的边长，即这时 $MN=a$。
+
+(iv) 跨过 $AC$ 棱的路径。
+
+类似于 (ii) 的讨论，可知这时的
+\[
+MN=\frac{1}{2}\sqrt{4+\sqrt{3}}a>a.
+\]
+
+综上讨论可知，本题的最短线有两条，一条是过棱 $AD$ 的中点，另一条是过棱 $BC$ 的中点。最短线的长为 $a$。
+
+对于多面体表面上两点的最短线，以及圆柱、圆锥等侧面上两点的最短线，都可以用本例的方法来确定。即把这些几何体的表面沿棱（或母线）剪开，摊成平面；找出所有的“相对短的路线”的走法，从中确定出最短线。
+
+\textbf{定理 2}\quad 定点 $A$ 到定直线 $l$ 上的最短线，是由 $A$ 点所引 $l$ 的垂线段 $AD$。（这里 $D$ 是垂足，见图 4-6。）
+
+这也是一个十分简单然而很有用处的定理。
+
+\textbf{[例 4]}\quad 已知 $\triangle ABC$，试确定由顶点 $A$ 到 $BC$ 边上的最短线。
+
+\zxswfig{0.85}{figures/loc_p0070_173_386.png}{}
+
+本例不能简单地回答说，所求的最短线就是 $\triangle ABC$ 的由顶点 $A$ 引 $BC$ 边的高线，因为并不是对所有的三角形，高线足都在 $BC$ 边上。因此，要根据 $\triangle ABC$ 的不同形状，进行细致的讨论。
+
+\textbf{解}\quad (i) 若 $\triangle ABC$ 的 $\angle B$ 和 $\angle C$ 均为锐角，则由 $A$ 点引出的高线足在 $BC$ 边上，由定理 2 可知，$A$ 点到 $BC$ 边上的最短线就是高 $AD$（图 4-7(i)）。
+
+(ii) 若 $\angle B$、$\angle C$ 中有一个为直角。这时，最短线是与高重合的直角边（图 4-7(ii) 的 $AB$）。
+
+(iii) 若 $\angle B$、$\angle C$ 中有一个为钝角。这时，由顶点 $A$ 引出的高在三角形外，垂足 $D$ 点已不在 $BC$ 边上。这时，所求的最短线显然是 $AB$、$AC$ 中较短的一条（图 4-7(iii) 中的 $AB$）。
+
+例 4 可以看作是定理 2 的推论。它的实用性比定理 2 要强。
+
+\textbf{[例 5]}\quad 在已知 $\triangle ABC$ 内作内接矩形 $DEMN$，使一边 $DE$ 在最大边 $BC$ 上，顶点 $M$、$N$ 分别在 $AC$、$AB$ 上。试确定矩形 $DEMN$ 的位置，使对角线 $DM$ 的长最小。
+
+\textbf{解}\quad 设 $DEMN$ 是 $\triangle ABC$ 内的任一个内接矩形。现在将矩形 $DEMN$ 沿 $BC$ 边平行移动，并使 $D$ 点与 $B$ 点重合，得到矩形 $BE'M'N'$（如图 4-8(i)）。若 $CM'$ 与 $BN'$ 的延长线交于 $A'$ 点，连结 $AA'$，因为 $N'M \parallel BC$，所以
+\[
+\frac{AM}{AC}=\frac{NM}{BC}=\frac{N'M'}{BC}=\frac{A'M'}{A'C}.
+\]
+于是 $A'A \parallel M'M \parallel BC$。
+
+\zxswfig{0.72}{figures/part03_fig4_8.png}{}
+
+这就是说，$A'$ 点是过 $A$ 作 $BC$ 的平行线与过 $B$ 作 $BC$ 的垂线的交点。即 $A'$ 点是一个与矩形 $DEMN$ 位置变动无关的固定点，从而线段 $CA'$ 也是一条有固定位置的线段。而平移后所得矩形 $BE'M'N'$ 的顶点 $M'$ 在线段 $CA'$ 上。因此，使对角线 $DM$ 最小时矩形 $DEMN$ 的位置，只需确定出由定点 $B$ 到定线段 $CA'$ 的最短线的位置。由于 $\angle A'BC=90^\circ$，从而 $\angle BCA'$ 与 $\angle BA'C$ 均为锐角。由例 4 可知，最短线是 $B$ 到 $CA'$ 的垂线。由此可以得到，使对角线 $DM$ 最小的矩形 $DEMN$ 的位置的具体作法如下：
+
+过 $B$ 点作 $BC$ 的垂线，过 $A$ 点作 $BC$ 的平行线，得交点 $A'$。连结 $A'C$。过 $B$ 作 $A'C$ 的垂线 $BM'$，垂足为 $M'$。过 $M'$ 作 $BC$ 的平行线，交 $AB$、$AC$ 于 $N$、$M$ 点。则矩形 $DEMN$ 即为所求。
+
+本例采用将图形平移的办法，从而借助于最短线的知识将问题解决。乍看起来，本题的思路曲折，得来不易。但只要细细想一想，这里的思路也是很“顺理成章”的。因为当我们对一个变动图形进行研究时，总是设法把有关图形“移动”到“特殊”位置上，也就是“移动”到便于考察的位置上去研究。当然，如何进行“移动”，要根据具体问题作具体分析。
+
+\textbf{[例 6]}\quad 一条笔直的公路 $l$ 穿过草地，$A$、$B$ 两个居民点位于公路两侧（图 4-9）。某人驾车从 $A$ 地到 $B$ 地去，已知车子在公路上的速度是草地上的速度的 $2$ 倍。问他应以怎样的路线行驶，行车所用的时间最少？
+
+\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.28}{figures/p0072_667_535.png}{图 4-9}
+\end{minipage}
+
+\textbf{解}\quad 虽然从 $A$ 地到 $B$ 地的最短线是线段 $AB$。但是由于草地上的车速较慢，如利用一段公路，即使路途长了，而时间有可能会缩短。不妨假设某人从 $A$ 地出发由 $P'$ 点上公路，然后从 $Q'$ 点离开公路往 $B$ 地，即行车路线是图 4-10(i) 中的折线 $AP'Q'B$。而车子在 $P'Q'$ 上的速度是 $AP'$、$BQ'$ 上速度的二倍。
+
+设想把公路 $l$ 向下平移，即过 $B$ 作 $BE \parallel l$。再过 $P'$ 作 $P'R' \parallel BQ'$，即得 $P'Q'=BR'$、$P'R'=BQ'$。这时，车子相当于行驶在折线 $AP'R'B$ 上，其中在 $R'B$ 上的速度是折线 $AP'R'$ 上的二倍。不难看出，要使途中时间最少，只须 $AP'+P'R'+\dfrac{1}{2}BR'$ 最小。
+
+\zxswfig{0.82}{figures/loc_p0073_105_086.png}{图 4-10}
+
+过 $B$ 作 $\angle EBF=30^\circ$，过 $R'$ 作 $R'D' \perp BF$。由 $\sin 30^\circ=\dfrac{1}{2}$，所以 $R'D'=\dfrac{1}{2}BR'$。从而只须确定使折线 $AP'R'D'$ 最短就行了。也就是要确定从定点 $A$ 到定射线 $BF$ 的最短线。于是，不难根据例 4 得到本题的解答如下：
+
+过 $B$ 点作 $BE \parallel l$。再过 $B$ 作射线 $BF$，使 $\angle EBF=30^\circ$，由 $A$ 点作 $BF$ 的垂线 $AD$，垂足为 $D$ 点。
+
+(i) 若垂足 $D$ 在射线 $BF$ 上（图 4-10(i)），设 $AD$ 与 $l$ 的交点为 $P$，过 $B$ 作 $AD$ 的平行线交 $l$ 于 $Q$ 点。则时间最少的路线为 $APQB$。
+
+(ii) 若垂足 $D$ 落在射线 $BF$ 的反向延长线上（图 4-10(ii)），类似于例 4 可知，时间最少的路线为线段 $AB$。
+
+本例虽然也可以用代数方法来解，但不如几何方法简单。这里仅仅根据简单的逻辑推理和几何作图，就准确地得到了问题的解答，省去了代数方法所需要的很多计算。
+
+如果题目中的条件“公路上的速度是草地上的速度的二倍”，改为“公路上的速度是草地上的速度的 $\dfrac{n}{m}$ 倍（其中 $m>n$，$m$、$n$ 均是整数）”，仍然可用几何法来解。只需在上述解答中相应地把“作 $\angle EBF=30^\circ$”，改为“作 $\angle EBF=\alpha$，使 $\sin\alpha=\dfrac{n}{m}$”就行了。
+
+例 6 中，(i) 的结果很具有启发性，即在运动过程中有两种不同的速度时，耗时最少的路线不一定是最短线，而是一条折线（或曲线）。习惯上，这种耗时最少的线称为短时线，或称最速降线。例 6 是最简单的最速降线问题。
+
+\textbf{[例 7]}\quad 过 $\triangle ABC$ 的顶点 $A$ 作一直线 $l$，使顶点 $B$、$C$ 到 $l$ 的距离之和最大，并求最大值。
+
+\textbf{解}\quad 假设直线 $l$ 与 $BC$ 边相交，交点为 $D$。设 $B$、$C$ 到 $l$ 的垂线足为 $M$、$N$。则
+\[
+\begin{aligned}
+\triangle ABC\text{ 的面积} &= \triangle ABD\text{ 的面积}+\triangle ACD\text{ 的面积} \\
+&= \frac{1}{2}BM \times AD+\frac{1}{2}CN \times AD.
+\end{aligned}
+\]
+记 $\triangle ABC$ 的面积为 $\Delta$，上式可写为
+\[
+BM+CN=\frac{2\Delta}{AD}.
+\]
+
+这里，$\Delta$ 是定值。因此，要使 $BM+CN$ 最大，只需使 $AD$ 最小。于是，问题变为求 $A$ 点到 $BC$ 边的最短线了。但这不是问题的全部，因为直线 $l$ 在变动时，还可能出现与 $BC$ 边不相交的情况。
+
+为了研究 $l$ 与 $BC$ 不相交的情况，延长 $BA$ 到 $B'$，使 $AB'=AB$，连结 $B'C$（见图 4-11，请注意：这里 $\triangle AB'C$ 的面积也等于 $\Delta$）。这时易见，直线 $l$ 变动时有两种情况：$l$ 或者与 $BC$ 边相交，或者与 $B'C$ 边相交。
+
+\zxswfigpair{figures/p0075_247_108.png}{图 4-11}{figures/p0075_484_106.png}{图 4-12}
+
+另一方面，就 $\triangle ABC$ 来说，$A$ 角也有三种可能，即 $A$ 角为钝角、锐角、直角。现在分别讨论如下：
+
+(i) 设 $\triangle ABC$ 的 $A$ 角为钝角（图 4-11）。
+
+若直线 $l$ 与 $BC$ 边相交。由于这时 $\triangle ABC$ 的 $B$、$C$ 角均为锐角，由例 4 可知，当 $AD$ 是 $BC$ 边上的高时，$AD$ 最小。这时 $B$、$C$ 点到 $l$ 的距离和达到最大。最大值为
+\[
+BM+CN=\frac{2\Delta}{AD}=\frac{BC \times AD}{AD}=BC.
+\]
+
+若直线 $l$ 与 $B'C$ 边相交，设交点为 $D'$（图 4-12）。作 $B'M' \perp l$。由于 $AB=AB'$，易知 $B'M'=BM$。从而有
+\[
+\begin{aligned}
+BM+CN &= B'M'+CN \\
+      &= \frac{2\triangle AB'C\text{ 的面积}}{AD'}=\frac{2\Delta}{AD'}.
+\end{aligned}
+\]
+这时，要使 $BM+CN$ 最大，只须 $AD'$ 最小，即要确定 $A$ 点到 $B'C$ 边上的最短线。但这时由于
+\[
+\angle AB'C+\angle ACB'=\angle BAC=\text{钝角},
+\]
+因此，$\angle AB'C$ 与 $\angle ACB'$ 有可能均为锐角，也有可能其中有一个角是钝角或直角。于是，根据例 4 可知，最短线 $AD'$，或者是 $\triangle AB'C$ 的 $B'C$ 边上的高（若 $\angle AB'C$ 与 $\angle ACB'$ 均为锐角），或者是 $AC$、$AB'$ 中较短的一条（若 $\angle AB'C$ 与 $\angle ACB'$ 中有一个角为钝角或直角）。但在这两种情况下，点 $B'$、$C$ 到 $l$ 的距离和 $B'M'+CN$ 均不超过 $B'C$。
+
+在 $\triangle ABC$ 与 $\triangle AB'C$ 中，$AC=AC$，$AB=AB'$，且 $\angle BAC$ 是钝角，从而 $\angle BAC>\angle B'AC$，所以 $BC>B'C$。于是得到
+
+若 $\triangle ABC$ 的角 $A$ 是钝角，则所求的直线 $l$ 垂直于 $BC$。而 $BM+CN$ 的最大值是 $BC$。
+
+在上面的讨论中，把 $B$ 点与 $B'$ 点交换位置后，显然得到：
+
+(ii) 若 $\triangle ABC$ 的 $A$ 角是锐角，则所求的直线 $l$ 垂直于 $B'C$。或者说，$l$ 垂直于 $\triangle ABC$ 的 $BC$ 边上的中线 $AE$（图 4-13，显然，$AE$ 是 $\triangle BB'C$ 的中位线）。而 $BM+CN$ 的最大值是 $B'C$ 的长，或者说是中线 $AE$ 长的两倍。
+
+\zxswfigpair{figures/p0076_300_486.png}{图 4-13}{figures/p0076_545_498.png}{图 4-14}
+
+(iii) 若 $\triangle ABC$ 的 $A$ 角是直角，这时易证 $\triangle ABC$ 与 $\triangle AB'C$ 全等，即有 $BC=B'C$。因此所求的直线 $l$ 有两条：一条垂直于 $BC$，另一条垂直于中线 $AE$。而 $BM+CN$ 的最大值是斜边 $BC$ 的长，或者说是斜边中线 $AE$ 长的两倍（图 4-14，显然这时 $BC=2AE$）。
+
+本例的答案中出现三种情况这一事实，应引起读者充分注意。在几何极值问题中，由于问题大都和图形有关，因此有较强的直观性。直观本是个好东西，它可以提供形象，开阔思路，作出模拟，启发推理，帮助找出问题的解答。然而，解题中
+
+% <<<PART_END>>>

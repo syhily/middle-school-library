@@ -1,0 +1,99 @@
+% PART_START_P1
+\definecolor{zxswcovbgA}{HTML}{1F4D4A}
+\definecolor{zxswcovpanelA}{HTML}{153936}
+\definecolor{zxswcovcreamA}{HTML}{F5F0E1}
+\definecolor{zxswcovgoldA}{HTML}{D8B56D}
+\definecolor{zxswcovmintA}{HTML}{8FC8BC}
+\definecolor{zxswcovamberA}{HTML}{E8A24A}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      % 深青绿底色与双线复古边框（呼应原书灰绿封面与深色图版）
+      \fill[zxswcovbgA] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovgoldA, line width=1pt] (14,14) rectangle (354.5,507.57);
+      \draw[zxswcovgoldA, line width=0.4pt, opacity=0.75] (18,18) rectangle (350.5,503.57);
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11bp}{14bp}\selectfont, text=zxswcovcreamA] at (184.25,483)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldA, line width=0.8pt] (64,483) -- (96,483);
+      \draw[zxswcovgoldA, line width=0.8pt] (272.5,483) -- (304.5,483);
+      \fill[zxswcovgoldA] (60,483) -- (63,480) -- (66,483) -- (63,486) -- cycle;
+      \fill[zxswcovgoldA] (302.5,483) -- (305.5,480) -- (308.5,483) -- (305.5,486) -- cycle;
+
+      % 深色圆角图版（呼应原书封面网格曲线图版）
+      \fill[zxswcovpanelA, rounded corners=12bp] (44,236) rectangle (324.5,448);
+      \draw[zxswcovgoldA, line width=0.6pt, opacity=0.8, rounded corners=9bp]
+        (49,241) rectangle (319.5,443);
+
+      % 图版内：矩阵对策混合策略期望支付图解（下包络线与 maxmin 均衡点）
+      \begin{scope}[shift={(66.25,296)}]
+        % 背景网格
+        \draw[zxswcovmintA, opacity=0.16, line width=0.5pt]
+          (12,24) grid[xstep=53, ystep=31] (224,117);
+        % 坐标轴
+        \draw[zxswcovcreamA, line width=0.8pt, -{Stealth[length=4bp]}] (12,24) -- (234,24);
+        \draw[zxswcovcreamA, line width=0.8pt, -{Stealth[length=4bp]}] (12,24) -- (12,125);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcreamA] at (4,121) {$E$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcreamA] at (240,24) {$p$};
+        \node[font=\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamA] at (7,16) {$0$};
+        \node[font=\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamA] at (224,16) {$1$};
+        \draw[zxswcovcreamA, line width=0.7pt] (224,21.5) -- (224,26.5);
+
+        % 三条纯策略下的期望支付直线
+        \draw[zxswcovcreamA, line width=0.95pt] (12,110) -- (224,42);
+        \draw[zxswcovcreamA, line width=0.95pt] (12,38) -- (224,110);
+        \draw[zxswcovmintA, line width=0.95pt] (12,54) -- (224,72);
+
+        % 直线标号
+        \node[font=\fontsize{9.5bp}{11bp}\selectfont, text=zxswcovcreamA] at (21,120) {$\beta_1$};
+        \node[font=\fontsize{9.5bp}{11bp}\selectfont, text=zxswcovcreamA] at (207,120) {$\beta_2$};
+        \node[font=\fontsize{9.5bp}{11bp}\selectfont, text=zxswcovmintA] at (233,74) {$\beta_3$};
+
+        % 下包络线（加粗金色）
+        \draw[zxswcovgoldA, line width=1.8pt] (12,38) -- (84.52,58.51) -- (149.81,64.38) -- (224,42);
+
+        % maxmin 最优点投影与标注
+        \draw[zxswcovamberA, dashed, line width=0.75pt] (149.81,64.38) -- (149.81,24);
+        \draw[zxswcovamberA, line width=0.7pt] (146.8,24) -- (146.8,28) (152.8,24) -- (152.8,28);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovamberA] at (149.81,15.5) {$p^*$};
+        \fill[zxswcovamberA] (149.81,64.38) circle (3.1bp);
+        \draw[zxswcovcreamA, line width=0.8pt] (149.81,64.38) circle (3.1bp);
+
+        \node[font=\heiti\fontsize{8.5bp}{11bp}\selectfont, text=zxswcovamberA] at (118,97) {对策值\ $V$};
+        \draw[zxswcovamberA, line width=0.7pt, -{Stealth[length=3.5bp]}] (130,92) -- (147,68);
+      \end{scope}
+
+      % 图版下方矩阵对策值公式饰带
+      \draw[zxswcovgoldA, line width=0.5pt, opacity=0.65] (58,215) -- (96,215);
+      \draw[zxswcovgoldA, line width=0.5pt, opacity=0.65] (272.5,215) -- (310.5,215);
+      \node[font=\fontsize{10.5bp}{14bp}\selectfont, text=zxswcovgoldA] at (184.25,215)
+        {$V=\max\limits_{X}\min\limits_{Y}\,X^{\mathrm{T}}AY$};
+
+      % 作者、书名、出版社（沿用原书封面次序）
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovcreamA] at (184.25,181)
+        {张\quad 盛\quad 开};
+
+      \node[font=\heiti\bfseries\fontsize{29bp}{36bp}\selectfont, text=zxswcovcreamA] at (184.25,139)
+        {矩阵对策初步};
+
+      \fill[zxswcovgoldA] (184.25,104) -- (188.25,100) -- (184.25,96) -- (180.25,100) -- cycle;
+      \draw[zxswcovgoldA, line width=0.7pt] (118,100) -- (172,100);
+      \draw[zxswcovgoldA, line width=0.7pt] (196.5,100) -- (250.5,100);
+
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovcreamA] at (184.25,58)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{矩阵对策初步}{张盛开}{上海教育出版社}
+
+\zxswfrontmatter
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P2

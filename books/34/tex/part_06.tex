@@ -1,0 +1,479 @@
+% <<<PART_START>>> book=33 part=part_06 pdf=129-152
+\[
+S_{6}=\frac{6}{8}\sin\frac{2}{6}\pi=\frac{3}{8}\sqrt{3},
+\]
+\[
+S_{3}=\frac{3}{8}\sin\frac{2}{3}\pi=\frac{3}{16}\sqrt{3},
+\]
+故 $S_{6}=2S_{3}$。
+
+\zxswsec{第八节\quad 标准圆内接四边形的面积}
+
+〔定理 1〕设 $ABCD$ 是标准圆 $S$ 的内接四边形，则
+\[S_{\text{四边形}}=\frac{1}{2}AO(ab+cd)=\frac{1}{2}BD(ad+bc),\]
+其中 $a,b,c,d$ 的意义如图 3.18 所示。
+
+证明\quad 如图 3.18 所示，
+\[\begin{aligned}
+S_{\text{四边形}}&=S_{\triangle ABC}+S_{\triangle ADO}\\
+&=\frac{1}{2}\sin\angle OAB\sin\angle ABO\sin\angle BOA\\
+&\quad+\frac{1}{2}\sin\angle OAD\sin\angle ADO\sin\angle DOA,
+\end{aligned}\]
+因为 $\angle ABO+\angle ADO=\pi$，所以有
+\[\sin\angle ADO=\sin(\pi-\angle ABO)=\sin\angle ABO.\]
+故
+\[\begin{aligned}
+S_{\text{四边形}}&=\frac{1}{2}\sin\angle ABO(\sin\angle OAB\sin\angle BOA\\
+&\quad+\sin\angle OAD\sin\angle DOA)\\
+&=\frac{1}{2}AO(ab+cd).
+\end{aligned}\]
+同理可证
+\[S_{\text{四边形}}=\frac{1}{2}BD(bc+da).\]
+
+〔定理 2〕设标准圆内接四边形的边分别为 $a$、$b$、$c$、$d$，则它的面积
+\[S_{\text{四边形}}=\sqrt{(p-a)(p-b)(p-c)(p-d)},\]
+其中 $p=\dfrac{1}{2}(a+b+c+d)$。
+
+\zxswfigpair{figures/p0130_111_033.png}{图 3.18}{figures/p0130_558_033.png}{图 3.19}
+
+证明\quad 字母 $a$、$b$、$c$、$d$ 和角 $\angle 1$、$\angle 2$、$\angle 3$、$\angle 4$ 的意义如图 3.19 所示，有
+\[a=\sin\angle 1,\qquad b=\sin\angle 2,\qquad c=\sin\angle 3,\qquad d=\sin\angle 4.\]
+\[\begin{aligned}
+p&=\frac{1}{2}(a+b+c+d)\\
+&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3+\sin\angle 4),\\[4pt]
+p-a&=\frac{1}{2}(b+c+d-a)\\
+&=\frac{1}{2}(\sin\angle 2+\sin\angle 3+\sin\angle 4-\sin\angle 1)\\
+&=\sin\frac{\angle 2+\angle 3}{2}\cos\frac{\angle 2-\angle 3}{2}\\
+&\quad+\cos\frac{\angle 4+\angle 1}{2}\sin\frac{\angle 4-\angle 1}{2}\\
+&=\sin\frac{A}{2}\cos\frac{\angle 2-\angle 3}{2}+\cos\frac{C}{2}\sin\frac{\angle 4-\angle 1}{2}.
+\end{aligned}\]
+因为 $A+C=\pi$，$\dfrac{A}{2}+\dfrac{C}{2}=\dfrac{\pi}{2}$，所以 $\sin\dfrac{A}{2}=\cos\dfrac{C}{2}$。因此
+\[p-a=\sin\frac{A}{2}\left(\cos\frac{\angle 2-\angle 3}{2}+\sin\frac{\angle 4-\angle 1}{2}\right).\]
+同理可证
+\[\begin{aligned}
+p-b&=\frac{1}{2}(\sin\angle 1+\sin\angle 3+\sin\angle 4-\sin\angle 2)\\
+&=\sin\frac{\angle 1+\angle 4}{2}\cos\frac{\angle 1-\angle 4}{2}\\
+&\quad+\cos\frac{\angle 3+\angle 2}{2}\sin\frac{\angle 3-\angle 2}{2}\\
+&=\sin\frac{C}{2}\cos\frac{\angle 1-\angle 4}{2}+\cos\frac{A}{2}\sin\frac{\angle 3-\angle 2}{2}\\
+&=\sin\frac{C}{2}\left(\cos\frac{\angle 1-\angle 4}{2}+\sin\frac{\angle 3-\angle 2}{2}\right),
+\end{aligned}\]
+\[\begin{aligned}
+p-c&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 4-\sin\angle 3)\\
+&=\sin\frac{\angle 1+\angle 4}{2}\cos\frac{\angle 1-\angle 4}{2}\\
+&\quad+\cos\frac{\angle 2+\angle 3}{2}\sin\frac{\angle 2-\angle 3}{2}\\
+&=\sin\frac{C}{2}\left(\cos\frac{\angle 1-\angle 4}{2}-\sin\frac{\angle 3-\angle 2}{2}\right),
+\end{aligned}\]
+\[\begin{aligned}
+p-d&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3-\sin\angle 4)\\
+&=\sin\frac{\angle 2+\angle 3}{2}\cos\frac{\angle 2-\angle 3}{2}\\
+&\quad+\cos\frac{\angle 1+\angle 4}{2}\sin\frac{\angle 1-\angle 4}{2}\\
+&=\sin\frac{A}{2}\left(\cos\frac{\angle 2-\angle 3}{2}-\sin\frac{\angle 4-\angle 1}{2}\right).
+\end{aligned}\]
+因此
+\[\begin{aligned}
+&(p-a)(p-b)(p-c)(p-d)\\
+&\quad=\sin^{2}\frac{A}{2}\sin^{2}\frac{C}{2}\left(\cos^{2}\frac{\angle 2-\angle 3}{2}-\sin^{2}\frac{\angle 4-\angle 1}{2}\right)\\
+&\qquad\times\left(\cos^{2}\frac{\angle 1-\angle 4}{2}-\sin^{2}\frac{\angle 3-\angle 2}{2}\right)\\
+&\quad=\frac{1}{4}\left(2\sin\frac{A}{2}\sin\frac{C}{2}\right)^{2}\cos\frac{(\angle 2-\angle 3)+(\angle 4-\angle 1)}{2}\\
+&\qquad\times\cos\frac{(\angle 2-\angle 3)-(\angle 4-\angle 1)}{2}\\
+&\qquad\times\cos\frac{(\angle 1-\angle 4)+(\angle 3-\angle 2)}{2}\\
+&\qquad\times\cos\frac{(\angle 1-\angle 4)-(\angle 3-\angle 2)}{2}\\
+&\quad=\frac{1}{4}\left(2\sin\frac{A}{2}\cos\frac{A}{2}\right)^{2}\cos\frac{(\angle 2+\angle 4)-(\angle 1+\angle 3)}{2}\\
+&\qquad\times\cos\frac{(\angle 1+\angle 2)-(\angle 3+\angle 4)}{2}\\
+&\qquad\times\cos\frac{(\angle 1+\angle 3)-(\angle 2+\angle 4)}{2}\\
+&\qquad\times\cos\frac{(\angle 1+\angle 2)\zxswerrata{=}{此处“$=$”系“$-$”之误植。}(\angle 3+\angle 4)}{2}\\
+\end{aligned}\]
+\[\begin{aligned}
+&\quad=\frac{1}{4}\sin^{2}A\left[\cos\frac{(\angle 2+\angle 4)-(\angle 1+\angle 3)}{2}\right.\\
+&\qquad\left.\times\cos\frac{(\angle 1+\angle 2)-(\angle 3+\angle 4)}{2}\right]^{2}\\
+&\quad=\frac{1}{16}\sin^{2}A[\cos(\angle 4-\angle 1)+\cos(\angle 2-\angle 3)]^{2}\\
+&\quad=\frac{1}{16}\sin^{2}A[\cos(\angle 4-\angle 1)\zxswerrata{+\cos A}{据下页首行及下一步展开，此处应为“$-\cos C$”。}\\
+&\qquad+\cos(\angle 2-\angle 3)-\cos A]^{2}
+\end{aligned}\]
+\[\begin{aligned}
+&\quad=\frac{1}{16}\sin^{2}A[\cos(\angle 4-\angle 1)-\cos C\\
+&\qquad+\cos(\angle 2-\angle 3)-\cos A]^{2}\\
+&\quad=\frac{1}{4}\sin^{2}A\left\{\frac{1}{2}[\cos(\angle 4-\angle 1)-\cos(\angle 4+\angle 1)]\right.\\
+&\qquad\left.+\frac{1}{2}[\cos(\angle 2-\angle 3)-\cos(\angle 2+\angle 3)]\right\}^{2}\\
+&\quad=\frac{1}{4}\zxswerrata{\sin^{3}A}{“3”系“2”之误植（原书下一行亦同，应为平方）。}(\sin\angle 1\sin\angle 4+\sin\angle 2\sin\angle 3)^{2}\\
+&\quad=\left(\frac{1}{2}\sin A\sin\angle 1\sin\angle 4+\frac{1}{2}\sin A\sin\angle 2\sin\angle 3\right)^{2}\\
+&\quad=\left(\frac{1}{2}\sin A\sin\angle 1\sin\angle 4+\frac{1}{2}\sin C\sin\angle 2\sin\angle 3\right)^{2}\\
+&\quad=(S_{\triangle ABD}+S_{\triangle CBD})^{2}=(S_{\text{四边形}})^{2},
+\end{aligned}\]
+故
+\[S_{\text{四边形}}=\sqrt{(p-a)(p-b)(p-c)(p-d)}.\]
+
+\zxswchapter{4\quad 反三角函数}
+
+运用三角函数进行实际计算时，一般可以归结为互为相反的两个问题，第一个是已知角求它的三角函数值；第二个是已知三角函数值而反求其角。第一个问题在前三章已经进行了讨论，第二个问题就是本章要研究的反三角函数的问题。
+
+\zxswsec{第一节\quad 互为反函数的图象}
+
+我们知道，在研究两个变量 $x$ 和 $y$ 的函数关系时，可以根据问题的需要，选定其中一个为自变量，则另一个就是此自变量的函数。例如，若选定 $x$ 是自变量，则 $y$ 是 $x$ 的函数，一般记为 $y=f(x)$；若选定 $y$ 是自变量，则 $x$ 是 $y$ 的函数，一般记为 $x=\varphi(y)$。我们称 $f(x)$ 是直接函数，而 $\varphi(y)$ 称为函数 $f(x)$ 的反函数。
+
+习惯上，常常用字母 $x$ 和 $y$ 分别表示自变量和函数。为此，可将函数 $x=\varphi(y)$ 改写成函数 $y=\varphi(x)$ 的形式。在这里，虽然字母 $x$ 和 $y$ 所表示的意义有了改变，但表示函数的字母“$\varphi$”没有改变，因此，$x=\varphi(y)$ 和 $y=\varphi(x)$ 所表示的是同一个函数关系。
+
+例如，设 $y=ax+b$ 和 $y=x^{2}$ 是两个直接函数，则它们的反函数分别是 $x=\dfrac{1}{a}(y-b)$ 和 $x=\pm\sqrt{y}$，或按习惯把它们分别写成 $y=\dfrac{1}{a}(x-b)$ 和 $y=\pm\sqrt{x}$ 的形式。
+
+根据它们的定义可以想到，直接函数和反函数间是有一定关系的，这种关系反映到它们的图象上也必有一定的联系。在这一节里，我们先讨论它们的图象间的关系。
+
+如图 4.1 所示，在直角坐标系里，直接函数 $y=f(x)$ 和反函数 $y=\varphi(x)$ 的图象是关于直线 $y=x$ 对称的。事实上，设 $M(a,b)$ 是函数 $y=f(x)$ 的图象上的任一点，则 $b=f(a)$；因而 $a=\varphi(b)$，于是在 $y=\varphi(x)$ 的图象上必有一点 $M'(b,a)$ 与之对应，连接 $MM'$，设它与直线 $y=x$ 相交于点 $N$。易证，$\mathrm{Rt}\triangle ONM\cong\mathrm{Rt}\triangle ONM'$，因此，直线 $y=x$ 垂直平分线段 $MM'$，从而点 $M$ 和 $M'$ 关于直线 $y=x$ 是对称的。类似的，我们可以证明，对于反函数 $y=\varphi(x)$ 的图象上的任一点，在直接函数 $y=f(x)$ 的图象上也必有一点与之对应，它们关于直线 $y=x$ 也是对称的。这就证明了，直接函数 $y=f(x)$ 和它的反函数 $y=\varphi(x)$ 的图象关于直线 $y=x$ 是对称的。
+
+\zxswfigpair{figures/p0135_074_616.png}{图 4.1}{figures/p0135_513_625.png}{图 4.2}
+
+图 4.2 是函数 $y=ax+b$ 及其反函数 $y=\dfrac{1}{a}(x-b)$ 的图象。
+
+图 4.3 是函数 $y=x^{2}$ 及其反函数 $y=\pm\sqrt{x}$ 的图象。
+
+\zxswfig{0.52}{figures/p0136_230_098.png}{图 4.3}
+
+根据直接函数和反函数的定义，在极坐标系里，对于直接函数 $\rho=f(\theta)$ 的图象上的每一点 $M(\rho,\theta)$，在反函数 $\rho=\varphi(\theta)$ 的图象上必有一点 $M'(\theta,\rho)$ 与之对应，其极径等于 $\theta$ 个长度单位，而极角等于 $\rho$ 弧度。
+
+我们可以用阿基米德螺线 $\rho=\theta$ 作出这样的对应点，对于这样的点，我们也称它们是关于螺线 $\rho=\theta$ 对称的。显然，当 $\rho>0,\theta>0$ 时，只用正螺线那一个分支就够了；当 $\rho$ 和 $\theta$ 为任意实数时，可以先用正螺线作出相应的对称点，再用负螺线作出另外的对称点；或者根据螺线 $\rho=\theta$ 的图象关于通过极点且垂直于极轴的直线的对称性，作出另外的对称点，这些对称点的集合就是反函数 $\rho=\varphi(\theta)$ 的图象。
+
+\zxswwrapr{0.42}{figures/p0137_483_078.png}{图 4.4}如图 4.4 所示，设 $M$ 是直接函数 $\rho=f(\theta)$ 的图象上的一点，它的极坐标为 $(\rho,\theta)$，首先作出以极点为圆心，以点 $M$ 的极径 $\rho$ 为半径的圆，与螺线 $\rho=\theta$ 交于点 $A$，因为点 $A$ 在螺线 $\rho=\theta$ 上，所以它的极径和极角在数值上相等，于是点 $M$ 的对称点 $M'$ 必在射线 $OA$ 上。设点 $M$ 的极径与螺线 $\rho=\theta$ 交于点 $B$，则 $B$ 点的极径和极角在数值上相等。所以，以极点为圆心，以 $OB$ 为半径的圆弧与射线 $OA$ 的交点 $M'$ 就是所求的点 $M$ 的对称点。这是因为它的极径等于 $\theta$ 个长度单位，而极角等于 $\rho$ 弧度。所有这样的对称点的集合，就是反函数 $\rho=\varphi(\theta)$ 的图象。
+
+综上所述，直接函数 $\rho=f(\theta)$ 和反函数 $\rho=\varphi(\theta)$ 的图象是关于螺线 $\rho=\theta$ 对称的。根据这种对称性就可以由直接函数的图象作出它的反函数的图象。
+
+\zxswsec{第二节\quad 反正弦}
+
+在区间 $-\infty<x<+\infty$ 内，对于正弦 $y=\sin x$ 的任何一个值，总对应着自变量 $x$ 的无数多个值，就是说，对于值 $y=\sin x=m$ 不能求得唯一的一个 $x$ 值。根据函数单值性的要求，在区间 $-\infty<x<+\infty$ 内，由正弦 $y=\sin x$ 不能得到反函数。如图 4.5 所示，在正弦 $y=\sin x$ 中，若 $x=\dfrac{\pi}{6}$，就得到唯一确定的值 $\dfrac{1}{2}$；反之，当 $y=\dfrac{1}{2}$ 时，角 $x$ 的值就不唯一，它的值是 $x=2k\pi+\dfrac{\pi}{6}$ 或 $x=2k\pi+\dfrac{5}{6}\pi$，其中 $k$ 为整数。
+
+为了克服上述这种多值对应的困难，我们就不能对任意的角 $x$ 进行研究，而应该在正弦函数 $y=\sin x$ 的任何一个单调区间内去求它的反函数。
+
+我们知道，正弦函数 $y=\sin x$ 在单调区间 $\left[2k\pi-\dfrac{\pi}{2},2k\pi+\dfrac{\pi}{2}\right]$ 内由 $-1\nearrow1$，在单调区间 $\left[2k\pi+\dfrac{\pi}{2},2k\pi+\dfrac{3}{2}\pi\right]$ 内由 $1\searrow-1$。在每一个这样的单调区间内都有反函数。显然，这样的区间有无数多个，究竟选取哪个区间最合适呢？我们考虑这样的区间应该满足下面的三个条件：
+
+\zxswfig{0.38}{figures/p0138_064_128.png}{图 4.5}
+
+(1) 在这个区间内变量 $x$ 和 $y$ 应是单值对应的；
+
+(2) 在这个区间内能反应出正弦 $y=\sin x$ 从 $-1$ 到 $1$ 的全部变化情况；
+
+(3) 在这个区间内应包含经常用的锐角区间 $\left[0,\dfrac{\pi}{2}\right]$。
+
+可见，选定区间 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 是合适的。
+
+〔定义〕函数 $y=\sin x$ 在闭区间 $-\dfrac{\pi}{2}\leqslant x\leqslant\dfrac{\pi}{2}$ 上的反函数，称为反正弦函数，简称反正弦，记作
+\[x=\arcsin y.\]
+在这里 $y$ 是自变量，它取值于区间 $[-1,1]$；$x$ 是 $y$ 的函数，它取值于区间 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$。
+
+习惯上，常用 $x$ 表示自变量，$y$ 表示因变量。因此，我们用符号 $y=\arcsin x$ 来表示反正弦。它的定义域是 $[-1,1]$，值域是 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$。这样一来，对于 $x$ 从 $-1$ 到 $1$ 的每一个确定的值，$y$ 就表示从 $-\dfrac{\pi}{2}$ 到 $\dfrac{\pi}{2}$ 中的正弦等于 $x$ 的一个确定的值。
+
+根据反正弦的定义，显然有，
+\[\sin(\arcsin x)=x,\]
+\[-\frac{\pi}{2}\leqslant\arcsin x\leqslant\frac{\pi}{2},\quad |x|\leqslant1.\]
+下面我们来证明 $y=\arcsin x$ 是奇函数。
+
+因为
+\[\sin[\arcsin(-x)]=-x,\]
+\[\sin[-\arcsin x]=-\sin(\arcsin x)=-x,\]
+所以
+\[\sin[\arcsin(-x)]=\sin(-\arcsin x).\]
+根据反正弦的定义，有
+\[\begin{gathered}
+-\frac{\pi}{2}\leqslant\arcsin(-x)\leqslant\frac{\pi}{2},\\
+-\frac{\pi}{2}\leqslant\arcsin x\leqslant\frac{\pi}{2},\\
+-\frac{\pi}{2}\leqslant-\arcsin x\leqslant\frac{\pi}{2}.
+\end{gathered}\]
+但在区间 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 内，正弦等于 $-x$ 的值只有一个。故
+\[\arcsin(-x)=-\arcsin x.\]
+
+\zxswfig{0.50}{figures/p0139_253_597.png}{图 4.6}
+
+我们可以用第一节讨论的方法，作出函数 $y=\arcsin x$ 在极坐标系中的图象。
+
+如图 4.6 所示，图象的右支可以由作关于螺线 $\rho=\theta$ 的对称点的集合得到；因为 $\arcsin x$ 是奇函数，所以其图象的左支可以将右支作关于过极点且垂直于极轴的直线的对称变换得到。
+
+例\quad 求下列反正弦的值：
+
+(1) $\arcsin 1$；\qquad (2) $\arcsin\left(-\dfrac{\sqrt{3}}{2}\right)$。
+
+解\quad (1) 在 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 上，$\dfrac{\pi}{2}$ 的正弦等于 $1$，因此
+\[\arcsin 1=\frac{\pi}{2}.\]
+(2) 锐角 $\dfrac{\pi}{3}$ 的正弦等于 $\dfrac{\sqrt{3}}{2}$。因为
+\[\sin\left(-\frac{\pi}{3}\right)=-\sin\frac{\pi}{3}=-\frac{\sqrt{3}}{2},\]
+所以，在 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 上，$-\dfrac{\pi}{3}$ 的正弦等于 $-\dfrac{\sqrt{3}}{2}$，因此
+\[\arcsin\left(-\frac{\sqrt{3}}{2}\right)=-\frac{\pi}{3}.\]
+
+\zxswsec{第三节\quad 其他反三角函数}
+
+我们作类似于反正弦的讨论，可以给出反余弦、反正切和反余切的定义。
+
+〔定义〕余弦函数 $y=\cos x$ 在闭区间 $0\leqslant x\leqslant\pi$ 内的反函数，称为反余弦函数，简称反余弦，记作
+\[x=\arccos y.\]
+并按习惯记为 $y=\arccos x$，其定义域是 $[-1,1]$，值域是 $[0,\pi]$。
+
+正切函数 $y=\tg x$ 在开区间 $\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$ 内的反函数，称为反正切函数，简称反正切，记作
+\[x=\arctg y.\]
+并按习惯记为 $y=\arctg x$，其定义域是 $(-\infty,+\infty)$，值域是 $\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$。
+
+余切函数 $y=\ctg x$ 在开区间 $(0,\pi)$ 内的反函数，称为反余切函数，简称反余切，记作
+\[\zxswerrata{x=\arcctg x}{右端自变量“$x$”系“$y$”之误植。}.\]
+并按习惯记为 $y=\arcctg x$，其定义域是 $(-\infty,+\infty)$，值域是 $(0,\pi)$。
+
+根据定义，有
+
+(1) $\cos(\arccos x)=x$，
+\[\begin{gathered}0\leqslant\arccos x\leqslant\pi,\quad |x|\leqslant1.\end{gathered}\]
+
+(2) $\tg(\arctg x)=x$，
+\[\begin{gathered}-\frac{\pi}{2}<\arctg x<\frac{\pi}{2},\\-\infty<x<+\infty.\end{gathered}\]
+
+(3) $\ctg(\arcctg x)=x$，
+\[\begin{gathered}0<\arcctg x<\pi,\\-\infty<x<+\infty.\end{gathered}\]
+
+例 1\quad 求下列反余弦的值：
+
+(1) $\arccos 0$；\qquad (2) $\arccos\left(-\dfrac{1}{2}\right)$。
+
+解\quad (1) 从 $0$ 到 $\pi$ 余弦等于 $0$ 的值是 $\dfrac{\pi}{2}$。因此
+\[\arccos 0=\frac{\pi}{2}.\]
+(2) 余弦等于 $\dfrac{1}{2}$ 的锐角是 $\dfrac{\pi}{3}$，因为
+\[\cos\left(\pi-\frac{\pi}{3}\right)=-\cos\frac{\pi}{3}=-\frac{1}{2},\]
+所以在 $[0,\pi]$ 上余弦等于 $-\dfrac{1}{2}$ 的值是 $\pi-\dfrac{\pi}{3}=\dfrac{2}{3}\pi$。因此
+\[\arccos\left(-\frac{1}{2}\right)=\frac{2}{3}\pi.\]
+
+例 2\quad 求 $\arctg 1$ 的值。
+
+解\quad 在 $\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$ 上正切等于 $1$ 的值是 $\dfrac{\pi}{4}$。因此
+\[\arctg 1=\frac{\pi}{4}.\]
+
+\zxswfig{0.48}{figures/p0142_235_555.png}{图 4.7}
+
+我们可以用第一节讨论的方法，作出函数 $y=\arccos x$ 在极坐标系里的图象。
+
+如图 4.7 所示，图象的右支可以利用螺线 $\rho=\theta\geqslant0$ 作函数 $y=\cos x$ 的对称点的集合得到；它的左支利用螺线 $\rho=\theta\leqslant0$ 可以类似地得到。
+
+如图 4.8 和图 4.9 所示，类似的可以作出函数 $y=\arctg x$ 和 $y=\arcctg x$ 的图象。
+
+\zxswfig{0.50}{figures/p0143_228_273.png}{}
+
+\zxswfig{0.50}{figures/p0143_230_606.png}{图 4.9}
+
+\zxswsec{第四节\quad 反三角函数的基本关系公式}
+
+与三角函数间的关系一样，反三角函数间也是互相联系的，这种联系反映在下面几个公式中。
+
+\zxswsub{一\quad 同名关系}
+
+\[(1)\quad \sin(\arcsin x)=x,\tag{1}\]
+\[(2)\quad \cos(\arccos x)=x,\tag{2}\]
+\[(3)\quad \tg(\arctg x)=x,\tag{3}\]
+\[(4)\quad \ctg(\arcctg x)=x.\tag{4}\]
+
+\zxswsub{二\quad 异名关系}
+
+\[(1)\quad \cos(\arcsin x)=\sqrt{1-x^{2}},\tag{5}\]
+
+\zxswfig{0.55}{figures/p0144_218_530.png}{图 4.10}
+
+如图 4.10 所示，设 $x=OM$，则 $\arcsin x=\alpha$，而
+\[\cos(\arcsin x)=\cos\alpha=ON.\]
+因为 $\mathrm{Rt}\triangle AOM\cong\mathrm{Rt}\triangle BON$，所以 $ON=AM$。故
+\[\cos(\arcsin x)=\sqrt{1-x^{2}}.\]
+
+\[(2)\quad \sin(\arccos x)=\sqrt{1-x^{2}}.\tag{6}\]
+如图 4.10 所示，设 $ON=x$，则 $\arccos x=\alpha$，而
+\[\sin(\arccos x)=OM.\]
+故
+\[\sin(\arccos x)=\sqrt{1-x^{2}}.\]
+
+\[(3)\quad \ctg(\arctg x)=\frac{1}{x},\tag{7}\]
+如图 4.10 所示，设 $BP=x$，则 $\arctg x=\alpha$，而
+\[\ctg(\arctg x)=\ctg\alpha=AQ.\]
+因为 $\mathrm{Rt}\triangle OBP\backsim\mathrm{Rt}\triangle OAQ$，所以 $AQ=\dfrac{1}{BP}$。故
+\[\ctg(\arctg x)=\frac{1}{x}.\]
+
+\[(4)\quad \tg(\arcctg x)=\frac{1}{x},\tag{8}\]
+如图 4.10 所示，设 $AQ=x$，则 $\arcctg x=\alpha$，而
+\[\tg(\arcctg x)=\tg\alpha=BP.\]
+因此
+\[\tg(\arcctg x)=\frac{1}{x}.\]
+
+\zxswsub{三\quad 弦切间的关系}
+
+\[(1)\quad \tg(\arcsin x)=\frac{x}{\sqrt{1-x^{2}}},\tag{9}\]
+如图 4.11 所示，设 $OM=x$，则 $\arcsin x=-\alpha$，而
+\[\tg(\arcsin x)=\tg(-\alpha)=BP.\]
+因为 $\mathrm{Rt}\triangle BNO\backsim\mathrm{Rt}\triangle BPO$，所以\footnote{原书本节几处比例等式左端多排了字母（如此处左端的“$BP=$”以及下文的“$ON=$”“$AQ=$”“$OM=$”等），今照原书保留。}
+\[BP=\frac{BP}{OB}=\frac{BN}{ON},\]
+
+而 $BN=OM=x$，因此 $ON=\sqrt{1-x^{2}}$。故
+\[\tg(\arcsin x)=\frac{x}{\sqrt{1-x^{2}}}.\]
+
+\[(2)\quad \tg(\arccos x)=\frac{\sqrt{1-x^{2}}}{x},\tag{10}\]
+如图 4.11 所示，设 $ON=x$，则 $\arccos x=-\alpha$，而 $\tg(\arccos x)=\tg(-\alpha)=BP$。故
+\[\tg(\arccos x)=\frac{\sqrt{1-x^{2}}}{x}.\]
+
+\zxswfig{0.45}{figures/p0146_057_191.png}{图 4.11}
+
+\[(3)\quad \sin(\arctg x)=\frac{x}{\sqrt{1+x^{2}}},\tag{11}\]
+如图 4.11 所示，设 $BP=x$，则 $\arctg x=-\alpha$，而
+\[\sin(\arctg x)=\sin(-\alpha)=OM.\]
+因为 $OM=BN$，且
+\[\frac{BN}{OB}=\frac{BP}{OP}=\frac{x}{\sqrt{1+x^{2}}},\]
+所以
+\[\sin(\arctg x)=\frac{x}{\sqrt{1+x^{2}}}.\]
+
+\[(4)\quad \cos(\arctg x)=\frac{1}{\sqrt{1+x^{2}}},\tag{12}\]
+如图 4.11 所示，设 $BP=x$，则 $\arctg x=-\alpha$，而
+\[\cos(\arctg x)=\cos(-\alpha)=ON,\]
+易证
+\[ON=\frac{ON}{OB}=\frac{OB}{OP}=\frac{1}{\sqrt{1+x^{2}}}.\]
+故
+\[\cos(\arctg x)=\frac{1}{\sqrt{1+x^{2}}}.\]
+
+\[(5)\quad \ctg(\arcsin x)=\frac{\sqrt{1-x^{2}}}{x},\tag{13}\]
+如图 4.12 所示，设 $OM=x$，则 $\arcsin x=-\alpha$，而 $\ctg(\arcsin x)=\ctg(-\alpha)=AQ$。因为 $\mathrm{Rt}\triangle OAQ\backsim\mathrm{Rt}\triangle OMA$，所以
+\[AQ=\frac{AQ}{OA}=\frac{AM}{OM}=\frac{\sqrt{1-x^{2}}}{x}.\]
+故
+\[\ctg(\arcsin x)=\frac{\sqrt{1-x^{2}}}{x}.\]
+
+\zxswfig{0.46}{figures/p0147_441_156.png}{图 4.12}
+
+\[(6)\quad \sin(\arcctg x)=\frac{1}{\sqrt{1+x^{2}}},\tag{14}\]
+如图 4.12 所示，设 $AQ=x$，则 $\arcctg x=-\alpha$，而
+\[\sin(\arcctg x)=\sin(-\alpha)=OM,\]
+易证
+\[OM=\frac{OM}{OA}=\frac{OA}{OQ}=\frac{1}{\sqrt{1+x^{2}}}.\]
+故
+\[\sin(\arcctg x)=\frac{1}{\sqrt{1+x^{2}}}.\]
+
+\[(7)\quad \ctg(\arccos x)=\frac{x}{\sqrt{1-x^{2}}},\tag{15}\]
+如图 4.13 所示，设 $ON=x$，则 $\arccos x=\alpha$，而
+\[\ctg(\arccos x)=\ctg\alpha=AQ.\]
+因为 $\mathrm{Rt}\triangle ONB\backsim\mathrm{Rt}\triangle OAQ$，所以
+\[AQ=\frac{AQ}{OA}=\frac{ON}{BN}=\frac{x}{\sqrt{1-x^{2}}}.\]
+故
+\[\ctg(\arccos x)=\frac{x}{\sqrt{1-x^{2}}}.\]
+
+\[(8)\quad \cos(\arcctg x)=\frac{x}{\sqrt{1+x^{2}}},\tag{16}\]
+
+\zxswfigpair{figures/p0148_076_250.png}{图 4.13}{figures/p0148_496_275.png}{图 4.14}
+
+如图 4.13 所示，设 $AQ=x$，则 $\arcctg x=\alpha$，而
+\[\cos(\arcctg x)=\cos\alpha=ON,\]
+易证
+\[ON=\frac{ON}{OB}=\frac{AQ}{OQ}=\frac{x}{\sqrt{1+x^{2}}}.\]
+故
+\[\cos(\arcctg x)=\frac{x}{\sqrt{1+x^{2}}}.\]
+
+\zxswsub{四\quad 互余关系}
+
+\[(1)\quad \arcsin x+\arccos x=\frac{\pi}{2}.\tag{17}\]
+如图 4.14 所示，设 $OM=ON=x$，则
+\[\arcsin x=\alpha,\quad \arccos x=\beta,\]
+易证 $\beta=\gamma$，因此，$\alpha+\beta=\alpha+\gamma=\dfrac{\pi}{2}$。故
+\[\arcsin x+\arccos x=\frac{\pi}{2}.\]
+
+\[(2)\quad \arctg x+\arcctg x=\frac{\pi}{2},\tag{18}\]
+如图 4.14 所示，设 $BP=AQ=x$，则
+\[\arctg x=\beta,\quad \arcctg x=\alpha,\]
+易证 $\beta=\gamma$，因此 $\alpha+\beta=\alpha+\gamma=\dfrac{\pi}{2}$。故
+\[\arctg x+\arcctg x=\frac{\pi}{2}.\]
+
+\zxswsub{五\quad 相反数的关系}
+
+\[(1)\quad \arcsin(-x)=-\arcsin x,\tag{19}\]
+此公式在第二节已证明，下面给出它的几何证明。
+
+如图 4.15 所示，设 $OM=x,OM'=-x$，则
+\[\arcsin x=\angle XOT_{1},\quad \arcsin(-x)=\angle XOT_{2}.\]
+易知
+\[\arcsin(-x)=-\arcsin x.\]
+
+\[(2)\quad \arccos(-x)=\pi-\arccos x,\tag{20}\]
+
+\zxswfigpair{figures/p0149_136_671.png}{图 4.15}{figures/p0149_491_671.png}{图 4.16}
+
+如图 4.16 所示，设 $ON=x$，$ON'=-x$，则
+\[\arccos x=\angle XOT_{1},\quad \arccos(-x)=\angle XOT_{2}.\]
+易知
+\[\arccos(-x)=\pi-\arccos x.\]
+
+\[(3)\quad \arctg(-x)=-\arctg x,\tag{21}\]
+如图 4.17 所示，设 $BP=x$，$BP'=-x$，则
+\[\arctg x=\angle BOP,\quad \arctg(-x)=\angle BOP'.\]
+故
+\[\arctg(-x)=-\arctg x.\]
+
+\[(4)\quad \zxswerrata{\arctg(-x)}{左端“$\arctg(-x)$”系“$\arcctg(-x)$”之误植。}=\pi-\arcctg x,\tag{22}\]
+
+\zxswfigpair{figures/p0150_054_340.png}{图 4.17}{figures/p0150_483_358.png}{图 4.18}
+
+如图 4.18 所示，设 $AQ=x$，$AQ'=-x$，则
+\[\arcctg x=\angle XOQ,\quad \arcctg(-x)=\angle XOQ'.\]
+显然
+\[\arcctg(-x)=\pi-\arcctg x.\]
+
+例 1\quad 求下列各式的值：
+
+(1) $\sin\left(\arcsin\dfrac{1}{3}\right)$；
+
+(2) $\arcsin\left(\sin\dfrac{7}{6}\pi\right)$。
+
+解\quad (1) $\sin\left(\arcsin\dfrac{1}{3}\right)=\dfrac{1}{3}$；
+\[\begin{aligned}
+(2)\quad\arcsin\left(\sin\frac{7}{6}\pi\right)&=\arcsin\left[\sin\left(\pi+\frac{\pi}{6}\right)\right]\\
+&=\arcsin\left(-\sin\frac{\pi}{6}\right)=\arcsin\left[\sin\left(-\frac{\pi}{6}\right)\right]=-\frac{\pi}{6}.
+\end{aligned}\]
+
+例 2\quad 求 $\sin\left[2\arcsin\left(-\dfrac{3}{5}\right)\right]$ 的值。
+
+解\quad 在 $\sin\left[2\arcsin\left(-\dfrac{3}{5}\right)\right]$ 中，设 $\arcsin\left(-\dfrac{3}{5}\right)=\alpha$，则
+\[\sin\alpha=-\frac{3}{5}.\]
+因为 $-\dfrac{\pi}{2}\leqslant\alpha\leqslant\dfrac{\pi}{2}$，且 $\sin\alpha<0$，所以 $\alpha$ 是第四象限的角，因此，
+\[\cos\alpha=\sqrt{1-\sin^{2}\alpha}=\sqrt{1-\left(-\frac{3}{5}\right)^{2}}=\sqrt{\frac{16}{25}}=\frac{4}{5},\]
+故
+\[\begin{aligned}
+\sin\left[2\arcsin\left(-\frac{3}{5}\right)\right]&=\sin2\alpha=2\sin\alpha\cos\alpha\\
+&=2\times\left(-\frac{3}{5}\right)\times\frac{4}{5}=-\frac{24}{25}.
+\end{aligned}\]
+
+例 3\quad 求 $\tg\left(\arctg\dfrac{1}{2}+\arctg\dfrac{1}{3}\right)$ 的值。
+
+解
+\[\begin{aligned}
+&\tg\left(\arctg\frac{1}{2}+\arctg\frac{1}{3}\right)\\
+&\quad=\frac{\tg\left(\arctg\frac{1}{2}\right)+\tg\left(\arctg\frac{1}{3}\right)}{1-\tg\left(\arctg\frac{1}{2}\right)\tg\left(\arctg\frac{1}{3}\right)}\\
+&\quad=\frac{\dfrac{1}{2}+\dfrac{1}{3}}{1-\dfrac{1}{2}\times\dfrac{1}{3}}=1.
+\end{aligned}\]
+
+例 4\quad 求证
+\[\arctg x=\begin{cases}
+\arcctg\dfrac{1}{x}, & \text{当 }x>0\text{ 时；}\\[6pt]
+\arcctg\dfrac{1}{x}-\pi, & \text{当 }x<0\text{ 时。}
+\end{cases}\]
+
+证明\quad 设 $\arctg x=\alpha$，则 $\tg\alpha=x$。
+
+当 $x>0$ 时，$0<\alpha<\dfrac{\pi}{2}$。由于 $\ctg\alpha=\dfrac{1}{x}$，因而
+\[\alpha=\arcctg\frac{1}{x}.\]
+于是
+\[\arctg x=\arcctg\frac{1}{x}.\]
+当 $x<0$ 时，$-\dfrac{\pi}{2}<\alpha<0$，由于 $-x>0$，因而
+\[\begin{aligned}
+\arctg x&=-\arctg(-x)=-\arcctg\left(-\frac{1}{x}\right)\\
+&=-\left(\pi-\arcctg\frac{1}{x}\right)=\arcctg\frac{1}{x}-\pi,
+\end{aligned}\]
+故
+\[\arctg x=\begin{cases}
+\arcctg\dfrac{1}{x}, & \text{当 }x>0\text{ 时；}\\[6pt]
+\arcctg\dfrac{1}{x}-\pi, & \text{当 }x<0\text{ 时。}
+\end{cases}\]
+
+例 5\quad 求 $\cos\left(\arctg 2+\arctg\dfrac{1}{2}\right)$ 的值。
+
+解
+\[\begin{aligned}
+&\cos\left(\arctg 2+\arctg\frac{1}{2}\right)\\
+&\quad=\cos(\arctg 2+\arcctg 2)=\cos\frac{\pi}{2}=0.
+\end{aligned}\]
+
+例 6\quad 求 $\tg(2\arctg\alpha)$ 的值。
+
+解\quad 设 $\arctg\alpha=a$，则 $\tg a=\alpha$，因而
+\[\tg2a=\frac{2\tg a}{1-\tg^{2}a}=\frac{2\alpha}{1-\alpha^{2}},\]
+故
+\[\tg(2\arctg\alpha)=\frac{2\alpha}{1-\alpha^{2}}.\]
+% <<<PART_END>>>

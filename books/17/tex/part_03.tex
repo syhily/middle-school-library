@@ -1,0 +1,571 @@
+% <<<PART_START>>> book=16 part=part_03 pdf=53-72
+
+例6中的关系式非常类似于三角形的正弦定理. 所以，下面将把例6中的关系式叫做三面角的正弦公式.
+
+利用三面角的正弦公式能导出一些什么几何结果来呢？
+
+[例7] 设在三面角 $V$-$ABC$ 中，二面角 $B$-$VA$-$C$ 的分角面与面 $BVC$ 的交线为 $VD$，则
+\[
+\frac{\sin\angle BVD}{\sin\angle DVC}=\frac{\sin\angle BVA}{\sin\angle CVA}.
+\]
+证明 如图3.8，二面角 $B$-$VA$-$D$ 和 $D$-$VA$-$C$ 都等于 $\dfrac{A}{2}$. 记二面角 $B$-$DV$-$A$ 为 $D$，则二面角 $C$-$DV$-$A$ 等于 $\pi-D$. 从三面角 $V$-$ABD$ 得到
+\[
+\frac{\sin\angle BVD}{\sin\dfrac{A}{2}}=\frac{\sin\angle AVB}{\sin D},
+\]
+因而
+\[
+\frac{\sin\angle BVD}{\sin\angle AVB}=\frac{\sin\dfrac{A}{2}}{\sin D}.
+\]
+从三面角 $V$-$ADC$ 得到
+\[
+\frac{\sin\angle DVC}{\sin\dfrac{A}{2}}=\frac{\sin\angle AVC}{\sin(\pi-D)}.
+\]
+因而
+\[
+\frac{\sin\angle DVC}{\sin\angle AVC}=\frac{\sin\dfrac{A}{2}}{\sin(\pi-D)}=\frac{\sin\dfrac{A}{2}}{\sin D}.
+\]
+\zxswfig{0.32}{figures/p0053_604_316.png}{图 3.8}
+
+\[
+\therefore\quad
+\frac{\sin\angle BVD}{\sin\angle AVB}=\frac{\sin\angle DVC}{\sin\angle AVC},
+\]
+即
+\[
+\frac{\sin\angle BVD}{\sin\angle DVC}=\frac{\sin\angle BVA}{\sin\angle CVA}.
+\]
+
+例7的结论，类似于平面几何中的三角形内角平分线的性质.
+
+[例8] 三面角 $V$-$ABC$ 中，设 $VD$ 是面 $BVC$ 内的射线，满足
+\[
+\frac{\sin\angle BVD}{\sin\angle DVC}=\frac{\sin\angle AVB}{\sin\angle AVC},
+\]
+那么平面 $AVD$ 平分二面角 $B$-$VA$-$C$.
+
+证明 如图3.9，记二面角 $B$-$VA$-$D$ 为 $A_1$，$D$-$VA$-$C$ 为 $A_2$，$B$-$VD$-$A$ 为 $D$，则 $A$-$VD$-$C$ 为 $\pi-D$. 在三面角 $V$-$ABD$ 和 $V$-$DAC$ 中分别应用正弦公式，得
+\[
+\frac{\sin\angle BVD}{\sin\angle AVB}=\frac{\sin A_1}{\sin D}, \tag{1}
+\]
+\[
+\frac{\sin\angle DVC}{\sin\angle AVC}=\frac{\sin A_2}{\sin(\pi-D)} \tag{2}
+\]
+又由题设得
+\[
+\frac{\sin\angle BVD}{\sin\angle DVC}=\frac{\sin\angle AVB}{\sin\angle AVC}.
+\]
+即
+\[
+\frac{\sin\angle BVD}{\sin\angle AVB}=\frac{\sin\angle DVC}{\sin\angle AVC}. \tag{3}
+\]
+\zxswfig{0.3}{figures/p0054_586_345.png}{图 3.9}
+
+由(1)、(2)、(3)式得
+\[
+\frac{\sin A_1}{\sin D}=\frac{\sin A_2}{\sin(\pi-D)},
+\]
+\[
+\therefore\quad \sin A_1=\sin A_2.
+\]
+由于 $0<A_1<\pi$，$0<A_2<\pi$，$A_1+A_2=A<\pi$，所以
+\[
+A_1=A_2,
+\]
+即平面 $AVD$ 平分二面角 \zxswerrata{$B$-$VA$-$D$}{应为 $B$-$VA$-$C$}.
+
+例8的结论，类似于三角形内角平分线性质定理的逆定理.
+
+在平面几何里证明三角形角平分线性质，是利用相似三角形作为工具. 那样的论证方法不能转移到三面角的讨论中来. 如果一个平面几何结论可以用三角方法证明，那么就可以尝试一下，用三面角的公式代替平面三角的相应公式，看看能否导出什么比较有意义的结果.
+
+在平面几何中，讨论较复杂的共点线和共线点问题时，有两个重要定理——梅涅劳斯定理和塞瓦定理. 现在我们尝试用三角方法证明这两个定理，以便对于三面角导出类似的结果.
+
+[例9]（梅涅劳斯定理）平面内任一直线 $l$ 与 $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 或其延长线交于点 $X$、$Y$、$Z$，则
+\[
+\frac{BX}{XC}\cdot\frac{CY}{YA}\cdot\frac{AZ}{ZB}=1.
+\]
+证明 如图3.10，有
+\[
+\begin{aligned}
+\frac{BX}{XC}\cdot\frac{CY}{YA}\cdot\frac{AZ}{ZB}
+&=\frac{BX}{ZB}\cdot\frac{CY}{XC}\cdot\frac{AZ}{YA}\\
+&=\frac{\sin\delta}{\sin\alpha}\cdot\frac{\sin\alpha}{\sin\beta}\cdot\frac{\sin\beta}{\sin\gamma}\\
+&=\frac{\sin\delta}{\sin\gamma}=\frac{\sin(\pi-\gamma)}{\sin\gamma}=1.
+\end{aligned}
+\]
+\zxswfig{0.34}{figures/p0055_548_743.png}{图 3.10}
+
+[例10]（塞瓦定理）设 $O$ 是 $\triangle ABC$ 所在平面上任意一点，直线 $AO$、$BO$、$CO$ 分别交对边 $BC$、$CA$、$AB$ 或其延长线于点 $X$、$Y$、$Z$，则
+\[
+\frac{BX}{XC}\cdot\frac{CY}{YA}\cdot\frac{AZ}{ZB}=1.
+\]
+证明 如图3.11，对于 $\triangle ABX$ 和截线 $COZ$，应用梅涅劳斯定理(例9)，得
+\[
+\frac{BC}{CX}\cdot\frac{XO}{OA}\cdot\frac{AZ}{ZB}=1.
+\]
+另一方面，对于 $\triangle AXO$ 和截线 $BOY$，又有
+\[
+\frac{CY}{YA}\cdot\frac{AO}{OX}\cdot\frac{XB}{BC}=1.
+\]
+两式相乘，约简后，得到
+\[
+\frac{XB}{CX}\cdot\frac{CY}{YA}\cdot\frac{AZ}{ZB}=1,
+\]
+这就是所要证明的等式.
+\zxswfig{0.3}{figures/p0056_548_502.png}{图 3.11}
+
+下面尝试对于三面角导出类似于例9和例10的结果.
+
+[例11] 对于任意三面角 $V$-$ABC$，通过顶点 $V$ 的任一平面 $M$ 分别交平面 $BVC$、$CVA$、$AVB$ 于直线 $VX$、$VY$、$VZ$，则
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+
+证明 如图3.12，简记二面角 $Y$-$VX$-$C$ 为 $X$，二面角 $X$-$VY$-$C$ 为 $Y$，二面角 $Y$-$VZ$-$A$ 为 $Z$，则二面角 $A$-$VY$-$Z$ 等于 $Y$，二面角 $B$-$VZ$-$X$ 等于 $\pi-Z$. 利用三面角的正弦公式，从三面角 $V$-$CXY$ 得到
+\[
+\frac{\sin\angle CVY}{\sin\angle XVC}=\frac{\sin X}{\sin Y},
+\]
+从三面角 $V$-$AYZ$ 得到
+\[
+\frac{\sin\angle AVZ}{\sin\angle YVA}=\frac{\sin Y}{\sin Z},
+\]
+从三面角 $V$-$BZX$ 得到
+\[
+\frac{\sin\angle BVX}{\sin\angle ZVB}=\frac{\sin(\pi-Z)}{\sin X}.
+\]
+将上列三式相乘，约简后得到
+\[
+\frac{\sin\angle CVY}{\sin\angle XVC}\cdot\frac{\sin\angle AVZ}{\sin\angle YVA}\cdot\frac{\sin\angle BVX}{\sin\angle ZVB}=1,
+\]
+即
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+\zxswfig{0.28}{figures/part03_p057_f312.png}{图 3.12}
+
+[例12] 对于任意三面角 $V$-$ABC$ 和过顶点 $V$ 的任一直线 $VO$，设平面 $AVO$ 与 $BVC$、$BVO$ 与 $CVA$、$CVO$ 与 $BVA$ 的交线分别为 $VX$、$VY$、$VZ$，则
+\[
+\frac{\sin\angle BVX}{\sin\angle XVO}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+证明 如图3.13，利用例11的结果，对于三面角 $V$-$ABX$ 和截面 $VCO$，得到
+\[
+\frac{\sin\angle BVC}{\sin\angle CVX}\cdot\frac{\sin\angle XVO}{\sin\angle OVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1;
+\]
+对于三面角 $V$-$AXO$ 和截面 $VBO$，得到
+\[
+\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVO}{\sin\angle OVX}\cdot\frac{\sin\angle XVB}{\sin\angle BVO}=1.
+\]
+将上面的两个等式相乘，约简后，就得到所要证明的等式.
+
+容易看出，例11类似于梅涅劳斯定理，例12类似于塞瓦定理. 为了叙述方便，不妨把例11叫做三面角的梅涅劳斯定理，例12叫做三面角的塞瓦定理.
+\zxswfig{0.3}{figures/p0058_642_330.png}{图 3.13}
+
+[例13] 设在三面角 $V$-$ABC$ 中，$VX$、$VY$、$VZ$ 分别是面 $BVC$、$CVA$ 和 $AVB$ 内的射线，满足
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1,
+\]
+那么三个平面 $AVX$、$BVY$ 和 $CVZ$ 交于一直线.
+
+证明 如图3.14，设平面 $AVX$ 和 $BVY$ 交于 $VO$，平面 $CVO$ 和 $AVB$ 交于 $VZ'$，那么根据三面角的塞瓦定理（例12），有
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ'}{\sin\angle Z'VB}=1.
+\]
+另一方面，由题设得
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+\zxswfig{0.32}{figures/p0058_594_633.png}{图 3.14}
+
+把上面两个等式相除，化简后得到
+\[
+\frac{\sin\angle AVZ'}{\sin\angle Z'VB}=\frac{\sin\angle AVZ}{\sin\angle ZVB}. \tag{1}
+\]
+记
+\[
+\angle AVB=\gamma,\quad \angle ZVB=\theta,\quad \angle Z'VB=\theta',
+\]
+则(1)式成为
+\[
+\frac{\sin(\gamma-\theta')}{\sin\theta'}=\frac{\sin(\gamma-\theta)}{\sin\theta}.
+\]
+变形得
+\[
+\frac{\sin\gamma\cos\theta'-\cos\gamma\sin\theta'}{\sin\theta'}=\frac{\sin\gamma\cos\theta-\cos\gamma\sin\theta}{\sin\theta},
+\]
+\[
+\sin\gamma\ctg\theta'-\cos\gamma=\sin\gamma\ctg\theta-\cos\gamma,
+\]
+\[
+\therefore\quad \ctg\theta'=\ctg\theta.
+\]
+由于 $0<\theta<\pi$，$0<\theta'<\pi$，所以
+\[
+\theta'=\theta,
+\]
+由此推出 $VZ'$ 与 $VZ$ 重合，所以三个平面 $AVX$、$BVY$ 和 $CVZ$ 交于一直线 $VO$.
+
+利用例13的结果，可以证明一些很有趣的三平面共线问题. 下面在引用例13时，将称它为三面角的塞瓦逆定理.
+
+[例14] 过三面角的每个面角的平分线与对棱作平面，所得三个平面交于一直线.
+
+证明 设在三面角 $V$-$ABC$ 中，$VX$、$VY$、$VZ$ 分别是面角 $\angle BVC$、$\angle CVA$、$\angle AVB$ 的分角线，那么
+\[
+\angle BVX=\angle XVC=\frac{\alpha}{2},
+\]
+\[
+\angle CVY=\angle YVA=\frac{\beta}{2},
+\]
+\[
+\angle AVZ=\angle ZVB=\frac{\gamma}{2},
+\]
+因而
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+利用三面角的塞瓦逆定理，得到三平面 $AVX$、$BVY$ 和 $CVZ$ 交于一直线.
+
+例14类似于三角形的三条中线交于一点.
+
+[例15] 三面角的三个二面角的平分面交于一直线.
+
+证明 设在三面角 $V$-$ABC$ 中，二面角 $A$、$B$、$C$ 的平分面分别交对面 $VBC$、$VCA$、$VAB$ 于 $VX$、$VY$、$VZ$. 利用例7的结论，得到
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}=\frac{\sin\angle AVB}{\sin\angle AVC},
+\]
+\[
+\frac{\sin\angle CVY}{\sin\angle YVA}=\frac{\sin\angle BVC}{\sin\angle BVA},
+\]
+\[
+\frac{\sin\angle AVZ}{\sin\angle ZVB}=\frac{\sin\angle CVA}{\sin\angle CVB}.
+\]
+把上面三个等式相乘，约简后得到，
+\[
+\frac{\sin\angle BVX}{\sin\angle XVC}\cdot\frac{\sin\angle CVY}{\sin\angle YVA}\cdot\frac{\sin\angle AVZ}{\sin\angle ZVB}=1.
+\]
+因而，利用三面角的塞瓦逆定理，得到三个分角面 $AVX$、$BVY$ 和 $CVZ$ 交于一直线.
+
+如此继续，还可以导出三面角的很多性质. 一方面，可以参照平面三角学的经验，从三面角的正弦公式和余弦公式导出许多新的公式；另一方面，还可以参照用三角法解平面几何题的经验，从上面导出的这些关系式来研究三面角的几何性质. 除此而外，还可直接应用立体几何的各种定理和方法来研究三面角的性质，如果把这件工作持续做下去，所积累的材料可以单独写一本书.
+
+那么，为什么看不到有谁写一本《三面角三角学》或《三面角几何学》呢？
+
+这样的书实际上是有的，不过书名不这样提，书名叫做《球面三角学》或《球面几何学》. 三面角的三角公式，实际上是球面上的三角公式；三面角的许多几何性质，都可看成球面几何学定理的一种表现形式. 三面角固然有广泛应用，球面的应用就更加广泛得多.
+
+天文、航海、矿山及大地的测绘、晶体结构的研究等，都需要应用球面几何学和球面三角学的知识.
+
+三面角的性质是怎样与球面的性质联系起来的呢？
+
+如图3.15，对于三面角 $O$-$ABC$，以顶点 $O$ 为球心，作半径为 $R$ 的球面. 通过球心的任一平面与球面的交线，叫做这个球面的大圆. 因此，三面角 $O$-$ABC$ 的三个面与球面的交线，是这个球面上的大圆弧 $\overset{\frown}{AB}$、$\overset{\frown}{BC}$、$\overset{\frown}{CA}$. 这些大圆弧的弧长，与三面角的面角的大小成比例：若
+\[
+\angle BOC=\alpha,\quad \angle COA=\beta,\quad \angle AOB=\gamma,
+\]
+则
+\[
+\overset{\frown}{BC}=R\alpha,\quad \overset{\frown}{CA}=R\beta,\quad \overset{\frown}{AB}=R\gamma.
+\]
+\zxswfig{0.36}{figures/p0061_526_629.png}{图 3.15}
+
+球面上三段顺次首尾相连的大圆弧 $\overset{\frown}{BC}$、$\overset{\frown}{CA}$、$\overset{\frown}{AB}$ 组成的图形，叫做球面三角形，这三段大圆弧叫做球面三角形的三条边，弧的端点 $A$、$B$、$C$ 叫做球面三角形的顶点，以 $A$、$B$、$C$ 为顶点的球面三角形，记为：球面三角形 $ABC$. 球面三角形 $ABC$ 的三边的长度，就是大圆弧 $\overset{\frown}{BC}$、$\overset{\frown}{CA}$、$\overset{\frown}{AB}$ 的弧长，它们等于三面角 $O$-$ABC$ 的三个面角的弧度数 $\alpha$、$\beta$、$\gamma$ 与球半径 $R$ 的乘积. 在球面几何学和球面三角学中，为了使各有关公式的形式简单些，干脆就用面角的弧度数 $\alpha$、$\beta$、$\gamma$ 来表示球面三角形的边的大小.
+
+在图3.15中，还画出了大圆弧 $\overset{\frown}{CA}$ 和 $\overset{\frown}{CB}$ 在 $C$ 点的切线 $CM$ 和 $CN$. $\overset{\frown}{CA}$ 在 $C$ 点附近的一小段弧，可以近似看成切线 $CM$ 在 $C$ 点附近的一条小线段，所以切线 $CM$ 的方向表明了 $\overset{\frown}{CA}$ 在 $C$ 点的方向. 由于这个缘故，就把切线 $CM$ 和 $CN$ 所成的角叫做 $\overset{\frown}{CA}$ 与 $\overset{\frown}{CB}$ 在 $C$ 点的交角. 类似地可以考虑 $\overset{\frown}{CA}$ 与 $\overset{\frown}{AB}$ 在 $A$ 点的交角，$\overset{\frown}{AB}$ 与 $\overset{\frown}{BC}$ 在 $B$ 点的交角. 球面三角形 $ABC$ 的每两边相交所得的三个角，叫做这个球面三角形的角，它们可以用角的顶点来标记，分别称为角 $A$、角 $B$、角 $C$.
+
+从图3.15还可看出，切线 $CM$ 和 $CN$ 所成的角，恰好就是二面角 $B$-$OC$-$A$ 的平面角. 所以，球面三角形 $ABC$ 中，角 $C$ 的大小，恰好等于三面角 $O$-$ABC$ 中二面角 $B$-$OC$-$A$ 的大小.
+
+总之，球面三角形 $ABC$ 的三条边、三个角的大小，在数量上与三面角 $O$-$ABC$ 的三个面角、三个二面角的大小一致. 三面角的面角和二面角之间的关系，同时也是球面三角形的边与角之间的关系. 前面所导出的三面角的余弦公式，其实就是球面三角学中著名的球面余弦定理；三面角的正弦公式就是球面正弦定理；三面角的梅涅劳斯定理和塞瓦定理，就是球面几何学中的梅涅劳斯定理和塞瓦定理；三面角的三个二面角的平分面交于一直线，意味着球面三角形的三条角平分线交于一点；分别过三面角的三个面角的平分线和对棱作平面，所得的三个平面交于一直线，这表示球面三角形的三边上的中线交于一点；如此等等.
+
+从三角形到三面角，包含着对几何学的认识的一次飞跃；从三面角到球面三角形，则包含着认识的新的飞跃. 稍稍回味这两次飞跃的过程，可以画出下面的各组箭头图：
+
+三角形$\to$三面角$\to$球面三角形；
+
+边$\to$面角$\to$边；
+
+角$\to$二面角$\to$角；
+
+顶点$\to$棱$\to$顶点；
+
+边的中点$\to$面角平分线$\to$边的中点；
+
+角平分线$\to$二面角平分面$\to$角平分线；
+
+\begin{center}……\end{center}
+
+从这些箭头图看出，通过两次飞跃，实现了一个循环：从边回到边，从角回到角，从中点回到中点，等等. 但是这种循环不是走回头路，而是爬楼梯，往高处走. 平面是平坦的，球面是弯曲的，球面几何比平面几何复杂得多. 我们通过逐个解答一连串立体几何例题，已经不知不觉地闯进了球面几何学的范围.
+
+当人们在平静的湖面上泛舟时，他们感觉到湖面是一个平面，而不会是一个球面. 然而事实上，湖面是地球表面的一部分，它确确实实是一块球面. 于是，我们很自然地想到：当球半径比球面三角形各边长度大得多时，球面和平面是相当近似的，从球面几何的性质可近似地推出平面几何的性质. 下面我们就来做一做这项有趣的工作.
+
+[例16] 设圆 $O$ 的半径为 $R$，$A$ 和 $B$ 是圆周上的两点，$\overset{\frown}{AB}$ 的长度为 $l$，$\angle AOB=\theta$. 试证：当 $\theta$ 很小时，有近似式
+\[
+\sin\theta\approx\frac{l}{R},
+\]
+\[
+\cos\theta\approx1-\frac{l^2}{2R^2}.
+\]
+证明 设角 $\theta$ 用弧度制度量，那么
+\[
+\theta=\frac{l}{R},
+\]
+这里 $\theta>0$. 当正数 $\theta$ 很小时，有近似式
+\[
+\sin\theta\approx\theta,
+\]
+\[
+\therefore\quad \sin\theta\approx\frac{l}{R}. \tag{1}
+\]
+其次，由 $\cos\theta=\sqrt{1-\sin^2\theta}$，当 $\theta$ 很小时，用近似式(1)代入，得
+\[
+\cos\theta\approx\sqrt{1-\frac{l^2}{R^2}}. \tag{2}
+\]
+由于这时 $\dfrac{l^2}{R^2}$ 很小，所以 $\left(\dfrac{l^2}{2R^2}\right)^2$ 比 $\dfrac{l^2}{R^2}$ 小得多，可以忽略，因而
+\[
+1-\frac{l^2}{R^2}\approx1-\frac{l^2}{R^2}+\left(\frac{l^2}{2R^2}\right)^2=\left(1-\frac{l^2}{2R^2}\right)^2.
+\]
+代入(2)式，就得到
+\[
+\cos\theta\approx1-\frac{l^2}{2R^2}.
+\]
+
+[例17] 导出球面正弦定理，并且证明，当球半径比球面三角形各边长度大得多时，球面正弦定理近似地变成平面上的正弦定理.
+
+解 设球心为 $O$，球半径为 $R$. 对于球面三角形 $ABC$，它的角 $A$、$B$、$C$ 的大小，就是三面角 $O$-$ABC$ 的二面角 $A$、$B$、$C$ 的大小；球面三角形的三边 $BC$、$CA$、$AB$ 的大小，是用 $\angle BOC$、$\angle COA$ 和 $\angle AOB$ 的大小 $\alpha$、$\beta$、$\gamma$ 来度量. 所以，利用三面角的正弦公式，得到
+\[
+\frac{\sin\alpha}{\sin A}=\frac{\sin\beta}{\sin B}=\frac{\sin\gamma}{\sin C},
+\]
+这就是球面正弦定理.
+
+其次，设球面三角形 $ABC$ 各边的长度为
+\[
+\overset{\frown}{BC}=a,\quad \overset{\frown}{CA}=b,\quad \overset{\frown}{AB}=c.
+\]
+当 $R$ 比 $a$、$b$、$c$ 都大得多时，$\alpha$、$\beta$、$\gamma$ 都很小，因而利用例16，得到
+\[
+\sin\alpha\approx\frac{a}{R},\quad \sin\beta\approx\frac{b}{R},\quad \sin\gamma\approx\frac{c}{R}.
+\]
+这时球面正弦定理近似地成为
+\[
+\frac{\dfrac{a}{R}}{\sin A}=\frac{\dfrac{b}{R}}{\sin B}=\frac{\dfrac{c}{R}}{\sin C},
+\]
+即
+\[
+\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C},
+\]
+这正是熟知的正弦定理.
+
+[例18] 导出球面直角三角形三边之间的关系，并且证明，当球半径比球面三角形各边长度大得多时，这个关系式近似地变成平面上的勾股定理.
+
+解 设球心为 $O$，球半径为 $R$. 考虑球面直角三角形 $ABC$，其中 $C$ 是直角. 因而在三面角 $O$-$ABC$ 中，二面角 $C$ 是直二面角. 球面直角三角形 $ABC$ 的三边 $BC$、$CA$、$AB$ 的大小，分别用 $\angle BOC$、$\angle COA$、$\angle AOB$ 的大小 $\alpha$、$\beta$、$\gamma$ 来度量. 利用本节例1，得到
+\[
+\cos\gamma=\cos\alpha\cos\beta,
+\]
+这就是球面直角三角形三边间的关系，其中 $\gamma$ 是直角所对的边的大小.
+
+其次，设球面直角三角形 $ABC$ 三边的长度是
+\[
+\overset{\frown}{BC}=a,\quad \overset{\frown}{CA}=b,\quad \overset{\frown}{AB}=c.
+\]
+当 $R$ 比 $a$、$b$、$c$ 大得多时，利用例16的近似式，得
+\[
+\cos\alpha\approx1-\frac{a^2}{2R^2},
+\]
+\[
+\cos\beta\approx1-\frac{b^2}{2R^2},
+\]
+\[
+\cos\gamma\approx1-\frac{c^2}{2R^2}.
+\]
+因而球面直角三角形三边间的关系近似地成为
+\[
+1-\frac{c^2}{2R^2}=\left(1-\frac{a^2}{2R^2}\right)\left(1-\frac{b^2}{2R^2}\right),
+\]
+即
+\[
+-\frac{c^2}{2R^2}=-\frac{a^2}{2R^2}-\frac{b^2}{2R^2}+\frac{a^2}{2R^2}\cdot\frac{b^2}{2R^2}.
+\]
+由于 $\dfrac{a}{R}$、$\dfrac{b}{R}$ 和 $\dfrac{c}{R}$ 都很小，所以上式最后一项比其它各项都小得多，可以略去，得
+\[
+-\frac{c^2}{2R^2}=-\frac{a^2}{2R^2}-\frac{b^2}{2R^2}.
+\]
+两边同乘以 $-2R^2$，得到
+\[
+c^2=a^2+b^2,
+\]
+这正是熟知的勾股定理.
+
+\zxswsec{练习三}
+
+1. 设 $VA$ 和 $VB$ 是平面 $M$ 内的定射线，$VX$ 是空间的动射线. 试证：为了使 $\angle XVA=\angle XVB$，必须且只需 $VX$ 在过 $\angle AVB$ 的平分线且与 $M$ 垂直的平面内.
+
+2. 证明：过三面角的每个面角的平分线作与此面垂直的平面，所得的三个平面交于一直线.
+
+3. 设在三面角 $V$-$ABC$ 中，
+\[
+\angle BVC=\alpha,\quad \angle CVA=\beta,\quad \angle AVB=\gamma,
+\]
+\[
+p=\frac{1}{2}(\alpha+\beta+\gamma),
+\]
+证明：
+\[
+\sin\frac{A}{2}=\sqrt{\frac{\sin(p-\beta)\sin(p-\gamma)}{\sin\beta\sin\gamma}},
+\]
+\[
+\cos\frac{A}{2}=\sqrt{\frac{\sin p\sin(p-\alpha)}{\sin\beta\sin\gamma}},
+\]
+\[
+\tg\frac{A}{2}=\sqrt{\frac{\sin(p-\beta)\sin(p-\gamma)}{\sin p\sin(p-\alpha)}}.
+\]
+
+4. 证明三面角 $V$-$ABC$ 的三个二面角 $A$、$B$、$C$ 和它们所对的面角 $\alpha$、$\beta$、$\gamma$ 满足下列等式：
+\[
+\sin\frac{B+C}{2}=\frac{\cos\dfrac{\beta-\gamma}{2}}{\cos\dfrac{\alpha}{2}}\cos\frac{A}{2},
+\]
+\[
+\cos\frac{B+C}{2}=\frac{\cos\dfrac{\beta+\gamma}{2}}{\cos\dfrac{\alpha}{2}}\sin\frac{A}{2},
+\]
+\[
+\sin\frac{B-C}{2}=\frac{\sin\dfrac{\beta-\gamma}{2}}{\sin\dfrac{\alpha}{2}}\cos\frac{A}{2},
+\]
+\[
+\cos\frac{B-C}{2}=\frac{\sin\dfrac{\beta+\gamma}{2}}{\sin\dfrac{\alpha}{2}}\sin\frac{A}{2}.
+\]
+
+5. 证明：三面角中，较大的面角，所对的二面角也较大.
+
+6. 证明：三面角中，较大的二面角，所对的面角也较大.
+
+7. 证明：三面角的三个二面角的和大于 $\pi$.
+
+8. 已知直角三角形的两直角边 $AC=2$，$BC=3$，$P$ 为斜边 $AB$ 上一点. 现沿 $CP$ 将此直角三角形折成直二面角 $A$-$CP$-$B$，当 $AB=\sqrt{7}$ 时，求二面角 $P$-$AC$-$B$ 的大小.
+
+\zxswsec{四\quad 从三角形到四面体}
+
+最简单的多边形是三角形，最简单的多面体是四面体. 四面体在立体几何中的地位，类似于三角形在平面几何中的地位. 可以参考三角形的某些重要性质，对于四面体提出类似的问题进行研究. 这时，有理由期望，所得的结论也与三角形的情形在一定程度上相类似. 进行这种尝试的结果，在很多场合下如愿以偿，但也有不少时候碰壁而归.
+
+在这一节里，我们就来试一试，看看能不能以某种形式把三角形的性质推广到四面体.
+
+[例1] 设在四面体中，有一个三面角是直三面角. 证明：直三面角所对的面的面积的平方，等于其余各个面的面积的平方和.
+
+证明 设在四面体 $ABCD$ 中，三面角 $D$-$ABC$ 是直三面角，因而
+\[
+DA\perp DB,\quad DA\perp DC,
+\]
+\[
+DB\perp DC.
+\]
+由此推出 $DC\perp$ 平面 $DAB$.
+\zxswfig{0.42}{figures/p0069_523_690.png}{图 4.1}
+
+如图4.1，在平面 $DAB$ 内作 $DE\perp AB$，垂足为 $E$；连 $CE$，则 $CE\perp AB$. 记
+\[
+DA=a,\quad DB=b,\quad DC=c,
+\]
+并且用 $S$、$S_1$、$S_2$、$S_3$ 分别表示 $\triangle ABC$、$\triangle DAB$、$\triangle DAC$、$\triangle DBC$ 的面积. 于是有
+\[
+S=\frac{1}{2}AB\cdot CE,\quad S_1=\frac{1}{2}AB\cdot DE,
+\]
+\[
+S_2=\frac{1}{2}ac,\qquad S_3=\frac{1}{2}bc.
+\]
+\[
+\begin{aligned}
+\therefore\quad 4S^2&=CE^2\cdot AB^2\\
+&=(DE^2+c^2)\cdot AB^2\\
+&=DE^2\cdot AB^2+c^2(a^2+b^2)\\
+&=(AB\cdot DE)^2+(ac)^2+(bc)^2\\
+&=4S_1^2+4S_2^2+4S_3^2.
+\end{aligned}
+\]
+\[
+\therefore\quad S^2=S_1^2+S_2^2+S_3^2,
+\]
+这正是所要证明的结论.
+
+容易看出，例1的结论很像勾股定理. 勾股定理断言：直角三角形中，斜边长度的平方等于两条直角边的长度的平方和. 把勾股定理与例1对照，可以看出它们之间具有下列对应关系：
+
+三角形$\to$四面体；
+
+直角$\to$直三面角；
+
+边$\to$面；
+
+长度$\to$面积；
+
+$c^2=a^2+b^2\to S^2=S_1^2+S_2^2+S_3^2$.
+
+采用这样一种对应方式，能不能把三角形的其他重要性质推广到四面体呢？
+
+例如，三角形有射影定理：
+\[
+a=b\cos C+c\cos B
+\]
+(参看图4.2)，四面体有没有类似的关系式呢？
+
+为了回答这个问题，我们先来看看，三角形的面积在正射影下怎样变化.
+\zxswfig{0.32}{figures/p0071_612_284.png}{图 4.2}
+
+[例2] 已知二面角 $P$-$MN$-$Q$ 的大小为 $\theta$，$\triangle ABC$ 的面积为 $S$，并且点 $B$ 和 $C$ 在棱 $MN$ 上，$A$ 在面 $PMN$ 内. 设 $A$ 在平面 $QMN$ 内的正射影是 $H$，求 $\triangle HBC$ 的面积. (设 $\theta\neq\dfrac{\pi}{2}$)
+
+解 作 $\triangle ABC$ 的高 $AD$，连 $HD$，则由三垂线定理的逆定理，得 $HD\perp BC$. 所以
+\[
+S=S_{\triangle ABC}=\frac{1}{2}BC\cdot AD,
+\]
+\[
+S_{\triangle HBC}=\frac{1}{2}BC\cdot HD.
+\]
+\[
+\therefore\quad \frac{S_{\triangle HBC}}{S}=\frac{HD}{AD}=\cos\angle ADH.
+\]
+\zxswfig{0.38}{figures/p0071_522_572.png}{图 4.3}
+
+当 $0<\theta<\dfrac{\pi}{2}$ 时，$\angle ADH=\theta$，因而
+\[
+S_{\triangle HBC}=S\cos\theta;
+\]
+当 $\dfrac{\pi}{2}<\theta<\pi$ 时，$\angle ADH=\pi-\theta$，因而
+\[
+S_{\triangle HBC}=S\cos(\pi-\theta)=-S\cos\theta.
+\]
+
+[例3] 在四面体 $A_1A_2A_3A_4$ 中，把顶点 $A_j$ 所对的面的面积记为 $S_j$，面积分别为 $S_j$ 和 $S_k$ 的两个面所成的二面角的大小记为 $\theta_{jk}$，这里 $\theta_{kj}=\theta_{jk}(j\neq k;\ j,k=1,2,3,4)$. 试证明：
+\[
+\begin{aligned}
+S_1&=S_2\cos\theta_{12}+S_3\cos\theta_{13}+S_4\cos\theta_{14},\\
+S_2&=S_1\cos\theta_{21}+S_3\cos\theta_{23}+S_4\cos\theta_{24},\\
+S_3&=S_1\cos\theta_{31}+S_2\cos\theta_{32}+S_4\cos\theta_{34},\\
+S_4&=S_1\cos\theta_{41}+S_2\cos\theta_{42}+S_3\cos\theta_{43}.
+\end{aligned}
+\]
+证明 作 $A_1H\perp$ 平面 $A_2A_3A_4$，垂足为 $H$；连 $A_2H$、$A_3H$、$A_4H$. 如果 $H$ 在 $\triangle A_2A_3A_4$ 内部，利用例2，得
+\[
+S_{\triangle HA_2A_3}=S_4\cos\theta_{14},
+\]
+\[
+S_{\triangle HA_3A_4}=S_2\cos\theta_{12},
+\]
+\[
+S_{\triangle HA_2A_4}=S_3\cos\theta_{13}.
+\]
+因而
+\[
+\begin{aligned}
+S_1&=S_{\triangle HA_3A_4}+S_{\triangle HA_2A_4}+S_{\triangle HA_2A_3}\\
+&=S_2\cos\theta_{12}+S_3\cos\theta_{13}\\
+&\quad +S_4\cos\theta_{14}.
+\end{aligned}
+\]
+\zxswfig{0.3}{figures/p0072_608_481.png}{图 4.4}
+
+如果 $H$ 在 $\triangle A_2A_3A_4$ 外部，例如设 $H$ 在 $\angle A_3A_2A_4$ 内部，但 $H$ 与 $A_2$ 位于 $A_3A_4$ 异侧(图4.5). 这时
+\[
+S_{\triangle HA_3A_4}=-S_2\cos\theta_{12},
+\]
+\[
+S_{\triangle HA_2A_4}=S_3\cos\theta_{13},
+\]
+\[
+S_{\triangle HA_2A_3}=S_4\cos\theta_{14},
+\]
+因而
+\[
+S_{1}=S_{\triangle HA_2A_4}+S_{\triangle HA_2A_3}-S_{\triangle HA_3A_4}
+=S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}+S_{2}\cos\theta_{12}.
+\]
+
+% <<<PART_END>>>

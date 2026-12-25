@@ -1,0 +1,895 @@
+% <<<PART_START>>> book=15 part=part_06 pdf=117-139
+
+\zxswsec{九、递归数列的应用}
+
+\zxswsec{1. 求高阶等差数列的通项及其 $n$ 项的和}
+
+一个数列，从第二项起，依次把各项都减去它的前一项，所得的差就构成一个新数列，这个新数列叫做原数列的一阶差数列。同样，一阶差数列的差数列叫原数列的二阶差数列，依次类推，一个数列的 $r-1$ 阶差数列的差数列叫原数列的 $r$ 阶差数列。
+
+原数列 $a_1, a_2, \cdots$ 与一、二、三阶差数列的关系如下图所示，其中 $b_n=a_{n+1}-a_n$，$c_n=b_{n+1}-b_n$，$d_n=c_{n+1}-c_n$：
+\zxswfig{0.85}{figures/p0117_363_649.png}{}
+
+定义\quad 若一个数列的 $r$ 阶差数列是常数列，那么原数列就称 $r$ 阶等差数列。当 $r\geqslant 2$ 时，称高阶等差数列。对于常数列，我们称它为零阶数列。
+
+[例 1]\quad 判别数列 $a_n=2n+1$ 是几阶等差数列。
+
+解\quad 此数列各项为 $3, 5, 7, 9, 11, \cdots$
+
+一阶差数列为 $2, 2, 2, \cdots$
+
+即 $\{a_n\}$ 为一阶等差数列。
+
+[例 2]\quad 试判别数列
+\[
+a_n=n(n+1)(n+2)
+\]
+是几阶等差数列。
+
+解\quad 作一阶差数列
+\begin{align*}
+b_n &= a_{n+1}-a_n \\
+&= (n+1)(n+2)(n+3)-n(n+1)(n+2), \\
+\therefore\quad b_n &= 3(n+1)(n+2).
+\end{align*}
+
+作二阶差数列
+\begin{align*}
+c_n &= b_{n+1}-b_n = 3(n+2)(n+3)-3(n+1)(n+2), \\
+\therefore\quad c_n &= 6(n+2).
+\end{align*}
+
+作三阶差数列
+\[
+d_n = c_{n+1}-c_n = 6(n+3)-6(n+2) = 6.
+\]
+即 $d_n$ 为常数列。
+
+$\therefore \{a_n\}$ 是个三阶等差数列。
+
+为了判断一个数列是否是高阶等差数列，我们先引述如下几个定理。
+
+引理\quad 如果一个数列的差数列是 $r-1$ 阶等差数列，那么原数列是 $r$ 阶等差数列。
+
+判定定理\quad 如果一个数列的通项公式是关于自然数 $n$ 的 $r$ 次多项式，那么这个数列是 $r$ 阶等差数列。
+
+逆定理\quad $r$ 阶等差数列的通项公式一定是关于自然数 $n$ 的 $r$ 次多项式。
+
+定理\quad $k$ 阶等差数列，一定是一个 $(k+1)$ 阶递归数列，所以必适合 $(k+1)$ 阶递归方程。
+
+下面我们利用解递归方程的方法来求高阶等差数列的通项公式，并求前 $n$ 项的和。
+
+[例 3]\quad 给出数列
+\[
+\{a_n\}\colon\ 1,\ 3,\ 7,\ 13,\ 21,\ 31,\ \cdots
+\]
+求数列 $\{a_n\}$ 的通项公式和前 $n$ 项的和 $S_n$。
+
+解法一\quad 先判断 $a_n$ 是什么数列。
+
+作一阶差数列 $b_n=a_{n+1}-a_n$，
+\[
+\{b_n\}\colon\ 2,\ 4,\ 6,\ 8,\ 10,\ \cdots
+\]
+作二阶差数列 $c_n=b_{n+1}-b_n$，
+\[
+\{c_n\}\colon\ 2,\ 2,\ 2,\ \cdots
+\]
+$\therefore \{a_n\}$ 是一个二阶等差数列，也是三阶递归数列。根据定理，数列 $\{a_n\}$ 适合三阶递归方程
+\[
+a_{n+3}+p_1a_{n+2}+p_2a_{n+1}+p_3a_n=0.
+\]
+我们用待定系数法来确定 $p_1, p_2, p_3$。
+\[
+\left\{
+\begin{aligned}
+13+7p_1+3p_2+p_3 &= 0, \\
+21+13p_1+7p_2+3p_3 &= 0, \\
+31+21p_1+13p_2+7p_3 &= 0.
+\end{aligned}
+\right.
+\]
+解这个方程组，得
+$p_1=-3, p_2=3, p_1=-1$。\footnote{原书此处第三个 $p_1$ 应为 $p_3$。}
+
+$\therefore$ 递归方程为
+\[
+a_{n+3}-3a_{n+2}+3a_{n+1}-a_n=0. \tag{1}
+\]
+它的特征方程为
+\[
+x^3-3x^2+3x-1=0.
+\]
+解得
+\[
+x_1=x_2=x_3=1.
+\]
+设(1)的解为
+\[
+a_n=(c_0+c_1n+c_2n^2).
+\]
+由初始条件 $a_1=1, a_2=3, a_3=7$，得
+\[
+\left\{
+\begin{aligned}
+c_0+c_1+c_2 &= 1, \\
+c_0+2c_1+4c_2 &= 3, \\
+c_0+3c_1+9c_2 &= 7.
+\end{aligned}
+\right.
+\]
+解得
+\[
+c_0=1,\ c_1=-1,\ c_2=1.
+\]
+因此，所求的通项为
+\[
+a_n=n^2-n+1.
+\]
+
+解法二\quad 我们也可以从具体的二阶差数列
+\[
+\{c_n\}\colon\ 2,\ 2,\ 2,\ \cdots
+\]
+求出一阶差数列的通项 $b_n$。
+\begin{align*}
+b_{n+1}-b_n &= 2, \\
+b_2-b_1 &= 2, \\
+b_3-b_2 &= 2, \\
+&\ \cdots\cdots \\
+b_n-b_{n-1} &= 2,
+\end{align*}
+相加得
+\[
+b_n-b_1=2(n-1),
+\]
+\[
+b_n=2(n-1)+2=2n.
+\]
+然后由一阶差数列 $b_n$，求出原数列的通项 $a_n$。
+\[
+b_n=a_{n+1}-a_n,
+\]
+\[
+\therefore\quad a_{n+1}-a_n=2n,\ \text{且}\ a_1=1.
+\]
+\begin{align*}
+a_2-a_1 &= 2\cdot 1, \\
+a_3-a_2 &= 2\cdot 2, \\
+&\ \cdots\cdots \\
+a_n-a_{n-1} &= 2(n-1).
+\end{align*}
+相加得 $a_n-a_1=2[1+2+3+\cdots+(n-1)]=n(n-1)$，
+\[
+\because\quad a_1=1,\ \therefore\ a_n=n^2-n+1.
+\]
+
+解法三\quad 根据判定定理的逆定理，因为 $a_n$ 是一个二阶等差数列，所以它是关于 $n$ 的二次三项式。
+
+令
+\[
+a_n=A_2n^2+A_1n+A_0,
+\]
+\[
+\because\quad a_1=1,\ a_2=3,\ a_3=7,
+\]
+\[
+\therefore\quad
+\left\{
+\begin{aligned}
+A_2+A_1+A_0 &= 1, \\
+4A_2+2A_1+A_0 &= 3, \\
+9A_2+3A_1+A_0 &= 7.
+\end{aligned}
+\right.
+\]
+解得 $A_0=1, A_1=-1, A_2=1$。
+\[
+\therefore\quad a_n=n^2-n+1.
+\]
+
+根据递归数列的求和问题(见第六节)，我们来求本例的二阶等差数列的前 $n$ 项和 $S_n$。
+\[
+\because\quad S_1=1,\ S_2=4,\ S_3=11,\ S_4=24.
+\]
+且 $\{a_n\}$ 所对应的递归方程为
+\[
+a_{n+3}-3a_{n+2}+3a_{n+1}-a_n=0,
+\]
+$\therefore \{S_n\}$ 所对应的特征方程为
+\[
+(x-1)(x^3-3x^2+3x-1)=0.
+\]
+解得
+\[
+x_1=x_2=x_3=x_4=1.
+\]
+\[
+S_n=A_0+A_1n+A_2n^2+A_3n^3.
+\]
+由初始条件，得
+\[
+\left\{
+\begin{aligned}
+A_0+A_1+A_2+A_3 &= 1, \\
+A_0+2A_1+4A_2+8A_3 &= 4, \\
+A_0+3A_1+9A_2+27A_3 &= 11, \\
+A_0+4A_1+16A_2+64A_3 &= 24.
+\end{aligned}
+\right.
+\]
+解得 $A_1=0,\ A_1=\dfrac{2}{3},\ A_2=0,\ A_3=\dfrac{1}{3}$。\footnote{原书此处第一个 $A_1=0$ 应为 $A_0=0$。}
+\[
+\therefore\quad S_n=\frac{2}{3}n+\frac{1}{3}n^3.
+\]
+
+[例 4]\quad 求数列
+\[
+\{a_n\}\colon\ 1,\ 4,\ 11,\ 26,\ 57,\ 120,\ \cdots
+\]
+的通项 $a_n$ 的表达式。
+
+解\quad 一阶差数列 $b_n=a_{n+1}-a_n$，
+\[
+\{b_n\}\colon\ 3,\ 7,\ 15,\ 31,\ 63,\ \cdots
+\]
+二阶差数列 $c_n=b_{n+1}-b_n$，
+\[
+\{c_n\}\colon\ 4,\ 8,\ 16,\ 32,\ \cdots
+\]
+由此可见二阶差数列是一个等比数列，
+\[
+\therefore\quad c_n=2^{n+1}.
+\]
+$\because$ 一阶差数列 $\{b_n\}$ 适合递归方程：
+\[
+b_{n+1}-b_n=2^{n+1},\quad \text{且}\quad b_1=3.
+\]
+\begin{align*}
+b_2-b_1 &= 2^2, \\
+b_3-b_2 &= 2^3, \\
+&\ \cdots\cdots \\
+b_n-b_{n-1} &= 2^n.
+\end{align*}
+各式相加，得
+\[
+b_n-b_1=2^2+2^3+\cdots+2^n,
+\]
+\[
+b_n=2^{n+1}-1.
+\]
+又 $\because \{a_n\}$ 适合递归方程
+\[
+a_{n+1}-a_n=2^{n+1}-1,\quad \text{且}\ a_1=1.
+\]
+用迭加法，得
+\begin{align*}
+a_2-a_1 &= 2^2-1, \\
+a_3-a_2 &= 2^3-1, \\
+&\ \cdots\cdots \\
+a_n-a_{n-1} &= 2^n-1.
+\end{align*}
+相加得
+\[
+a_n-a_1=(2^2+2^3+\cdots+2^n)-(n-1),
+\]
+\[
+\therefore\quad a_n=2^{n+1}-n-2.
+\]
+
+\zxswsec{2. 用递归数列解应用题}
+
+在第一节中列举了“养兔问题”、“着色问题”及“粒子分裂问题”等。下面再举些应用问题。
+
+在前面的斐波那契数列中，对兔子的寿命没有作出规定。若我们对兔子的寿命作些规定，又将如何求解呢？
+
+[例 5]\quad 一只兔子的寿命恰好十年，假如开始时有一对刚出生的小兔，并且以后每年出生的兔子数是前一年出生的兔子数的两倍，求第 $r$ 年兔子的总数。
+
+解\quad 设第 $n$ 年出生的兔子数为 $a_n$，则第 $n+1$ 年出生的兔子数为 $a_{n+1}$。
+\[
+\therefore\quad a_{n+1}=2a_n,\ a_0=2.
+\]
+\[
+\therefore\quad a_n=2^{n+1}.
+\]
+在前十年兔子总数
+\[
+S_n=\frac{2(2^{n+1}-1)}{2-1}=2(2^{n+1}-1)\quad (1\leqslant n\leqslant 9).
+\]
+
+设十年后的第 $r$ 年的兔子总数为 $S_r$，第 $(r-1)$ 年兔子总数为 $S_{r-1}$，由于第 $10$ 年的兔子总数，应是第 $9$ 年兔子总数与第 $10$ 年繁殖出来的兔子数之和，但开始的一对兔子已死亡。同样，第 $11$ 年兔子总数应是第 $10$ 年兔子总数与第 $11$ 年繁殖出来的兔子数之和，但第一年出生的兔子已死亡。由此可见，第 $r$ 年兔子总数，应是第 $r-1$ 年兔子总数与第 $r$ 年繁殖出来的兔子数之和，减去第 $(r-10)$ 年出生的兔子数。
+\[
+\therefore\quad S_r=S_{r-1}+a_r-a_{r-10},\quad r\geqslant 10. \tag{1}
+\]
+且初始条件
+\[
+S_{10}=S_9+a_{10}-a_0=2^{12}\left(1-\frac{1}{2^{10}}\right),
+\]
+\[
+S_r-S_{r-1}=2^{r+1}-2^{r-9}=2^{r+1}\left[1-\left(\frac{1}{2}\right)^{10}\right]. \tag{2}
+\]
+
+(2)的齐次方程的通解
+\[
+\overline{S}_r-\overline{S}_{r-1}=0,
+\]
+\[
+\therefore\quad \overline{S}_r=c.
+\]
+(2)的非齐次方程的特解：
+\[
+S_r^*-S_{r-1}^*=2^{r+1}\left[1-\left(\frac{1}{2}\right)^{10}\right].
+\]
+令 $S_r^*=2^{r+2}\cdot k$，代入方程，有
+\[
+2k-k=\left[1-\left(\frac{1}{2}\right)^{10}\right],
+\]
+\[
+\therefore\quad k=1-\left(\frac{1}{2}\right)^{10}.
+\]
+得
+\[
+S_r^*=2^{r+2}\left[1-\left(\frac{1}{2}\right)^{10}\right].
+\]
+\[
+\therefore\quad S_r=\overline{S}_r+S_r^*=c+2^{r+2}\left[1-\left(\frac{1}{2}\right)^{10}\right].
+\]
+\[
+\because\quad S_{10}=2^{12}\left[1-\left(\frac{1}{2}\right)^{10}\right],
+\]
+\[
+\therefore\quad c=0.
+\]
+所以 $r$ 年兔子的总数
+\[
+S_r=2^{r+2}\left[1-\left(\frac{1}{2}\right)^{10}\right].\quad (r\geqslant 10)
+\]
+
+[例 6]\quad 平面上有 $n$ 条直线两两相交，但没有三条直线交于一点，问这 $n$ 条直线把平面划分成多少个区域？
+
+解\quad 设 $n-1$ 条直线把一个平面划分成 $b_{n-1}$ 个区域，在这个平面内插入第 $n$ 条直线，由于两两相交，且没有三条直线交于一点，所以第 $n$ 条直线必与前 $n-1$ 条直线相交于 $(n-1)$ 个交点，这样把第 $n$ 条直线分成 $n$ 段，其中每一段都把平面上的每一个区域分成两个区域，所以区域共增加了 $n$ 块，因此，$n$ 条直线把平面分成的区域为
+\[
+b_n=b_{n-1}+n.
+\]
+其齐次方程的解为
+\[
+\overline{b}_n=c.\quad (\text{常数})
+\]
+非齐次方程的特解
+\[
+b_n^*-b_{n-1}^*=n,
+\]
+由
+\[
+\begin{aligned}
+b_1^*-b_0^* &= 1, \\
+b_2^*-b_1^* &= 2, \\
+&\ \cdots\cdots \\
+b_n^*-b_{n-1}^* &= n.
+\end{aligned}
+\]
+相加得
+\[
+b_n^*=\frac{n(1+n)}{2}+b_0^*.
+\]
+所以原方程的通解为
+\[
+b_n=b_n^*+\overline{b}_n=\frac{n(1+n)}{2}+c_0.\quad (c_0=c+b_0^*)
+\]
+又
+\[
+\because\quad b_1=2,
+\]
+\[
+\therefore\quad 2=1+c_0,\quad c_0=1.
+\]
+\[
+\therefore\quad b_n=\frac{n(n+1)}{2}+1.
+\]
+所以 $n$ 条直线把平面划分成 $\dfrac{n(n+1)}{2}+1$ 个区域。
+
+\zxswsec{3. 用递归方程求 $n$ 阶行列式的值}
+
+行列式 $D_n$，按行列式的某行或某列展开成较低阶的同类型的行列式，就得到一个递归方程
+\[
+D_n+p_1D_{n-1}+p_2D_{n-2}+\cdots+p_kD_{n-k}=f(n), \tag{1}
+\]
+其中 $D_i$ 是 $i$ 阶行列式的值，并且与 $n$ 阶行列式 $D_n$ 是同类型的。通过求解方程(1)，就得到 $D_n$ 的值。
+
+[例 7]\quad 求 $n$ 阶行列式
+\[
+D_n=
+\begin{vmatrix}
+\alpha+\beta & \alpha\beta & 0 & 0 & \cdots & \cdots & 0 \\
+1 & \alpha+\beta & \alpha\beta & 0 & \cdots & \cdots & 0 \\
+0 & 1 & \alpha+\beta & \alpha\beta & \cdots & \cdots & 0 \\
+& & \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & 0 & 0 & \cdots & 1 & \alpha+\beta
+\end{vmatrix}
+\]
+的值。
+
+解\quad 按第一列展开得
+\[
+\begin{aligned}
+D_n &= (\alpha+\beta)D_{n-1} \\
+&\quad -
+\begin{vmatrix}
+\alpha\beta & 0 & 0 & \cdots & \cdots & 0 \\
+1 & \alpha+\beta & \alpha\beta & \cdots & \cdots & 0 \\
+& \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & 0 & \cdots & 1 & \alpha+\beta
+\end{vmatrix} \\
+&= (\alpha+\beta)D_{n-1}-\alpha\beta D_{n-2}.
+\end{aligned}
+\]
+$\therefore$ 递归方程为
+\[
+D_n-(\alpha+\beta)D_{n-1}+\alpha\beta D_{n-2}=0.
+\]
+且初始条件为
+\[
+D_1=\alpha+\beta,\quad D_2=\alpha^2+\alpha\beta+\beta^2.
+\]
+$\because$ 递归方程的特征方程为
+\[
+x^2-(\alpha+\beta)x+\alpha\beta=0.
+\]
+\[
+\therefore\quad (x-\alpha)(x-\beta)=0,\quad x_1=\alpha,\quad x_2=\beta,
+\]
+\[
+\therefore\quad D_n=c_1\alpha^n+c_2\beta^n.
+\]
+由初始条件得
+\[
+\left\{
+\begin{aligned}
+c_1\alpha+c_2\beta &= \alpha+\beta, \\
+c_1\alpha^2+c_2\beta^2 &= \alpha^2+\alpha\beta+\beta^2,
+\end{aligned}
+\right.
+\]
+\[
+c_1=\frac{\alpha}{\alpha-\beta},\quad c_2=\frac{-\beta}{\alpha-\beta}.
+\]
+因此行列式的值为
+\[
+D_n=\frac{1}{\alpha-\beta}\left[\alpha^{n+1}-\beta^{n+1}\right].
+\]
+
+[例 8]\quad 计算 $n$ 阶范达蒙行列式
+\[
+D_n=
+\begin{vmatrix}
+1 & x_1 & x_1^2 & \cdots & x_1^{n-1} \\
+1 & x_2 & x_2^2 & \cdots & x_2^{n-1} \\
+& \cdots & \cdots & \cdots & \\
+1 & x_n & x_n^2 & \cdots & x_n^{n-1}
+\end{vmatrix} \tag{1}
+\]
+的值。
+
+解\quad 若把 $D_n$ 看作以 $x_n$ 为未知量的一个多项式，那么当 $x_n=x_1$ 或 $x_n=x_2\cdots$ 或 $x_n=x_{n-1}$ 时，显然有 $D_n=0$，因此这个多项式 $D_n$ 一定能被 $(x_n-x_i)\ (i=1,2,\cdots,n-1)$ 整除。
+\begin{align*}
+\therefore\quad D_n &= Q(x_1,\ x_2,\ \cdots,\ x_{n-1},\ x_n) \\
+&\quad\cdot(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\end{align*}
+
+另外，对于 $D_n$，如果按最后一项展开，就得到一个关于 $x_n$ 的 $(n-1)$ 次多项式，且 $x_n^{n-1}$ 的系数是由 $x_1, x_2, \cdots, x_{n-1}$ 组成的范达蒙行列式 $D_{n-1}$。
+
+由(1)的右边知，若把它展开，则 $x_n^{n-1}$ 的系数为
+\[
+Q(x_1,\ x_2,\ \cdots,\ x_{n-1}),
+\]
+所以可以断定 $Q(x_1, x_2, \cdots, x_{n-1})=D_{n-1}$，且 $Q$ 与 $x_n$ 无关，因此从(1)得递归方程
+\[
+D_n=D_{n-1}(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\]
+这个方程我们可以用递推法得
+\begin{align*}
+D_n &= \prod_{1\leqslant j<i\leqslant n}(x_i-x_j) = (x_2-x_1)(x_3-x_1)(x_3-x_2) \\
+&\quad \cdots(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\end{align*}
+若 $x_i\neq x_j\ (i\neq j)$，则 $Q_n\neq 0$。\footnote{原书此处 $Q_n$ 应为 $D_n$。}
+
+递归方程的应用很广，本书只举几类问题引起读者的兴趣和重视。目前计算机已被广泛地应用于生产实践和科学研究，递推关系式的建立对计算机编制程序和求解都带来很多方便，由于这类问题涉及许多其它的知识，这里就不一一地介绍了。
+
+\zxswsub{练习题五}
+
+1. 写出适合下列各数列的一个通项公式：
+
+(1) $2,\ 2,\ 8,\ 20,\ 38,\ 62,\ \cdots$
+
+(2) $7,\ 14,\ 19,\ 22,\ 23,\ 22,\ \cdots$
+
+(3) $1,\ 2,\ 29,\ 130,\ 377,\ 866,\ 1717,\ \cdots$
+
+(4) $3^2,\ 5^2,\ 9^2,\ 17^2,\ 33^2,\ \cdots$
+
+解下列应用题：(第 $2\sim 8$ 题)
+
+2. 考察在一个控制环境里的细菌繁殖问题。设 $a_n$ 表示第 $n$ 天里的细菌数目，若在第 $n$ 天细菌的增长率为 $a_n-2a_{n-1}$，如果已知增长率每天翻一番，求在 $a_0=1$ 时，$a_n$ 的值。
+
+3. 一个质点在水平方向上运动，每秒钟它走过的距离等于它前一秒钟走过的距离的两倍。设 $a_n$ 表示在第 $n$ 秒钟时质点的位置，若 $a_0=3, a_8=10$，求 $a_n$ 的表达式。
+
+4. 有一种细胞，每隔一小时死亡 $2$ 个，剩下的每个分别分裂成 $2$ 个，设最初有 $7$ 个细胞，$n$ 小时的个数为 $a_n$，求：
+
+(1) $a_n$ 与 $a_{n+1}$ 的关系；(2) $a_n$ 的表达式；(3) 几小时后细胞的个数超过 $1000$ 个。
+
+5. 走上 $n$ 级的阶梯可以一级一级地上，也可以两级两级地上，还可以按上面的两种方法结合着上。设按上面三种方式走上 $n$ 级阶梯的方法共有 $a_n$ 种，试求 $a_n$ 的表达式。
+
+6. 考虑一个 $1\times n$ 格棋盘，假定我们对棋盘的每个方格用红、蓝两种颜色着色，相邻两格不能着红色。令 $a_n$ 表示没有任何两个相邻的方格着红色的着色个数。试建立 $a_n$ 所满足的递归方程，并求出 $a_n$ 的表达式。
+
+7. 考虑一个 $1\times n$ 格棋盘，使用 $l$ 种颜色的全部或其中几种颜色将这棋盘着色，并且：一、相邻两格颜色要不同；二、相邻两格及两端的两格也要着成不同的颜色。并设一、二的着色方法数分别为 $a_n$ 与 $b_n$，$l\geqslant 3$。那么：
+
+(1) 求 $b_2$，且用 $l$、$n$ 表示 $a_n$；
+
+(2) 当 $n\geqslant 3$ 时，求 $b_n, b_{n-1}$ 与 $a_n$ 之间的关系；
+
+(3) 用 $l$、$n$ 表示 $b_n$。
+
+8. 计算 $n$ 阶行列式：
+\[
+D_n=
+\begin{vmatrix}
+5 & 3 & 0 & 0 & 0 & \cdots & 0 \\
+2 & 5 & 3 & 0 & 0 & \cdots & 0 \\
+0 & 2 & 5 & 3 & 0 & \cdots & 0 \\
+& & \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & & \cdots & \cdots & 2 & 5
+\end{vmatrix}.
+\]
+
+9. 设容器 $A$ 中盛有 $12\%$ 的盐水 $300$ 克，容器 $B$ 中盛有 $6\%$ 的盐水 $300$ 克。从 $A$、$B$ 两容器中分别取出 $100$ 克的盐水，将从 $A$ 中取出的盐水倒入 $B$ 中，将从 $B$ 中取出的倒入 $A$ 中，问此时 $A$、$B$ 两容器中的盐水浓度为多少？
+
+这样操作 $n$ 次后，$A$ 为含盐 $a_n\%$ 的盐水，$B$ 为含盐 $b_n\%$ 的盐水。(1) 求证：$a_n+b_n$ 是常量。(2) 求 $a_n$ 的通项公式。
+
+\zxswsec{练习题答案与提示}
+
+\zxswsub{练习题一}
+
+1. (1) $a_n=-3^{n+1}+5\cdot 2^n$；
+
+(2) 特征方程解：
+\[
+x_{1,2}=\cos\frac{2}{3}\pi\pm i\sin\frac{2}{3}\pi,
+\]
+\[
+a_n=\frac{1+2\sqrt{3}}{4}\cos\frac{2n\pi}{3}+\frac{6-\sqrt{3}}{12}\sin\frac{2n\pi}{3};
+\]
+
+(3) $x_1=x_2=2$，$a_n=n\cdot 2^n$；
+
+(4) $x_1=2,\ x_2=-2$，$a_n=c_1\cdot 2^n+c_2(-2)^n$；
+
+(5) $x_1=2\left(-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i\right)$，$x_2=2\left(-\dfrac{1}{2}-\dfrac{\sqrt{3}}{2}i\right)$，
+\[
+a_n=2^n\left(c_1\cos\frac{2n\pi}{3}+c_2\sin\frac{2n\pi}{3}\right);
+\]
+
+(6) $x_1=-1,\ x_2=3,\ x_3=-3$，
+\[
+a_n=c_1(-1)^n+c_2\cdot 3^n+c_3(-3)^n;
+\]
+
+(7) $a_n=(c_1+c_2n)(-1)^n+c_3\cdot 2^n$；
+
+(8) $a_n=\left(-\dfrac{27}{2}+10n\right)+\dfrac{1}{2}\left(\dfrac{1}{3}\right)^{n-3}$；
+
+(9) $a_n=c_1\cdot 2^n+c_2\cdot 3^n+c_3\cdot 4^n$；
+
+(10) $a_n=c_1+c_2(-1)^n+c_3(-2)^n$；
+
+(11) $a_n=(c_1+c_2n+c_3n^2)\cdot(-1)^n$；
+
+(12) $a_n=(c_1n^2+c_2n+c_3)(-2)^n$；
+
+(13) $a_n=c_1\cos n\alpha+c_2\sin n\alpha+c_3$；
+
+(14) $a_n=2\cos\dfrac{n\pi}{2}+3^n$；
+
+(15)
+\[
+\begin{aligned}
+a_n=\frac{1}{9}(14a-b-4c)&+\frac{b-2a+c}{3}n \\
+&+\frac{-a+2b-c}{18}(-2)^n.
+\end{aligned}
+\]
+
+2. (1) $a_n=(5+2n)2^n$，$b_n=-(1+2n)2^n$；
+
+(2) $a_n=c_1\cdot 7^n$，$b_n=3c_1\cdot 7^n$；
+
+(3) $a_n=(\sqrt{5})^n[c_1\cos n\varphi+c_2\sin n\varphi]$，
+\[
+b_n=(\sqrt{5})^n[c_2\cos n\varphi+c_1\sin n\varphi],
+\]
+其中 $\varphi=\operatorname{arc\cos}\dfrac{1}{\sqrt{5}}=\operatorname{arc\sin}\dfrac{2}{\sqrt{5}}$。
+
+\zxswsub{练习题二}
+
+1. (1) $a_n^*=n\cdot 3^{n-1},\ \overline{a}_n=c_1\cdot 3^n+c_2\cdot 2^n$，
+\[
+a_n=a_n^*+\overline{a}_n=c_1\cdot 3^n+c_2\cdot 2^n+n\cdot 3^{n-1}.
+\]
+
+(2) $a_n^*=-\dfrac{ql^2}{12}$，
+\[
+\overline{a}_n=c_1(-2+\sqrt{3})^n+c_2(-2-\sqrt{3})^n,
+\]
+\[
+\therefore\quad a_n=c_1(-2+\sqrt{3})^n+c_2(-2-\sqrt{3})^n+\left(-\frac{ql^2}{12}\right).
+\]
+
+(3) $a_n^*=\dfrac{1}{9}(3n^2-3n+1)$，
+\[
+\overline{a}_n=c_1\cos\frac{2n\pi}{3}+c_2\sin\frac{2n\pi}{3},
+\]
+\[
+a_n=c_1\cos\frac{2n\pi}{3}+c_2\sin\frac{2n\pi}{3}+\frac{1}{9}(3n^2-3n+1).
+\]
+
+(4) $a_n^*=c_1\cos n\theta+c_2\sin n\theta$，其中
+\[
+c_1=\frac{\cos\theta-a}{a^2-2a\cos\theta+1},\quad c_2=\frac{\sin\theta}{a^2-2a\cos\theta+1},
+\]
+\[
+\overline{a}_n=k\cdot a^{n-1}\quad (k\ \text{待定}),
+\]
+\[
+a_n=k\cdot a^{n-1}+c_1\cos n\theta+c_2\sin n\theta.
+\]
+
+(5) 提示：把原方程分成二个方程：① $a_{1n+1}-3a_{1n}=n$，② $a_{2n+1}-3a_{2n}=2^n$，由①，$a_{1n}^*=An+B,\ A=-\dfrac{1}{2},\ B=-\dfrac{1}{4}$。由②，$a_{2n}^*=k\cdot 2^n,\ k=-1$。$\therefore$ 原方程的特解为
+\[
+a_n^*=a_{1n}^*+a_{2n}^*=-\frac{1}{2}n-\frac{1}{4}-2^n,\quad \overline{a}_n=c\cdot 3^{n-1}.
+\]
+\[
+\therefore\quad a_n=c\cdot 3^{n-1}-\frac{1}{2}n-\frac{1}{4}-2^n.
+\]
+
+(6) 提示：当 $a=1$ 时，令 $a_n^*=An^2+Bn+O$（原书 $O$ 应为 $C$），得 $A=1,\ B=0$，$a_n^*=n^2+c,\ \overline{a}_n=k$，$\therefore a_n=n^2+c$；当 $a\neq 1$ 时，令
+\[
+a_n^*=b_n^*\cdot a^{n-1},
+\]
+代入原方程得 $b_{n+1}^*-b_n^*=2n+1,\ b_n^*=n^2+c$，
+\[
+a_n^*=(n^2+c)a^{n-1},\quad \therefore\ a_n=ka^{n-1}+(n^2+c)a^{n-1}.
+\]
+
+(7) 方程 $a_{n+2}-2a_{n+1}+a_n=2^n$ 的特解 $a_{1n}^*=2^n$；方程
+\[
+a_{n+2}-2a_{n+1}+a_n=n^2-n
+\]
+的特解为
+\[
+a_{2n}^*=n^2\left(\frac{1}{12}n^2-\frac{1}{2}n+\frac{11}{12}\right);
+\]
+又
+\[
+\overline{a}_n=c_1+c_2n;
+\]
+$\therefore$ 原方程的通解为
+\[
+a_n=c_1+c_2n+n^2\left[\frac{1}{12}n^2-\frac{1}{2}n+\frac{11}{12}\right]+2^n.
+\]
+
+(8) $a_n=\dfrac{a+2b}{3}+\dfrac{4(b-a)}{3}\times\left(\dfrac{-1}{2}\right)^n$。
+
+(9) 提示：令 $a_n=3^{n+2}b_n$，则 $b_n^*=c_1\cos n\theta+c_2\sin n\theta$。
+
+其中
+\begin{align*}
+c_1 &= \frac{9-9\cos\theta+2\cos 2\theta}{72\cos^2 2\theta-198\cos\theta+130}, \\
+c_2 &= \frac{9\sin\theta-2\sin 2\theta}{72\cos^2 2\theta-198\cos\theta+130},
+\end{align*}
+\[
+\overline{b}_n=k_1\left(\frac{2}{3}\right)^n+k_2\left(\frac{1}{3}\right)^n,\quad b_n=b_n^*+\overline{b}_n,
+\]
+\[
+\therefore\quad a_n=3^{n+2}\left[k_1\left(\frac{2}{3}\right)^n+k_2\left(\frac{1}{3}\right)^n+c_1\cos n\theta+c_2\sin n\theta\right].
+\]
+
+(10) 提示：令 $a_n^*=k\left(\dfrac{1}{2}\right)^{n+1}$，$k=6$，$\overline{a}_n=c\left(\dfrac{1}{3}\right)^{n-1}$。
+\[
+\therefore\quad a_n=c\left(\frac{1}{3}\right)^{n-1}+6\left(\frac{1}{2}\right)^{n+1},
+\]
+由初始条件得 $c=-\dfrac{2}{3}$，
+\[
+\therefore\quad a_n=-2\left(\frac{1}{3}\right)^n+3\left(\frac{1}{2}\right)^n.
+\]
+
+2. (1) $b_n=c_1+c_2(-1)^n+\dfrac{1}{3}\cdot 2^n$；
+\[
+a_n=c_1+c_2(-1)^{n+1}+\frac{1}{3}\cdot 2^{n+1}.
+\]
+
+(2) 提示：当 $a\neq -1$，将第(1)式代入第(2)式，求得 $a_n^*,\ \overline{a}_n$。得
+\[
+a_n=(c_1+c_2n)(-1)^n-\frac{2}{(a+1)^2}a^{n+1},
+\]
+\[
+b_n=\frac{1}{2}(c_2-2c_1-2c_2n)(-1)^n-\frac{1-a}{(a+1)^2}a^n;
+\]
+当 $a=-1$，同样
+\[
+a_n=(c_1+c_2n)(-1)^n-n^2(-1)^{n+1},
+\]
+\[
+\begin{aligned}
+b_n=\frac{1}{2}\{(-1)^n(-2c_1-2c_2n+c_2)&-(n-1)^2(-1)^n \\
+&+n^2(-1)^{n+1}\}.
+\end{aligned}
+\]
+
+(3) $a_n=c_1+c_2(-1)^{n+1}+(n-1)$，
+\[
+b_n=c_1+c_2(-1)^n-n.
+\]
+
+3. 解：$\because$ 原方程的特征方程是
+\[
+x^3+2x^2-x-2=0,
+\]
+$\therefore S_n$ 对应的特征方程为
+\[
+(x-1)^2(x+1)(x+2)=0,
+\]
+特征根 $x_1=-1,\ x_2=-2,\ x_{3,4}=1$，
+\[
+\therefore\quad S_n=c_1+c_2n+c_3(-1)^n+c_4(-2)^n \tag{1}
+\]
+$\because a_1=3,\ a_2=10,\ a_3=7$。由原方程得 $a_4=2$，
+\[
+\therefore\quad S_1=3,\ S_2=13,\ S_3=20,\ S_4=22.
+\]
+代入(1)式得
+\[
+\left\{
+\begin{aligned}
+c_1+c_2-c_3-2c_4 &= 3, \\
+c_1+2c_2+c_3+4c_4 &= 13, \\
+c_1+3c_2-c_3-8c_4 &= 20, \\
+c_1+4c_2+c_3+16c_4 &= 22.
+\end{aligned}
+\right.
+\]
+解上述方程组得
+\[
+\left\{
+\begin{aligned}
+c_1 &= \frac{-83}{36}, \\
+c_2 &= \frac{43}{6}, \\
+c_3 &= \frac{11}{4}, \\
+c_4 &= \frac{-4}{9},
+\end{aligned}
+\right.
+\]
+\[
+\therefore\quad S_n=-\frac{83}{36}+\frac{43}{6}n+\frac{11}{4}(-1)^n+\frac{2}{9}(-2)^{n+1}.
+\]
+
+4. 解：对于齐次 $\overline{a}_{n+2}-5\overline{a}_{n+1}+6\overline{a}_n=0$ 的特征方程为
+\[
+x^2-5x+6=0.
+\]
+$\therefore \overline{S}_n$ 对应的特征方程为
+\[
+(x-1)(x-2)(x-3)=0.
+\]
+\[
+\therefore\quad \overline{S}_n=c_1+c_2 2^n+c_3\cdot 3^n.
+\]
+又
+\[
+\because\quad S_{n+2}-S_{n+1}=a_{n+2},
+\]
+\[
+S_{n+1}-S_n=a_{n+1},\quad S_n-S_{n-1}=a_n.
+\]
+\[
+\therefore\quad S_{n+2}-S_{n+1}-5(S_{n+1}-S_n)+6(S_n-S_{n-1})=4^n,
+\]
+\[
+S_{n+2}-6S_{n+1}+11S_n-6S_{n-1}=4^n.
+\]
+设非齐次方程特解为 $S_n^*=k4^{n+1}$。
+\[
+\therefore\quad k(4^{n+3}-6\times 4^{n+2}+11\times 4^{n+1}-6\times 4^n)=4^n.
+\]
+\[
+k(64-6\times 16+11\times 4-6)=1,
+\]
+\[
+\therefore\quad k=\frac{1}{6},
+\]
+\[
+S_n^*=\frac{1}{6}\times 4^{n+1}. \tag{1}
+\]
+\[
+\therefore\quad S_n=c_1+c_2\cdot 2^n+c_3\cdot 3^n+\frac{2}{3}\times 4^n.
+\]
+\[
+\because\quad a_1=2,\ a_2=9,\ a_3=37.
+\]
+则
+\[
+S_1=2,\ S_2=11,\ S_3=48.
+\]
+\[
+\therefore\quad
+\left\{
+\begin{aligned}
+c_1+2c_2+3c_3+\frac{2}{3}\times 4 &= 2, \\
+c_1+4c_2+9c_3+\frac{2}{3}\times 16 &= 11, \\
+c_1+8c_2+27c_3+\frac{2}{3}\times 64 &= 48.
+\end{aligned}
+\right.
+\]
+\[
+\left\{
+\begin{aligned}
+c_1+2c_2+3c_3 &= -\frac{2}{3}, \\
+c_1+4c_2+9c_3 &= \frac{1}{3}, \\
+c_1+8c_2+27c_3 &= \frac{16}{3}.
+\end{aligned}
+\right.
+\]
+由方程组解得
+\[
+c_1=-\frac{1}{6},\quad c_2=-1,\quad c_3=\frac{1}{2}.
+\]
+\[
+\therefore\quad S_n=-\frac{1}{6}-2^n+\frac{1}{2}\times 3^n+\frac{2}{3}\times 4^n.
+\]
+
+5. 解：$\because S_n=a+aq+aq^2+\cdots+aq^{n-1}\ (q\neq 1)$，
+\[
+S_{n-1}=a+aq+aq^2+\cdots+aq^{n-2},
+\]
+\[
+S_n-S_{n-1}=aq^{n-1},\quad S_1=a.
+\]
+这是一个线性非齐次方程，它的齐次通解 $\overline{S}_n=c$。再求非齐次特解，令 $S_n^*=kq^n$（$k$ 待定）。
+\[
+\therefore\quad kq^n-kq^{n-1}=aq^{n-1},\quad k=\frac{a}{q-1}.
+\]
+\[
+\therefore\quad S_n^*=\frac{aq^n}{q-1}.
+\]
+非齐次通解为
+\[
+S_n=\overline{S}_n+S_n^*=c+\frac{aq^n}{q-1},
+\]
+\[
+\because\quad S_1=a,\quad \therefore\quad c+\frac{aq}{q-1}=a.
+\]
+\[
+c=a-\frac{aq}{q-1}=\frac{aq-a-aq}{q-1}=\frac{a}{1-q},
+\]
+\[
+S_n=\frac{a}{1-q}+\frac{aq^n}{q-1}=\frac{a(1-q^n)}{1-q}.
+\]
+这个结论与教科书上等比数列求和公式完全一致。
+
+\zxswsub{练习题三}
+
+1. (1) $a_n=a_1[(m-1)!]^2$（原书 $m$ 应为 $n$）。
+
+(2) $a_n=a_1\left(\dfrac{e^2}{3}\right)^{n-1}(n-1)!$。
+
+(3) 由 $\dfrac{a_{n+1}}{a_n}=3^n$，得
+\[
+a_{n+1}=a_1\cdot 3^n\cdot 3^{n-1}\cdots 3^2\cdot 3^1=a_1\cdot 3^{\frac{n(n+1)}{2}}.
+\]
+
+(4) 简解：由初始条件和方程 $a_n>0\ (n\in N)$，对方程两边取对数，$2\ln a_n-3\ln a_{n-1}+\ln a_{n-2}=0$。令 $b_n=\ln a_n$，得
+\[
+2b_n-3b_{n-1}+b_{n-2}=0,\quad b_n=c_1+c_2\left(\frac{1}{2}\right)^n,
+\]
+\[
+a_n=e^{c_1+c_2\left(\frac{1}{2}\right)^n}.
+\]
+由初始条件得
+
+% <<<PART_END>>>

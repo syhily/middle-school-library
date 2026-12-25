@@ -1,0 +1,444 @@
+% <<<PART_START>>> book=08 part=part_01 pdf=5-25
+\zxswsec{引\quad 言}
+
+学过平面几何的人都知道一条古老的著名定理——勾股定理：在任一直角三角形中，两条直角边的平方和等于斜边的平方。这条定理不仅在几何学中是一颗光彩夺目的明珠\footnote{中世纪的著名数学家和天文学家开普勒（Kepler）曾说过，几何学有两大宝藏：一个是毕达哥拉斯（Pythagoras）定理（即勾股定理），另一个是黄金分割。}，而且在高等数学和其他学科中用途极广。
+
+下面我们将从勾股定理开始，介绍一些著名而有趣的数学问题。现在先从这条定理的历史讲起。
+
+\zxswsec{一、勾股定理及其历史}
+
+人们知道，勾股定理被发现到至今已有五千多年的历史了，从历史上说，东方的几个文明古国都先后研究过这条定理。远在公元前约三千年的古巴比伦（是现在伊拉克的一部分）人就知道和应用勾股定理，他们还知道许多勾股数组（如 $3, 4, 5$ 等）。传说古代埃及人在建筑宏伟的金字塔和尼罗河泛滥后测量土地时，也应用过勾股定理。例如，他们曾用结绳的方法，即通过在地面上划出边长为 $3:4:5$ 的三角形来确定直角，这就是勾股定理的逆定理——若一三角形一边的平方等于另外两边的平方和，则此三角形为直角三角形——的特殊形式。
+
+我国也是较早发现勾股定理的国家之一。据我国一部古老的算书《周髀算经》（大约是西汉时代——公元前一百多年的作品）记载，商高（约公元前 1120 年）答周公曰：“勾广三、股修四，径隅五。”这里勾是指直角三角形的两条直角边中较短者，股是指另一直角边，而径则是指斜边。因此，这句话的意思就是：在一个直角三角形中，若勾长为 $3$，股长为 $4$，则弦长必为 $5$，也就是人们常说的“勾三，股四，弦五”。这当然是勾股定理的特殊情形。同一书还记载说，另一位中国学者陈子（公元前七——六世纪）与荣方在讨论测量问题时说的一段话：“若求邪至日者，以日下为勾，日高为股，勾股各自乘，并以开方除之，得邪至日。”也就是说，把勾股分别平方后相加，再开平方，即得弦长（图 1）。显然，陈子已经突破了“勾三、股四、弦五”这一特殊形式，得到了直角三角形三边间的普遍关系。遗憾的是我们至今尚不知道陈子对勾股定理是否给出了证明。此外，我国古书上还记载有夏禹（约公元前二十一世纪）治水时就已初步应用了勾股术的传说。
+
+\zxswfig{0.24}{figures/p0007_670_198.png}{图 1}
+
+在欧洲，通常把这条定理称为毕达哥拉斯定理，以纪念约为公元前六世纪的古希腊时代杰出的思想家和科学家毕达哥拉斯氏。史传当时的毕达哥拉斯学派，首先从理论上证明了勾股定理，他们把这一伟大成果归功于学派的代表毕达哥拉斯，并以他的名字命名。据说毕氏为了表示感激，曾对神供献了一百头牛。对此，古代诗人夏米梭写了如下的十四行诗赞美：
+
+\begin{center}
+\begin{tabular}{l}
+是他，一位病弱的人，\\
+\hspace*{2em}最早认识了永存的真理。\\[4bp]
+毕达哥拉斯定理，\\
+\hspace*{2em}它亘古及今，代代相继。\\[8bp]
+感谢神灵的启示，\\
+\hspace*{2em}您奉献了丰盛的圣祭。\\
+把一百头活生生的公牛，\\
+\hspace*{2em}赶进了圣光祥云之颠。\\[8bp]
+自真谛出现之日，\\
+从此，\\
+\hspace*{1em}公牛不断的嘶叫。\\[8bp]
+嘶叫声无损真理的光明，\\
+面对着毕氏的出现，\\
+\hspace*{1em}公牛只能闭目颤栗。
+\end{tabular}
+\end{center}
+
+公牛的传说给勾股定理的发现蒙上了一层神秘的色彩。但是，从夏米梭的诗句的字里行间，我们还可以看到这条定理在当时人们（包括毕氏本人）心目中的地位。这里还必须指出，这条定理的发现决不是神灵的启示，也不是一种偶然的巧合，而是人类生产实践发展到一定程度的产物。
+
+勾股定理的证明，人们已创造了许许多多的证法。据说，国外有一本书，罗列的勾股定理的证法竟有 $370$ 种之多，可见这条定理是多么地吸引着人们。毕达哥拉斯学派关于这条定理的证明已经失传，为了尊重历史，也为了引导到我们感兴趣的问题，下面我们只叙述由另一位古希腊几何大师欧几里得（Euclid，约公元前三世纪人），写在他的数学名著《几何原本》中的证明。它是现存的勾股定理的最早证明。欧氏把勾股定理叙述成另一种形式：
+
+\zxswfig{0.27}{figures/part01_p008_fig2.png}{图 2}
+
+对于任一直角三角形，以其三边为一边分别向外作正方形，则斜边上所作正方形面积，等于两直角边上所作正方形面积之和。
+
+如图 2，设 $\triangle ABC$ 中，$\angle C = 90^\circ$，$ACED$、$AHIB$、$BGFC$ 分别是在其三边上所作的正方形，求证
+\[S_{AHIB} = S_{BGFC} + S_{ACED}.\]
+
+\textbf{证明}\quad 作 $CJ \perp AB$，并延长交 $HI$ 于 $K$，
+\[S_{ACED} = AD^2 = AD \cdot DE = 2S_{ABD}.\]
+
+又 $\because AD = AC,\ AB = AH,\ \angle DAB = \angle CAH,$
+\[\therefore \triangle ABD \cong \triangle AHC.\]
+
+于是
+\[S_{ACED} = 2S_{AHC} = AH \cdot AJ = S_{AHKJ}.\]
+
+同理可证 $S_{BGFC} = S_{BJKI}$，所以
+\[\begin{aligned}
+S_{AHIB} &= S_{AHKJ} + S_{BJKI}\\
+&= S_{ACED} + S_{BGFC}.
+\end{aligned}\]
+
+定理证毕。
+
+前面已经讲了，古埃及人曾利用结绳定出直角，其原理就是利用勾股定理的逆定理：若一三角形一边的平方等于另外两边的平方和，则此三角形必为直角三角形。
+
+这条定理的证明方法极多，其最简单的证明，寥寥数字即可完成。设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，依题设条件 $c^2 = a^2 + b^2$，由余弦定理
+\[c^2 = a^2 + b^2 - 2ab\cos C,\]
+于是
+\[\begin{gathered}
+2ab\cos C = 0,\\
+\cos C = 0 \quad (0 < C < 180^\circ)
+\end{gathered}\]
+所以 $\angle C$ 是直角。
+
+有人会怀疑，这个证明方法行吗？是否有“循环论证”的弊病。1979 年的全国高考数学试题中，有一道题是证明勾股定理。当时有不少考生对这道题的证明都犯了循环论证的错误：有的直接用余弦定理；有的用了解析几何中两点距离公式；还有的用三角恒等式 $\sin^2\alpha + \cos^2\alpha = 1$。他们都忘记了余弦定理、距离公式及上述三角恒等式的证明和推导都是来自勾股定理，也就是说，使用了下面的推导顺序：
+\[\text{勾股定理} \Rightarrow \left\{\begin{array}{l}
+\text{余弦定理}\\
+\text{距离公式}\\
+\sin^2\alpha + \cos^2\alpha = 1
+\end{array}\right. \Rightarrow \text{勾股定理}.\]
+
+这就出现了循环论证的错误。
+
+但是，对于逆定理的上述证明方法，不存在循环论证的问题，这是因为逆定理和定理本身是两个彼此独立的命题，我们所依据的推导顺序是
+\[\text{勾股定理} \Rightarrow \text{余弦定理} \Rightarrow \text{勾股逆定理}.\]
+
+下面再讲一下欧几里得在《几何原本》中所给出的证明。
+
+如图 3，设 $\triangle ABC$ 的三边长满足关系
+\[AC^2 + BC^2 = AB^2.\]
+作 $CD \perp AC$ 且等于 $BC$。连结 $AD$，$\triangle ACD$ 为直角三角形。
+
+\zxswfig{0.28}{figures/p0010_095_577.png}{图 3}
+
+\[\begin{aligned}
+&\therefore \quad AC^2 + CD^2 = AD^2.\\
+&\text{因而}\quad AB = AD.\\
+&\therefore \quad \triangle ABC \cong \triangle ADC.\\
+&\therefore \quad \angle ACB = \angle ACD.\\
+&\qquad \angle ACB \text{ 为直角}.
+\end{aligned}\]
+
+勾股定理及其逆定理同时成立，说明 $a^2 + b^2 = c^2$ 这个条件既是一个三角形为直角三角形的必要条件，又是它的充分条件。
+
+勾股定理的特征是把三角形中有一个角是直角的几何性质和代数关系式
+\[a^2 + b^2 = c^2\]
+联系起来。这个代数式给出了直角三角形中三边长度的依赖关系。因而，对于一个直角三角形，如果给定其中任意两条边长，则第三边长由上式唯一确定。这样，勾股定理不仅在理论上有特定的意义，而且在许多实际计算中起着重要的作用。为了显示这一特点，这里先介绍由勾股定理推导出用已知三角形三边的长计算三角形面积的海伦公式。
+
+如图 4，已知 $\triangle ABC$ 的三边长分别为 $a$、$b$、$c$。$CD$ 为 $AB$ 边上的高。记 $h_c = CD$，$q_1 = AD$，$q = BD$。由勾股定理得
+\[\begin{aligned}
+b^2 &= h_c^2 + q_1^2 = a^2 - q^2 + q_1^2\\
+&= a^2 - q^2 + (c - q)^2 = a^2 + c^2 - 2cq.
+\end{aligned}\]
+\[\therefore \quad q = \frac{a^2 + c^2 - b^2}{2c},\]
+\[\text{或}\quad q^2 = \left(\frac{a^2 + c^2 - b^2}{2c}\right)^2.\]
+
+\zxswfig{0.32}{figures/p0011_186_366.png}{图 4}
+
+上面是就高 $CD$ 在三角形内的情形讨论的，当 $CD$ 在三角形外时（图 5），同理可得
+\[\begin{aligned}
+q &= \frac{b^2 - a^2 - c^2}{2c},\\
+q^2 &= \left(\frac{a^2 + c^2 - b^2}{2c}\right)^2,
+\end{aligned}\tag{1}\]
+
+\zxswfig{0.32}{figures/p0011_602_559.png}{图 5}
+
+于是
+\[\begin{aligned}
+h_c^2 &= a^2 - q^2 = a^2 - \left(\frac{a^2 + c^2 - b^2}{2c}\right)^2\\
+&= \frac{1}{4c^2}\left[(2ac)^2 - (a^2 + c^2 - b^2)^2\right]\\
+&= \frac{1}{4c^2}(2ac + a^2 + c^2 - b^2)(2ac - a^2 - c^2 + b^2)\\
+&= \frac{1}{4c^2}(a + c + b)(a + c - b)(b + a - c)(b - a + c).
+\end{aligned}\]
+
+为使公式简便，习惯上令 $\triangle ABC$ 的半周长为 $p$，即 $a + b + c = 2p$，因而
+\begin{align*}
+a + c - b &= a + c + b - 2b = 2(p - b),\\
+a + b - c &= a + b + c - 2c = 2(p - c),\\
+b + c - a &= a + b + c - 2a = 2(p - a).
+\end{align*}
+
+这就得
+\[h_c^2 = \frac{4}{c^2}p(p - a)(p - b)(p - c),\]
+\[h_c = \frac{2}{c}\sqrt{p(p - a)(p - b)(p - c)}.\]
+
+同理，$a$ 边、$b$ 边上的高为
+\[h_a = \frac{2}{a}\sqrt{p(p - a)(p - b)(p - c)},\]
+\[h_b = \frac{2}{b}\sqrt{p(p - a)(p - b)(p - c)}.\]
+
+三角形的面积公式
+\[S_{\triangle} = \frac{1}{2}ch_c = \sqrt{p(p - a)(p - b)(p - c)},\]
+这里 $p = \dfrac{a + b + c}{2}$，这个公式叫做海伦（Heron）公式。
+
+三角形中的其他主要线段，如中线、角平分线等，也可通过勾股定理用三边 $a$、$b$、$c$ 表示出来。下面举几个利用勾股定理解题的例子。
+
+\textbf{[例 1]}\quad 设 $P$ 为等边 $\triangle ABC$ 内一点，且 $PA = 5, PB = 4, PC = 3$（图 6），求此三角形的边长？
+
+\textbf{解}\quad 以 $PC$ 为一边作正 $\triangle PCD$，
+\[\because \angle PCA = 60^\circ - \angle BCP = \angle BCD.\]
+又 $CD = CP,\ AC = BC$，
+\[\therefore \triangle ACP \cong \triangle BCD.\]
+于是 $BD = AP = 5$，再作 $BE \perp CP$。
+\[\begin{gathered}
+\because \triangle BPD \text{ 的边长为 } 3, 4, 5,\\
+\therefore \angle BPD = 90^\circ,\\
+\angle BPE = 180^\circ - 90^\circ - 60^\circ = 30^\circ,\\
+BE = \frac{1}{2}BP = 2.\\
+\therefore PE = \sqrt{BP^2 - BE^2} = \sqrt{4^2 - 2^2} = 2\sqrt{3}.
+\end{gathered}\]
+
+\zxswfig{0.26}{figures/p0013_658_082.png}{图 6}
+
+在直角 $\triangle BEC$ 中，
+\[\begin{gathered}
+BC^2 = BE^2 + EC^2 = 2^2 + (3 + 2\sqrt{3})^2 = 25 + 12\sqrt{3},\\
+\therefore BC = \sqrt{25 + 12\sqrt{3}} \approx 6.77.
+\end{gathered}\]
+
+\textbf{[例 2]}\quad 设 $M$ 为 $\triangle ABC$ 内任一点，$MD \perp AB, ME \perp BC$，$MF \perp CA$，又 $BD = BE, CE = CF$（图 7）。求证 $AD = AF$。
+
+\textbf{证明}\quad 连结 $AM, BM, CM$，如图依次对各直角三角形，用勾股定理，并利用所设条件，得
+
+\zxswfig{0.34}{figures/p0013_162_587.png}{图 7}
+
+\[\begin{aligned}
+AD^2 &= DD_1^2 + AD_1^2\\
+&= BD^2 - BD_1^2 + AM^2 - MD_1^2\\
+&= AM^2 + BE^2 - (BD_1^2 + MD_1^2)\\
+&= AM^2 + BE^2 - BM^2\\
+&= AM^2 + BE^2 - (ME_1^2 + BE_1^2)\\
+&= (AM^2 - ME_1^2) + (BE^2 - BE_1^2)\\
+&= AM^2 - ME_1^2 + EE_1^2.
+\end{aligned}\]
+同理证得 $AF^2 = AM^2 - ME_1^2 + EE_1^2$。
+\[\therefore AD = AF.\]
+
+这道题构思很巧妙，1979 年中国科技大学曾用它作为招考少年大学生的复试题，当时却没有一个学生能完整地解出这道题。如果他们知道勾股定理的下述变形的话，这道题也就容易证明了。
+
+\textbf{定理}\quad $MD \perp AB$ 的充分必要条件是
+\[AM^2 - BM^2 = AD^2 - BD^2.\]
+
+\textbf{证明}\quad 必要性由勾股定理即可得出。下面证明充分性（图 8），先将所设条件改写成
+\[AM^2 + BD^2 = AD^2 + BM^2.\tag{1}\]
+
+记 $\angle AOM = \alpha, \angle AOD = \beta$，由 (1) 式，应用余弦定理有
+\[\begin{aligned}
+&AO^2 + MO^2 - 2AO \cdot MO\cos\alpha + BO^2 + DO^2 - 2BO \cdot DO\cos\alpha\\
+&= AO^2 + DO^2 - 2AO \cdot DO\cos\beta\\
+&\quad + BO^2 + MO^2 - 2BO \cdot MO\cos\beta.
+\end{aligned}\]
+
+\zxswfig{0.30}{figures/p0014_596_373.png}{图 8}
+
+即
+\[\begin{aligned}
+(AO \cdot MO + BO \cdot DO)\cos\alpha &= (AO \cdot DO + BO \cdot MO)\cos\beta\\
+&= -(AO \cdot DO + BO \cdot MO)\cos\alpha.
+\end{aligned}\]
+
+要使上式成立，必须 $\cos\alpha = 0$。
+
+又 $0 < \alpha < 180^\circ$，所以 $\alpha = 90^\circ$，这就证得 $MD \perp AB$。
+
+利用这个定理，例 2 的证明可简单地写出。
+
+因为 $AB \perp MD, BC \perp ME, AC \perp MF$（参看图 7），根据上述定理可得
+\[\begin{gathered}
+AD^2 - AM^2 = BD^2 - BM^2,\\
+BE^2 - BM^2 = CE^2 - CM^2,\\
+CF^2 - CM^2 = AF^2 - AM^2,\\
+\begin{aligned}
+&AD^2 - AM^2 + BE^2 - BM^2 + CF^2 - MC^2\\
+&= BD^2 - BM^2 + CE^2 - CM^2 + AF^2 - AM^2.
+\end{aligned}\\
+\because BD = BE, CE = CF,\\
+\therefore AD = AF.
+\end{gathered}\]
+
+从上述证明不难看出，例 2 的结果还可以推广到多边形的情形。
+
+设 $M$ 为多边形 $A_1A_2 \cdots A_{n-1}A_n$ 内一点（图 9），$MB_1 \perp A_1A_2$，$MB_2 \perp A_2A_3$，$\cdots$，$MB_{n-1} \perp A_{n-1}A_n$，$MB_n \perp A_nA_1$，并且 $B_1A_2 = A_2B_2$，$B_2A_3 = A_3B_3$，$\cdots$，$B_{n-1}A_n = A_nB_n$，求证：
+\[B_1A_1 = A_1B_n.\]
+
+\zxswfig{0.36}{figures/p0015_555_126.png}{图 9}
+
+证明请读者自己完成。
+
+\textbf{[例 3]}\quad 已给一长、宽、高分别为 $a$、$b$、$c$（$a \geqslant b \geqslant c$）的长方体，如果要从一个顶点沿表面到达对角的顶点画线，问怎样画法才能获得最短的线路，其长为多少？
+
+\textbf{解}\quad 为了从 $A$ 点到达 $C_1$ 点［图 10(1)］，先设在表面 $AA_1B_1B$ 和 $BB_1C_1C$ 上画线，如果折线 $AEC_1$ 是最短线路。设想把这两个表面展平，如图 10(2)。为使左图中折线 $AEC_1$ 最短，在展开图中 $A$、$E$、$C_1$ 三点应共线。由勾股定理，得
+\[AC_1 = \sqrt{a^2 + (b + c)^2}.\]
+
+\zxswfig{0.62}{figures/part01_p015_fig10.png}{图 10}
+
+考虑到从 $A$ 到 $C_1$ 沿表面画线，还可以画在上底面和东边的面上（图 10 中的折线 $AE_1C_1$），也可以画在西边的面和下底面上。由对称性可知，这样两种折线中最短的，其长分别是 $\sqrt{b^2 + (c + a)^2}$ 和 $\sqrt{c^2 + (a + b)^2}$。由所设条件 $a \geqslant b \geqslant c$，有
+\[c^2 + a^2 + b^2 + 2ab \geqslant c^2 + a^2 + b^2 + 2ac \geqslant c^2 + a^2 + b^2 + 2bc,\]
+即 $c^2 + (a + b)^2 \geqslant b^2 + (a + c)^2 \geqslant a^2 + (b + c)^2$。
+
+这就是说，上面求得的三个根式中，以 $\sqrt{a^2 + (b + c)^2}$ 最小，它就是要求的最短线路的长度，这条折线应画在表面 $AA_1B_1B$ 和 $BB_1C_1C$ 上（显然，也可以对称地画在西边那个面和后面那个面上），利用 $\triangle AA_1C_1 \backsim \triangle EB_1C_1$［图 10(2)］，容易求得
+\[EB_1 = \frac{ac}{b + c}.\]
+
+\zxswsec{二、勾股定理的推广}
+
+我们知道，勾股定理全面地刻划了直角三角形三边长度间的普遍关系，而余弦定理则是表示任意三角形的三边长和一个角的余弦的关系，它是勾股定理向任意三角形的一个推广，这都是读者所熟知的。下面讲勾股定理在几何上的另一些推广。
+
+\zxswsub{1. 向边上图形的推广}
+
+我们已经知道，勾股定理即是弦上所作正方形面积等于在勾、股上所作正方形的面积的和。读者自然会联想到，以弦为一边所作的正 $n$ 边形的面积是否也分别等于以勾、股为一边所作的两个正 $n$ 边形的面积的和呢？这个结论是成立的。而且更一般地有
+
+\zxswfig{0.30}{figures/part01_p017_fig11.png}{图 11}
+
+\textbf{定理一}\quad 在直角三角形的勾股弦上分别作任意相似多边形，则弦上多边形的面积等于勾、股上两多边形面积的和（图 11）。
+
+这条定理的证明只要利用“两个相似多边形面积的比等于它们对应边的平方的比”这一结论就可以证得。证明留给读者自己完成。
+
+勾股定理关于直角三角形三条边上所作图形的推广还很多，这些推广从图形上看很有趣，其证明都不难。如图 12 中的几个图形，都是弦上的那块阴影部分的面积等于勾、股上的两个阴影部分的面积的和。在练习题一第 5 题中还将给出几个月牙形的面积关系。
+
+\zxswfig{0.85}{figures/part01_p018_fig12.png}{图 12}
+
+\zxswsub{2. 向任意三角形的边上图形推广勾股定理}
+
+\textbf{定理二}\quad 在任意三角形大边上，向形内作平行四边形，使它的另两个顶点位于三角形外，再在三角形的另两边上，分别作平行四边形，使与三角形两边分别平行的边过大边上平行四边形的另两顶点，则大边上平行四边形的面积等于另两边上平行四边形面积的和。
+
+\zxswfig{0.34}{figures/loc_p0018_103_493.png}{图 13}
+
+已知：如图 13 $\triangle ABC$ 为任意三角形，$AB$ 是最大边。四边形 $ABB_1A_1$、$ACED$、$BCGF$ 分别为平行四边形，并且 $DE$、$FG$ 分别过 $A_1$、$B_1$。
+
+求证：$S_{\square ABB_1A_1} = S_{\square ACED} + S_{\square BCGF}$。
+
+\textbf{证明}\quad 延长 $DE$ 和 $FG$，相交于 $C_1$ 点。因 $AC \parallel A_1C_1$，$AB \parallel A_1B_1$，$BC \parallel B_1C_1$，故 $\triangle ABC \backsim \triangle A_1B_1C_1$，又 $AB = A_1B_1$，所以，$\triangle ABC \cong \triangle A_1B_1C_1$。因而
+\[S_{\triangle ABC} = S_{\triangle A_1B_1C_1}.\tag{2}\]
+
+且 $AA_1 \parallel BB_1 \parallel CC_1$。在五边形 $ABB_1C_1A_1$ 中，
+\[S_{\square ABB_1A_1} = S_{ABB_1C_1A_1} - S_{\triangle A_1B_1C_1},\]
+同理 $S_{\square ACC_1A_1} + S_{\square BCC_1B_1} = S_{ABB_1C_1A_1} - S_{\triangle ABC}$。
+
+由 (2) 式，得
+\[S_{\square ABB_1A_1} = S_{\square ACC_1A_1} + S_{\square BCC_1B_1}.\]
+
+又因 $S_{\square ACC_1A_1} = S_{\square ACED}, S_{\square BCC_1B_1} = S_{\square BCGF}$。这样就得到
+\[S_{\square ABB_1A_1} = S_{\square ACED} + S_{\square BCGF}.\]
+
+请读者想一想，如何从定理二推出勾股定理（练习题一第 6 题）。
+
+\zxswsub{3. 勾股定理在空间的推广}
+
+在立体几何里有许多结论都可以看成是勾股定理向空间的推广。
+
+例如，关于长方体的下面结论，读者一定是熟知的：设一长方体的长、宽、高及对角线长分别是 $p$、$q$、$r$ 及 $d$，则
+\[d^2 = p^2 + q^2 + r^2.\]
+
+\zxswfig{0.28}{figures/loc_p0019_657_508.png}{图 14}
+
+下面的例题也可以看成是勾股定理在空间的一个类比。
+
+\textbf{[例]}\quad 设给定的长方体在某一顶点的三个相交面的对角线长度分别为 $a$、$b$ 和 $c$（图 14），求它的对角线 $d$ 的平方？
+
+\textbf{解}\quad 设长方体的长、宽、高分别为 $p$、$q$、$r$。由勾股定理，得
+\[a^2 = q^2 + r^2,\ b^2 = r^2 + p^2,\ c^2 = p^2 + q^2.\]
+把这三个式子相加，得 $a^2 + b^2 + c^2 = 2(p^2 + q^2 + r^2)$，再利用前面讲过的事实，得
+\[d^2 = p^2 + q^2 + r^2 = \frac{a^2 + b^2 + c^2}{2}.\]
+
+下面再讲一个勾股定理在空间的有趣的推广。任取一个矩形，用一条直线去截它的一角，截得一个直角三角形（图 15）。这时，顶点 $C$ 的对边的平方等于交于 $C$ 的其余两边的平方和，即
+\[c^2 = a^2 + b^2.\]
+
+\zxswfigpair{figures/p0020_236_331.png}{图 15}{figures/p0020_601_302.png}{图 16}
+
+现在取一个长方体，用平面去截它的一个角（图 16）。得到一个有三条侧棱互相垂直的四面体 $D\text{-}ABC$，这种四面体称为直棱锥。记 $D$ 点所对 $\triangle ABC$ 的面积为 $d$，其他三个顶点 $A$、$B$、$C$ 所对的面积分别为 $a$、$b$、$c$。善于联想的读者，可能会想到这四个面积有一个与勾股定理类似的关系
+\[d^2 = a^2 + b^2 + c^2.\]
+
+这个关系确实是对的，把它写成定理的形式就是：
+
+\textbf{直棱锥定理}\quad 在直棱锥 $D\text{-}ABC$ 中，$D$ 是具有三个直角的顶点，$\triangle BCD$、$\triangle CDA$、$\triangle DAB$ 和 $\triangle ABC$ 的面积分别记作 $a$、$b$、$c$ 和 $d$，则
+\[d^2 = a^2 + b^2 + c^2.\]
+
+这个定理的直接证明并不难，留给读者自己完成（练习题一第 9 题）。下面讲一个更一般的定理——余弦定理在空间的推广，而把直棱锥定理作为它的推论。
+
+余弦定理是把任意 $\triangle ABC$ 的一个顶点 $C$ 的对边长 $c$ 的平方，用过顶点 $C$ 的两条边长 $a$、$b$ 及其夹角（记为 $(a, b)$）的余弦表示出来，即
+\[c^2 = a^2 + b^2 - 2ab\cos(a, b).\]
+
+现任取一个四面体 $D\text{-}ABC$（图 17）。与任一顶点 $D$ 相对有一个 $\triangle ABC$，记其面积为 $d$。过顶点 $D$ 有三个三角形：$\triangle BCD, \triangle CAD, \triangle ABD$，记其面积为 $a$、$b$、$c$。这三个三角形，又形成了三个二面角，并且以 $(a, b)$，$(b, c)$，$(c, a)$ 分别记相应的两个平面的夹角，现在要问 $d^2$ 是否能用 $a$、$b$、$c$ 及这三个两面角的余弦表示出来。先试着写出一个与余弦定理类似的关系
+\[\begin{aligned}
+d^2 &= a^2 + b^2 + c^2 - 2ab\cos(a, b) - 2bc\cos(b, c)\\
+&\quad - 2ca\cos(c, a),
+\end{aligned}\]
+
+\zxswfig{0.25}{figures/p0021_654_197.png}{图 17}
+
+然后来研究它的证明。这个关系与余弦定理太相似了，称它为空间余弦定理。
+
+这个定理的证明，要用到下面的引理。
+
+\textbf{引理}\quad 设 $\triangle ABC$ 及 $\triangle A'BC$ 分别位于二面角为 $\alpha$ 的半平面上，且 $\triangle A'BC$ 是 $\triangle ABC$ 的射影（图 18），则
+\[S_{\triangle A'BC} = S_{\triangle ABC} \cdot \cos\alpha.\]
+
+\textbf{证明}\quad 作 $\triangle ABC$ 的高 $AD$，连结 $A'D$，由三垂线定理 $A'D \perp BC$，因而 $\angle A'DA = \alpha$。
+
+在直角 $\triangle ADA'$ 中，
+\[A'D = AD \cdot \cos\alpha.\]
+\[\begin{aligned}
+\therefore\quad S_{\triangle A'BC} &= \frac{1}{2}BC \cdot A'D = \frac{1}{2}BC \cdot AD \cdot \cos\alpha\\
+&= S_{\triangle ABC} \cdot \cos\alpha.
+\end{aligned}\]
+
+现在来证明空间余弦定理，设 $D'$ 是 $D$ 在平面 $ABC$ 内的射影，并设 $D'$ 在 $\triangle ABC$ 内（图 19）。
+
+\zxswfigpair{figures/loc_p0022_139_237.png}{图 18}{figures/loc_p0022_522_232.png}{图 19}
+
+由引理有
+\[\begin{aligned}
+S_{\triangle ABD'} &= S_{\triangle ABD} \cdot \cos(c, d) = c \cdot \cos(c, d),\\
+S_{\triangle BCD'} &= S_{\triangle BCD} \cdot \cos(a, d) = a \cdot \cos(a, d),\\
+S_{\triangle ACD'} &= S_{\triangle ACD} \cdot \cos(b, d) = b \cdot \cos(b, d),
+\end{aligned}\]
+而 $S_{\triangle ABC} = S_{\triangle ABD'} + S_{\triangle BCD'} + S_{\triangle ACD'}$，即
+\[a\cos(a, d) + b\cos(b, d) + c\cos(c, d) = d.\tag{1}\]
+
+（请读者自己考虑，当 $D'$ 位于 $\triangle ABC$ 外或其边上时，上面这个关系仍然成立）。同理有下面三个等式
+\[\left\{\begin{aligned}
+b\cos(b, a) + c\cos(c, a) + d\cos(d, a) &= a,\\
+c\cos(c, b) + d\cos(d, b) + a\cos(a, b) &= b,\\
+d\cos(d, c) + a\cos(a, c) + b\cos(b, c) &= c.
+\end{aligned}\right.\]
+
+从这三个式子分别得
+\[\begin{aligned}
+\cos(a, d) &= \frac{a - b\cos(a, b) - c\cos(c, a)}{d},\\
+\cos(b, d) &= \frac{b - c\cos(b, c) - a\cos(a, b)}{d},\\
+\cos(c, d) &= \frac{c - a\cos(c, a) - b\cos(b, c)}{d}.
+\end{aligned}\]
+
+代入 (1) 式，得
+\[\begin{aligned}
+d ={}& \frac{a}{d}\left[a - b\cos(a, b) - c\cos(c, a)\right]\\
+&+ \frac{b}{d}\left[b - c\cos(b, c) - a\cos(a, b)\right]\\
+&+ \frac{c}{d}\left[c - a\cos(c, a) - b\cos(b, c)\right].
+\end{aligned}\]
+
+两边乘以 $d$，并化简得
+\[\begin{aligned}
+d^2 ={}& a^2 + b^2 + c^2 - 2ab\cos(a, b)\\
+&- 2bc\cos(b, c) - 2ca\cos(c, a).
+\end{aligned}\]
+
+定理证毕。
+
+如果 $D\text{-}ABC$ 为直棱锥，$D$ 为具有三直角的顶点，则 $(a, b) = (b, c) = (c, a) = 90^\circ$，由此即得直棱锥定理。
+
+\zxswsec{练习题一}
+
+\textbf{1.}\quad 试分别用两种不同的方法，计算图中梯形的面积，从而得到勾股定理的两种证明方法。
+
+\zxswfig{0.66}{figures/part01_p023_ex1.png}{（第 1 题图）}
+
+\textbf{2.}\quad 在平静的湖面上，有一支红莲，它高出水面 $3$ 尺。阵风吹来，红莲被吹到一边，花朵齐及水面，已知红莲移动的水平距离为 $6$ 尺，问这里水深多少？（印度莲花问题）
+
+\textbf{3.}\quad $P$ 为矩形 $ABCD$ 内一点，已知 $PA = 5, PB = 10$，$PC = 14$，求 $PD$。
+
+\textbf{4.}\quad 在直角 $\triangle ABC$ 中，$\angle C = 90^\circ$，$O$ 为三角形内一点，使 $\triangle OAB, \triangle OBC, \triangle OCA$ 的面积相等，试证明 $OA^2 + OB^2 = 5OC^2$。
+
+\textbf{5.}\quad 试证明：
+
+（1）图（1）中，两个带阴影的月牙形面积的和，等于直角 $\triangle ABC$ 的面积；（波克拉底 Hippocrites 问题）
+
+\zxswfigpair{figures/p0024_186_412.png}{［第 5 题（1）图］}{figures/p0024_537_411.png}{［第 5 题（2）图］}
+
+（2）以弦上的高为直径的圆的面积等于图（2）中阴影部分的面积。
+
+\textbf{6.}\quad 试从第 14 页定理二推出勾股定理。
+
+\textbf{7.}\quad 已知半径为 $R$ 的圆内接正 $n$ 边形的边长为 $a_n$，求这圆的内接正 $2n$ 边形的边长 $a_{2n}$，再利用 $a_4 = \sqrt{2}R$，计算出 $a_8, a_{16}$。
+
+\textbf{8.}\quad 如图，直角 $\triangle ABC$ 内接于圆 $O, CD$ 垂直于 $AB$，$\odot P$ 为 $\triangle ABC$ 的内切圆，$\odot R$、$\odot Q$ 分别与 $AB$、$CD$ 相切，并且都与 $\odot O$ 相切，证明
+
+\zxswfig{0.32}{figures/loc_p0024_102_658.png}{}
+
+圆 $P$ 的直径 = 圆 $R$ 的半径 + 圆 $Q$ 的半径。
+
+\textbf{9.}\quad 试直接证明直棱锥定理。
+
+\textbf{10.}\quad 在第 9 页图 7 中，设 $AD = AF, BD = BE, CE = CF$，过 $D$、$E$、$F$ 分别作 $AB$、$BC$、$CA$ 的垂线，证明这三条直线交于一点。
+
+% <<<PART_END>>>

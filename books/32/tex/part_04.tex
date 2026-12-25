@@ -1,0 +1,500 @@
+% <<<PART_START>>> book=31 part=part_04 pdf=82-105
+所以这时轨迹是外摆线族曲线（参考第34节）。
+
+\zxswsec{44. 用三把车刀切削正六边形零件}
+
+在各种机械中用到很多螺丝钉和螺丝帽，大多数螺丝帽的侧面都具有正六边形的轮廓。在经常生产大批同一规格螺丝帽的地方，只要做一个专门的模具，就能很方便地在螺帽半成品上切削出有固定大小的正六边形轮廓。但是也有一些工厂需要各种不同规格的六角螺帽，而同一规格的需要量又不很大，犯不着做很多种不同的模具。为了充分挖掘设备的潜力，提高生产效率，可以设法在车床上加一个专用夹具，用三把车刀来切削各种小螺丝帽侧面的正六边形轮廓。
+
+螺丝帽的半成品，外部轮廓是一个圆，最后需要保留的轮廓是这个圆的内接正六边形。在车床的主轴上装一个大圆盘，叫做刀盘，在刀盘的圆周上每隔 $120^{\circ}$ 装一把车刀，共装三把，使刀头沿刀盘的半径方向伸出到刀盘外面，注意使三把车刀露出刀盘的部分的长度相同。做一个夹具，使工件的圆周与刀盘圆周在同一平面内，两个圆心间的距离可以调节，并且当刀盘旋转时，通过齿轮带动工件沿相同方向旋转，刀盘转速是工件转速的二倍。
+
+从图 44.1 中可以看出，用三把车刀切削正六边形的过程，就像用三颗牙齿轮流啃苹果一样，先是第一把车刀 $M$ 在工件圆盘上“啃”掉 $60^{\circ}$ 的圆弧，得到圆内接正六边形的一边，接着第二把车刀 $N$ 赶上来“啃”出第二边，如此继续。每把车刀“啃”出面对面的两边，因而三把车刀合作，切削出整个正六边形的轮廓。当然，金属比苹果硬得多，不是那么容易啃的，所以实际切削时，不能像图 44.1 那样一刀就切削出一边来，而只能逐步缩短圆心距 $OA$，分若干次进刀，每次进刀后只切削掉薄薄的一层。
+
+\zxswfig{0.62}{figures/p0083_291_057.png}{图 44.1}
+
+从数学角度来看，旋转的车刀在旋转的工件上切削出曲线轮廓，相当于旋转的笔在旋转的纸上画曲线。刀尖 $M$ 相当于笔尖，工件圆盘相当于一张白纸。要能看清旋转的“笔”在旋转的“纸”上画出什么曲线，观察者必须设想自己能够随着“纸”一起绕 $O$ 点旋转。在这样的观察者眼中，就会觉得似乎不是工件绕 $O$ 点以角速度 $\omega$ 顺时针旋转，刀盘中心 $A$ 不动，而好像是工件不动，刀盘中心 $A$ 以角速度 $\omega$ 绕 $O$ 点逆时针旋转。与此同时，刀尖 $M$ 又以角速度 $2\omega$ 绕 $A$ 点顺时针旋转。这样就归结成第 43 节中已经讨论过的情形（这里 $m=\dfrac{1}{2}$），因而刀尖 $M$ 在工件上切削出的轮廓曲线的方程是
+\[
+\begin{gathered}
+x = l\cos\frac{\theta}{2} + h\cos\left(\theta - \frac{\theta}{2}\right), \\
+y = l\sin\frac{\theta}{2} - h\sin\left(\theta - \frac{\theta}{2}\right),
+\end{gathered}
+\]
+其中 $l=OA$，$h=AM$，$\dfrac{\theta}{2}=\omega t$。将上述方程化简，得到
+\[
+\begin{gathered}
+x = (l+h)\cos\frac{\theta}{2}, \\
+y = (l-h)\sin\frac{\theta}{2},
+\end{gathered}
+\]
+即
+\[
+\frac{x^{2}}{(l+h)^{2}} + \frac{y^{2}}{(l-h)^{2}} = 1.
+\]
+所以刀尖 $M$ 在工件的平面上画出一个椭圆（图 44.2）。这个椭圆的短半轴 $l-h$ 远远小于长半轴 $l+h$，因而又扁又长，所以这椭圆靠近中心 $O$ 的两小段弧非常接近于一对平行直线上的线段，可作为正六边形的一双对边。三把互相错开 $120^{\circ}$ 的车刀，画出三个互相错开 $60^{\circ}$ 的很扁的椭圆，恰好提供了正六边形的三双对边。
+
+\zxswfig{0.32}{figures/p0084_127_511.png}{图 44.2}
+
+\zxswsec{45. 用一把车刀切削正多边形零件}
+
+在第 44 节中已经证明了，如果让工件和刀盘在同一平面内沿相同方向转动，并且工件转速是刀盘转速的 $m$ 倍，那么装在刀盘上的任一把车刀的刀尖 $M$ 在工件平面内的轨迹，可用下面的方程表示：
+\[
+\begin{gathered}
+x = l\cos m\theta + h\cos(\theta - m\theta), \\
+y = l\sin m\theta - h\sin(\theta - m\theta),
+\end{gathered}
+\]
+这里 $l$ 是工件中心与刀盘中心的距离，$h$ 是刀尖 $M$ 到刀盘中心的距离，$0<h<l$，并且 $l-h$ 比 $l+h$ 小得多。在第 44 节中选用 $m=\dfrac{1}{2}$，因而刀尖在工件平面内的轨迹是狭长的椭圆，三个椭圆才能围出一个六边形区域来。所以选用 $m=\dfrac{1}{2}$ 时必须用三把车刀才能切削出正六边形。
+
+如果我们在夹具上调换传动齿轮，因而改变工件转速与刀盘转速的比值 $m$，其余条件不变，那么刀尖的轨迹就会变成其它的内摆线族或外摆线族曲线，这时往往一条曲线就能围出一个多边形的“核”来，因而只用一把车刀就能切削正多边形工件。
+
+\zxswfig{0.7}{figures/part04_p085_row.png}{}
+
+在图 45.1～45.4 中分别画出 $m=\dfrac{1}{3}$、$\dfrac{3}{5}$、$\dfrac{1}{6}$ 和 $\dfrac{3}{7}$ 的情形，这些曲线的中心都有一个多边形“核”，多边形的边数顺次是 $3$、$5$、$6$、$7$，所以，如果让工件转速是刀盘转速的 $\dfrac{1}{6}$，只要用一把车刀就能切削螺丝帽侧面的正六边形。而如果想切削正五边形的零件，只要改变转速比，使工件转速是刀盘转速的 $\dfrac{3}{5}$ 就行了。
+
+一般地，如果想用一把车刀切削正 $n$ 边形，应该怎样选择 $m$ 的值呢？
+
+由于采用齿轮传动，转速比是两个正整数的比，因而比值 $m$ 必为有理数。把 $m$ 表示成既约分数 $\dfrac{q}{p}$，并且把 $m=\dfrac{q}{p}$ 代入曲线方程，得到
+\[
+\begin{gathered}
+x = l\cos\frac{q\theta}{p} + h\cos\frac{(p-q)\theta}{p}, \\
+y = l\sin\frac{q\theta}{p} - h\sin\frac{(p-q)\theta}{p}.
+\end{gathered}
+\]
+因为 $q$ 与 $p$ 互质，所以 $p-q$ 也与 $p$ 互质。由此知道 $2p\pi$ 是函数 $\cos\dfrac{q\theta}{p}$、$\sin\dfrac{q\theta}{p}$、$\cos\dfrac{(p-q)\theta}{p}$ 和 $\sin\dfrac{(p-q)\theta}{p}$ 的周期，因而 $x$ 和 $y$ 也都是周期为 $2p\pi$ 的函数。只要让参数 $\theta$ 在范围 $0\leqslant\theta<2p\pi$ 内变化，就能得到整个曲线。
+
+从曲线方程又得到
+\[
+x^{2}+y^{2} = l^{2}+h^{2}+2lh\cos\left(\frac{q\theta}{p}+\frac{(p-q)\theta}{p}\right),
+\]
+即
+\[
+\begin{aligned}
+x^{2}+y^{2} & = l^{2}+h^{2}+2lh\cos\theta \\
+& \geqslant l^{2}+h^{2}-2lh \\
+& = (l-h)^{2}.
+\end{aligned}
+\]
+由于 $0<h<l$，所以
+\[
+\sqrt{x^{2}+y^{2}} \geqslant l-h,
+\]
+等号当且仅当 $\cos\theta=-1$ 时成立。$\sqrt{x^{2}+y^{2}}$ 是曲线上的点到坐标原点的距离，使它取得极小值 $l-h$ 的点，是曲线上离它的中心 $O$ 最近的点，即多边形“核”的某一边的中点。因而，多边形的边数 $n$，恰好等于曲线上使 $\sqrt{x^{2}+y^{2}}$ 取极小值的点的个数，即在范围 $0\leqslant\theta<2p\pi$ 内满足 $\cos\theta=-1$ 的 $\theta$ 值的个数。满足这些条件的 $\theta$ 值是
+\[
+\theta = \pi + 2k\pi,\quad (k=0,\ 1,\ \cdots,\ p-1)
+\]
+共有 $p$ 个。所以 $n=p$。
+
+这样一来，我们就得到一个很方便的计算法则：要想用一把车刀切削正 $n$ 边形的小零件，只要选取转速比，使工件的转速是刀盘转速的 $\dfrac{q}{n}$ 倍，这里 $\dfrac{q}{n}$ 是一个既约分数。
+
+例如，想用一把车刀切削出正六边形轮廓，$m=\dfrac{q}{n}=\dfrac{q}{6}$，$q$ 取 $1$ 或 $5$ 时，$\dfrac{1}{6}$ 和 $\dfrac{5}{6}$ 都是既约分数，所以只要使工件转速与刀盘转速的比为 $1:6$ 或 $5:6$，都可以达到目的。
+
+\zxswsec{46. 正方形的渐伸线}
+
+蚊香盒的底面是一个正方形。拿一张旧报纸放在桌上，把蚊香盒放在报纸上，盒底的轮廓就在报纸上显示出一个正方形，记为 $ABCD$，并设其边长为 $a$。再取一根细线绕到蚊香盒外侧的下部，线的一端结上一支铅笔，使笔尖正好位于正方形的一个顶点 $A$ 处。然后手执铅笔拉紧细线，并且把线从盒底上逐渐松开，铅笔就在报纸上画出一条螺旋形曲线，这条曲线叫做正方形的渐伸线（图 46.1）。
+
+\zxswfig{0.38}{figures/p0088_153_146.png}{图 46.1}
+
+根据作法知道，正方形的渐伸线是由一些不同半径的圆弧光滑连接而成的。例如在图 46.1 中，$\overset{\frown}{AE}$ 的圆心是 $B$，半径是 $a$；$\overset{\frown}{EF}$ 的圆心是 $C$，半径是 $2a$；$\overset{\frown}{FG}$ 的圆心是 $D$，半径是 $3a$，等等。
+
+还可用类似的方法画出圈数更多的螺旋形曲线，而且通过适当选择各个圆心的位置，螺旋形曲线的形状也可以千变万化。例如图 46.2 中画出的螺旋形曲线，也是由一些圆弧光滑地连接而成的，各段圆弧的圆心顺次是 $A$、$B$、$C$、$D$，等等。这种画螺旋形曲线的方法非常简便，在机械制图和建筑工程中常被采用。
+
+\zxswfig{0.38}{figures/p0088_528_511.png}{图 46.2}
+
+\zxswsec{47. 圆的渐伸线}
+
+在桌上铺一张白纸，纸上放一只大口瓶的盖子，并且把一端系有铅笔的细线绕在瓶盖的圆周外面，手执铅笔拉紧细线，让线逐渐放开伸直，铅笔就在纸上画出一条螺旋形曲线，这条曲线叫做圆的渐伸线（图 47.1）。瓶盖映在纸上的圆形轮廓，叫做这条曲线的基圆。在工厂里和在制图学课本里，习惯于把这种曲线叫做圆的渐开线。
+
+\zxswfigpair{figures/p0089_244_434.png}{图 47.1}{figures/p0089_559_409.png}{图 47.2}
+
+如图 47.2，设 $P(x,\ y)$ 是圆的渐伸线上的任意点，$B$ 是基圆 $O$ 上的对应点。$A$ 是圆的渐伸线与圆 $O$ 的交点。根据圆的渐伸线的画法知道，图中的线段 $BP$ 是把 $\overset{\frown}{BA}$ 拉直而成的，并且 $PB$ 是圆 $O$ 的切线。取 $O$ 为坐标原点，$OA$ 为 $x$ 轴正方向。设圆 $O$ 的半径为 $a$，$\angle AOB=\phi$，则 $\overrightarrow{BP}$ 的幅角为 $\phi-\dfrac{\pi}{2}$，由 $\overrightarrow{OP}=\overrightarrow{OB}+\overrightarrow{BP}$ 得向量 $\overrightarrow{OP}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x,\ y) & = (a\cos\phi,\ a\sin\phi) \\
+& \quad + \left(a\phi\cos\left(\phi-\frac{\pi}{2}\right),\ a\phi\sin\left(\phi-\frac{\pi}{2}\right)\right) \\
+& = (a\cos\phi+a\phi\sin\phi,\ a\sin\phi-a\phi\cos\phi).
+\end{aligned}
+\]
+所以圆的渐伸线的参数方程为
+\[
+\begin{gathered}
+x = a(\cos\phi+\phi\sin\phi), \\
+y = a(\sin\phi-\phi\cos\phi).
+\end{gathered}
+\]
+
+\zxswsec{48. 圆的渐伸线的切线和法线}
+
+如图 48.1，设 $P(x,\ y)$ 是圆的渐伸线上的任意点，$B$ 是基圆上的对应点，则 $PB$ 是基圆的切线，因而 $PB$ 垂直于半径 $OB$。又设 $\angle AOB=\varphi$，则由第 47 节的结果得到
+\[
+\begin{gathered}
+x = a(\cos\varphi+\varphi\sin\varphi), \\
+y = a(\sin\varphi-\varphi\cos\varphi).
+\end{gathered}
+\]
+用撇号表示对参数 $\varphi$ 的导数，对 $\varphi$ 求导得
+\[
+\begin{aligned}
+x' & = a(-\sin\varphi+\sin\varphi+\varphi\cos\varphi) \\
+& = a\varphi\cos\varphi, \\
+y' & = a(\cos\varphi-\cos\varphi+\varphi\sin\varphi) \\
+& = a\varphi\sin\varphi.
+\end{aligned}
+\]
+设 $PT$ 是圆的渐伸线在点 $P$ 的切线，$PT$ 与 $x$ 轴的夹角为 $\alpha$，则
+\[
+\tg\alpha = \frac{dy}{dx} = \frac{y'\,d\varphi}{x'\,d\varphi} = \frac{a\varphi\sin\varphi}{a\varphi\cos\varphi} = \tg\varphi,
+\]
+所以 $\alpha=\varphi$，由此推出
+\[
+PT \parallel OB.
+\]
+又因 $PB\perp OB$，所以 $PB\perp PT$，这说明 $PB$ 是圆的渐伸线在 $P$ 点的法线。这样就证明了圆的渐伸线的法线的一个基本性质：
+
+圆的渐伸线在任意点的法线，同时也是基圆的切线。
+
+又因为两平行线间的距离处处相等，所以作切线 $PT$ 的垂线 $OC$（图 48.1），必有 $OC=BP$。而 $BP$ 等于 $\overset{\frown}{BA}$ 的弧长 $a\varphi$，这里 $a$ 是基圆的半径，所以推出 $OC=a\varphi$。这样就证明了圆的渐伸线的切线的一个重要性质：
+
+从基圆圆心到圆的渐伸线在任意点的切线的距离，与该点的参数值 $\varphi$ 成正比，比例系数等于基圆的半径 $a$。
+
+由于参数值 $\varphi$ 等于切线 $PT$ 与 $x$ 轴的夹角（图 48.1），所以上述性质又可叙述成：
+
+从基圆圆心到圆的渐伸线在任意点的切线的距离，与这切线对 $x$ 轴的倾斜角 $\varphi$ 成正比（设 $x$ 轴通过圆的渐伸线与基圆的交点），比例系数等于基圆半径 $a$。
+
+\zxswfig{0.32}{figures/p0090_148_430.png}{图 48.1}
+
+从上面这些性质推出，当圆的渐伸线的法线 $PB$ 绕基圆圆心匀速旋转时，基圆圆心到对应切线的距离 $OC$ 匀速增大或匀速减小，因此，圆的渐伸线用来作为凸轮的轮廓曲线，可以把匀速旋转变成匀速直线运动。例如图 48.2 所示的是捣矿机中的凸轮机构，图中右下方为凸轮，它带有两个像鹦鹉嘴一样的凸起部分，鹦鹉嘴的凸的一面的轮廓曲线是圆的渐伸线。图中左边的杆是捣杆，杆上固定连接着一个台阶，台阶的底面垂直于杆的中心线，并且与凸轮的侧面相切。当凸轮匀速旋转时，鹦鹉嘴上的圆的渐伸线弧顶起台阶，带动捣杆匀速上升；等到鹦鹉嘴转动到脱离台阶以后，捣杆失去支承力，就因自己的重量而落下，捣击矿石。
+
+\zxswfig{0.2}{figures/p0091_736_624.png}{图 48.2}
+
+\zxswsec{49. 渐开线齿轮}
+
+常见齿轮的牙齿，侧面轮廓大多做成圆的渐伸线。工厂里把圆的渐伸线叫做圆的渐开线，所以这种齿轮叫做渐开线齿轮。
+
+图 49.1 所示为一对渐开线齿轮啮合的情形。点 $O_{1}$ 和 $O_{2}$ 分别是这两个齿轮的旋转中心，虚线画的圆是基圆。齿轮 I 每个牙齿两侧的轮廓曲线都是圆 $O_{1}$ 的渐伸线，齿轮 II 牙齿两侧的轮廓曲线是圆 $O_{2}$ 的渐伸线。设在某一瞬间这两个齿轮在点 $M$ 接触，那么它们的齿廓曲线在点 $M$ 有公共的切线，因而也有公共的法线 $MN$。根据圆的渐伸线的法线的性质（第 48 节），$MN$ 必为基圆 $O_{1}$ 和 $O_{2}$ 的公切线，因而是一条定直线。设 $MN$ 与两圆
+连心线 $O_{1}O_{2}$ 的交点为 $B$，则 $B$ 是定点。
+
+\zxswfig{0.34}{figures/p0092_140_486.png}{图 49.1}
+
+当主动齿轮 I 旋转时，在接触点 $M$ 沿齿廓法线 $MN$ 的方向推动齿轮 II，使齿轮 II 跟着它旋转。在旋转的过程中，接触点 $M$ 的位置不断变化，但是齿轮 I 对齿轮 II 的推力却始终通过定点 $B$。这种受力情况，相当于摩擦轮传动：假想有一对橡皮轮，一个的圆心是 $O_{1}$、半径是 $O_{1}B$，另一个的圆心是 $O_{2}$，半径是 $O_{2}B$，那么当第一个橡皮轮转动时，由于摩擦力的作用，在 $B$ 点处始终有一个推力作用到第二个橡皮轮上，使它跟随着转动。这两个转动的橡皮轮，在接触点 $B$ 的线速度相同，因而旋转的角速度总是与它们的半径成反比。由此推出渐开线齿轮 I 和 II 旋转的角速度之比，也总是等于 $O_{2}B:O_{1}B$，这是一个定值，与时间无关。这样就能保证当齿轮 I 匀速旋转时，齿轮 II 的旋转也是匀速的。
+
+主动齿轮旋转的角速度与从动齿轮旋转的角速度的比，叫做传动比。如果齿轮的齿廓曲线没有经过特殊选择，一般说来，在不同瞬间的传动比也是不同的。但是如果选择圆的渐伸线作齿廓曲线，就能得到固定的传动比，使传动过程平稳，并且能得到具有预期的角速度的匀速旋转运动。
+
+\zxswsec{50. 摆线齿轮}
+
+钟表和某些其它仪表中的齿轮，齿廓曲线不用圆的渐伸线，而是采用外摆线和内摆线。这样的齿轮叫做摆线齿轮。通过研究内摆线和外摆线的法线的性质，就能知道摆线齿轮啮合也能得到固定的传动比。
+
+为此，我们把内摆线和外摆线的参数方程写成下面的统一形式（参考第 36 节）：
+\[
+\begin{gathered}
+x = (R-mR)\cos m\theta + mR\cos(\theta-m\theta), \\
+y = (R-mR)\sin m\theta - mR\sin(\theta-m\theta),
+\end{gathered}
+\]
+其中当 $0<m<1$ 时为内摆线，$m>1$ 时为外摆线。用撇号表示对参数 $\theta$ 的导数，得到
+\[
+\begin{aligned}
+x' & = -m(R-mR)\sin m\theta - (1-m)mR\sin(\theta-m\theta) \\
+& = m(m-1)R[\sin m\theta + \sin(\theta-m\theta)], \\
+y' & = m(R-mR)\cos m\theta - (1-m)mR\cos(\theta-m\theta) \\
+& = m(m-1)R[-\cos m\theta + \cos(\theta-m\theta)].
+\end{aligned}
+\]
+所以曲线在点 $M(x,\ y)$ 的切线 $MT$ 的斜率是
+\[
+\begin{aligned}
+k_{1} & = \frac{dy}{dx} = \frac{y'\,d\theta}{x'\,d\theta} \\
+& = \frac{-\cos m\theta + \cos(\theta-m\theta)}{\sin m\theta + \sin(\theta-m\theta)}.
+\end{aligned}
+\]
+另一方面，如图 50.1，考虑圆周上的点 $N(R\cos m\theta,\ R\sin m\theta)$，直线 $MN$ 的斜率是
+\[
+k_{2} = \frac{y - R\sin m\theta}{x - R\cos m\theta}.
+\]
+把 $x$、$y$ 用参数表达式代入，得到
+\[
+\begin{aligned}
+k_{2} & = \frac{[(R-mR)\sin m\theta - mR\sin(\theta-m\theta)] - R\sin m\theta}{[(R-mR)\cos m\theta + mR\cos(\theta-m\theta)] - R\cos m\theta} \\
+& = \frac{-mR[\sin m\theta + \sin(\theta-m\theta)]}{-mR[\cos m\theta - \cos(\theta-m\theta)]} \\
+& = -\frac{1}{k_{1}},
+\end{aligned}
+\]
+所以 $MN\perp MT$，即 $MN$ 是曲线的法线，这说明内摆线和外摆线在任意点 $M$ 的法线一定通过点 $N(R\cos m\theta,\ R\sin m\theta)$，这里 $\theta$ 是点 $M$ 的参数值。令
+\[
+m\theta = \omega t,
+\]
+其中 $\omega$ 为常数，$t$ 为时间变量，那么随着 $t$ 的增大，点 $N$ 将会沿着圆周，以角速度 $\omega$ 绕 $O$ 点匀速旋转。如果与此同时，我们让图中的曲线和圆周一起绕 $O$ 点以角速度 $\omega$ 沿相反方向旋转，那么这两个相反的旋转就会互相抵消，使 $N$ 点始终停留在一个固定位置，即图中的定点 $B$ 处。因而，如果 $O$ 是一个齿轮的旋转中心，而把齿轮的齿廓曲线做成外摆线或内摆线，那么当这个齿轮以角速度 $\omega$ 旋转时，齿廓上动点 $M$ 处的法线总是通过定点 $B$。由此可设法选择一对摆线齿轮，并且把它们的中心间隔一个适当的距离，使得在传动过程中，这一对齿轮在啮合点处的公共法线总是通过连心线上的一个定点，因而根据第 49 节的讨论，这时一定得到固定的传动比。
+
+\zxswfig{0.34}{figures/p0095_604_203.png}{图 50.1}
+
+从上面十分粗略的介绍中，已经可以看出，摆线齿轮在设计、制造、安装等方面的要求都比渐开线齿轮要高些，因而摆线齿轮的应用范围也不如渐开线齿轮广泛，在研究齿轮原理时，需要对曲线的知识作很多深入的研究。
+
+\zxswsec{51. 极坐标系中的微分三角形}
+
+在第 12 节曾经介绍微分三角形，这是如图 51.1 所示的一个示意图，从图中可以明显地看出下列关系：
+\[
+\begin{gathered}
+ds^{2} = dx^{2} + dy^{2}, \\
+\tg\alpha = \frac{dy}{dx},
+\end{gathered}
+\]
+其中 $\alpha$ 是曲线的切线与 $x$ 轴的夹角。当一条曲线由直角坐标方程或参数方程给出时，利用上面两个公式可以计算曲线的弧长和讨论曲线的切线的性质。如果一条曲线由极坐标方程给出，就不能直接利用上面两个公式了。现在我们来推导极坐标系中的对应公式，并且设计一个帮助记忆公式的图形。
+
+\zxswfig{0.34}{figures/p0096_158_260.png}{图 51.1}
+
+利用关系式
+\[
+x = \rho\cos\theta,\quad y = \rho\sin\theta,
+\]
+可得出 $dx$ 及 $dy$。我们把 $x$、$y$、$\rho$、$\theta$ 都看成是参变量 $t$ 的函数。把 $x=\rho\cos\theta$ 的两边对 $t$ 求导，得
+\[
+\frac{dx}{dt} = \frac{d\rho}{dt}\cos\theta + \rho\frac{d\cos\theta}{dt} = \frac{1}{dt}(\cos\theta\,d\rho - \rho\sin\theta\,d\theta),
+\]
+所以
+\[
+dx = \cos\theta\,d\rho - \rho\sin\theta\,d\theta,
+\]
+同理可得
+\[
+dy = \sin\theta\,d\rho + \rho\cos\theta\,d\theta.
+\]
+
+两式平方后相加，得到
+\[
+dx^{2} + dy^{2} = (d\rho)^{2} + \rho^{2}(d\theta)^{2}.
+\]
+代入公式 $ds^{2}=dx^{2}+dy^{2}$，并且省略掉 $d\rho$ 和 $d\theta$ 外面的括弧，就得到极坐标系中计算弧长微分的公式
+\[
+ds^{2} = d\rho^{2} + \rho^{2}d\theta^{2}.
+\]
+上式可变形为
+\[
+\left(\frac{ds}{d\theta}\right)^{2} = \left(\frac{d\rho}{d\theta}\right)^{2} + \rho^{2}.
+\]
+用撇号表示对极角 $\theta$ 的导数，开方后得到
+\[
+s' = \sqrt{\rho'^{2}+\rho^{2}}.
+\]
+由此积分，可知曲线 $\rho=\rho(\theta)$ 在 $\theta=\theta_{1}$ 和 $\theta=\theta_{2}$ 的两点间的弧长可用下式算出：
+\[
+s = \int_{\theta_{1}}^{\theta_{2}} \sqrt{\rho'^{2}+\rho^{2}}\,d\theta.
+\]
+其次，设曲线在点 $M(\rho,\ \theta)$ 的切线 $MT$ 与极半径 $OM$ 的夹角为 $\psi$，与 $Ox$ 轴的夹角为 $\alpha$，从图 51.2 中 $\triangle OMT$ 的外角 $\alpha$ 等于两个不相邻的内角 $\theta$、$\psi$ 的和，得到
+\[
+\psi = \alpha - \theta,
+\]
+因而
+\[
+\begin{aligned}
+\tg\psi & = \tg(\alpha-\theta) = \frac{\tg\alpha - \tg\theta}{1+\tg\alpha\tg\theta} \\
+& = \frac{\dfrac{dy}{dx} - \dfrac{y}{x}}{1+\dfrac{dy}{dx}\cdot\dfrac{y}{x}} = \frac{x\,dy - y\,dx}{x\,dx + y\,dy}.
+\end{aligned}
+\]
+
+\zxswfig{0.36}{figures/p0097_596_468.png}{图 51.2}
+
+由于 $x\,dx + y\,dy = \dfrac{1}{2}d(x^{2}+y^{2}) = \dfrac{1}{2}d(\rho^{2}) = \rho\,d\rho$，
+\[
+\begin{aligned}
+x\,dy - y\,dx & = \rho\cos\theta(\sin\theta\,d\rho + \rho\cos\theta\,d\theta) \\
+& \quad - \rho\sin\theta(\cos\theta\,d\rho - \rho\sin\theta\,d\theta) = \rho^{2}d\theta,
+\end{aligned}
+\]
+代入 $\tg\psi$ 的表达式，约去 $\rho$ 后得到公式
+\[
+\tg\psi = \frac{\rho\,d\theta}{d\rho}.
+\]
+上式右边的分子和分母同除以 $d\theta$，并注意 $\dfrac{d\rho}{d\theta}=\rho'$，上面的公式化为
+\[
+\tg\psi = \frac{\rho}{\rho'}.
+\]
+如图 51.3，设 $M$ 和 $N$ 是曲线上邻近的两点，$O$ 为极点，$\overset{\frown}{MP}$ 是以 $O$ 为圆心的圆弧，点 $M$ 的极坐标为 $(\rho,\ \theta)$，曲线在 $M$ 处的切线与极半径 $OM$ 的夹角为 $\psi$。记 $\angle MON$ 为 $d\theta$，则 $\overset{\frown}{MP}$ 的弧长为 $\rho\,d\theta$。由于圆半径垂直于过其外端所作圆的切线，因而 $\overset{\frown}{MP}$ 与 $PN$ 正交，$\overset{\frown}{MP}$ 也与 $OM$ 正交。由此得到曲线弧 $\overset{\frown}{MN}$ 和圆弧 $\overset{\frown}{MP}$ 在 $M$ 点的切线的夹角为 $\dfrac{\pi}{2}-\psi$。设想图中的点 $N$ 和 $M$ 非常靠近，因而曲线弧 $\overset{\frown}{MN}$ 和圆弧 $\overset{\frown}{MP}$ 都可近似看成线段，这样就得到一个近似的直角三角形 $MPN$，它的斜边是 $ds$，两条直角边是 $\rho\,d\theta$ 和 $d\rho$，一个锐角等于 $\dfrac{\pi}{2}-\psi$，在这个直角三角形中用勾股定理和锐角三角函数定义，得到
+\[
+ds^{2} = d\rho^{2} + (\rho\,d\theta)^{2},\quad \tg\psi = \ctg\left(\frac{\pi}{2}-\psi\right) = \frac{\rho\,d\theta}{d\rho},
+\]
+这正是前面利用微分法严格证明的两个公式。$MPN$ 可称为极坐标系中的微分三角形。
+
+\zxswfig{0.22}{figures/p0098_156_347.png}{图 51.3}
+
+\zxswsec{52. 渐开线变压器}
+
+普通变压器中，把若干块矽钢片平行地叠置在一起；但是有一种特殊的变压器，却是把矽钢片弯曲起来，一片紧靠一片地像图 52.1 那样裹在一个圆柱上。应该把矽钢片的中心线弯曲成什么曲线，才能使弯曲后的矽钢片一片紧靠一片地裹紧在圆柱上呢？
+
+\zxswfig{0.26}{figures/p0099_653_266.png}{图 52.1}
+
+答案是：应该弯曲成圆的渐伸线。
+
+应用工厂里流行的术语来说，就是弯曲成圆的渐开线。正因为如此，这种变压器被取名为渐开线变压器。
+
+为什么要把矽钢片弯曲成圆的渐伸线呢？
+
+为了回答这个问题，我们设圆柱的截面圆半径为 $r$，矽钢片厚度为 $\delta$，并且假定 $\delta$ 比圆柱截面圆的周长 $2\pi r$ 小得多。设总共用 $n$ 片填满圆周。一片厚度为 $\delta$ 的矽钢片占据圆周上长为 $\delta$ 的弧，那么
+\[
+n\delta = 2\pi r.
+\]
+又设矽钢片横截面的面积在弯曲时不变，并且中心线的长度也不变。以上这些假定都是合理的。
+
+如图 52.2，设圆柱的截面圆为圆 $O$，有一片矽钢片的中心线交圆 $O$ 于点 $A$。选取极坐标系，使 $O$ 为极点，$OA$ 为极轴。设 $M(\rho,\ \theta)$ 是弯曲矽钢片中心线上任一点，曲线弧 $\overset{\frown}{AM}$ 的弧长是 $s$。以 $O$ 为圆心、$\rho$ 为半径作圆，与原来半径为 $r$ 的圆围成一个环形，其面积为 $\pi(\rho^{2}-r^{2})$。一片矽钢片位于这环内的部分，中心线长度为 $s$，厚度为 $\delta$，因而面积为 $s\delta$。环内共有 $n$ 片矽钢片，因而又有
+\[
+ns\delta = \pi(\rho^{2}-r^{2}).
+\]
+
+\zxswfig{0.36}{figures/p0100_132_057.png}{图 52.2}
+
+把 $n\delta=2\pi r$ 代入，约去 $\pi$ 后得到
+\[
+\rho^{2}-r^{2} = 2rs.
+\]
+对 $\theta$ 求导，注意 $s'=\sqrt{\rho^{2}+\rho'^{2}}$（第 51 节），得
+\[
+2\rho\rho' = 2r\sqrt{\rho^{2}+\rho'^{2}}.
+\]
+两边除以 2，然后平方，得到
+\[
+\begin{gathered}
+\rho^{2}\rho'^{2} = r^{2}\rho^{2} + r^{2}\rho'^{2}, \\
+\therefore\quad \rho' = \frac{r\rho}{\sqrt{\rho^{2}-r^{2}}}.
+\end{gathered}
+\]
+由于 $\rho'=\dfrac{d\rho}{d\theta}$，上式可化为
+\[
+\frac{d\theta}{d\rho} = \frac{\sqrt{\rho^{2}-r^{2}}}{r\rho},
+\]
+式中 $r$ 为常数。积分，得
+\[
+\theta = \frac{\sqrt{\rho^{2}-r^{2}}}{r} - \operatorname{arc}\cos\frac{r}{\rho} + C,
+\]
+$C$ 为积分常数。由于当 $\rho=r$ 时 $\theta=0$，得 $C=0$，因而曲线方程为
+\[
+\theta = \frac{\sqrt{\rho^{2}-r^{2}}}{r} - \operatorname{arc}\cos\frac{r}{\rho}.
+\]
+
+下面把曲线方程化成熟知的形式。为此，令
+\[
+\begin{gathered}
+\varphi = \frac{\sqrt{\rho^{2}-r^{2}}}{r},\quad \alpha = \operatorname{arc}\cos\frac{r}{\rho}, \\
+\sqrt{\rho^{2}-r^{2}} = r\varphi,\quad \cos\alpha = \frac{r}{\rho}, \\
+\sin\alpha = \sqrt{1-\left(\frac{r}{\rho}\right)^{2}} = \frac{\sqrt{\rho^{2}-r^{2}}}{\rho} = \frac{r\varphi}{\rho}, \\
+\theta = \varphi - \alpha.
+\end{gathered}
+\]
+把极坐标 $(\rho,\ \theta)$ 化成直角坐标 $(x,\ y)$，得
+\[
+\begin{aligned}
+x & = \rho\cos\theta = \rho\cos(\varphi-\alpha) \\
+& = \rho(\cos\varphi\cos\alpha + \sin\varphi\sin\alpha) \\
+& = \rho\left(\frac{r}{\rho}\cos\varphi + \frac{r\varphi}{\rho}\sin\varphi\right) \\
+& = r(\cos\varphi + \varphi\sin\varphi), \\
+y & = \rho\sin\theta = \rho\sin(\varphi-\alpha) \\
+& = \rho(\sin\varphi\cos\alpha - \cos\varphi\sin\alpha) \\
+& = \rho\left(\frac{r}{\rho}\sin\varphi - \frac{r\varphi}{\rho}\cos\varphi\right) \\
+& = r(\sin\varphi - \varphi\cos\varphi),
+\end{aligned}
+\]
+其中 $r$ 为常数。这正是圆的渐伸线的参数方程（参考第 47 节）。这样就证明了，矽钢片的中心线应该弯曲成圆的渐伸线。
+
+\zxswsec{53. 阿基米德螺线}
+
+如图 53.1，若直线 $l$ 绕着它上面的一点 $O$ 匀速旋转，同时 $l$ 上一个动点 $M$ 沿着 $l$ 作匀速直线运动，那么点 $M$ 的轨迹叫做阿基米德螺线。
+
+选取极坐标系，使极点为 $O$，极轴是从 $O$ 出发的任意射线 $Ox$，并设当 $\theta=0$ 时 $\rho=b$，由于当 $\theta$ 匀速变化时 $\rho$ 也匀速变化，$\rho$ 应是 $\theta$ 的一次函数：
+\[
+\rho = a\theta + b,
+\]
+其中 $a$ 和 $b$ 是常数。这就是阿基米德螺线的方程。通常为了简化，选取极轴的位置，使得当 $\theta=0$ 时 $\rho=0$，因而 $b=0$，曲线方程简化为
+\[
+\rho = a\theta.
+\]
+
+\zxswfig{0.32}{figures/p0102_166_130.png}{图 53.1}
+
+从曲线方程立刻得到，当 $\theta$ 每增大 $2\pi$，$\rho$ 就增大一个定值 $2\pi a$（图 53.1）。定值 $2\pi a$ 叫做阿基米德螺线 $\rho=a\theta$ 的导程，记为 $d$。当动点 $M$ 沿阿基米德螺线运动时，极半径 $OM$ 每旋转一周，$OM$ 的长度的变化就等于一个导程。
+
+把厚度为 $d$ 的纸或发条卷紧，然后从侧面看去，就会看到阿基米德螺线的形象。一盘蚊香、一张唱片也都提供了阿基米德螺线的实例。
+
+阿基米德螺线虽然以阿基米德命名，却不是阿基米德最早发现的。大约公元前 260 年左右，阿基米德的朋友科嫩首先研究螺线 $\rho=a\theta$。科嫩死后，阿基米德继续研究，又发现许多重要性质，因而螺线 $\rho=a\theta$ 就与阿基米德的名字联系起来了。
+
+把凸轮的轮廓曲线做成阿基米德螺线的弧，可以把匀速旋转运动转化成匀速直线运动。车床上的三爪卡盘里面齿圈上的平面螺纹，就具有阿基米德螺线的形状。阿基米德螺线是在生产中有广泛应用的一种曲线。
+
+\zxswsec{54. 伸展渐开线}
+
+当一条动直线 $l$ 沿着一个定圆 $O$ 的圆周无滑动地滚动时，平面上与直线 $l$ 固定连结但不一定在 $l$ 上的点 $M$ 的轨迹叫做伸展渐开线，又叫做圆的广义渐伸线。
+
+在凸轮设计和金属切削加工中，常会遇到伸展渐开线形状的轨迹。
+
+如图 54.1，选取坐标系，使定圆的圆心 $O$ 为原点，并且使得当 $l$ 与圆 $O$ 的切点在 $x$ 轴正半轴上时，点 $M$ 落在 $x$ 轴上。设直线 $l$ 滚动到图中任意位置时，与圆 $O$ 的切点为 $N$，并且这时 $M$ 的坐标为 $(x,\ y)$。设圆 $O$ 的半径为 $a$，$PM=b$，$\angle xON=t$，则 $NP=at$，向量 $\overrightarrow{NP}$ 的幅角为 $t-\dfrac{\pi}{2}$，向量 $\overrightarrow{PM}$ 的幅角为 $t-\pi$。由 $\overrightarrow{OM}=\overrightarrow{ON}+\overrightarrow{NP}+\overrightarrow{PM}$ 得向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x,\ y) & = (a\cos t,\ a\sin t) + \left(at\cos\left(t-\frac{\pi}{2}\right),\ at\sin\left(t-\frac{\pi}{2}\right)\right) \\
+& \quad + (b\cos(t-\pi),\ b\sin(t-\pi)) \\
+& = ((a-b)\cos t + at\sin t,\ (a-b)\sin t - at\cos t),
+\end{aligned}
+\]
+
+\zxswfig{0.36}{figures/part04_p103_fig.png}{图 54.1}
+
+所以伸展渐开线的参数方程为
+\[
+\begin{gathered}
+x = (a-b)\cos t + at\sin t, \\
+y = (a-b)\sin t - at\cos t.
+\end{gathered}
+\]
+若 $b=0$，即 $M$ 在 $l$ 上时，方程化为
+\[
+\begin{gathered}
+x = a(\cos t + t\sin t), \\
+y = a(\sin t - t\cos t),
+\end{gathered}
+\]
+这时曲线是圆的渐伸线，圆 $O$ 是基圆。
+
+另一种重要特殊情形是
+\[
+b = a.
+\]
+这时曲线方程简化成
+\[
+x = at\sin t,\quad y = -at\cos t.
+\]
+从而
+\[
+\rho^{2} = x^{2} + y^{2} = a^{2}t^{2},\quad \rho = \pm at,
+\]
+所以这时曲线为阿基米德螺线。
+
+\zxswsec{55. 摆线族大家庭}
+
+到目前为止，本书中已经介绍过的曲线，绝大部分都属于摆线族大家庭。这是一个庞大的曲线族。一般地，平面内一个动圆沿着一个定圆无滑动地滚动时，与动圆固定连结的一点的轨迹，就叫做摆线族曲线，又叫旋轮曲线。但是这里的术语“圆”，应该作广义理解，即允许它在极限情形下变成直线：例如伸展渐开线就可以看成当动圆半径无限增大，变成直线时，圆外摆线的特殊情形；摆线就可以看成当定圆半径无限增大，变成直线时，圆外摆线或圆内摆线的特殊情形。为了便于区别，有时又把摆线叫做平摆线，摆线和变幅摆线统称为平摆线族曲线。平摆线族曲线是外摆线族曲线与内摆线族曲线之间的过渡情形。
+
+内摆线族曲线、平摆线族曲线、外摆线族曲线、伸展渐开线构成摆线族大家庭的四大分支，下面我们来看看这个大家庭的族谱：
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{|c|c|c|}
+\hline
+\multirow{3}{*}{\shortstack{内摆线\\族曲线}} &
+\multirow{3}{*}{\begin{tabular}{@{}c@{}}$x=(R-mR)\cos mt+h\cos(t-mt)$,\\ $y=(R-mR)\sin mt-h\sin(t-mt)$.\\ 其中 $0<m<1$，$R>0$，$h>0$。\end{tabular}} &
+$h<mR$ 短幅内摆线 \\ \cline{3-3}
+& & $h=mR$ 内摆线 \\ \cline{3-3}
+& & $h>mR$ 长幅内摆线 \\ \hline
+\multirow{3}{*}{\shortstack{平摆线\\族曲线}} &
+\multirow{3}{*}{\begin{tabular}{@{}c@{}}$x=rt-a\sin t$,\\ $y=r-a\cos t$.\end{tabular}} &
+$a<r$ 短幅摆线 \\ \cline{3-3}
+& & $a=r$ 摆线 \\ \cline{3-3}
+& & $a>r$ 长幅摆线 \\ \hline
+\multirow{3}{*}{\shortstack{外摆线\\族曲线}} &
+\multirow{3}{*}{\begin{tabular}{@{}c@{}}$x=(R-mR)\cos mt+h\cos(t-mt)$,\\ $y=(R-mR)\sin mt-h\sin(t-mt)$.\\ 其中 $m>1$，$R>0$，$h>0$。\end{tabular}} &
+$h<mR$ 长幅外摆线 \\ \cline{3-3}
+& & $h=mR$ 外摆线 \\ \cline{3-3}
+& & $h>mR$ 短幅外摆线 \\ \hline
+\multirow{2}{*}{\shortstack{伸展渐\\开线}} &
+\multirow{2}{*}{\begin{tabular}{@{}c@{}}$x=(a-b)\cos t+at\sin t$,\\ $y=(a-b)\sin t-at\cos t$.\\ 其中 $a>0$，$b$ 为实数\end{tabular}} &
+\begin{tabular}{@{}c@{}}$b=0$ 时是圆的渐伸线\\ $\begin{cases} x=a(\cos t+t\sin t) \\ y=a(\sin t-t\cos t) \end{cases}$\end{tabular} \\ \cline{3-3}
+& & $b=a$ 时是阿基米德螺线 \\ \hline
+\end{tabular}
+\end{zxswsmalltable}
+
+注：上表外摆线族曲线一栏中，“$h<mR$ 长幅外摆线”与“$h>mR$ 短幅外摆线”系原书误植，按定义应分别为“$h<mR$ 短幅外摆线”与“$h>mR$ 长幅外摆线”。
+
+在生产和生活中经常遇到匀速旋转运动和匀速直线运动，而摆线族曲线正是由两个匀速旋转或一个匀速旋转与一个匀速直线运动合成的，因而摆线族曲线有着极其广泛的实际应用。
+% <<<PART_END>>>

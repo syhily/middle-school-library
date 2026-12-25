@@ -1,0 +1,105 @@
+% <<<PART_START>>> book=43 part=part_00 pdf=1-3
+\definecolor{zxswcovNavy43}{HTML}{102A43}
+\definecolor{zxswcovPanel43}{HTML}{183F5E}
+\definecolor{zxswcovGold43}{HTML}{DDB96A}
+\definecolor{zxswcovCream43}{HTML}{F6F0E2}
+\definecolor{zxswcovMute43}{HTML}{8FB3D1}
+\definecolor{zxswcovCoral43}{HTML}{F08A6C}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxswcovNavy43] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovGold43, line width=1.1pt] (15,15) rectangle (353.5,506.57);
+      \draw[zxswcovGold43, line width=0.4pt] (19.5,19.5) rectangle (349,502.07);
+
+      \draw[zxswcovGold43, line width=0.7pt] (52,480) -- (98,480);
+      \draw[zxswcovGold43, line width=0.7pt] (270.5,480) -- (316.5,480);
+      \node[font=\heiti\fontsize{12.5bp}{16bp}\selectfont, text=zxswcovCream43] at (184.25,480)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \node[font=\sffamily\fontsize{7bp}{10bp}\selectfont, text=zxswcovMute43] at (184.25,460)
+        {ZHONGXUESHENG WENKU};
+
+      \node[font=\heiti\bfseries\fontsize{28bp}{36bp}\selectfont, text=zxswcovCream43] at (184.25,414)
+        {运动场上的数学};
+      \node[font=\zhsong\fontsize{12bp}{17bp}\selectfont, text=zxswcovGold43] at (184.25,377)
+        {黄国勋\quad 李炯生};
+
+      \fill[zxswcovPanel43] (38,112) rectangle (330.5,344);
+      \draw[zxswcovGold43, line width=0.8pt] (38,112) rectangle (330.5,344);
+      \draw[zxswcovGold43, opacity=0.4, line width=0.4pt] (43,117) rectangle (325.5,339);
+
+      \foreach \i in {0,...,7} {
+        \pgfmathsetmacro{\ra}{64+6.8*\i}
+        \pgfmathsetmacro{\rb}{24+3.8*\i}
+        \draw[zxswcovGold43, opacity=0.75, line width=0.55pt]
+          (184.25,200) ellipse (\ra bp and \rb bp);
+      }
+      \draw[zxswcovMute43, opacity=0.5, dashed, line width=0.5pt] (64,200) -- (304.5,200);
+      \draw[zxswcovMute43, opacity=0.5, dashed, line width=0.5pt] (184.25,150) -- (184.25,250);
+      \node[font=\fontsize{6.5bp}{8bp}\selectfont, text=zxswcovGold43] at (108,205) {1};
+      \node[font=\fontsize{6.5bp}{8bp}\selectfont, text=zxswcovGold43] at (260.5,205) {8};
+
+      \draw[zxswcovMute43, line width=0.6pt] (82,158) -- (300,158);
+      \draw[zxswcovCoral43, line width=1.5pt] (98,158) parabola bend (176,282) (274,158);
+      \draw[zxswcovCoral43, line width=0.9pt, ->] (98,158) -- (133,211);
+      \draw[zxswcovMute43, dashed, line width=0.6pt] (176,158) -- (176,282);
+      \draw[zxswcovMute43, dashed, line width=0.6pt] (98,158) -- (133,211);
+      \draw[zxswcovGold43, line width=0.6pt] (116,158) arc (0:56:18);
+      \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovGold43] at (124,167) {$\alpha$};
+      \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovCoral43] at (143,220) {$v_0$};
+      \fill[zxswcovCream43] (98,158) circle (2bp);
+      \fill[zxswcovCream43] (176,282) circle (1.6bp);
+      \node[font=\fontsize{9bp}{11bp}\selectfont, text=zxswcovCream43] at (184.25,128)
+        {$y=x\tan\alpha-\dfrac{g x^{2}}{2v_0^{2}\cos^{2}\alpha}$};
+
+      \draw[zxswcovGold43, line width=0.7pt] (128,86) -- (172,86);
+      \draw[zxswcovGold43, line width=0.7pt] (196.5,86) -- (240.5,86);
+      \fill[zxswcovGold43] (184.25,90) -- (188.25,86) -- (184.25,82) -- (180.25,86) -- cycle;
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovCream43] at (184.25,54)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{运动场上的数学}{黄国勋、李炯生}{上海教育出版社}
+
+\thispagestyle{empty}
+\begingroup
+\pagestyle{empty}%
+\setlength{\parindent}{0pt}
+\vspace*{8mm}
+\begin{flushright}
+  {\kaishu\fontsize{9.5bp}{15bp}\selectfont 责任编辑\quad 澍\quad 边\par}
+  {\kaishu\fontsize{9.5bp}{15bp}\selectfont 封面设计\quad 范一辛\par}
+\end{flushright}
+\vspace*{22mm}
+\begin{center}
+  {\heiti\bfseries\fontsize{11bp}{16bp}\selectfont 中学生文库\quad 运动场上的数学\par}
+  \vspace{2mm}
+  {\zhsong\fontsize{10.5bp}{14bp}\selectfont 黄国勋\quad 李炯生\par}
+  \vspace{3mm}
+  {\rule{0.96\textwidth}{1.2pt}}\par
+  \vspace{3.5mm}
+  {\zhsong\fontsize{10bp}{15bp}\selectfont 上海教育出版社出版发行\par}
+  {\zhsong\fontsize{8.5bp}{13bp}\selectfont （上海永福路123号）\par}
+  \vspace{2mm}
+  {\kaishu\fontsize{9.5bp}{14bp}\selectfont 各地新华书店经销\quad 江苏海安印刷二厂印刷\par}
+  \vspace{2mm}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 开本 $787\times1092$ $1/32$\quad 印张 $3.25$\quad 插页 $2$\quad 字数 $61{,}000$\par}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 1989年5月第1版\quad 1989年5月第1次印刷\par}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 印数 $1$—$6{,}300$ 本\par}
+  \vspace{3.5mm}
+  {\rule{0.96\textwidth}{1.2pt}}\par
+  \vspace{3mm}
+  {\heiti\fontsize{9bp}{14bp}\selectfont ISBN $7\text{-}5320\text{-}0755\text{-}3/\text{G}\cdot730$\qquad 定价：1.00元\par}
+\end{center}
+\endgroup
+
+\zxswfrontmatter
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>

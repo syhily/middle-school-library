@@ -1,0 +1,355 @@
+% <<<PART_START>>> book=46 part=part_10 pdf=227-246
+\zxswsec{十、几种特殊三角形}
+
+要深入地了解三角形家族，就要着重探讨它的几类特殊成员。在数学历史上，不乏与特殊三角形有关的珍奇成果，本章对此予以介绍。
+
+\zxswsub{1. 直角三角形}
+
+要建一座八角门（图 10-1），怎样施工？设宽和高（即外接正方形边长）为 $a$，$AB=AC=x$，那么，由 $AB^{2}+AC^{2}=BC^{2}$ 知 $BD=BC=\sqrt{2}x$，列出方程 $2x+\sqrt{2}x=a$，即可解得
+\[
+x=\left(1-\frac{\sqrt{2}}{2}\right)a\approx 0.293a.
+\]
+
+\zxswfig{0.3}{figures/part10_p227_f10_1.png}{图 10-1}
+
+然而，如果没有勾股定理，这件简单的事情是办不成功的，这就说明为什么人类早在夏商时代，就深入研究了直角三角形（“勾股形”），并且知道了勾股定理。这可算早期几何学最重要最优美的结果了。
+
+\textbf{定理1（商高）}\quad 勾股形勾股各自乘，并而开方，即得弦。
+
+第一章曾引《周髀》所载周公问术于商高，商高的答话：“…故折矩以为勾广三，股修四，经隅五…，禹之所以治天下者，此数之所生也”。就是说，夏禹治水，使用了勾股定理（的特殊情形）。同书中还有陈子（约前 700 年）同荣方说的一段话：“求邪（斜）至睹，以日下为勾，以日高为股，勾股各自乘，并而开方除之，得邪至日”，这就是 $\sqrt{\text{勾}^{2}+\text{股}^{2}}=$ 斜（边）。东汉初成书的数学经典《九章算术》卷九（“勾股”）中，则以“题一答一解”的形式，列举了大量勾股应用题，在西方，希腊人毕达格拉斯（Pythagras）在距今约 2400 年发现了这一定理，但均未证明。
+
+\zxswfigpair{figures/part10_p228_f10_2.png}{图 10-2}{figures/part10_p228_f10_3.png}{图 10-3}
+
+在中国，第一个证明勾股定理的是赵爽（三世纪）。他是通过构造“弦图”（图 10-2）而证明的：
+\[
+c^{2}=(b-a)^{2}+4\cdot\frac{1}{2}ab.
+\]
+在西方，欧几里得（Euclide，前 3—4 世纪）给出第一个证明。（图 10-3：$\triangle ABK\cong\triangle ADC$，$S_{\mathrm{III}}=2S_{\triangle ABK}=2S_{\triangle ADC}=S_{\mathrm{I}}$，$S_{\mathrm{II}}=S_{\mathrm{IV}}$，$a^{2}+b^{2}=S_{\mathrm{III}}+S_{\mathrm{IV}}=S_{\mathrm{I}}+S_{\mathrm{II}}=c^{2}$。）
+
+他们用的都是面积法，我国数学家刘徽（263 年）、梅文鼎（1633—1721）等，根据出入相补原理，构造了多种证法。不用面积而用相似形也可以证。西方有一本书曾提到，估计现在已有 400 种证法。笔者见到李志昌所辑的《勾股定理 190 证例》，其中算作正确证法的，至少有 150 个。
+
+勾股定理有多方面的推广，如任意三角形和四边形的余弦定理，直角四面体勾股定理，长方体对角线的平方等于三度平方和，等等。特别，我们有
+
+\textbf{定理2（勾股定理的推广）}\quad 直角三角形勾、股上相似图形（不限于平面图形）面积和，等于弦上相似图形的面积。
+
+用式子写出来，就是
+\[
+\lambda a^{2}+\lambda b^{2}=\lambda c^{2},\tag{1}
+\]
+其中 $\lambda>0$ 是勾股弦上相似图形和同一边上正方形面积比。(1) 和它的特殊情形——勾股定理是等价的。
+
+【例1】（月牙问题）分别以勾、股、弦为直径作半圆（图 10-4），那么，勾股上两个“月牙”形面积之和，等于勾股形的面积。
+
+\zxswfig{0.32}{figures/loc_p0230_108_202.png}{图 10-4}
+
+由于半圆总是相似的，所以，由定理 2 不难解此题。然而，这是古希腊的希波克拉底（Hippocrates，前 470—403）提出的一个有趣难题，它由于把一个直边图形等积地分解为两个曲边图形而让人吃惊。
+
+\textbf{勾股定理几个来源和证法}\quad 都反映了直角三角形丰富而深刻的性质，我们考察其中几个有趣问题。
+
+\zxswfigpair{figures/part10_p230_f10_5.png}{图 10-5}{figures/part10_p230_f10_6.png}{图 10-6}
+
+\textbf{矩中的数学}\quad 矩的使用，同勾股形是密不可分的，《周髀》论及用矩之道，曰：“平矩以正绳，偃矩以望高，伏矩以测深（图 10-5），卧矩以知远，环矩以为圆，合矩以为方”。说明了矩的六大用途。而所谓“矩”，不过是有刻度的直角曲尺，当今工匠仍在使用，作为重要绘图工具的三角板，也许就是由矩发展而来的。有人研究三角板拼合各种平面和立体图形中的几何问题，获得不少令人深思的结果。
+
+“矩”传到西方，被用来三等分任意角（图 10-6）：作 $l\parallel OP$，距离等于矩宽：$AF=SC=ES$。顶点 $O$ 在 $EF$ 上，$C$ 在 $OQ$ 上，调整曲尺位置使 $B$ 在 $l$ 上，则由全等三角形知 $\angle BOP=\angle BOS=\angle SOQ=\dfrac{1}{3}\angle POQ$。“矩”在希腊，用来研究整数求和（图 10-7），如
+\[
+1+3+5+\cdots+(2n-1)=n^{2}.
+\]
+
+\zxswfigpair{figures/part10_p231_f10_7.png}{图 10-7}{figures/part10_p231_f10_8.png}{图 10-8}
+
+“矩”在日本，分别按 $1:3.14$ 和 $1:\sqrt{2}$ 设计表尺和里尺刻度，用来量取圆木和按“标准规格”截割矩形。另外，“矩”还可以用来开平方和开立方（图 10-8）。
+
+\textbf{赵爽弦图的妙用}\quad 赵爽弦图不仅可用来证明勾股定理，推证恒等式，按他注《周髀》时附于卷首的五百余字的《勾股圆方图说》，还有“勾股互求”、二次方程求解（甚至包含了求根公式雏型）等功用。后代数学家多所发挥，直到现代，人们探索这幅弦图的奥妙，还时有所获。
+
+【例2】在 $\mathrm{Rt}\triangle ABC$ 中，已知弦 $c$ 和勾股差 $d$，求弦股和与差。
+
+由图 10-2：$(a+b)^{2}=2c^{2}-(b-a)^{2}$，可求
+\[
+a+b=\sqrt{2c^{2}-(b-a)^{2}}=e,
+\]
+$b-a=d$。设 $x=c+b$，$c-b=x-2b$，$x(x-2b)=a^{2}$，$2b=d+e$，$a=\dfrac{1}{2}(e-d)$，得方程 $x^{2}-2bx-a^{2}=0$，即
+\[
+x^{2}-(d+e)x-\frac{1}{4}(e-d)^{2}=0.
+\]
+解之，即得。
+
+\textbf{欧几里得构图中的奥妙}\quad 考虑到勾股定理的几何意义，欧几里得构造图 10-3，它有很多奇妙性质：设 $X$、$Y$、$Z$ 为所在正方形中心，则：
+
+$1^{\circ}$ $CX=BY+CZ$；
+
+$2^{\circ}$ $S_{\triangle BMY}+S_{\triangle ANZ}=S_{\triangle XMN}$。
+
+$3^{\circ}$ $S_{\triangle XYZ}=S_{ABYZ}=S_{ACBX}$；
+
+$4^{\circ}$ $S_{ACBE}=S_{ACBD}=S_{ABFK}$；
+
+$5^{\circ}$ $\triangle ABC$ 与 $\triangle XYZ$ 重心相同；
+
+$6^{\circ}$ $AF$、$BK$ 与 $\triangle ABC$ 斜边上的高共点；
+
+$7^{\circ}$ $S_{\triangle ADK}=S_{\triangle BEF}=S_{\triangle CGH}=S_{\triangle ABC}$。
+
+\textbf{勾股容圆问题}\quad 《九章算术》卷九有一题：“今有勾八步，股十五步，问勾中容圆径几何”。答曰“六步”，怎么算的呢？“术曰：八步为勾，十五步为股，为之求弦，三位并之为法，以勾乘股，倍之为实，实如法得径一步”如以 $d$ 表 $\triangle ABC$ 内切圆直径，上述算法即
+\[
+d=\frac{2ab}{a+b+c}.\tag{2}
+\]
+
+刘徽在《九章算术注》中，用割补术论证了这一公式，同时又给出四个新公式：
+\[
+\begin{aligned}
+d&=a-(c-b)=b-(c-a)=(a+b)-c\\
+&=\sqrt{2(c-a)(c-b)}.
+\end{aligned}
+\]
+
+\zxswwrapr{0.34}{figures/part10_p233_f10_9.png}{图 10-9}由这道容圆问题出发，一个未名的数学家造“洞渊九容”之说，为元代著名数学家李冶（1192—1279）所得，随衍成《测圆海镜》十二卷，计 170 问。图 10-9 中画的就是李冶的圆城图式，其中有 15 个相似的直角三角形，称：
+
+通形（$\triangle ABC$），边形（$\triangle ANI$），底形（$\triangle KBJ$），黄广形（$\triangle AMW$），黄长形（$\triangle LBY$），上高形（$\triangle AKP$），下高形（$\triangle KMR$），上平形（$\triangle LNS$），下平形（$\triangle NBQ$），大差形（$\triangle ALD$），小差形（$\triangle MBF$），皇极形（$\triangle KNO$），太虚形（$\triangle LMX$），明形（$\triangle KLH$），重形（$\triangle MNG$）。
+
+李冶给出通弦 $AB=680$ 步，通勾 $BC=320$ 步，通股 $600$ 步，求出另外 14 个勾股形的边，然后提出各种求圆城直径 $d$ 的问题。对边形 $\triangle ANI$，$\odot O$ 称为“勾上容圆”，对底形 $\triangle KBJ$，称为“股上容圆”，对皇极形 $\triangle KNO$，称为“勾股上容圆”，对大小差形和 $\triangle MLE$，$\odot O$ 分别称为勾外、股外和弦外容圆，对明、重二形，分别称为勾或股外容圆半。据这些三角形边长，一一求出 $d$ 的表达式。这确实是一个很好的研究课题。
+
+关于判定和定形问题，第六章已讲到，这里再看两个有价值的例题。
+
+【例3】$D$ 为 $\triangle ABC$ 的边 $AB$ 上一点，如下列条件之一成立，则 $\angle C=90^{\circ}$：
+
+(1) $CD\perp AB$，且 $CD^{2}=AD\cdot BD$；
+
+(2) $(AB\cdot CD)^{2}=(AC\cdot BD)^{2}+(BC\cdot AD)^{2}$。
+
+(1) 可用相似形来证。
+
+对 (2)，平方关系式启发我们，可进行如下变形：
+\[
+\left(\frac{AB\cdot CD}{AD}\right)^{2}=\left(\frac{AC\cdot BD}{AD}\right)^{2}+BC^{2}.
+\]
+如果此式括号中各表一条线段而且同 $BC$ 构成一个三角形就好了，这引导我们作出图 10-10：过 $B$ 作 $DC$ 的平行线交 $AC$ 延长线于 $E$，那末：
+\[
+\frac{AB\cdot CD}{AD}=BE,\qquad \frac{AC\cdot BD}{AD}=CE.
+\]
+下边就好办了。
+
+\zxswfig{0.3}{figures/part10_p234_f10_10.png}{图 10-10}
+
+【例4】设 $a$、$b$、$c$ 分别为 $\mathrm{Rt}\triangle ABC$ 的勾、股和弦，再设
+
+
+\[
+\begin{aligned}
+a_{1}&=c+a, & b_{1}&=c+b, & c_{1}&=a+b+c;\\
+a_{2}&=c_{1}+a_{1}, & b_{2}&=c_{1}+b_{1}, & c_{2}&=a_{1}+b_{1}+c_{1}
+\end{aligned}\tag{3}
+\]
+则以 $a_{2}$、$b_{2}$、$c_{2}$ 为边的 $\triangle A_{2}B_{2}C_{2}$ 为直角三角形且其内切圆直径等于 $\triangle ABC$ 的周长 $2p$。
+
+由于 $a_{2}=2a+b+2c$，$b_{2}=a+2b+2c$，$c_{2}=2a+2b+3c$，应用勾股逆定理即知；又，$d_{2}=a_{2}+b_{2}-c_{2}=a+b+c=2p$。
+
+应指出的是：变换 (3) 及其导出的三角形序列有很多优良的性质，可用来处理很多难题。
+
+\zxswsub{2. 等腰三角形及其推广}
+
+我们知道，三角形一个角的平分线，总是位于由同一角顶引出的高和中线之间，且平分高和过同一顶点的外接圆直径所成的角。因此，如果这四条线（以及这角对边的中垂线）中任何两条重合，那么三角形成为等腰的。现在我们来介绍有关等腰三角形的一条著名定理。
+
+\textbf{定理3（雷米欧斯-斯坦纳）}\quad 有两条角平分线相等的三角形，为等腰三角形。
+
+由于从两条高或中线相等推证三角形等腰，都是普通习题，所以人们也以为定理 3 很容易证。当雷米欧斯（K. Lehmus）于十九世纪四十年代提出来时，大家不以为然。可动手一证，才发现并不那么容易。起初，人们只提出了用反证法，若干年后，才由瑞士几何学家斯坦纳（Steiner，1796—1863）提出第一个直接证法。到现在的一百多年来，人们共发现基于不同原理的 60 多种证法。到 80 年代，日本、中国还有许多人研究这个问题，下面介绍两个简单但倍受称颂的证明，供大家鉴赏。
+
+\zxswfig{0.26}{figures/part10_p236_f10_11.png}{图 10-11}
+
+\textbf{证法1（80 年前后发现）}\quad 如图 10-11，两条相等的角平分线 $BD$、$CE$ 交于点 $O$。不妨设 $\angle B\geqslant\angle C$，则 $\angle OBE\geqslant\angle OCD$。在 $EO$ 上取点 $M$，使 $\angle OBM=\angle OCD$。延长 $BM$，交 $AC$ 于 $N$。因 $CM\leqslant BD$，而 $\triangle BDN\backsim\triangle CMN$，故 $CN\leqslant BN$。因此 $\angle C\geqslant\angle CBN=\angle OBM+\dfrac{B}{2}=\dfrac{\angle C}{2}+\dfrac{\angle B}{2}$。得 $\angle C\geqslant\angle B$。从而 $\angle B=\angle C$，所以 $AB=AC$。
+
+\textbf{证法2（Hesse）}\quad 把 $\triangle EBC$ 翻到上面来，作成 $\triangle BFD$（图 10-12），使 $EC$ 与 $BD$ 重合。设 $\angle B=2\alpha$、$\angle C=2\beta$，则
+
+\zxswfig{0.32}{figures/part10_p236_f10_12.png}{图 10-12}
+
+\[
+\begin{aligned}
+\angle FBC&=\angle FBD+\alpha=\angle BEC+\alpha\\
+&=2\mathrm{Rt}\angle-(2\alpha+\beta)+\alpha=2\mathrm{Rt}\angle-(\alpha+\beta),\\
+\angle CDF&=\angle CDB+\beta=2\mathrm{Rt}\angle-(\alpha+2\beta)+\beta\\
+&=2\mathrm{Rt}\angle-(\alpha+\beta),
+\end{aligned}
+\]
+而 $\alpha+\beta<2\mathrm{Rt}\angle$，故 $\angle FBC=\angle CDF>\mathrm{Rt}\angle$。又 $BC=DF$，$FC$ 为公共边，故 $\triangle BCF\cong\triangle DFC(?)$，因此 $BF=DC$，即 $BE=CD$，从而 $\triangle BCE\cong\triangle CBD$，$\angle B=\angle C$，于是 $AB=AC$。
+
+上面推理中的“$?$”应注什么理由？是这样一个并不难证的命题：在两个三角形中，如果有两边和其中一边所对的角（均为钝角）对应相等，则这两个三角形全等。
+
+除探讨新证法外，很多人致力于雷米欧斯定理的推广。但如下“推广”是假命题：两外角平分线相等的三角形是等腰三角形。例如：$\triangle ABC$ 的 $\angle A=12^{\circ}$、$\angle B=132^{\circ}$、$\angle C=36^{\circ}$，则 $\angle A$ 与 $\angle B$ 外角平分线相等。我国数学家吴文俊和他的研究生周咸青已经证明：存在无穷多个不等边且互不相似的三角形，有两条外角平分线相等。并得到了具体的构造方法。
+
+为了推广等腰三角形概念，我们来考虑一个有趣的问题：什么样的三角形可以分割为两个等腰三角形？
+
+一条线段分割三角形为两个三角形，只有通过三角形的一个顶点才行（这样的线称为塞瓦线）。如果用延长一个等腰三角形一边的方法来考虑，那么有图 10-13 所示的三种情形：对 (i)，$AD=BD=CD$，$\angle C$ 为直角；对 (ii)，$AD=CD=BC$，$\angle B=2\angle A$；对 (iii)，$AD=CD$，$BC=BD$，$\angle C=3\angle A$。我们称 (ii) 中的 $\triangle ABC$ 为倍角三角形，(iii) 中的 $\triangle ABC$ 为三倍角三角形。倍角三角形有下列性质：
+
+\zxswfig{0.66}{figures/part10_p237_f10_13.png}{图 10-13}
+
+$1^{\circ}$ 倍角三角形可分割为两个等腰三角形；
+
+$2^{\circ}$ 若 $\triangle ABC$ 的 $\angle B=2\angle C$，则
+\[
+AC^{2}=AB(AB+BC);
+\]
+
+$3^{\circ}$ 若 $\triangle ABC$ 的 $\angle B=2\angle C$、$AD\perp BC$ 于 $D$，则 \zxswerrata{$CD=AB\pm CD$}{原书左端 $CD$ 疑为 $BD$ 之误}（当 $\angle B\leqslant 90^{\circ}$ 时取“$+$”，$\angle B>90^{\circ}$ 时取“$-$”）。
+
+$4^{\circ}$ 若 $\triangle ABC$ 的 $\angle B=2\angle C$，$\angle A$ 平分线交 $BC$ 于 $T$，则 $AC=AB+BT$。
+
+四条性质及其证明（请读者自补）告诉我们，倍角三角形同等腰三角形有密切联系。性质 $2^{\circ}\sim 4^{\circ}$ 的逆命题也真，即为倍角三角形的判定法。
+
+【例5】试探求 $n$ 倍角三角形边间的关系。
+
+设 $\triangle ABC$ 中，$A=nB$（其中 $n\in N$）。以 $f_{n}=f_{n}(a,b,c)=0$ 表示三边关系式。不难求出 $f_{1}=a-b$，$f_{2}=a^{2}-b^{2}-bc$（性质 $2^{\circ}$）。
+
+\zxswfig{0.26}{figures/part10_p238_f10_14.png}{图 10-14}
+
+在图 10-14 中，$A=nB$，作 $\angle BAE=B$，则 $\angle EAC=(n-1)B$。于是，$EC$ 满足关系
+\[
+f_{n-1}(EC,b,a)=0.\tag{4}
+\]
+
+应用托勒密（O. Ptolemy，约 85—169）定理：
+\[
+c\cdot EC+b\cdot b=a\cdot a,\qquad EC=\frac{a^{2}-b^{2}}{c}.
+\]
+代入 (4)：$f_{n-1}\left(\dfrac{a^{2}-b^{2}}{c},b,a\right)=0$。由于 $f_{n}(a,b,c)$ 是 $a$、$b$、$c$ 的齐次式，两边乘以 $c$，去掉分母，即得
+\[
+f_{n}(a,b,c)=f_{n-1}(a^{2}-b^{2},bc,ac)=0.\tag{5}
+\]
+(5) 告诉我们由 $f_{n-1}(a,b,c)$ 求 $f_{n}(a,b,c)$ 的步骤是
+
+I. 在 $f_{n-1}(a,b,c)$ 中作代换：$a\to a^{2}-b^{2}$，$b\to bc$，$c\to ac$。
+
+II. 约去非零因子。
+
+例如，用此法可求出：
+\[
+f_{3}(a,b,c)=(a^{2}-b^{2})(a-b)-bc^{2};
+\]
+\[
+f_{4}(a,b,c)=(a^{2}-b^{2}-bc)^{2}(a^{2}-b^{2}+bc)-a^{2}bc^{3}.
+\]
+能否由上述递推式求出 $f_{n}(a,b,c)$ 的表达式？留给读者去探求。
+
+等边三角形（即正三角形）是特殊的等腰三角形，等边三角形有一系列优美的结果，比如第六章的等周问题，第七章费马问题和拿破仑三角形问题，还有维维安尼定理，下边再举两例。
+
+【例6】$P$ 为正 $\triangle ABC$ 内一点，$P$ 在三条高 $AD$、$BE$、$CF$ 上的射影分别为 $L$、$M$、$N$，则 $AL+BM+CN=$ 定值。
+
+\zxswfig{0.28}{figures/part10_p239_f10_15.png}{图 10-15}
+
+可用外接三角形考虑，分别过 $C$、$A$、$B$ 作高 $AD$、$BE$、$CF$ 的垂线，得正三角形 $A_{1}B_{1}C_{1}$（图 10-15）。作 $PA'\perp B_{1}C_{1}$，$PB'\perp C_{1}A_{1}$，$PC'\perp A_{1}B_{1}$，则 $AL=PA'$，$BM=PB'$，$CN=PC'$。在 $\triangle A_{1}B_{1}C_{1}$ 中，用维维安尼定理就行了。
+
+在一个文献上，此题曾有一个相当复杂的证明，我们这里则如此简洁地证明了，这再次表明外接三角形是很有用的工具。
+
+在 19—20 世纪之交，人们在三角形研究中又有不少新的发现，其中最奇妙、最扣人心弦的，是莫莱的发现。
+
+弗兰克·莫莱（F. Morley，1860—1937）是美籍英国数学家。1900 年，当他研究平面上 $n$ 条直线的度量几何时，注意到一个现象：三角形内角的三等分线（共六条）的 12 个交点中，总有三个点构成正三角形，而不管原三角形如何。
+
+【例7】（莫莱定理）三角形各内角的三等分线中，靠近每边的两条的交点（共三个）构成正三角形（莫莱三角形）。
+
+\zxswfig{0.3}{figures/part10_p240_f10_16.png}{图 10-16}
+
+由于“三等分任意角”是尺规作图不能问题，才使这美妙结果姗姗来迟。近 90 年来，人们已发现不少证明，这里只介绍纳兰宁格尔 1909 年给出的证法，有些类似于同一法。
+
+如图 10-16，设 $A'$ 是角 $B$、$C$ 离 $BC$ 较近的三等分线的交点，则 $A'$ 是 $\triangle BCS$ 内心，$SA'$ 平分 $\angle BSC$，分别在 $SB$、$SC$ 上截 $C'$、$B'$，使 $\angle SA'C'=\angle SA'B'=30^{\circ}$，那么 $\triangle SA'C'\cong\triangle SA'B'$，$\triangle A'B'C'$ 为正三角形。下边只要证 $AC'$、$AB'$ 是三等分线就行了。分别在 $AB$、$AC$ 上取 $BR=BA'$，$CT=CA'$，则 $RC'=C'B'=B'T$，且 $\angle RC'B'=\angle C'B'T=180^{\circ}-2\alpha$，从而 $R$、$C'$、$B'$、$T$ 共圆，$A=3\alpha$，故 $A$ 也在这圆周上，于是由 $RC'=C'B'=B'T$ 即知 $\angle BAC'=\angle C'AB'=\angle B'AC$。
+
+\zxswsub{3. 黄金三角形}
+
+当考虑图形的“再生性”时，常常要考虑这样的问题：怎样的等腰三角形能分割为两个等腰三角形？
+
+\zxswfig{0.68}{figures/part10_p241_f10_17.png}{图 10-17}
+
+观察图 10-17，(i) 分成了两个全等的等腰三角形，则原三角形为等腰直角三角形。我们不考虑这种平凡的情况。对于 (ii)，设顶角为 $\alpha$，则 $\alpha=36^{\circ}$，底角 $2\alpha=72^{\circ}$；对 (iii)，同样可算出底角 $\alpha=36^{\circ}$，顶角 $3\alpha=108^{\circ}$，以后，我们称有一角为 $36^{\circ}$ 的等腰三角形为黄金三角形（简称金三角），而且称顶角为 $36^{\circ}$ 的为第一类，底角为 $36^{\circ}$ 的为第二类，分别为二（或三）倍角三角形。
+
+【例8】什么样的等腰梯形能被分为两个等腰三角形？
+
+\zxswfig{0.3}{figures/part10_p242_f10_18.png}{图 10-18}
+
+因为分法只有一种（如图 10-18 所示），那么很容易确定它的形状：设 $\angle ABD=\alpha$，则 $10\alpha=360^{\circ}$，$\alpha=36^{\circ}$，下底角 $2\alpha=72^{\circ}$，上底角 $3\alpha=108^{\circ}$，可见，这种梯形分出的是两个金三角。因此，称这种梯形为黄金梯形。
+
+“黄金三角形”的名称是怎么来的？据说，西方首先发现勾股定理的毕达格拉斯学派成员，佩带五星作为标志。因为他们发现了“五星美”的根源在于它的边互相分割为匀称的比例。如图 10-19 中，画出的五角星，由于 $\triangle AGF\backsim\triangle AFC$ 则 $AG:AF=AF:AC$，$AF=GC$，则 $AG:GC=GC:AC=k_{1}$。这种比例叫做中外比，将线段分为中外比的分割，就叫做黄金分割。天文学家开普勒（J. Kepler 1571—1630）赞誉它是几何学的“两大宝藏”之一，它的
+
+\zxswfig{0.28}{figures/part10_p242_f10_19.png}{图 10-19}
+
+比值 $k_{1}$（及 $k_{2}=1/k_{1}$）称为黄金比。不难算出 $k_{1}$ 和 $-k_{2}$（$k_{1}>0$）是方程 $x^{2}+x-1=0$ 的两个根。因此
+\[
+k_{1}=\frac{\sqrt{5}-1}{2}=0.61803398\cdots.
+\]
+
+我们看到，正五角星\zxswerrata{“混身”}{“混身”原书如此，“混”应为“浑”}都是“黄金”，因顶角为 $36^{\circ}$，$\triangle KGF$、$\triangle AGK$、…都是（第二或第一类）金三角，梯形 $GHFK$、$HCDF$、$BCDE$ 等都是黄金梯形。黄金分割的本质特点是它的再生性。金三角有如下性质：
+
+$1^{\circ}$ 底与腰的比为 $k_{1}$ 或 $k_{2}$；
+
+$2^{\circ}$ 同类金三角相似；
+
+$3^{\circ}$ 第一类金三角底角平分线、第二类的顶角三等分线分对边两部分为黄金比；
+
+$4^{\circ}$ 一个金三角可分为两个不同类型的金三角，其面积比为 $k_{1}$ 或 $k_{2}$。
+
+如以 $H_{1}\triangle_{n}$ 和 $H_{2}\triangle_{n}$ 分别表示一、二类金三角，则 $H_{1}\triangle_{1}$ 可分为 $H_{1}\triangle_{2}$ 和 $H_{2}\triangle_{2}$，$H_{1}\triangle_{2}$ 又可分为 $H_{1}\triangle_{3}$ 和 $H_{2}\triangle_{3}\cdots$，$H_{2}\triangle_{2}$ 也可分为两个金三角，研究分出的金三角序列是很有趣的。
+
+【例9】设金三角序列 $H_{1}\triangle_{1}$，$H_{1}\triangle_{2}$，…，$H_{1}\triangle_{n}\cdots$ 底边中线每次逆时针旋转相同度数，
+
+(1) 求这旋转度数；
+
+(2) 对怎样的 $n$ 值，$H_{1}\triangle_{n}$ 和 $H_{1}\triangle_{1}$ 是位似形？
+
+设 $H_{1}\triangle_{1}$ 为 $\triangle A_{1}A_{2}A_{3}$，则 $H_{1}\triangle_{2}$ 为 $\triangle A_{2}A_{3}A_{4}$，…，$H_{1}\triangle_{n}$ 就是 $\triangle A_{n}A_{n+1}A_{n+2}$（图 10-20）。设 $H$ 是 $\triangle A_{1}A_{2}A_{3}$ 垂心，则每次旋转的角为 $\angle A_{1}HA_{2}=180^{\circ}-\angle A_{3}=108^{\circ}$。要求 $H_{1}\triangle_{1}$ 的位似形，必须旋转 $360^{\circ}$ 整数倍，命 $(n-1)108^{\circ}=k\cdot 360^{\circ}$，则 $3(n-1)=10k$，记 $k=3m$（这里 $m\in N$），则 $n=3m+1$，就是说：$H_{1}\triangle_{1}$、$H_{1}\triangle_{11}$、$H_{1}\triangle_{21}$、…都是位似形。研究 $A_{n}$ 和垂心的轨迹是很有趣的。
+
+\zxswfig{0.3}{figures/part10_p244_f10_20.png}{图 10-20}
+
+也可以研究内角大小成黄金比的三角形，如 $\triangle ABC$ 的 $B:C=k_{2}$，$AB<AC<BC$，则可在 $BC$ 上取点 $B'$，使 $\triangle AB'C$ 具有同样性质，这样构成的三角形序列同菲波那契（L. Fibonacci）数有关。
+
+\zxswsub{4. 三边成特殊数列的三角形}
+
+三边之比 $a:b:c=3:4:5$ 的三角形，对勾股定理及其逆定理的发现，起“抛砖引玉”的作用，有趣的是，边成等差数列的直角三角形，只有这一类。
+
+【例10】试求边长成等差数列的直角三角形的三边之比。
+
+设 $\mathrm{Rt}\triangle ABC$ 勾、股、弦分别为 $a=b-d$、$b$、$c=b+d$（这里 $d>0$），则 $(b-d)^{2}+b^{2}=(b+d)^{2}$，$b=4d$，故 $a=3d$，$b=4d$，$c=5d$。
+
+对一般的边长成等差数列的三角形，有
+
+\textbf{定理4}\quad 设 $\triangle ABC$ 三边 $a$、$b$、$c$（$a\leqslant b\leqslant c$）成等差数列，公差为 $d$，则
+
+(1) $0\leqslant d<\dfrac{b}{2}$；
+
+(2) 等差中项的边上的高 $h_{b}=3r$；
+
+(3) $IG\parallel AC$；
+
+(4) $OI\perp BI$；
+
+(5) $\dfrac{3}{4}b<t_{b}\leqslant\dfrac{\sqrt{3}}{2}b\leqslant m_{b}<b$，$0<h_{b}\leqslant\dfrac{\sqrt{3}}{2}b$。
+
+\zxswfig{0.52}{figures/part10_p245_f10_21.png}{图 10-21}
+
+由于 $\dfrac{1}{2}h_{b}b=pr$，$p=\dfrac{3}{2}b$，(2) 成立。由图 10-21(i) 中，$\triangle B'GM\backsim\triangle B'BN$，可知 $h_{b}=3GM$，又 $h_{b}=3r$，故 $IG\parallel AC$。由图 10-21(ii)，$BE=\dfrac{p_{b}}{2}=\dfrac{b}{2}$（$E$ 是切点）可算出 $BI^{2}=2Rr$，$OB=R$，由欧拉公式：$OI^{2}=R^{2}-2Rr$ 可推知 $OI\perp BI$。关于角平分线、中线和高的范围的不等式 (5)，应用有关公式可算得，如对 $h_{b}$，由于 $h_{b}=3r$，$p=\dfrac{3}{2}b$，$r=\sqrt{p_{a}p_{b}p_{c}/p}=\dfrac{1}{2\sqrt{3}}\sqrt{4ac-3b^{2}}$。$\dfrac{3}{4}b^{2}\leqslant ac\leqslant b^{2}$，故 \zxswerrata{$0<\sqrt{4ac-b^{2}}\leqslant b$}{原书根式内漏印系数 $3$，应为 $\sqrt{4ac-3b^{2}}$}，从而 $0<h_{b}\leqslant\dfrac{\sqrt{3}}{2}b$。由图 10-21 还可得
+
+\textbf{定理5}\quad 若 $\triangle ABC$ 满足定理 4 条件 (2)、(3)、(4) 之一，则它的三边成等差数列。
+
+对边长成等比数列的三角形，已获得了若干漂亮结果。
+
+\textbf{定理6（岳永录）}\quad 若 $\triangle ABC$ 三边成等比数列，公比为 $q$，那末 $k_{1}<q<k_{2}$（$k_{1}$、$k_{2}$ 为黄金比）。设对 $\triangle A_{i}B_{i}C_{i}$ 有 $a_{i}:b_{i}=b_{i}:c_{i}=q_{i}$（这里 $i=1,2$），若 $q_{1}\in(k_{1},1]$，则存在 $q_{2}\in[1,k_{2})$，使 $\triangle A_{1}B_{1}C_{1}\backsim\triangle A_{2}B_{2}C_{2}$。
+
+设 $\triangle ABC$ 边 $a$、$b$、$c$ 成等比数列，公比为 $q$，则
+\[
+\left\{\begin{aligned}
+a+aq&>aq^{2},\\
+aq+aq^{2}&>a,\\
+aq^{2}+a&>aq,
+\end{aligned}\right.\quad\text{即}\quad
+\left\{\begin{aligned}
+1+q&>q^{2},\\
+q^{2}+q&>1,\\
+q^{2}+1&>q.
+\end{aligned}\right.
+\]
+解之，得 $k_{1}<q<k_{2}$。如 $q_{1}\in(k_{1},1]$，则可取
+\[
+q_{2}=\frac{1}{q_{1}}\in[1,k_{2}),
+\]
+使 $\dfrac{a_{2}}{b_{2}}=\dfrac{b_{2}}{c_{2}}=q_{2}=\dfrac{1}{q_{1}}=\dfrac{b_{1}}{a_{1}}=\dfrac{c_{1}}{b_{1}}$，故
+\[
+\triangle A_{1}B_{1}C_{1}\backsim\triangle A_{2}B_{2}C_{2}.
+\]
+当然，还可进一步证明：两个边长成等比数列的三角形，如果公比在同一区间 $(k_{1},1]$ 或 $[1,k_{2})$ 中，它们不会相似。
+
+% <<<PART_END>>>

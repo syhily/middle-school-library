@@ -1,0 +1,150 @@
+% PART_START_P1
+% <<<PART_START>>> PDF p001
+\definecolor{bkelevenBg}{HTML}{17324F}
+\definecolor{bkelevenCard}{HTML}{204469}
+\definecolor{bkelevenGold}{HTML}{E3B866}
+\definecolor{bkelevenCream}{HTML}{F7F2E4}
+\definecolor{bkelevenCoral}{HTML}{E07A5F}
+\definecolor{bkelevenSky}{HTML}{8AB8D9}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[bkelevenBg] (current page.south west) rectangle (current page.north east);
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      % 双线金框
+      \draw[bkelevenGold,line width=0.9pt] (12,12) rectangle (356.5,509.57);
+      \draw[bkelevenGold,line width=0.35pt,opacity=0.7] (16.5,16.5) rectangle (352,505.07);
+
+      % 丛书名
+      \draw[bkelevenGold,line width=0.6pt] (64,480) -- (104,480);
+      \draw[bkelevenGold,line width=0.6pt] (264.5,480) -- (304.5,480);
+      \node[text=bkelevenGold,font=\heiti\fontsize{11bp}{14bp}\selectfont] at (184.25,480)
+        {中\quad 学\quad 生\quad 文\quad 库};
+
+      % 书名与作者
+      \node[text=bkelevenCream,font=\heiti\bfseries\fontsize{26bp}{32bp}\selectfont] at (184.25,436)
+        {不等式的证明};
+      \node[text=bkelevenCream,font=\zhsong\fontsize{13bp}{18bp}\selectfont] at (184.25,398)
+        {吴承鄫\qquad 李绍宗};
+
+      % 中央图版卡片
+      \fill[bkelevenCard] (30,104) rectangle (338.5,368);
+      \draw[bkelevenGold,line width=0.8pt] (30,104) rectangle (338.5,368);
+      \draw[bkelevenGold,line width=0.35pt,opacity=0.55] (34,108) rectangle (334.5,364);
+
+      % 基本不等式标题公式
+      \node[text=bkelevenGold,font=\fontsize{17bp}{20bp}\selectfont] at (184.25,335)
+        {$H\le G\le A$};
+      \draw[bkelevenGold,line width=0.45pt,opacity=0.6] (68,309) -- (300.5,309);
+
+      % 半圆中的平均数几何构造：直径 a+b，半径 OD = A，半弦 CD = G，射影 DE = H
+      \begin{scope}[shift={(184.25,170)}]
+        % 极淡网格点背景弧线装饰
+        \draw[bkelevenSky,line width=0.5pt,opacity=0.35,dashed] (-108,0) arc (180:0:108bp);
+        % 半圆与直径
+        \draw[bkelevenCream,line width=1.3pt] (-95,0) arc (180:0:95bp);
+        \draw[bkelevenCream,line width=1.3pt] (-95,0) -- (95,0);
+        % a=140, b=50：直径两端 -95, 95，M 距 O 为 (a-b)/2 = 45
+        \coordinate (O) at (0,0);
+        \coordinate (M) at (45,0);
+        \coordinate (N) at (45,83.666);
+        % 斜边上的高 MP 的垂足 P，使 PN = G^2/A = H = 73.684
+        \coordinate (P) at (10.0967,18.7719);
+        % 半径 ON = A（斜边）
+        \draw[bkelevenGold,line width=1.5pt] (O) -- (N);
+        % 辅助高线 MP 与直角记号
+        \draw[bkelevenCream,line width=0.75pt,dashed] (M) -- (P);
+        \draw[bkelevenCream,line width=0.6pt] (7.2,24.5) -- (12.3,28.2) -- (15.2,23.3);
+        % 半弦 MN = G（几何平均）与线段 PN = H（调和平均）
+        \draw[bkelevenCoral,line width=2.1pt] (M) -- (N);
+        \draw[bkelevenSky,line width=2.4pt] (P) -- (N);
+        % 圆心与关键点
+        \fill[bkelevenCream] (O) circle (2bp);
+        \fill[bkelevenCoral] (M) circle (1.9bp);
+        \fill[bkelevenCream] (N) circle (2.1bp);
+        % 标注
+        \node[text=bkelevenCoral,font=\fontsize{11bp}{12bp}\selectfont] at (57,47)
+          {$G$};
+        \node[text=bkelevenSky,font=\fontsize{11bp}{12bp}\selectfont] at (35,53)
+          {$H$};
+        \draw[bkelevenGold,line width=0.5pt] (-4,38) -- (18,38);
+        \node[text=bkelevenGold,font=\fontsize{11bp}{12bp}\selectfont] at (-12,38)
+          {$A$};
+        \node[text=bkelevenCream,font=\fontsize{10bp}{12bp}\selectfont] at (-25,-14)
+          {$a$};
+        \node[text=bkelevenCream,font=\fontsize{10bp}{12bp}\selectfont] at (70,-14)
+          {$b$};
+        \node[text=bkelevenCream,font=\fontsize{9bp}{11bp}\selectfont] at (-9,-12)
+          {$O$};
+      \end{scope}
+
+      % 底部均值不等式展开式
+      \node[text=bkelevenCream,font=\fontsize{11.5bp}{15bp}\selectfont] at (184.25,124)
+        {$\dfrac{2ab}{a+b}\le\sqrt{ab}\le\dfrac{a+b}{2}\quad(a>0,\ b>0)$};
+
+      % 出版社
+      \draw[bkelevenGold,line width=0.5pt] (74,54) -- (110,54);
+      \draw[bkelevenGold,line width=0.5pt] (258.5,54) -- (294.5,54);
+      \node[text=bkelevenCream,font=\heiti\fontsize{12bp}{16bp}\selectfont] at (184.25,54)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+\makezxswtitlepage{不等式的证明}{吴承鄫\quad 李绍宗}{上海教育出版社}
+
+% 版权页（原书 PDF 第 2 页）
+\thispagestyle{empty}%
+\vspace*{14mm}\par
+\begingroup
+\setlength{\parindent}{0pt}%
+\begin{center}
+{\zhsong\fontsize{9.5bp}{15bp}\selectfont 责任编辑\quad 冯\quad 贤\par}
+{\zhsong\fontsize{9.5bp}{15bp}\selectfont 封面设计\quad 范一辛\par}
+\end{center}
+\vspace*{60mm}\par
+\begin{center}
+{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont 中学生文库\qquad 不等式的证明\par}
+\vspace{2mm}
+{\zhsong\fontsize{10bp}{14bp}\selectfont 吴承鄫\quad 李绍宗\par}
+\vspace{2mm}
+{\rule{0.94\textwidth}{1.2pt}}\par
+\vspace{3bp}
+{\zhsong\fontsize{9.5bp}{14bp}\selectfont 上海教育出版社出版发行\par}
+{\zhsong\fontsize{9bp}{13bp}\selectfont （上海永福路123号）\par}
+\vspace{1.5mm}
+{\zhsong\fontsize{8.8bp}{13bp}\selectfont 各地新华书店经销\quad 江苏海安印刷二厂印刷\par}
+{\fontsize{8.5bp}{13bp}\selectfont 开本 $787\times1092$ $1/32$\quad 印张 $5.375$\quad 插页 $2$\quad 字数 $100{,}000$\par}
+{\fontsize{8.5bp}{13bp}\selectfont 1987年3月第1版\quad 1987年3月第1次印刷\par}
+{\fontsize{8.5bp}{13bp}\selectfont 印数 $1$—$15{,}600$ 本\par}
+\vspace{2mm}
+{\rule{0.94\textwidth}{1.2pt}}\par
+\vspace{3bp}
+{\fontsize{9bp}{14bp}\selectfont 统一书号：7150$\cdot$3865\qquad 定价：0.75元\par}
+\end{center}
+\endgroup
+
+\zxswfrontmatter
+
+\zxswfrontsec{前\quad 言}
+
+在现实生活中有时会讨论这样的问题：用长度分别是 $a$、$b$、$c$ 的铁丝各十二根，可以焊接成棱长分别是 $a$、$b$、$c$ 的正方体各一个，也可以焊接成三个相同的长方体，使它们的长、宽、高分别等于 $a$、$b$、$c$。若 $a$、$b$、$c$ 互不相等，试问是三个正方体的体积之和大，还是三个长方体的体积之和大？是三个正方体的表面积之和大，还是三个长方体的表面积之和大？
+
+这个问题，通过体、面积计算，归结为在给定的条件下分别证明不等式
+\begin{gather*}
+a^{3}+b^{3}+c^{3}>3abc;\\
+6(a^{2}+b^{2}+c^{2})>6(ab+bc+ac)
+\end{gather*}
+成立的问题。
+
+又如，无理数 $e$ 被定义为数列 $\left\{a_{n}=\left(1+\dfrac{1}{n}\right)^{n}\right\}$ 的极限，即 $e=\lim\limits_{n\to\infty}\left(1+\dfrac{1}{n}\right)^{n}$。为了证明这个数列极限的存在，就需要用证明不等式的方法来证明数列递增而有界，从而断定极限存在。
+
+和不等式证明有密切联系的还有平均数。其中象算术平均数、几何平均数等在日常生活、工作中都会接触到，例如，学校中最常用的“平均分数”就是各种分数的算术平均数。在统计学中也经常用到幂平均、加权平均和加权幂平均数等。例如考试质量分析就常用二次幂平均数 $\sqrt{\dfrac{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}{n}}$。这些平均数之间存在的不等关系需要证明。
+
+本书将对不等式证明的理论依据和思想方法作一些探索，介绍一些常用的证题思路和技巧，并且还提供一些深入研究不等式证明的有关知识。本书对希望进一步钻研不等式证明的读者有所裨益。
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>> PDF p005
+% PART_END_P5

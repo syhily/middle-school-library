@@ -1,0 +1,693 @@
+% <<<PART_START>>> book=23 part=part_05 pdf=98-120
+
+\zxswsec{四、综合题与杂题}
+
+知识固然不可缺，但能力更重要；会记固然要紧，但会想更不可少。我们当然要学会并记住一些具体的基础的知识，并达到熟练运用的地步，因为只有“熟”，才能有“巧”。但更要讲究学习方法，提高能力，其中包括养成合理的考虑问题和处理问题的习惯。这一章我们想通过一些综合运用前面知识的题目，帮助读者培养分析、综合问题和解决问题的能力。
+
+[例 1] 求方程的实数解：
+\[ x^{2}+2x\sin(xy)+1=0. \]
+
+\textbf{解} \quad $\because\ [x+\sin(xy)]^{2}+\cos^{2}(xy)=0.$
+
+$\therefore\ \cos(xy)=0,\quad x=-\sin(xy).$
+
+从 $\cos(xy)=0$，得
+\[ xy=n\pi+\frac{\pi}{2}. \]
+
+于是 \quad $x=-\sin(xy)=-\sin\left(n\pi+\dfrac{\pi}{2}\right)=(-1)^{n+1}.$
+\[ y=(-1)^{n+1}\left(n\pi+\frac{\pi}{2}\right).\quad (n=0,\ \pm 1,\ \cdots) \]
+
+[例 2] $M$ 是 $\triangle ABC$ 的一边 $AB$ 上的任意点，$r_{1}$、$r_{2}$、$r$ 分别是 $\triangle AMC$、$\triangle BMC$、$\triangle ABC$ 的内切圆半径，$q_{1}$、$q_{2}$、$q$ 分别是这些三角形在 $\angle ACB$ 内的傍切圆半径，求证
+\[ \frac{r_{1}r_{2}}{q_{1}\cdot q_{2}}=\frac{r}{q}. \]
+
+\textbf{证明} \quad $\because\ \dfrac{r}{s-c}=\tg\dfrac{C}{2}=\dfrac{q}{s}.$
+
+\begin{align*}
+\therefore\ \frac{r}{q}&=\frac{s-c}{s}=\frac{r^{2}}{(s-a)(s-b)}=\tg\frac{A}{2}\tg\frac{B}{2}\\
+&=\tg\frac{A}{2}\tg\frac{1}{2}\angle AMC\cdot\tg\frac{B}{2}\tg\frac{1}{2}\angle BMC.
+\end{align*}
+
+再用上述论证过程，知
+\begin{gather*}
+\tg\frac{A}{2}\tg\frac{1}{2}\angle AMC=\frac{r_{1}}{q_{1}},\\
+\tg\frac{B}{2}\tg\frac{1}{2}\angle BMC=\frac{r_{2}}{q_{2}},\\
+\therefore\ \frac{r}{q}=\frac{r_{1}}{q_{1}}\cdot\frac{r_{2}}{q_{2}}.
+\end{gather*}
+
+[例 3] $\triangle ABC$ 中外心为 $O$，内心为 $I$（图 4.1），求证 $OI^{2}=R^{2}-2Rr$.
+
+\textbf{证明} \quad 在 $\triangle OBI$ 中，$OB=R$，$IB=\dfrac{r}{\sin\dfrac{B}{2}}$.
+
+\begin{align*}
+\angle OBI&=\frac{B}{2}-\left(\frac{\pi}{2}-A\right)\\
+&=\frac{A-C}{2}.
+\end{align*}
+
+\zxswfig{0.42}{figures/part05_p099_fig41.png}{图 4.1}
+
+\begin{align*}
+OI^{2}&=R^{2}+\frac{r^{2}}{\sin^{2}\dfrac{B}{2}}-\frac{2Rr}{\sin\dfrac{B}{2}}\cos\frac{A-C}{2}\\
+&=R^{2}-2Rr\left[\frac{\cos\dfrac{A-C}{2}}{\sin\dfrac{B}{2}}-\frac{r}{2R\sin^{2}\dfrac{B}{2}}\right].
+\end{align*}
+
+现只要证 $[\ ]$ 中为 $1$。为了化去 $\dfrac{r}{R}$，由练习题四，9，
+\begin{align*}
+[\ ]&=\frac{\cos\dfrac{A-C}{2}}{\sin\dfrac{B}{2}}-\frac{2\sin\dfrac{A}{2}\sin\dfrac{C}{2}}{\sin\dfrac{B}{2}}\\
+&=\frac{\cos\dfrac{A}{2}\cos\dfrac{C}{2}-\sin\dfrac{A}{2}\sin\dfrac{C}{2}}{\sin\dfrac{B}{2}}
+=\frac{\cos\dfrac{A+C}{2}}{\sin\dfrac{B}{2}}=1.
+\end{align*}
+
+本题先抓住有关 $OI$、$R$、$r$ 的可解三角形是自然的思路。注意，本例结果顺便指出了 $R\geqslant 2r$.
+
+[例 4] 锐角三角形 $ABC$ 中垂心为 $H$（图 4.2），求证
+\[ a\cdot BH\cdot CH+b\cdot CH\cdot AH+c\cdot AH\cdot BH=abc. \]
+
+\zxswfig{0.42}{figures/loc_p0100_543_342.png}{图 4.2}
+
+\textbf{证明一} \quad $\dfrac{a}{AH}+\dfrac{b}{BH}+\dfrac{c}{CH}$
+\begin{align*}
+&=\frac{a}{2R'\sin\left(\dfrac{\pi}{2}-A\right)}+\frac{b}{BH}+\frac{c}{CH}\\
+&=\frac{a}{\dfrac{b}{\sin(\pi-B)}\cos A}+\frac{b}{BH}+\frac{c}{CH}\\
+&=\frac{a}{2R\cos A}+\frac{b}{BH}+\frac{c}{CH}\\
+&=\tg A+\tg B+\tg C=\tg A\tg B\tg C\\
+&=\frac{a}{AH}\cdot\frac{b}{BH}\cdot\frac{c}{CH},
+\end{align*}
+
+去分母即得证。
+
+\textbf{证明二} \quad $abc=4R\triangle=4R(\triangle BHC+\triangle CHA+\triangle AHB)$
+\begin{align*}
+&=4R\left[\frac{1}{2}BH\cdot HC\sin(\pi-A)\right.\\
+&\quad\left.+\frac{1}{2}CH\cdot AH\sin(\pi-B)\right.\\
+&\quad\left.+\frac{1}{2}AH\cdot HB\sin(\pi-C)\right]\\
+&=2R\sin A\cdot BH\cdot HC+2R\sin B\cdot CH\cdot HA\\
+&\quad +2R\cdot AH\cdot HB
+\end{align*}
+即为原式左边。
+
+[例 5] $\triangle ABC$ 内切圆 $O$ 切 $BC$ 于 $D$，$DF$ 是直径，$AF$ 交 $BC$ 于 $E$，求证 $BE=DC$.
+
+\textbf{证明} \quad $\angle AOF=\dfrac{\pi}{2}-B-\dfrac{A}{2}=\dfrac{C-B}{2}$,
+
+\zxswfig{0.44}{figures/part05_p101_fig43.png}{图 4.3}
+
+令 \quad $\angle EFD=\alpha$，则 $\triangle AOF$ 中，
+\[ \frac{r}{\sin\left(\alpha-\dfrac{C-B}{2}\right)}=\frac{AO}{\sin\alpha}
+=\frac{r}{\sin\alpha\cos\dfrac{B+C}{2}}. \]
+\begin{align*}
+\therefore\quad \sin\alpha\cos\frac{B+C}{2}
+&=\sin\left(\alpha-\frac{C-B}{2}\right)\\
+&=\sin\alpha\cos\frac{C-B}{2}-\cos\alpha\sin\frac{C-B}{2}.
+\end{align*}
+\begin{align*}
+\therefore\quad \ctg\alpha
+&=\frac{\cos\dfrac{C-B}{2}-\cos\dfrac{B+C}{2}}{\sin\dfrac{C-B}{2}},\\
+\therefore\quad \frac{2r}{ED}
+&=\ctg\alpha=\frac{\cos\dfrac{C-B}{2}-\cos\dfrac{C+B}{2}}{\sin\dfrac{C-B}{2}}\\
+&=\frac{2\sin\dfrac{B}{2}\sin\dfrac{C}{2}}{\sin\dfrac{C-B}{2}}\cdot\frac{\sin\dfrac{A}{2}}{\sin\dfrac{A}{2}}\\
+&=\frac{r}{R\cdot 2\sin\dfrac{C-B}{2}\cos\dfrac{C+B}{2}}\quad\text{（练习题四，9）}\\
+&=\frac{2r}{2R(\sin C-\sin B)}=\frac{2r}{c-b},
+\end{align*}
+\[
+\therefore\ ED=c-b.
+\]
+\[
+\therefore\ BE=BD-ED=s-b-(c-b)=s-c=CD.
+\]
+
+注意，$CD$、$BD$ 可转为用 $a$、$b$、$c$ 表出，要把 $BE$ 用 $a$、$b$、$c$ 表出，只要把 $ED$ 用 $a$、$b$、$c$ 表出，通过直径 $DF$ 先把 $ED$ 转到 $\alpha$，通过 $\triangle AOF$ 把 $\alpha$ 转到 $A$、$B$、$C$，再由正弦定理把 $A$、$B$、$C$ 转到 $a$、$b$、$c$，即可。
+
+[例 6] $\triangle ABC$ 中，
+\[ \cos^{3}x+\cos(x+A)\cos(x+B)\cos(x+C)=0, \]
+求证 \quad $\tg x=\ctg A+\ctg B+\ctg C$.
+
+\textbf{证明} \quad $2\cos^{3}x+[\cos(A-B)$
+\[ \left.+\cos(2x+A+B)\right]\cos(x+C)=0. \]
+\begin{align*}
+&4\cos^{3}x+\cos(x+A-B+C)+\cos(x-A+B+C)\\
+&\quad+\cos(x+A+B-C)+\cos(3x+\pi)=0.
+\end{align*}
+\begin{align*}
+3\cos x&=4\cos^{3}x-\cos 3x\\
+&=\cos(x-2A)+\cos(x-2B)+\cos(x-2C)\\
+&=\cos x(\cos 2A+\cos 2B+\cos 2C)\\
+&\quad+\sin x(\sin 2A+\sin 2B+\sin 2C)\\
+&=\cos x(-1-4\cos A\cos B\cos C)\\
+&\quad+\sin x\cdot 4\sin A\sin B\sin C\quad\text{（练习题一，4）}
+\end{align*}
+\begin{gather*}
+\therefore\ \cos x(1+\cos A\cos B\cos C)\\
+=\sin x\cdot\sin A\sin B\sin C.
+\end{gather*}
+\begin{align*}
+\therefore\ \tg x&=\frac{1+\cos A\cos B\cos C}{\sin A\sin B\sin C}\\
+&=\frac{\sin^{2}A+\sin^{2}B+\sin^{2}C}{2\sin A\sin B\sin C}\quad\text{（练习题三，4）}\\
+&=\frac{1}{2}\left[\frac{\sin(B+C)}{\sin B\sin C}+\frac{\sin(C+A)}{\sin C\sin A}
++\frac{\sin(A+B)}{\sin A\sin B}\right]\\
+&=\frac{1}{2}[\ctg B+\ctg C+\ctg C+\ctg A+\ctg A+\ctg B]\\
+&=\ctg A+\ctg B+\ctg C.
+\end{align*}
+
+已知条件较繁复，$x$ 与 $A$、$B$、$C$ 混合在一起；欲证结论则较简单，$x$ 与 $A$、$B$、$C$ 是分离开的。一般说证明时总是从繁到简，从已知条件里先把 $x$ 分离出来再说。
+
+[例 7] $\triangle ABC$ 中，若 $C=\dfrac{\pi}{2}$，$D$ 在 $AB$ 边上，$\triangle ADC$、$\triangle BDC$ 内径相等（图 4.4），求证 $\triangle ABC=CD^{2}$.
+
+\zxswfig{0.58}{figures/part05_p103_fig44.png}{图 4.4}
+
+\textbf{证明} \quad 令 $\triangle ADC$、$\triangle BDC$ 内心为 $O_{1}$、$O_{2}$，则 $AO_{1}$ 与 $BO_{2}$ 交点 $O$ 是 $\triangle ABC$ 内心。$O$，$O_{1}$，$O_{2}$ 在 $AB$ 上的射影为 $E$，$E_{1}$，$E_{2}$。$CD=x$，$AD=y$.
+\begin{align*}
+\frac{y+b-x}{b+c-a}&=\frac{AE_{1}}{AE}=\frac{O_{1}E_{1}}{OE}=\frac{O_{2}E_{2}}{OE}=\frac{BE_{2}}{BE}\\
+&=\frac{a+c-y-x}{a+c-b}=\frac{a+b+c-2x}{2c}.
+\end{align*}
+
+去分母整理得
+\[ (a-b)x=cy-b^{2}, \tag{①} \]
+又 \quad $\dfrac{x+y+b}{x+c-y+a}=\dfrac{\triangle ADC}{\triangle BDC}\quad(\triangle=rs)$
+\[ =\frac{y}{c-y}\quad\left(\triangle=\frac{1}{2}ah_{a}\right), \]
+
+去分母整理得
+\[ y=\frac{cx+bc}{2x+a+b}, \tag{②} \]
+
+代入①得
+\begin{align*}
+(a-b)x&=\frac{(a^{2}+b^{2})(x+b)}{2x+a+b}-b^{2}.\\
+\therefore\quad &2(a-b)x^{2}+(a^{2}-b^{2})x\\
+&=(a^{2}+b^{2})x+a^{2}b+b^{3}-2b^{2}x-ab^{2}-b^{3},\\
+\therefore\quad &2(a-b)x^{2}=ab(a-b),
+\end{align*}
+
+当 $a=b$，显然 $x^{2}=\triangle ABC$.
+
+当 $a\neq b$，\quad $x^{2}=\dfrac{1}{2}ab=\triangle ABC$.
+
+[例 8] 在 $\triangle ABC$ 外作等腰直角 $\triangle ABA'$、$\triangle ACA''$，
+\[ \angle ABA'=\angle ACA''=\frac{\pi}{2}, \]
+$M$ 是 $A'A''$ 中点，求证
+\[ MB=MC,\quad \angle BMC=\frac{\pi}{2}. \]
+
+\textbf{证明} \quad 令 $A'$、$M$、$A''$ 在直线 $BC$ 上的射影 $A_{1}$、$O$、$A_{2}$.
+
+\zxswfig{0.62}{figures/part05_p105_fig45.png}{图 4.5}
+
+\begin{gather*}
+A_{1}B=c\sin B=b\sin C=A_{2}C,\\
+\therefore\quad BO=OC,\quad (\because\ A_{1}O=A_{2}O)
+\end{gather*}
+\begin{align*}
+\therefore\ MO&=\frac{1}{2}(A'A_{1}+A''A_{2})\\
+&=\frac{1}{2}(c\cos B+b\cos C)=\frac{a}{2}.
+\end{align*}
+\[ \therefore\quad MB=MC,\quad \angle BMC=\frac{\pi}{2}. \]
+
+[例 9] 在四边形 $ABCD$ 中，令
+\[ AB=a,\quad BC=b,\quad CD=c,\quad DA=d, \]
+面积 $S$，且
+\begin{align}
+a+c&=b+d, \tag{①}\\
+A+C&=B+D, \tag{②}\\
+S^{2}&=abcd, \tag{③}
+\end{align}
+
+\textbf{证明} \quad (1) 由 ①，
+\[ a^{2}+b^{2}-2ab=c^{2}+d^{2}-2cd, \]
+由 ② 及余弦定理，
+\[ a^{2}+b^{2}-2ab\cos B=c^{2}+d^{2}+2cd\cos B. \]
+
+两式相减得
+\[ ab(1-\cos B)=cd(1+\cos B). \]
+\begin{gather*}
+\therefore\quad ab\sin^{2}B=cd(1+\cos B)^{2},\\
+cd\sin^{2}B=ab(1-\cos B)^{2}.
+\end{gather*}
+\begin{align*}
+\therefore\ 4S^{2}&=[(ab+cd)\sin B]^{2}\\
+&=ab\cdot ab\sin^{2}B+cd\cdot cd\sin^{2}B+2abcd\sin^{2}B\\
+&=abcd(1+\cos B)^{2}+abcd(1-\cos B)^{2}\\
+&\quad +2abcd\sin^{2}B=4abcd.
+\end{align*}
+
+得证 (1)。
+
+(2) 由 ①
+\[ a^{2}+b^{2}-2ab=c^{2}+d^{2}-2cd, \]
+由余弦定理，
+\[ a^{2}+b^{2}-2ab\cos B=c^{2}+d^{2}-2cd\cos D, \]
+
+两式相减得
+\[ ab(1-\cos B)=cd(1-\cos D), \]
+\begin{gather*}
+\therefore\quad ab\sin^{2}B=cd(1-\cos D)(1+\cos B),\\
+cd\sin^{2}D=ab(1-\cos B)(1+\cos D).
+\end{gather*}
+\begin{align*}
+\therefore\ 4abcd&=(2S)^{2}\\
+&=(ab\sin B+cd\sin D)^{2}\\
+&=ab\cdot ab\sin^{2}B+cd\cdot cd\sin^{2}D\\
+&\quad +2abcd\sin B\sin D\\
+&=abcd[(1-\cos D)(1+\cos B)\\
+&\quad +(1-\cos B)(1+\cos D)+2\sin B\sin D]\\
+&=abcd[2-2\cos(B+D)],
+\end{align*}
+\begin{gather*}
+\therefore\ 4=2-2\cos(B+D),\\
+\therefore\ B+D=\pi,
+\end{gather*}
+
+得证 (2)。
+
+(3) 由 ② 及余弦定理，
+\[ a^{2}+b^{2}-2ab\cos B=c^{2}+d^{2}+2cd\cos B. \]
+即
+\[ 2(ab+cd)\cos B=a^{2}+b^{2}-c^{2}-d^{2}, \tag{②'} \]
+
+由 ③，$4abcd=(2S)^{2}=(ab+cd)^{2}\sin^{2}B.$
+\[ \begin{gathered}
+\therefore\ (ab-cd)^{2}=(ab+cd)^{2}\cos^{2}B.\\
+\therefore\ (ab+cd)\cos B=\pm(ab-cd),
+\end{gathered} \tag{③'} \]
+
+由 ②'、③' \quad $a^{2}+b^{2}-c^{2}-d^{2}=\pm 2(ab-cd),$
+
+即 \quad $(a-b)^{2}=(c-d)^{2}$ 或 $(a+b)^{2}=(c+d)^{2},$
+
+即 \quad $a-b=c-d$ 或 $a-b=d-c$ 或 $a+b=c+d$
+
+得证 (3)。
+
+(1)、(2) 可并为：若 ①，则 ② $\Longleftrightarrow$ ③，即一切圆的外切四边形是内接四边形的充要条件是它的面积的平方等于四边之积。Howard Eves (1972, 1976) 把这个美丽的结果归功于公元 660 年的 Brahmagupta. (3) 指出，Brahmagupta 定理中的“外切”与“内接”不能换位。
+
+[例 10] 正方体 $ABCD-A'B'C'D'$ 中棱长为 $a$，$BD$ 与 $CD'$ 之距为 $d$，求证
+\[ d=\frac{a}{\sqrt{3}}. \]
+
+\textbf{证明} \quad 取 $CD$ 中点 $G$，$AG$ 交 $BD$ 于 $E$，$C'G$ 交 $CD'$ 于 $F$，$E$、$F$ 是 $\triangle ACD$，$\triangle C'CD$ 重心（图 4.6）。
+
+\[ AG=C'G=\frac{\sqrt{5}}{2}a, \]
+（中线长公式）
+
+\zxswfig{0.44}{figures/part05_p107_fig46.png}{图 4.6}
+
+\begin{gather*}
+GE=\frac{1}{3}AG=GF.\\
+EF\parallel AC',\quad EF=\frac{1}{3}AC'=\frac{a}{\sqrt{3}}.\\
+ED=\frac{2}{3}OD=\frac{\sqrt{2}}{3}a.\\
+FD=AE=\frac{2}{3}AG=\frac{\sqrt{5}}{3}a.
+\end{gather*}
+\begin{gather*}
+\therefore\ ED^{2}+EF^{2}=\frac{5}{9}a^{2}=FD^{2},\\
+\therefore\ ED\perp EF.\\
+FC^{2}+FE^{2}=ED^{2}+EF^{2}=FD^{2}=CE^{2}.\\
+\therefore\ FE\perp FC.\\
+\therefore\ d=EF=\frac{a}{\sqrt{3}}.
+\end{gather*}
+
+[例 11] [莫莱 (Morley) 定理] 如图，外径为 $R$ 的 $\triangle ABC$ 三个角的三等分线交成 $\triangle DEF$（图 4.7），求证
+\begin{align*}
+DE&=EF=FD\\
+&=8R\sin\frac{A}{3}\sin\frac{B}{3}\sin\frac{C}{3}.
+\end{align*}
+
+\textbf{证明} \quad 不妨令 $2R=1$，
+
+\zxswfig{0.42}{figures/part05_p108_fig47.png}{图 4.7}
+
+\begin{align*}
+AF&=\frac{\sin C\sin\dfrac{B}{3}}{\sin\dfrac{A+B}{3}}\\
+&=\left(3-4\sin^{2}\frac{A+B}{3}\right)\sin\frac{B}{3}\\
+&=\left(4\cos^{2}\frac{A+B}{3}-1\right)\sin\frac{B}{3}\\
+&=4\left(\cos^{2}\frac{A+B}{3}-\cos^{2}\frac{\pi}{3}\right)\sin\frac{B}{3}\\
+&=4\sin\frac{\pi+A+B}{3}\sin\frac{\pi-A-B}{3}\sin\frac{B}{3}
+\end{align*}
+（“平方差”公式）
+\[ =4\sin\frac{\pi+C}{3}\sin\frac{B}{3}\sin\frac{C}{3}, \]
+
+同理 \quad $AE=4\sin\dfrac{\pi+B}{3}\sin\dfrac{B}{3}\sin\dfrac{C}{3},$
+
+\begin{align*}
+\therefore\ EF^{2}&=AE^{2}+AF^{2}-2AE\cdot AF\cos\frac{A}{3}\\
+&=16\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[\sin^{2}\frac{\pi+B}{3}
++\sin^{2}\frac{\pi+C}{3}\right.\\
+&\quad\left.-2\sin\frac{\pi+B}{3}\sin\frac{\pi+C}{3}\cos\frac{A}{3}\right]\\
+&=8\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[1-\cos\frac{2\pi+2B}{3}
++1-\cos\frac{2\pi+2C}{3}\right.\\
+&\quad\left.-2\left(\cos\frac{B-C}{3}-\cos\frac{2\pi+B+C}{3}\right)\cos\frac{A}{3}\right]\\
+&=16\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[1-\cos\frac{2\pi+B+C}{3}\cos\frac{B-C}{3}\right.\\
+&\quad\left.-\cos\frac{B-C}{3}\cos\frac{A}{3}+\cos\frac{2\pi+B+C}{3}\cos\frac{A}{3}\right]\\
+&=16\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[1+\cos\frac{A}{3}\cos\frac{B-C}{3}\right.\\
+&\quad\left.-\cos\frac{B-C}{3}\cos\frac{A}{3}-\cos^{2}\frac{A}{3}\right]\\
+&=16\sin^{2}\frac{A}{3}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}.
+\end{align*}
+\[ \therefore\ EF=4\sin\frac{A}{3}\sin\frac{B}{3}\sin\frac{C}{3}
+=8R\sin\frac{A}{3}\sin\frac{B}{3}\sin\frac{C}{3}. \]
+
+同理 \quad $DE=DF=8R\sin\dfrac{A}{3}\sin\dfrac{B}{3}\sin\dfrac{C}{3}.$
+
+在题目中除要求证 $DE=EF=FD$ 之外，还要求证
+\[ FD=8R\sin\frac{A}{3}\sin\frac{B}{3}\sin\frac{C}{3}, \]
+
+这本身就是一个提示：我们应该用计算法证 $\triangle DEF$ 是正三角形。没有这个提示，也要想到 $EF$ 应该是 $\triangle ABC$ 的元素的对称式。
+
+[例 12] $\odot O$ 的直径是 $AB$，$\triangle ABC$ 是正三角形，$D$ 在 $AB$ 边上，$AD=\dfrac{2}{n}AB$（$n$ 为某常数），直线 $CD$ 交 $\odot O$ 于 $E$，$\angle AOE=\alpha$（图 4.8），求证
+\[ \tg\alpha=\frac{\sqrt{n^{2}+16n-32}-n}{n-4}\cdot\frac{\sqrt{3}}{2}. \]
+
+\zxswfig{0.34}{figures/loc_p0110_545_295.png}{图 4.8}
+
+\textbf{证明} \quad 令 $AB=2$，$OD=1-\dfrac{4}{n}=k$，作 $EF\perp AB$ 于 $F$，
+\begin{align*}
+\cos\alpha&=OD+DF=OD+EF\ctg D\\
+&=OD+EF\cdot\frac{OD}{\sqrt{3}}=k\left(1+\frac{\sin\alpha}{\sqrt{3}}\right),
+\end{align*}
+\begin{gather*}
+\sqrt{3}\cos\alpha-k\sin\alpha=\sqrt{3}k,\\
+\frac{\sqrt{3}}{\sqrt{1+\tg^{2}\alpha}}-\frac{k\tg\alpha}{\sqrt{1+\tg^{2}\alpha}}=\sqrt{3}k,\\
+3-2\sqrt{3}k\tg\alpha+k^{2}\tg^{2}\alpha=3k^{2}(1+\tg^{2}\alpha),\\
+2k^{2}\tg^{2}\alpha+2\sqrt{3}k\tg\alpha+3k^{2}-3=0.
+\end{gather*}
+\[ \tg\alpha=\frac{\sqrt{3}}{2}\cdot\frac{\sqrt{3-2k^{2}}-1}{k} \]
+即原式右。
+
+从下表可以看出，$\alpha$ 与 $\dfrac{360^{\circ}}{n}$ 的误差并不大，因此，这个例子提供了一个近似等分圆周法。
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$n$ & $3$ & $4$ & $5$ & $6$ & $7$ & $8$ & $10$ \\ \hline
+$\dfrac{360^{\circ}}{n}$ & $120^{\circ}$ & $90^{\circ}$ & $72^{\circ}$ & $60^{\circ}$ & $51^{\circ}26'$ & $45^{\circ}$ & $36^{\circ}$ \\ \hline
+$\overset{\frown}{AOE}$ & $120^{\circ}$ & $90^{\circ}$ & $71^{\circ}57'$ & $60^{\circ}$ & $51^{\circ}31'$ & $45^{\circ}11'$ & $36^{\circ}21'$ \\ \hline
+误差 \% & $0$ & $0$ & $0.07$ & $0$ & $0.16$ & $0.41$ & $0.97$ \\ \hline
+\end{tabular}
+\end{zxswsmalltable}
+
+[例 13] 四边形 $ABCD$ 中，$AB$ 交 $DC$ 于 $P$ 且 $\angle ACB=\angle ADB=\angle P$，设 $PC=a$，$CD=b$，$PB=y$，$BA=x$（图 4.9），求证
+\begin{align*}
+(1)\quad x&=\left(a+\frac{b}{2}\right)\sec P-\frac{2a(a+b)}{2a+b}\cos P,\\
+(2)\quad y&=\frac{2a(a+b)}{2a+b}\cos\theta.
+\end{align*}
+
+\textbf{证明} \quad $A$、$B$、$C$、$D$ 共圆，
+\[ y(x+y)=a(a+b), \tag{①} \]
+
+令 \quad $AC=z$，$\angle PAC=\alpha$，
+\[ \frac{z}{x+y}=\frac{\sin P}{\sin(\alpha+P)}=\frac{x}{z}, \]
+\[ x(x+y)=z^{2}=a^{2}+(x+y)^{2}-2a(x+y)\cos P, \tag{②} \]
+①+②：
+\[ x+y=\frac{2a+b}{2\cos P}, \tag{③} \]
+
+代入 ① 得结论 (2)。由 $x=(x+y)-y$ 得 (1)。
+
+\zxswfigpair{figures/part05_p112_fig49.png}{图 4.9}{figures/part05_p112_fig410.png}{图 4.10}
+
+[例 14] $\triangle ABC$ 中若 $C=\dfrac{\pi}{2}$，$CD$ 是中线，$DE=CD$，$EM\perp AB$ 于 $M$，$EN\perp DC$ 于 $N$（图 4.10），求证
+\[ MN=\frac{AC\cdot CB}{AB}. \]
+
+\textbf{证明} \quad 令 $\angle ADE=x$，$\angle ADC=\theta$，$AB=2R$，
+
+则 \quad $AB\cdot MN=2R\cdot MN$
+\begin{align*}
+&=2(ME\cdot DN+MD\cdot EN)\quad\text{（托勒密定理）}\\
+&=2[R\sin x\cdot R\cos(\theta-x)+R\cos x\cdot R\sin(\theta-x)]\\
+&=2R^{2}\sin\theta=2S_{\triangle ABC}=AC\cdot BD.
+\end{align*}
+
+[例 15] 求证：若 $P$ 在矩形 $ABCD$ 外（图 4.11），
+\[ \angle APB=\frac{\pi}{2},\quad AB=\sqrt{2}AD, \]
+$PC$、$PD$ 交 $AB$ 于 $E$、$F$，则
+\[ AE^{2}+BF^{2}=AB^{2} \]
+
+\zxswfig{0.38}{figures/part05_p112_fig411.png}{图 4.11}
+
+\textbf{证明} \quad 令 $AD=1$，$P$ 距 $AD$、$DC$ 为 $a$、$b$，则
+\begin{gather*}
+(b-1)^{2}=a(\sqrt{2}-a).\\
+\left(\because\ \angle APB=\frac{\pi}{2}\right).
+\end{gather*}
+\[ \frac{1}{AF}=\tg\alpha=\frac{b}{a},\quad AF=\frac{a}{b},\quad b=\sqrt{a(\sqrt{2}-a)}+1. \]
+\begin{gather*}
+BF=\sqrt{2}-\frac{a}{b}=\frac{\sqrt{2a(\sqrt{2}-a)}-a+\sqrt{2}}{\sqrt{a(\sqrt{2}-a)}+1}.\\
+\frac{1}{\sqrt{2}-AE}=\tg\beta=\frac{b}{\sqrt{2}-a},
+\end{gather*}
+\begin{align*}
+AE&=\sqrt{2}+\frac{a}{b}-\frac{\sqrt{2}}{b}=\frac{\sqrt{2a(\sqrt{2}-a)}+a}{\sqrt{a(\sqrt{2}-a)}+1}
+\end{align*}
+\begin{align*}
+b^{2}(AE^{2}+BF^{2})&=(\sqrt{2a(\sqrt{2}-a)}+a)^{2}\\
+&\quad +(\sqrt{2a(\sqrt{2}-a)}-a)^{2}\\
+&\quad +2\sqrt{2}(\sqrt{2a(\sqrt{2}-a)}-a)+2\\
+&=4a(\sqrt{2}-a)+2a^{2}+4\sqrt{a(\sqrt{2}-a)}-2\sqrt{2}a+2\\
+&=2\sqrt{2}a-2a^{2}+4\sqrt{a(\sqrt{2}-a)}+2\\
+&=2[a(\sqrt{2}-a)+2\sqrt{a(\sqrt{2}-a)}+1]\\
+&=2(\sqrt{a(\sqrt{2}-a)}+1)^{2}=2b^{2}.
+\end{align*}
+\[ \therefore\ AE^{2}+BF^{2}=2=AB^{2}. \]
+
+[例 16] $P$ 在 $\triangle ABC$ 内，$AB=AC$，$P$ 在 $BC$、$CA$、$AB$ 上的射影为 $D$、$E$、$F$，$BC$ 上的高为 $h$，$\triangle BPC$ 的外心 $O$，$BC$ 中点为 $M$（图 4.12），$PD^{2}=PE\cdot PF$，$PD+PF=PE$，求证：
+\begin{gather*}
+(1)\ \angle BPC=\angle A+\angle B;\quad
+(2)\ OP=h\frac{\sin\dfrac{A}{2}}{\cos^{2}\dfrac{A}{2}};\\
+(3)\ \angle OBA=\frac{\pi}{2};\quad
+(4)\ OA=\frac{h}{\cos^{2}\dfrac{A}{2}};
+\end{gather*}
+
+\begin{gather*}
+(5)\ PD=\frac{2h\sin\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}};\\
+(6)\ DM=\frac{h\tg\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}}.
+\end{gather*}
+
+\zxswfig{0.36}{figures/part05_p114_fig412.png}{图 4.12}
+
+\textbf{证明} \quad $\because\ PD^{2}=PE\cdot PF$，
+
+如图令 $\alpha$、$\beta$、$\alpha'$、$\beta'$.
+\begin{gather*}
+\alpha+\beta=\alpha'+\beta'=\angle C,\quad (*)\\
+\therefore\ \alpha'-\beta=\alpha-\beta',\quad (**)
+\end{gather*}
+\begin{gather*}
+PB\sin\beta\cdot PC\sin\alpha'\\
+=PC\sin\beta'\cdot PB\sin\alpha,\\
+\therefore\ \sin\alpha\sin\beta'=\sin\alpha'\sin\beta,\\
+\therefore\ \cos(\alpha-\beta')-\cos(\alpha+\beta')\\
+=\cos(\alpha'-\beta)-\cos(\alpha'+\beta),
+\end{gather*}
+
+由 (**) 有
+\begin{gather*}
+\cos(\alpha+\beta')=\cos(\alpha'+\beta).\\
+\therefore\ \alpha+\beta'=\alpha'+\beta,
+\end{gather*}
+
+由 (*) 有 \quad $\alpha=\alpha'$，$\beta=\beta'$.
+
+\begin{gather*}
+\therefore\ (1)\ \angle BPC=\pi-(\alpha+\beta)=\angle A+\angle B.\\
+(2)\ OP=\frac{a}{2\sin\angle BPC}=\frac{a}{2\sin C}
+\end{gather*}
+\begin{align*}
+&=\frac{h\tg\dfrac{A}{2}}{\sin C}=\frac{h\tg\dfrac{A}{2}}{\cos\dfrac{A}{2}}
+=h\frac{\sin\dfrac{A}{2}}{\cos^{2}\dfrac{A}{2}}.
+\end{align*}
+\[ \because\ A+B+\angle AOB=\angle BPC+\frac{\angle BOC}{2}=\pi. \]
+\[ \therefore\ \angle AOB=\pi-A-B=\angle C. \]
+\[ \therefore\ (3)\ \angle ABO=\frac{\pi}{2}, \]
+（也可由 53 页例 3 直接得到）
+
+\[ \therefore\ (4)\ OA=\frac{OB}{\sin\dfrac{A}{2}}=\frac{OP}{\sin\dfrac{A}{2}}
+=\frac{h}{\cos^{2}\dfrac{A}{2}}. \]
+
+\begin{gather*}
+\because\ PD+PF=PE,\\
+\therefore\ PB\sin\beta+PB\sin\alpha=PC\sin\beta.\\
+\therefore\ \sin^{2}\alpha+\sin\beta\sin\alpha-\sin^{2}\beta=0.
+\end{gather*}
+（在 $\triangle BPC$ 中用正弦定理）
+\[ \therefore\ \sin\alpha=\frac{\sqrt{5}-1}{2}\sin\beta,\quad
+\sin\beta=\frac{\sqrt{5}+1}{2}\sin\alpha. \]
+\begin{align*}
+\therefore\ \frac{\sqrt{5}-1}{2}\sin\beta&=\sin\alpha=\sin(C-\beta)\\
+&=\sin C\cos\beta-\cos C\sin\beta.
+\end{align*}
+\begin{gather*}
+\therefore\ \left(\frac{\sqrt{5}-1}{2}+\sin\frac{A}{2}\right)\sin\beta
+=\cos\frac{A}{2}\cos\beta,\\
+\therefore\ \ctg\beta=\frac{\sqrt{5}-1+2\sin\dfrac{A}{2}}{2\cos\dfrac{A}{2}}.
+\end{gather*}
+又 \quad $\dfrac{\sqrt{5}+1}{2}\sin\alpha=\sin\beta=\sin(C-\alpha)$
+\[ =\sin C\cos\alpha-\cos C\sin\alpha. \]
+\begin{gather*}
+\therefore\ \left(\frac{\sqrt{5}+1}{2}+\sin\frac{A}{2}\right)\sin\alpha
+=\cos\frac{A}{2}\cos\alpha.\\
+\therefore\ \ctg\alpha=\frac{\sqrt{5}+1+2\sin\dfrac{A}{2}}{2\cos\dfrac{A}{2}}.
+\end{gather*}
+
+\[ \therefore\ \ctg\alpha+\ctg\beta
+=\frac{\sqrt{5}+2\sin\dfrac{A}{2}}{\cos\dfrac{A}{2}}. \]
+\[ \therefore\ (5)\ PD=\frac{a}{\ctg\alpha+\ctg\beta} \]
+\[ =2h\tg\frac{A}{2}\cdot\frac{\cos\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}}
+=\frac{2h\sin\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}}. \]
+
+(6) \quad $DM=\dfrac{a}{2}-BD=h\tg\dfrac{A}{2}-PD\ctg\beta$
+\begin{align*}
+&=h\tg\frac{A}{2}-\frac{2h\sin\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}}
+\cdot\frac{\sqrt{5}-1+2\sin\dfrac{A}{2}}{2\cos\dfrac{A}{2}}\\
+&=h\tg\frac{A}{2}\left(1-\frac{\sqrt{5}-1+2\sin\dfrac{A}{2}}
+{\sqrt{5}+2\sin\dfrac{A}{2}}\right)\\
+&=\frac{h\tg\dfrac{A}{2}}{\sqrt{5}+2\sin\dfrac{A}{2}}.
+\end{align*}
+
+[例 17] 在 $\triangle ABC$ 与 $\triangle A'B'C'$ 中求证
+\begin{align*}
+&a'^{2}(-a^{2}+b^{2}+c^{2})+b'^{2}(a^{2}-b^{2}+c^{2})\\
+&+c'^{2}(a^{2}+b^{2}-c^{2})-16\triangle\triangle'\\
+&=2(bc'-b'c)^{2}+8bb'cc'\sin^{2}\frac{A-A'}{2}.
+\end{align*}
+
+\textbf{证明} \quad 用余弦定理去 $a'$、$a$.
+
+\begin{align*}
+\text{左}&=(b'^{2}+c'^{2}-2b'c'\cos A')\cdot 2bc\cos A\\
+&\quad +b'^{2}(2c^{2}-2bc\cos A)+c'^{2}(2b^{2}-2bc\cos A)-16\triangle\triangle'\\
+&=2b^{2}c'^{2}+2b'^{2}c^{2}-4bb'cc'\cos A\cos A'\\
+&\quad -4bb'cc'\sin A\sin A'\\
+&=2b^{2}c'^{2}+2b'^{2}c^{2}-4bb'cc'\cos(A-A')\\
+&=2(bc'-b'c)^{2}+4bb'cc'[1-\cos(A-A')]=\text{右}.
+\end{align*}
+
+当且仅当 $\dfrac{b}{c}=\dfrac{b'}{c'}$，$A=A'$ 时，
+\begin{align*}
+&a'^{2}(-a^{2}+b^{2}+c^{2})+b'^{2}(a^{2}-b^{2}+c^{2})\\
+&+c'^{2}(a^{2}+b^{2}-c^{2})=16\triangle\triangle'.
+\end{align*}
+
+而一般地有（Pedoe 不等式）
+\begin{align*}
+&a'^{2}(-a^{2}+b^{2}+c^{2})+b'^{2}(a^{2}-b^{2}+c^{2})\\
+&+c'^{2}(a^{2}+b^{2}-c^{2})\geqslant 16\triangle\triangle'.
+\end{align*}
+
+关于 Pedoe 不等式的讨论，可以参见《初等数学论丛》第二辑（上海教育出版社 1981 年版）中“关于匹多不等式”一文。
+
+\zxswsub{练习题十三}
+
+1. 在 $\triangle ABC$ 中设外心为 $O$，重心为 $G$，垂心为 $H$，内心为 $I$，角 $A$、$B$、$C$ 内的傍心为 $P_{A}$、$P_{B}$、$P_{C}$，求证：
+\begin{gather*}
+(1)\ OG=\frac{1}{3}\sqrt{9R^{2}-(a^{2}+b^{2}+c^{2})};\\
+(2)\ OH=\sqrt{9R^{2}-(a^{2}+b^{2}+c^{2})};\\
+(3)\ GH=\frac{2}{3}\sqrt{9R^{2}-(a^{2}+b^{2}+c^{2})};\\
+(4)\ GI^{2}=9r^{2}+2(a^{2}+b^{2}+c^{2})-3s^{2};\\
+(5)\ HI^{2}=2r^{2}+4R^{2}-\frac{1}{2}(a^{2}+b^{2}+c^{2});\\
+(6)\ \angle AGH=\angle DGO.\\
+(7)\ P_{A}O^{2}=R^{2}+2Rr_{a};\\
+(8)\ P_{A}I=\frac{a}{\cos\dfrac{A}{2}};\\
+(9)\ P_{B}P_{C}=\frac{a}{\sin\dfrac{A}{2}};\\
+(10)\ \frac{\triangle P_{A}P_{B}P_{C}}{\triangle ABC}
+=1+\frac{a}{-a+b+c}+\frac{b}{a-b+c}+\frac{c}{a+b-c};\\
+(11)\ IA\cdot IB\cdot IC=4r^{2}R;\\
+(12)\ HA+HB+HC=2(R+r);\\
+(13)\ HA^{2}=4R^{2}-a^{2};\\
+(14)\ HA^{2}+a^{2}=HB^{2}+b^{2}=HC^{2}+c^{2};\\
+(15)\ PA^{2}+PB^{2}+PC^{2}=GA^{2}+GB^{2}+GC^{2}+3PG^{2}.
+\end{gather*}
+
+2. 若 $\triangle ABC$ 中，高为 $AD$、$BE$、$CF$，垂心为 $H$，求证
+\begin{gather*}
+(1)\ AH\cdot HD=\frac{a^{2}+b^{2}+c^{2}}{2}-4R^{2}
+\end{gather*}
+（$H$ 在 $\triangle$ 内）；
+\begin{gather*}
+(2)\ \triangle AEF=\triangle\cos^{2}A;\\
+(3)\ DE+EF+FD=\frac{abc}{2R^{2}}.
+\end{gather*}
+
+3. 若 $\triangle ABC$ 中三条高 $AD$、$BE$、$CF$ 交外接圆于 $A'$、$B'$、$C'$，求证
+\[ \frac{a}{DA'}+\frac{b}{EB'}+\frac{c}{FC'}=2\tg A\tg B\tg C. \]
+
+4. 若 $\triangle ABC$ 中外心 $O$、内心 $I$、重心 $G$ 到 $AC$ 之距为 $r_{0}$、$r_{1}$、$r_{2}$，求证：
+
+(1) $r_{0}=r_{1}\Longleftrightarrow\cos A+\cos C=1$；
+
+\quad\quad (2) $r_{1}=r_{2}\Longleftrightarrow a+c=2b$.
+
+5. $\triangle ABC$ 中若外接圆直径 $CD$ 交 $BA$ 于 $P$，求证
+\[ \tg\frac{AOP}{2}\tg\frac{BOP}{2}=\frac{OP-OA}{OP+OA}. \]
+
+6. $\triangle ABC$ 中若外接圆的弦 $PQ$ 过内心 $I$，求证 $IP\cdot IQ=2Rr$.
+
+7. $\triangle ABC$ 中若 $C=\dfrac{\pi}{2}$，$CD$ 是高，$\triangle BDC$、$\triangle ADC$ 的内切圆半径为 $r_{1}$、$r_{2}$，半周长为 $s_{1}$、$s_{2}$，求证
+\begin{gather*}
+(1)\ r_{1}+r_{2}+r=h_{c};\\
+(2)\ (s_{1}\pm r_{1})^{2}+(s_{2}\pm r_{2})^{2}=(s\pm r)^{2}.
+\end{gather*}
+
+8. 正 $\triangle ABC$ 内切圆 $\odot O$ 上 $P$ 距三边为 $x$、$y$、$z$，求证
+\[ x^{2}+y^{2}+z^{2}=2(xy+yz+zx)=\frac{3}{8}a^{2}. \]
+
+9. 若 $\triangle ABC$ 中高 $CD$ 与中线 $CM$ 三等分顶角，求证
+\[ a:b:c=1:\sqrt{3}:2. \]
+
+10. $\triangle ABC$ 中若 $C=\dfrac{\pi}{2}$，$a=b$，$BD$ 是中线，$CE\perp BD$ 于 $E$ 交 $AB$ 于 $F$，求证 $\angle BDC=\angle ADF$.
+
+11. $\triangle ABC$ 中若内切圆切 $AB$、$BC$、$CA$ 于 $D$、$E$、$F$，求证
+
+(1) $r=1\Longleftrightarrow AD+BE+CF=AD\cdot BE\cdot CF$；
+
+(2) $\triangle DEF$ 的垂足 $\triangle D'E'F'$ 的面积为 $\dfrac{r^{2}\triangle}{4R^{2}}$；
+
+(3) $C=\dfrac{\pi}{2}\Longrightarrow AD\cdot DB=\triangle$.
+
+12. 证明 $\triangle ABC$ 的三中线 $m_{a}$、$m_{b}$、$m_{c}$ 作成的三角形面积 $\triangle'=\dfrac{3}{4}\triangle$.
+
+13. $\triangle ABC$ 中若 $\dfrac{a}{h_{a}}=x$，$\dfrac{b}{h_{b}}=y$，$\dfrac{c}{h_{c}}=z$，求证
+\[ x^{2}+y^{2}+z^{2}-2xy-2yz-2zx+4=0. \]
+
+14. $\triangle ABC$ 中若 $C=\dfrac{\pi}{2}$，$C$ 在 $A$、$B$ 角的角平分线上射影为 $E$、$F$，求证 $EF=r$.
+
+15. $\triangle ABC$ 中若高 $CD$ 交以 $AB$ 为直径的 $C$ 侧半圆于 $E$，交 $D$ 在 $AC$、$BC$ 投影 $M$、$N$ 的连线 $MN$ 于 $P$，求证 $\dfrac{PD}{PC}=\dfrac{DE}{DC}$.
+
+16. $\triangle ABC$ 中若 $b=c$，垂心 $H$ 在内切圆周上，求证 $A=2\arcsin\dfrac{2}{3}$.
+
+17. $\triangle ABC$ 中若 $b=c$，$BE$ 为角平分线，求证
+\[ A=100^{\circ}\Longleftrightarrow AE+BE=BC. \]
+
+18. $\triangle ABC$ 中若 $b=c$，$M$ 是 $AC$ 中点，$MH\perp BC$ 于 $H$，$P$ 是 $MH$ 中点，求证 $\angle PBH=\angle AHM$.
+
+19. $\triangle ABC$ 中若 $b=c$，外接圆的弦 $AP$ 与 $BC$ 边相交，弦 $AQ$ 不与 $BC$ 相交，求证
+\begin{gather*}
+(1)\ PB+PC=2PA\cos B;\\
+(2)\ |QB-QC|=2QA\cos B;\\
+(3)\ \frac{PA}{PB+PC}=\frac{QA}{|QB-QC|}.
+\end{gather*}
+
+20. 半径为 $R$ 的 $\odot O$ 中，弦 $CD$ 交直径 $AB$ 于 $P$，交角为 $\dfrac{\pi}{4}$，求证
+\[ PC^{2}+PD^{2}=2R^{2}. \]
+
+21. $\triangle ABC$ 中若 $C=\dfrac{\pi}{2}$，$CD$ 是高，$\odot P$ 切 $AB$ 于 $E$，切 $CD$ 于 $G$，切 $\triangle ABC$ 外接圆的 $\overset{\frown}{BC}$ 于 $F$，求证 $AC=AE$.
+
+22. 若 $\triangle ABC$ 中，$D$、$E$、$F$ 分别在 $BC$、$CA$、$AB$ 三边上，
+\[ \frac{BD}{DC}=p,\quad \frac{CE}{EA}=q,\quad \frac{AF}{FB}=r, \]
+$CF$ 交 $BE$、$AD$ 于 $P$、$Q$，$BE$ 交 $AD$ 于 $R$，求证
+\[ \frac{S_{\triangle PQR}}{S_{\triangle ABC}}
+=1-\frac{r}{rp+r+1}-\frac{p}{pq+p+1}-\frac{q}{qr+q+1}. \]
+
+23. $\triangle ABC$ 与 $\triangle A'B'C'$ 中，$AA'$，$BB'$，$CC'$ 三线共点 $O$，$BC$ 交 $B'C'$ 于 $x$，$CA$ 交 $C'A'$ 于 $y$，$AB$ 交 $A'B'$ 于 $z$，求证 $\angle xyz=0$ 或 $\pi$.
+
+24. $\triangle ABC$ 与 $\triangle A'B'C'$ 中，$b=b'$，$c=c'$，求证下列结论等价
+
+(1) $a=a'$，\quad (2) $m_{a}=m_{a}'$，\quad (3) $h_{a}=h_{a}'$，
+
+(4) $t_{a}=t_{a}'$，\quad (5) $R=R'$，\quad (6) $\triangle=\triangle'$.
+
+25. 平行四边形 $ABCD$ 的各外角平分线交成 $EFGH$，求证 $EG=AB+BC$.
+
+26. 过 $\odot O$ 的内接四边形 $ABCD$ 对角线交点 $P$ 作 $EF\perp PO$，交 $AB$、$CD$ 于 $F$、$E$，求证 $PE=PF$.
+
+27. $AB$ 交 $\odot O$ 于 $C$、$D$，$AE$、$BF$ 是切线，$AC=DB$，弦 $EF$ 交 $AB$ 于 $G$，求证 $AG=GB$.
+
+28. $DB$、$DC$ 切 $\odot O$ 于 $B$、$C$，$DF$ 交 $\odot O$ 于 $A$、$F$，交 $BC$ 于 $E$，求证
+\[ AB^{2}:AC^{2}=BE:EC. \]
+
+29. 四边形 $ABCD$ 边长为 $a$、$b$、$c$、$d$，内接于直径为 $d$ 的半圆，求证
+\[ d^{3}-(a^{2}+b^{2}+c^{2})d-2abc=0. \]
+
+30. $P$ 是正 $2n+1$ 边形 $A_{1}A_{2}\cdots A_{2n+1}$ 外接圆的弧 $\overset{\frown}{A_{1}A_{2n+1}}$ 上一点，求证
+\[ PA_{1}+PA_{3}+\cdots+PA_{2n+1}=PA_{2}+PA_{4}+\cdots+PA_{2n}. \]
+
+% <<<PART_END>>>

@@ -1,0 +1,599 @@
+% <<<PART_START>>> book=24 part=part_04 pdf=72-95
+适当选择 $n$，$\alpha$，$\alpha_i$，$a_i$，$b_i$，$c_i$，从本例可以得到许多一个三角形和多个三角形中的有趣不等式。
+
+\zxswsub{练习题四}
+
+1. 求证，在 $\triangle ABC$ 中，
+\[ x^{2}+y^{2}+z^{2}\geqslant 2yz\sin A+2zx\sin B-2xy\cos C. \]
+
+2. 求证，在 $\triangle ABC$ 中，
+\[ 6r\leqslant a\ctg A+b\ctg B+c\ctg C\leqslant 3R. \]
+
+3. 求证，在 $\triangle ABC$ 中，
+\[ 24\sqrt{3}\,r^{3}\leqslant(-a+b+c)(a-b+c)(a+b-c). \]
+
+4. 求证，在 $\triangle ABC$ 中，
+\[ \begin{aligned}
+&2(a+b+c)(ab+bc+ca)\\
+&\qquad \leqslant (a+b+c)(a^{2}+b^{2}+c^{2})+9abc.
+\end{aligned} \]
+
+5. 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad \cos^{3}\frac{A}{3}+\cos^{3}\frac{B}{3}+\cos^{3}\frac{C}{3}\leqslant \frac{9}{4}\cos\frac{\pi}{9}+\frac{3}{8};\\
+&(2)\quad \csc^{n}A+\csc^{n}B+\csc^{n}C\geqslant 3\times\left(\frac{2}{\sqrt{3}}\right)^{n};\\
+&(3)\quad \frac{1}{a^{n}}+\frac{1}{b^{n}}+\frac{1}{c^{n}}\geqslant \frac{3}{(\sqrt{3}\,R)^{n}}.
+\end{align*}
+
+6. 求证，在 $\triangle ABC$ 中，
+\[ a^{2}\ctg\frac{A}{2}+b^{2}\ctg\frac{B}{2}+c^{2}\ctg\frac{C}{2}\geqslant 12\Delta. \]
+
+7. 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad \sin A\sin\frac{A}{2}+\sin B\sin\frac{B}{2}+\sin C\sin\frac{C}{2}\leqslant \frac{4}{\sqrt{3}};\\
+&(2)\quad \sin A\cos\frac{A}{2}+\sin B\cos\frac{B}{2}+\sin C\cos\frac{C}{2}\leqslant \frac{4}{\sqrt{3}}.
+\end{align*}
+
+8. 求证，在锐角 $\triangle ABC$ 中，
+\[ \sec^{n}A+\sec^{n}B+\sec^{n}C>3\times 2^{n}. \]
+
+9. 求证，在 $\triangle ABC$ 中，
+\[ t_{a}^{6}+t_{b}^{6}+t_{c}^{6}\leqslant s^{4}(s^{2}-12Rr)\leqslant m_{a}^{6}+m_{b}^{6}+m_{c}^{6}. \]
+
+10. 求证，在 $\triangle ABC$ 中，
+\[ (-a^{2}+b^{2}+c^{2})(a^{2}-b^{2}+c^{2})(a^{2}+b^{2}-c^{2})\leqslant a^{2}b^{2}c^{2}. \]
+
+11. 求证，在 $\triangle ABC$ 中，
+\[ \sin 2A+\sin 2B+\sin 2C\leqslant \sin A+\sin B+\sin C. \]
+
+12. 求证，在 $\triangle ABC$ 中，
+\[ \ctg A\ctg B\ctg C+\csc A\csc B\csc C\geqslant \sqrt{3}. \]
+
+13. 求证，在 $\triangle ABC$ 中，
+\[ \Delta\leqslant \frac{(\lambda a^{2}+\mu b^{2}+\nu c^{2})(\mu\lambda+\lambda\nu+\nu\mu)}{12\sqrt{3}\,\mu\nu\lambda}. \]
+
+\zxswsub{3. 几个对偶命题}
+
+在 59 页的表中，读者可以看出 $\sin A$ 这一行与 $\cos\dfrac{A}{2}$ 这一行大体相同，但又并不完全一样。在本小节里就要介绍一些这方面的命题。
+
+\textbf{命题 11}\quad 设
+\begin{align*}
+&f(\sin A,\ \sin B,\ \sin C;\ \cos A,\ \cos B,\ \cos C;\\
+&\qquad \tg A,\ \tg B,\ \tg C;\ \ctg A,\ \ctg B,\ \ctg C)\geqslant 0 \tag{*}
+\end{align*}
+是一个对于任何锐角 $\triangle ABC$ 都成立的三角不等式，$f$ 中除 $A$、$B$、$C$ 及其三角函数以外，不含其他的与 $A$、$B$、$C$ 相关的量，那么
+\begin{align*}
+f\Bigl(&\cos\frac{A}{2},\ \cos\frac{B}{2},\ \cos\frac{C}{2};\ \sin\frac{A}{2},\ \sin\frac{B}{2},\ \sin\frac{C}{2};\\
+&\ctg\frac{A}{2},\ \ctg\frac{B}{2},\ \ctg\frac{C}{2};\ \tg\frac{A}{2},\ \tg\frac{B}{2},\ \tg\frac{C}{2}\Bigr)\geqslant 0
+\end{align*}
+是对任何 $\triangle ABC$ 都成立的三角不等式。
+
+先解释一下，这个命题无非是说，对于
+\[ \cos A+\cos B+\cos C\leqslant \frac{3}{2} \]
+这类不等式，把 $A$、$B$、$C$ 换成 $\dfrac{A}{2}$，$\dfrac{B}{2}$，$\dfrac{C}{2}$，把余弦换成正弦，就得到一个新的恒成立的不等式
+\[ \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant \frac{3}{2}. \]
+而对于还含有 $a$、$b$、$c$、$R$、$r$、$\Delta\cdots$ 等的不等式，就不能用这个命题。因为 $A$、$B$、$C$ 一变化，$a$、$b$、$c\cdots$ 等也要变化（这就是“相关”的含义）。显然，这个命题可以使一批三角不等式“一变二”，或者说，使一批三角不等式的证明省去一半。
+
+现在来证明。
+
+\textbf{证明}\quad 对任何 $\triangle ABC$，可以构造一个锐角 $\triangle A'B'C'$，其中
+\[ A'=\frac{\pi-A}{2},\quad B'=\frac{\pi-B}{2},\quad C'=\frac{\pi-C}{2}. \]
+因为
+\begin{align*}
+&0<A',\ B',\ C'<\frac{\pi}{2},\quad A'+B'+C'\\
+&\qquad =\frac{3\pi-(A+B+C)}{2}=\pi,
+\end{align*}
+所以 $\triangle A'B'C'$ 确是一个锐角三角形。于是对锐角 $\triangle A'B'C'$ 使用不等式 (*)，就有
+\begin{align*}
+&f(\sin A',\ \sin B',\ \sin C';\ \cos A',\ \cos B',\ \cos C';\\
+&\qquad \tg A',\ \tg B',\ \tg C';\ \ctg A',\ \ctg B',\ \ctg C')\geqslant 0.
+\end{align*}
+用余角的诱导公式，立刻可以得到所要证明的结论。在证明过程中可以看出，为什么不能含其他与 $A$、$B$、$C$ 有关的量。否则，在把\zxswerrata{(1)}{应为 (*)} 用到 $\triangle A'B'C'$ 上去时，这些有关的量也要用变化后的结果代入，而这种变化是繁复的。为了简明起见，命题中就排除了这些情况。
+
+在证明过程中，构造出的 $\triangle A'B'C'$ 恰巧是 $\triangle ABC$ 的垂足三角形（读者自证）。由于垂足三角形都是锐角三角形，因此，我们不能简单地把命题 11 逆过来用，而必须对其限制条件、适用范围作些调整。这只要增加一些限制条件，减少一些适用范围，就可以得到下面的
+
+\textbf{命题 12}\quad 设
+\begin{align*}
+f\Bigl(&\cos\frac{A}{2},\ \cos\frac{B}{2},\ \cos\frac{C}{2};\ \sin\frac{A}{2},\ \sin\frac{B}{2},\ \sin\frac{C}{2};\\
+&\ctg\frac{A}{2},\ \ctg\frac{B}{2},\ \ctg\frac{C}{2};\\
+&\tg\frac{A}{2},\ \tg\frac{B}{2},\ \tg\frac{C}{2}\Bigr)\geqslant 0
+\end{align*}
+是一个对于任何 $\triangle ABC$ 都成立的三角不等式，$f$ 中除 $A$、$B$、$C$ 及其三角函数以外，不含其他的与 $A$、$B$、$C$ 相关的量，那么
+\begin{align*}
+&f(\sin A,\ \sin B,\ \sin C;\ \cos A,\ \cos B,\ \cos C;\\
+&\qquad \tg A,\ \tg B,\ \tg C;\ \ctg A,\ \ctg B,\ \ctg C)\geqslant 0
+\end{align*}
+是对任何锐角 $\triangle ABC$ 都成立的三角不等式。
+
+\textbf{证明}\quad 对任何锐角 $\triangle ABC$，可以构造一个 $\triangle A'B'C'$，其中
+\[ A'=\pi-2A,\quad B'=\pi-2B,\quad C'=\pi-2C. \]
+因为
+\begin{align*}
+&0<A',\ B',\ C'<\pi,\quad A'+B'+C'\\
+&\qquad =3\pi-2(A+B+C)=\pi,
+\end{align*}
+所以 $\triangle A'B'C'$ 确是存在的。于是对 $\triangle A'B'C'$ 使用原不等式，就有
+
+\begin{align*}
+f\Bigl(&\cos\frac{A'}{2},\ \cos\frac{B'}{2},\ \cos\frac{C'}{2};\ \sin\frac{A'}{2},\ \sin\frac{B'}{2},\ \sin\frac{C'}{2};\\
+&\ctg\frac{A'}{2},\ \ctg\frac{B'}{2},\ \ctg\frac{C'}{2};\ \tg\frac{A'}{2},\ \tg\frac{B'}{2},\ \tg\frac{C'}{2}\Bigr)\geqslant 0.
+\end{align*}
+用余角的诱导公式，立刻可以得到所要证的结论。
+
+\textbf{命题 13}\quad 设
+\begin{align*}
+&f(\sin A,\ \sin B,\ \sin C;\ \cos A,\ \cos B,\ \cos C;\\
+&\qquad \tg A,\ \tg B,\ \tg C;\ \ctg A,\ \ctg B,\ \ctg C)\geqslant 0
+\end{align*}
+是一个对于任何以 $A$ 为钝角的 $\triangle ABC$ 都成立的三角不等式，$f$ 中除 $A$、$B$、$C$ 及其三角函数外，不含其他的与 $A$、$B$、$C$ 相关的量，那么
+\begin{align*}
+f\Bigl(&\cos\frac{A}{2},\ \sin\frac{B}{2},\ \sin\frac{C}{2};\ -\sin\frac{A}{2},\ \cos\frac{B}{2},\ \cos\frac{C}{2};\\
+&-\ctg\frac{A}{2},\ \tg\frac{B}{2},\ \tg\frac{C}{2};\ -\tg\frac{A}{2},\ \ctg\frac{B}{2},\ \ctg\frac{C}{2}\Bigr)\geqslant 0
+\end{align*}
+是对任何 $\triangle ABC$ 都成立的三角不等式。
+
+\textbf{证明}\quad 对任何 $\triangle ABC$，可以构造一个钝角 $\triangle A'B'C'$，其中
+\[ A'=\frac{\pi+A}{2},\quad B'=\frac{B}{2},\quad C'=\frac{C}{2}. \]
+因为 $0<A'$，$B'$，$C'<\pi$，$\dfrac{\pi}{2}<A'<\pi$，$A'+B'+C'=\pi$，所以 $\triangle A'B'C'$ 确是存在的。于是对钝角 $\triangle A'B'C'$ 使用原不等式，就有
+\begin{align*}
+&f(\sin A',\ \sin B',\ \sin C';\ \cos A',\ \cos B',\ \cos C';\\
+&\qquad \tg A',\ \tg B',\ \tg C';\ \ctg A',\ \ctg B',\ \ctg C')\geqslant 0.
+\end{align*}
+用余角的诱导公式，立刻可以得到所要证的结论。
+
+\textbf{命题 14}\quad 设
+\begin{align*}
+f\Bigl(&\cos\frac{A}{2},\ \sin\frac{B}{2},\ \sin\frac{C}{2};\ -\sin\frac{A}{2},\ \cos\frac{B}{2},\ \cos\frac{C}{2};\\
+&-\ctg\frac{A}{2},\ \tg\frac{B}{2},\ \tg\frac{C}{2};\ -\tg\frac{A}{2},\ \ctg\frac{B}{2},\ \ctg\frac{C}{2}\Bigr)\geqslant 0
+\end{align*}
+是一个对于任何 $\triangle ABC$ 都成立的三角不等式，$f$ 中除 $A$、$B$、$C$ 及其三角函数以外，不含其他的与 $A$、$B$、$C$ 相关的量，那么
+\begin{align*}
+&f(\sin A,\ \sin B,\ \sin C;\ \cos A,\ \cos B,\ \cos C;\\
+&\qquad \tg A,\ \tg B,\ \tg C;\ \ctg A,\ \ctg B,\ \ctg C)\geqslant 0
+\end{align*}
+是对任何以 $A$ 为钝角的 $\triangle ABC$ 都成立的三角不等式。
+
+\textbf{证明}\quad 对于任何以 $A$ 为钝角的 $\triangle ABC$，可以构造一个 $\triangle A'B'C'$，其中
+\[ A'=2A-\pi,\quad B'=2B,\quad C'=2C. \]
+因为 $0<A'$，$B'$，$C'<\pi$，$A'+B'+C'=\pi$，所以 $\triangle A'B'C'$ 确是存在的，于是对 $\triangle A'B'C'$ 使用原不等式，就有
+\begin{align*}
+f\Bigl(&\cos\frac{A'}{2},\ \sin\frac{B'}{2},\ \sin\frac{C'}{2};\ -\sin\frac{A'}{2},\ \cos\frac{B'}{2},\ \cos\frac{C'}{2};\\
+&-\ctg\frac{A'}{2},\ \tg\frac{B'}{2},\ \tg\frac{C'}{2};\ -\tg\frac{A'}{2},\ \ctg\frac{B'}{2},\ \ctg\frac{C'}{2}\Bigr)\geqslant 0.
+\end{align*}
+用余角的诱导公式，立刻可以得到结论。
+
+对于命题 11～14，我们有以下说明：
+
+(1) 对于这些命题的细节并不一定要记住，最主要的是要把握它们的关键思想。从几何上讲，这些命题是从 $\triangle ABC$ 出发，构造出一个 $\triangle A'B'C'$，其中 $A'$、$B'$、$C'$ 与 $A$、$B$、$C$ 有关；从函数关系讲，这些命题是进行了变量的代换。利用这些手段，把一个三角不等式变成了另一个新的不等式。这个想法是很重要的，而且还有许多其他的用途。例如容易知道，上述命题中的 $\geqslant$ 都可改成 $=$，这就给出了一种证明恒等式的手段。
+
+(2) 我们专门研究一下命题 11 中的条件“(*) 式对任何锐角三角形成立”。一个不等式如果对于任意三角形都成立，那么至少对锐角三角形也成立，但是如果局限在锐角三角形上，这个不等式可能还可以加强。所以命题 11 中的条件如果去掉“锐角”，那么命题是仍然成立的，但结论可能不是最好。举例来说，
+\[ \sin^{2}A+\sin^{2}B+\sin^{2}C>0 \tag{1} \]
+对于任意三角形来说无法改进。因为当 $A\to\pi$，$B=C=\dfrac{\pi-A}{2}\to 0$ 时，$\sin^{2}A+\sin^{2}B+\sin^{2}C\to 0$。所以以此为前提，只能得到 $\cos^{2}\dfrac{A}{2}+\cos^{2}\dfrac{B}{2}+\cos^{2}\dfrac{C}{2}>0$。但是
+\[ \sin^{2}A+\sin^{2}B+\sin^{2}C=2+2\cos A\cos B\cos C, \]
+所以当 $\triangle ABC$ 是锐角三角形时，(1) 可加强为：
+\[ \sin^{2}A+\sin^{2}B+\sin^{2}C>2. \]
+由此可以得到
+\[ \cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}>2. \]
+这就说明了 59 页表中 $\sin A$ 这一行与 $\cos\dfrac{A}{2}$ 这一行为什么大体相同但又有些区别。
+
+这个说明对于命题 13 也是适用的。
+
+[例 1] 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad \cos\frac{A}{2}<\cos\frac{B}{2}+\cos\frac{C}{2};\\
+&(2)\quad \cos\frac{A}{2}<\sin\frac{B}{2}+\sin\frac{C}{2}.
+\end{align*}
+
+\textbf{证明}\quad 因为 $\sin A<\sin B+\sin C$ 对锐角、钝角三角形都成立。由命题 11，(1) 对任何 $\triangle ABC$ 成立。由命题 13，(2) 对任何 $\triangle ABC$ 成立。
+
+[例 2] 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad 1+\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2};\\
+&(2)\quad 1-\cos A+\sin B+\sin C<\sin A+\cos B+\cos C,\quad\text{其中 } A \text{ 为钝角}.
+\end{align*}
+
+\textbf{证明}\quad 由 22 页例 15 知，
+\[ 1+\cos A+\cos B+\cos C<\sin A+\sin B+\sin C \]
+对锐角三角形成立，由命题 11，(1) 对任何 $\triangle ABC$ 成立。再由命题 14，(2) 对以 $A$ 为钝角的三角形成立。
+
+[例 3] 求证，在 $\triangle ABC$ 中，
+\[ \ctg A\ctg B\ctg C\leqslant \frac{\sqrt{3}}{9}. \]
+
+\textbf{证明}\quad 由 27 页例 2 知，
+\[ \tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\leqslant \frac{\sqrt{3}}{9}. \]
+对任何三角形成立。由命题 12，本例对锐角 $\triangle ABC$ 成立。而在非锐角 $\triangle ABC$ 中，本例是显然的。于是得证。
+
+[例 4] 证明，在 $\triangle ABC$ 中，有
+\[ \begin{aligned}
+&x^{2}+y^{2}+z^{2}\geqslant 2yz\sin\left(A-\frac{\pi}{6}\right)+2zx\sin\left(B-\frac{\pi}{6}\right)\\
+&\qquad +2xy\sin\left(C-\frac{\pi}{6}\right).
+\end{aligned} \]
+其中 $x$、$y$、$z$ 为正实数。
+
+\textbf{证明}\quad 这个题目的形式显然提示我们利用命题 7。本节的命题虽然都用不上，但其思想方法可以移用。这就是用找出一个适当的变量代换，从而归为使用命题 7。
+\[ \left(\frac{2\pi}{3}-A\right)+\left(\frac{2\pi}{3}-B\right)+\left(\frac{2\pi}{3}-C\right)=\pi, \]
+所以，若设 $A'=\dfrac{2\pi}{3}-A$，$B'=\dfrac{2\pi}{3}-B$，$C'=\dfrac{2\pi}{3}-C$，则
+\begin{align*}
+&x^{2}+y^{2}+z^{2}\geqslant 2yz\cos A'+2zx\cos B'+2xy\cos C'\\
+&\quad =2yz\cos\left(\frac{2\pi}{3}-A\right)+2zx\cos\left(\frac{2\pi}{3}-B\right)\\
+&\quad\quad +2xy\cos\left(\frac{2\pi}{3}-C\right)=2yz\sin\left(A-\frac{\pi}{6}\right)\\
+&\quad\quad +2zx\sin\left(B-\frac{\pi}{6}\right)+2xy\sin\left(C-\frac{\pi}{6}\right).
+\end{align*}
+
+\zxswsub{练习题五}
+
+1. 利用命题 7 证明，在 $\triangle ABC$ 中，
+\[ x^{2}+y^{2}+z^{2}\geqslant 2yz\sin\frac{A}{2}+2zx\sin\frac{B}{2}+2xy\sin\frac{C}{2}. \]
+
+2. 利用第 8 页例 3 和 50 页例 4 证明，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad 1<\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant \frac{3}{2};\\
+&(2)\quad 1<-\sin\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant \frac{3}{2}.
+\end{align*}
+
+3. 利用 51 页例 6 证明，在 $\triangle ABC$ 中，
+\[ \frac{\cos\dfrac{A}{2}}{\cos\dfrac{B}{2}+\cos\dfrac{C}{2}}+\frac{\cos\dfrac{B}{2}}{\cos\dfrac{C}{2}+\cos\dfrac{A}{2}}+\frac{\cos\dfrac{C}{2}}{\cos\dfrac{A}{2}+\cos\dfrac{B}{2}}\geqslant \frac{3}{2}. \]
+
+4. 利用命题 8 证明，在 $\triangle ABC$ 中，
+\[ \cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}\leqslant \frac{9}{4}. \]
+
+5. 利用 56 页例 2 证明，在锐角 $\triangle ABC$ 中，
+\[ \frac{3}{4}\leqslant \cos^{2}A+\cos^{2}B+\cos^{2}C<1. \]
+
+6. 证明，在 $\triangle ABC$ 中，
+\[ \cos A\cos B\cos C\leqslant \frac{1}{8}. \]
+
+7. 证明，
+(1) 在锐角 $\triangle ABC$ 中，
+\[ \tg^{2}A+\tg^{2}B+\tg^{2}C\geqslant 9; \]
+(2) 在钝角 $\triangle ABC$ 中，
+\[ \tg^{2}A+\ctg^{2}B+\ctg^{2}C\geqslant 9. \]
+
+\zxswsub{4. 排序不等式}
+
+对于单调数列进行重新排序，可以产生一系列重要不等式。在证明三角不等式时比较常用的是下面形式的命题。
+
+\textbf{命题 15}\quad 如果 $0\leqslant a_{1}\leqslant a_{2}\leqslant a_{3}$，$0\leqslant b_{1}\leqslant b_{2}\leqslant b_{3}$，$0\leqslant c_{1}\leqslant c_{2}\leqslant c_{3}$，且 $a'_{1}$，$a'_{2}$，$a'_{3}$ 是 $a_{1}$，$a_{2}$，$a_{3}$ 的一个排列，等等，那么
+\begin{align*}
+&(1)\quad a_{1}b_{1}c_{1}+a_{2}b_{2}c_{2}+a_{3}b_{3}c_{3}\geqslant a'_{1}b'_{1}c'_{1}+a'_{2}b'_{2}c'_{2}+a'_{3}b'_{3}c'_{3};\\
+&(2)\quad (a_{1}+b_{1}+c_{1})(a_{2}+b_{2}+c_{2})(a_{3}+b_{3}+c_{3})\\
+&\qquad \leqslant (a'_{1}+b'_{1}+c'_{1})(a'_{2}+b'_{2}+c'_{2})(a'_{3}+b'_{3}+c'_{3});
+\end{align*}
+如果只考察 $a_{1}$，$a_{2}$，$a_{3}$ 与 $b_{1}$，$b_{2}$，$b_{3}$ 两组数，那么
+\begin{align*}
+&(3)\quad a_{1}b_{3}+a_{2}b_{2}+a_{3}b_{1}\leqslant a'_{1}b'_{1}+a'_{2}b'_{2}+a'_{3}b'_{3}\\
+&\qquad\quad \leqslant a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3};\\
+&(4)\quad (a_{1}+b_{3})(a_{2}+b_{2})(a_{3}+b_{1})\\
+&\qquad \geqslant (a'_{1}+b'_{1})(a'_{2}+b'_{2})(a'_{3}+b'_{3})\\
+&\qquad \geqslant (a_{1}+b_{1})(a_{2}+b_{2})(a_{3}+b_{3}).
+\end{align*}
+这个命题中不等式每一边都涉及了同样的几组数列，只是排列次序不同，为了记忆、叙述和应用的方便起见，我们把每一边中出现的数列写成矩阵形式：例如，对于三组数列
+\[ 0\leqslant a_{1}\leqslant a_{2}\leqslant a_{3},\quad 0\leqslant b_{1}\leqslant b_{2}\leqslant b_{3},\quad 0\leqslant c_{1}\leqslant c_{2}\leqslant c_{3} \]
+来说，
+\[ A=\begin{pmatrix} a_{1} & a_{2} & a_{3}\\ b_{1} & b_{2} & b_{3}\\ c_{1} & c_{2} & c_{3} \end{pmatrix} \quad\text{或}\quad \begin{pmatrix} a_{3} & a_{2} & a_{1}\\ b_{3} & b_{2} & b_{1}\\ c_{3} & c_{2} & c_{1} \end{pmatrix} \]
+为同序矩阵（意即各行都按同一单调顺序排序），而称
+\[ A'=\begin{pmatrix} a'_{1} & a'_{2} & a'_{3}\\ b'_{1} & b'_{2} & b'_{3}\\ c'_{1} & c'_{2} & c'_{3} \end{pmatrix} \]
+为乱序矩阵（每一行不一定单调，即使单调各行也不一定依同样的单调顺序排列）。当同序矩阵只有两行，即为
+\[ A=\begin{pmatrix} a_{1} & a_{2} & a_{3}\\ b_{1} & b_{2} & b_{3} \end{pmatrix} \]
+时，除了乱序矩阵 $A'$ 可以类似地定义外，还可定义出 $A$ 的反序矩阵（两行都单调，但顺序相反）：
+\[ \overline{A}=\begin{pmatrix} a_{1} & a_{2} & a_{3}\\ b_{3} & b_{2} & b_{1} \end{pmatrix}. \]
+
+如果先求矩阵 $A$ 的每一列元素之积，然后把这些积相加，则把所得到的值记为 $S(A)$。如果先求矩阵 $A$ 的每一列元素的和，再把这些和相乘，则把所得的值记为 $P(A)$。这个命题就可以简写成：
+\begin{align*}
+&(1)\quad S(A)\geqslant S(A');\\
+&(2)\quad P(A)\leqslant P(A');
+\end{align*}
+当 $A$ 是两行的矩阵时，特别地有
+\[ (3)\quad S(A)\geqslant S(A')\geqslant S(\overline{A}); \]
+\[ (4)\quad P(A)\leqslant P(A')\leqslant P(\overline{A}). \]
+这个命题中的 (1)，(2) 对于 $m$ 行 $n$ 列的情形也是对的，它的证明以及由此推出的许多重要而有趣的结果，读者可以参看拙作《微微对偶不等式》（《数学通讯》1980 年第 4 期）。这里我们只是特别地指出，对于只有两行的矩阵，上述命题中的 (3) 对于任何实数都是成立的，而不一定要求其中的字母表示正数。
+
+为了说明这个命题的用法，这里先举几个代数不等式的证明为例。
+
+[例 1] 证明
+\begin{align*}
+&(1)\quad (x+y)(y+z)(z+x)\geqslant 8xyz,\quad x,\ y,\ z>0.\\
+&(2)\quad x^{2}+y^{2}+z^{2}\geqslant xy+yz+zx.\\
+&(3)\quad x^{x}y^{y}z^{z}\geqslant (xyz)^{\frac{x+y+z}{3}},\quad x,\ y,\ z>0.
+\end{align*}
+
+\textbf{证明}\quad (1) 不妨设 $x\geqslant y\geqslant z$，考察同序矩阵
+\[ \begin{pmatrix} x & y & z\\ x & y & z \end{pmatrix}. \]
+\[ \because\quad P\begin{pmatrix} x & y & z\\ x & y & z \end{pmatrix}\leqslant P\begin{pmatrix} x & y & z\\ z & x & y \end{pmatrix}, \]
+\[ \therefore\quad 8xyz\leqslant (x+z)(y+x)(z+y). \]
+
+(2) 不妨设 $x\geqslant y\geqslant z$，考察同序矩阵
+\[ \begin{pmatrix} x & y & z\\ x & y & z \end{pmatrix}, \]
+注意到命题 15(3) 不一定要求正数，有
+\[ \because\quad S\begin{pmatrix} x & y & z\\ x & y & z \end{pmatrix}\geqslant S\begin{pmatrix} x & y & z\\ z & x & y \end{pmatrix}, \]
+
+\[ \therefore\quad x^{2}+y^{2}+z^{2}\geqslant xz+yx+zy. \]
+
+(3) 不妨设 $x\geqslant y\geqslant z$，考察同序矩阵
+\[ A=\begin{pmatrix} \ln x & \ln y & \ln z\\ x & y & z \end{pmatrix}, \]
+则
+\[ A'=\begin{pmatrix} \ln x & \ln y & \ln z\\ z & x & y \end{pmatrix}\quad\text{与}\quad A''=\begin{pmatrix} \ln x & \ln y & \ln z\\ y & z & x \end{pmatrix} \]
+都是乱序矩阵。
+\begin{align*}
+&\because\quad S(A)\geqslant S(A'),\quad S(A)\geqslant S(A''),\\
+&\therefore\quad 3S(A)\geqslant S(A)+S(A')+S(A''),\\
+&\qquad S(A)\geqslant \frac{1}{3}[S(A)+S(A')+S(A'')],\\
+&\therefore\quad x\ln x+y\ln y+z\ln z=\ln x^{x}y^{y}z^{z}\\
+&\qquad \geqslant \frac{1}{3}\left(\ln x^{x}y^{y}z^{z}+\ln x^{z}y^{x}z^{y}+\ln x^{y}y^{z}z^{x}\right)\\
+&\qquad =\ln(xyz)^{\frac{x+y+z}{3}},\\
+&\therefore\quad x^{x}y^{y}z^{z}\geqslant (xyz)^{\frac{x+y+z}{3}}.
+\end{align*}
+
+从上面的例子可以看出，使用命题 15 的关键是设计出一个合适的同序矩阵来。由于在 $\triangle ABC$ 内，$a$、$b$、$c$ 与 $A$、$B$、$C$，$h_{a}$、$h_{b}$、$h_{c}$，…等等有相关的单调性，因此就为使用命题 15 提供了可能性。
+
+[例 2] 证明，在 $\triangle ABC$ 中，
+\[ a^{2}+b^{2}+c^{2}\geqslant 2R(h_{a}+h_{b}+h_{c}). \]
+
+\textbf{证明}\quad 原式即
+\[ a\sin A+b\sin B+c\sin C\geqslant a\sin C+b\sin A+c\sin B, \]
+这又等价于 $a^{2}+b^{2}+c^{2}\geqslant ac+bc+ca$。
+
+可见这个不等式的本质是代数的，前面我们已经给出过一个证明。这里用命题 15 证，也是非常简便的。不妨设 $a\leqslant b\leqslant c$，于是
+\begin{align*}
+&M=\begin{pmatrix} a & b & c\\ \sin A & \sin B & \sin C \end{pmatrix}\text{是同序矩阵，}\\
+&M'=\begin{pmatrix} a & b & c\\ \sin C & \sin A & \sin B \end{pmatrix}\text{是乱序矩阵，}
+\end{align*}
+$\therefore\quad S(M)\geqslant S(M')$，即
+\[ a\sin A+b\sin B+c\sin C\geqslant a\sin C+b\sin A+c\sin B, \]
+于是得证。
+
+[例 3] 证明，在 $\triangle ABC$ 中，
+\[ ah_{b}+bh_{c}+ch_{a}\geqslant 6\Delta. \]
+
+\textbf{证明}\quad 不妨设 $a\leqslant b\leqslant c$，则 $h_{a}\geqslant h_{b}\geqslant h_{c}$。于是
+\begin{align*}
+&M=\begin{pmatrix} a & b & c\\ h_{a} & h_{b} & h_{c} \end{pmatrix}\text{是反序矩阵，}\\
+&M'=\begin{pmatrix} a & b & c\\ h_{b} & h_{c} & h_{a} \end{pmatrix}\text{是乱序矩阵。}
+\end{align*}
+\[ \therefore\quad ah_{b}+bh_{c}+ch_{a}=S(M')\geqslant S(M)=6\Delta. \]
+
+[例 4] 证明，在 $\triangle ABC$ 中，
+\[ \begin{aligned}
+&a(-m_{a}+m_{b}+m_{c})+b(m_{a}-m_{b}+m_{c})\\
+&\qquad +c(m_{a}+m_{b}-m_{c})\geqslant 6\Delta.
+\end{aligned} \]
+
+\textbf{证明}\quad 不妨设 $a\geqslant b\geqslant c$，则 $m_{a}\leqslant m_{b}\leqslant m_{c}$。于是
+\begin{align*}
+&M=\begin{pmatrix} a & b & c\\ m_{a} & m_{b} & m_{c} \end{pmatrix}\text{是反序矩阵，}\\
+&M'=\begin{pmatrix} c & a & b\\ m_{a} & m_{b} & m_{c} \end{pmatrix}\text{是乱序矩阵，}\\
+&M''=\begin{pmatrix} b & c & a\\ m_{a} & m_{b} & m_{c} \end{pmatrix}\text{是乱序矩阵。}
+\end{align*}
+\begin{align*}
+&\because\quad S(M)\leqslant S(M'),\quad S(M)\leqslant S(M''),\\
+&\therefore\quad 2S(M)\leqslant S(M')+S(M''),\\
+&\therefore\quad \text{原式左}=S(M')+S(M'')-S(M)\\
+&\qquad\quad \geqslant S(M)=am_{a}+bm_{b}+cm_{c}\\
+&\qquad\quad \geqslant ah_{a}+bh_{b}+ch_{c}=6\Delta.
+\end{align*}
+于是得证。
+
+命题 15 不局限于用在 $\triangle ABC$ 中。当没有 $\triangle ABC$ 的约束时，矩阵的设计甚至更为方便。
+
+[例 5] 如果 $A$、$B$、$C$ 是 $[0,\pi]$ 内的角，证明
+\begin{align*}
+&(1)\qquad \varepsilon(\sin A+\sin B+\sin C)\\
+&\qquad\qquad \leqslant \sin A\sin B\sin C+1+\varepsilon^{3};\\
+&(2)\qquad (1+\varepsilon+\sin A)(1+\varepsilon+\sin B)(1+\varepsilon+\sin C)\\
+&\qquad\qquad \geqslant 9\varepsilon(\sin A+\sin B+\sin C).
+\end{align*}
+其中 $\varepsilon\geqslant 1$。
+
+\textbf{证明}\quad 设计同序矩阵
+\[ M=\begin{pmatrix} \sin A & 1 & \varepsilon\\ \sin B & 1 & \varepsilon\\ \sin C & 1 & \varepsilon \end{pmatrix}, \]
+则
+\[ M'=\begin{pmatrix} \sin A & 1 & \varepsilon\\ \varepsilon & \sin B & 1\\ 1 & \varepsilon & \sin C \end{pmatrix}\text{是乱序矩阵。} \]
+\begin{align*}
+&\because\quad S(M)\geqslant S(M'),\\
+&\therefore\quad \sin A\sin B\sin C+1+\varepsilon^{3}\\
+&\qquad \geqslant \varepsilon(\sin A+\sin B+\sin C).
+\end{align*}
+\begin{align*}
+&\because\quad P(M)\leqslant P(M'),\\
+&\therefore\quad 9\varepsilon(\sin A+\sin B+\sin C)\\
+&\qquad \leqslant (1+\varepsilon+\sin A)(1+\varepsilon+\sin B)(1+\varepsilon+\sin C).
+\end{align*}
+
+[例 6] 证明，在 $\triangle ABC$ 中，
+\[ h_{a}+h_{b}+h_{c}\geqslant 9r, \]
+其中 $h_{a}$、$h_{b}$、$h_{c}$ 是高，$r$ 是内切圆半径。
+
+\textbf{证明}\quad 不妨设 $a\geqslant b\geqslant c$，则 $h_{a}\leqslant h_{b}\leqslant h_{c}$。于是
+\begin{align*}
+&M=\begin{pmatrix} a & b & c\\ h_{a} & h_{b} & h_{c} \end{pmatrix}\text{是反序矩阵，}\\
+&M'=\begin{pmatrix} a & b & c\\ h_{c} & h_{a} & h_{b} \end{pmatrix}\text{是乱序矩阵，}\\
+&M''=\begin{pmatrix} a & b & c\\ h_{b} & h_{c} & h_{a} \end{pmatrix}\text{是乱序矩阵。}
+\end{align*}
+\begin{align*}
+&\because\quad S(M)\leqslant S(M'),\quad S(M)\leqslant S(M''),\\
+&\therefore\quad 3S(M)\leqslant S(M)+S(M')+S(M'').
+\end{align*}
+即 $18\Delta=3(ah_{a}+bh_{b}+ch_{c})\leqslant (a+b+c)(h_{a}+h_{b}+h_{c})$。
+\[ \therefore\quad 18rs\leqslant 2s(h_{a}+h_{b}+h_{c}), \]
+约去 $2s$ 即得证。
+
+\zxswsub{练习题六}
+
+1. 用命题 15 证明，在 $\triangle ABC$ 中，
+\[ (1)\quad aA+bB+cC\geqslant aB+bC+cA; \]
+\[ (2)\quad \frac{Aa+Bb+Cc}{a+b+c}\geqslant \frac{\pi}{3}\geqslant \frac{A\cos A+B\cos B+C\cos C}{\cos A+\cos B+\cos C}. \]
+
+2. 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad a(-h_{a}+h_{b}+h_{c})+b(h_{a}-h_{b}+h_{c})+c(h_{a}+h_{b}-h_{c})\geqslant 6\Delta;\\
+&(2)\quad a(-t_{a}+t_{b}+t_{c})+b(t_{a}-t_{b}+t_{c})+c(t_{a}+t_{b}-t_{c})\geqslant 6\Delta,
+\end{align*}
+其中 $h_{a}$，$t_{a}$ 是过 $A$ 的高与角平分线，等等。
+
+3. 求证，在锐角 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad \cos A+\cos B+\cos C\\
+&\qquad \leqslant \frac{1}{3}(\sin A+\sin B+\sin C)(\ctg A+\ctg B+\ctg C);\\
+&(2)\quad (a+\cos A)(b+\cos B)(c+\cos C)\\
+&\qquad \geqslant (a+\cos B)(b+\cos C)(c+\cos A).
+\end{align*}
+
+4. 求证，在 $\triangle ABC$ 中，
+\begin{align*}
+&(1)\quad a\cos A+b\cos B+c\cos C\leqslant s;\\
+&(2)\quad \sin 2A+\sin 2B+\sin 2C\leqslant \frac{s}{R}.
+\end{align*}
+
+\zxswsub{5. 自变量相等时取极值的多元函数，凸函数}
+
+有一些多元函数，当且仅当各个变量取值相等才取到极值。而确定一个函数是否具有这样的性质，又只要判断一些二元函数当且仅当自变量相等才取极值就可以了；对于对称函数，甚至只要判断一个二元函数有这样的性质就行了。在三角形的不等式中经常出现的是三元对称函数，下面给出的命题就是针对二元函数的。
+
+\textbf{命题 16}\quad 如果函数 $f(x,y,z)$ 在定义域 $D$ 上具有极大（小）值，并且任意固定其中一个自变量，所得到的三个二元函数
+\[ f(x_{0},y,z),\quad f(x,y_{0},z),\quad f(x,y,z_{0}), \]
+分别只在自变量取 $D_{x_{0}}$，$D_{y_{0}}$，$D_{z_{0}}$ 内的等值时取到极大（小）值，那么 $f(x,y,z)$ 在 $D$ 上只有当自变量相等时才取到极大（小）值。其中 $D_{x_{0}}$ 是 $f(x_{0},y,z)$ 的定义域，即
+\[ D_{x_{0}}=\{(y,z)\mid (x_{0},y,z)\in D\}. \]
+$D_{y_{0}}$，$D_{z_{0}}$ 类推。
+
+\textbf{证明}\quad 设 $f(x,y,z)$ 的极大（小）值在 $(x_{0},y_{0},z_{0})$ 处取到，于是二元函数 $f(x_{0},y,z)$ 在 $(y_{0},z_{0})$ 也取得极大（小）值。如果 $y_{0}\ne z_{0}$，就与 $f(x_{0},y,z)$ 在 $D_{x_{0}}$ 上只在 $y=z$ 时取极值矛盾。同样 $x_{0}\ne y_{0}$ 或 $x_{0}\ne z_{0}$ 时也导致矛盾，所以 $x_{0}=y_{0}=z_{0}$。证毕。
+
+[例 1] 求证，在 $\triangle ABC$ 中，
+\[ \sin A+\sin B+\sin C\leqslant \frac{3\sqrt{3}}{2}. \]
+
+\textbf{证明}\quad 考虑对称函数
+\[ f(A,B,C)=\sin A+\sin B+\sin C, \]
+定义域是
+\[ D=\{(A,B,C)\mid A+B+C=\pi,\quad 0<A,\ B,\ C\}. \]
+取 $0<C_{0}<\pi$，则二元函数
+\[ f(A,B,C_{0})=2\sin\frac{\pi-C_{0}}{2}\cos\frac{A-B}{2}+\sin C_{0} \]
+在
+\[ D_{C_{0}}=\{(A,B)\mid A+B=\pi-C_{0},\quad 0<A,\ B\} \]
+上显然只在 $A=B\left(=\dfrac{\pi-C_{0}}{2}\right)$ 时取极大值 $2\sin\dfrac{\pi-C_{0}}{2}+\sin C_{0}$，所以 $f(A,B,C)$ 在 $D$ 上只在 $A=B=C\left(=\dfrac{\pi}{3}\right)$ 时取极大值，极大值为
+\[ f\left(\frac{\pi}{3},\frac{\pi}{3},\frac{\pi}{3}\right)=\frac{3\sqrt{3}}{2}, \]
+即
+\[ \sin A+\sin B+\sin C\leqslant \frac{3\sqrt{3}}{2}. \]
+
+[例 2] 求证，在 $\triangle ABC$ 中，
+\[ \ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}\geqslant 3\sqrt{3}. \]
+
+\textbf{证明}\quad 考虑对称函数
+\[ f(A,B,C)=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}, \]
+定义域是
+\[ D=\{(A,B,C)\mid A+B+C=\pi,\quad 0<A,\ B,\ C\}. \]
+于是
+\[ f(A,B,C_{0})=\frac{\cos\dfrac{A-B}{2}+\sin\dfrac{C_{0}}{2}}{\cos\dfrac{A-B}{2}-\sin\dfrac{C_{0}}{2}}\cdot \ctg\frac{C_{0}}{2} \]
+定义在
+\[ D_{C_{0}}=\{(A,B)\mid A+B=\pi-C_{0},\quad 0<A,\ B\} \text{ 上。} \]
+注意到当 $a>0$，$0<x\leqslant 1$ 时
+\[ \frac{x+a}{x-a}=1+\frac{2a}{x-a}\geqslant 1+\frac{2a}{1-a}=\frac{1+a}{1-a}, \]
+等号当且仅当 $x=1$ 时取到。因此 $f(A,B,C_{0})$ 在 $D_{C_{0}}$ 上只在 $\cos\dfrac{A-B}{2}=1$ 即 $A=B\left(=\dfrac{\pi-C_{0}}{2}\right)$ 时取极小值。所以 $f(A,B,C)$ 在 $D$ 上具有极小值 $f\left(\dfrac{\pi}{3},\dfrac{\pi}{3},\dfrac{\pi}{3}\right)=3\sqrt{3}$。即
+\[ \ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}\geqslant 3\sqrt{3}. \]
+
+命题 16 有一个条件，要先知道 $f(x,y,z)$ 有极值。局限于初等数学，这一点往往是无法验证的，我们在上述例 1、例 2 中也回避了这一步骤。严格地讲这是不够完备的。下面介绍的方法可以比较完整地处理更为广泛的类似问题。
+
+如果对于 $f(x)$ 的定义域 $D$ 中任意的 $x_{1}$、$x_{2}$，有
+\[ f\left(\frac{x_{1}+x_{2}}{2}\right)\leqslant (\geqslant)\frac{f(x_{1})+f(x_{2})}{2} \tag{*} \]
+则把 $f(x)$ 叫做 $D$ 上的凸（凹）函数。
+
+\textbf{命题 17}\quad 如果 $f(x)$ 在 $D$ 上是凸（凹）函数，$n$ 是自然数，那么对于 $x_{1},x_{2},\cdots,x_{n}\in D$，有
+\[ f\left(\frac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right)\leqslant (\geqslant)\frac{f(x_{1})+f(x_{2})+\cdots+f(x_{n})}{n}. \tag{**} \]
+
+\textbf{证明}\quad 当 $n=1$ 时，显然有 $f\left(\dfrac{x_{1}}{1}\right)=\dfrac{f(x_{1})}{1}$。下面对 $n>1$ 进行证明。
+
+先证 $n=2^{m}$ 时命题成立，对 $m$ 用数学归纳法。当 $m=1$ 时，$n=2$，由 $f(x)$ 是凸函数及凸函数的定义式 (*)，可知命题成立。
+
+设 $m=k$ 即 $n=2^{k}$（$k\geqslant 1$）时命题成立：
+\[ f\left(\frac{x_{1}+x_{2}+\cdots+x_{2^{k}}}{2^{k}}\right)\leqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{2^{k}})}{2^{k}}. \]
+那么当 $m=k+1$ 即 $n=2^{k+1}$ 时，
+\begin{align*}
+&\frac{f(x_{1})+\cdots+f(x_{2^{k+1}})}{2^{k+1}}
+=\frac{1}{2}\left[\frac{f(x_{1})+\cdots+f(x_{2^{k}})}{2^{k}}\right.\\
+&\qquad\qquad \left.+\frac{f(x_{2^{k}+1})+\cdots+f(x_{2^{k+1}})}{2^{k}}\right]\\
+&\quad \geqslant \frac{1}{2}\left[f\left(\frac{x_{1}+\cdots+x_{2^{k}}}{2^{k}}\right)+f\left(\frac{x_{2^{k}+1}+\cdots+x_{2^{k+1}}}{2^{k}}\right)\right]\\
+&\quad \geqslant f\left(\frac{\dfrac{x_{1}+\cdots+x_{2^{k}}}{2^{k}}+\dfrac{x_{2^{k}+1}+\cdots+x_{2^{k+1}}}{2^{k}}}{2}\right)\\
+&\quad =f\left(\frac{x_{1}+\cdots+x_{2^{k+1}}}{2^{k+1}}\right).
+\end{align*}
+
+这样就对 $n=2^{m}$（$m$ 为自然数）证明了命题成立。
+
+再证 $n\ne 2^{m}$ 时命题也成立。不妨设有 $m$，使得
+\[ 2^{m-1}<n<2^{m}. \]
+我们设 $A=\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}$，即 $x_{1}+\cdots+x_{n}=nA$。
+
+在 $x_{1}$，$x_{2}$，…，$x_{n}$ 后加入 $2^{m}-n$ 个 $A$，就凑成 $2^{m}$ 个数：
+\[ x_{1},\ x_{2},\ \cdots,\ x_{n},\ \underbrace{A,\ \cdots,\ A}_{2^{m}-n} \]
+对这一列数可以用前面已证明的结论。
+\begin{align*}
+&\because\quad f\left(\frac{x_{1}+x_{2}+\cdots+x_{n}+A+\cdots+A}{2^{m}}\right)\\
+&\qquad =f\left(\frac{nA+(2^{m}-n)A}{2^{m}}\right)=f(A),\\
+&\therefore\quad \frac{f(x_{1})+\cdots+f(x_{n})+\overbrace{f(A)+\cdots+f(A)}^{2^{m}-n}}{2^{m}}\leqslant f(A),\\
+&\therefore\quad f(x_{1})+\cdots+f(x_{n})\leqslant 2^{m}f(A)-(2^{m}-n)f(A)\\
+&\qquad\quad =nf(A),\\
+&\therefore\quad \frac{f(x_{1})+\cdots+f(x_{n})}{n}\leqslant f(A)=f\left(\frac{x_{1}+\cdots+x_{n}}{n}\right).
+\end{align*}
+命题证毕。
+
+这个命题是说，如果对任意 $x_{1}$、$x_{2}$ 有 (*) 成立，就可推出 (**) 成立。而 (*) 的验证就有可能用初等数学工具完成。如果用上一点初等微积分方法，论证一个函数是凸函数就可以作得更简洁（见本书三）。另外，凸函数的图象特点是向下凸，凹函数的图象特点是向上凸，因此根据一个函数的图象，也可初步地判断一个函数的凸性，这些都是使用命题 17 的有利之处。
+
+现在我们用命题 17 重新处理一下例 2，这个例子还说明了对于乘积如何使用命题 17。
+
+[例 3] 求证，在 $\triangle ABC$ 中，
+\[ \ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}\geqslant 3\sqrt{3}. \]
+
+\textbf{证明}\quad 考察函数 $f(x)=\ln\ctg\dfrac{x}{2}$，$x\in\left(0,\dfrac{\pi}{2}\right)$，下面证明 $f(x)$ 是凸函数，即
+\[ \frac{f(x_{1})+f(x_{2})}{2}\geqslant f\left(\frac{x_{1}+x_{2}}{2}\right). \]
+\begin{align*}
+&f(x_{1})+f(x_{2})=\ln\ctg\frac{x_{1}}{2}+\ln\ctg\frac{x_{2}}{2}\\
+&\quad =\ln\left(\ctg\frac{x_{1}}{2}\ctg\frac{x_{2}}{2}\right)\\
+&\quad =\ln\left(\frac{\cos\dfrac{x_{1}-x_{2}}{2}+\cos\dfrac{x_{1}+x_{2}}{2}}{\cos\dfrac{x_{1}-x_{2}}{2}-\cos\dfrac{x_{1}+x_{2}}{2}}\right)\\
+&\quad =\ln\left(1+\frac{2\cos\dfrac{x_{1}+x_{2}}{2}}{\cos\dfrac{x_{1}-x_{2}}{2}-\cos\dfrac{x_{1}+x_{2}}{2}}\right)\\
+&\quad \geqslant \ln\left(1+\frac{2\cos\dfrac{x_{1}+x_{2}}{2}}{1-\cos\dfrac{x_{1}+x_{2}}{2}}\right)=\ln\left(\frac{\cos^{2}\dfrac{x_{1}+x_{2}}{4}}{\sin^{2}\dfrac{x_{1}+x_{2}}{4}}\right)\\
+&\quad =2\ln\ctg\frac{x_{1}+x_{2}}{4}=2f\left(\frac{x_{1}+x_{2}}{2}\right).
+\end{align*}
+于是有
+\[ \frac{f(x_{1})+f(x_{2})+f(x_{3})}{3}\geqslant f\left(\frac{x_{1}+x_{2}+x_{3}}{3}\right), \]
+即
+\[ \frac{1}{3}\ln\left(\ctg\frac{x_{1}}{2}\ctg\frac{x_{2}}{2}\ctg\frac{x_{3}}{2}\right)\geqslant \ln\left(\ctg\frac{x_{1}+x_{2}+x_{3}}{6}\right) \]
+\[ \therefore\quad \ctg\frac{x_{1}}{2}\ctg\frac{x_{2}}{2}\ctg\frac{x_{3}}{2}\geqslant \ctg^{3}\left(\frac{x_{1}+x_{2}+x_{3}}{6}\right). \]
+特别地当 $x_{1}=A$，$x_{2}=B$，$x_{3}=C$ 时，有
+\[ \ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}\geqslant \ctg^{3}\frac{\pi}{6}=(\sqrt{3})^{3}=3\sqrt{3}. \]
+
+命题 17 的好处还在于可以处理 $n$（$n>3$）个函数的和。
+
+[例 4] 如果 $0\leqslant x_{i}\leqslant \pi$，$i=1,2,\cdots,n$，那么
+\[ \frac{\sin x_{1}+\sin x_{2}+\cdots+\sin x_{n}}{n}\leqslant \sin\frac{x_{1}+x_{2}+\cdots+x_{n}}{n}. \]
+
+\textbf{证明}\quad 设 $f(x)=\sin x$，$0\leqslant x\leqslant \pi$，我们来证明 $f(x)$ 是凹函数，即
+\[ \frac{f(x_{1})+f(x_{2})}{2}\leqslant f\left(\frac{x_{1}+x_{2}}{2}\right). \]
+这是很容易的，因为
+\begin{align*}
+\frac{f(x_{1})+f(x_{2})}{2}&=\frac{\sin x_{1}+\sin x_{2}}{2}\\
+&=2\sin\frac{x_{1}+x_{2}}{2}\cos\frac{x_{1}-x_{2}}{2}\\
+&\leqslant 2\sin\frac{x_{1}+x_{2}}{2}=2f\left(\frac{x_{1}+x_{2}}{2}\right).
+\end{align*}
+于是有
+\[ \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{n})}{n}\leqslant f\left(\frac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right). \]
+即
+\[ \frac{\sin x_{1}+\sin x_{2}+\cdots+\sin x_{n}}{n}\leqslant \sin\left(\frac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right). \]
+
+特别地，有命题 2(1)。
+
+关于命题 17 中等号成立的条件，其结论是：如果 $f(x)$ 是非线性的连续函数，那么等号当且仅当各个 $x_{i}$ 相等时取到。详细的讨论从略。用到本例上，可知等号成立的条件是 $x_{1}=x_{2}=\cdots=x_{n}$。
+
+[例 5] 求证，在 $\triangle ABC$ 中，
+\[ \tg\frac{A}{m}+\tg\frac{B}{m}+\tg\frac{C}{m}\geqslant 3\tg\frac{\pi}{3m}. \]
+其中 $m$ 是 $\geqslant 2$ 的实数。
+
+\textbf{证明}\quad 设 $f(x)=\tg\dfrac{x}{m}$，$x\in(0,\pi)$。先验证 $f(x)$ 是凸函数。
+\begin{align*}
+f(x_{1})+f(x_{2})&=\tg\frac{x_{1}}{m}+\tg\frac{x_{2}}{m}
+=\frac{\sin\left(\dfrac{x_{1}+x_{2}}{m}\right)}{\cos\dfrac{x_{1}}{m}\cos\dfrac{x_{2}}{m}}\\
+&=\frac{2\sin\left(\dfrac{x_{1}+x_{2}}{m}\right)}{\cos\left(\dfrac{x_{1}+x_{2}}{m}\right)+\cos\left(\dfrac{x_{1}-x_{2}}{m}\right)}\\
+&\geqslant \frac{2\sin\left(\dfrac{x_{1}+x_{2}}{m}\right)}{\cos\left(\dfrac{x_{1}+x_{2}}{m}\right)+1}\\
+&=2\tg\left(\frac{x_{1}+x_{2}}{2m}\right)=2f\left(\frac{x_{1}+x_{2}}{2}\right).
+\end{align*}
+其中用到 $m\geqslant 2$ 时，$\cos\dfrac{x_{1}}{m}\cos\dfrac{x_{2}}{m}>0$。
+\[ \therefore\quad \frac{f(x_{1})+f(x_{2})+f(x_{3})}{3}\geqslant f\left(\frac{x_{1}+x_{2}+x_{3}}{3}\right), \]
+当 $x_{1}=\dfrac{A}{m}$，$x_{2}=\dfrac{B}{m}$，$x_{3}=\dfrac{C}{m}$ 时，有
+\[ \tg\frac{A}{m}+\tg\frac{B}{m}+\tg\frac{C}{m}\geqslant 3\tg\left(\frac{\dfrac{A}{m}+\dfrac{B}{m}+\dfrac{C}{m}}{3}\right)=3\tg\frac{\pi}{3m}. \]
+
+% <<<PART_END>>>

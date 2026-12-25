@@ -1,0 +1,808 @@
+% <<<PART_START>>> book=10 part=part_03 pdf=51-75
+\[
+f(x)=tx^2-(s_1+s_2)x+v(s_1-s_2)-tv^2 \geq 0.
+\]
+二次三项式 $f(x)$ 的判别式
+\[
+\begin{aligned}
+\Delta &= (s_1+s_2)^2-4t\left[v(s_1-s_2)-tv^2\right] \\
+&= (s_1+s_2-2vt)^2+8s_2vt > 0.
+\end{aligned}
+\]
+（因为 $s_2$、$v$、$t$ 都是正的）所以，$f(x)$ 有两个不同实根 $x_1$ 和 $x_2$。而 $f(x)$ 的首项系数 $t>0$，因此，原不等式的解是 $x \leq x_1$ 或者 $x \geq x_2$。而 $x<x_1$ 不合题意。所以船的速度应当是
+\[
+x \geq \frac{s_1+s_2+\sqrt{(s_1+s_2)^2-4tv(s_1-s_2-tv)}}{2t}.
+\]
+
+\zxswsub{习\quad 题}
+
+解下列各不等式组，并且作出它们的图象：
+
+\begin{center}
+\begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+1. $\begin{cases} x-y-1>0, \\ 2x-y-3<0; \end{cases}$ &
+2. $\begin{cases} 3x+5y>7, \\ 4x+5y>9; \end{cases}$ \\[3pt]
+3. $\begin{cases} 3x-1>x+3y, \\ x(1-3x)>4x-3x^2-2y; \end{cases}$ &
+4. $\begin{cases} 3x>y, \\ 4+2x<3y, \\ 2y-8<x; \end{cases}$ \\[3pt]
+5. $\begin{cases} 2x-y+1=0, \\ x+y+2>0; \end{cases}$ &
+6. $\begin{cases} x-y+1=0, \\ 2x-y+2>0, \\ x-2y+4>0. \end{cases}$
+\end{tabular}
+\end{center}
+
+7. 一位工人第一次技术革新后，每小时多做了 10 个零件，这样他一天（8 小时）里所做的零件超过了 200 个，而第二次技术革新后，每小时又多做了 27 个零件，这样他半天（4 小时）里所做的零件就超过第一次革新后一天所做的零件。他第二次革新后比第一次革新前的生产效率提高了几倍？
+
+8. 从地面铅直向上抛出一块石头，它的初速是 $v_0$。在多少时间后石头将达到高是 $h$ 的篱笆的上方？（在时间 $t$ 的瞬刻石头和地面的距离公式是 $s=v_0t-\dfrac{gt^2}{2}$。）
+
+\zxswsec{三\quad 不等式的证明}
+
+\begin{center}
+另一类问题。——介绍几个绝对不等式的证明。
+\end{center}
+
+现在我们转到绝对不等式的证明问题。先来看看第一节里由“自来水管”问题归结出来的不等式（1）和（2）。这两个不等式，根据不等式的基本性质很容易得到证明。例如，要证明当 $a$ 和 $b$ 是任意正数，并且 $a \neq b$ 的时候，不等式 $\left(\dfrac{a+b}{2}\right)^2 > ab$ 成立。根据基本性质（6），我们知道，要证明 $\left(\dfrac{a+b}{2}\right)^2 > ab$，就只要证明 $(a+b)^2 > 4ab$；再根据性质（3），要证明 $(a+b)^2 > 4ab$，只要证明 $(a+b)^2-4ab > 0$ 就可以了。但是，$(a+b)^2-4ab=(a-b)^2$，已知 $a \neq b$，所以可以得到 $(a-b)^2 > 0$。证明完毕。
+
+如果把上面证明了的不等式 $\left(\dfrac{a+b}{2}\right)^2 > ab$ 的两边开平方［根据性质（11）；这里，$\dfrac{a+b}{2}$ 和 $ab$ 都是正数］，就得到 $\dfrac{a+b}{2} > \sqrt{ab}$。此外，还容易看出当 $a=b$ 的时候，$\dfrac{a+b}{2}=\sqrt{ab}$。这样，我们就得到了一个重要的不等式：
+\[
+\frac{a+b}{2} \geq \sqrt{ab}. \tag{1}
+\]
+（$a$、$b$ 都是正数）
+这里，相等关系只在 $a=b$ 的时候成立，不等式（1）表明了两个正数 $a$、$b$ 的算术平均值 $\dfrac{a+b}{2}$ 不小于它们的几何平均值 $\sqrt{ab}$。
+
+我们再来看另外一个有趣的问题：
+
+从火车上下来两个旅客，他们沿同一路线走向同一地点。旅客甲一半时间行走的速度是 $a$，另一半时间行走的速度是 $b$。而旅客乙则用速度 $a$ 行走一半路程，用速度 $b$ 行走另一半路程，哪一个旅客先到达指定地点？
+
+容易看出，如果 $a=b$，那末甲乙的走法完全一样。现在假设 $a \neq b$。
+
+假设这段路程是 $s$，甲、乙走完这段路程所化的时间分别是 $T_1$、$T_2$，那末
+\[
+\frac{T_1}{2}a+\frac{T_1}{2}b=s,
+\]
+就是
+\[
+T_1=\frac{2s}{a+b};
+\]
+又
+\[
+T_2=\frac{s}{2a}+\frac{s}{2b}=\frac{s(a+b)}{2ab}.
+\]
+因此，问题就是要比较 $\dfrac{2s}{a+b}$ 和 $\dfrac{s(a+b)}{2ab}$ 两个数的大小，这里 $a$、$b$、$s$ 都是正数。
+
+从这里，读者会觉得这和绝对不等式的证明问题不同。绝对不等式的证明问题是，知道了两个式子的大小关系，要求我们证明这个关系；现在的问题却是要我们来判断两个式子的大小关系。当然，这两类问题是有区别的，但是，实质上又是一致的。例如，在上面这个例子里，当我们还没有知道 $\dfrac{2s}{a+b}$ 和 $\dfrac{s(a+b)}{2ab}$ 哪一个大的时候，可以暂时用记号“$\vee$”来代替“$>$”或者“$<$”里的某一个，就是写成 $\dfrac{2s}{a+b} \vee \dfrac{s(a+b)}{2ab}$，而问题是要决定这个“$\vee$”究竟是“$>$”还是“$<$”。但不管怎样，$\dfrac{2s}{a+b} \vee \dfrac{s(a+b)}{2ab}$ 总是一个不等式，就可以根据不等式的基本性质先化简：
+
+因为 $s>0$，根据性质（6）约去不等式 $\dfrac{2s}{a+b} \vee \dfrac{s(a+b)}{2ab}$ 两边的 $s$，得到\footnote{对于记号“$\vee$”，我们把和它同向的不等号仍记作“$\vee$”，而用“$\wedge$”来表示和它异向的不等号。例如从 $a \vee b$ 推出 $-a \wedge -b$。}
+\[
+\frac{2}{a+b} \vee \frac{a+b}{2ab}.
+\]
+
+两边乘以正数 $2ab(a+b)$，得
+\[
+4ab \vee (a+b)^2, \qquad \text{或者} \qquad ab \vee \left(\frac{a+b}{2}\right)^2.
+\]
+
+在本节开头我们已经证明了当 $a$、$b$ 都是正数的时候，不等式 $ab < \left(\dfrac{a+b}{2}\right)^2$ 成立。因此，我们知道，这里 $ab < \left(\dfrac{a+b}{2}\right)^2$，而且从它逐步倒推上去，就可以得到
+\[
+\frac{2s}{a+b} < \frac{s(a+b)}{2ab}.
+\]
+就是 $T_1<T_2$。
+
+这就是说，旅客甲先到达指定的地点。
+
+把这个问题的解题过程和前面那个绝对不等式的证明过程作比较，我们就可以看出，这两类问题在实质上是一致的。而且解这两类问题所用的方法也极为类似：都是从原不等式出发，利用定义或者基本性质逐步进行化简，最后把问题归结到一个明显成立的不等式，从而证明了原不等式成立。
+
+上面所说的这种方法是常用的一种方法，叫做逆证法。用逆证法证题时，应当特别注意：\zxswemph{推导过程中的每一步推导都必须是可逆的}\footnote{从甲推得乙的一步推导，如果倒过来也可以从乙推得甲，那末这个推导过程就是可逆的。例如，从 $a>b$ 推得 $2a>2b$ 是可逆推导，而从 $a>b$ 推得 $a+2>b$ 就不是可逆的。}。从上面两个例子我们可以看到，把原不等式逐步化简后，最后还应当逐步倒推上去，从而得出原不等式成立。因此，如果原来的化简过程中有一步推导不是可逆的话，逆证法就不能应用了。
+
+我们再举个用逆证法证题的例子：
+
+\textbf{例 1}\quad 求证：$3(1+a^2+a^4) \geq (1+a+a^2)^2$。
+
+\textbf{证明}\quad 这里，$1+a^2+a^4=(1+a+a^2)(1-a+a^2)$，而 $1+a+a^2>0$，所以原不等式的两边可以约去 $(1+a+a^2)$，得
+\[
+3(1-a+a^2) \geq 1+a+a^2.
+\]
+移项，得
+\begin{align*}
+2-4a+2a^2 &\geq 0, \\
+\text{就是}\qquad 2(1-a)^2 &\geq 0.
+\end{align*}
+这个不等式显然成立，而上面各步推导都是可逆的，因此原不等式成立。再从 $2(1-a)^2 \geq 0$ 知道在且只在 $a=1$ 的时候，原式取等号\footnote{用“$\geq$”或者“$\leq$”连结起来的绝对不等式，在证明了它以后，还必须指出在什么条件下原式取等号。}。证明完毕。
+
+绝对不等式的证明方法是多种多样的。除了用逆证法来证明以外，有些不等式我们可以根据“不等”概念的定义直接证明；有些不等式则可以利用某个已经证实成立的不等式来证明（因此多熟悉几个比较常用的绝对不等式是有好处的）；有些不等式还要用数学归纳法来证明；等等。而且在一个题目的证明过程中，也往往不止应用一种方法，而需要灵活运用各种方法的。
+
+因此，要培养和提高自己的证题能力，就要“多看多做”，特别是多做题目。多看可以多见识几种证题的方法和技巧，但光看还不行，在看的时候就要一边看一边思考（自己设想应当怎样做），看了后还要做题目。这样才能锻炼我们的思维，掌握各种不同的方法，培养证题的技能。下面我们举例说明几种比较常用的方法和技巧。读者对这些例题如能仔细研究，再多做习题，就不难逐步掌握证题的技能。
+
+\textbf{例 2}\quad 求证：$ab+bc+ca \leq a^2+b^2+c^2$\footnote{这个题目写得更完整些就应当是“求证：对于任何实数 $a$、$b$、$c$，不等式 $ab+bc+ca \leq a^2+b^2+c^2$ 成立”。我们在这里只把这个不等式写出来，而略去了“$a$、$b$、$c$ 都是任何实数”等字。后面的例子和习题也一样。}。
+
+\textbf{分析}\quad 根据“不等”概念的定义，我们应当证明
+\[
+a^2+b^2+c^2-(ab+bc+ca) \geq 0.
+\]
+要证明一个式子不小于零，一般地先设法把这个式子化成一个平方数或者几个平方数的和的形式。
+
+\textbf{证明}\quad 移项，得 $a^2+b^2+c^2-(ab+bc+ca) \geq 0$。
+
+因为
+\[
+\begin{aligned}
+& a^2+b^2+c^2-(ab+bc+ca) \\
+={}& \frac{1}{2}\left[a^2+b^2-2ab+b^2+c^2-2bc+c^2+a^2-2ca\right] \\
+={}& \frac{1}{2}\left[(a-b)^2+(b-c)^2+(c-a)^2\right],
+\end{aligned}
+\]
+这里，$\dfrac{1}{2}>0$，$(a-b)^2 \geq 0$，$(b-c)^2 \geq 0$，$(c-a)^2 \geq 0$。所以
+\[
+\frac{1}{2}\left[(a-b)^2+(b-c)^2+(c-a)^2\right] \geq 0,
+\]
+就是
+\[
+a^2+b^2+c^2-(ab+bc+ca) \geq 0.
+\]
+因此原不等式成立。而且容易看出：在且只在 $a=b=c$ 的时候，原式取等号。证明完毕。
+
+\zxswsub{习\quad 题}
+
+1. 求证：$\pi\left(\dfrac{l}{2\pi}\right)^2 > \left(\dfrac{l}{4}\right)^2$。［就是第一节里的不等式（1）。］
+
+2. 求证：$(a+b+c)(a^3+b^3+c^3) \geq (a^2+b^2+c^2)^2$。（$a$、$b$、$c$ 都是正数）
+
+3. 求证：$a^4+b^4 \geq a^3b+ab^3$。
+
+4. 常见的屋顶如图（甲）那样形式的有两个面，屋脊与房屋等长；（乙）那样形式的有四个面，屋脊比房屋短。那末，在底、高相等的情况下，究竟哪一种屋顶用瓦比较省？
+
+［提示\quad 这个问题可以归结为，比较图（丙）里三角形 $ABC$ 与三角形 $ABD$ 的面积的和同三角形 $ACD$ 的面积的大小问题。设 $CD$ 的长是 $2b$，$AB$ 的长是 $c$，$\triangle BCD$ 的高是 $h$，可以就 $c<b$，$c=b$，$c>b$ 不同情况分别讨论。］
+
+\zxswfigpair{figures/p0057_073_612.png}{（甲）}{figures/p0057_568_619.png}{（乙）}
+
+\zxswfig{0.62}{figures/part03_p057_c.png}{（丙）\qquad （第 4 题）}
+
+\textbf{例 3}\quad 求证：$\sqrt{(a+c)(b+d)} \geq \sqrt{ab}+\sqrt{cd}$。（$a$、$b$、$c$、$d$ 都是正数）
+
+\textbf{分析}\quad 因为 $a$、$b$、$c$、$d$ 都是正数，根据性质（11），我们只要证明
+\[
+(a+c)(b+d) \geq ab+cd+2\sqrt{ab}\sqrt{cd}.
+\]
+就是
+\[
+ab+cd+bc+ad \geq ab+cd+2\sqrt{abcd},
+\]
+而根据性质（3）又只要证明 $bc+ad \geq 2\sqrt{abcd}$ 就好了。利用前面已经证明了的不等式（1），可以知道，$bc+ad \geq 2\sqrt{abcd}$，就是
+\[
+\frac{bc+ad}{2} \geq \sqrt{bc \cdot ad}
+\]
+是成立的。而且可以知道，当 $ad=bc$ 时取等号。
+
+\textbf{例 4}\quad 设 $a_1$，$a_2$，……，$a_n$ 都是正数，并且它们的乘积 $a_1 \cdot a_2 \cdot \cdots \cdot a_n=1$。求证：
+\[
+(1+a_1)(1+a_2)\cdots(1+a_n) \geq 2^n.
+\]
+
+\textbf{证明}\quad 因为 $\dfrac{1+a_1}{2} \geq \sqrt{1 \cdot a_1}=\sqrt{a_1}$，所以
+\[
+1+a_1 \geq 2\sqrt{a_1}.
+\]
+同理可知
+\[
+\begin{aligned}
+1+a_2 &\geq 2\sqrt{a_2}, \\
+&\cdots\cdots\cdots\cdots \\
+1+a_n &\geq 2\sqrt{a_n}.
+\end{aligned}
+\]
+因为 $a_1$，$a_2$，……，$a_n$ 都是正数，根据性质（6），把这些不等式的两边相乘，得
+\[
+(1+a_1)(1+a_2)\cdots(1+a_n) \geq 2^n\sqrt{a_1 \cdot a_2 \cdot \cdots \cdot a_n}=2^n.
+\]
+因为在 $a_i=1$ 的时候，$1+a_i \geq 2\sqrt{a_i}$ 取等号，所以原式只在 $a_1=a_2=\cdots=a_n=1$ 的时候取等号。证明完毕。
+
+上面的例 2 我们是从定义出发来证明的，而例 3 和例 4 的证明则都利用了前面已经证明了的不等式（1）。此外，从例 2（还有第 53 页习题里第 2、3 题）还可以看到，在证明不等式的过程中也常要利用一些已知的恒等式。现在来看下面的例子：
+
+\textbf{例 5}\quad 如果 $a \geq b>0$，那末
+\[
+n(a-b)b^{n-1} \leq a^n-b^n \leq n(a-b)a^{n-1}. \quad (n\text{ 是正整数})
+\]
+
+\textbf{证明}
+\[
+a^n-b^n=(a-b)(a^{n-1}+a^{n-2}b+\cdots+ab^{n-2}+b^{n-1}).
+\]
+因为 $a \geq b$，所以把上式右边第二个括号里的 $b$ 都换成 $a$，就得
+\[
+\begin{aligned}
+a^n-b^n &\leq (a-b)(a^{n-1}+a^{n-2}\cdot a+\cdots+a\cdot a^{n-2}+a^{n-1}) \\
+&= (a-b)\cdot na^{n-1} \\
+&= n(a-b)a^{n-1}.
+\end{aligned}
+\]
+同样，可以证得
+\[
+a^n-b^n \geq n(a-b)b^{n-1}.
+\]
+很明显，只在 $a=b$ 的时候，原式取等号。证明完毕。
+
+在上面这个例子的证明过程中，我们用了一点技巧，那就是：如果 $B_1+B_2+\cdots+B_k$ 的各项 $B_i$ 都不大于 $A$，那末把它们都换成 $A$ 后就得到关系式 $B_1+B_2+\cdots+B_k \leq A+A+\cdots+A=kA$。实际上，这就是把 $B_1 \leq A$，$B_2 \leq A$，……，$B_k \leq A$ 这 $k$ 个不等式相加的结果。下面的习题都可以应用这个技巧。
+
+\zxswsub{习\quad 题}
+
+1. 求证：$\dfrac{1}{n+1}+\dfrac{1}{n+2}+\cdots+\dfrac{1}{2n} \geq \dfrac{1}{2}$。（$n$ 是正整数）
+
+［提示\quad 把左边的各项分别与 $\dfrac{1}{2n}$ 比较。］
+
+2. 求证：
+\[
+\begin{aligned}
+& \sqrt{a_1a_2}+\sqrt{a_1a_3}+\cdots+\sqrt{a_1a_n}+\sqrt{a_2a_3}+\cdots \\
+& \qquad +\sqrt{a_{n-1}a_n} \leq \frac{n-1}{2}(a_1+a_2+\cdots+a_n).
+\end{aligned}
+\]
+（$a_1$、$a_2$、……、$a_n$ 都是正数）
+
+［提示\quad 利用本节里的不等式（1）。］
+
+3. 求证：$\dfrac{1}{n+1}+\dfrac{1}{n+2}+\cdots+\dfrac{1}{3n+1}>1$。（$n$ 是正整数）
+
+［提示\quad 把左边改写为 $\left(\dfrac{1}{n+1}+\dfrac{1}{3n+1}\right)+\left(\dfrac{1}{n+2}+\dfrac{1}{3n}\right)+\cdots+\left(\dfrac{1}{2n}+\dfrac{1}{2n+2}\right)+\dfrac{1}{2n+1}$，然后各括号里分别通分，再应用本节里的不等式（1）。］
+
+\textbf{例 6}\quad 求证：
+\[
+1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{n}} > 2(\sqrt{n+1}-1).
+\]
+
+\textbf{证明}
+\[
+\begin{aligned}
+\because \quad \sqrt{k+1}-\sqrt{k} &= \frac{\sqrt{k+1}+\sqrt{k}}{\sqrt{k+1}+\sqrt{k}}(\sqrt{k+1}-\sqrt{k}) \\
+&= \frac{(k+1)-k}{\sqrt{k+1}+\sqrt{k}} = \frac{1}{\sqrt{k+1}+\sqrt{k}} < \frac{1}{2\sqrt{k}}, \\
+\therefore \quad \frac{1}{\sqrt{k}} &> 2(\sqrt{k+1}-\sqrt{k}).
+\end{aligned}
+\]
+使 $k=1,2,\cdots,n$，我们得到下面的 $n$ 个不等式：
+\[
+\begin{gathered}
+1 > 2(\sqrt{2}-1), \\
+\frac{1}{\sqrt{2}} > 2(\sqrt{3}-\sqrt{2}), \\
+\frac{1}{\sqrt{3}} > 2(\sqrt{4}-\sqrt{3}), \\
+\cdots\cdots\cdots\cdots\cdots\cdots \\
+\frac{1}{\sqrt{n}} > 2(\sqrt{n+1}-\sqrt{n}).
+\end{gathered}
+\]
+把这些不等式的两边分别相加，就得到
+\[
+1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{n}} > 2(\sqrt{n+1}-1).
+\]
+证明完毕。
+
+上面的例 5、例 6 都用到“把和式里的各项都换以较大（或者较小）的数”这一点，下面的例题 7—9 与例 5、6 相类似。
+
+\textbf{例 7}\quad 求证：
+\[
+1+\frac{1}{1}+\frac{1}{1\times 2}+\frac{1}{1\times 2\times 3}+\cdots+\frac{1}{n!}<3.
+\]
+（$n!=1\times 2\times 3\times\cdots\times n$）
+
+\textbf{证明}\quad 当 $k$ 是大于 $2$ 的正整数的时候，
+\[
+\begin{aligned}
+& \frac{1}{1\times 2\times 3\times\cdots\times k} < \frac{1}{1\times 2\times 2\times\cdots\times 2}=\frac{1}{2^{k-1}}. \\
+\therefore \quad & 1+\frac{1}{1}+\frac{1}{1\times 2}+\frac{1}{1\times 2\times 3}+\cdots+\frac{1}{n!} < 1+1 \\
+& \qquad +\frac{1}{2}+\frac{1}{2^2}+\cdots+\frac{1}{2^{n-1}} \\
+& \qquad = 1+\frac{1-\dfrac{1}{2^n}}{1-\dfrac{1}{2}} = 3-\frac{1}{2^{n-1}} < 3.
+\end{aligned}
+\]
+证明完毕。
+
+注\quad 在上面的证明过程中，我们用到了等比数列的前 $n$ 项和的公式：
+\[
+1+\frac{1}{2}+\frac{1}{2^2}+\cdots+\frac{1}{2^{n-1}}=\frac{1-\dfrac{1}{2^n}}{1-\dfrac{1}{2}}.
+\]
+
+\zxswsub{习\quad 题}
+
+求证：$\left(1+\dfrac{1}{n}\right)^n<3$。（$n$ 是正整数）
+
+［提示\quad 利用牛顿二项式定理
+\[
+\begin{aligned}
+(a+b)^n ={}& a^n+na^{n-1}b+\frac{n(n-1)}{1\times 2}a^{n-2}b^2+\cdots \\
+& +\frac{n(n-1)\cdots(n-k+1)}{1\times 2\times\cdots\times k}a^{n-k}b^k+\cdots \\
+& +\frac{n(n-1)\cdots 2}{1\times 2\times\cdots\times(n-1)}ab^{n-1}+\frac{n(n-1)\cdots 1}{1\times 2\times\cdots\times n}b^n,
+\end{aligned}
+\]
+把这个不等式归结为例 7 的不等式；再利用
+\[
+\frac{n(n-1)\cdots(n-k+1)}{k!}\cdot\frac{1}{n^k}=\frac{1}{k!}\cdot\frac{n}{n}\cdot\frac{n-1}{n}\cdots\frac{n-k+1}{n}<\frac{1}{k!}.
+\]
+］
+
+\textbf{例 8}\quad 求证：
+\[
+\left(2-\frac{1}{n}\right)\left(2-\frac{3}{n}\right)\cdots\cdots\left(2-\frac{2n-1}{n}\right) \geq \frac{1}{n!}.
+\]
+（$n$ 是正整数）
+
+\textbf{证明}\quad 左边和右边都有 $n$ 个因数。
+
+当 $n=1$ 的时候，两边显然相等；
+
+当 $n>1$ 的时候，
+\[
+\begin{gathered}
+2-\frac{1}{n}>1,\\
+2-\frac{3}{n}\geq\frac{1}{2},\\
+\cdots\cdots\cdots\cdots\cdots\cdots \\
+2-\frac{2n-1}{n}=\frac{1}{n}.
+\end{gathered}
+\]
+把这 $n$ 个不等式的两边相乘，就得到
+\[
+\left(2-\frac{1}{n}\right)\left(2-\frac{3}{n}\right)\cdots\cdots\left(2-\frac{2n-1}{n}\right)>\frac{1}{n!}.
+\]
+\[
+\therefore\quad \left(2-\frac{1}{n}\right)\left(2-\frac{3}{n}\right)\cdots\cdots\left(2-\frac{2n-1}{n}\right)\geq\frac{1}{n!}.
+\]
+并且只在 $n=1$ 的时候，原式取等号。证明完毕。
+
+\textbf{例 9}\quad 求证：$\sqrt[n]{n!}\geq\sqrt{n}$。（$n$ 是正整数）
+
+\textbf{分析}\quad 这里，$n$ 是正数。因此，如果我们能够证明 $(n!)^2\geq n^n$，那末两边开 $2n$ 次方后就可以得到 $\sqrt[n]{n!}\geq\sqrt{n}$。
+
+因为 $(n!)^2=[1\cdot n][2(n-1)][3(n-2)]\cdots\cdots[n\cdot 1]$，这个等式的右边恰好有 $n$ 个因式，所以我们只要设法证明每一个因式都不小于 $n$（就是 $\geq n$）。而这些因式的一般形式是 $k(n-k+1)$，这里 $1\leq k\leq n$。因此，要证明 $k(n-k+1)\geq n$，就是要证明 $k(n-k+1)-n\geq 0$。
+
+事实上，$k(n-k+1)-n=(n-k)k-(n-k)=(n-k)(k-1)\geq 0$。所以 $k(n-k+1)\geq n$，再使 $k=1,2,\cdots,n$，我们就得到 $n$ 个不等式。把这些不等式的两边相乘，就证明了原不等式成立，并且在 $n=1,2$ 的时候，原式取等号。
+
+下面的两个例子的证明方法也和例 7 的方法相类似，但还要用到其他原理。
+
+\textbf{例 10}\quad 求证：$\dfrac{1}{1^2}+\dfrac{1}{2^2}+\dfrac{1}{3^2}+\cdots\cdots+\dfrac{1}{n^2}<2$。
+
+\textbf{证明}\quad 因为
+\[
+\begin{aligned}
+\frac{1}{k^2}&<\frac{1}{k(k-1)}\\
+&=\frac{1}{k-1}-\frac{1}{k}.
+\end{aligned}
+\]
+当 $k=2,3,\cdots,n$ 的时候，
+\[
+\begin{gathered}
+\frac{1}{2^2}<\frac{1}{1}-\frac{1}{2},\\
+\frac{1}{3^2}<\frac{1}{2}-\frac{1}{3},\\
+\cdots\cdots\cdots\cdots \\
+\frac{1}{n^2}<\frac{1}{n-1}-\frac{1}{n}.
+\end{gathered}
+\]
+把它们的两边分别相加，得
+\[
+\begin{aligned}
+\frac{1}{1^2}+\frac{1}{2^2}+\frac{1}{3^2}+\cdots\cdots+\frac{1}{n^2}&<1+\left(1-\frac{1}{2}\right)\\
+&\quad +\left(\frac{1}{2}-\frac{1}{3}\right)+\cdots\cdots+\left(\frac{1}{n-1}-\frac{1}{n}\right)\\
+&=2-\frac{1}{n}<2.
+\end{aligned}
+\]
+证明完毕。
+
+\textbf{例 11}\quad 求证：
+\[
+\begin{aligned}
+\frac{1}{n+1}-\frac{1}{n+p+1}&<\frac{1}{(n+1)^2}+\frac{1}{(n+2)^2}+\cdots\cdots\\
+&\quad +\frac{1}{(n+p)^2}<\frac{1}{n}-\frac{1}{n+p}.
+\end{aligned}
+\]
+（$n$、$p$ 都是正整数）
+
+\textbf{分析}\quad
+\[
+\begin{aligned}
+\because\quad & \frac{1}{(n+k+1)(n+k)}<\frac{1}{(n+k)^2}\\
+& <\frac{1}{(n+k)(n+k-1)},
+\end{aligned}
+\]
+而
+\[
+\begin{aligned}
+\frac{1}{(n+k+1)(n+k)}&=\frac{1}{n+k}-\frac{1}{n+k+1},\\
+\frac{1}{(n+k)(n+k-1)}&=\frac{1}{n+k-1}-\frac{1}{n+k},
+\end{aligned}
+\]
+\[
+\therefore\quad \frac{1}{n+k}-\frac{1}{n+k+1}<\frac{1}{(n+k)^2}<\frac{1}{n+k-1}-\frac{1}{n+k}.
+\]
+使 $k=1,2,\cdots,p$，得到 $p$ 个不等式，再把这些不等式的两边分别相加，就得到要证明的不等式。这就是说，原不等式是成立的。
+
+利用例 11，我们可以证明下面的不等式：
+
+\textbf{例 12}\quad 求证：$\dfrac{1}{a_1^2}+\dfrac{1}{a_2^2}+\cdots\cdots+\dfrac{1}{a_n^2}<1$。这里的 $a_1,a_2,\cdots\cdots,a_n$ 都是正整数，并且 $1<a_1<a_2<\cdots\cdots<a_n$。
+
+\textbf{证明}\quad 从已知条件，可以得到
+\[
+\begin{gathered}
+a_2\geq a_1+1,\\
+a_3\geq a_2+1\geq a_1+2,\\
+a_4\geq a_1+3,\\
+\cdots\cdots\cdots\cdots\cdots\cdots \\
+a_n\geq a_1+(n-1).
+\end{gathered}
+\]
+\[
+\begin{aligned}
+\therefore\quad \frac{1}{a_1^2}+\frac{1}{a_2^2}+\cdots\cdots+\frac{1}{a_n^2}\leq{}& \frac{1}{a_1^2}+\frac{1}{(a_1+1)^2}\\
+&+\frac{1}{(a_1+2)^2}+\cdots\cdots+\frac{1}{(a_1+n-1)^2}.
+\end{aligned}
+\]
+对照例 11，把这里的 $a_1-1$ 看做例 11 里的 $n$，把 $n$ 看做例 11 里的 $p$。因此，得
+\[
+\begin{aligned}
+&\frac{1}{a_1^2}+\frac{1}{(a_1+1)^2}+\cdots\cdots+\frac{1}{(a_1+n-1)^2}\\
+&\quad <\frac{1}{a_1-1}-\frac{1}{a_1+n-1}=\frac{n}{(a_1-1)(a_1+n-1)}.
+\end{aligned}
+\]
+因为 $a_1>1$，$a_1$ 是正整数，所以
+\[
+\therefore\quad a_1-1\geq 1,\quad a_1+n-1>n;\quad (a_1-1)(a_1+n-1)>n.
+\]
+\[
+\therefore\quad \frac{1}{a_1^2}+\frac{1}{(a_1+1)^2}+\cdots\cdots+\frac{1}{(a_1+n-1)^2}<1.
+\]
+\[
+\therefore\quad \frac{1}{a_1^2}+\frac{1}{a_2^2}+\cdots\cdots+\frac{1}{a_n^2}<1.
+\]
+证明完毕。
+
+下面的例 13 可以用数学归纳法来证明。
+
+\textbf{例 13}\quad 求证：$\dfrac{1}{n+1}+\dfrac{1}{n+2}+\cdots\cdots+\dfrac{1}{2n}>\dfrac{13}{24}$。（$n$ 是大于 $1$ 的正整数）
+
+\textbf{证明}\quad 我们用 $s_n$ 来代替这个不等式的左边。那末
+\[
+s_2=\frac{1}{2+1}+\frac{1}{2+2}=\frac{7}{12}>\frac{13}{24}.
+\]
+所以原不等式当 $n=2$ 的时候成立。
+
+设 $n=k$ 的时候，原不等式成立，就是 $s_k>\dfrac{13}{24}$。现在来证明 $n=k+1$ 的时候，原不等式也成立，就是 $s_{k+1}>\dfrac{13}{24}$。
+\[
+\begin{aligned}
+\because\quad s_k&=\frac{1}{k+1}+\frac{1}{k+2}+\cdots\cdots+\frac{1}{2k},\\
+s_{k+1}&=\frac{1}{k+2}+\frac{1}{k+3}+\cdots\cdots+\frac{1}{2k}+\frac{1}{2k+1}+\frac{1}{2(k+1)}.\\
+\therefore\quad s_{k+1}-s_k&=\frac{1}{2k+1}+\left[\frac{1}{2(k+1)}-\frac{1}{k+1}\right]\\
+&=\frac{1}{2k+1}-\frac{1}{2(k+1)}\\
+&=\frac{1}{2(2k+1)(k+1)}>0.
+\end{aligned}
+\]
+\[
+s_{k+1}>s_k,\qquad s_k>\frac{13}{24},
+\]
+\[
+\therefore\quad s_{k+1}>\frac{13}{24}.
+\]
+证明完毕。
+
+从上面一些例题和习题的证明中，我们看到了运用不同方法来证明不等式的各种技巧。下面的例子是另一类不等式的证明方法。
+
+\textbf{例 14}\quad 求证：$x_1^3+x_2^3+x_3^3\geq 3x_1x_2x_3$。（$x_1$、$x_2$、$x_3$ 都是正数）
+
+\textbf{证明}\quad 因为对于任何正实数 $x_1$、$x_2$，如果 $x_1>x_2$，那末 $x_1^2>x_2^2$；如果 $x_1<x_2$，那末 $x_1^2<x_2^2$。这说明了 $(x_1-x_2)$ 和 $(x_1^2-x_2^2)$ 的符号相同（都是正或者都是负），因此
+\[
+\begin{gathered}
+(x_1-x_2)(x_1^2-x_2^2)\geq 0,\\
+x_1^3+x_2^3-x_1x_2^2-x_1^2x_2\geq 0,
+\end{gathered}
+\]
+就是
+\[
+x_1^3+x_2^3\geq x_1x_2^2+x_1^2x_2.
+\]
+同理可得
+\[
+\begin{gathered}
+x_2^3+x_3^3\geq x_2x_3^2+x_2^2x_3;\\
+x_3^3+x_1^3\geq x_3x_1^2+x_3^2x_1.
+\end{gathered}
+\]
+把这三个式子的两边相加，得
+\[
+2(x_1^3+x_2^3+x_3^3)\geq x_1(x_2^2+x_3^2)+x_2(x_3^2+x_1^2)+x_3(x_1^2+x_2^2).
+\]
+\[
+\because\quad \frac{x_1^2+x_2^2}{2}\geq\sqrt{x_1^2x_2^2}=x_1x_2,
+\]
+就是 $x_1^2+x_2^2\geq 2x_1x_2$；同样，
+\[
+\begin{gathered}
+x_2^2+x_3^2\geq 2x_2x_3,\\
+x_3^2+x_1^2\geq 2x_3x_1,
+\end{gathered}
+\]
+\[
+\therefore\quad x_1(x_2^2+x_3^2)+x_2(x_3^2+x_1^2)+x_3(x_1^2+x_2^2)\geq 6x_1x_2x_3.
+\]
+\[
+\therefore\quad 2(x_1^3+x_2^3+x_3^3)\geq 6x_1x_2x_3,
+\]
+就是
+\[
+x_1^3+x_2^3+x_3^3\geq 3x_1x_2x_3.
+\]
+很明显，在 $x_1=x_2=x_3$ 的时候，原式取等号。证明完毕。
+
+上例也可以这样来证明：
+\[
+\begin{aligned}
+\because\quad & x_1^3+x_2^3+x_3^3-3x_1x_2x_3\\
+={}&(x_1+x_2+x_3)(x_1^2+x_2^2+x_3^2-x_1x_2-x_2x_3-x_3x_1)\\
+={}&(x_1+x_2+x_3)\cdot\frac{1}{2}\left[(x_1^2-2x_1x_2+x_2^2)\right.\\
+&\left.\quad +(x_2^2-2x_2x_3+x_3^2)+(x_3^2-2x_3x_1+x_1^2)\right]\\
+={}&(x_1+x_2+x_3)\cdot\frac{1}{2}\left[(x_1-x_2)^2+(x_2-x_3)^2+(x_3-x_1)^2\right]\geq 0,
+\end{aligned}
+\]
+\[
+\therefore\quad x_1^3+x_2^3+x_3^3\geq 3x_1x_2x_3.
+\]
+
+\textbf{注意}\quad 对于任何正实数 $a$、$b$、$c$，如果使
+\[
+x_1=\sqrt[3]{a},\qquad x_2=\sqrt[3]{b},\qquad x_3=\sqrt[3]{c},
+\]
+那末从上面证明的这个不等式，就得到
+\[
+a+b+c\geq 3\sqrt[3]{abc},
+\]
+或者
+\[
+\frac{a+b+c}{3}\geq\sqrt[3]{abc}.\tag{2}
+\]
+并且只在 $a=b=c$ 的时候取等号。
+
+不等式（2）表明三个正数的算术平均值不小于它们的几何平均值。从这里，我们自然会产生这样的问题：任何 $n$ 个正数的算术平均值是否也不小于它们的几何平均值呢？是的。我们可以用数学归纳法来证明它。证明的步骤和上例相象。
+
+\textbf{例 15}\quad 求证：对于任意 $n$ 个正数 $a_1$，$a_2$，……，$a_n$，
+\[
+\frac{a_1+a_2+\cdots\cdots+a_n}{n}\geq\sqrt[n]{a_1a_2\cdots\cdots a_n}.\tag{3}
+\]
+
+\textbf{证明}\quad 前面已经证明的不等式（1）和（2）表明，当 $n=2,3$ 的时候，不等式（3）成立。
+
+假设 $n=k-1$ 的时候，不等式（3）成立。现在来证明当 $n=k$ 的时候，不等式（3）也成立。
+
+因为，当 $x_1$、$x_2$ 是正数，并且 $x_1>x_2$ 的时候，$x_1^{k-1}>x_2^{k-1}$；当 $x_1$、$x_2$ 是正数，并且 $x_1<x_2$ 的时候，$x_1^{k-1}<x_2^{k-1}$，所以
+\[
+(x_1-x_2)(x_1^{k-1}-x_2^{k-1})\geq 0.
+\]
+（当 $x_1=x_2$ 时是等式）
+
+由此可知
+\[
+x_1^k+x_2^k\geq x_1x_2^{k-1}+x_1^{k-1}x_2.
+\]
+（当 $x_1=x_2$ 时是等式）
+
+同理可得
+\begin{center}
+\small
+\begin{tabular}{@{}l@{\quad}l@{}}
+$x_1^k+x_3^k\geq x_1x_3^{k-1}+x_1^{k-1}x_3;$ & （当 $x_1=x_3$ 时是等式）\\[3pt]
+\multicolumn{2}{c}{$\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots$}\\[3pt]
+$x_1^k+x_k^k\geq x_1x_k^{k-1}+x_1^{k-1}x_k;$ & （当 $x_1=x_k$ 时是等式）\\
+$x_2^k+x_3^k\geq x_2x_3^{k-1}+x_2^{k-1}x_3;$ & （当 $x_2=x_3$ 时是等式）\\[3pt]
+\multicolumn{2}{c}{$\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots$}\\[3pt]
+$x_2^k+x_k^k\geq x_2x_k^{k-1}+x_2^{k-1}x_k;$ & （当 $x_2=x_k$ 时是等式）\\[3pt]
+\multicolumn{2}{c}{$\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots$}\\[3pt]
+$x_{k-1}^k+x_k^k\geq x_{k-1}x_k^{k-1}+x_{k-1}^{k-1}x_k.$ & （当 $x_{k-1}=x_k$ 时是等式）
+\end{tabular}
+\end{center}
+
+把上面这些不等式的两边分别相加，得
+\[
+\begin{aligned}
+&(k-1)(x_1^k+x_2^k+\cdots\cdots+x_k^k)\\
+&\quad \geq x_1(x_2^{k-1}+x_3^{k-1}+\cdots\cdots+x_k^{k-1})\\
+&\quad +x_2(x_1^{k-1}+x_3^{k-1}+\cdots\cdots+x_k^{k-1})+\cdots\cdots\\
+&\quad +x_k(x_1^{k-1}+x_2^{k-1}+\cdots\cdots+x_{k-1}^{k-1}).
+\end{aligned}
+\]
+因为当 $n=k-1$ 的时候，（3）式成立，并且使 $x_1^{k-1}=a_1$，$x_2^{k-1}=a_2$，……，$x_k^{k-1}=a_k$，所以
+\[
+\begin{aligned}
+x_2^{k-1}+x_3^{k-1}+\cdots\cdots+x_k^{k-1}&\geq(k-1)\sqrt[k-1]{x_2^{k-1}x_3^{k-1}\cdots\cdots x_k^{k-1}}\\
+&=(k-1)x_2x_3\cdots\cdots x_k;\\
+x_1^{k-1}+x_3^{k-1}+\cdots\cdots+x_k^{k-1}&\geq(k-1)\sqrt[k-1]{x_1^{k-1}x_3^{k-1}\cdots\cdots x_k^{k-1}}\\
+&=(k-1)x_1x_3\cdots\cdots x_k;\\
+\cdots\cdots\cdots\cdots\cdots\cdots &\\
+x_1^{k-1}+x_2^{k-1}+\cdots\cdots+x_{k-1}^{k-1}&\geq(k-1)\sqrt[k-1]{x_1^{k-1}x_2^{k-1}\cdots\cdots x_{k-1}^{k-1}}\\
+&=(k-1)x_1x_2\cdots\cdots x_{k-1}.
+\end{aligned}
+\]
+（当 $x_1=x_2=\cdots=x_k$ 时，上面各式都是等式。）
+
+因此，
+\[
+\begin{aligned}
+(k-1)(x_1^k+x_2^k+\cdots\cdots+x_k^k)&\geq(k-1)(x_1x_2x_3\cdots\cdots x_k\\
+&\quad +x_1x_2x_3\cdots\cdots x_k\\
+&\quad +\cdots\cdots+x_1x_2x_3\cdots\cdots x_k)\\
+&=k(k-1)x_1x_2x_3\cdots\cdots x_k.
+\end{aligned}
+\]
+\[
+\therefore\quad \frac{x_1^k+x_2^k+\cdots\cdots+x_k^k}{k}\geq\sqrt[k]{x_1^kx_2^k\cdots\cdots x_k^k}.
+\]
+就是
+\[
+\frac{a_1+a_2+\cdots\cdots+a_k}{k}\geq\sqrt[k]{a_1a_2\cdots\cdots a_k}.
+\]
+根据上面所说的，就可以断定对于任意 $n$ 个正数 $a_1$，$a_2$，……，$a_n$，不等式（3）成立。并且在 $a_1=a_2=\cdots=a_n$ 的时候，原式取等号。证明完毕。
+
+对于正数 $a_1,a_2,\cdots,a_n$，数值 $\dfrac{n}{\dfrac{1}{a_1}+\dfrac{1}{a_2}+\cdots+\dfrac{1}{a_n}}$ 叫做它们的调和平均值。我们容易证明任何 $n$ 个正数的调和平均值不大于它们的几何平均值。
+
+\textbf{例 16}\quad 求证：
+\[
+\frac{n}{\frac{1}{a_1}+\frac{1}{a_2}+\cdots\cdots+\frac{1}{a_n}}\leq\sqrt[n]{a_1a_2\cdots\cdots a_n}.\tag{4}
+\]
+（$a_1,a_2,\cdots\cdots,a_n$ 都是正数）
+
+\textbf{证明}\quad $\dfrac{1}{a_1}$，$\dfrac{1}{a_2}$，……，$\dfrac{1}{a_n}$ 都是正数，根据不等式（3），得
+\[
+\frac{\frac{1}{a_1}+\frac{1}{a_2}+\cdots\cdots+\frac{1}{a_n}}{n}\geq\sqrt[n]{\frac{1}{a_1}\cdot\frac{1}{a_2}\cdots\cdots\frac{1}{a_n}}.
+\]
+\[
+\therefore\quad \frac{n}{\frac{1}{a_1}+\frac{1}{a_2}+\cdots\cdots+\frac{1}{a_n}}\leq\sqrt[n]{a_1a_2\cdots\cdots a_n}.
+\]
+很明显，只在 $a_1=a_2=\cdots=a_n$ 的时候，原式取等号。
+
+综合例 15 和例 16，我们得到对于任意 $n$ 个正数的算术平均值 $A$、几何平均值 $G$ 和调和平均值 $H$ 间的下述著名不等式：
+\[
+H\leq G\leq A,
+\]
+（等式只在这 $n$ 个正数都相等时成立。）
+
+\zxswsub{习\quad 题}
+
+［这里的题目都可以利用不等式（3）或者不等式（4）来证明。］
+
+1. 如果 $a_1,a_2,\cdots\cdots,a_n$ 都是正数，并且 $a_1\cdot a_2\cdots\cdots a_n=1$，那末 $a_1+a_2+\cdots\cdots+a_n\geq n$。
+
+2. 如果 $a_1,a_2,\cdots\cdots,a_n$ 都是正数，那末
+\[
+(a_1+a_2+\cdots\cdots+a_n)\left(\frac{1}{a_1}+\frac{1}{a_2}+\cdots\cdots+\frac{1}{a_n}\right)\geq n^2.
+\]
+
+3. 如果 $a,b,c,d$ 都是正数，那末
+\[
+\begin{aligned}
+&\frac{1}{a+b+c}+\frac{1}{b+c+d}+\frac{1}{c+d+a}+\frac{1}{a+b+d}\\
+&\qquad \geq\frac{16}{3}\cdot\frac{1}{a+b+c+d}.
+\end{aligned}
+\]
+
+［提示\quad 把左边各项的分母分别用 $A_1$、$A_2$、$A_3$、$A_4$ 来代替。然后可以利用上题的结果来证明。］
+
+上面习题第 1 题里的这个不等式也可以不利用不等式（3）而用数学归纳法来证明，然后，反过来可以利用它来证明不等式（3）。
+
+\textbf{例 17}\quad 利用上面习题里第 1 题的结果来证明不等式（3）。
+
+\textbf{证明}\quad 设 $\sqrt[n]{a_1a_2\cdots\cdots a_n}=g$。那末 $\dfrac{\sqrt[n]{a_1a_2\cdots\cdots a_n}}{g}=1$，就是
+\[
+\sqrt[n]{\frac{a_1}{g}\cdot\frac{a_2}{g}\cdots\cdots\frac{a_n}{g}}=1.
+\]
+把上式的两边分别乘方 $n$ 次，得
+\[
+\frac{a_1}{g}\cdot\frac{a_2}{g}\cdots\cdots\frac{a_n}{g}=1.
+\]
+而 $\dfrac{a_1}{g}$，$\dfrac{a_2}{g}$，……，$\dfrac{a_n}{g}$ 都是正数，所以根据上面习题里第 1 题的结果，得
+\[
+\frac{a_1}{g}+\frac{a_2}{g}+\cdots\cdots+\frac{a_n}{g}\geq n.
+\]
+由此可知，
+\[
+\frac{a_1+a_2+\cdots\cdots+a_n}{n}\geq g=\sqrt[n]{a_1a_2\cdots\cdots a_n}.
+\]
+
+关于平均值，我们还可以证明几个不等式，这就是下面习题里的题目。
+
+\zxswsub{习\quad 题}
+
+1. 如果分数 $\dfrac{a_1}{b_1}$，$\dfrac{a_2}{b_2}$，……，$\dfrac{a_n}{b_n}$ 的分母都是正数，那末不等式
+\[
+m\leq\frac{a_1+a_2+\cdots\cdots+a_n}{b_1+b_2+\cdots\cdots+b_n}\leq M
+\]
+成立。这里，$m$ 和 $M$ 分别表示 $\dfrac{a_1}{b_1}$，$\dfrac{a_2}{b_2}$，……，$\dfrac{a_n}{b_n}$ 里的最小数与最大数。
+
+［提示\quad 利用不等式 $m\leq\dfrac{a_i}{b_i}\leq M$ 对于 $i=1,2,\cdots,n$ 成立。］
+
+2. 求证：对于任意 $n$ 个数 $a_1,a_2,\cdots\cdots,a_n$ 与任意 $n$ 个正数 $k_1,k_2,\cdots\cdots,k_n$，不等式
+\[
+m_0\leq\frac{k_1a_1+k_2a_2+\cdots\cdots+k_na_n}{k_1+k_2+\cdots\cdots+k_n}\leq M_0
+\]
+成立。这里，$m_0$ 和 $M_0$ 分别表示 $a_1,a_2,\cdots\cdots,a_n$ 各数里的最小数与最大数。
+
+［提示\quad 利用上题的结果。］
+
+3. 求证：对于任意 $n$ 个正数 $a_1,a_2,\cdots\cdots,a_n$，下列不等式成立：
+\[
+m_0\leq H\leq G\leq A\leq M_0.
+\]
+
+［提示\quad 利用上题的结果先证明 $A\leq M_0$，再证明 $m_0\leq H$。］
+
+在不等式的证明中，有时也常用“舍掉几个正项”的办法。就是，如果在和式 $a+b+c+d+e$ 里 $d$ 和 $e$ 都是正数，那末显然可以得到 $a+b+c+d+e>a+b+c$。例如，对于任何 $h>0$ 和任何正整数 $n$，从牛顿二项式定理得
+\[
+(1+h)^n=1+nh+\frac{n(n-1)}{1\times 2}h^2+\cdots+h^n.
+\]
+据此就可以得到不等式：
+\[
+(1+h)^n>1+nh.
+\]
+
+这个不等式不仅当 $n$ 是正整数的时候成立，而且当 $n$ 是任何大于 $1$ 的有理数的时候也成立。这就是下面例 18 的不等式，叫做贝努利不等式。它可以利用不等式（3）来证明。
+
+\textbf{例 18}\quad 求证：对于任何 $h>0$ 和任何有理数 $r>1$，下列不等式成立\footnote{如果把无理数看做是它的有理近似值序列的极限，可以证明对于任何实数 $r>1$，这个贝努利不等式也成立。}：
+\[
+(1+h)^r>1+rh.
+\]
+
+\textbf{证明}\quad 设 $r=\dfrac{p}{q}$，这里 $p$、$q$ 都是正整数，并且 $p>q$（因为 $r>1$）。根据不等式（3），对于 $p$ 个正数
+\[
+\overbrace{(1+rh),(1+rh),\cdots\cdots,(1+rh)}^{q},\qquad \overbrace{1,1,\cdots\cdots,1}^{p-q},
+\]
+有
+\[
+\begin{aligned}
+\sqrt[p]{(1+rh)^q}&<\frac{q(1+rh)+p-q}{p}\\
+&=1+\frac{q}{p}rh=1+h.
+\end{aligned}
+\]
+由此可知，$(1+rh)<(1+h)^{\frac{p}{q}}$，就是 $(1+h)^r>1+rh$。
+
+证明完毕。
+
+上面例 17、例 18 的证法的构思都是很巧妙的。但是我们应该注意，巧妙的证法并不是所谓“聪明脑袋的灵机一动”的产物，而是在具有比较广博的知识和丰富的解题经验的基础上，往往经过多次的探索、刻苦钻研才得到的。对于不等式 $H\leq G\leq A$，由于它的重要性，也有许多数学家为证明它而付出了辛勤的劳动，而得到了许多种巧妙的证法，这些证法我们不在这里介绍了（例如，中国青年出版社出版的青年数学小丛书《平均》一书里就介绍了几种证法，读者可以参看）。在本节的最后，让我们再向读者介绍著名的布雅可夫斯基不等式和它的一个证明方法。这个证法应用了有关二次三项式的知识。
+
+\textbf{例 19}\quad 已知 $a_1,a_2,\cdots\cdots,a_n$ 和 $b_1,b_2,\cdots\cdots,b_n$ 都是实数，求证：
+\[
+\begin{aligned}
+&(a_1b_1+a_2b_2+\cdots\cdots+a_nb_n)^2\\
+&\qquad \leq(a_1^2+a_2^2+\cdots\cdots+a_n^2)(b_1^2+b_2^2+\cdots\cdots+b_n^2),
+\end{aligned}
+\]
+并且在 $\dfrac{b_1}{a_1}=\dfrac{b_2}{a_2}=\cdots\cdots=\dfrac{b_n}{a_n}$ 时上式取等号。
+
+\textbf{证明}\quad
+\[
+\begin{aligned}
+\because\quad &(a_1^2+a_2^2+\cdots\cdots+a_n^2)x^2-2(a_1b_1+a_2b_2+\cdots\cdots\\
+&\quad +a_nb_n)x+(b_1^2+b_2^2+\cdots\cdots+b_n^2)\\
+&=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots\cdots+(a_nx-b_n)^2,
+\end{aligned}
+\]
+而这个等式的右边不可能是负数，所以左边关于 $x$ 的二次三项式的值永远大于或者等于 $0$。因此这个二次三项式的判别式 $\Delta\leq 0$，就是
+\[
+\begin{aligned}
+\Delta={}&4(a_1b_1+a_2b_2+\cdots\cdots+a_nb_n)^2\\
+&-4(a_1^2+a_2^2+\cdots\cdots+a_n^2)(b_1^2+b_2^2+\cdots\cdots+b_n^2)\leq 0.
+\end{aligned}
+\]
+由此就可以得到布雅可夫斯基不等式。
+
+再看这不等式在什么时候取等号。很明显，这就是在 $\Delta=0$ 的时候，也就是这二次三项式有二重根 $k$ 的时候。用 $x=k$ 代入这个二次三项式，它的值应当等于零，就是
+\[
+(a_1k-b_1)^2+(a_2k-b_2)^2+\cdots\cdots+(a_nk-b_n)^2=0.
+\]
+也就是在 $(a_1k-b_1)=0$，$(a_2k-b_2)=0$，……，$(a_nk-b_n)=0$，就是 $\dfrac{b_1}{a_1}=\dfrac{b_2}{a_2}=\cdots\cdots=\dfrac{b_n}{a_n}$（$=k$）的时候。证明完毕。
+
+\zxswsub{习\quad 题}
+
+1. 在引言里提出的水珠为什么是“圆”的球体的问题，是因为在体积一定时，球的表面积最小。证明：
+
+（1）体积相等的球体和立方体，球的表面积较小；
+
+（球的体积 $=\dfrac{4}{3}\pi r^3$，球的表面积 $=4\pi r^2$。）
+
+（2）体积相等的长方体和立方体，立方体的表面积较小。
+
+2. 已知 $a$、$b$ 是任意两个不相等的正数，求证：
+\[
+ab^n<\left(\frac{a+nb}{n+1}\right)^{n+1}.
+\]
+
+［提示\quad 利用本节里的不等式（3）。］
+
+3. 求证：对于任意的 $h\geq-1$ 和有理数 $r$，$0<r<1$，不等式 $(1+h)^r\leq 1+rh$ 成立。
+
+% <<<PART_END>>>

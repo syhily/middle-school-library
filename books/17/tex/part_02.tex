@@ -1,0 +1,595 @@
+% <<<PART_START>>> book=16 part=part_02 pdf=30-52
+互联系（四变：化分散为集中）。
+
+第五次变更问题，是把证明 (5) 式化为证明 (6) 式。（5）式是关于余弦函数的二次式，(6) 式是关于余弦函数的一次式，把二次式简化成一次式以后，就有很多三角公式可供应用（五变：化高次为低次）。
+
+第六次变更问题，是把证明 (6) 式化为证明 (7) 式。在 (6) 式中包含三个角 $\varphi$、$\theta$、$\lambda$，这三者不是互相独立的，在它们之间有一定的互相联系。但是这种内在联系不能从 (6) 式本身找到任何表现，而要我们从图 2.4 中去观察和发现，这是一些隐含的条件。化为 (7) 式后，把条件明显地表达出来，就方便得多了（六变：化隐含条件为明显条件）。
+
+人们常用数字“三”来形容“多”。一题三变，已经能给人带来“丰富多采”的感觉；一题六变，就更值得仔细吟味。在解答例 7 的过程中，连续六次变更问题，每次变化的手法各不相同，但目的却总是同一个：要把问题变得比原来的容易解决些。从 (1) 式变到 (2) 式，让三角函数销声匿迹，是为了化简；从 (4) 式变到 (5) 式，让三角函数大显神通，是为了在新的阶段上进行新的化简。变更是手段，化简是目的，通过变更而达到化简，这才是“化归”的完整含义。
+
+\zxswsub{2. 变换}
+
+在解答平面几何问题时，适当地运用对称、旋转、平移、位似等几何变换，往往可以化难为易，使解题过程变得简洁明快，一目了然。在立体几何中，几何变换仍然是解题的有力武器。
+
+\textbf{[例4]}\quad 设在空间四边形 $ABCD$ 中，$AD$、$BC$ 的中点分别为 $M$、$N$，并设 $MN \perp AD$，$MN \perp BC$。求证：
+
+(1) $AB=DC$；
+
+(2) $AC=BD$；
+
+(3) $MN$ 与 $AB$、$DC$ 成等角。
+
+\textbf{证法 1}\quad 如图 2.5，把整个图形绕直线 $MN$ 旋转 $180^{\circ}$，那么由于 $MN \perp AD$ 和 $MA=MD$，$A$ 点将旋转到 $D$ 点的位置；同理 $B$ 点旋转到 $C$ 点的位置，$C$ 点旋转到 $B$ 点的位置。
+
+\zxswfig{0.42}{figures/p0031_562_338.png}{图 2.5}
+
+线段 $AB$ 经过旋转后与线段 $DC$ 重合，所以
+\[
+AB=DC.
+\]
+线段 $AC$ 经过旋转后与线段 $BD$ 重合，所以
+\[
+AC=BD.
+\]
+旋转把 $AB$ 变到 $DC$，同时把 $MN$ 仍变到 $MN$，所以 $MN$ 与 $AB$ 所成的角等于 $MN$ 与 $DC$ 所成的角。
+
+\textbf{证法 2}\quad 如图 2.6，在平面 $ADN$ 内，过 $N$ 作 $EF \parallel AD$，又作 $AE \parallel MN$，$DF \parallel MN$，分别交 $EF$ 于点 $E$ 和 $F$；连 $BE$、$CF$。于是由 $MN \perp AD$，$MN \perp BC$，得 $AE \perp EF$，$AE \perp BC$。所以 $AE \perp$ 平面 $BEF$。由此推出 $AE \perp BE$。同理 $DF \perp FC$。
+
+\zxswfig{0.42}{figures/p0031_548_699.png}{图 2.6}
+
+由 $\square AENM$ 和 $\square DFNM$ 分别得到
+\[
+AE=MN,\quad DF=MN,
+\]
+\[
+\therefore\quad AE=DF. \tag{1}
+\]
+又在 $\triangle BEN$ 和 $\triangle CFN$ 中，
+\[
+\begin{gathered}
+\angle BNE=\angle CNF,\quad BN=NC,\\
+EN=AM=MD=NF,\\
+\therefore\quad \triangle BEN \cong \triangle CFN,
+\end{gathered}
+\]
+\[
+\therefore\quad BE=CF. \tag{2}
+\]
+由 (1) 式和 (2) 式得
+\[
+\mathrm{Rt}\triangle AEB \cong \mathrm{Rt}\triangle DFC,
+\]
+\[
+\therefore\quad AB=DC, \tag{3}
+\]
+\[
+\angle BAE=\angle CDF. \tag{4}
+\]
+这里的 (3) 式就是问题的结论 (1)，(4) 式表明 $MN$ 与 $AB$ 所成的角等于 $MN$ 与 $DC$ 所成的角，即问题的结论 (3)。
+
+最后，连 $EC$、$FB$（图 2.6），则
+\[
+AE \perp EC,\quad DF \perp FB.
+\]
+仿上可证
+\[
+\mathrm{Rt}\triangle AEC \cong \mathrm{Rt}\triangle DFB,
+\]
+\[
+\therefore\quad AC=DB.
+\]
+这样就完全证明了问题的三个结论。
+
+在上面的两种证明方法中，证法 1 是旋转法，通过把一个空间图形适当旋转后，落到所需的新位置，利用两个重叠图形的对应部分的长度、角度等几何量对应相等，导出所需证明的等量关系。证法 2 是平移法，通过把 $MN$ 分别平行移动到 $AE$ 和 $DF$，造成两对全等的直角三角形，通过证明三角形全等，导出所需的等量关系。
+
+\textbf{[例5]}\quad 证明：若三面角有两个二面角相等，则这两个二面角所对的面角相等。
+
+证明\quad 设在三面角 $V\text{-}ABC$ 中，已知二面角 $A\text{-}VB\text{-}C$ 与 $A\text{-}VC\text{-}B$ 相等，要证明 $\angle AVC=\angle AVB$。先考虑这两个二面角的平面角是锐角的情形。如图 2.7，在棱 $VA$ 上任取一点 $A$，作 $AD \perp$ 平面 $VBC$，设垂足为 $D$；在面 $VBC$ 内作 $DC \perp VC$，$DB \perp VB$，垂足分别为 $C$、$B$；连 $AB$、$AC$。根据三垂线定理，得 $AB \perp VB$，$AC \perp VC$，因而 $\angle ABD$ 和 $\angle ACD$ 分别是二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 的平面角，因而
+
+\zxswfig{0.40}{figures/p0033_569_166.png}{图 2.7}
+
+\[
+\angle ABD=\angle ACD.
+\]
+又因 $AD=AD$，
+\[
+\therefore\quad \mathrm{Rt}\triangle ABD \cong \mathrm{Rt}\triangle ACD.
+\]
+\[
+\therefore\quad AB=AC.
+\]
+再注意 $AV=AV$，进而得到
+\[
+\mathrm{Rt}\triangle AVB \cong \mathrm{Rt}\triangle AVC,
+\]
+\[
+\therefore\quad \angle AVB=\angle AVC.
+\]
+
+其次，如果二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 是直二面角，那么如图 2.8，有
+
+\zxswfigpair{figures/p0034_238_153.png}{图 2.8}{figures/p0034_555_148.png}{图 2.9}
+
+\begin{gather*}
+\text{平面 } AVC \perp \text{平面 } BVC,\\
+\text{平面 } AVB \perp \text{平面 } BVC,
+\end{gather*}
+因而 $AV \perp$ 平面 $BVC$，由此得到 $\angle AVB$ 和 $\angle AVC$ 仍然相等（都等于直角）。
+
+最后考虑二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 的平面角是钝角的情况。如图 2.9，把 $VA$ 反向延长，得到射线 $VA'$，那么在三面角 $V\text{-}A'BC$ 中，二面角 $A'\text{-}VB\text{-}C$ 和 $A'\text{-}VC\text{-}B$ 相等，并且它们的平面角是锐角，因而根据上面的证明，得到 $\angle A'VB=\angle A'VC$；由此立刻推出 $\angle AVB=\angle AVC$。
+
+总之，在各种情形下，本题的结论都成立，证完。
+
+例 5 的上述证法，立足于对称。问题中给出的三面角，关于二面角 $B\text{-}VA\text{-}C$ 的平分角面对称。但是在现行高中立体几何课本中没有介绍关于平面对称的知识，所以在上面的证法中不点破对称性，只是以对称为线索，找到两对对称地排列的直角三角形，证明它们全等。
+
+例 4 的两种证法和例 5 的证法，代表了立体几何中应用几何变换的三种不同方式。在例 4 的证法 1 中，明确说出利用旋转，论证过程最简洁，这种方式可称为“明说”。在例 4 的证法 2 中，实际上是利用平移，叙述时却只说是作平行线，从平行线中可以看到平移的迹象，这种方式可称为“暗说”。在例 5 的证法中，实际上是利用关于角平分面的对称，但在设计解题路线之后，却将最初的基本想法完全隐去，只字不提，这种方式可称为“不说”。寻找解法和叙述解法是两个不同的过程，明说、暗说或不说，只是在叙述解法时的不同表达方式，在寻找解法时的基本想法大致相同，都是看看能否把图形适当地搬动或变形，使某些对应部分互相重合，或者把分散的条件聚拢到一起。
+
+\zxswsub{3. 分解}
+
+如果一个问题比较复杂，难以解决，可以尝试把它分解成几个小问题，逐个解决这些小问题，困难的程度就会小得多。
+
+\textbf{[例6]}\quad 证明：六个二面角都相等的四面体是正四面体。
+
+证明\quad (1) 根据例 5，如果一个三面角中有两个二面角相等，那么这两个二面角所对的面角相等。如图 2.10，由四面体 $ABCD$ 的六个二面角都相等，对于其中以 $A$ 为顶点的二面角，有
+
+\zxswfig{0.38}{figures/p0035_580_572.png}{图 2.10}
+
+\[
+\angle BAC=\angle CAD=\angle DAB=\alpha.
+\]
+同理
+\[
+\angle ABC=\angle CBD=\angle DBA=\beta,
+\]
+\[
+\angle ACB=\angle BCD=\angle DCA=\gamma,
+\]
+\[
+\angle ADB=\angle BDC=\angle CDA=\delta.
+\]
+
+(2) 在 $\triangle ABC$ 和 $\triangle ADC$ 中，
+\[
+\angle CAB=\angle CAD,\quad \angle ACB=\angle ACD,\quad AC=AC,
+\]
+\[
+\therefore\quad \triangle ABC \cong \triangle ADC.
+\]
+\[
+\therefore\quad \angle ABC=\angle ADC,
+\]
+即
+\[
+\beta=\delta.
+\]
+
+(3) 仿照 (2) 的推理，从 $\triangle ABC$ 和 $\triangle ABD$ 可得
+\[
+\gamma=\delta,
+\]
+从 $\triangle BCA$ 和 $\triangle BCD$ 可得
+\[
+\alpha=\delta,
+\]
+\[
+\therefore\quad \alpha=\beta=\gamma=\delta.
+\]
+
+(4) 由 (3)，知道 $\triangle ABC$ 的三个角都相等，因而是正三角形。同理 $\triangle ABD$、$\triangle ACD$ 和 $\triangle BCD$ 都是正三角形，因而 $ABCD$ 是正四面体。
+
+本题是一道较难的数学竞赛题，在上面写出的证法中把它分解成几个小问题，一步一步走过来，感到很顺畅。这几个小问题顺次排列如下。
+
+问题 1. 设在一个三面角中有两个二面角相等，证明这两个二面角所对的面角相等（例 5）。
+
+问题 2. 已知四面体的六个二面角都相等，证明在它的任意一个三面角中，三个面角彼此相等。
+
+问题 3. 设在四面体中，每一个三面角的三个面角各自彼此相等，证明所有这些面角全都相等。
+
+问题 4. 已知四面体的所有面角都相等，证明这个四面体是正四面体。
+
+有了这样几个小问题作为阶梯，攀登的步履就轻松得多了。
+
+\zxswsub{4. 以退求进}
+
+有些问题太复杂，无从下手，这时不妨稍稍后退，设想一下，如果情况变得简单一些，有无办法可想？解决了较简单的情况以后，可以获得经验和启示，再看原题，就会感到有路可循了。
+
+\textbf{[例7]}\quad 试证：正四面体的外接球的球心到四面体的四个顶点距离之和，小于空间中其他任一点到这四个顶点的距离之和。
+
+分析\quad 原题太难，不妨暂退一步，先考虑一个较简单的类似问题。例如，在平面几何中有没有类似的问题呢？
+
+立体几何中的正四面体，类似于平面几何中的正三角形；正四面体的外接球，类似于正三角形的外接圆。因此，我们把例 7 暂搁一旁，先从解答下面的例 8 中取得经验，做完准备工作后再回过来解答例 7。
+
+\textbf{[例8]}\quad 试证：正三角形的外心到三个顶点距离之和，小于同一平面内其他任一点到这三个顶点的距离之和。
+
+分析\quad 正三角形的外心，就是它的中心。正三角形的中心到三个顶点的距离之和是一个定值。本题要将平面内任一点到正三角形三顶点距离之和与一个定值作比较。关于一点到正三角形三顶点距离之和，所知甚少；但是关于一点到正三角形三边距离之和，却有一个非常好的已知结果：正三角形内任意一点到三边距离之和等于正三角形的高（第一节例 12）。可试设法将任一点到原正三角形三顶点距离之和与到另一正三角形三边距离之和联系起来。
+
+证明\quad 如图 2.11，设 $O$ 是正三角形 $ABC$ 的中心，$P$ 是平面内不同于 $O$ 的任意一点。过 $A$ 作 $EF \parallel BC$，过 $B$ 作 $DF \parallel AC$，过 $C$ 作 $DE \parallel AB$，得到 $\triangle DEF$。这时
+
+\zxswfig{0.40}{figures/loc_p0038_576_219.png}{图 2.11}
+
+\[
+\angle E=\angle FAB=\angle ABC=60^{\circ},
+\]
+同理
+\[
+\angle F=\angle D=60^{\circ},
+\]
+所以 $\triangle DEF$ 是正三角形。设 $\triangle DEF$ 的高为 $h$。
+
+由于 $O$ 是正三角形 $ABC$ 的中心，所以 $OA \perp BC$，因而推出
+\[
+OA \perp EF.
+\]
+同理
+\[
+OB \perp DF,\quad OC \perp DE.
+\]
+因而 $OA$、$OB$、$OC$ 分别是正三角形 $DEF$ 内部一点 $O$ 到 $\triangle DEF$ 的三边的距离。设 $\triangle DEF$ 的高为 $h$，利用第一节例 12，得
+\[
+OA+OB+OC=h. \tag{1}
+\]
+如果点 $P$ 在 $\triangle DEF$ 内部，作 $PX \perp EF$，$PY \perp DF$，$PZ \perp DE$，垂足分别为 $X$、$Y$、$Z$，那么也有
+\[
+PX+PY+PZ=h. \tag{2}
+\]
+由于 $PA \ge PX$，$PB \ge PY$，$PC \ge PZ$，而 $P$ 和 $O$ 又是不同的点，所以上面三个不等式中的等号不能同时都成立，因而将三式相加，得到
+\[
+PA+PB+PC>PX+PY+PZ. \tag{3}
+\]
+由 (1)、(2)、(3) 式，就得到
+\[
+PA+PB+PC>OA+OB+OC. \tag{4}
+\]
+如果点 $P$ 在 $\triangle DEF$ 的外部，或者在 $\triangle DEF$ 的边上，仍可类似地证明
+\[
+PA+PB+PC>h. \tag{5}
+\]
+这时由 (5) 式和 (1) 式仍能推出 (4) 式。这样就完全证明了例 8。
+
+由于第一节例 12 的结果可以推广到立体几何（第一节例 13），所以例 8 的证明方法可以用来证明例 7 的结论。例 8 证法的关键是先作一个辅助正三角形 $DEF$，因而为了用类似的方法解答例 7，需要作一个辅助的正四面体。所以，在回到解答例 7 之前，还要再做一点准备工作，先解答下面的例 9。
+
+\textbf{[例9]}\quad 求证：过正四面体的每个顶点作平行于对面的平面，所得四个平面围成的四面体是正四面体。
+
+证明\quad 如图 2.12，设 $ABCD$ 为正四面体，平面 $FGH$ 过点 $A$，且平行于平面 $BCD$；平面 $GHE$ 过点 $B$，且平行于平面 $CDA$；平面 $HEF$ 过点 $C$，且平行于平面 $DAB$；平面 $EFG$ 过点 $D$，且平行于平面 $ABC$。要证明 $EFGH$ 是正四面体。
+
+\zxswfig{0.40}{figures/loc_p0039_519_680.png}{图 2.12}
+
+为此，注意正四面体 $ABCD$，它的各个二面角都相等，设为 $\theta$。由于
+\begin{gather*}
+\text{平面 } FGH \parallel \text{平面 } BCD,\\
+\text{平面 } FGE \parallel \text{平面 } BCA,
+\end{gather*}
+所以二面角 $H\text{-}FG\text{-}E$ 与二面角 $D\text{-}BC\text{-}A$ 相等。二面角 $D\text{-}BC\text{-}A$ 等于 $\theta$，所以二面角 $H\text{-}FG\text{-}E$ 也等于 $\theta$。同理可证，四面体 $EFGH$ 的其他五个二面角也都等于 $\theta$。这样就证明了，四面体 $EFGH$ 的六个二面角都相等。利用本节例 6，知道 $EFGH$ 是正四面体，这正是所要证明的结论。
+
+现在可以回过来解答例 7 了。为了看起来方便，把题目重抄一遍。
+
+\textbf{[例10]}\quad 试证：正四面体的外接球的球心到四面体的四个顶点距离之和，小于空间中其他任一点到这四个顶点的距离之和。
+
+证明\quad 设 $O$ 是正四面体 $ABCD$ 的外接球的球心，因而也是这个正四面体的中心；$P$ 是不同于 $O$ 的任意一点。过正四面体的顶点 $A$、$B$、$C$、$D$ 分别作平行于对面的平面 $FGH$、$GHE$、$HEF$、$EFG$，得到四面体 $EFGH$（图 2.13）。利用上面刚刚证明的例 9 的结果，知道 $EFGH$ 是正四面体。设正四面体 $EFGH$ 的高是 $h$。
+
+\zxswfig{0.40}{figures/p0040_595_606.png}{图 2.13}
+
+$O$ 点是正四面体 $ABCD$ 的中心，所以
+\begin{gather*}
+OA \perp \text{平面 } BCD,\\
+\text{由此推出}\quad OA \perp \text{平面 } FGH,\\
+\text{同理}\quad OB \perp \text{平面 } HGE,\\
+OC \perp \text{平面 } HEF,\\
+OD \perp \text{平面 } EFG.
+\end{gather*}
+利用第一节例 13 的结果，得到
+\[
+OA+OB+OC+OD=h. \tag{1}
+\]
+如果点 $P$ 在四面体 $EFGH$ 的内部，设 $P$ 点到面 $FGH$、$HGE$、$HEF$、$EFG$ 的距离分别是 $x$、$y$、$z$、$t$，那么也有
+\[
+x+y+z+t=h. \tag{2}
+\]
+但是 $PA \ge x$，$PB \ge y$，$PC \ge z$，$PD \ge t$，而且由于点 $P$ 和 $O$ 不同，所以上面四个不等式不能同时都成立等号，因而将四式相加后，得到
+\[
+PA+PB+PC+PD>x+y+z+t. \tag{3}
+\]
+由 (1)、(2)、(3) 式，得
+\[
+PA+PB+PC+PD>OA+OB+OC+OD. \tag{4}
+\]
+如果 $P$ 点在四面体 $EFGH$ 的外部或在面上，仍可类似地得到
+\[
+x+y+z+t \ge h. \tag{5}
+\]
+这时由 (3) 式、(5) 式和 (1) 式可推出 (4) 式。
+
+总之，在各种情形下，(4) 式都成立，因而证明了问题的结论。
+
+以上介绍了四种常用平面几何解题思路在立体几何中的应用。平面几何中还有很多有效的解题思路，也能在立体几何中发挥作用，平时稍加留心，可以发现很多典型例子，这里就不细说了。
+
+\zxswsub{练\quad 习\quad 二}
+
+\textbf{1.}\quad 已知立方体的棱长是 $a$，用 $\theta$ 表示立方体的任意两条对角线的交角，求 $\sin\theta$ 的值。
+
+\textbf{2.}\quad 设三棱锥 $V\text{-}ABC$ 中，$\angle AVB$、$\angle BVC$ 和 $\angle CVA$ 都是直角，求证 $\triangle ABC$ 是锐角三角形。
+
+\textbf{3.}\quad 已知三面角 $O\text{-}XYZ$，证明：$\angle XOY$、$\angle YOZ$ 的角平分线和 $\angle ZOX$ 的外角平分线在同一平面上。
+
+\textbf{4.}\quad 若四面体的六条棱与同一球相切，则其各组对棱的和相等。
+
+\textbf{5.}\quad 若三面角有两个面角相等，则这两个面角所对应的二面角相等。
+
+\zxswsec{三\quad 从三角形到三面角}
+
+对于任一已知三角形 $ABC$，在平面 $ABC$ 外任取一点 $V$，就可作出三面角 $V\text{-}ABC$（图 3.1）。反过来，在三面角 $V\text{-}ABC$ 的每条棱上各取一点 $A$、$B$、$C$，就能得到 $\triangle ABC$。所以，三面角的性质，与三角形的性质有一定的内在联系。三面角的面角，对应于三角形的边；三面角的二面角，对应于三角形的角。
+
+\zxswfig{0.38}{figures/p0043_606_432.png}{图 3.1}
+
+三角形的边和角满足一些熟知的公式和定理，借助它们可用三角方法证明三角形的许多几何性质。三面角的面角和二面角之间，是否也有一些关系式把它们联系起来呢？如果有，是否也能从这些关系式导出三面角的一些几何性质呢？在这一节里，我们就要来探讨和解答这类问题。
+
+对于三面角 $V\text{-}ABC$，将采用下列简单记号：
+\[
+\alpha=\angle BVC,\quad \beta=\angle CVA,\quad \gamma=\angle AVB.
+\]
+二面角 $B\text{-}VA\text{-}C$ 简记为 $A$，二面角 $A\text{-}VB\text{-}C$ 记为 $B$，二面角 $B\text{-}VC\text{-}A$ 记为 $C$。
+
+\textbf{[例1]}\quad 设在三面角 $V\text{-}ABC$ 中，二面角 $C$ 是直二面角，求证
+\[
+\cos\gamma=\cos\alpha\cos\beta.
+\]
+
+证明\quad 首先考虑 $\alpha$ 和 $\beta$ 中至少有一个是直角的情形，不妨设 $\alpha$ 是直角，即 $VB \perp VC$（图 3.2）。由于 $C$ 是直二面角，所以
+
+\zxswfig{0.42}{figures/p0044_589_281.png}{图 3.2}
+
+\begin{gather*}
+\text{平面 } BVC \perp \text{平面 } AVC.\\
+\therefore\quad \text{直线 } VB \perp \text{平面 } AVC.\\
+\therefore\quad VB \perp VA,
+\end{gather*}
+即 $\gamma$ 是直角，因而这时 $\cos\gamma=\cos\alpha=0$，满足
+\[
+\cos\gamma=\cos\alpha\cos\beta.
+\]
+
+其次，设 $\alpha$ 和 $\beta$ 都不是直角。这时，在棱 $VB$ 上任取一点 $X$，在平面 $BVC$ 内作 $XY \perp VC$，则 $XY$ 必与直线 $VC$ 交于一点 $Y$（$Y$ 不同于 $V$）；在平面 $CVA$ 内作 $YZ \perp VA$，则 $YZ$ 必交直线 $VA$ 于一点 $Z$（$Z$ 不同于 $V$）；连接 $XZ$（图 3.3）。根据条件，得平面 $BCV \perp$ 平面 $VCA$，因而 $XY \perp$ 平面 $CVA$。再利用三垂线定理，得
+
+\zxswfig{0.36}{figures/loc_p0044_632_609.png}{图 3.3}
+
+\[
+XZ \perp VA.
+\]
+
+从直角三角形 $XZV$、$YZV$ 和 $XYV$，分别得到
+\begin{gather*}
+\cos\angle XVZ=\frac{VZ}{VX},\\
+\cos\angle YVZ=\frac{VZ}{VY},\\
+\cos\angle XVY=\frac{VY}{VX}.
+\end{gather*}
+\[
+\therefore\quad \cos\angle XVZ=\cos\angle YVZ\cos\angle XVY. \tag{1}
+\]
+现在还需考虑 (1) 式中的三个角与面角 $\alpha$、$\beta$、$\gamma$ 之间的关系，随着垂足 $Y$、$Z$ 在三面角的棱上或棱的反向延长线上，这些关系将有所不同。
+
+如果 $\alpha$ 和 $\beta$ 都是锐角，那么点 $Y$ 在棱 $VC$ 上，$Z$ 在棱 $VA$ 上（图 3.3），因而
+\[
+\angle XVY=\alpha,\quad \angle YVZ=\beta,\quad \angle XVZ=\gamma,
+\]
+(1) 式成为
+\[
+\cos\gamma=\cos\alpha\cos\beta, \tag{2}
+\]
+这正是所需证明的关系式。
+
+如果 $\alpha$ 是锐角，$\beta$ 是钝角，则点 $Y$ 在棱 $VC$ 上，$Z$ 在棱 $VA$ 的反向延长线上（图 3.4），因而
+
+\zxswfig{0.42}{figures/p0045_534_674.png}{图 3.4}
+
+\[
+\begin{gathered}
+\angle XVY=\alpha,\\
+\angle YVZ=\pi-\beta,\\
+\angle XVZ=\pi-\gamma.
+\end{gathered}
+\]
+代入 (1) 式，化简后，仍得到所需的关系式 (2)。
+
+类似地，若 $\alpha$ 是钝角，$\beta$ 是锐角，则点 $Y$ 在棱 $VC$ 的反向延长线上，$Z$ 在棱 $VA$ 上，因而
+\[
+\angle XVY=\pi-\alpha,\quad \angle YVZ=\pi-\beta,\quad \angle XVZ=\gamma;
+\]
+而若 $\alpha$ 和 $\beta$ 都是钝角，则点 $Y$ 和 $Z$ 都在棱的反向延长线上，因而
+\[
+\angle XVY=\pi-\alpha,\quad \angle YVZ=\beta,\quad \angle XVZ=\pi-\gamma.
+\]
+在这两种情形下，将 (1) 式中的各角用 $\alpha$、$\beta$、$\gamma$ 表示，化简后都同样得到 (2) 式。因而在一切可能情形下，本题的结论都成立。
+
+例 1 的结论在立体几何中应用非常广泛。根据例 1，当三面角有一个二面角是直二面角时，就可由任何两个面角求出第三个面角。对照平面几何，当三角形有一内角为直角时，可用勾股定理从它的任何两边求出第三边。所以，例 1 在立体几何中的地位，在一定程度上类似于平面几何中的勾股定理。
+
+\textbf{[例2]}\quad 三面角 $V\text{-}ABC$ 中，$\alpha$ 是直角，求证
+\[
+\cos C=\frac{\cos\gamma}{\sin\beta}.
+\]
+
+证明\quad 如图 3.5，由 $\alpha$ 是直角，得到 $CV \perp BV$。因而，在平面 $CAV$ 内作 $VD \perp VC$，使 $VD$ 与 $VA$ 位于直线 $CV$ 同侧，则 $\angle BVD$ 是二面角 $B\text{-}VC\text{-}A$ 的平面角，所以
+
+\zxswfig{0.40}{figures/p0046_576_714.png}{图 3.5}
+
+\[
+\cos C=\cos\angle BVD.
+\]
+如果 $\beta$（$\angle CVA$）是直角，那么 $VA$ 与 $VD$ 重合，这时
+\[
+\angle BVD=\gamma,\quad \sin\beta=1,
+\]
+因而直接得到
+\[
+\cos C=\frac{\cos\gamma}{\sin\beta}.
+\]
+如果 $\beta$ 不是直角，那么考虑三面角 $V\text{-}ABD$。由 $CV \perp VB$，$CV \perp VD$，得 $CV \perp$ 平面 $BVD$，因而平面 $CVD \perp$ 平面 $BVD$，即 $A\text{-}VD\text{-}B$ 是直二面角。所以由例 1 得
+\[
+\cos\angle AVB=\cos\angle BVD\cos\angle AVD.
+\]
+但是 $\angle AVB=\gamma$，$\cos\angle BVD=\cos C$，$\cos\angle AVD=\sin\beta$，所以 $\cos\gamma=\cos C\sin\beta$，即
+\[
+\cos C=\frac{\cos\gamma}{\sin\beta}.
+\]
+
+\textbf{[例3]}\quad 证明：在任意三面角 $V\text{-}ABC$ 中，
+\[
+\cos A=\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma}, \tag{1}
+\]
+\[
+\cos B=\frac{\cos\beta-\cos\gamma\cos\alpha}{\sin\gamma\sin\alpha}, \tag{2}
+\]
+\[
+\cos C=\frac{\cos\gamma-\cos\alpha\cos\beta}{\sin\alpha\sin\beta}. \tag{3}
+\]
+
+证明\quad 如果 $\alpha$ 是直角，则 $\cos\alpha=0$，$\sin\alpha=1$，由例 2 知道，这时 (3) 式成立。同理可证当 $\beta$ 是直角时 (3) 式成立。所以下面只需考虑 $\alpha$ 和 $\beta$ 都不是直角的情形。为了使叙述不致冗长乏味，这里只详细写出 $\alpha$ 和 $\beta$ 都是锐角时的证明；当 $\alpha$ 和 $\beta$ 中一个是锐角、另一个是钝角，或者 $\alpha$ 和 $\beta$ 都是钝角时，证明过程完全类似，只不过要把某些角换成它们的补角。
+
+如图 3.6，在棱 $VC$ 上任取一点 $Z$，在平面 $AVC$ 内作 $ZX \perp VC$，在平面 $BVC$ 内作 $ZY \perp VC$。由于 $\beta$ 和 $\alpha$ 都不是直角，所以 $ZX$ 必与直线 $VA$ 交于一点 $X$，$ZY$ 必与直线 $VB$ 交于一点 $Y$，在不同情形下，点 $X$、$Y$ 可能在棱上，也可能在棱的反向延长线上。当 $\alpha$ 和 $\beta$ 都是锐角时，点 $X$ 和 $Y$ 都在棱上，因而 $\angle XZY$ 是二面角 $A\text{-}VC\text{-}B$ 的平面角，并且
+
+\zxswfig{0.36}{figures/p0048_608_241.png}{图 3.6}
+
+\[
+\angle YVZ=\alpha,\quad \angle ZVX=\beta,\quad \angle XVY=\gamma.
+\]
+在 $\triangle XYZ$ 中应用余弦定理，得
+\[
+XY^{2}=XZ^{2}+YZ^{2}-2XZ\cdot YZ\cdot\cos C;
+\]
+在 $\triangle XYV$ 中应用余弦定理，得
+\[
+XY^{2}=XV^{2}+YV^{2}-2XV\cdot YV\cdot\cos\gamma.
+\]
+后式减前式，并注意
+\[
+XV^{2}-XZ^{2}=VZ^{2},\quad YV^{2}-YZ^{2}=VZ^{2},
+\]
+得到
+\[
+2VZ^{2}+2XZ\cdot YZ\cos C-2XV\cdot YV\cos\gamma=0.
+\]
+上式两边同除以 $2VZ^{2}$，并注意
+\begin{gather*}
+\frac{XZ}{VZ}=\tg\beta,\quad \frac{YZ}{VZ}=\tg\alpha,\\
+\frac{XV}{VZ}=\frac{1}{\cos\beta},\quad \frac{YV}{VZ}=\frac{1}{\cos\alpha},
+\end{gather*}
+得到
+\[
+1+\tg\beta\tg\alpha\cos C-\frac{\cos\gamma}{\cos\beta\cos\alpha}=0.
+\]
+
+变形后，就得到
+\[
+\cos C=\frac{\cos\gamma-\cos\alpha\cos\beta}{\sin\alpha\sin\beta}.
+\]
+同理可证
+\begin{gather*}
+\cos A=\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma},\\
+\cos B=\frac{\cos\beta-\cos\gamma\cos\alpha}{\sin\gamma\sin\alpha}.
+\end{gather*}
+
+本题是例 1 的推广，当 $C$ 是直二面角时，$\cos C=0$，就回到例 1 的结论。利用本题结果，可从任意三面角的三个面角的大小计算出每个二面角的大小，就像利用余弦定理可从三角形的三边长度计算三角形的各个角的大小一样。下面将把例 3 中的三个关系式叫做三面角的余弦公式。
+
+我们来尝试用一用三面角的余弦公式，看看能得到一些什么几何性质。
+
+\textbf{[例4]}\quad 如果两个三面角的三个面角对应相等，那么它们的三个二面角也对应相等。
+
+证明\quad 设在三面角 $V\text{-}ABC$ 和 $V'\text{-}A'B'C'$ 中，
+\begin{gather*}
+\angle BVC=\angle B'V'C'=\alpha,\\
+\angle CVA=\angle C'V'A'=\beta,\\
+\angle AVB=\angle A'V'B'=\gamma,
+\end{gather*}
+那么从三面角的余弦公式得到
+\[
+\cos A=\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma},
+\]
+\[
+\cos A'=\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma},
+\]
+\[
+\therefore\quad \cos A=\cos A'.
+\]
+由于 $0<A<\pi$，$0<A'<\pi$，所以 $A=A'$。同理 $B=B'$，$C=C'$，因而这两个三面角的各个二面角对应相等。
+
+例 4 的结论，类似于平面几何中根据三边对应相等判定两个三角形全等的定理。
+
+\textbf{[例5]}\quad 在两个三面角中，如果有两个面角及其所夹的二面角对应相等，那么它们的其余面角及二面角也对应相等。
+
+证明\quad 设在三面角 $V\text{-}ABC$ 和 $V'\text{-}A'B'C'$ 中，
+\begin{gather*}
+\angle AVC=\angle A'V'C'=\beta,\\
+\angle AVB=\angle A'V'B'=\gamma,\\
+A=A',
+\end{gather*}
+并且记 $\angle BVC=\alpha$，$\angle B'V'C'=\alpha'$。分别在三面角 $V\text{-}ABC$ 和 $V'\text{-}A'B'C'$ 中应用余弦公式，得
+\begin{gather*}
+\cos A=\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma},\\
+\cos A'=\frac{\cos\alpha'-\cos\beta\cos\gamma}{\sin\beta\sin\gamma}.
+\end{gather*}
+而 $A=A'$，所以
+\[
+\frac{\cos\alpha-\cos\beta\cos\gamma}{\sin\beta\sin\gamma}=\frac{\cos\alpha'-\cos\beta\cos\gamma}{\sin\beta\sin\gamma}.
+\]
+化简后，得到
+\[
+\cos\alpha=\cos\alpha'.
+\]
+由于 $0<\alpha<\pi$，$0<\alpha'<\pi$，所以 $\alpha=\alpha'$。进而，利用例 4 的结论，得到
+\[
+B=B',\quad C=C',
+\]
+这样就完全证明了本题的结论。
+
+例 5 的结论，类似于平面几何中根据两边及其夹角对应相等判定两个三角形全等的定理。
+
+三角形中的重要边角关系，除去余弦定理而外，还有正弦定理。三面角的面角和二面角之间，有没有类似于正弦定理的关系式呢？
+
+\textbf{[例6]}\quad 对于任意三面角 $V\text{-}ABC$，恒有
+\[
+\frac{\sin\alpha}{\sin A}=\frac{\sin\beta}{\sin B}=\frac{\sin\gamma}{\sin C}.
+\]
+
+证明\quad 先考虑三个二面角都不是直二面角的情形。如图 3.7，在棱 $VA$ 上任取一点 $X$，作 $XH \perp$ 平面 $VBC$，垂足为 $H$；在平面 $VBC$ 内作 $HY \perp VB$，$HZ \perp VC$，垂足分别为 $Y$ 和 $Z$，连 $XY$、$XZ$，则由三垂线定理得
+
+\zxswfig{0.38}{figures/p0051_607_660.png}{图 3.7}
+
+\[
+XY \perp VB,\quad HY \perp VB.
+\]
+因而 $\angle XYH$ 是二面角 $A\text{-}VB\text{-}C$ 的平面角或其补角，无论哪种情况，都有
+\[
+\sin\angle XYH=\sin B.
+\]
+因而从 $\mathrm{Rt}\triangle XHY$ 得到
+\[
+\sin B=\frac{XH}{XY}. \tag{1}
+\]
+同理
+\[
+\sin C=\frac{XH}{XZ}, \tag{2}
+\]
+\[
+\sin\beta=\frac{XZ}{XV}, \tag{3}
+\]
+\[
+\sin\gamma=\frac{XY}{XV} \tag{4}
+\]
+（如果 $\beta$ 是直角，那么点 $Z$ 与 $V$ 重合，(3) 式仍成立；同理当 $\gamma$ 是直角时 (4) 式仍成立）。从 (1)～(4) 式得
+\[
+\frac{\sin\beta}{\sin B}=\frac{\sin\gamma}{\sin C}. \tag{5}
+\]
+同理可证
+\[
+\frac{\sin\alpha}{\sin A}=\frac{\sin\beta}{\sin B}. \tag{6}
+\]
+\[
+\therefore\quad \frac{\sin\alpha}{\sin A}=\frac{\sin\beta}{\sin B}=\frac{\sin\gamma}{\sin C}.
+\]
+
+现在再考虑三面角中含有直二面角的情形。如果三个二面角都是直二面角，那么三个面角都是直角，本题结论显然成立。如果三个二面角不全是直二面角，不妨设 $B$ 不是直二面角，因而图 3.7 中的垂足 $H$ 不与 $Y$ 重合。如果这时 $C$ 是直二面角，那么 $H$ 与 $Z$ 重合，因而
+\[
+\sin C=1,\quad XH=XZ,
+\]
+这时 (2) 式仍成立，所以仍能得到 (5) 式。这样就证明了，对于任何三面角，本题结论中的关系式都成立。
+
+% <<<PART_END>>>

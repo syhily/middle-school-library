@@ -1,0 +1,812 @@
+% <<<PART_START>>> book=46 part=part_05 pdf=103-129
+\zxswsec{五、著名三角形不等式}
+
+十九世纪以前，人们对三角形的研究，主要在于对“综合的”几何特征的探讨，如共线、共点、共圆、等式关系等。到了二十世纪，由于现代数学的进一步发展，人们对三角形中不等式的兴趣骤增，并相继发现了一批优美的三角形不等式和证明不等式的“厉害”方法。
+
+\zxswsub{1. 艾尔多斯-莫迪尔不等式}
+
+三角形内一点到三边和三顶点的距离之间，有什么关系呢？艾尔多斯（Erdös）于 1935 年研究过这个问题。
+
+设 $P$ 为 $\triangle ABC$ 内（或边上）任一点，$P$ 在边 $BC$、$CA$、$AB$ 上的射影分别记作 $P_{1}$、$P_{2}$、$P_{3}$（图 5-1）。设 $PA=R_{1}$，$PB=R_{2}$，$PC=R_{3}$，$PP_{i}=r_{i}$（其中 $i=1,2,3$）。艾尔多斯通过计算和画图，发现
+\[
+R_{1}+R_{2}+R_{3} \geqslant 2(r_{1}+r_{2}+r_{3}), \tag{1}
+\]
+但没有能给出证明。
+
+\zxswfig{0.73}{figures/loc_p0104_057_119.png}{图 5-1}
+
+莫迪尔（L.J.Mordell）重新研究这个问题时，于 1937 年发现一个简单初等的证明。他的思路大体如下：
+
+考虑 $\triangle P_{1}P_{2}P_{3}$。由于 $P_{1}$、$P_{3}$ 在以 $PB=R_{2}$ 为直径的圆上，根据正弦定理，$R_{2}=P_{3}P_{1}/\sin B$。同样，$R_{3}=P_{1}P_{2}/\sin C$，$R_{1}=P_{2}P_{3}/\sin A$。于是，他用余弦定理计算 $P_{3}P_{1}$。由于 $\angle P_{3}PP_{1}=180^{\circ}-B=C+A$，他写出
+\[
+\begin{aligned}
+P_{3}P_{1}^{2} &= r_{3}^{2}+r_{1}^{2}-2r_{3}r_{1}\cos(C+A) \\
+&= r_{3}^{2}+r_{1}^{2}+2r_{3}r_{1}\sin C\sin A-2r_{3}r_{1}\cos C\cos A.
+\end{aligned}
+\]
+怎样“配方”呢？他或许写成了：
+\[
+\begin{aligned}
+P_{3}P_{1}^{2} &= r_{3}^{2}(\sin^{2}C+\cos^{2}C)+r_{1}^{2}(\sin^{2}A+\cos^{2}A) \\
+&\quad +2r_{3}r_{1}\sin C\sin A-2r_{3}r_{1}\cos C\cos A \\
+&= (r_{3}\sin C+r_{1}\sin A)^{2}+(r_{3}\cos C-r_{1}\cos A)^{2} \\
+&\geqslant (r_{3}\sin C+r_{1}\sin A)^{2},\ \cdots\cdots
+\end{aligned}
+\]
+发现不行，才又改写为
+\[
+\begin{aligned}
+P_{3}P_{1}^{2} &= r_{3}^{2}(\sin^{2}A+\cos^{2}A)+r_{1}^{2}(\sin^{2}C+\cos^{2}C) \\
+&\quad +2r_{3}r_{1}\sin A\sin C-2r_{3}r_{1}\cos A\cos C \\
+&= (r_{3}\sin A+r_{1}\sin C)^{2}+(r_{3}\cos A-r_{1}\cos C)^{2} \\
+&\geqslant (r_{3}\sin A+r_{1}\sin C)^{2}.
+\end{aligned}
+\]
+\[
+\therefore \quad P_{3}P_{1} \geqslant r_{3}\sin A+r_{1}\sin C.
+\]
+同样，写出：
+\[
+\begin{gathered}
+P_{1}P_{2} \geqslant r_{1}\sin B+r_{2}\sin A, \\
+P_{2}P_{3} \geqslant r_{2}\sin C+r_{3}\sin B.
+\end{gathered}
+\]
+因此，
+\[
+\begin{aligned}
+R_{1}+R_{2}+R_{3} &= \frac{P_{2}P_{3}}{\sin A}+\frac{P_{3}P_{1}}{\sin B}+\frac{P_{1}P_{2}}{\sin C} \\
+&\geqslant \frac{r_{2}\sin C+r_{3}\sin B}{\sin A}+\frac{r_{3}\sin A+r_{1}\sin C}{\sin B} \\
+&\quad +\frac{r_{1}\sin B+r_{2}\sin A}{\sin C} \\
+&= r_{1}\left(\frac{\sin B}{\sin C}+\frac{\sin C}{\sin B}\right)+r_{2}\left(\frac{\sin C}{\sin A}+\frac{\sin A}{\sin C}\right) \\
+&\quad +r_{3}\left(\frac{\sin A}{\sin B}+\frac{\sin B}{\sin A}\right) \\
+&\geqslant 2(r_{1}+r_{2}+r_{3}).
+\end{aligned}
+\]
+证明中用到的两组不等式，其中等号成立的条件分别是：
+\[
+\begin{gathered}
+r_{3}\cos A-r_{1}\cos C = r_{1}\cos B-r_{2}\cos A \\
+= r_{2}\cos C-r_{3}\cos B = 0, \\
+\sin^{2}B = \sin^{2}C = \sin^{2}A.
+\end{gathered}
+\]
+因为 $A$、$B$、$C$ 为三角形的内角，故由后一组等式知 $A=B=C$，于是，前一组等式给出 $r_{1}=r_{2}=r_{3}$。这就证明了
+
+\textbf{定理1（艾尔多斯-莫迪尔）}\quad 三角形内（或边上）任一点到三顶点的距离之和，不小于它到三边距离之和的 2 倍，对且仅对正三角形的中心二者相等。
+
+不等式（1）也就叫做艾尔多斯-莫迪尔不等式。有人说，它是一个“很强”的不等式，但至今未能举出它的多少有价值的特例。比如，有人以为不等式 $R\geqslant 2r$ 是它的特例，实际并不是，因为由（1）并不能直接推出这不等式。比如，让 $P$ 分别重于内心 $I$ 和外心 $O$，只能得出
+\[
+R_{1}+R_{2}+R_{3} \geqslant 6r,
+\]
+和
+\[
+R \geqslant \frac{2}{3}(r_{1}+r_{2}+r_{3}).
+\]
+而如下猜想则是错误的：设 $P$、$Q$ 为 $\triangle ABC$ 内（或边上）任意两点，$P$ 到三顶点的距离为 $p_{1}$、$p_{2}$、$p_{3}$，$Q$ 到三边的距离为 $q_{1}$、$q_{2}$、$q_{3}$，则
+\[
+p_{1}+p_{2}+p_{3} \geqslant 2(q_{1}+q_{2}+q_{3}).
+\]
+因为，比如说，顶角为 $30^{\circ}$ 的等腰三角形中，同三顶点张角均为 $120^{\circ}$ 的点到三顶点的距离之和就小于顶角顶点所引高的二倍（这一点，引用第七章第 4 节的知识，是很容易证明的）。
+
+莫迪尔的证明思路是自然的，然而几何意义不明显。1986 年 10 月，陈储梅提出一个富有几何意义的简洁证明：如图 5-1，$A$、$P_{2}$、$P_{3}$、$P$ 共圆，$PA=R_{1}$ 为这圆直径，$P_{2}P_{3}=R_{1}\sin A$；作 $P_{3}Q\parallel BC$，$P_{2}Q\parallel P_{1}P$，两线交于点 $Q$；延长 $P_{1}P$，交 $P_{3}Q$ 于点 $H$；则 $P_{2}P_{3}\geqslant P_{3}Q=QH+HP_{3}=r_{2}\sin C+r_{3}\sin B$，从而 $R_{1}\geqslant r_{2}\dfrac{\sin C}{\sin A}+r_{3}\dfrac{\sin B}{\sin A}$；下面的证明，就与莫迪尔方法一样了。
+
+值得提出的是，早在 1982 年，上海复兴中学学生李伟就考虑了艾-莫不等式向凸多边形的推广。设凸 $n$ 边形 $A_{1}A_{2}\cdots A_{n}$ 内部（或边上）一点 $P$ 到各边的距离分别为 $r_{1}$、$r_{2}$、…、$r_{n}$，他猜想：
+\[
+PA_{1}+\cdots+PA_{n} \geqslant \sec\frac{\pi}{n}\cdot(r_{1}+\cdots+r_{n}). \tag{2}
+\]
+李伟自己证明了 $n=4$ 的情形；并证明，如（2）对 $n=k$ 成立，则对 $n=2k$ 成立。1983 年，中国科学技术大学学生陈计证明了（2）对 $n=5$、$9$、$17$ 成立，直到 1986 年，中国科学技术大学单墫才一举证明了它对 $n\geqslant 3$ 成立，从而完全证明了李伟猜想，用的仍是莫迪尔逐步配方的方法。
+
+\zxswsub{2. 威森波克不等式}
+
+在第四章例 9 中，我们曾用不等式 $a+b+c\leqslant 3\sqrt{3}R$ 推导出一个著名的不等式，这是威森波克（weitzenböck）在 1919 年发现的不等式：
+\[
+a^{2}+b^{2}+c^{2} \geqslant 4\sqrt{3}\Delta. \tag{3}
+\]
+不等式的几何意义是很明显的：三角形三边上正方形面积的和，不小于三角形面积的 $4\sqrt{3}$ 倍；而且，当且仅当 $\triangle ABC$ 为正三角形时，正好相等。后来，芬斯勒（Finsler）和哈德威格（Hadwiger）把它加强为
+\[
+a^{2}+b^{2}+c^{2} \geqslant 4\sqrt{3}\Delta+(a-b)^{2}+(b-c)^{2}+(c-a)^{2}. \tag{4}
+\]
+等号成立的充要条件不变。到八十年代，我国数学工作者对它进行了深入的研究，发现了一系列漂亮的证法。
+
+芬斯勒和哈德威格是怎样发现这个加强不等式的呢？具体情节难以尽知，我们来看看（4）的一个通常的证明思路，其中似有蛛丝马迹可寻：
+\[
+\begin{gathered}
+\because \qquad b^{2}=a^{2}+c^{2}-2ac\cos B, \\
+\Delta=\frac{1}{2}ac\sin B, \\
+\therefore \qquad \begin{aligned}
+& a^{2}+b^{2}+c^{2}-4\sqrt{3}\Delta \\
+&= 2a^{2}+2c^{2}-2ac\cos B-2\sqrt{3}ac\sin B \\
+&= 2a^{2}+2c^{2}-4ac\cos(60^{\circ}-B) \\
+&\geqslant 2a^{2}+2c^{2}-4ac \quad (\because\cos(60^{\circ}-B)\leqslant 1) \\
+&= 2(a-c)^{2} \geqslant 0.
+\end{aligned}
+\end{gathered}
+\]
+即得（3）成立。
+
+如果不略去最后的非负式 $2(a-c)^{2}$，而是进行如下变换：
+\[
+\begin{aligned}
+(a-c)^{2} &= (a-b+b-c)^{2} \\
+&= (a-b)^{2}+(b-c)^{2}+2(a-b)(b-c).
+\end{aligned}
+\]
+不妨设 $a\geqslant b\geqslant c$，则
+\[
+(a-c)^{2} \geqslant (a-b)^{2}+(b-c)^{2}.
+\]
+因此
+\[
+a^{2}+b^{2}+c^{2}-4\sqrt{3}\Delta \geqslant (a-b)^{2}+(b-c)^{2}+(c-a)^{2}.
+\]
+于是得不等式（4）。
+
+我们再来欣赏（4）的几个巧妙的证明、思路。
+
+$1^{\circ}$. 半角正切公式法。由
+\[
+\tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2} \geqslant \sqrt{3} \tag{5}
+\]
+即得
+\[
+\frac{a^{2}-(b-c)^{2}}{4\Delta}+\frac{b^{2}-(c-a)^{2}}{4\Delta}+\frac{c^{2}-(a-b)^{2}}{4\Delta} \geqslant \sqrt{3}.
+\]
+稍加整理，就化为（4）。这也说明（5）和（4）是一对等价的不等式。这是发现（4）的又一条可能的途径。
+
+$2^{\circ}$. 代换法。设 $\triangle ABC$ 三边分别被切点分为
+\[
+a=y+z, \quad b=z+x, \quad c=x+y,
+\]
+则 $\Delta=\sqrt{(x+y+z)xyz}$，不等式（4）化为
+\[
+\begin{aligned}
+&(y+z)^{2}+(z+x)^{2}+(x+y)^{2} \\
+&\quad \geqslant 4\sqrt{3}\sqrt{(x+y+z)xyz}+(z-x)^{2}+(x-y)^{2}+(y-z)^{2}.
+\end{aligned}
+\]
+展开，整理，得
+\[
+x^{2}(y-z)^{2}+y^{2}(z-x)^{2}+z^{2}(x-y)^{2} \geqslant 0.
+\]
+这是个显然的不等式，而整个推理过程可逆，因此，（4）成立。
+
+不等式（3）和（4）有着广泛的应用和多种途径的证明，这不仅说明它有众多的等价命题，而且使我们在运用中不会陷于循环推理的局面。
+
+\zxswsub{3. 匹多不等式}
+
+1891 年，纽贝格（J.Neuberg）发现了同两个三角形相关的一个不等式：
+\[
+\begin{aligned}
+H ={}& a_{1}^{2}(b^{2}+c^{2}-a^{2})+b_{1}^{2}(c^{2}+a^{2}-b^{2}) \\
+& +c_{1}^{2}(a^{2}+b^{2}-c^{2}) \geqslant 16\Delta\Delta_{1}
+\end{aligned} \tag{6}
+\]
+（等号当且仅当 $\triangle ABC\backsim\triangle A_{1}B_{1}C_{1}$ 时成立），但没有给予证明。到本世纪四十年代初，美国几何学家匹多（D.Pedoe，那时他还是一个不知名的大学生），发表了对纽贝格不等式的第一个证明。后来，又有很多数学家，包括匹多本人，对它作了进一步的探讨。
+
+1979 年，中国科学技术大学的常庚哲教授把这不等式介绍到我国，并给出一个巧妙的复数证法，这个有历史意义的证法，大体过程是：
+
+\zxswfig{0.32}{figures/loc_p0110_481_496.png}{图 5-2}
+
+如图 5-2，以 $C$ 和 $C_{1}$ 重合的点为原点，大写字母同时表示点和对应的复数，那末
+\[
+\begin{gathered}
+a=|B|,\quad b=|A|,\quad c=|A-B|, \\
+a_{1}=|B_{1}|,\quad b_{1}=|A_{1}|,\quad c_{1}=|A_{1}-B_{1}|.
+\end{gathered}
+\]
+\[
+\begin{aligned}
+& a_{1}^{2}(-a^{2}+b^{2}+c^{2}) \\
+&\quad = B_{1}\bar{B}_{1}\left(-B\bar{B}+A\bar{A}+(A-B)(\bar{A}-\bar{B})\right) \\
+&\quad = B_{1}\bar{B}_{1}\left(2A\bar{A}-(A\bar{B}+B\bar{A})\right).
+\end{aligned}
+\]
+
+同样计算后两项，相加，得
+\[
+\begin{aligned}
+H ={}& 2\left(|A|^{2}|A_{1}|^{2}+|B|^{2}|B_{1}|^{2}\right) \\
+& -\left(A\bar{B}+\bar{A}B\right)\left(A_{1}\bar{B}_{1}+\bar{A}_{1}B_{1}\right).
+\end{aligned}
+\]
+但 $\triangle ABC$ 和 $\triangle A_{1}B_{1}C_{1}$ 的面积分别为
+\[
+\Delta=\frac{\bar{A}B-A\bar{B}}{4i}, \qquad \Delta_{1}=\frac{\bar{A}_{1}B_{1}-A_{1}\bar{B}_{1}}{4i}.
+\]
+\[
+\begin{gathered}
+16\Delta\Delta_{1}=-(\bar{A}B-A\bar{B})(\bar{A}_{1}B_{1}-A_{1}\bar{B}_{1}). \\
+\therefore \quad H-16\Delta\Delta_{1}=2(AB_{1}-A_{1}B)\overline{(AB_{1}-A_{1}B)} \geqslant 0.
+\end{gathered}
+\]
+等号当且仅当 $AB_{1}=A_{1}B$，即 $a:a_{1}=b:b_{1}$（同理证 $b:b_{1}=c:c_{1}$），也就是 $\triangle ABC\backsim\triangle A_{1}B_{1}C_{1}$ 时成立。
+
+这一介绍，引起了众多的人的兴趣。在短短的几年内，在我国就出现了一、二十种证明。这里，我们只略述云南通海第二中学张在明于 1980 年发表的“普通证法”的思路。变形：
+\[
+\begin{aligned}
+H ={}& a_{1}^{2}(2b^{2}-2ab\cos C)+b_{1}^{2}(2a^{2}-2ab\cos C) \\
+& +(a_{1}^{2}+b_{1}^{2}-2a_{1}b_{1}\cos C_{1})\cdot 2ab\cos C \\
+={}& 2(a_{1}^{2}b^{2}+a^{2}b_{1}^{2}-2a_{1}b_{1}ab\cos C\cos C_{1}).
+\end{aligned}
+\]
+\[
+16\Delta\Delta_{1}=4aba_{1}b_{1}\sin C\sin C_{1}.
+\]
+\[
+\begin{aligned}
+H-16\Delta\Delta_{1} &\geqslant 2(a_{1}^{2}b^{2}+a^{2}b_{1}^{2})-4aba_{1}b_{1}\cos(C-C_{1}) \\
+&\geqslant 2(a_{1}b-ab_{1})^{2} \geqslant 0.
+\end{aligned}
+\]
+这同威森波克不等式的证明何其相似！很明显，它也预示了匹多不等式的一种加强形式。
+
+如果把 $H$ 改写为
+\[
+\begin{aligned}
+H ={}& (a^{2}+b^{2}+c^{2})(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}) \\
+& -2(a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2}).
+\end{aligned} \tag{7}
+\]
+那末，匹多不等式的几何意义可以叙述为：两个三角形各自边上正方形面积和的积，同其对应边上正方形面积之积的和的二倍之差，不小于两个三角形面积之积的 16 倍，即 $H\geqslant 16\Delta\Delta_{1}$。特别，当 $\triangle ABC\cong\triangle A_{1}B_{1}C_{1}$ 时，得到
+\[
+16\Delta^{2}=(a^{2}+b^{2}+c^{2})^{2}-2(a^{4}+b^{4}+c^{4}). \tag{8}
+\]
+\[
+\Delta=\frac{1}{4}\sqrt{(a^{2}+b^{2}+c^{2})^{2}-2(a^{4}+b^{4}+c^{4})}=\sqrt{pp_{a}p_{b}p_{c}}.
+\]
+这就是海仑-秦九韶公式。可见，（8）就是海仑-秦九韶公式的一种变形，而匹多不等式是它的推广。有趣的是，由海仑-秦九韶公式，或（8）出发，可以找到匹多不等式的一种代数证法，并得到某种加强形式。由（8）：
+\[
+\begin{aligned}
+&(a^{2}+b^{2}+c^{2})(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}) \\
+&\quad = [16\Delta^{2}+2(a^{4}+b^{4}+c^{4})][16\Delta_{1}^{2}+2(a_{1}^{4}+b_{1}^{4}+c_{1}^{4})] \\
+&\quad = [16\Delta\Delta_{1}+2(a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2})]^{2}+K,
+\end{aligned} \tag{9}
+\]
+其中
+\[
+\begin{aligned}
+K ={}& 32\left[(a^{2}\Delta_{1}-a_{1}^{2}\Delta)^{2}+(b^{2}\Delta_{1}-b_{1}^{2}\Delta)^{2}+(c^{2}\Delta_{1}-c_{1}^{2}\Delta)^{2}\right] \\
+& +4\left[(a^{2}b_{1}^{2}-b^{2}a_{1}^{2})^{2}+(b^{2}c_{1}^{2}-c^{2}b_{1}^{2})^{2}+(c^{2}a_{1}^{2}-a^{2}c_{1}^{2})^{2}\right].
+\end{aligned}
+\]
+（9）移项，分解因式，注意到 $H$ 的表达式（7），并记
+\[
+\begin{aligned}
+M ={}& (a^{2}+b^{2}+c^{2})(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}) \\
+& +2(a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2})+16\Delta\Delta_{1},
+\end{aligned}
+\]
+就有
+\[
+H-16\Delta\Delta_{1}=\frac{K}{M}(\geqslant 0).
+\]
+这是匹多不等式一种很强的加强形式，从中可以导出很多较弱的加强形式。
+
+【例1】（张景中）在 $\triangle ABC$ 和 $\triangle A_{1}B_{1}C_{1}$ 中，求证
+\[
+a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2} \geqslant 16\Delta\Delta_{1}. \tag{10}
+\]
+在 $\triangle ABC$ 和 $\triangle B_{1}C_{1}A_{1}$ 中写出匹多不等式，再对 $\triangle ABC$ 和 $\triangle C_{1}A_{1}B_{1}$ 写出匹多不等式，两式相加，并除以 2，即得（10）。
+
+匹多不等式有众多有价值的特例，如威森波克不等式及其加强。另外，我国数学工作者还对它进行了一系列有意义的推广和加强。如
+\[
+H \geqslant 8\left(\frac{a_{1}^{2}+b_{1}^{2}+c_{1}^{2}}{a^{2}+b^{2}+c^{2}}\Delta^{2}+\frac{a^{2}+b^{2}+c^{2}}{a_{1}^{2}+b_{1}^{2}+c_{1}^{2}}\Delta_{1}^{2}\right).
+\]
+\hfill（彭家贵，常庚哲）
+\[
+\begin{aligned}
+& a_{1}(b+c-a)+b_{1}(c+a-b)+c_{1}(a+b-c) \\
+&\quad \geqslant \sqrt{48\Delta\Delta_{1}}.
+\end{aligned}
+\]
+\hfill（高灵）
+\[
+\begin{aligned}
+H \geqslant{}& 16\Delta\Delta_{1}+\frac{2}{3}\left[(ab_{1}-a_{1}b)^{2}+(bc_{1}-b_{1}c)^{2}\right. \\
+& \left. +(ca_{1}-c_{1}a)^{2}\right].
+\end{aligned}
+\]
+\hfill（程龙）
+
+\zxswsub{4. 一个“母不等式”的发现}
+
+在几何和代数中，如下等式和不等式是司空见惯的：
+\[
+\begin{gathered}
+a^{2}+b^{2}+c^{2}=2bc\cos A+2ca\cos B+2ab\cos C, \\
+x^{2}+y^{2}+z^{2}\geqslant xy+yz+zx.
+\end{gathered}
+\]
+我们不禁这样想：把前一式中 $\triangle ABC$ 的三边 $a$、$b$、$c$，换成三个任意实数 $x$、$y$、$z$，等号会怎样变化？或者，如果把后一式右边各项分别乘以 $2\cos C$、$2\cos A$、$2\cos B$，不等号仍然保持吗？这种联想促使数学家们构造了一道数学竞赛试题，并应用拉格朗日配方法给出了证明。
+
+到八十年代初，单墫博士把它列为《几何不等式》一书的习题。1983 到 1984 年期间，合肥工业大学的苏化明，对它进行了深入探讨，张运筹（1984）、秦沁（1985）也相继对它进行开发利用。结果，发现它具有惊人的概括能力，不愧为一个新的不等式之“母”。我们就来介绍这个不等式。
+
+\textbf{定理2}\quad 对 $\triangle ABC$ 和任意实数 $x$、$y$、$z$，不等式
+\[
+x^{2}+y^{2}+z^{2} \geqslant 2xy\cos C+2yz\cos A+2zx\cos B \tag{11}
+\]
+成立，其中等号当且仅当 $x:y:z=\sin A:\sin B:\sin C$ 时成立。
+
+别看它用处大，证法却格外“平易”，用通常的比较和配方法已足：
+左端减右端，得
+\[
+\begin{aligned}
+={}& x^{2}-2x(y\cos C+z\cos B)+y^{2}+z^{2}-2yz\cos A \\
+={}& (x-y\cos C-z\cos B)^{2}-(y\cos C+z\cos B)^{2} \\
+& +y^{2}+z^{2}+2yz\cos(B+C) \\
+\geqslant{}& y^{2}+z^{2}-(y\cos C+z\cos B)^{2} \\
+& +2yz(\cos B\cos C-\sin B\sin C) \\
+={}& y^{2}(1-\cos^{2}C)+z^{2}(1-\cos^{2}B) \\
+& -2yz\sin B\sin C \\
+={}& (y\sin C-z\sin B)^{2} \geqslant 0.
+\end{aligned}
+\]
+等号当且仅当
+\[
+\begin{cases}
+y\sin C-z\sin B=0, \\
+x-y\cos C-z\cos B=0,
+\end{cases} \tag{12}
+\]
+即 $x:y:z=\sin A:\sin B:\sin C$ 时成立。
+
+这里，我们稍微说详细一点：不妨设 $xyz\neq 0$，则由（12）第一式知，可设 $\dfrac{y}{\sin B}=\dfrac{z}{\sin C}=k$（常数），于是 $y=k\sin B$、$z=k\sin C$，代入第二式：$x=k(\sin B\cos C+\cos B\sin C)=k\sin A$，可见 $x:y:z=\sin A:\sin B:\sin C$。反之，由 $x:y:z=\sin A:\sin B:\sin C$ 也容易证（12）成立。
+
+由“角化半，正变余”原理（第四章定理 $3'$），可见（11）等价于如下有用的变形：
+\[
+x^{2}+y^{2}+z^{2} \geqslant 2yz\sin\frac{A}{2}+2zx\sin\frac{B}{2}+2xy\sin\frac{C}{2}. \tag{13}
+\]
+
+【例2】求证：（i）对任意实数 $x$、$y$、$z$ 和任意 $\triangle ABC$，有
+\[
+xyz(xa^{2}+yb^{2}+zc^{2}) \leqslant R^{2}(xy+yz+zx)^{2}.
+\]
+（ii）对 $\triangle ABC$ 和 $\triangle A_{1}B_{1}C_{1}$，有
+\[
+\frac{a^{2}}{a_{1}}+\frac{b^{2}}{b_{1}}+\frac{c^{2}}{c_{1}} \leqslant R^{2}\frac{(a_{1}+b_{1}+c_{1})^{2}}{a_{1}b_{1}c_{1}}.
+\]
+用正弦定理化边为角，再以右端减左端并乘以 $R^{-2}$，得
+\[
+\begin{aligned}
+&(xy+yz+zx)^{2}-4xyz(x\sin^{2}A \\
+&\qquad +y\sin^{2}B+z\sin^{2}C) \\
+&= x^{2}y^{2}+y^{2}z^{2}+z^{2}x^{2}+2x^{2}yz(1-2\sin^{2}A) \\
+&\quad +2xy^{2}z(1-2\sin^{2}B) \\
+&\quad +2xyz^{2}(1-2\sin^{2}C) \\
+&= (xy)^{2}+(yz)^{2}+(zx)^{2}-2xy\cdot zx\cos(\pi-2C) \\
+&\quad -2yz\cdot xy\cos(\pi-2B)-2zx\cdot yz\cos(\pi-2C) \\
+&\geqslant 0 \quad (\text{根据定理 }2).
+\end{aligned}
+\]
+可见（i）对；在（i）中，命 $x=1/a_{1}$、$y=1/b_{1}$、$z=1/c_{1}$，整理即得（ii）。
+
+【例3】对 $\triangle ABC$ 和正数 $x$、$y$、$z$，求证：
+\[
+x\sin A+y\sin B+z\sin C \leqslant \frac{\sqrt{3}}{2}\left(\frac{yz}{x}+\frac{zx}{y}+\frac{xy}{z}\right). \tag{14}
+\]
+欲证的不等式，可等价地化为
+\[
+\begin{aligned}
+& x^{2}y^{2}+y^{2}z^{2}+z^{2}x^{2} \geqslant 2x^{2}yz\left(\frac{\sqrt{3}}{3}\sin A\right) \\
+&\quad +2y^{2}zx\left(\frac{\sqrt{3}}{3}\sin B\right)+2z^{2}xy\left(\frac{\sqrt{3}}{3}\sin C\right).
+\end{aligned}
+\]
+由于
+\[
+\begin{gathered}
+\sin A+\sin B+\sin C \leqslant \frac{\sqrt{3}}{2}, \\
+\frac{\sqrt{3}}{3}\sin A+\frac{\sqrt{3}}{3}\sin B+\frac{\sqrt{3}}{3}\sin C \leqslant \frac{3}{2},
+\end{gathered}
+\]
+而
+\[
+0<\frac{\sqrt{3}}{3}\sin A,\ \frac{\sqrt{3}}{3}\sin B,\ \frac{\sqrt{3}}{3}\sin C<1,
+\]
+因此，存在 $\triangle A_{1}B_{1}C_{1}$ 使
+\[
+\begin{gathered}
+\cos A_{1}=\frac{\sqrt{3}}{3}\sin A, \quad \cos B_{1}=\frac{\sqrt{3}}{3}\sin B, \\
+\cos C_{1}=\frac{\sqrt{3}}{3}\sin C.
+\end{gathered}
+\]
+那么，欲证的不等式等价于（11）。
+
+（14）是瓦新克（Vasinc）于 1964 年证得的不等式，克雷姆金（Klamkin）在 1984 年把它推广成：
+\[
+x\sin A+y\sin B+z\sin C \leqslant \frac{1}{2}(xy+yz+zx)\sqrt{\frac{x+y+z}{xyz}}
+\]
+（$x$、$y$、$z$ 为正数）。1987 年杨克昌又进一步把它推广成：
+\[
+\begin{aligned}
+& \sqrt{\frac{x}{y+z}}\sin A+\sqrt{\frac{y}{z+x}}\sin B+\sqrt{\frac{z}{x+y}}\sin C \\
+&\quad \leqslant \sqrt{\frac{(x+y+z)^{3}}{(y+z)(z+x)(x+y)}}
+\end{aligned}
+\]
+（$x$、$y$、$z$ 为正数），等号当且仅当
+\[
+\frac{a^{2}}{x(y+z)}=\frac{b^{2}}{y(z+x)}=\frac{c^{2}}{z(x+y)}
+\]
+时成立。
+
+【例4】试用不等式（11）推证匹多不等式。
+
+用类似于例 2 的方法，可由（11）推出：
+\[
+(xa_{1}^{2}+yb_{1}^{2}+zc_{1}^{2})^{2} \geqslant 16(xy+yz+zx)\Delta_{1}^{2}.
+\]
+令 $x=-a^{2}+b^{2}+c^{2}$、$y=a^{2}-b^{2}+c^{2}$、$z=a^{2}+b^{2}-c^{2}$，则
+\[
+\begin{aligned}
+H^{2} \geqslant{}& 16(2bc\cos A\cdot 2ca\cos B+2ca\cos B\cdot 2ab\cos C \\
+& +2ab\cos C\cdot 2bc\cos A)\Delta_{1}^{2} \\
+={}& (16\Delta\Delta_{1})^{2}(\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A)^{2} \\
+={}& (16\Delta\Delta_{1})^{2}.
+\end{aligned}
+\]
+\[
+\therefore \quad H \geqslant 16\Delta\Delta_{1}.
+\]
+
+【例5】$P$ 为 $\triangle ABC$ 内一点，以 $l_{a}$、$l_{b}$、$l_{c}$ 分别表示 $\triangle BPC$、$\triangle CPA$、$\triangle APB$ 的由 $P$ 引的角平分线长，$R_{a}=PA$、$R_{b}=PB$、$R_{c}=PC$，则
+\[
+R_{a}+R_{b}+R_{c} \geqslant 2(l_{a}+l_{b}+l_{c}).
+\]
+等号当且仅当 $\triangle ABC$ 为正三角形且 $P$ 为中心时成立。
+
+记 $\angle BPC=\alpha$、$\angle CPA=\beta$、$\angle APB=\gamma$（图 5-3），则
+
+\zxswfig{0.33}{figures/part05_p118_fig5_3.png}{图 5-3}
+
+\[
+\begin{aligned}
+& R_{b}l_{a}\sin\frac{\alpha}{2}+R_{c}l_{a}\sin\frac{\alpha}{2}=R_{b}R_{c}\sin\alpha. \\
+&\therefore \quad \begin{aligned}
+l_{a} &= \frac{2R_{b}R_{c}}{R_{b}+R_{c}}\cos\frac{\alpha}{2} \\
+&\leqslant \sqrt{R_{b}R_{c}}\cos\frac{\alpha}{2}.
+\end{aligned}
+\end{aligned}
+\]
+同样，
+\[
+l_{b}\leqslant\sqrt{R_{c}R_{a}}\cos\frac{\beta}{2}, \qquad l_{c}\leqslant\sqrt{R_{a}R_{b}}\cos\frac{\gamma}{2}.
+\]
+但
+\[
+\frac{\alpha}{2}+\frac{\beta}{2}+\frac{\gamma}{2}=\pi,
+\]
+由不等式（11）：
+\[
+\begin{aligned}
+2(l_{a}+l_{b}+l_{c}) \leqslant{}& 2\sqrt{R_{b}R_{c}}\cos\frac{\alpha}{2}+2\sqrt{R_{c}R_{a}}\cos\frac{\beta}{2} \\
+& +2\sqrt{R_{a}R_{b}}\cos\frac{\gamma}{2} \leqslant R_{a}+R_{b}+R_{c}.
+\end{aligned}
+\]
+这是艾尔多斯-莫迪尔不等式的一个推广。还可以对不等式（11）、（13）进行如下推广，其证明过程也类似于（11）和（13）。
+
+\textbf{定理3}\quad 设 $x$、$y$、$z$ 为实数，$\triangle ABC$ 为任意三角形，$n\in\mathbf{Z}$，则
+\[
+\begin{aligned}
+& x^{2}+y^{2}+z^{2} \geqslant (-1)^{n}(2yz\cos nA+2zx\cos nB \\
+&\qquad\qquad +2xy\cos nC),
+\end{aligned} \tag{15}
+\]
+\[
+\begin{aligned}
+& x^{2}+y^{2}+z^{2} \geqslant \pm\left(2yz\sin\frac{nA}{2}+2zx\sin\frac{nB}{2}\right. \\
+&\qquad\qquad \left.+2xy\sin\frac{nC}{2}\right).
+\end{aligned} \tag{16}
+\]
+（在（16）中，$n=4m+1$ 时取“$+$”，$n=4m-1$ 时取“$-$”，$m\in\mathbf{Z}$）
+
+定理 3 给出大量的角之间的不等式。如令 $x=y=z=1$，则
+
+① $\cos nA+\cos nB+\cos nC\leqslant\dfrac{3}{2}$（其中 $n$ 为偶数）
+
+② $-\dfrac{3}{2}\leqslant\cos nA+\cos nB+\cos nC$（其中 $n$ 为奇数）
+
+还有
+
+③ $\cos^{2}nA+\cos^{2}nB+\cos^{2}nC\geqslant\dfrac{3}{4}$（其中 $n\in\mathbf{Z}$）
+
+④ $\cos nA\cos nB\cos nC\leqslant\dfrac{1}{8}$（其中 $n$ 为奇数）
+
+⑤ $\cos nA\cos nB\cos nC\geqslant-\dfrac{1}{8}$（其中 $n$ 为偶数）
+
+⑥ $|\sin nA+\sin nB+\sin nC|\leqslant\dfrac{3\sqrt{3}}{2}$（其中 $n\in\mathbf{Z}$）
+
+⑦ $\sin^{2}nA+\sin^{2}nB+\sin^{2}nC\leqslant\dfrac{9}{4}$（其中 $n\in\mathbf{Z}$）
+
+⑧ $|\sin nA\sin nB\sin nC|\leqslant\dfrac{3\sqrt{3}}{8}$（其中 $n\in\mathbf{Z}$）
+
+⑨ $\left|\cos\dfrac{nA}{2}+\cos\dfrac{nB}{2}+\cos\dfrac{nC}{2}\right|\leqslant\dfrac{3\sqrt{3}}{2}$（其中 $n$ 为奇数）
+
+⑩ $\cos^{2}\dfrac{nA}{2}+\cos^{2}\dfrac{nB}{2}+\cos^{2}\dfrac{nC}{2}\leqslant\dfrac{9}{4}$（其中 $n$ 为奇数）
+
+\textcircled{\scriptsize 11} $\left|\cos\dfrac{nA}{2}\cos\dfrac{nB}{2}\cos\dfrac{nC}{2}\right|\leqslant\dfrac{3\sqrt{3}}{8}$（其中 $n$ 为奇数）
+
+\textcircled{\scriptsize 12} $\sin\dfrac{nA}{2}+\sin\dfrac{nB}{2}+\sin\dfrac{nC}{2}\leqslant\dfrac{3}{2}$（其中 $n=4m+1,m\in\mathbf{Z}$）
+
+\textcircled{\scriptsize 13} $\sin\dfrac{nA}{2}+\sin\dfrac{nB}{2}+\sin\dfrac{nC}{2}\geqslant-\dfrac{3}{2}$（其中 $n=4m-1,m\in\mathbf{Z}$）
+
+\textcircled{\scriptsize 14} $\sin^{2}\dfrac{nA}{2}+\sin^{2}\dfrac{nB}{2}+\sin^{2}\dfrac{nC}{2}\geqslant\dfrac{3}{4}$（其中 $n$ 为奇数）
+
+\textcircled{\scriptsize 15} $\sin\dfrac{nA}{2}\sin\dfrac{nB}{2}\sin\dfrac{nC}{2}\leqslant\dfrac{1}{8}$（其中 $n=4m+1,m\in\mathbf{Z}$）
+
+\textcircled{\scriptsize 16} $\sin\dfrac{nA}{2}\sin\dfrac{nB}{2}\sin\dfrac{nC}{2}\geqslant-\dfrac{1}{8}$（其中 $n=4m-1,m\in\mathbf{Z}$）
+
+这些不等式不是互相孤立的。如根据“角化半，正变余”原理，可以看出①、②同\textcircled{\scriptsize 12}、\textcircled{\scriptsize 13}的联系，④、⑤同\textcircled{\scriptsize 15}、\textcircled{\scriptsize 16}的联系。③$\Longleftrightarrow$\textcircled{\scriptsize 14}，⑥$\Longleftrightarrow$⑨，⑦$\Longleftrightarrow$⑩，⑧$\Longleftrightarrow$\textcircled{\scriptsize 11}。应用恒等式
+\[
+\sin^{2}\frac{nA}{2}+\sin^{2}\frac{nB}{2}+\sin^{2}\frac{nC}{2}=\frac{3}{2}-\frac{1}{2}(\cos nA+\cos nB+\cos nC),
+\]
+可知②$\Longleftrightarrow$\textcircled{\scriptsize 14}，等等。
+
+【例6】在 $\triangle ABC$ 中，求证：
+
+i）$\sec^{2}A+\sec^{2}B+\sec^{2}C\geqslant 12$。
+
+ii）$\tg^{2}A+\tg^{2}B+\tg^{2}C\geqslant 9$。
+
+在（11）中取 $x=y_{1}z_{1}$、$y=z_{1}x_{1}$、$z=x_{1}y_{1}$，得
+\[
+\frac{x_{1}y_{1}}{z_{1}}+\frac{y_{1}z_{1}}{x_{1}}+\frac{z_{1}x_{1}}{y_{1}} \geqslant 2(x_{1}\cos A+y_{1}\cos B+z_{1}\cos C).
+\]
+再取 $x_{1}=\cos A$、$y_{1}=\cos B$、$z_{1}=\cos C$，得
+\[
+\begin{aligned}
+& \frac{\cos A\cos B}{\cos C}+\frac{\cos B\cos C}{\cos A}+\frac{\cos C\cos A}{\cos B} \\
+&\quad \geqslant 2(\cos^{2}A+\cos^{2}B+\cos^{2}C) \geqslant 2\cdot\frac{3}{4} \\
+&\quad = 12\cdot\frac{1}{8} \geqslant 12\cos A\cos B\cos C.
+\end{aligned}
+\]
+（推理中用到了上述的③、④）
+\[
+\therefore \quad \sec^{2}A+\sec^{2}B+\sec^{2}C \geqslant 12.
+\]
+应用 $\tg^{2}\alpha+1=\sec^{2}\alpha$，即得（ii）。
+
+\zxswsub{5. 控制不等式}
+
+把现代数学中的控制不等式理论用于三角形研究，使三角形不等式由“手工生产”到大工业式“成批生产”，这是意味深长的。本节介绍有关的初步知识。
+
+对实数组 $(x_{1},x_{2},x_{3})$，总可按由大到小的顺序重排成降序，如果两实数组 $(x_{1},x_{2},x_{3})$ 与 $(y_{1},y_{2},y_{3})$ 符合：
+
+（i）$x_{1}+x_{2}+x_{3}=y_{1}+y_{2}+y_{3}$；
+
+（ii）两者均重排成降序后，前者第一分量不大于后者第一分量，前者头两个分量和不大于后者头两个分量和。
+
+就说 $(x_{1},x_{2},x_{3})$ 被 $(y_{1},y_{2},y_{3})$ 控制（majorised），记作 $(x_{1},x_{2},x_{3})\prec(y_{1},y_{2},y_{3})$。如果 $(x_{1},x_{2},x_{3})$ 被 $(y_{1},y_{2},y_{3})$ 控制，且重排后也不相同，就说被严格控制，以“$\ll$”表示。例如
+\[
+\begin{aligned}
+& \left(\frac{1}{3},\frac{1}{3},\frac{1}{3}\right) \ll \left(\frac{1}{2},\frac{1}{2},0\right) \\
+&\qquad \prec \left(\frac{1}{2},0,\frac{1}{2}\right) \ll (1,0,0).
+\end{aligned}
+\]
+
+还要用到一点凸函数的知识。若函数 $y=f(x)$ 对区间 $(a,b)$ 上任意 $x_{1}$、$x_{2}$，满足（图 5-4）：
+
+\zxswfig{0.32}{figures/part05_p122_fig5_4.png}{图 5-4}
+
+\[
+\begin{gathered}
+f(\alpha x_{1}+(1-\alpha)x_{2}) \\
+\leqslant \alpha f(x_{1})+(1-\alpha)f(x_{2}) \quad (0<\alpha<1)
+\end{gathered} \tag{17}
+\]
+就说 $y=f(x)$ 是 $(a,b)$ 上的（下）凸函数。如果（17）中的不等号改为“$\geqslant$”、“$<$”、“$>$”，则依次称为凹函数，严格凸函数和严格凹函数。如函数 $y=ax^{2}+bx+c$，$x\in(-\infty,+\infty)$，当 $a>0$ 时为严格凸函数，当 $a<0$ 时为严格凹函数；$y=\sin x$ 在 $(0,\pi)$ 为凹函数，在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上为凸函数，等等。
+
+现在讨论用以“生产”三角形不等式的几个命题，这是北京师范大学的王伯英介绍和改进的。
+
+\textbf{定理4}\quad 设 $(x_{1},x_{2},x_{3})\prec(y_{1},y_{2},y_{3})$，$x_{i}$、$y_{i}\in(a,b)$，$i=1,2,3$。那么，对 $(a,b)$ 上任意凸函数 $f(x)$，都有
+\[
+f(x_{1})+f(x_{2})+f(x_{3}) \leqslant f(y_{1})+f(y_{2})+f(y_{3}).
+\]
+我们要详细介绍证明的思路。如果两组有一个分量相同，比如 $x_{3}=y_{3}$，不妨设 $x_{1}\geqslant x_{2}$、$y_{1}\geqslant y_{2}$，则由已知条件得 $x_{1}<y_{1}$、$x_{2}>y_{2}$，故 $y_{1}>y_{2}$。取
+\[
+\alpha=\frac{x_{1}-y_{2}}{y_{1}-y_{2}}, \qquad 1-\alpha=\frac{y_{1}-x_{1}}{y_{1}-y_{2}},
+\]
+（显然 $0<\alpha<1$），则可算得
+\[
+\alpha y_{1}+(1-\alpha)y_{2}=x_{1}, \qquad \alpha y_{2}+(1-\alpha)y_{1}=x_{2}.
+\]
+利用 $f$ 的凸性，即得
+\[
+\begin{aligned}
+& f(x_{1})+f(x_{2})+f(x_{3}) \\
+&\quad = f(\alpha y_{1}+(1-\alpha)y_{2})+f(\alpha y_{2}+(1-\alpha)y_{1})+f(y_{3}) \\
+&\quad \leqslant \alpha f(y_{1})+(1-\alpha)f(y_{2})+\alpha f(y_{2}) \\
+&\qquad\quad +(1-\alpha)f(y_{1})+f(y_{3}) \\
+&\quad = f(y_{1})+f(y_{2})+f(y_{3}).
+\end{aligned}
+\]
+真是妙极了，其中最妙的是 $\alpha$ 的选取。
+
+如果有两个分量相同，则由 $x_{1}+x_{2}+x_{3}=y_{1}+y_{2}+y_{3}$ 知，第三个分量也相同。这种情况不必证。
+
+对三分量均对应不相同的情形，不妨设 $x_{1}>x_{2}>x_{3}$，$y_{1}>y_{2}>y_{3}$。那末，按“控制”定义，就有两种可能的情形（因 $x_{1}<y_{1}$，$x_{3}>y_{3}$ 是肯定的）：
+
+（i）$x_{1}<y_{1}$，$x_{2}>y_{2}$，$x_{3}>y_{3}$。
+
+（ii）$x_{1}<y_{1}$，$x_{2}<y_{2}$，$x_{3}>y_{3}$。
+
+对于（i），取“中间数组”$(x_{1},y_{1}+y_{2}-x_{1},y_{3})$；对（ii），取中间数组 $(y_{1},x_{2},y_{2}+y_{3}-x_{2})$ 就可以了。
+
+在定理 4 中，对严格控制的情形，若为严格凸，则只要把“$\leqslant$”换为“$<$”即可。对于凹，或严格凹函数，则要分别换为“$\geqslant$”和“$>$”。
+
+应用定理 4，主要“工序”在于构造适当的控制不等式。比如，对任意 $\triangle ABC$ 来说，其最大角不小于 $\dfrac{\pi}{3}$，最大两角和不小于 $\dfrac{2\pi}{3}$，任意角或两角和大于零而小于 $\pi$，因此，有
+
+① $\left(\dfrac{\pi}{3},\dfrac{\pi}{3},\dfrac{\pi}{3}\right)\prec(A,B,C)\ll(\pi,0,0)$。
+
+类似的分析，可知：
+
+② $\left(\dfrac{\pi}{3},\dfrac{\pi}{3},\dfrac{\pi}{3}\right)\prec(A,B,C)\ll\left(\dfrac{\pi}{2},\dfrac{\pi}{2},0\right)$。（锐角或直角三角形）
+
+③ $\left(\dfrac{\pi}{2},\dfrac{\pi}{4},\dfrac{\pi}{4}\right)\prec(A,B,C)\ll(\pi,0,0)$。（直角或钝角三角形）
+
+【例7】在 $\triangle ABC$ 中，求证：
+\[
+\begin{gathered}
+\text{（i）}\ 0<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}. \\
+\text{（ii）}\ 2<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}.
+\end{gathered}
+\]
+由于 $y=\sin x$ 在 $[0,\pi]$ 上严格凹，及控制不等式①，有
+\[
+3\sin\frac{\pi}{3} \geqslant \sin A+\sin B+\sin C > \sin\pi+2\sin 0.
+\]
+即（i）成立。由于 $y=\cos x$ 在 $\left[0,\dfrac{\pi}{2}\right]$ 上严格凹，及控制不等式
+\[
+\left(\frac{\pi}{6},\frac{\pi}{6},\frac{\pi}{6}\right) \prec \left(\frac{A}{2},\frac{B}{2},\frac{C}{2}\right) \ll \left(\frac{\pi}{2},0,0\right),
+\]
+即得
+\[
+3\cos\frac{\pi}{6} \geqslant \cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2} > \cos\frac{\pi}{2}+2\cos 0,
+\]
+即（ii）成立。
+
+还可写出“一批”，如在锐角 $\triangle ABC$ 中，
+\[
+\begin{gathered}
+2<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}, \\
+1<\cos A+\cos B+\cos C\leqslant\frac{3}{2}, \\
+\sqrt{2}<\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant\frac{3}{2}, \\
+\sqrt{2}+1<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}, \\
+2<\sqrt{\sin A}+\sqrt{\sin B}+\sqrt{\sin C}\leqslant 3\sqrt[4]{\frac{3}{4}}, \\
+\frac{3}{4}\leqslant\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}<1, \\
+2<\cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}\leqslant\frac{9}{4}.
+\end{gathered}
+\]
+最后三个，可分别用 $\sqrt{\sin x}$ 在 $[0,\pi]$ 上的凹性，$\sin^{2}x$ 在 $\left[0,\dfrac{\pi}{4}\right]$ 上的凸性，和 $\cos^{2}x$ 在 $\left[0,\dfrac{\pi}{4}\right]$ 上的凹性来证明。
+
+如果 $f(x)>0$，且 $\ln f(x)$ 是 $(a,b)$ 上的凸函数，$(x_{1},x_{2},x_{3})\prec(y_{1},y_{2},y_{3})$，则
+\[
+\begin{gathered}
+\ln f(x_{1})+\ln f(x_{2})+\ln f(x_{3}) \\
+\leqslant \ln f(y_{1})+\ln f(y_{2})+\ln f(y_{3}),
+\end{gathered}
+\]
+即
+\[
+\ln[f(x_{1})f(x_{2})f(x_{3})] \leqslant \ln[f(y_{1})f(y_{2})f(y_{3})].
+\]
+再由 $\ln x$ 的递增性质，就有
+
+\textbf{定理5}\quad 设 $(x_{1},x_{2},x_{3})\prec(y_{1},y_{2},y_{3})$，且 $x_{i}$、$y_{i}\in(a,b)$，$i=1,2,3$。若 $f(x)>0$，且 $\ln f(x)$ 为 $(a,b)$ 上的凸函数，则
+\[
+f(x_{1})f(x_{2})f(x_{3}) \leqslant f(y_{1})f(y_{2})f(y_{3}).
+\]
+对于严格控制，以及 $\ln f(x)$ 为凹，严格凸或凹的情形，有相应的结论。
+
+【例8】在 $\triangle ABC$ 中，求证：
+\[
+0<\sin A\sin B\sin C \leqslant \frac{3\sqrt{3}}{8}.
+\]
+注意到 $\ln\sin x$ 在 $(0,\pi)$ 上是严格凹函数，故
+\[
+\left(\sin\frac{\pi}{3}\right)^{3} \geqslant \sin A\sin B\sin C > \sin\pi\sin^{2}0.
+\]
+类似地，可证：
+\[
+0<\sin A\sin B\sin C\leqslant\frac{1}{2}. \qquad \text{（钝）}
+\]
+
+\[
+\begin{gathered}
+0<\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant\frac{1}{8}. \quad \text{（锐）} \\
+0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（任意）} \\
+0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{1}{4}(\sqrt{2}+1). \quad \text{（钝）} \\
+\frac{1}{2}<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（锐）}
+\end{gathered}
+\]
+
+【例9】试证：关于 $\triangle ABC$ 三边，有
+
+（i）$\left(\dfrac{2p}{3},\dfrac{2p}{3},\dfrac{2p}{3}\right)\prec(a,b,c)\ll(p,p,0)$。（任意）
+
+（ii）$\left((\sqrt{2}-1)2p,(2-\sqrt{2})p,(2-\sqrt{2})p\right)\prec(a,b,c)\ll(p,p,0)$。（钝）
+
+仅考虑（ii）。不妨设 $a\geqslant b\geqslant c$。对钝角三角形来说，
+\[
+\begin{gathered}
+a^{2}\geqslant b^{2}+c^{2}\geqslant 2bc, \qquad 2a^{2}\geqslant(b+c)^{2}, \\
+\sqrt{2}a\geqslant b+c, \qquad (\sqrt{2}+1)a\geqslant 2p.
+\end{gathered}
+\]
+因此，$(\sqrt{2}-1)2p\leqslant a$ 且
+\[
+(\sqrt{2}-1)2p+(2-\sqrt{2})p=\sqrt{2}p\leqslant a+b,
+\]
+以及
+\[
+\begin{aligned}
+& (\sqrt{2}-1)2p+(2-\sqrt{2})p+(2-\sqrt{2})p \\
+&\qquad =2p=a+b+c.
+\end{aligned}
+\]
+即知（ii）对。
+
+应用这些控制不等式，和 $x^{2}$ 为凸函数，$\ln(2p-x)$、$\ln(p-x)$ 在相应区间上的凹性，可“生产”一批关于三角形边的不等式：
+\[
+\begin{gathered}
+\frac{1}{3}<\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（任意）} \\
+6-4\sqrt{2}\leqslant\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（钝）} \\
+\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}<\frac{8}{27}. \quad \text{（任意）} \\
+\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}\leqslant\frac{2-\sqrt{2}}{2}. \quad \text{（钝）} \\
+\Delta\leqslant\frac{p^{2}}{3\sqrt{3}}. \quad \text{（任意）} \\
+\Delta\leqslant(3-2\sqrt{2})p^{2}. \quad \text{（钝）}
+\end{gathered}
+\]
+
+\zxswsub{练习5}
+
+1. 仿莫迪尔方法，证明：以三角形内任一点在三边上射影为顶点的三角形，其周长 $\leqslant\dfrac{2\Delta}{R}$。
+
+2. $D$、$E$、$F$ 为锐角 $\triangle ABC$ 外心 $O$ 在三边的射影，则
+\[
+a+b+c>2(OD+OE+OF).
+\]
+
+3. $I$ 为 $\triangle ABC$ 的内心，求证：$AI+BI+CI\geqslant 6r$。
+
+4. 三圆交于一点，它们的半径分别为 $R_{1}$、$R_{2}$、$R_{3}$，三条公共弦长分别为 $l_{1}$、$l_{2}$、$l_{3}$，求证
+\[
+l_{1}+l_{2}+l_{3}\leqslant R_{1}+R_{2}+R_{3}.
+\]
+
+5. 试证下列不等式的等价性：
+\[
+\begin{aligned}
+&(1)\quad a^{2}+b^{2}+c^{2}\geqslant 4\sqrt{3}\Delta+(a-b)^{2}+(b-c)^{2} \\
+&\qquad\quad +(c-a)^{2}, \\
+&(2)\quad \frac{1}{a}+\frac{1}{b}+\frac{1}{c}-\frac{a^{2}+b^{2}+c^{2}}{2abc}\geqslant\frac{2\sqrt{3}\Delta}{abc}, \\
+&(3)\quad \frac{1}{a}+\frac{1}{b}+\frac{1}{c}-\left(\frac{\cos A}{a}+\frac{\cos B}{b}+\frac{\cos C}{c}\right) \\
+&\qquad\quad \geqslant\frac{\sqrt{3}}{2R}, \\
+&(4)\quad 2R\left(\frac{1-\cos A}{a}+\frac{1-\cos B}{b}+\frac{1-\cos C}{c}\right) \\
+&\qquad\quad \geqslant\sqrt{3}, \\
+&(5)\quad \tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2}\geqslant\sqrt{3}. \\
+&(6)\quad \left(\tg\frac{A}{2}+\frac{1}{2}\tg\frac{B}{2}-\frac{\sqrt{3}}{2}\right)^{2} \\
+&\qquad\quad +\frac{3}{4}\left(\tg\frac{B}{2}-\frac{\sqrt{3}}{3}\right)^{2}\geqslant 0.
+\end{aligned}
+\]
+
+6. 在 $\triangle ABC$ 和 $\triangle A'B'C'$ 中，求证
+\[
+(aa'+bb'+cc')^{2}\geqslant 4\Delta\Delta'.
+\]
+
+7. 应用匹多不等式，推证：
+\[
+\begin{aligned}
+&(1)\quad a^{2}+b^{2}+c^{2}\geqslant 4\sqrt{3}\Delta. \\
+&(2)\quad a^{2}+b^{2}+c^{2}\geqslant 4\sqrt{3}\Delta+(a-b)^{2}+(b-c)^{2} \\
+&\qquad\quad +(c-a)^{2}.
+\end{aligned}
+\]
+
+8. 设
+\[
+f(x)=x^{2}+y^{2}+z^{2}-2yz\cos A-2zx\cos B-2xy\cos C
+\]
+为 $x$ 的函数，用判别式法，求证 $f(x)\geqslant 0$。
+
+% <<<PART_END>>>

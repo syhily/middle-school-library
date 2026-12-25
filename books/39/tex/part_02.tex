@@ -1,0 +1,255 @@
+% <<<PART_START>>> book=38 part=part_02 pdf=25-44
+\zxswsec{五、人造卫星的椭圆轨道方程}
+
+在本节中，我们要从卫星的能量守恒和面积速度守恒这两个定律出发，来导出人造卫星的椭圆轨道方程。
+
+前面已经指出，人造卫星始终是在通过地球中心的一个轨道平面内运动，这个平面在空间是固定的，即不随地球一起旋转。现在在这个轨道平面内建立极坐标系。以地球中心 $O$ 为坐标原点，以轨道平面上的任一方向 $Ox$ 为极轴（图5·1）。假设人造卫星在极坐标下的运动规律为
+\[ \begin{cases} r = r(t), \\ \theta = \theta(t), \end{cases} \]
+其中 $t$ 表示时间。这是一个以 $t$ 为参数的极坐标方程。我们现在的目的，就是要先列出参数方程，再化成 $r$ 关于 $\theta$ 的方程，从而确定 $r$ 与 $\theta$ 的关系。
+
+\zxswfig{0.32}{figures/loc_p0025_550_418.png}{图 5·1 轨道平面上的极坐标系}
+
+根据面积速度守恒，我们在上一节已经得到
+\[ r^2 \frac{d\theta}{dt} = C_1, \tag{5$\cdot$1} \]
+其中 $C_1$ 为一个常数。又，在极坐标下，瞬时速度的径向分量为 $\dfrac{dr}{dt}$，而横向分量（即沿转角方向，与矢径相垂直）为 $r\dfrac{d\theta}{dt}$，故速度的大小为
+\[ u = \sqrt{\left(\frac{dr}{dt}\right)^2 + \left(r\frac{d\theta}{dt}\right)^2}. \tag{5$\cdot$2} \]
+因此，根据上一节得到的能量守恒定律（4·4）式，我们容易得出
+\[ \frac{1}{2}\left[\left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2\right] - \frac{\mu}{r} = C_2, \tag{5$\cdot$3} \]
+其中 $C_2$ 也是一个常数（$C_2 = \dfrac{C_0}{m} - \dfrac{\mu}{R}$）。
+
+现在，从（5·1）与（5·3）二式中先设法求出 $\theta$、$r$ 关于 $t$ 的参数方程，再设法消去时间 $t$，就可得到 $r$ 与 $\theta$ 的关系式。先由（5·1）式我们有
+\[ \frac{d\theta}{dt} = \frac{C_1}{r^2}, \tag{5$\cdot$4} \]
+代入（5·3）式，便得
+\[ \left(\frac{dr}{dt}\right)^2 + r^2\frac{C_1^2}{r^4} - \frac{2\mu}{r} = 2C_2, \tag{5$\cdot$5} \]
+于是有
+\[ \frac{dr}{dt} = \pm\sqrt{2C_2 + \frac{2\mu}{r} - \frac{C_1^2}{r^2}}. \tag{5$\cdot$6} \]
+再将（5·6）式除以（5·4）式，就把 $t$ 消去了，得到
+\[ \frac{dr}{d\theta} = \pm\frac{r^2}{C_1}\sqrt{2C_2 + \frac{2\mu}{r} - \frac{C_1^2}{r^2}}, \tag{5$\cdot$7} \]
+对上式作分离变量（即把含 $r$ 的项移至等式左端，含 $\theta$ 的项移至右端），得
+\[ \frac{C_1\,dr}{r^2\sqrt{2C_2 + \dfrac{2\mu}{r} - \dfrac{C_1^2}{r^2}}} = \pm d\theta, \]
+我们用对（5·8）式两边取积分的方法来求解。容易知道，
+\[ \pm\int d\theta = \pm\theta + \theta'_1, \]
+其中 $\theta'_1$ 是积分常数。由查阅积分表或参阅附录 II，可得（5·8）式左边的积分为
+\[ \int \frac{C_1\,dr}{r^2\sqrt{2C_2 + \dfrac{2\mu}{r} - \dfrac{C_1^2}{r^2}}} = \operatorname{arc\,cos}\left(\frac{\dfrac{C_1}{r} - \dfrac{\mu}{C_1}}{C_3}\right) + \theta''_1, \]
+其中 $\theta''_1$ 也是积分常数，于是可得
+\[ \operatorname{arc\,cos}\left(\frac{\dfrac{C_1}{r} - \dfrac{\mu}{C_1}}{C_3}\right) = \pm(\theta - \theta_1), \tag{5$\cdot$9} \]
+其中
+\[ C_3 = \sqrt{2C_2 + \left(\frac{\mu}{C_1}\right)^2}, \]
+而 $\theta_1$ 等于 $\pm(-\theta'_1 + \theta''_1)$，仍是积分常数。这样便得到
+\[ \frac{\dfrac{C_1}{r} - \dfrac{\mu}{C_1}}{C_3} = \cos(\theta - \theta_1), \tag{5$\cdot$11} \]
+由此可得
+\[ \begin{aligned} \frac{C_1}{r} &= \frac{\mu}{C_1} + C_3\cos(\theta - \theta_1) \\ &= \frac{\mu}{C_1}\left[1 + \frac{C_1 C_3}{\mu}\cos(\theta - \theta_1)\right]. \end{aligned} \tag{5$\cdot$12} \]
+如令
+\[ p = \frac{C_1^2}{\mu}, \qquad e = \frac{C_1 C_3}{\mu}, \tag{5$\cdot$13} \]
+就可得到人造卫星的轨道方程为
+\[ r = \frac{p}{1 + e\cos(\theta - \theta_1)}. \tag{5$\cdot$14} \]
+
+根据解析几何知识可知，（5·14）式为二次曲线的极坐标方程，方程中的两个参数 $p$ 和 $e$ 分别叫做半通径和偏心率，且当 $e = 0$ 时，曲线为圆，当 $0 < e < 1$ 时为椭圆，当 $e = 1$ 时为抛物线，而当 $e > 1$ 时为双曲线（$e < 0$ 的情形可类似地讨论）。在后面两种情形（即 $e \geqslant 1$），“卫星”将离开地球引力进入太阳系，成为绕太阳运转的人造行星，或者到其他星球上去。人造地球卫星是始终绕着地球旋转的，必定是 $0 \leqslant e < 1$，即轨道为圆或椭圆的情况。当轨道为椭圆时，坐标原点（即地球中心）是它的一个焦点。这也就是对于人造卫星情形的开普勒第一定律。椭圆轨道上离开地球最近的地方叫轨道的近地点，离开地球最远的地方叫轨道的远地点。显然，近地点和远地点是椭圆长轴的两个端点（如图5·2）。
+
+\zxswfig{0.42}{figures/loc_p0028_098_505.png}{图 5·2 近地点和远地点}
+
+为了使方程（5·14）的形式更加简单，如图5·2，可取极轴 $Ox$ 从地球中心 $O$ 指向近地点，即式中的 $\theta_1 = 0$，（5·14）式就成为
+\[ r = \frac{p}{1 + e\cos\theta},\quad (0 < e < 1) \tag{5$\cdot$15} \]
+（5·14）和（5·15）式就是我们所要求的人造卫星的椭圆轨道方程在极坐标下的形式。
+
+\textbf{[例]}\quad 已知我国“东方红一号”卫星的近地点高度为 $h_1 = 439$ 千米，远地点高度为 $h_2 = 2384$ 千米，试确定卫星的轨道方程。
+
+\textbf{解}\quad 见图5·2，设 $Ox$ 轴通过卫星轨道的近地点，在（5·15）式中令 $\theta = 0$，可得近地点离地心的距离为
+\[ R + h_1 = \frac{p}{1 + e}, \tag{5$\cdot$16} \]
+此处 $R$ 为地球的半径。再在（5·15）式中令 $\theta = \pi$，得远地点离地心的距离为
+\[ R + h_2 = \frac{p}{1 - e}, \tag{5$\cdot$17} \]
+由（5·16）和（5·17）两式即可解得
+\[ e = \frac{h_2 - h_1}{2R + h_1 + h_2}, \tag{5$\cdot$18} \]
+\[ p = \frac{2(R + h_1)(R + h_2)}{2R + h_1 + h_2}. \tag{5$\cdot$19} \]
+如令 $r_{\min} = R + h_1$，$r_{\max} = R + h_2$，则可得到椭圆轨道偏心率的一个便于记忆的公式
+\[ e = \frac{r_{\max} - r_{\min}}{r_{\max} + r_{\min}}. \tag{5$\cdot$20} \]
+由题意知 $h_1 = 439$，$h_2 = 2384$，又注意到我国“东方红一号”卫星的近地点于最初阶段约在赤道附近上空（见后面第十节的说明），故取 $R$ 为地球赤道的半径，即 $R = 6378$ 千米，计算后即可得
+\[ e = \frac{1945}{15579} = 0.12485, \]
+\[ p = \frac{2 \times 6817 \times 8762}{15579} = 7668\ \text{千米}. \]
+因此我国“东方红一号”卫星的轨道方程为
+\[ r = \frac{7668}{1 + 0.12485\cos\theta}\ \text{千米}. \tag{5$\cdot$21} \]
+如在以上公式中取 $R$ 为地球的平均半径，也可得到轨道方程，但参数有微小的差异。
+
+\zxswsec{六、卫星在轨道上转角与时间的关系}
+
+在上一节，我们已经从人造卫星的面积速度守恒定律
+\[ r^2\frac{d\theta}{dt} = C_1 \tag{6$\cdot$1} \]
+和能量守恒定律
+\[ \frac{1}{2}\left[\left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2\right] - \frac{\mu}{r} = C_2 \tag{6$\cdot$2} \]
+出发，导出了极坐标系下的椭圆轨道方程
+\[ r = \frac{p}{1 + e\cos\theta}, \tag{6$\cdot$3} \]
+其中
+\[ p = \frac{C_1^2}{\mu}. \tag{6$\cdot$4} \]
+将（6·3）代入（6·1），并利用（6·4），可得
+\[ \frac{d\theta}{dt} = \frac{C_1}{r^2} = \frac{\mu^{1/2}}{p^{3/2}}(1 + e\cos\theta)^2, \tag{6$\cdot$5} \]
+或
+\[ \frac{dt}{d\theta} = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{1}{(1 + e\cos\theta)^2}. \tag{6$\cdot$6} \]
+利用此式就能导出卫星在轨道上的转角 $\theta$ 与时间 $t$ 的关系，以便确定卫星在轨道上每一时刻的位置。现推导如下。
+
+为了简化起见，设卫星处于近地点时刻为初始时刻，即
+$\theta = 0$ 时，$t = 0$，则将（6·6）式积分一次就有
+\[ t = \frac{p^{3/2}}{\mu^{1/2}}\int_0^{\theta}\frac{d\theta}{(1 + e\cos\theta)^2}, \tag{6$\cdot$7} \]
+由查积分表或参阅附录 II，可得上式的不定积分，因此
+\[ \begin{aligned} t &= \frac{p^{3/2}}{\mu^{1/2}}\int_0^{\theta}\frac{d\theta}{(1 + e\cos\theta)^2} \\ &= \frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\left(\frac{1 - e}{\sqrt{1 - e^2}}\tg\frac{\theta}{2}\right)\right. \\ &\quad \left.- \frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} + C\right]_0^{\theta} \end{aligned} \]
+最后即得
+\[ t(\theta) = \frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\dfrac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta}\right], \tag{6$\cdot$8} \]
+这就是时间 $t$ 关于变量 $\theta$ 在开区间 $(-\pi, \pi)$ 中的表达式。在实际计算中，$\theta$ 的变化范围是很大的，并不只是在 $(-\pi, \pi)$ 中。那么（6·8）式在 $(-\pi, \pi)$ 以外的区间是否成立呢？注意到（6·8）式右端第一项中包含一个由正切函数和反正切函数组成的复合函数，为了弄清它在 $(-\pi, \pi)$ 区间以外的性质，我们首先来单独考察它，并记作 $\varphi(\theta)$，即
+\[ \varphi(\theta) = \arctg\frac{(1 - e)\tg\dfrac{\theta}{2}}{(1 - e^2)^{1/2}}. \]
+我们知道，正切函数 $\tg\dfrac{\theta}{2}$ 当 $\theta = \pm\pi$，$\pm 3\pi$，$\pm 5\pi$，…时是没有意义的，因此 $\varphi(\theta)$ 在这些点也是没有意义的。从正切函数和反正切函数的函数图象可知，它们都是不连续函数。为了严密起见，我们讨论 $\varphi(\theta)$ 在 $\theta = \pi$ 时的情形。由微积分知识可知
+\[ \lim_{\theta \to \pi - 0} \tg\frac{\theta}{2} = +\infty, \qquad \lim_{\theta \to \pi + 0} \tg\frac{\theta}{2} = -\infty, \]
+而
+\[ \lim_{\psi \to +\infty} \arctg\psi = \frac{\pi}{2}, \qquad \lim_{\psi \to -\infty} \arctg\psi = -\frac{\pi}{2}. \]
+所以
+\[ \lim_{\theta \to \pi - 0} \varphi(\theta) = \frac{\pi}{2}, \qquad \lim_{\theta \to \pi + 0} \varphi(\theta) = -\frac{\pi}{2}. \]
+这些式子的直观意义是：当 $\theta$ 值由小到大越过 $\pi$ 点时，$\varphi(\theta)$ 的值是不连续的，即发生了“突变”，一下子从 $\dfrac{\pi}{2}$ 跳到 $-\dfrac{\pi}{2}$，通常就称函数在 $\theta = \pi$ 有间断性的跳跃，而且把前后两个函数值之差：
+\[ \lim_{\theta \to \pi - 0} \varphi(\theta) - \lim_{\theta \to \pi + 0} \varphi(\theta) = -\frac{\pi}{2} - \frac{\pi}{2} = -\pi \]
+称为跃度，即函数 $\varphi(\theta)$ 在 $\theta = \pi$ 点的跃度为 $-\pi$。对于 $\theta = -\pi$，$\pm 3\pi$，$\pm 5\pi$，…也可得到同样的结论。
+
+现在可以求 $t(\theta)$ 在 $(\pi, 3\pi)$ 中的表达式了。我们已知（6·8）式的右端第一项中的 $\varphi(\theta)$ 在 $\theta = \pi$ 处具有跃度为 $-\pi$ 的间断性跳跃，而它的第二项是关于一切 $\theta$ 连续的。因为时间 $t$ 关于转角 $\theta$ 应当是连续的，所以为了保持 $t(\theta)$ 在 $\theta = \pi$ 时连续，可以对 $(\pi, 3\pi)$ 中的 $\varphi(\theta)$ 增加一个 $\pi$ 值，以抵消跃度 $-\pi$，对于 $t(\theta)$ 就有
+\[ t(\theta) = \left\{ \begin{aligned} &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right], \\ &\qquad (-\pi < \theta < \pi). \\[8pt] &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right] \\ &\qquad + \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}},\quad (\pi < \theta < 3\pi). \end{aligned} \right. \]
+如此继续，可得在 $(3\pi, 5\pi)$，$(5\pi, 7\pi)$ 等区间中的表达式。最后，我们就得到一般区间成立的、时间关于转角的连续性表达式为
+
+当 $(2i - 1)\pi < \theta < (2i + 1)\pi$ 时，
+\[ \begin{aligned} t = t(\theta) =\ &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right] \\ &+ \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}}i\pi, \qquad i = 0, 1, 2, 3, \cdots \end{aligned} \tag{6$\cdot$9} \]
+
+为了说明上述时间关于转角表达式的一些应用，下面将给出两个例子，讨论卫星的周期公式、卫星在近地点和远地点的速度。然后，在偏心率 $e$ 较小的情形下，我们要推导转角 $\theta$ 关于时间 $t$ 的近似公式，以便于预报卫星在椭圆轨道上的位置，因此这个近似公式是很重要的。
+
+\textbf{[例1]}\quad 确定人造卫星的周期公式，并复算我国“东方红一号”卫星的周期。
+
+\textbf{解}\quad 从椭圆轨道方程（6·3）式可以看出，从 $\theta = 0$ 增加到 $\theta = 2\pi$ 就相当于卫星绕地球一周，所以从时间关于转角的公式（6·9）可确定从 $\theta = 0$ 增加到 $\theta = 2\pi$ 所需的时间，即周期为
+\[ \tau = t(2\pi) - t(0) = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}}. \tag{6$\cdot$10} \]
+我们还可求得周期 $\tau$ 的另一表达式。设卫星的近地点高度为 $h_1$，远地点高度为 $h_2$，地球半径为 $R$，由
+\[ \frac{p}{1 + e} = R + h_1, \qquad \frac{p}{1 - e} = R + h_2, \]
+可得
+\[ \frac{p}{1 - e^2} = \frac{1}{2}\left(\frac{p}{1 + e} + \frac{p}{1 - e}\right) = R + \frac{h_1 + h_2}{2}, \tag{6$\cdot$11} \]
+代入（6·10）式就得到
+\[ \tau = \frac{2\pi}{\mu^{1/2}}\left(R + \frac{h_1 + h_2}{2}\right)^{3/2} = \frac{2\pi}{\mu^{1/2}}\cdot a^{3/2}, \tag{6$\cdot$12} \]
+其中
+\[ a = R + \frac{h_1 + h_2}{2} = \frac{p}{1 - e^2} \]
+恰为椭圆轨道的半长轴。（6·12）式表明，周期 $\tau$ 与半长轴 $a$ 的半立方成正比，这正是对于人造卫星情形的开普勒第三定律。当已知周期 $\tau$ 时，也可由（6·12）式求得半长轴 $a$。
+
+现在不难求得我国“东方红一号”卫星的周期。因上节已经算得椭圆轨道的参数 $p = 7668$ 千米，$e = 0.12485$，而地球引力常数 $\mu = 1.4349708 \times 10^9$ 千米$^3$/分$^2$，于是可算得
+\[ b = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}} = 36.2972\ \text{分}, \]
+代入（6·10）式，即得
+\[ \tau = b\pi = 114.031\ \text{分}, \]
+这与新闻公报中所报导的周期（114 分）是相符合的。
+
+\textbf{[例2]}\quad 确定人造卫星的近地点速度 $v_1$ 和远地点速度 $v_2$ 的公式，并对我国“东方红一号”卫星进行计算。
+
+\textbf{解}\quad 因为在近地点与远地点，卫星的径向距离分别达到最小和最大值，因此它的径向速度为零，而只有沿转角方向的速度 $r\dfrac{d\theta}{dt}$，由（6·3）式与（6·5）式即得
+\[ v = r\frac{d\theta}{dt} = \frac{\mu^{1/2}}{p^{1/2}}(1 + e\cos\theta), \tag{6$\cdot$13} \]
+以 $\theta = 0$ 代入，即得近地点的速度为
+\[ v_1 = \frac{\mu^{1/2}}{p^{1/2}}(1 + e), \tag{6$\cdot$14} \]
+类似地，以 $\theta = \pi$ 代入，可得远地点的速度为
+\[ v_2 = \frac{\mu^{1/2}}{p^{1/2}}(1 - e). \tag{6$\cdot$15} \]
+将我国“东方红一号”卫星的数据 $p$ 与 $e$ 代入上面两式，得
+\[ v_1 = 8.11\ \text{千米/秒}, \qquad v_2 = 6.31\ \text{千米/秒}. \]
+另外，还可以推出 $v_1$、$v_2$ 关于 $R, h_1, h_2$ 的公式
+\[ v_1 = \mu^{1/2}\cdot a^{-1/2}\cdot\left(\frac{R + h_2}{R + h_1}\right)^{1/2}, \tag{6$\cdot$16} \]
+\[ v_2 = \mu^{1/2}\cdot a^{-1/2}\cdot\left(\frac{R + h_1}{R + h_2}\right)^{1/2}, \tag{6$\cdot$17} \]
+其中 $a$ 仍是椭圆轨道的半长轴。上两式的推导可由
+\[ \frac{p}{1 + e} = R + h_1, \qquad \frac{p}{1 - e} = R + h_2, \qquad a = \frac{p}{1 - e^2} \]
+得出，详细过程请读者自行完成。
+
+下面我们给出转角关于时间的近似公式。因为大多数人造卫星的偏心率 $e$ 是较小的，满足 $0 \leqslant e \leqslant 0.2$，所以我们考虑在时间关于转角的公式（6·8）或（6·9）中对 $e$ 作一阶近似，可以得到
+\[ t(\theta) \approx \frac{p^{3/2}}{\mu^{1/2}}\theta - 2\frac{p^{3/2}}{\mu^{1/2}}e\sin\theta. \tag{6$\cdot$18} \]
+其推导过程从略。注意到公式中 $\theta = 0$ 对应于卫星在近地点，则当 $\theta = \pi$ 时，卫星应在远地点，所需时间恰为半个周期。照顾到这一点，而且 $(1 - e^2)^{3/2} \approx 1$，上式可修改为
+\[ \begin{aligned} t = t(\theta) =\ &\frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{1}{(1 - e^2)^{3/2}}\theta \\ &- 2\frac{p^{3/2}}{\mu^{1/2}}e\sin\theta, \end{aligned} \tag{6$\cdot$19} \]
+它已满足
+\[ t(\pi) = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{\pi}{(1 - e^2)^{3/2}} = \frac{\tau}{2}. \]
+所以这个时间关于转角的近似公式（6·19）与原式（6·9）不仅只相差 $e$ 的二阶小量，而且还保持了周期的一致性。
+
+由（6·19）式可得
+\[ \theta = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}t + 2e(1 - e^2)^{3/2}\sin\theta, \tag{6$\cdot$20} \]
+再将此式本身代入此式右边的 $\theta$，并略去关于 $e$ 的高次项便得到
+\[ \begin{aligned} \theta = \theta(t) =\ &\frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}\cdot t \\ &+ 2e(1 - e^2)^{3/2}\cdot\sin\left[\frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}\cdot t\right], \end{aligned} \tag{6$\cdot$21} \]
+这就是转角关于时间的近似公式。对于偏心率 $e$ 较小的情形，（6·21）式应用起来是很方便的。
+
+\textbf{[例3]}\quad 试确定我国“东方红一号”卫星在轨道平面内的运动规律。
+
+\textbf{解}\quad 求运动规律，也就是要求极坐标参数方程 $r(t)$ 和 $\theta(t)$ 的表达式。因“东方红一号”卫星轨道的偏心率较小，可以应用转角关于时间的近似公式（6·21），而时间关于转角的公式则仍用（6·9）式。
+
+我们已经知道卫星的轨道参数为 $p = 7668$ 千米，$e = 0.12485$，以及地球引力常数 $\mu = 1.4349708 \times 10^9$ 千米$^3$/分$^2$，于是可以算出（6·9）式中的系数（现记作 $a_1$、$a_2$、$a_3$）为
+\[ a_1 = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}} = 36.2972\ \text{分}, \]
+\[ a_2 = \frac{1 - e}{(1 - e^2)^{1/2}} = 0.8821\ \text{分}, \]
+\[ a_3 = -\frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{e}{(1 - e^2)} = -2.2481\ \text{分}. \]
+因此，“东方红一号”卫星的时间表达式可具体写为：
+当 $(2i - 1)\pi < \theta < (2i + 1)\pi\ (i = 0, 1, 2, \cdots)$ 时
+\[ \begin{aligned} t = t(\theta) =\ &a_1\arctg\left(a_2\tg\frac{\theta}{2}\right) \\ &+ a_3\frac{\sin\theta}{1 + e\cos\theta} + a_1 i\pi \\ =\ &36.2972\arctg\left(0.8821\tg\frac{\theta}{2}\right) \\ &- 2.2481\frac{\sin\theta}{1 + 0.12485\cos\theta} \\ &+ 36.2972\,i\pi. \end{aligned} \tag{6$\cdot$22} \]
+同样，可以算出（6·21）式中的系数（现记作 $b_1$、$b_2$）为
+\[ b_1 = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2} = 0.0551, \]
+\[ b_2 = 2e(1 - e^2)^{3/2} = 0.2439. \]
+所以，“东方红一号”卫星转角关于时间的近似公式为
+\[ \theta = \theta(t) = 0.0551t + 0.2439\sin(0.0551t). \tag{6$\cdot$23} \]
+而卫星的椭圆轨道方程为
+\[ r = r(t) = \frac{7668}{1 + 0.12485\cos[\theta(t)]}, \tag{6$\cdot$24} \]
+上式中的 $\theta(t)$ 应以（6·23）式代入。所以公式（6·23）和（6·24）就是“东方红一号”卫星在轨道平面内的运动规律。这些公式中的时间均以分为单位，转角以弧度为单位，而距离以千米为单位。
+
+\zxswsec{七、地球的自转与经纬度}
+
+前面我们已经求出了人造地球卫星在轨道平面（它不随地球一起旋转）内的运动规律。但我们是在地球上观察人造卫星的，因此要找出卫星相对于地球的位置变化规律，这就要涉及到地球的自转与经纬度，以及人造卫星的经纬度等概念，这一节和下一节我们就来讨论这一问题。
+
+我们知道，地球是太阳系中的一员，它不停地环绕太阳沿着近似的圆周轨道运转，叫做公转。此外，地球本身还在自转，我们每天清晨看到旭日东升，中午烈日当空，傍晚夕阳西下，这就是因为地球自转的缘故。
+
+地球是绕着一根轴自转的，我们就称这根轴为地球的自转轴（图7·1）。地球绕太阳公转一周为一年，约 365.25 天；地球自转一周约为一天，因此地球的自转角速度为
+\[ \omega \approx \frac{360}{24 \times 60}\ \text{度/分} = 0.25\ \text{度/分} = 4.3633 \times 10^{-3}\ \text{弧度/分}. \]
+
+\zxswfigpair{figures/loc_p0040_148_640.png}{图 7·1 地球的自转轴}{figures/loc_p0040_474_664.png}{图 7·2 地球的自转和公转}
+
+但这个公式是比较粗糙的，因为没有考虑地球本身绕太阳的运动（公转），比较精确地说，地球相对于太阳自转一周才是一天，这就是日常生活中的一天，在天文学上叫做一个太阳日。下面我们就来计算比较精确的地球自转角速度。参见图7·2，设 $S$ 是太阳中心，$P$ 为地球上一点。开始时地心位于 $O$ 点，$OP$ 指向 $S$，设一天后地心运动到 $O_1$ 点，$P$ 点运动到 $P_1$ 点，则 $O_1 P_1$ 仍应指向太阳 $S$，而与 $OS$ 相平行的则变为 $O_1 P_0$，这时 $OP$ 转了多少角度呢？除 $360^\circ$ 外，还多转动了一个较小的角度 $\angle P_0 O_1 P_1$，如图7·2可知
+\[ \angle P_0 O_1 P_1 = \angle O S O_1 \approx \frac{1}{365.25} \times 360^\circ = 0.9856^\circ, \]
+因此从 $OP$ 转到一天后的 $O_1 P_1$，总共转过的角度为 360.9856 度。这样，比较精确地计算时，地球自转的角速度为
+\[ \omega = \frac{360.9856}{24 \times 60}\ \text{度/分} = 0.25069\ \text{度/分}, \tag{7$\cdot$1} \]
+由此还可算出地球相关于自转轴自转一周的时间（恒星日）为
+\[ \tau = 24 \times \left(\frac{360}{360.9856}\right)\ \text{小时} = 23\ \text{小时}\ 56\ \text{分}\ 4\ \text{秒}. \tag{7$\cdot$2} \]
+
+现在再来介绍一下经纬度的概念。
+
+地球是个近似的圆球体，它的自转轴与地面（近似于球面）相交于两个点，就是北极和南极（图7·3），人们为了确定地球表面各点的地理位置，建立了经度与纬度的概念。通过地球中心作一平面垂直于自转轴，此平面与地面的交线称为赤道。作一个直角坐标系 $O\text{-}xyz$（固定在地球上），$Oz$ 轴指向北极，$Ox$ 轴与 $Oy$ 轴在赤道平面内。现对地球表面的任何一点 $Q$，过 $Q$ 作 $QQ_1$ 平行于 $Oz$ 轴，即垂直于赤道平面，设它与赤道平面交于 $Q_1$ 点，记
+\[ \angle x O Q_1 = \sigma, \qquad \angle Q_1 O Q = \phi. \]
+$\sigma$ 就称为 $Q$ 点的经度，而 $\phi$ 称为 $Q$ 点的纬度。纬度相同的点组成与赤道平面相平行的小圆圈，称为纬圈；经度相同的点组成通过南北两极的半圆圈，称为子午线。
+
+\zxswfig{0.33}{figures/loc_p0042_109_090.png}{图 7·3 地球的经纬度}
+
+纬度 $\phi$ 的变化范围为 $-90^\circ \leqslant \phi \leqslant 90^\circ$，并且可知：
+
+在赤道\qquad $\phi = 0$，\\
+在北极\qquad $\phi = 90^\circ$，\\
+在南极\qquad $\phi = -90^\circ$，\\
+在北半球\qquad $0^\circ < \phi < 90^\circ$（称北纬），\\
+在南半球\qquad $-90^\circ < \phi < 0^\circ$（称南纬）。
+
+经度 $\sigma$ 的变化范围取为 $-180^\circ < \sigma \leqslant 180^\circ$，现在通用的地图中，经度 $\sigma = 0$ 的子午线是取通过英国伦敦的格林威治天文台的，经度 $\sigma = 180^\circ$ 的子午线是通过太平洋的中部（国际日期变更线的大部分是在这条子午线上）。可以知道：
+
+在东半球\qquad $0^\circ < \sigma < 180^\circ$（称东经），\\
+在西半球\qquad $-180^\circ < \sigma < 0^\circ$（称西经）。
+
+利用经纬度的概念，我们就可以很方便地表示地面上各个地方的位置。例如从普通的地图上可以量得有关城市的经纬度（近似值）如下：
+
+北京：\qquad $\phi = 39.9^\circ$，$\sigma = 116.4^\circ$；\\
+上海：\qquad $\phi = 31.2^\circ$，$\sigma = 121.5^\circ$；\\
+哈瓦那：\qquad $\phi = 23.0^\circ$，$\sigma = -82.5^\circ$；\\
+墨尔本：\qquad $\phi = -37.8^\circ$，$\sigma = 144.9^\circ$。
+
+还须说明，在计算中有时为了方便，并不限制经度的数值在 $-180^\circ$ 至 $180^\circ$ 的范围之内，当数值在此范围之外时，比如经度 $181^\circ$，$182^\circ$，$183^\circ$，……，它相当于经度 $-179^\circ$，$-178^\circ$，$-177^\circ$，……，因为经度相差 $360^\circ$，表示同一子午线。
+
+经纬度是表示地球表面各点位置的地理坐标，为了以后预报人造卫星位置的需要，我们还要了解经纬度这个地理坐标与某一个直角坐标之间的变换关系式。
+
+这里所指的直角坐标系定义得比图7·3中的直角坐标系更为一般些。如图7·4，$O$ 为地球中心，$Oz$ 轴指向北极，$Ox$ 轴指向赤道上 $P$ 点，但其经度可以是某一常数 $\sigma_0$，设 $OS$ 为经度起算线，则
+\[ \angle SOP = \sigma_0, \]
+$Oy$ 轴在赤道平面上，并和 $Ox$ 轴相垂直。
+
+\zxswfig{0.33}{figures/loc_p0043_569_540.png}{图 7·4 通过赤道 $P$ 点的直角坐标系 $O\text{-}xyz$}
+
+设地球表面上 $Q$ 点的纬度为 $\phi$，经度为 $\sigma$，$Q$ 点与地球中心 $O$ 的距离可取地球平均半径 $R = 6371$ 千米；现在要确定 $Q$ 在直角坐标系 $O\text{-}xyz$ 中的坐标 $(x_Q, y_Q, z_Q)$。为此过 $Q$ 作 $QQ_1$ 垂直于赤道平面，交赤道平面于 $Q_1$ 点，可知：
+\[ \begin{gathered} \angle Q_1 O Q = \phi, \\ \angle S O Q_1 = \sigma, \\ \angle P O Q_1 = \angle S O Q_1 - \angle SOP = \sigma - \sigma_0, \\ OQ_1 = OQ\cos\phi = R\cos\phi. \end{gathered} \]
+$OQ_1$ 就是 $OQ$ 在 $O\text{-}xy$ 平面（赤道平面）上的投影，进一步可求出 $OQ$ 在 $Ox$，$Oy$，$Oz$ 各个轴上的投影，因此 $Q$ 点在坐标系 $O\text{-}xyz$ 中的坐标为
+\[ \begin{cases} x_Q = R\cos\phi\cos(\sigma - \sigma_0), \\ y_Q = R\cos\phi\sin(\sigma - \sigma_0), \\ z_Q = R\sin\phi. \end{cases} \tag{7$\cdot$3} \]
+
+在这一节的最后，还要说明一下，实际的地球不是一个正球体，而是在赤道部分有少许隆起的椭球体，目前通用的有关数据是：
+
+地球赤道半径：\qquad $R_1 = 6378.160$ 公里，\\
+极半径：\qquad $R_2 = 6356.755$ 公里，\\
+平均半径：\qquad $R = 6371.22$ 公里。
+
+% <<<PART_END>>>

@@ -1,0 +1,515 @@
+% <<<PART_START>>> book=30 part=part_03 pdf=50-70
+又根据圆的性质，无论交点 $S$ 在圆内或圆外，都有 $SA\cdot SB=SC\cdot SD$，即
+\[|s-a|\cdot|s-b|=|s-c|\cdot|s-d|.\tag{4}\]
+但由(1)式得
+\[|s-a|=\pm\lambda|s-b|=\pm\frac{s-a}{s-b}|s-b|,\tag{5}\]
+由(2)式得
+\[|s-c|=\pm\mu|s-d|=\pm\frac{s-c}{s-d}|s-d|,\tag{6}\]
+将(5)式和(6)式代入(4)式，并注意 $\lambda$ 与 $\mu$ 同号，得到
+\[\frac{s-a}{s-b}|s-b|^{2}=\frac{s-c}{s-d}|s-d|^{2},\]
+即
+\[\begin{aligned}
+\frac{s-a}{s-b}\cdot(s-b)(\bar{s}-\bar{b})&=\frac{s-c}{s-d}\cdot(s-d)(\bar{s}-\bar{d}),\\
+(s-a)(\bar{s}-\bar{b})&=(s-c)(\bar{s}-\bar{d}).
+\end{aligned}\]
+展开后化简，得
+\[s(\bar{b}-\bar{d})+\bar{s}(a-c)=a\bar{b}-c\bar{d}.\tag{7}\]
+(7)式取共轭，得
+\[s(\bar{a}-\bar{c})+\bar{s}(b-d)=\bar{a}b-\bar{c}d.\tag{8}\]
+我们来解(7)、(8)这两个方程以获得 $\bar{s}$. 注意
+\[\bar{a}=\frac{1}{a},\quad \bar{b}=\frac{1}{b},\quad \bar{c}=\frac{1}{c},\quad \bar{d}=\frac{1}{d}\]
+等等.
+\[\bar{s}=\frac{\left|\begin{array}{cc}\bar{b}-\bar{d}&a\bar{b}-c\bar{d}\\\bar{a}-\bar{c}&\bar{a}b-\bar{c}d\end{array}\right|}{\left|\begin{array}{cc}\bar{b}-\bar{d}&a-c\\\bar{a}-\bar{c}&b-d\end{array}\right|}=\frac{\Delta_{2}}{\Delta}.\]
+而其中
+\[\begin{aligned}
+\Delta_{2}&=(\bar{b}-\bar{d})(\bar{a}b-\bar{c}d)-(a\bar{b}-c\bar{d})(\bar{a}-\bar{c})\\
+&=\left(\frac{1}{b}-\frac{1}{d}\right)\left(\frac{b}{a}-\frac{d}{c}\right)-\left(\frac{a}{b}-\frac{c}{d}\right)\left(\frac{1}{a}-\frac{1}{c}\right)\\
+&=\frac{(bc-ad)(d-b)}{abcd}-\frac{(ad-bc)(c-a)}{abcd}\\
+&=\frac{(bc-ad)(d-b+a-c)}{abcd},\\
+\Delta&=(\bar{b}-\bar{d})(b-d)-(a-c)(\bar{a}-\bar{c})\\
+&=b\bar{b}-\bar{d}b-\bar{b}d+d\bar{d}-a\bar{a}+a\bar{c}+c\bar{a}-c\bar{c}\\
+&=-\frac{b}{d}-\frac{d}{b}+\frac{a}{c}+\frac{c}{a}=\frac{ad-bc}{dc}+\frac{bc-ad}{ab}\\
+&=\frac{(bc-ad)(dc-ab)}{abcd}.
+\end{aligned}\]
+所以最后得到
+\[\bar{s}=\frac{\Delta_{2}}{\Delta}=\frac{a+b-c-d}{ab-cd}.\]
+
+必须注意，公式左端是 $s$ 的共轭复数 $\bar{s}$，而右端的每个复数却都不带共轭记号.
+
+法则4不但可应用于问题中包含圆周的情形，而且问题中本来没有圆时还可作一个辅助圆出来. 在证明莫雷定理时就是这样的.
+
+现在回到莫雷定理的证明.
+
+\textbf{证法 3}\quad 作 $\triangle ABC$ 的外接圆，并将它取成单位圆 $z\bar{z}=1$. 又令 $a=\beta^{3}$，$b=\beta^{3}\gamma^{3}$，$c=\alpha^{3}\beta^{3}\gamma^{3}=1$（图15）. 这时，点 $\beta$，$\beta^{2}$ 将 $\overset{\frown}{CA}$ 三等分，因而这两点与 $B$ 点的连线是 $\angle ABC$ 的三等分角线. 同样地，点 $\beta^{3}\gamma$，$\beta^{3}\gamma^{2}$ 与 $C$ 点的连线是 $\angle BCA$ 的三等分角线；点 $\alpha\beta^{3}\gamma^{3}$，$\alpha^{2}\beta^{3}\gamma^{3}$ 与 $A$ 点的连线是 $\angle CAB$ 的三等分角线. 因而，设 $P$，$Q$，$R$ 对应的复数为 $p$，$q$，$r$，则由法则4，
+\zxswfig{0.38}{figures/part03_p052_fig15.png}{图 15}
+并且注意 $\alpha^{3}\beta^{3}\gamma^{3}=1$，得到
+\[\begin{aligned}
+\bar{p}&=\frac{1+\beta^{3}\gamma^{2}-\beta-\beta^{3}\gamma^{3}}{\beta^{3}\gamma^{2}-\beta^{4}\gamma^{3}}\\
+&=\frac{(1-\beta^{3}\gamma^{3})-\beta(1-\beta^{2}\gamma^{2})}{\beta^{3}\gamma^{2}(1-\beta\gamma)}\cdot\alpha^{3}\beta^{3}\gamma^{3}\\
+&=[(1+\beta\gamma+\beta^{2}\gamma^{2})-\beta(1+\beta\gamma)]\alpha^{3}\gamma;\\
+\bar{q}&=\frac{\alpha^{3}\beta^{3}\gamma^{3}+\beta^{3}\gamma-\beta^{3}-\alpha^{2}\beta^{3}\gamma^{3}}{\beta^{3}\gamma-\alpha^{2}\beta^{6}\gamma^{3}}\\
+&=\frac{\beta^{3}(\alpha^{3}\gamma^{3}+\gamma-1-\alpha^{2}\gamma^{3})}{\beta^{3}(\gamma-\alpha^{2}\beta^{3}\gamma^{3})}\cdot\frac{\alpha}{\alpha}\\
+&=\frac{(\alpha^{3}\gamma^{3}-1)-\gamma(\alpha^{2}\gamma^{2}-1)}{\alpha\gamma-1}\cdot\alpha\\
+&=\alpha[(\alpha^{2}\gamma^{2}+\alpha\gamma+1)-\gamma(\alpha\gamma+1)]\\
+\bar{r}&=\frac{\beta^{2}+\beta^{3}\gamma^{3}-\beta^{3}-\alpha\beta^{3}\gamma^{3}}{\beta^{5}\gamma^{3}-\alpha\beta^{6}\gamma^{3}}\\
+&=\frac{\beta^{2}(\alpha^{3}\beta^{3}\gamma^{3}+\beta\gamma^{3}-\alpha^{3}\beta^{4}\gamma^{3}-\alpha\beta\gamma^{3})}{\beta^{5}\gamma^{3}(1-\alpha\beta)}\cdot\alpha^{3}\beta^{3}\gamma^{3}\\
+&=\frac{\beta\gamma^{3}(1-\alpha^{3}\beta^{3})-\alpha\beta\gamma^{3}(1-\alpha^{2}\beta^{2})}{1-\alpha\beta}\cdot\alpha^{3}\\
+&=\alpha^{3}\beta\gamma^{3}[(1+\alpha\beta+\alpha^{2}\beta^{2})-\alpha(1+\alpha\beta)].
+\end{aligned}\]
+
+注意到
+\[\alpha\beta\gamma=\omega,\]
+$\omega$ 是三次虚单位根，我们有
+\[\begin{aligned}
+&\bar{p}+\bar{\omega}\bar{q}+\overline{\omega^{2}}\bar{r}=\bar{p}+\omega^{2}\bar{q}+\omega\bar{r}=\bar{p}+\alpha^{2}\beta^{2}\gamma^{2}\bar{q}+\alpha\beta\gamma\bar{r}\\
+={}&\alpha^{3}\gamma(1+\beta\gamma+\beta^{2}\gamma^{2}-\beta-\beta^{2}\gamma)\\
+&+\alpha^{3}\beta^{2}\gamma^{2}(\alpha^{2}\gamma^{2}+\alpha\gamma+1-\alpha\gamma^{2}-\gamma)\\
+&+\alpha^{4}\beta^{2}\gamma^{4}(1+\alpha\beta+\alpha^{2}\beta^{2}-\alpha-\alpha^{2}\beta)\\
+={}&\alpha^{2}\gamma(\alpha\beta\gamma+\alpha^{2}\beta^{2}\gamma^{2}+1)=\alpha^{2}\gamma(\omega+\omega^{2}+1)=0.
+\end{aligned}\]
+取共轭，得到
+\[p+\omega q+\omega^{2}r=0,\]
+所以由法则3，知道 $\triangle PQR$ 是正三角形，证完.
+
+注意，从证法3的证明过程看出，关键在于 $\alpha\beta\gamma$ 是三次虚单位根，如果把证明过程中的 $\beta$ 全部换成 $\beta_{1}$，使 $\beta_{1}=\omega\beta$，则
+\[\alpha\beta_{1}\gamma=\alpha\beta\gamma\cdot\omega=\omega^{2},\]
+即 $\alpha\beta_{1}\gamma$ 仍然是\zxswerrata{三次复单位根}{原文如此，应为“三次虚单位根”}，同时将条件中角 $ABC$ 的三等分角线换成点 $B(\beta_{1}^{3}\gamma^{3})$ 分别与点 $\beta_{1}$，$\beta_{1}^{2}$ 的连线（图16），其余不变，则点 $P$，$Q$，$R$ 的表达式仍然有效（$\beta$ 换成 $\beta_{1}$），并且仍有
+\[\bar{p}+\alpha^{2}\beta_{1}^{2}\gamma^{2}\bar{q}+\alpha\beta_{1}\gamma\bar{r}=0,\]
+即 $\bar{p}+\omega\bar{q}+\omega^{2}\bar{r}=0$，因而 $p+\omega r+\omega^{2}q=0$，
+\zxswfig{0.36}{figures/part03_p053_fig16.png}{图 16}
+所以这时得到的 $\triangle PQR$ 也是正三角形（图16）.
+
+一般地，可以将 $\alpha$，$\beta$，$\gamma$ 各乘上一个三次单位根（1，$\omega$ 或 $\omega^{2}$），得到 $\alpha_{1}$，$\beta_{1}$，$\gamma_{1}$，使
+\[\alpha_{1}\beta_{1}\gamma_{1}\neq1,\]
+则仍有
+\[\alpha_{1}^{3}\beta_{1}^{3}\gamma_{1}^{3}=1\]
+和
+\[1+\alpha_{1}\beta_{1}\gamma_{1}+\alpha_{1}^{2}\beta_{1}^{2}\gamma_{1}^{2}=0,\]
+结果，证法3的论证过程仍能搬用过来，因而得到的新三角形 $PQR$ 还是正三角形. 由于 $\alpha_{1}$ 可有三种不同情况（等于 $\alpha$，$\alpha\omega$ 或 $\alpha\omega^{2}$），$\beta_{1}$ 和 $\gamma_{1}$ 也各有三种类似的不同情况，三者搭配共有27种不同情况，其中剔除乘积 $\alpha_{1}\beta_{1}\gamma_{1}=1$ 的9种情况，最后得到18种不同情况. 由此可见，采用证法3，不但证明了莫雷定理所断言的正三角形，而且一举发现了18个正三角形.
+
+\zxswsec{七、单位根群}
+
+在小学和中学数学里，我们学习、讨论过各种各样的数，如整数、有理数、实数、复数等等，还学过这些数的运算律，如交换律、结合律、分配律等等，不过这些运算律并不是学习的重点.
+
+在近代数学里，我们仍旧要研究这些数，但是把这些数分别作为一个数的系统来研究的，而且运算律也成为研究的重点. 在所研究的运算性质中，有一条是我们经常遇到但中小学教材尚未介绍其名称的，就是运算的封闭性.
+
+什么叫封闭性呢？形象地说，就是在某个集合中可以关起门来进行某种运算. 例如，在有理数集中，任两个数间可进行加、减、乘、除（0不做除数）运算，其运算结果仍在有理数集中. 这就称为有理数集对加、减、乘、除（0不做除数）分别封闭. 显然封闭性是相对于数集和运算而言的. 例如自然数集对加法封闭，对减法却不封闭了——如 $1-2$ 的结果就不是自然数，但到了整数集中，对加、减法就都封闭了.
+
+以数的系统而言，我们学习过的自然数系，有理数系，实数系，复数系等，都是一些包含无限多个数的数系.
+
+在这本小册子里我们研究的主要对象——全体 $n$ 次单位根，虽然只有
+\[1,\ \varepsilon_{1},\ \varepsilon_{2},\ \cdots,\ \varepsilon_{n-1}\]
+这 $n$ 个不同的值，但如果我们只着眼于它们之间的乘法时，却也构成了一个数的系统. 并且在这个系统中，乘法运算满足以下性质:
+
+\textbf{1. 封闭性}\quad 任意两个 $n$ 次单位根的乘积仍然是一个（确定的）$n$ 次单位根. 这是因为
+\[\varepsilon_{j}\cdot\varepsilon_{k}=\varepsilon_{j+k}\quad\text{（第一节性质 2）}.\]
+
+\textbf{2. 结合律}\quad 设 $\varepsilon_{j}$，$\varepsilon_{k}$，$\varepsilon_{l}$ 是任意三个（可以相同的）$n$ 次单位根，则有等式:
+\[(\varepsilon_{j}\cdot\varepsilon_{k})\cdot\varepsilon_{l}=\varepsilon_{j}\cdot(\varepsilon_{k}\cdot\varepsilon_{l}).\]
+
+\textbf{3. 恒等元}\quad 在这个数系中存在一个特殊的 $n$ 次单位根 $\varepsilon_{0}(=1)$，用它去乘任何一个 $n$ 次单位根 $\varepsilon_{j}$ 仍得到 $\varepsilon_{j}$:
+\[\varepsilon_{0}\cdot\varepsilon_{j}=\varepsilon_{j}\cdot\varepsilon_{0}=\varepsilon_{j}.\]
+具有这样的性质的 $\varepsilon_{0}$ 叫做恒等元.
+
+\textbf{4. 逆元}\quad 对于任何一个 $n$ 次单位根 $\varepsilon_{j}$，存在一个 $n$ 次单位根与 $\varepsilon_{j}$ 乘积为 $\varepsilon_{0}$，这个 $n$ 次单位根叫做 $\varepsilon_{j}$ 的逆元，记作 $\varepsilon_{j}^{-1}$. 即
+\[\varepsilon_{j}^{-1}\cdot\varepsilon_{j}=\varepsilon_{j}\cdot\varepsilon_{j}^{-1}=\varepsilon_{0},\]
+$\varepsilon_{j}^{-1}$ 的存在由第一节性质2即可知道.
+
+如果一个集合对于某种运算满足上列四条性质，就说这个集合对于所说的运算构成一个群.
+
+因此，全体 $n$ 次单位根对于复数中的乘法构成一个群，这个群叫做 $n$ 次单位根群.
+
+容易看出，全体非0有理数对乘法也构成群，但全体非0整数对乘法却不构成群，这主要是因为并不能保证每个整数都有逆元.
+
+除此之外，$n$ 次单位根群还满足
+
+\textbf{5. 交换律}\quad 对于任意两个 $n$ 次单位根 $\varepsilon_{j}$ 和 $\varepsilon_{k}$，都有
+\[\varepsilon_{j}\cdot\varepsilon_{k}=\varepsilon_{k}\cdot\varepsilon_{j}.\]
+
+应该指出，在构成群的条件中并没有交换律这一条，而且也确实大量存在着不满足交换律的群. 如果一个群还满足交换律，就被称为交换群或阿贝耳群. 后面这个名称，是为了纪念对群论和其他数学分支都有重大贡献的挪威数学家阿贝尔（N. H. Abel，1802—1829）.
+
+应用这个术语，我们知道 $n$ 次单位根群是交换群.
+
+不但如此，$n$ 次单位根群还有一个非常重要的性质，就是存在着 $n$ 次原根. 取定一个 $n$ 次原根后，每个 $n$ 次单位根都可表示成这个 $n$ 次原根的某一方幂.
+
+一般地，在一个群 $G$ 中，将元素 $\alpha$ 自乘 $m$ 次，所得到的元素称为 $\alpha$ 的 $m$ 次幂，记为 $\alpha^{m}$. 如果群 $G$ 的所有元素都可表示成某个元素 $\alpha$ 的幂，群 $G$ 就叫做循环群，元素 $\alpha$ 叫做这个群的生成元. 循环群一定是交换群.
+
+因此，$n$ 次单位根群是循环群，并且每个 $n$ 次原根都是群的一个生成元.
+
+那么，$n$ 次单位根群中哪些可以成为原根即生成元呢？这是第一节中提出的问题. 我们现在来解决它. 先叙述一些关于整除性的术语.
+
+一个大于1的自然数，如果除去1和这个数自己而外，没有其它任何约数，就说这个数是素数，又叫做质数. 如果两个整数的最大公约数是1，就说这两个整数互素. 我们有
+
+\textbf{性质}\quad 设 $\varepsilon_{k}$ 是一个 $n$ 次单位根，其中 $k$ 为整数，则 $\varepsilon_{k}$ 是 $n$ 次单位原根的充分必要条件是 $k$ 与 $n$ 互素.
+
+\textbf{证}\quad 1) 若 $k$ 与 $n$ 互素，则下列 $n$ 个数
+\[k,\ 2k,\ \cdots,\ nk\]
+被 $n$ 除后的余数必定互不相同. 这是因为如果有 $h$，$l$ 使得 $1\leqslant h<l\leqslant n$，且 $hk$ 与 $lk$ 被 $n$ 除后余数相同，则 $lk-hk$ 是 $n$ 的倍数. 但
+\[lk-hk=(l-h)k\]
+中 $k$ 与 $n$ 互素，$l-h$ 又是大于0小于 $n$，当然不能被 $n$ 整除，从而 $(l-h)k$ 不可能是 $n$ 的倍数，与原设矛盾. 根据性质2的推论，
+\[\varepsilon_{k},\ \varepsilon_{2k},\ \varepsilon_{3k},\ \cdots,\ \varepsilon_{nk}\]
+互不相同，即恰恰构成了全部 $n$ 次单位根. 但这 $n$ 个数又可写成
+\[\varepsilon_{k},\ \varepsilon_{k}^{2},\ \varepsilon_{k}^{3},\ \cdots,\ \varepsilon_{k}^{n}\]
+所以这时 $\varepsilon_{k}$ 确为 $n$ 次原根.
+
+2) 若 $k$ 与 $n$ 不互素，则 $\varepsilon_{k}$ 的各次方幂
+\[\varepsilon_{k},\ \varepsilon_{k}^{2},\ \cdots,\ \varepsilon_{k}^{n}\]
+中不可能互不相同，从而 $\varepsilon_{k}$ 不是 $n$ 次原根. 这是因为 $k$、$n$ 不互素即它们的最大公约数 $d>1$，于是可设
+\[n=md,\quad k=ld,\]
+则
+\[\varepsilon_{k}^{m}=\varepsilon_{ld}^{m}=(\varepsilon_{l}^{d})^{m}=\varepsilon_{l}^{md}=\varepsilon_{l}^{n}=1,\]
+即至少有 $\varepsilon_{k}^{m}$ 和 $\varepsilon_{k}^{n}$ 相等（都为1）.
+
+由这个性质不难得到
+
+\textbf{推论}\quad 当 $p$ 是素数时，任何一个不等于1的 $p$ 次单位根 $\varepsilon_{k}$ 都是 $p$ 次原根.
+
+$\varepsilon_{k}\neq1$ 相当于 $k$ 不是 $p$ 的倍数，而当 $p$ 是素数时，任何 $k$
+若不是 $p$ 的倍数就一定与 $p$ 互素.
+
+现在我们可以知道，为什么 $\omega$，$\omega^{2}$ 都是三次单位原根，这是因为3是素数，$\omega$、$\omega^{2}$ 是不等于1的所有单位根.
+
+同样在五次单位根中，因为5是素数，所以所有虚单位根都是原根. 在六次单位根中，与6互素的是1，5. 所以只有 $\varepsilon_{1}$、$\varepsilon_{5}$ 是原根. 读者不妨验证一下 $\varepsilon_{5}$ 的各个方幂是否构成了六次单位根群.
+
+在这本小册子中，我们已经从单位根出发一直谈到了群的概念. 概括地说，群是对一种满足结合律的运算及其逆运算都封闭的集合. 正因为只考虑一种运算，所以群是现代数学中一种基本的代数结构. 当然，光有一种运算往往不够. 本书第二、三、四节或多或少地都与多项式有关，多项式就不仅有加法，而且还有乘法. 一般地说，如果一个集合 $R$ 对于两种运算——不妨就称为加法与乘法——都封闭，而且 $R$ 关于加法成交换群，加法与乘法之间又有如下的分配律联系：
+\[a(x+y)=ax+ay,\quad (x+y)b=xb+yb.\]
+则 $R$ 就称为一个环\footnote{上式第二个等式右端前的符号原书误植为“$-$”，应为等号“$=$”。}. 多项式就构成一个环. 特别注意，环 $R$ 中并没有要求对乘法也可逆，如果环 $R$ 中的任何非零元素都可逆，则这个环就称为一个体. 还要注意，体和环一样，并没有要求乘法一定交换，如果体中的乘法可交换，就称为是域. 有理数集、实数集、复数集就分别都是域. 群、环、体（域）构成了近世代数学习的第一个阶梯. 利用群、环、域的理论，解决了象尺规三等分角不可能性，五次以上代数方程根式解的不可能这样的古典难题. 由于许多变换构成了群，而且平面（或三维空间）又可赋以坐标系而使得点和一对（或三个）域中的数对应起来，这些代数理论同时也渗透进了几何学.
+
+总之，在本书中，我们看到的一些初等数学问题，表面上似乎彼此缺少联系，实际上都以不同方式和单位根联系着，由此可见，即使局限于初等数学的范围，单位根的性质及其应用也很丰富多采. 如果仔细分析一下问题的实质，就会发现不少是与群、环、域等一般代数系统有深刻联系的，这又启示我们去从新的高度来获得新的知识. 正是：
+欲穷千里目，更上一层楼.
+我们这本《从单位根谈起》，就谈到这里为止吧！
+
+\zxswsec{练习题}
+
+\textbf{1.}\quad 求 $\sin18^{\circ}$. （参考第一节例4）
+
+\textbf{2.}\quad 已知 $M$ 是 $\triangle ABC$ 内 $\angle A$ 平分线上的一点，并且
+\[\angle BMC=90^{\circ}+\frac{1}{2}\angle BAC,\]
+求证 $M$ 是 $\triangle ABC$ 的内心. （参考第六节莫雷定理证法2）
+
+\textbf{3.}\quad 知道了 $\beta$ 是复方根 $\sqrt[n]{\alpha}$ 的一个值，试写出 $\sqrt[n]{\alpha}$ 的所有的值.
+
+\textbf{4.}\quad 设 $n$ 为已知自然数，求满足条件 $\bar{x}=x^{n-1}$ 的所有复数.
+
+\textbf{5.}\quad 设 $\omega$ 是三次虚单位根，计算：
+
+1) $(1-\omega)(1-\omega^{2})(1-\omega^{4})(1-\omega^{8})$;
+
+2) $(1-\omega+\omega^{2})(1-\omega^{2}+\omega)$;
+
+3) $(a\omega^{2}+b\omega)(b\omega^{2}+a\omega)$;
+
+4) $(a+b)(a+b\omega)(a+b\omega^{2})$;
+
+5) $(a+b\omega+c\omega^{2})(a+b\omega^{2}+c\omega)$.
+
+\textbf{6.}\quad 设 $\varepsilon=\cos\dfrac{2\pi}{n}+i\sin\dfrac{2\pi}{n}$，求证
+\[(1-\varepsilon)(1-\varepsilon^{2})\cdots(1-\varepsilon^{n-1})=n.\]
+
+\textbf{7.}\quad 设 $\varepsilon$ 是 $2n$ 次本原单位根，计算：
+\[S=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}.\]
+
+\textbf{8.}\quad 试求所有 $n$ 次单位根的 $k$ 次幂之和.
+
+\textbf{9.}\quad 设 $\varepsilon$ 为 $n$ 次单位根，求和：
+\[S=1+2\varepsilon+3\varepsilon^{2}+\cdots+n\varepsilon^{n-1};\]
+\[T=\varepsilon+2\varepsilon^{2}+3\varepsilon^{3}+\cdots+(n-1)\varepsilon^{n-1}.\]
+
+\textbf{10.}\quad 求和：
+\[\begin{aligned}
+A&=\cos\frac{2\pi}{n}+2\cos\frac{4\pi}{n}+\cdots+(n-1)\cos\frac{2(n-1)\pi}{n};\\
+B&=\sin\frac{2\pi}{n}+2\sin\frac{4\pi}{n}+\cdots+(n-1)\sin\frac{2(n-1)\pi}{n}.
+\end{aligned}\]
+
+\textbf{11.}\quad 求证：
+\[\begin{aligned}
+z^{2m}-1&=(z^{2}-1)\prod_{r=1}^{m-1}\left(z^{2}-2z\cos\frac{r}{m}\pi+1\right);\\
+z^{2m+1}-1&=(z-1)\prod_{r=1}^{m}\left(z^{2}-2z\cos\frac{2r\pi}{2m+1}+1\right);\\
+z^{2m}+1&=\prod_{r=0}^{m-1}\left(z^{2}-2z\cos\frac{2r+1}{2m}\pi+1\right);\\
+z^{2m+1}+1&=(z+1)\prod_{r=0}^{m-1}\left(z^{2}-2z\cos\frac{2r+1}{2m+1}\pi+1\right).
+\end{aligned}\]
+
+\textbf{12.}\quad 求证：1) $\sin\dfrac{\pi}{2m}\sin\dfrac{2\pi}{2m}\cdots\sin\dfrac{(m-1)\pi}{2m}=\dfrac{\sqrt{m}}{2^{m-1}}$;
+
+2) $\sin\dfrac{\pi}{2m+1}\sin\dfrac{2\pi}{2m+1}\cdots\sin\dfrac{m\pi}{2m+1}=\dfrac{\sqrt{2m+1}}{2^{m}}$\footnote{右端分母原书误印为 $2m$，应为 $2^{m}$。}.
+
+\textbf{13.}\quad 分解因式：
+\[(a+b\omega+c\omega^{2})^{3}+(a+b\omega^{2}+c\omega)^{3},\]
+其中 $\omega$ 是三次虚单位根.
+
+\textbf{14.}\quad 若 $|a|=1$，$|b|=1$，$a+b+1=0$，证明 $a$ 和 $b$ 是1的两个三次虚根.
+
+\textbf{15.}\quad 求证：
+\[\begin{aligned}
+C_{n}^{1}+C_{n}^{4}+C_{n}^{7}+\cdots&=\frac{1}{3}\left(2^{n}+2\cos\frac{n-2}{3}\pi\right),\\
+C_{n}^{2}+C_{n}^{5}+C_{n}^{8}+\cdots&=\frac{1}{3}\left(2^{n}+2\cos\frac{n-4}{3}\pi\right).
+\end{aligned}\]
+
+\textbf{16.}\quad 求证 $x^{1979}+x^{1989}+x^{1999}$ 被 $x^{7}+x^{8}+x^{9}$ 整除.
+
+\textbf{17.}\quad 求证：$x^{9999}+x^{8888}+x^{7777}+x^{6666}+x^{5555}+x^{4444}+x^{3333}+x^{2222}+x^{1111}+1$ 能被 $x^{9}+x^{8}+x^{7}+x^{6}+x^{5}+x^{4}+x^{3}+x^{2}+x+1$ 整除.
+
+\textbf{18.}\quad 求 $x^{1978}+x^{9781}+x^{7819}+x^{8197}$ 被多项式 $x^{4}+x^{3}+x^{2}+x+1$\zxswerrata{被}{原书此处“被”字为衍文，应删去}所得的余式.
+
+\textbf{19.}\quad 为了使多项式 $(x+1)^{m}+x^{m}+1$ 被 $x^{2}+x+1$ 整除，自然数 $m$ 应满足什么条件？
+
+\textbf{20.}\quad 求 $x^{2000}-1$ 被 $x^{4}+x^{3}+2x^{2}+x+1$ 除得的余式.
+
+\textbf{21.}\quad 已知多项式 $P(x)$ 和 $Q(x)$ 满足
+\[P(x^{3})+xQ(x^{3})=(x^{2}+x+1)S(x),\]
+求证 $P(x)$ 和 $Q(x)$ 都包含 $x-1$ 的因式.
+
+\textbf{22.}\quad 分解因式：$x^{16}+x^{12}+x^{8}+x^{4}+1$.
+
+\textbf{23.}\quad 解方程：
+\[\left(z+\frac{1}{z}\right)^{3}+\left(z^{2}+\frac{1}{z^{2}}\right)^{2}-\left(z+\frac{1}{z}\right)\left(z^{2}+\frac{1}{z^{2}}\right)\left(z^{4}+\frac{1}{z^{4}}\right)=3.\]
+
+\textbf{24.}\quad 已知正三角形 $ABC$ 和一点 $M$. 求证三条线段 $MA$，$MB$ 和 $MC$ 中，每一条都不大于另两条之和. 当且仅当 $M$ 点在 $\triangle ABC$ 的外接圆上，三线段 $MA$，$MB$ 和 $MC$ 中才有一条等于另两条之和.
+
+\zxswsec{练习题解法概要}
+
+\textbf{1.}\quad 从 $\sin36^{\circ}=\cos54^{\circ}$，得
+\[2\sin18^{\circ}\cos18^{\circ}=4\cos^{3}18^{\circ}-3\cos18^{\circ},\]
+由 $\cos18^{\circ}\neq0$，得
+\[2\sin18^{\circ}=4\cos^{2}18^{\circ}-3,\]
+即
+\[2\sin18^{\circ}=4(1-\sin^{2}18^{\circ})-3,\]
+\[4\sin^{2}18^{\circ}+2\sin18^{\circ}-1=0,\]
+令 $\sin18^{\circ}=t$，解此二次方程得
+\[t=\frac{1}{4}(-1\pm\sqrt{5}).\]
+但 $\sin18^{\circ}>0$，负根应弃去，所以
+\[\sin18^{\circ}=\frac{1}{4}(\sqrt{5}-1).\]
+
+\textbf{2.}\quad 设 $I$ 是 $\triangle ABC$ 的内心，则从 $\triangle IBC$ 得到
+\[\angle BIC=\pi-\frac{B}{2}-\frac{C}{2}=\frac{\pi}{2}+\left(\frac{\pi}{2}-\frac{B}{2}-\frac{C}{2}\right)=\frac{\pi}{2}+\frac{A}{2}=\angle BMC,\]
+所以 $I$ 和 $M$ 在以 $BC$ 为弦的同一段弓形弧上. $I$ 和 $M$ 又都在 $\angle A$ 的平分线上，因而两点重合，即 $M$ 是 $\triangle ABC$ 的内心.
+
+\textbf{3.}\quad 答：$\varepsilon_{k}\beta$，其中 $k=0,1,2,\cdots,n-1$.
+
+\textbf{4.}\quad 若 $n=1$，则 $x=1$.
+
+若 $n=2$，条件化为 $\bar{x}=x$，$x$ 为一切实数.
+
+若 $n>2$，$x=0$ 显然是一解. 当 $x\neq0$ 时，条件化为
+\[x\bar{x}=x^{n}.\]
+令 $x=r(\cos\theta+i\sin\theta)$，可得
+\[r^{n-2}=1,\quad \sin n\theta=0.\]
+由此可知 $x$ 必为 $n$ 次单位根 $\varepsilon_{k}$.
+
+\textbf{5.}\quad 由于 $\omega^{3}=1$，$\omega+\omega^{2}=-1$，有
+
+1) 原式 $=(1-\omega)(1-\omega^{2})(1-\omega)(1-\omega^{2})=(1-\omega-\omega^{2}+1)^{2}=3^{2}=9$;
+
+2) 原式 $=1-(\omega-\omega^{2})^{2}=1-(\omega^{2}-2+\omega)=1-(-2-1)=4$.
+
+3) 原式 $=a^{2}\omega^{3}+b^{2}\omega^{3}+ab(\omega^{2}+\omega^{4})=a+b+ab(\omega+\omega^{2})=a+b-ab$.
+
+4) 原式 $=a^{3}+b^{3}$.
+
+5) 原式 $=(a+b\omega-c-c\omega)(a+b\omega^{2}-c-c\omega^{2})$
+\[\begin{aligned}
+&=[(a-c)+\omega(b-c)][(a-c)+\omega^{2}(b-c)]\\
+&=(a-c)^{2}+\omega^{3}(b-c)^{2}+(a-c)(b-c)(\omega+\omega^{2})\\
+&=a^{2}-2ac+c^{2}+b^{2}-2bc+c^{2}-ab-c^{2}+ac+bc\\
+&=a^{2}+b^{2}+c^{2}-ab-bc-ac.
+\end{aligned}\]
+
+\textbf{6.}\quad 由于
+\[\begin{aligned}
+&(x-\varepsilon)(x-\varepsilon^{2})(x-\varepsilon^{3})\cdots(x-\varepsilon^{n-1})=(x-\varepsilon_{1})(x-\varepsilon_{2})\cdots(x-\varepsilon_{n-1})\\
+={}&x^{n-1}+x^{n-2}+\cdots+x+1,
+\end{aligned}\]
+令 $x=1$，就得到
+\[(1-\varepsilon)(1-\varepsilon^{2})\cdots(1-\varepsilon^{n-1})=n.\]
+
+\textbf{7.}\quad 由于 $\varepsilon$ 是 $2n$ 次本原单位根，所以
+\[\varepsilon^{2n}=1,\quad \varepsilon^{n}\neq1.\]
+但是 $(\varepsilon^{n})^{2}=\varepsilon^{2n}=1$，所以只能是
+\[\varepsilon^{n}=-1.\]
+由此得到
+\[S=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}=\frac{1-\varepsilon^{n}}{1-\varepsilon}=\frac{2}{1-\varepsilon}.\]
+
+\textbf{8.}\quad 这就是第一节的性质3.
+
+\textbf{9.}\quad 先设 $\varepsilon\neq1$. 这时由表达式
+\[S=1+2\varepsilon+3\varepsilon^{2}+\cdots+n\varepsilon^{n-1},\tag{1}\]
+两边同乘以 $\varepsilon$，注意 $\varepsilon^{n}=1$，得
+\[\varepsilon S=\varepsilon+2\varepsilon^{2}+3\varepsilon^{3}+\cdots+(n-1)\varepsilon^{n-1}+n.\tag{2}\]
+从(1)式减去(2)式，得
+\[(1-\varepsilon)S=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}-n=-n,\]
+所以
+\[S=\frac{n}{\varepsilon-1}.\tag{3}\]
+又从(2)式和(3)式得
+\[T=\varepsilon+2\varepsilon^{2}+\cdots+(n-1)\varepsilon^{n-1}=\varepsilon S-n=\frac{\varepsilon n}{\varepsilon-1}-n=\frac{n}{\varepsilon-1}.\]
+如果 $\varepsilon=1$，那末
+\[S=1+2+3+\cdots+n=\frac{n(n+1)}{2},\]
+\[T=1+2+3+\cdots+(n-1)=\frac{(n-1)n}{2}.\]
+注意：
+\[S-T=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}=\begin{cases}0, & \text{若 }\varepsilon\neq1;\\ n, & \text{若 }\varepsilon=1.\end{cases}\]
+
+\textbf{10.}\quad 由上题知道，若
+\[\varepsilon=\cos\frac{2\pi}{n}+i\sin\frac{2\pi}{n},\tag{1}\]
+则
+\[\varepsilon+2\varepsilon^{2}+\cdots+(n-1)\varepsilon^{n-1}=\frac{n}{\varepsilon-1}\tag{2}\]
+由于
+\[\begin{aligned}
+\frac{n}{\varepsilon-1}&=\frac{n}{\cos\frac{2\pi}{n}+i\sin\frac{2\pi}{n}-1}=\frac{n\left(\cos\frac{2\pi}{n}-1-i\sin\frac{2\pi}{n}\right)}{\left(\cos\frac{2\pi}{n}-1\right)^{2}+\sin^{2}\frac{2\pi}{n}}\\
+&=\frac{n\left(\cos\frac{2\pi}{n}-1-i\sin\frac{2\pi}{n}\right)}{2\left(1-\cos\frac{2\pi}{n}\right)}=-\frac{n}{2}\left(1+i\ctg\frac{\pi}{n}\right).
+\end{aligned}\]
+代入(2)式右端，并将(2)式左端的 $\varepsilon$ 用(1)式代入，应用棣美弗公式，然后分别考察实部和虚部，便得
+\[A=\cos\frac{2\pi}{n}+2\cos\frac{4\pi}{n}+\cdots+(n-1)\cos\frac{2(n-1)\pi}{n}=-\frac{n}{2},\]
+\[B=\sin\frac{2\pi}{n}+2\sin\frac{4\pi}{n}+\cdots+(n-1)\sin\frac{2(n-1)\pi}{n}=-\frac{n}{2}\ctg\frac{\pi}{n}.\]
+
+\textbf{11.}\quad 设
+\[\varepsilon_{k}=\cos\frac{2k\pi}{n}+i\sin\frac{2k\pi}{n},\]
+则
+\[\varepsilon_{n-k}=\bar{\varepsilon}_{k}=\cos\frac{2k\pi}{n}-i\sin\frac{2k\pi}{n}.\]
+因而
+\[(z-\varepsilon_{k})(z-\varepsilon_{n-k})=z^{2}-2z\cos\frac{2k\pi}{n}+1.\]
+令 $n=2m$，得
+\[\begin{aligned}
+z^{2m}-1&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2})\cdots(z-\varepsilon_{m-1})(z+1)\times\\
+&\quad\times(z-\varepsilon_{m+1})\cdots(z-\varepsilon_{2m-1})\\
+&=(z-1)(z+1)(z-\varepsilon_{1})(z-\varepsilon_{2m-1})\cdots(z-\varepsilon_{m-1})(z-\varepsilon_{m+1})\\
+&=(z^{2}-1)\left(z^{2}-2z\cos\frac{\pi}{m}+1\right)\cdots\left(z^{2}-2z\cos\frac{m-1}{m}\pi+1\right).
+\end{aligned}\]
+而当 $n=2m+1$ 时，则得到
+\[\begin{aligned}
+z^{2m+1}-1&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2})\cdots(z-\varepsilon_{2m})\\
+&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2m})\cdots(z-\varepsilon_{m})(z-\varepsilon_{m+1})\\
+&=(z-1)\left(z^{2}-2z\cos\frac{2\pi}{2m+1}+1\right)\cdots\left(z^{2}-2z\cos\frac{2m\pi}{2m+1}+1\right).
+\end{aligned}\]
+当 $n=4m$ 时，利用 $z^{2l}-1$ 的分解式，$l=2m$，得：
+\[\begin{aligned}
+z^{4m}-1&=(z^{2}-1)\prod_{r=1}^{4m-1}\left(z^{2}-2z\cos\frac{r\pi}{2m}+1\right)\\
+&=(z^{2}-1)\prod_{j=1}^{m-1}\left(z^{2}-2z\cos\frac{2j\pi}{2m}+1\right)\cdot\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right)\\
+&=(z^{2m}-1)\cdot\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right),
+\end{aligned}\]
+而 $z^{4m}-1=(z^{2m}-1)(z^{2m}+1)$.
+
+所以得到
+\[z^{2m}+1=\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right).\]
+类似地取 $n=4m+2$\footnote{原书此处“$n=4m+2$”误印为“$z=4m+2$”。}可得 $z^{2m+1}+1$ 的分解式.
+
+\textbf{12.}\quad 在11题1)，2)中两边除以 $z^{2}-1$ 或 $z-1$ 后令 $z=1$.
+
+\textbf{13.}\quad $(a+b\omega+c\omega^{2})^{3}+(a+b\omega^{2}+c\omega)^{3}$
+\[\begin{aligned}
+&=[(a-c)+\omega(b-c)]^{3}+[(a-c)+\omega^{2}(b-c)]^{3}\\
+&=2(a-c)^{3}+3(a-c)^{2}(b-c)(\omega+\omega^{2})\\
+&\quad+3(a-c)(b-c)^{2}(\omega^{2}+\omega)+2(b-c)^{3}\\
+&=2[(a-c)+(b-c)][(a-c)^{2}-(a-c)(b-c)+(b-c)^{2}]\\
+&\quad-3(a-c)(b-c)[(a-c)+(b-c)]
+\end{aligned}\]
+
+\[\begin{aligned}
+&=(a+b-2c)[2(a-c)^{2}-5(a-c)(b-c)+2(b-c)^{2}]\\
+&=(a+b-2c)[2(a-c)-(b-c)][(a-c)-2(b-c)]\\
+&=(a+b-2c)(2a-b-c)(a+c-2b).
+\end{aligned}\]
+
+\textbf{14.}\quad 由于 $a$ 和 $b$ 的模都等于1，故可设
+\[a=\cos\alpha+i\sin\alpha,\quad b=\cos\beta+i\sin\beta.\]
+由条件 $a+b+1=0$，分离实部和虚部，得
+\[\sin\alpha+\sin\beta=0,\tag{1}\]
+\[\cos\alpha+\cos\beta+1=0.\tag{2}\]
+由(1)式得
+\[\alpha=-\beta+2m\pi\tag{3}\]
+或
+\[\alpha=2(m+1)\pi+\beta.\tag{4}\]
+但(4)式与(2)式矛盾，此解应弃去. 将(3)式代入(2)式得
+\[\cos\alpha=\cos\beta=-\frac{1}{2}.\]
+因而 $\sin\alpha$ 和 $\sin\beta$ 分别等于 $\pm\dfrac{\sqrt{3}}{2}$，即 $a$ 和 $b$ 是1的两个三次虚根.
+
+\textbf{15.}\quad 利用二项式定理，得到
+\[(1+1)^{n}=1+C_{n}^{1}+C_{n}^{2}+C_{n}^{3}+\cdots+C_{n}^{n-1}+1,\tag{1}\]
+\[(1+\omega)^{n}=1+C_{n}^{1}\omega+C_{n}^{2}\omega^{2}+C_{n}^{3}+C_{n}^{4}\omega+\cdots\tag{2}\]
+\[(1+\omega^{2})^{n}=1+C_{n}^{1}\omega^{2}+C_{n}^{2}\omega+C_{n}^{3}+C_{n}^{4}\omega^{2}+\cdots\tag{3}\]
+与例题7类似，将(2)式乘以 $\omega^{2}$，(3)式乘以 $\omega$，所得两式与(1)式相加再除以3，可得
+\[C_{n}^{1}+C_{n}^{4}+C_{n}^{7}+\cdots=\frac{1}{3}\left(2^{n}+2\cos\frac{n-2}{3}\pi\right).\]
+而若将(2)式乘以 $\omega$，(3)式乘以 $\omega^{2}$，再与(1)式相加，可得
+\[C_{n}^{2}+C_{n}^{5}+C_{n}^{8}+\cdots=\frac{1}{3}\left(2^{n}+2\cos\frac{n-4}{3}\pi\right).\]
+
+\textbf{16.}\quad 原式 $=x^{1979}(1+x^{10}+x^{20})$，既能被 $x^{7}$ 整除，又能被 $1+x+x^{2}$ 整除，因而被 $x^{7}(1+x+x^{2})$ 整除.
+
+\textbf{17.}\quad 用第二节法则4的推论，把十次单位根代入.
+
+\textbf{18.}\quad 设被除式为 $f(x)$，并设 $\varepsilon_{k}$ 是任一个五次虚单位根，则 $\varepsilon_{k}^{5}=1$，因而
+\[\begin{aligned}
+f(\varepsilon_{k})&=\varepsilon_{k}^{1978}+\varepsilon_{k}^{9781}+\varepsilon_{k}^{7819}+\varepsilon_{k}^{8197}=\varepsilon_{k}^{3}+\varepsilon_{k}+\varepsilon_{k}^{4}+\varepsilon_{k}^{2}\\
+&=(\varepsilon_{k}^{3}+\varepsilon_{k}+\varepsilon_{k}^{4}+\varepsilon_{k}^{2}+1)-1=-1.
+\end{aligned}\]
+可见 $f(x)+1$ 能被 $x^{4}+x^{3}+x^{2}+x+1$ 整除，因而 $f(x)$ 被除得的余式为 $-1$.
+
+\textbf{19.}\quad 设原式为 $f(x)$，则
+\[f(\omega)=(\omega+1)^{m}+\omega^{m}+1=(-\omega^{2})^{m}+\omega^{m}+1=(-1)^{m}\omega^{2m}+\omega^{m}+1.\]
+若 $m$ 是3的倍数，则 $\omega^{m}=\omega^{2m}=1$，因而 $f(\omega)$ 为1或3，都不为0. 若 $m$ 不是3的倍数，即 $m$ 具有 $3k+1$ 或 $3k+2$ 的形状，则 $\omega^{m}$ 和 $\omega^{2m}$ 两者之中有一个等于 $\omega$，一个等于 $\omega^{2}$，还要添上 $(-1)^{m}=1$ 的条件才能保证 $f(\omega)=0$，所以答案是 $m=6k+2$ 或 $6k+4$，$k$ 为非负整数.
+
+\textbf{20.}\quad 设余式为
+\[r(x)=ax^{3}+bx^{2}+cx+d,\]
+仿照第二节例3，得到
+\[d-b=0,\quad c-a=0,\quad a+d-\frac{b}{2}-\frac{c}{2}=-\frac{3}{2},\quad \frac{\sqrt{3}}{2}(c-b)=-\frac{\sqrt{3}}{2}.\]
+由此解出 $a=c=-2$，$b=d=-1$，
+
+答：余式为 $-2x^{3}-x^{2}-2x-1$.
+
+\textbf{21.}\quad 令 $x=\omega$，得
+\[P(1)+\omega Q(1)=0.\]
+以 $\omega$ 的值代入，分离实部和虚部，得
+\[P(1)-\frac{1}{2}Q(1)=0,\quad \frac{\sqrt{3}}{2}Q(1)=0,\]
+由此 $P(1)=Q(1)=0$，
+
+所以 $P(x)$ 和 $Q(x)$ 都被 $x-1$ 整除.
+
+\textbf{22.}\quad $x^{16}+x^{12}+x^{8}+x^{4}+1$
+\[\begin{aligned}
+&=(x^{8}+x^{6}+x^{4}+x^{2}+1)(x^{8}-x^{6}+x^{4}-x^{2}+1)\\
+&=(x^{4}+x^{3}+x^{2}+x+1)(x^{4}-x^{3}+x^{2}-x+1)\times(x^{8}-x^{6}+x^{4}-x^{2}+1).
+\end{aligned}\]
+
+\textbf{23.}\quad 将方程左端方幂和乘积展开，得
+\[z^{4}+z^{2}+\frac{1}{z^{2}}+\frac{1}{z^{4}}+4-\left(z^{7}+z^{5}+z^{3}+z+\frac{1}{z}+\frac{1}{z^{3}}+\frac{1}{z^{5}}+\frac{1}{z^{7}}\right)=3.\]
+去分母并按降幂排列，得
+\[-z^{14}-z^{12}+z^{11}-z^{10}+z^{9}-z^{8}+z^{7}-z^{6}+z^{5}-z^{4}+z^{3}-z^{2}-1=0,\]
+即
+\[\begin{aligned}
+&(-z^{14}+z^{13}-z^{12}+z^{11}-z^{10}+z^{9}-z^{8}+z^{7}-z^{6}\\
+&\quad+z^{5}-z^{4}+z^{3}-z^{2}+z-1)-(z^{13}+z)=0.
+\end{aligned}\]
+易知 $z\neq-1$，因而此方程可变形为
+\[-\frac{z^{15}+1}{z+1}-(z^{13}+z)=0,\]
+即
+\[z^{15}+1+(z+1)(z^{13}+z)=0,\]
+\[\begin{aligned}
+z^{13}(z^{2}+z+1)+(z^{2}+z+1)&=0,\\
+(z^{2}+z+1)(z^{13}+1)&=0.
+\end{aligned}\]
+由方程 $z^{2}+z+1=0$，得
+\[z_{1}=-\frac{1}{2}+i\frac{\sqrt{3}}{2},\quad z_{2}=-\frac{1}{2}-i\frac{\sqrt{3}}{2}.\]
+由方程 $z^{13}+1=0$，即 $z^{13}=-1$，得
+\[z_{k}=\cos\varphi_{k}+i\sin\varphi_{k},\]
+式中 $\varphi_{k}=\dfrac{(2k+1)\pi}{13}$，$k=0,1,2,\cdots,12$\footnote{其中 $k=6$ 给出 $z=-1$，与上面 $z\neq-1$ 不符，应舍去。}.
+
+\textbf{24.}\quad 取 $M$ 作为复平面的零点，并设正三角形 $ABC$ 是逆时针走向的，则点 $A(a)$，$B(b)$，$C(c)$ 满足等式
+\[a+\omega b+\omega^{2}c=0.\]
+由此
+\[\begin{aligned}
+|a|&=|-\omega b-\omega^{2}c|=|\omega|\cdot|b+\omega c|=|b+\omega c|\\
+&\leqslant|b|+|\omega c|=|b|+|c|.
+\end{aligned}\]
+即 $MA\leqslant MB+MC$.
+
+同理 $MB\leqslant MC+MA$，$MC\leqslant MA+MB$.
+
+现在考虑等号成立的条件，例如设
+\[|a|=|b|+|c|.\tag{1}\]
+由 $|\omega|=1$，$a+b\omega+c\omega^{2}=0$，知这等价于
+\[|b+\omega c|=|b|+|\omega c|,\]
+即点 $b$ 和 $\omega c$ 位于从点 $M(0)$ 引出的同一条射线上（图18）. 也就是说射线 $MC$ 逆时针旋转 $120^{\circ}$ 后落到 $MB$ 位置，所以
+\[\angle CMB=120^{\circ}=180^{\circ}-\angle CAB,\]
+\zxswfig{0.30}{figures/loc_p0068_290_622.png}{图 18}
+并且 $M$ 和 $A$ 点分居 $CB$ 两侧. 所以四点 $M$，$A$，$B$，$C$ 共圆. 反之，若 $M$ 在 $\triangle ABC$ 的外接圆上，则由上列过程逆推，可得(1)式，即等式 $MA=MB+MC$.
+
+% PDF p69 原扫描件为「原书缺页」提示页；PDF p70 为原书封面图版（与 p1 封面相同，封面已由 part_00 绘制），均不重复排入正文。
+
+% <<<PART_END>>>

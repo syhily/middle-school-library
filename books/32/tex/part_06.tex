@@ -1,0 +1,608 @@
+% <<<PART_START>>> book=31 part=part_06 pdf=128-152
+\zxswsec{68. 玫瑰线的反演图形}
+
+在第 38 节曾经介绍玫瑰线，其方程为
+\[
+\rho = a \sin b\theta.
+\]
+以极点为反演极，任意正数 $R^2$ 为反演幂，把玫瑰线 $\rho = a\sin b\theta$ 反演，所得的曲线叫做柯特斯螺线. 记 $\dfrac{R^2}{a}=h$，柯特斯螺线的方程可以写成
+\[
+\rho = \frac{h}{\sin b\theta}.
+\]
+把坐标轴旋转适当角度后，也可把柯特斯螺线的方程化成
+\[
+\rho = \frac{h}{\cos b\theta}.
+\]
+当 $b=\dfrac{1}{3}$ 时，柯特斯螺线就是第 58 节中介绍的麦克劳林三等分角曲线，所以麦克劳林三等分角曲线可从玫瑰线 $\rho = a\sin\dfrac{\theta}{3}$ 反演得到.
+
+\zxswfig{0.35}{figures/loc_p0128_147_584.png}{}
+
+在图 68.1 中，四条虚线围成的正方形内部有一条花朵似的曲线，那是四叶玫瑰线 $\rho = a\sin 2\theta$. 在四条虚线织成的十字带状区域的外面，四个角上各有一支曲线，合在一起成为一条形如空心“十”字的曲线，叫做十字线，它是由中心部分那条四叶玫瑰线反演得到的，方程是
+\[
+\rho = \frac{h}{\sin 2\theta}.
+\]
+这是柯特斯螺线当 $b=2$ 时的特例. 上述方程可以化成
+\[
+\frac{1}{h} = \frac{\rho}{2\rho^2 \sin\theta \cos\theta}.
+\]
+两边同乘以 $2$，平方后化为
+\[
+\frac{4}{h^2} = \frac{\rho^2}{(\rho^2 \sin^2\theta)\cdot(\rho^2 \cos^2\theta)}.
+\]
+化为直角坐标，得到
+\[
+\frac{4}{h^2} = \frac{x^2+y^2}{y^2 x^2}.
+\]
+令 $\dfrac{h}{2}=r$，化为
+\[
+\frac{1}{x^2} + \frac{1}{y^2} = \frac{1}{r^2}.
+\]
+这个方程很容易记住，只要把圆的标准方程 $x^2+y^2=r^2$ 各项取倒数，就得到上述方程了.
+
+一般地，把椭圆的标准方程 $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$ 的各项取倒数，成为
+\[
+\frac{a^2}{x^2} + \frac{b^2}{y^2} = 1,
+\]
+所得到的方程表示的曲线仍然叫做十字线. 这时曲线的形状仍然像一个空心的十字，不过当 $a \neq b$ 时，十字形的横与竖不一样宽，因而不再属于柯特斯螺线，也不再是四叶玫瑰线的反演图形了.
+
+顺便提起，如果把双曲线标准方程 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$ 的各项颠倒过来，成为
+\[
+\frac{a^2}{x^2} - \frac{b^2}{y^2} = 1,
+\]
+所得到的方程表示的曲线叫做炭锭线，又叫弹鼻线.
+
+\zxswsec{69. 反演器}
+
+画一条曲线的反演图形，通常是一个点一个点地求出若干点的反演对应点，再连成曲线. 如果有图 69.1 所示的反演器的帮助，画图就简便多了. 这种反演器由六根杆连接而成，在连接点 $O$、$A$、$B$、$C$、$D$ 都可以自由转动，$OC$ 和 $OD$ 两根杆的长度相等，其余四根杆的长度彼此相等. 在 $B$ 点处装了一支笔. 让 $O$ 点在纸上固定不动，$A$ 点沿着已知曲线移动，$B$ 处的笔就会画出已知曲线的反演图形来.
+
+\zxswfig{0.35}{figures/loc_p0130_531_246.png}{}
+
+为了说明上述反演器的原理，我们注意
+\[
+\begin{gathered}
+OC = OD, \quad AC = AD, \\
+BC = BD,
+\end{gathered}
+\]
+因而 $O$、$A$、$B$ 都在线段 $CD$ 的垂直平分线上，即三点 $O$、$A$、$B$ 在一直线上. 如图 69.2，设 $CD$ 与 $AB$ 的交点为 $M$. 因为 $ACBD$ 是菱形，所以 $AM=MB$. 由此得到
+\[
+\begin{aligned}
+OA \cdot OB &= (OM - AM)(OM + MB) \\
+&= OM^2 - MB^2.
+\end{aligned}
+\]
+
+\zxswfig{0.4}{figures/loc_p0130_143_566.png}{图 69.2}
+
+另一方面，
+\[
+\begin{aligned}
+OM^2 - MB^2 &= (OM^2 + MC^2) - (MB^2 + MO^2) \\
+&= OC^2 - BC^2,
+\end{aligned}
+\]
+而 $OC$ 和 $BC$ 都是定长，所以
+\[
+OA \cdot OB = OC^2 - BC^2 = \text{定值}.
+\]
+这样就证明了，只要保持 $O$ 点的位置不变，不论 $A$ 点移动到什么位置，$B$ 都是 $A$ 的反点，反演极为 $O$，反演幂为 $OC^2 - BC^2$. 所以当 $A$ 沿着一条曲线移动时，$B$ 就画出这条曲线的反演图形.
+
+\zxswsec{70. 从圆锥曲线反演得到帕斯卡蜗线}
+
+以焦点为极点的圆锥曲线极坐标方程可以写成
+\[
+\rho = \frac{p}{1 + \varepsilon \cos\theta},
+\]
+其中当离心率 $\varepsilon > 1$ 时为双曲线，$\varepsilon = 1$ 时为抛物线，$\varepsilon < 1$ 时为椭圆（特例当 $\varepsilon = 0$ 时为圆）. 以极点为反演极，任意正数 $R^2$ 为反演幂，点 $(\rho, \theta)$ 变成 $\left(\dfrac{R^2}{\rho}, \theta\right)$，因而所得曲线的方程是
+\[
+\rho = \frac{R^2}{p}(1 + \varepsilon \cos\theta).
+\]
+记
+\[
+\frac{R^2}{p} = l, \quad \varepsilon l = 2r,
+\]
+方程化为
+\[
+\rho = 2r \cos\theta + l.
+\]
+我们在第 30 节中已经见到过上述方程，由它表示的曲线是帕斯卡蜗线：当 $2r > l(\varepsilon > 1)$ 时曲线带有绕扣，$2r = l(\varepsilon = 1)$ 时曲线有尖点（心脏线），$2r < l(\varepsilon < 1)$ 时曲线没有绕扣和尖点. 这样就证明了，以圆锥曲线的焦点（即极点）为反演极，作反演变换，结果把这条圆锥曲线变成帕斯卡蜗线. 三种不同类型的圆锥曲线（双曲线、抛物线、椭圆），分别对应于三种不同类型的帕斯卡蜗线.
+
+\zxswsec{71. 利用圆规画心脏线}
+
+从上节我们知道 $\varepsilon = 1$ 时，以抛物线 $\rho = \dfrac{p}{1 + \cos\theta}$ 的焦点为反演极，以 $R^2$ 为反演幂的反演图形是心脏线 $\rho = 2r(1 + \cos\theta)$，其中 $r = \dfrac{R^2}{2p}$. 根据这个特点，可以利用圆规来画出心脏线.
+
+在第 10 节中已经指出，抛物线关于焦点的垂足曲线是直线. 由此可见，要作以定点 $F$ 为焦点的抛物线，只要如图 71.1 所示，作一条不通过 $F$ 的直线 $b$，在 $b$ 上任意取点 $M$，连 $FM$，作 $MP \perp FM$，则 $MP$ 是这抛物线的一条切线；这样作出若干条切线以后，再画它们的包络，就得到以 $F$ 为焦点的抛物线了. 设这条抛物线的顶点是 $A$，则 $A$ 在 $b$ 上，并且 $FA \perp b$.
+
+\zxswfig{0.28}{figures/loc_p0132_128_585.png}{}
+
+现在以 $F$ 为反演极，任意正数 $R^2$ 为反演幂，对图 71.1 中的整个图形作反演变换，结果得到图 71.2. 在图 71.2 中，点 $A$、$M$、$P$ 分别变成 $B$、$N$、$Q$，直线 $AM$ 变成以 $FB$ 为直径的圆 $FBN$，直线 $MP$ 变成以 $FN$ 为直径的圆 $FNQ$，抛物线变成心脏线. 因为抛物线与两直线 $MA$、$MP$ 都相切，所以得到的心脏线与两圆 $FBN$、$FNQ$ 都相切. 但 $MA$ 就是定直线 $b$，所以它的反形 $FBN$ 是定圆，其圆心 $G$ 是极轴上的定点. 设圆 $FNQ$ 的圆心是 $H$，连 $BN$、$GH$，则从 $FG = GB$、$FH = HN$，得 $GH \parallel BN$，所以
+\[
+\angle FHG = \angle FNB = 90^\circ.
+\]
+因而点 $H$ 在以 $FG$ 为直径的圆上. 由于 $F$ 和 $G$ 都是定点，因而以 $FG$ 为直径的辅助圆是定圆. 由此可得心脏线的画法：作以 $FG$ 为直径的圆，然后在圆周上任意取点 $H$，以点 $H$ 为圆心作通过 $F$ 的圆，这样作出若干个圆以后，再画它们的包络线，就得到心脏线了.
+
+\zxswfig{0.4}{figures/part06_p133_71_2.png}{图 71.2}
+
+\zxswsec{72. 从圆锥曲线反演得到史留斯蚌线}
+
+在第 65 节中曾导出史留斯蚌线的方程是
+\[
+\rho = \frac{a}{\cos\theta} - 2r \cos\theta,
+\]
+其中 $a \neq 0$，$r > 0$；当 $a = 2r$ 时为蔓叶线，$0 < a < 2r$ 时为长幅蔓叶线，$a > 2r$ 或 $a < 0$ 时为短幅蔓叶线. 现在以极点为反演极，正数 $k$ 为反演幂，进行反演变换. 这时点 $(\rho, \theta)$ 变成 $\left(\dfrac{k}{\rho}, \theta\right)$，因而史留斯蚌线反演得到的图形可表示成极坐标方程
+\[
+\frac{k}{\rho} = \frac{a}{\cos\theta} - 2r \cos\theta,
+\]
+即
+\[
+k = \frac{a\rho^2}{\rho \cos\theta} - 2r\rho \cos\theta.
+\]
+利用 $\rho\cos\theta = x$，$\rho^2 = x^2 + y^2$，化成直角坐标方程
+\[
+k = \frac{a(x^2 + y^2)}{x} - 2rx,
+\]
+即
+\[
+(a - 2r)x^2 + ay^2 = kx. \tag{1}
+\]
+若 $a = 2r$，则 (1) 式成为
+\[
+ay^2 = kx,
+\]
+这表示一条抛物线，其顶点为坐标原点 $O$.
+
+若 $0 < a < 2r$，则 (1) 式化成
+\[
+(2r - a)x^2 + kx - ay^2 = 0,
+\]
+经变形后得到
+\[
+(2r - a)\left[x + \frac{k}{2(2r - a)}\right]^2 - ay^2 = \frac{k^2}{4(2r - a)},
+\]
+上式可化为形式
+\[
+\frac{(x + \alpha)^2}{\alpha^2} - \frac{y^2}{\beta^2} = 1,
+\]
+其中 $\alpha = \dfrac{k}{2(2r - a)}$，$\beta = \dfrac{k}{2\sqrt{a(2r - a)}}$. 这时曲线为双曲线，原点 $O$ 是它的一个顶点.
+
+若 $a > 2r$，则 (1) 式可写成
+\[
+(a - 2r)x^2 - kx + ay^2 = 0.
+\]
+经变形后得到
+\[
+(a - 2r)\left[x - \frac{k}{2(a - 2r)}\right]^2 + ay^2 = \frac{k^2}{4(a - 2r)}.
+\]
+上式可化为形式
+\[
+\frac{(x - \alpha)^2}{\alpha^2} + \frac{y^2}{\beta^2} = 1,
+\]
+其中 $\alpha = \dfrac{k}{2(a - 2r)}$，$\beta = \dfrac{k}{2\sqrt{a(a - 2r)}} < \alpha$，这时曲线为椭圆，原点 $O$ 是它的长轴上的一个顶点.
+
+若 $a < 0$，记
+\[
+a = -b,
+\]
+则 $b > 0$. (1) 式可改写成
+\[
+(b + 2r)x^2 + kx + by^2 = 0,
+\]
+经变形后可得
+\[
+(b + 2r)\left[x + \frac{k}{2(b + 2r)}\right]^2 + by^2 = \frac{k^2}{4(b + 2r)},
+\]
+上式可变形成
+\[
+\frac{(x + \alpha)^2}{\alpha^2} + \frac{y^2}{\beta^2} = 1,
+\]
+其中 $\alpha = \dfrac{k}{2(b + 2r)}$，$\beta = \dfrac{k}{2\sqrt{b(b + 2r)}} > \alpha$. 这时曲线也是椭圆，不过原点 $O$ 是它的短轴上的一个顶点.
+
+总之，我们得到了下面的结论：以圆锥曲线的顶点为反演极，作反演变换，结果把这条圆锥曲线变成史留斯蚌线. 三种不同类型的圆锥曲线，分别对应于三种不同类型的史留斯蚌线：抛物线反演得到蔓叶线，双曲线反演得到长幅蔓叶线，椭圆反演得到短幅蔓叶线.
+
+\zxswsec{73. 环索线}
+
+如图 73.1，已知定点 $A$ 和定直线 $l$. 作 $AO \perp l$，垂足为 $O$. 设 $B$ 是直线 $l$ 上的动点，在直线 $AB$ 上向 $B$ 点两侧取 $BM = BN = BO$，则 $M$ 和 $N$ 的轨迹叫做环索线.
+
+\zxswfig{0.3}{figures/loc_p0136_146_245.png}{}
+
+环索线是 1645 年发现的，第一个研究这种曲线的人是意大利数学家托里拆利，因而这种曲线在很长时间里被叫做“托里拆利的翅膀”. 只是到了十九世纪，数学文献里才采用现在的名称 strophoid，这个术语来源于希腊词，原意是“旋转”. 在中文里，考虑到这种曲线的形状像绕了一环的绳索，所以把它形象化地称为“环索线”.
+
+根据定义容易导出环索线的极坐标方程. 如图 73.1，设 $AO = a$，$\angle OAB = \theta$，则 $AB = \dfrac{a}{\cos\theta}$，$BO = a\tg\theta$. 取 $A$ 为极点，$AO$ 为极轴，则点 $M$ 的极坐标是 $(\rho, \theta)$，这里
+\[
+\begin{aligned}
+\rho &= AM = AB + BM = AB + BO \\
+&= \frac{a}{\cos\theta} + a\tg\theta = \frac{a}{\cos\theta}(1 + \sin\theta).
+\end{aligned}
+\]
+把 $N$ 的极角看成 $\theta_1 = \theta + \pi$，则其极半径为
+\[
+\begin{aligned}
+\rho_1 &= -AN = -(AB - BN) = -(AB - BO) \\
+&= -\frac{a}{\cos\theta} + a\tg\theta = \frac{a}{\cos(\theta + \pi)} + a\tg(\theta + \pi)
+\end{aligned}
+\]
+\[
+= \frac{a}{\cos\theta_1} + a\tg\theta_1 = \frac{a}{\cos\theta_1}(1 + \sin\theta_1).
+\]
+由此可见，$M$ 和 $N$ 的坐标都满足方程
+\[
+\rho = a\,\frac{1 + \sin\theta}{\cos\theta},
+\]
+这就是环索线的极坐标方程.
+
+在同一个极坐标系中，如果我们改变考虑方法，认为点 $N$ 的极角是 $\theta$，极半径 $\rho = AN$，点 $M$ 的极角是 $\theta_1 = \theta + \pi$，极半径 $\rho_1 = -AM$，仿照上面的讨论过程，可得
+\[
+\rho = a\,\frac{1 - \sin\theta}{\cos\theta},
+\]
+这是环索线极坐标方程的另一种形式.
+
+把环索线的极坐标方程改写成形式
+\[
+\rho\cos\theta - a = a\sin\theta,
+\]
+两边乘以 $\rho$，然后平方，得到
+\[
+\rho^2(\rho\cos\theta - a)^2 = a^2(\rho\sin\theta)^2.
+\]
+化为直角坐标，这里坐标原点是极点 $A$，$x$ 轴是极轴 $AO$，得到
+\[
+(x^2 + y^2)(x - a)^2 = a^2 y^2.
+\]
+化简后成为 $y^2 = (x - a)^2 \dfrac{x}{2a - x}$.
+
+通常应用环索线的方程时，是选取图 73.1 中的定直线 $l$ 做 $y$ 轴，$O$ 为坐标原点. 这时只要把上述方程中的 $x - a$ 换成 $x$，$y$ 不变，得到
+\[
+y^2 = x^2\,\frac{a + x}{a - x}.
+\]
+在第 65 节中已经知道史留斯蚌线的方程是
+\[
+y^2 = \frac{x + 2r - a}{a - x}\,x^2,
+\]
+当 $r = a$ 时化为环索线的方程. 可见环索线是史留斯蚌线的特例，属于其中的长幅蔓叶线.
+
+\zxswsec{74. 垂心的轨迹}
+
+设等腰三角形 $OAB$ 的一腰 $OA$ 是定线段，另一腰 $AB$ 绕顶点 $A$ 旋转，求其垂心 $H$ 的轨迹.
+
+上面这个问题，看上去和平面几何中常见的轨迹题差不多，但是它的答案既不是直线，也不是圆弧，而是环索线. 这个结论的证明如下.
+
+如图 74.1，选取极坐标系，使 $O$ 为极点，$OA$ 为极轴. 记 $OA = a$，$\angle AOH = \theta$，$OH = \rho$，则从直角三角形 $OAD$ 得到
+\[
+OD = a\cos\theta, \quad AD = a\sin\theta.
+\]
+
+\zxswfig{0.32}{figures/loc_p0138_136_376.png}{图 74.1}
+
+又因为 $AH$ 是等腰三角形 $AOB$ 底边上的高，必定平分顶角，所以 $\angle DAH = \angle HAO$. 在 $\triangle ADO$ 中应用角平分线的性质，得到 $\dfrac{DH}{HO} = \dfrac{AD}{AO}$，即
+\[
+\frac{a\cos\theta - \rho}{\rho} = \frac{a\sin\theta}{a},
+\]
+由此得
+\[
+\rho = \frac{a\cos\theta}{1 + \sin\theta}.
+\]
+分子分母同乘以 $1 - \sin\theta$，化简后得到
+\[
+\rho = a\,\frac{1 - \sin\theta}{\cos\theta},
+\]
+这正是环索线的方程.
+
+从图 74.2～74.4 可以看出当等腰三角形的顶角为锐角、直角、钝角时，垂心 $H$ 在环索线上的位置.
+
+\zxswfigtriple{figures/p0139_223_152.png}{图 74.2}{figures/p0139_432_146.png}{图 74.3}{figures/p0139_648_144.png}{图 74.4}
+
+\zxswsec{75. 斜环索线}
+
+在机械产品设计过程中，需要很多理论知识，其中有一个理论分支叫做机构综合学. 在机构综合学中用到很多有关曲线的知识，特别是常常讨论一种所谓布尔密斯特曲线，也就是斜环索线. 它是环索线的一种直接推广.
+
+如图 75.1，已知定直线 $l$，$l$ 上的定点 $O$ 和不在 $l$ 上的定点 $A$. 设 $B$ 是 $l$ 上的动点，在直线 $AB$ 上向 $B$ 点两侧取 $BM = BN = BO$，则 $M$ 和 $N$ 的轨迹就叫做斜环索线. 特例当 $AO \perp l$ 时，斜环索线化为前面已讨论过的环索线.
+
+\zxswfig{0.3}{figures/loc_p0139_676_508.png}{}
+
+作 $AD \perp l$，垂足为 $D$. 我们取 $A$ 为极点，$AD$ 为极轴，来求斜环索线的极坐标方程. 为此，记 $AD = a$，$OD = |b|$，其中 $b$ 的符号根据点 $O$ 的位置决定：当 $O$ 在极轴上方时 $b > 0$，$O$ 在极轴下方时 $b < 0$，$O$ 在极轴上（即与 $D$ 重合）时 $b = 0$. 设 $\angle DAB = \theta$，则
+\[
+\begin{gathered}
+AB = \frac{a}{\cos\theta}, \quad DB = a\tg\theta, \\
+OB = DB - DO = a\tg\theta - b.
+\end{gathered}
+\]
+这时点 $M$ 的极角是 $\theta$，极半径是
+\[
+\begin{aligned}
+\rho &= AM = AB + BM = AB + BO \\
+&= \frac{a}{\cos\theta} + a\tg\theta - b.
+\end{aligned}
+\]
+把点 $N$ 的极角看成 $\theta_1 = \theta + \pi$，则其极半径为
+\[
+\begin{aligned}
+\rho_1 &= -AN = -(AB - BN) = -(AB - BO) \\
+&= -\frac{a}{\cos\theta} + a\tg\theta - b = \frac{a}{\cos\theta_1} + a\tg\theta_1 - b.
+\end{aligned}
+\]
+因而点 $M$ 和 $N$ 的极坐标都满足方程
+\[
+\rho = \frac{a}{\cos\theta} + a\tg\theta - b,
+\]
+这就是斜环索线的极坐标方程.
+
+把斜环索线的极坐标方程改写成
+\[
+\rho\cos\theta - a = a\sin\theta - b\cos\theta,
+\]
+两边同乘以 $\rho$，然后平方，得到
+\[
+\rho^2(\rho\cos\theta - a)^2 = (a\rho\sin\theta - b\rho\cos\theta)^2.
+\]
+化为直角坐标，取 $A$ 为坐标原点，$AD$ 为 $x$ 轴，则有 $\rho\cos\theta = x$，$\rho\sin\theta = y$，方程化为
+\[
+(x^2 + y^2)(x - a)^2 = (ay - bx)^2.
+\]
+化简后得到
+\[
+(x^2 + y^2)(x - 2a) + (a^2 - b^2)x + 2aby = 0
+\]
+这就是斜环索线的直角坐标方程.
+
+\zxswsec{76. 卡帕曲线}
+
+如图 76.1 所示的曲线，形状很象一个希腊字母 $\kappa$（读作“卡帕”），所以叫做卡帕曲线.
+
+\zxswfig{0.4}{figures/loc_p0141_579_244.png}{}
+
+它的极坐标方程是
+\[
+\rho = a\,\ctg\theta.
+\]
+这种曲线可用下面的几何方式定义：设动圆 $O$ 的半径等于定长 $a$，圆心 $O$\footnote{原书此处动圆圆心记作 $O$，与坐标原点字母相同；图 76.1 中圆心标为 $C$，下文运动学问题中的“交点 $O$”亦指此圆心。} 在 $x$ 轴上滑动，那么从坐标原点 $O$ 向圆 $O$ 所作切线的切点 $M$ 的轨迹叫做卡帕曲线.
+
+把卡帕曲线极坐标方程的两边同乘以 $\rho\sin\theta$，然后平方，得到
+\[
+\rho^2 \cdot (\rho\sin\theta)^2 = a^2(\rho\cos\theta)^2.
+\]
+化成直角坐标，得到
+\[
+y^2(x^2 + y^2) = a^2 x^2,
+\]
+这就是卡帕曲线的直角坐标方程.
+
+卡帕曲线是十七世纪发现的，在史留斯和惠更斯的通信中第一次提到这种曲线. 当时是为了解答下面的运动学问题：同一平面内有一个固定的直角坐标系 $Oxy$ 和一个运动的直角坐标系 $O'x'y'$，已知 $x'$ 轴始终通过点 $O$，$y'$ 轴与 $x$ 轴的交点 $O$ 到 $O'$ 的距离等于定长 $a$，求动坐标系的原点 $O'$ 的轨迹. 容易看出，这里的点 $O'$ 相当于图 76.1 中的 $M$，$x'$ 轴相当于直线 $MO$，因而所求的轨迹就是图 76.1 中的卡帕曲线.
+
+\zxswsec{77. 滑绳线}
+
+考虑一个物理问题. 如图 77.1，有一根绳子，一端结牢在天花板上的一点 $O$，另一端穿过固定在天花板上的定滑轮 $M$ 以后，在下端挂一个重物 $K$. 在 $O$ 与 $M$ 之间的一段绳子上套了一个小环，可以沿绳子滑动，环下面挂了另一重物 $G$. 设重物 $K$ 在某高度时，小环滑到一点 $A$ 处使整个系统平衡. 求当 $K$ 改变高度时，平衡点 $A$ 的轨迹.
+
+\zxswfig{0.9}{figures/loc_p0142_130_403.png}{}
+
+为了解答这个问题，我们注意，在平衡点 $A$ 处，究竟受到哪些力的作用？首先由于悬挂重物 $G$，使环 $A$ 受到一个竖直向下的力，记成 $\vec{G}$. 其次由于绳子穿过滑轮 $M$ 后悬挂重物 $K$，使得点 $A$ 受到一个沿着 $AM$ 方向的力，记成 $\vec{K}$. 这两个力的合力把 $OA$ 这段绳子拉直，并在 $A$ 点处与 $AO$ 这段绳子的张力达到平衡，可见合力 $\vec{S}$ 是沿着射线 $OA$ 的方向（图 77.2）. 设在运动的某一瞬间，绳子的 $OA$ 部分与水平面的夹角为 $\alpha$，$AM$ 与水平面的夹角为 $\beta$. 由于力 $\vec{S}$ 是力 $\vec{G}$ 和力 $\vec{K}$ 的合力，根据力的合成法则，从图 77.2 中的平行四边形得到
+\[
+\begin{gathered}
+|\vec{S}|\cos\alpha = |\vec{K}|\cos\beta, \\
+|\vec{S}|\sin\alpha + |\vec{K}|\sin\beta = |\vec{G}|.
+\end{gathered}
+\]
+将其中第一式乘以 $-\sin\alpha$，第二式乘以 $\cos\alpha$，然后相加，整理得
+\[
+|\vec{G}|\cos\alpha = |\vec{K}|(\sin\beta\cos\alpha + \cos\beta\sin\alpha). \tag{1}
+\]
+现在设线段 $OM$ 的长度为 $l$. 选取直角坐标系，使 $O$ 为原点，$OM$ 为 $x$ 轴正方向，$y$ 轴的正方向竖直向上. 设 $A$ 的坐标为 $(x, y)$，则从图 77.2 得
+\[
+\begin{aligned}
+\sin\alpha &= \frac{|y|}{\sqrt{x^2 + y^2}}, & \cos\alpha &= \frac{x}{\sqrt{x^2 + y^2}}, \\
+\sin\beta &= \frac{|y|}{\sqrt{(l - x)^2 + y^2}}, & \cos\beta &= \frac{l - x}{\sqrt{(l - x)^2 + y^2}}.
+\end{aligned}
+\]
+把它们代入 (1) 式，得到
+\[
+|\vec{G}|\,x = \frac{|\vec{K}|\,l\,|y|}{\sqrt{(l - x)^2 + y^2}}.
+\]
+记 $\dfrac{|\vec{K}|\,l}{|\vec{G}|} = a$，上式化为
+\[
+x^2 = \frac{a^2 y^2}{(l - x)^2 + y^2}.
+\]
+化简后得到
+\[
+y^2 = x^2\,\frac{(l - x)^2}{a^2 - x^2}. \tag{2}
+\]
+这就是所求轨迹的方程. 这个方程所表示的曲线叫做滑绳线. 本问题中小环 $A$ 的轨迹只是滑绳线的一段弧.
+
+在滑绳线的方程中，如果 $l = a$（这时 $|\vec{K}| = |\vec{G}|$），方程可约简为
+\[
+y^2 = x^2\,\frac{a - x}{a + x}.
+\]
+把坐标轴绕原点旋转 $180^\circ$，$x$ 变成 $-x$，$y$ 变成 $-y$，方程化为
+\[
+y^2 = x^2\,\frac{a + x}{a - x},
+\]
+这正是第 73 节中导出的环索线方程. 所以环索线是滑绳线的特例.
+
+\zxswsec{78. 拖在细线后面的钮扣}
+
+如图 78.1，在一根细线的一端扣上一粒小钮扣，把钮扣在水里浸一浸，然后放在桌上，用手捏紧线的一端沿着桌边滑动，细线就拖着钮扣在桌面上移动. 钮扣经过处留下的水迹，在桌面上画出一条曲线，这条曲线叫做曳物线.
+
+\zxswfigpair{figures/p0144_138_468.png}{图 78.1}{figures/p0144_661_472.png}{\zxswerrata{图 73.2}{原书图注误植为“图 73.2”，应为“图 78.2”。}}
+
+为了推导曳物线的方程，我们设细线在手指与钮扣间的长度为 $a$，并且取手指沿着它滑动的那条桌边为 $x$ 轴，并假设开始滑动时，细线的位置与 $x$ 轴垂直. 把细线的初始位置取成 $y$ 轴. 因为钮扣是被细线拖着走的，所以在运动的任何瞬间，细线都与钮扣画出的曳物线相切. 如图 78.2，设 $M(x, y)$ 是曳物线上的任意点，$MN$ 是 $x$ 轴的垂线，$MT$ 是曳物线的切线，$MT$ 与 $x$ 轴正方向的夹角为 $\alpha$，则 $MT = a$，$\angle MTN = \pi - \alpha$，因而
+
+\[
+y = a\sin(\pi - \alpha) = a\sin\alpha.
+\]
+由此得到
+\[
+\begin{gathered}
+dy = a\cos\alpha\,d\alpha, \\
+\tg\alpha = \frac{dy}{dx} = \frac{a\cos\alpha\,d\alpha}{dx}.
+\end{gathered}
+\]
+因而
+\[
+\begin{aligned}
+\frac{dx}{d\alpha} &= a\cos\alpha\,\ctg\alpha = \frac{a\cos^2\alpha}{\sin\alpha} = \frac{a(1 - \sin^2\alpha)}{\sin\alpha} \\
+&= \frac{a}{\sin\alpha} - a\sin\alpha,
+\end{aligned}
+\]
+积分，得到
+\[
+x = \int \frac{a\,d\alpha}{\sin\alpha} - \int a\sin\alpha\,d\alpha = a\ln\left|\tg\frac{\alpha}{2}\right| + a\cos\alpha + C.
+\]
+根据运动情形可知，曲线全部位于 $x$ 轴上方，所以 $0 < \alpha < \pi$，$\tg\dfrac{\alpha}{2} > 0$，绝对值符号可以去掉. 又因为根据我们选择的坐标系，当 $\alpha = \dfrac{\pi}{2}$ 时 $x = 0$，所以积分常数 $C = 0$. 这样就得到曳物线的参数方程
+\[
+\begin{gathered}
+x = a\ln\tg\frac{\alpha}{2} + a\cos\alpha, \\
+y = a\sin\alpha,
+\end{gathered}
+\]
+其中的参数 $\alpha$ 是曳物线的切线与 $x$ 轴正方向的夹角. 当细线牵引着物体向 $y$ 轴右方运动时，$\dfrac{\pi}{2} < \alpha < \pi$. 一般认为这时得到的曲线只是曳物线的一半，因为我们也可用细线牵引着物体向 $y$ 轴左方运动，得到曳物线的另一半，如图 78.3 所示.
+
+\zxswfig{0.35}{figures/loc_p0145_608_703.png}{}
+
+这时 $0 < \alpha < \dfrac{\pi}{2}$，从图 78.3 中的直角三角形 $MNT$ 仍得到 $y = a\sin\alpha$，因而上面的推导过程和得到的参数方程也适用于曳物线的左半支，仅仅是左半支参数范围是 $0 < \alpha < \dfrac{\pi}{2}$，右半支是 $\dfrac{\pi}{2} < \alpha < \pi$. 当 $\alpha = \dfrac{\pi}{2}$ 时得到 $y$ 轴上的点 $(0, a)$.
+
+从曳物线的参数方程消去参数 $\alpha$，就得到曳物线的直角坐标方程
+\[
+x = \pm\left(a\ln\frac{a - \sqrt{a^2 - y^2}}{y} + \sqrt{a^2 - y^2}\right),
+\]
+右边括弧前的正号对应于 $0 < \alpha < \dfrac{\pi}{2}$ 的部分，即曳物线的左半支（$x < 0$）；负号对应于 $\dfrac{\pi}{2} < \alpha < \pi$ 的部分，即曳物线的右半支（$x > 0$）.
+
+曳物线有一个尖点，就是 $y$ 轴上的点 $(0, a)$；有一条渐近线，就是 $x$ 轴.
+
+\zxswsec{79. 曳物线与伪球面}
+
+曳物线绕它的渐近线旋转一周，得到的曲面叫做伪球面. 图 79.1 中画出了伪球面的一部分，它是由半支曳物线旋转得到的，形状有点像广播用的大喇叭. 整个伪球面有点像两只大喇叭口对口地合在一起. 伪球面是一种非常重要的曲面. 曳物线经常被人们谈论，主要就是因为与伪球面联系在一起.
+
+\zxswfig{0.38}{figures/loc_p0147_586_073.png}{图 79.1}
+
+在一个曲面上连结两点的最短曲线，叫做这个曲面的测地线. 因为在平面里直线是连结两点的最短线，所以在一个曲面上也可把测地线看成这个曲面的“直线”. 曲面上任意两条曲线的交角，像通常一样，定义成它们在交点处的切线的夹角. 这样一来，在每个曲面上就可建立它自己的一套几何学，叫做这个曲面的内蕴几何. 曲面的几何学依赖于曲面的弯曲情况，因而一般说来，很难指望平面几何的定理在曲面几何中同样成立. 但是在球面的几何学和伪球面的几何学里，却有很多定理与平面几何完全相同. 当然也有本质区别，例如在球面几何里三角形的内角之和大于 $180^\circ$，在伪球面的几何里三角形内角和小于 $180^\circ$；在球面几何里任意两条“直线”（大圆）必定相交，在伪球面的几何里过一条“直线”外的一点可作无穷多条“直线”不与它相交. 这些结论都是利用微积分研究几何问题得到的结果.
+
+另一方面，运用平面几何中传统的逻辑推理方法，研究所谓“欧几里得第五公设”能否从公理行列中剔除出去，发现了一种新的几何. 1829 年俄国喀山大学教授罗巴切夫斯基首先发表这种几何，所以后来把这种几何叫做罗巴切夫斯基几何，习惯上简称为罗氏几何. 在罗氏几何里，假定在平面内过直线外一点可作无穷多条直线不与它相交，把这个假定作为一条公理，代替欧几里得第五公设，同时假定其它各条几何公理仍旧成立. 这样得到的几何理论，很多定理与经验相距太远，所以发表后长期受到怀疑. 直到 1868 年意大利数学家贝尔脱拉米证明伪球面上的几何学是罗氏几何，才驱散疑云，使人们相信罗氏几何确实反映了现实世界的某些客观规律，同时也对几何学的意义有了新的更深入的了解. 所以，曳物线和伪球面在几何发展史上曾经有过特殊的贡献.
+
+\zxswsec{80. 双曲线和双曲线函数}
+
+我们知道，单位圆的直角坐标方程可写成
+\[
+x^2 + y^2 = 1,
+\]
+利用三角函数，可以化成参数方程
+\[
+x = \cos\theta, \quad y = \sin\theta.
+\]
+现在考虑“单位”双曲线
+\[
+x^2 - y^2 = 1,
+\]
+对于它在 $y$ 轴右方的一支有 $x > 0$，可化为参数方程
+\[
+x = \frac{e^u + e^{-u}}{2}, \quad y = \frac{e^u - e^{-u}}{2},
+\]
+其中 $e$ 是自然对数的底，$u$ 是参数. 容易验证这时确有
+\[
+x^2 - y^2 = \left(\frac{e^u + e^{-u}}{2}\right)^2 - \left(\frac{e^u - e^{-u}}{2}\right)^2 = 1,
+\]
+因而当 $u$ 取一切实数值时，得到这双曲线的整个右支. 与单位圆的情形相对应，我们记
+
+\[
+\mathrm{ch}\,u = \frac{e^u + e^{-u}}{2}, \quad \mathrm{sh}\,u = \frac{e^u - e^{-u}}{2},
+\]
+就能把“单位”双曲线 $x^2 - y^2 = 1$ 的右支表示成参数方程
+\[
+x = \mathrm{ch}\,u, \quad y = \mathrm{sh}\,u.
+\]
+函数 $\mathrm{ch}\,u$ 叫做 $u$ 的双曲线余弦，简称为双曲余弦；$\mathrm{sh}\,u$ 叫做 $u$ 的双曲线正弦，简称双曲正弦. 双曲正弦与双曲余弦的商叫做双曲正切，记为 $\mathrm{th}\,u$：
+\[
+\mathrm{th}\,u = \frac{\mathrm{sh}\,u}{\mathrm{ch}\,u} = \frac{e^u - e^{-u}}{e^u + e^{-u}}.
+\]
+双曲正切的倒数叫做双曲余切，记为 $\mathrm{cth}\,u$：
+\[
+\mathrm{cth}\,u = \frac{1}{\mathrm{th}\,u} = \frac{\mathrm{ch}\,u}{\mathrm{sh}\,u} = \frac{e^u + e^{-u}}{e^u - e^{-u}}.
+\]
+此外还有双曲正割 $\mathrm{sech}\,u$，双曲余割 $\mathrm{csch}\,u$，分别定义为
+\[
+\mathrm{sech}\,u = \frac{1}{\mathrm{ch}\,u}; \quad \mathrm{csch}\,u = \frac{1}{\mathrm{sh}\,u}.
+\]
+上面引进的六个函数 $\mathrm{sh}\,u$、$\mathrm{ch}\,u$、$\mathrm{th}\,u$、$\mathrm{cth}\,u$、$\mathrm{sech}\,u$ 和 $\mathrm{csch}\,u$ 都与双曲线联系在一起，所以统称为双曲线函数. 它们分别对应于六个三角函数 $\sin\theta$、$\cos\theta$、$\tg\theta$、$\ctg\theta$、$\sec\theta$ 和 $\csc\theta$.
+
+\zxswfig{0.35}{figures/loc_p0149_626_605.png}{}
+
+我们记得，三角函数可以利用单位圆作出简单的几何解释. 如图 80.1，设 $M(x, y)$ 是单位圆上的任意点，$A$ 是单位圆与 $x$ 轴正半轴的交点，$AT$ 是圆的切线，交直线 $OM$ 于 $T$，$MN \perp OA$，$\angle AOM = \theta$，则有
+\[
+\begin{gathered}
+ON = x = \cos\theta, \quad NM = y = \sin\theta, \\
+AT = \frac{OA}{ON}\cdot NM = \frac{y}{x} = \tg\theta,
+\end{gathered}
+\]
+由于圆半径 $r = 1$，所以如果用 $S$ 表示扇形 $OAM$ 的面积，那么当角的度量单位采用弧度制时，得到
+\[
+S = \frac{1}{2}r^2\theta = \frac{\theta}{2}, \quad \therefore \quad \theta = 2S.
+\]
+现在把单位圆换成“单位”双曲线 $x^2 - y^2 = 1$. 如图 80.2，对于双曲线右支上的点 $M$，采用与上面对应的记号，可得
+\[
+\begin{gathered}
+ON = x = \mathrm{ch}\,u, \quad NM = y = \mathrm{sh}\,u, \\
+AT = \frac{OA}{ON}\cdot NM = \frac{\mathrm{sh}\,u}{\mathrm{ch}\,u} = \mathrm{th}\,u.
+\end{gathered}
+\]
+
+\zxswfig{0.32}{figures/loc_p0150_130_375.png}{图 80.2}
+
+由此可见，双曲线函数 $\mathrm{sh}\,u$、$\mathrm{ch}\,u$ 和 $\mathrm{th}\,u$ 都可以简单地表示成与双曲线有关的一些线段.
+
+为了说明 $u$ 的几何意义，我们考虑图 80.2 中由双曲线弧 $\overset{\frown}{AM}$ 和线段 $OA$、$OM$ 围成的双曲线扇形 $OAM$ 的面积 $S$. 又用 $S_1$ 表示直角三角形 $ONM$ 的面积，$S_2$ 表示曲边梯形 $AMN$ 的面积，则有
+\[
+S = S_1 - S_2.
+\]
+现在分别算出 $S_1$ 和 $S_2$.
+\[
+\begin{aligned}
+S_1 &= \frac{1}{2}ON \cdot NM = \frac{1}{2}\left(\frac{e^u + e^{-u}}{2}\right)\left(\frac{e^u - e^{-u}}{2}\right) \\
+&= \frac{e^{2u} - e^{-2u}}{8};
+\end{aligned}
+\]
+\[
+\begin{aligned}
+S_2 &= \int_1^x y\,dx = \int_0^u \frac{e^u - e^{-u}}{2}\,d\left(\frac{e^u + e^{-u}}{2}\right) \\
+&= \int_0^u \frac{e^u - e^{-u}}{2}\cdot\frac{e^u - e^{-u}}{2}\,du \\
+&= \frac{1}{4}\int_0^u (e^{2u} + e^{-2u} - 2)\,du \\
+&= \left.\frac{1}{4}\left(\frac{e^{2u}}{2} - \frac{e^{-2u}}{2} - 2u\right)\right|_0^u = \frac{e^{2u} - e^{-2u}}{8} - \frac{u}{2}.
+\end{aligned}
+\]
+\[
+\therefore \quad S = S_1 - S_2 = \frac{u}{2}, \quad \therefore \quad u = 2S.
+\]
+这就是说，$u$ 表示双曲线扇形 $OAM$ 的面积的 $2$ 倍，这也是与三角函数的情形完全对应的.
+
+容易验证，双曲线函数具有许多类似于三角函数的简单性质，例如
+\[
+\begin{gathered}
+\mathrm{sh}(-u) = -\mathrm{sh}\,u, \quad \mathrm{ch}(-u) = \mathrm{ch}\,u, \\
+\mathrm{ch}^2 u - \mathrm{sh}^2 u = 1, \\
+(\mathrm{sh}\,u)' = \mathrm{ch}\,u, \quad (\mathrm{ch}\,u)' = \mathrm{sh}\,u, \\
+\int \mathrm{ch}\,u\,du = \mathrm{sh}\,u + C, \quad \int \mathrm{sh}\,u\,du = \mathrm{ch}\,u + C,
+\end{gathered}
+\]
+等等. 双曲线函数是一类非常有用的函数.
+
+\zxswsec{81. 悬链线}
+
+设 $e$ 是自然对数的底，$a$ 是任一正数. 由下述方程表示的曲线叫做悬链线：
+\[
+y = \frac{a}{2}\left(e^{\frac{x}{a}} + e^{-\frac{x}{a}}\right).
+\]
+曲线的形状如图 81.1 所示. 如果利用双曲余弦（第 80 节）
+\[
+\mathrm{ch}\,u = \frac{e^u + e^{-u}}{2},
+\]
+就可把悬链线方程简化成
+\[
+y = a\,\mathrm{ch}\,\frac{x}{a}.
+\]
+在一些数学手册里可以找到双曲函数数值表，例如在上海教育出版社出版的《简明数学手册》里，就有根据 $u$ 值查 $\mathrm{sh}\,u$、$\mathrm{ch}\,u$ 和 $\mathrm{th}\,u$ 的详表，利用这种数值表很容易计算出悬链线上若干点的坐标，因而能描出连结这些点的光滑曲线.
+
+从图 81.1 看，悬链线的形状很象抛物线. 然而当我们把悬链线和抛物线画在同一幅图中加以比较时，就会发现它们之间的区别. 例如在图 81.2 中，实线是悬链线，虚线是抛物线. 尽管图中画出的这段悬链线弧和对应的抛物线弧在最高点和最低点都互相重合，但是在曲线的其它部分却露出明显的间隙.
+
+\zxswfig{0.88}{figures/loc_p0152_193_483.png}{}
+
+一般桥梁的拱轴线，当桥拱跨度很小时采用圆弧，跨度较小时采用抛物线，跨度较大时就要采用悬链线了.
+
+把悬链线 $y = a\,\mathrm{ch}\,\dfrac{x}{a}$ 绕 $x$ 轴旋转一周，所得到的曲面叫做
+
+% <<<PART_END>>>

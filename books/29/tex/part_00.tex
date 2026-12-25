@@ -1,0 +1,165 @@
+% PART_START_P1
+\definecolor{zxswcovbgb28}{HTML}{F4F0E5}
+\definecolor{zxswcovpanelb28}{HTML}{234B4A}
+\definecolor{zxswcovgoldb28}{HTML}{D9AC5B}
+\definecolor{zxswcovcoralb28}{HTML}{C85A3C}
+\definecolor{zxswcovinkb28}{HTML}{1B2E2D}
+\definecolor{zxswcovcreamb28}{HTML}{F7F3E6}
+\definecolor{zxswcovsketchb28}{HTML}{CFC8B6}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      % 底色与复古双线框
+      \fill[zxswcovbgb28] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovpanelb28, line width=1.1pt] (12,12) rectangle (356.5,509.57);
+      \draw[zxswcovpanelb28, line width=0.35pt] (16,16) rectangle (352.5,505.57);
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11bp}{14bp}\selectfont, text=zxswcovpanelb28] at (184.25,487)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldb28, line width=1pt] (64,487) -- (94,487);
+      \draw[zxswcovgoldb28, line width=1pt] (274.5,487) -- (304.5,487);
+
+      % 深色圆角图版（呼应原书封面上方深底网格图版）
+      \fill[zxswcovpanelb28, rounded corners=10bp] (36,250) rectangle (332.5,460);
+      \draw[zxswcovgoldb28, line width=0.5pt, opacity=0.65, rounded corners=8bp]
+        (41,255) rectangle (327.5,455);
+
+      \begin{scope}
+        \clip[rounded corners=10bp] (36,250) rectangle (332.5,460);
+        % 图版网格
+        \foreach \x in {36,73.25,110.5,147.75,185,222.25,259.5,296.75,334} {
+          \draw[zxswcovcreamb28, opacity=0.16, line width=0.5pt] (\x,250) -- (\x,460);
+        }
+        \foreach \y in {250,285,320,355,390,425,460} {
+          \draw[zxswcovcreamb28, opacity=0.16, line width=0.5pt] (36,\y) -- (332.5,\y);
+        }
+
+        % 左：哥尼斯堡七桥多重图（4 个顶点、7 条桥边）
+        \begin{scope}[shift={(108,356)}]
+          % 河道虚线意象
+          \draw[zxswcovgoldb28, opacity=0.35, dashed, line width=0.8pt]
+            (-58,16) .. controls (-32,14) and (-22,-14) .. (10,-14) .. controls (34,-14) and (44,4) .. (62,6);
+          \draw[zxswcovgoldb28, opacity=0.35, dashed, line width=0.8pt]
+            (-58,-18) .. controls (-30,-16) and (-20,16) .. (12,16) .. controls (34,16) and (44,-4) .. (62,-6);
+          % 七条桥
+          \draw[zxswcovcreamb28, line width=1.3pt]
+            (-22,48) to[bend left=32] (8,0)
+            (-22,48) to[bend right=32] (8,0)
+            (-22,-50) to[bend left=32] (8,0)
+            (-22,-50) to[bend right=32] (8,0)
+            (-22,48) to[bend left=28] (44,0)
+            (-22,-50) to[bend right=28] (44,0);
+          \draw[zxswcovcoralb28, line width=1.8pt] (8,0) -- (44,0);
+          % 四个陆地块顶点
+          \foreach \x/\y in {-22/48, 8/0, -22/-50, 44/0} {
+            \fill[zxswcovgoldb28] (\x,\y) circle (3.6bp);
+            \draw[zxswcovcreamb28, line width=0.9pt] (\x,\y) circle (3.6bp);
+          }
+        \end{scope}
+
+        % 右：Petersen 图（外五边形、内五角星、五条辐条）
+        \begin{scope}[shift={(248,355)}]
+          \foreach \i in {0,1,2,3,4} {
+            \coordinate (ob\i) at ({44*cos(90+72*\i)}, {44*sin(90+72*\i)});
+            \coordinate (ib\i) at ({19.5*cos(90+72*\i)}, {19.5*sin(90+72*\i)});
+          }
+          \foreach \i in {0,1,2,3,4} {
+            \draw[zxswcovcreamb28, line width=0.95pt] (ob\i) -- (ib\i);
+          }
+          \foreach \i in {0,1,2,3,4} {
+            \pgfmathtruncatemacro{\j}{mod(\i+1,5)}
+            \draw[zxswcovcreamb28, line width=1.15pt] (ob\i) -- (ob\j);
+          }
+          \foreach \i in {0,1,2,3,4} {
+            \pgfmathtruncatemacro{\j}{mod(\i+2,5)}
+            \draw[zxswcovgoldb28, line width=1.35pt] (ib\i) -- (ib\j);
+          }
+          \foreach \i in {0,1,2,3,4} {
+            \fill[zxswcovcreamb28] (ob\i) circle (3.1bp);
+            \fill[zxswcovgoldb28] (ib\i) circle (2.8bp);
+          }
+        \end{scope}
+      \end{scope}
+
+      % 图版下方装饰分隔
+      \draw[zxswcovpanelb28, line width=0.7pt] (120,232) -- (176,232);
+      \draw[zxswcovpanelb28, line width=0.7pt] (192.5,232) -- (248.5,232);
+      \fill[zxswcovcoralb28] (184.25,237) -- (189.25,232) -- (184.25,227) -- (179.25,232) -- cycle;
+
+      % 作者与书名
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovinkb28] at (184.25,207)
+        {单\quad 墫};
+
+      \node[font=\heiti\bfseries\fontsize{28bp}{34bp}\selectfont, text=zxswcovinkb28] at (184.25,164)
+        {趣味的图论问题};
+
+      % 书名下方的小图链装饰（5 个顶点的路）
+      \draw[zxswcovpanelb28, line width=0.9pt]
+        (154.25,127) -- (169.25,133) -- (184.25,125) -- (199.25,133) -- (214.25,127);
+      \fill[zxswcovpanelb28] (154.25,127) circle (2.2bp) (184.25,125) circle (2.2bp) (214.25,127) circle (2.2bp);
+      \fill[zxswcovgoldb28] (169.25,133) circle (2.4bp) (199.25,133) circle (2.4bp);
+
+      % 底部两侧浅色几何背景纹样（呼应原书封面背景的数学手稿纹理）
+      \begin{scope}[shift={(52,82)}, draw=zxswcovsketchb28, line width=0.6pt]
+        \draw (0,18) -- (-14,0) -- (-22,-14) (0,18) -- (14,0) -- (22,-14) (-14,0) -- (14,0);
+        \fill[zxswcovsketchb28] (0,18) circle (1.5bp) (-14,0) circle (1.5bp) (14,0) circle (1.5bp);
+      \end{scope}
+      \begin{scope}[shift={(316,82)}, draw=zxswcovsketchb28, line width=0.6pt]
+        \draw (0,20) -- (17.3,10) -- (17.3,-10) -- (0,-20) -- (-17.3,-10) -- (-17.3,10) -- cycle;
+        \draw[dashed] (0,20) -- (17.3,-10) -- (-17.3,-10) -- cycle;
+      \end{scope}
+
+      % 出版社
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovpanelb28] at (184.25,50)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+% 扉页（原书 PDF 第 3 页）
+\makezxswtitlepage{趣味的图论问题}{单\quad 墫}{上海教育出版社}
+
+% 版权页（原书 PDF 第 4 页）
+\thispagestyle{empty}
+\vspace*{88mm}
+\begin{center}
+  {\heiti\bfseries\fontsize{11bp}{16bp}\selectfont 趣味的图论问题\par}
+  \vspace{2.5mm}
+  {\zhsong\fontsize{10bp}{14bp}\selectfont 单\quad 墫\par}
+  \vspace{3mm}
+  {\zhsong\fontsize{10bp}{14bp}\selectfont 上海教育出版社出版\par}
+  {\zhsong\fontsize{8.5bp}{12bp}\selectfont （上海永福路123号）\par}
+  \vspace{2.5mm}
+  {\kaishu\fontsize{9.5bp}{14bp}\selectfont 新华书店上海发行所发行\quad 上海市印十二厂印刷\par}
+  \vspace{2mm}
+  {\fontsize{8.5bp}{13bp}\selectfont 开本 $787\times 1092$ $1/32$\quad 印张 $4.125$\quad 字数 $89{,}000$\par}
+  {\fontsize{8.5bp}{13bp}\selectfont 1980年9月第1版\quad 1980年9月第1次印刷\par}
+  {\fontsize{8.5bp}{13bp}\selectfont 印数 $1$—$23{,}000$ 本\par}
+  \vspace{4mm}
+  {\fontsize{9bp}{14bp}\selectfont 统一书号：7150$\cdot$2368\qquad 定价：0.30元\par}
+\end{center}
+
+\zxswfrontmatter
+
+% 前言（原书 PDF 第 5 页）
+\zxswfrontsec{前\quad 言}
+
+这本小册子的目的是向中学生介绍一些图论的基本知识、图论中常用的初等方法。以扩大中学生的知识领域，提高他们的思维能力。
+
+图论的应用现在已经渗入许多基础科学和工程技术学科，考虑到中学生的阅读兴趣，本书比较多地是通过一些有趣的数学难题和数学游戏来展开讨论的，但是读者并不难看出这些内容的理论意义和实际背景。
+
+阅读本书不需要太多的预备知识，只是希望读者有一定的数学推理能力，并且假定读者知道什么是数学归纳法——这是本书中常常用到的一个证明方法。虽然如此，为了完整起见，有些节的后半部分还是容纳了一些比较复杂的概念与定理。这些内容已用 $*$ 隔开，初学者可以略去这些内容而不致影响下面的阅读。本书还需要极少的集论知识，它是现行中学数学教学大纲中的内容，但为了读者的方便，我们在书末加上一个附录，供读者查阅。
+
+全书分八节，有不少例题与习题，习题均有解答。
+
+李克正同志仔细地阅读了本书的初稿，并提出许多宝贵的意见与建议，作者谨在此表示衷心的感谢。
+
+% 目录（跳过原书目录列表页 PDF 第 6 页，自动生成）
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P6

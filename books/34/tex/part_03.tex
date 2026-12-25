@@ -1,0 +1,694 @@
+% <<<PART_START>>> book=33 part=part_03 pdf=58-85
+\[\sec(\pi+\alpha)=-\sec\alpha,\tag{$2.34$}\]
+\[\sec\left(\frac{3}{2}\pi+\alpha\right)=\csc\alpha.\tag{$2.35$}\]
+
+3. 如图 2.6 所示，如果将余割直线分别作正旋转角 $\dfrac{\pi}{2}$、$\pi$、$\dfrac{3}{2}\pi$ 和 $2\pi$，则它分别与负正割直线、负余割直线、正割直线和本身重合。根据图形变换 (5)，有
+\[\begin{gathered}
+\csc\left(-\frac{\pi}{2}+\alpha\right)=-\sec\alpha,\\
+\csc(-\pi+\alpha)=-\csc\alpha,\\
+\csc\left(-\frac{3}{2}\pi+\alpha\right)=\sec\alpha,\\
+\csc(-2\pi+\alpha)=\csc\alpha.
+\end{gathered}\]
+注意到第一章公式 (8.6)，有
+\[\csc\left(\frac{\pi}{2}-\alpha\right)=\sec\alpha,\tag{$2.36$}\]
+\[\csc(\pi-\alpha)=\csc\alpha,\tag{$2.37$}\]
+\[\csc\left(\frac{3}{2}\pi-\alpha\right)=-\sec\alpha,\tag{$2.38$}\]
+\[\csc(2\pi-\alpha)=-\csc\alpha.\tag{$2.39$}\]
+
+4. 如图 2.6 所示，如果将余割直线分别作负旋转角 $\dfrac{\pi}{2}$、$\pi$ 和 $\dfrac{3}{2}\pi$，则它分别与正割直线、负余割直线和负正割直线重合。根据图形变换 (6)，有
+\[\csc\left(\frac{\pi}{2}+\alpha\right)=\sec\alpha,\tag{$2.40$}\]
+\[\csc(\pi+\alpha)=-\csc\alpha,\tag{$2.41$}\]
+\[\csc\left(\frac{3}{2}\pi+\alpha\right)=-\sec\alpha.\tag{$2.42$}\]
+
+公式 (2.1)—(2.42) 统称为三角函数的诱导公式。因为我们是采用图象重合的方法证明的，所以在三角函数的定义域内，它们对 $\alpha$ 角的任何值均成立。第一章中的公式 (8.1)—(8.12) 也称为三角函数的诱导公式，在那里同样证明了，在三角函数的定义域内，它们对 $\alpha$ 角的任何值均成立，这就得到了诱导公式的一般性证明。
+
+这里应该指出，第一章的公式 (8.7)—(8.12) 也可以用图象旋转的方法证明，请读者试证之。
+
+诱导公式颇多，为了帮助记忆，我们给出如下方法：
+
+第一，记住图 2.4、2.5 和 2.6 的图形各表示什么函数；
+
+第二，明确正旋转减正角，负旋转加正角；
+
+第三，注意各函数的奇偶性。
+
+这样便容易推导和记住全部诱导公式。
+
+运用三角函数图象的旋转和重合，还可以证明其他一些有用的公式。
+
+例如，若将正弦圆作负旋转角 $\dfrac{\pi}{4}$，而将余弦圆作正旋转角 $\dfrac{\pi}{4}$，则两圆重合。因此，$\sin\left(\dfrac{\pi}{4}+\alpha\right)=\cos\left(-\dfrac{\pi}{4}+\alpha\right)$，因为 $\cos\alpha$ 是偶函数，所以有 $\sin\left(\dfrac{\pi}{4}+\alpha\right)=\cos\left(\dfrac{\pi}{4}-\alpha\right)$。
+
+再如，若将正弦圆作负旋转角 $\dfrac{\pi}{6}$，而将余弦圆作正旋转角 $\dfrac{\pi}{3}$，则两圆重合，因此，$\sin\left(\dfrac{\pi}{6}+\alpha\right)=\cos\left(-\dfrac{\pi}{3}+\alpha\right)$，因为 $\cos\alpha$ 是偶函数，所以有 $\sin\left(\dfrac{\pi}{6}+\alpha\right)=\cos\left(\dfrac{\pi}{3}-\alpha\right)$，等等。
+
+诱导公式可归纳为下表。
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{12bp}\selectfont
+\begin{tabular}{c|cccccc}
+\hline
+角 & \multicolumn{6}{c}{函\qquad 数} \\
+\cline{2-7}
+ & $\sin$ & $\cos$ & $\tg$ & $\ctg$ & $\sec$ & $\csc$ \\
+\hline
+$2k\pi+\alpha$ & $\sin\alpha$ & $\cos\alpha$ & $\tg\alpha$ & $\ctg\alpha$ & $\sec\alpha$ & $\csc\alpha$ \\
+\hline
+$-\alpha$ & $-\sin\alpha$ & $\cos\alpha$ & $-\tg\alpha$ & $-\ctg\alpha$ & $\sec\alpha$ & $-\csc\alpha$ \\
+\hline
+$\dfrac{\pi}{2}-\alpha$ & $\cos\alpha$ & $\sin\alpha$ & $\ctg\alpha$ & $\tg\alpha$ & $\csc\alpha$ & $\sec\alpha$ \\
+\hline
+$\dfrac{\pi}{2}+\alpha$ & $\cos\alpha$ & $-\sin\alpha$ & $-\ctg\alpha$ & $-\tg\alpha$ & $-\csc\alpha$ & $\sec\alpha$ \\
+\hline
+$\pi-\alpha$ & $\sin\alpha$ & $-\cos\alpha$ & $-\tg\alpha$ & $-\ctg\alpha$ & $-\sec\alpha$ & $\csc\alpha$ \\
+\hline
+$\pi+\alpha$ & $-\sin\alpha$ & $-\cos\alpha$ & $\tg\alpha$ & $\ctg\alpha$ & $-\sec\alpha$ & $-\csc\alpha$ \\
+\hline
+$\dfrac{3}{2}\pi-\alpha$ & $-\cos\alpha$ & $-\sin\alpha$ & $\ctg\alpha$ & $\tg\alpha$ & $-\csc\alpha$ & $-\sec\alpha$ \\
+\hline
+$\dfrac{3}{2}\pi+\alpha$ & $-\cos\alpha$ & $\sin\alpha$ & $-\ctg\alpha$ & $-\tg\alpha$ & $\csc\alpha$ & $-\sec\alpha$ \\
+\hline
+$2k\pi-\alpha$ & $-\sin\alpha$ & $\cos\alpha$ & $-\tg\alpha$ & $-\ctg\alpha$ & $\sec\alpha$ & $-\csc\alpha$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+诱导公式也可以用三角函数线进行证明，下面举例说明。
+
+如图 2.7 所示，设 $M$、$N$、$P$ 和 $Q$ 分别是角 $\alpha$ 的正弦点、余弦点、正切割点和余切割点；而 $M'$、$N'$、$P'$ 和 $Q'$ 分别是角 $\pi-\alpha$ 的正弦点、余弦点、正切割点和余切割点。
+
+容易证明（注意它们的正负）：
+\[\begin{gathered}
+OM=OM',\quad ON=-ON',\\
+BP=-BP',\quad AQ=-AQ',\\
+OP=-OP',\quad OQ=OQ'.
+\end{gathered}\]
+
+故
+\[\begin{gathered}
+\sin(\pi-\alpha)=\sin\alpha,\\
+\cos(\pi-\alpha)=-\cos\alpha,\\
+\tg(\pi-\alpha)=-\tg\alpha,\\
+\ctg(\pi-\alpha)=-\ctg\alpha,\\
+\sec(\pi-\alpha)=-\sec\alpha,\\
+\csc(\pi-\alpha)=\csc\alpha.
+\end{gathered}\]
+
+\zxswfig{0.62}{figures/p0061_153_272.png}{图 2.7}
+
+诱导公式揭示了三角函数间的内在联系，利用它们可以把任意角的三角函数化成锐角三角函数，便于查三角函数表和用于实际计算，以及简化某些问题。
+
+例 1\quad 求 $\cos\left(-\dfrac{31}{10}\pi\right)$ 的值。
+
+解\quad $\cos\left(-\dfrac{31}{10}\pi\right)=\cos\dfrac{31}{10}\pi=\cos\left(2\pi+\dfrac{11}{10}\pi\right)$
+\[=\cos\frac{11}{10}\pi=-\cos\frac{\pi}{10}\]
+\[=-0.9511.\]
+
+例 2\quad 化简 $\dfrac{\sin\left(\alpha+\dfrac{\pi}{2}\right)+\sin\left(\alpha-\dfrac{3}{2}\pi\right)}{\sin(2\pi-\alpha)}$。
+
+解\quad 因为 $\sin\left(\alpha+\dfrac{\pi}{2}\right)=\cos\alpha$，
+\[\sin\left(\alpha-\frac{3}{2}\pi\right)=\sin\left[-\left(\frac{3}{2}\pi-\alpha\right)\right]\]
+\[=-\sin\left(\frac{3}{2}\pi-\alpha\right)=-(-\cos\alpha)=\cos\alpha,\]
+\[\sin(2\pi-\alpha)=-\sin\alpha.\]
+所以
+\[\begin{aligned}
+\frac{\sin\left(\alpha+\dfrac{\pi}{2}\right)+\sin\left(\alpha-\dfrac{3}{2}\pi\right)}{\sin(2\pi-\alpha)}
+&=\frac{\cos\alpha+\cos\alpha}{-\sin\alpha}\\
+&=-2\ctg\alpha.
+\end{aligned}\]
+
+例 3\quad 化简 $\dfrac{\sin(630^{\circ}-\alpha)}{\tg(\alpha-180^{\circ})}\cdot\dfrac{\ctg(-\alpha-270^{\circ})}{\tg(810^{\circ}+\alpha)}$。
+
+解\quad 因为
+\[\begin{aligned}
+\sin(630^{\circ}-\alpha)&=\sin\left[360^{\circ}+(270^{\circ}-\alpha)\right]\\
+&=\sin(270^{\circ}-\alpha)=-\cos\alpha,\\
+\ctg(-\alpha-270^{\circ})&=-\ctg(270^{\circ}+\alpha)=\tg\alpha,\\
+\tg(\alpha-180^{\circ})&=-\tg(180^{\circ}-\alpha)=\tg\alpha,\\
+\tg(810^{\circ}+\alpha)&=\tg\left[2\times360^{\circ}+(90^{\circ}+\alpha)\right]\\
+&=\tg(90^{\circ}+\alpha)=-\ctg\alpha.
+\end{aligned}\]
+所以
+\[\begin{aligned}
+&\frac{\sin(630^{\circ}-\alpha)}{\tg(\alpha-180^{\circ})}\cdot\frac{\ctg(-\alpha-270^{\circ})}{\tg(810^{\circ}+\alpha)}\\
+=\,&\frac{-\cos\alpha}{\tg\alpha}\cdot\frac{\tg\alpha}{-\ctg\alpha}\\
+=\,&\sin\alpha.
+\end{aligned}\]
+
+例 4\quad 试计算
+\[\begin{aligned}
+&\frac{\tg\left(\dfrac{3}{2}\pi-\alpha\right)\cos\left(\dfrac{3}{2}\pi-\alpha\right)}{\cos(2\pi-\alpha)}+\cos\left(\alpha-\frac{\pi}{2}\right)\sin(\pi-\alpha)\\
+&\qquad+\cos(\pi+\alpha)\sin\left(\alpha-\frac{\pi}{2}\right).
+\end{aligned}\]
+解\quad 因为
+\[\tg\left(\frac{3}{2}\pi-\alpha\right)\cos\left(\frac{3}{2}\pi-\alpha\right)=\sin\left(\frac{3}{2}\pi-\alpha\right)=-\cos\alpha,\]
+\[\begin{gathered}
+\cos(2\pi-\alpha)=\cos\alpha,\\
+\cos\left(\alpha-\frac{\pi}{2}\right)=\cos\left(\frac{\pi}{2}-\alpha\right)=\sin\alpha,\\
+\sin(\pi-\alpha)=\sin\alpha,\\
+\cos(\pi+\alpha)=-\cos\alpha,\\
+\sin\left(\alpha-\frac{\pi}{2}\right)=-\sin\left(\frac{\pi}{2}-\alpha\right)=-\cos\alpha.
+\end{gathered}\]
+所以
+\[\begin{aligned}
+&\frac{\tg\left(\dfrac{3}{2}\pi-\alpha\right)\cos\left(\dfrac{3}{2}\pi-\alpha\right)}{\cos(2\pi-\alpha)}+\cos\left(\alpha-\frac{\pi}{2}\right)\sin(\pi-\alpha)\\
+&\qquad+\cos(\pi+\alpha)\sin\left(\alpha-\frac{\pi}{2}\right)=0.
+\end{aligned}\]
+
+例 5\quad 试证明
+
+(1) $\cos(\alpha+k\pi)=(-1)^{k}\cos\alpha$；
+
+(2) $\sin(\alpha+k\pi)=(-1)^{k}\sin\alpha$。
+
+证明\quad 当 $k$ 为偶数时，不妨设 $k=2n$，则
+\[\begin{gathered}
+\cos(\alpha+k\pi)=\cos(\alpha+2n\pi)=\cos\alpha,\\
+\sin(\alpha+k\pi)=\sin(\alpha+2n\pi)=\sin\alpha,
+\end{gathered}\]
+当 $k$ 为奇数时，不妨设 $k=2n+1$，则
+
+\[\begin{aligned}
+\cos(\alpha+k\pi)&=\cos(\alpha+2n\pi+\pi)\\
+&=\cos(\alpha+\pi)=-\cos\alpha,\\
+\sin(\alpha+k\pi)&=\sin(\alpha+2n\pi+\pi)\\
+&=\sin(\alpha+\pi)=-\sin\alpha.
+\end{aligned}\]
+这就是所要证明的。
+
+例 6\quad 试改变 $\cos\left(\alpha+\dfrac{n}{2}\pi\right)$ 和 $\sin\left(\alpha+\dfrac{n}{2}\pi\right)$ 的形式。
+
+解\quad 当 $n$ 为偶数时，设 $n=2k$，则
+\[\begin{aligned}
+\cos\left(\alpha+\frac{n}{2}\pi\right)&=\cos(\alpha+k\pi)=(-1)^{k}\cos\alpha\\
+&=(-1)^{\frac{n}{2}}\cos\alpha,\\
+\sin\left(\alpha+\frac{n}{2}\pi\right)&=\sin(\alpha+k\pi)\\
+&=(-1)^{k}\sin\alpha=(-1)^{\frac{n}{2}}\sin\alpha.
+\end{aligned}\]
+当 $n$ 为奇数时，设 $n=2k+1$，则
+\[\begin{aligned}
+\cos\left(\alpha+\frac{n}{2}\pi\right)&=\cos\left(\alpha+k\pi+\frac{\pi}{2}\right)\\
+&=-\sin(\alpha+k\pi)=(-1)^{k+1}\sin\alpha\\
+&=(-1)^{\frac{n+1}{2}}\sin\alpha,
+\end{aligned}\]
+同样可得 $\sin\left(\alpha+\dfrac{n}{2}\pi\right)=\cos(\alpha+k\pi)=(-1)^{\frac{n-1}{2}}\cos\alpha$。
+
+\zxswsec{第三节\quad 加法定理}
+
+在理论研究和实际应用中，常常遇到两角和或两角差的三角函数的问题，我们的目的是设法找出它们与各个角的三角函数之间的关系式，这就是加法定理的内容。
+
+[引理 1]\quad 标准圆的任一条弦，等于以它的任一端点为顶点的弦切角的正弦。
+
+如图 2.8 所示，设 $AB$ 是标准圆 $S$ 的任一条弦，$\alpha$ 是以 $A$ 为顶点的弦切角。由正弦函数的定义，显然，$AB=\sin\alpha$。
+
+\zxswfigpair{figures/p0065_136_277.png}{图 2.8}{figures/p0065_506_262.png}{图 2.9}
+
+[引理 2]\quad 标准圆的内接三角形的任一条边，等于它的对角的正弦。
+
+如图 2.9 所示，设 $\triangle ABC$ 是标准圆 $S$ 的内接三角形，且 $AB=c$，$BC=a$，$CA=b$，由引理 1 易知，$a=\sin A$，$b=\sin B$，$c=\sin C$。
+
+[定理 1]\quad 对于任意的角 $\alpha$ 和 $\beta$，均有
+\[\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta,\tag{$S_{\alpha+\beta}$}\]
+\[\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta,\tag{$S_{\alpha-\beta}$}\]
+\[\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\tag{$C_{\alpha+\beta}$}\]
+\[\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta.\tag{$C_{\alpha-\beta}$}\]
+
+证明\quad 如图 2.10 所示，设 $M$ 和 $M'$，$N$ 和 $N'$ 分别是角 $\alpha$ 和 $\beta$ 的正弦点和余弦点。则
+\[\begin{gathered}
+|OM|=OM=\sin\alpha,\quad |OM'|=OM'=\sin\beta,\\
+|AM|=ON=\cos\alpha,\quad |AM'|=ON'=\cos\beta.
+\end{gathered}\]
+由引理 2，有 $|MM'|=\sin(\alpha-\beta)$。
+
+因为 $\sin\alpha$ 和 $\cos\alpha$ 的周期为 $2\pi$，不妨设 $0\leqslant\alpha,\ \beta\leqslant 2\pi$。
+
+根据托勒密定理，有
+\[|OM|\cdot|AM'|=OA\cdot|MM'|+|OM'|\cdot|AM|.\]
+故 $\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta$。
+
+\zxswfig{0.44}{figures/p0066_081_257.png}{图 2.10}
+
+上面我们对角 $\alpha$ 和 $\beta$ 按图 2.10 的分布证明了公式 $S_{\alpha-\beta}$ 的正确性。
+
+事实上，角 $\alpha$ 和 $\beta$ 的终边分布有下列十种情况：
+
+(I, I)，(I, II)，(I, III)，(I, IV)，(II, II)，(II, III)，(II, IV)，(III, III)，(III, IV)，(IV, IV)。因此，对任意的角 $\alpha$ 和 $\beta$，都可以类似地加以证明。
+
+例如，当角 $\alpha$ 和 $\beta$ 的终边分布如图 2.11 所示的 (I, IV) 时，设 $M$ 和 $M'$，$N$ 和 $N'$ 分别是角 $\alpha$ 和 $\beta$ 的正弦点和余弦点，则
+\[\begin{gathered}
+|OM|=-OM=-\sin\alpha,\\
+|OM'|=OM'=\sin\beta,\\
+|AM|=ON=\cos\alpha,\\
+|AM'|=ON'=\cos\beta.
+\end{gathered}\]
+由引理 2，有
+\[\begin{aligned}
+|MM'|&=\sin\angle M'OM=-\sin(\pi+\angle MOM')\\
+&=-\sin(\pi+\angle MOM'+\beta-\beta)
+\end{aligned}\]
+
+\[=-\sin(\alpha-\beta).\]
+根据托勒密定理，有
+\[OA\cdot|MM'|=|OM|\cdot|AM'|+|AM|\cdot|OM'|\]
+故 $\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta$。
+
+综合上述论证可以得到，对于任意的角 $\alpha$ 和 $\beta$，公式 $S_{\alpha-\beta}$ 均成立。
+
+\zxswfig{0.46}{figures/p0067_238_259.png}{图 2.11}
+
+如图 2.12 所示，如果将函数 $\rho=\sin(\alpha-\beta)$ 的图象作负旋转角 $\dfrac{\pi}{2}$ 时，则它与函数 $\rho=\cos(\alpha-\beta)$ 的图象重合。于是
+\[\begin{aligned}
+\cos(\alpha-\beta)&=\sin\left(\frac{\pi}{2}+\alpha-\beta\right)\\
+&=\sin\left(\frac{\pi}{2}+\alpha\right)\cos\beta-\cos\left(\frac{\pi}{2}+\alpha\right)\sin\beta\\
+&=\cos\alpha\cos\beta+\sin\alpha\sin\beta.
+\end{aligned}\tag{$C_{\alpha-\beta}$}\]
+这就是公式 $C_{\alpha-\beta}$ 的证明。
+
+在公式 $S_{\alpha-\beta}$ 和 $C_{\alpha-\beta}$ 中，将 $\beta$ 换成 $-\beta$，则
+
+\zxswfig{0.48}{figures/p0068_287_042.png}{图 2.12}
+
+\[\begin{aligned}
+\sin(\alpha+\beta)&=\sin[\alpha-(-\beta)]\\
+&=\sin\alpha\cos(-\beta)-\cos\alpha\sin(-\beta)\\
+&=\sin\alpha\cos\beta+\cos\alpha\sin\beta,
+\end{aligned}\tag{$S_{\alpha+\beta}$}\]
+\[\begin{aligned}
+\cos(\alpha+\beta)&=\cos[\alpha-(-\beta)]\\
+&=\cos\alpha\cos\beta-\sin\alpha\sin\beta.
+\end{aligned}\tag{$C_{\alpha+\beta}$}\]
+这就是公式 $S_{\alpha+\beta}$ 和 $C_{\alpha+\beta}$ 的证明。
+
+[定理 2]\quad 对所有使 $\tg(\alpha\pm\beta)$、$\ctg(\alpha\pm\beta)$、$\tg\alpha$、$\ctg\alpha$、$\tg\beta$ 和 $\ctg\beta$ 有意义的一切角 $\alpha$ 和 $\beta$，均有
+\[\tg(\alpha+\beta)=\frac{\tg\alpha+\tg\beta}{1-\tg\alpha\tg\beta},\tag{$T_{\alpha+\beta}$}\]
+\[\tg(\alpha-\beta)=\frac{\tg\alpha-\tg\beta}{1+\tg\alpha\tg\beta},\tag{$T_{\alpha-\beta}$}\]
+\[\ctg(\alpha+\beta)=\frac{\ctg\alpha\ctg\beta-1}{\ctg\beta+\ctg\alpha},\tag{$T'_{\alpha+\beta}$}\]
+\[\ctg(\alpha-\beta)=\frac{\ctg\alpha\ctg\beta+1}{\ctg\beta-\ctg\alpha},\tag{$T'_{\alpha-\beta}$}\]
+成立。
+
+应用同角间的三角函数的关系和定理 1 容易证明定理 2。
+
+定理 1 和定理 2 统称为三角函数的加法定理。
+
+例 1\quad 求 $\cos(-915^{\circ})$ 的值。
+
+解\quad $\cos(-915^{\circ})=\cos915^{\circ}=\cos195^{\circ}=-\cos15^{\circ}$
+\[\begin{aligned}
+&=-\cos(45^{\circ}-30^{\circ})\\
+&=-(\cos45^{\circ}\cos30^{\circ}+\sin45^{\circ}\sin30^{\circ})\\
+&=-\left(\frac{\sqrt{2}}{2}\cdot\frac{\sqrt{3}}{2}+\frac{\sqrt{2}}{2}\cdot\frac{1}{2}\right)\\
+&=-\frac{\sqrt{6}+\sqrt{2}}{4}.
+\end{aligned}\]
+
+例 2\quad 求证 $\sin(\alpha+\beta)\sin(\alpha-\beta)=\sin^{2}\alpha-\sin^{2}\beta$。
+
+证明\quad $\sin(\alpha+\beta)\sin(\alpha-\beta)=(\sin\alpha\cos\beta$
+\[+\cos\alpha\sin\beta)(\sin\alpha\cos\beta-\cos\alpha\sin\beta)\]
+\[\begin{aligned}
+&=\sin^{2}\alpha\cos^{2}\beta-\cos^{2}\alpha\sin^{2}\beta\\
+&=\sin^{2}\alpha(1-\sin^{2}\beta)-(1-\sin^{2}\alpha)\sin^{2}\beta\\
+&=\sin^{2}\alpha-\sin^{2}\alpha\sin^{2}\beta-\sin^{2}\beta+\sin^{2}\alpha\sin^{2}\beta\\
+&=\sin^{2}\alpha-\sin^{2}\beta.
+\end{aligned}\]
+
+例 3\quad 用角 $\alpha$、$\beta$、$\gamma$ 的三角函数表示：
+\[\sin(\alpha+\beta+\gamma).\]
+解\quad $\sin(\alpha+\beta+\gamma)=\sin[(\alpha+\beta)+\gamma]$
+\[\begin{aligned}
+&=\sin(\alpha+\beta)\cos\gamma+\cos(\alpha+\beta)\sin\gamma\\
+&=\sin\alpha\cos\beta\cos\gamma+\cos\alpha\sin\beta\cos\gamma\\
+&\qquad+\cos\alpha\cos\beta\sin\gamma-\sin\alpha\sin\beta\sin\gamma.
+\end{aligned}\]
+同理 $\cos(\alpha+\beta+\gamma)=\cos\alpha\cos\beta\cos\gamma-\sin\alpha\sin\beta\cos\gamma$
+\[-\sin\alpha\cos\beta\sin\gamma-\cos\alpha\sin\beta\sin\gamma.\]
+
+例 4\quad 求证 $\sin(\alpha+\beta)\sin(\alpha-\beta)=\cos^{2}\beta-\cos^{2}\alpha$。
+
+证明\quad $\sin(\alpha+\beta)\sin(\alpha-\beta)$
+\[=(\sin\alpha\cos\beta+\cos\alpha\sin\beta)\]
+\[\begin{aligned}
+&\cdot(\sin\alpha\cos\beta-\cos\alpha\sin\beta)\\
+&=\sin^{2}\alpha\cos^{2}\beta-\cos^{2}\alpha\sin^{2}\beta\\
+&=(1-\cos^{2}\alpha)\cos^{2}\beta-\cos^{2}\alpha(1-\cos^{2}\beta)\\
+&=\cos^{2}\beta-\cos^{2}\alpha.
+\end{aligned}\]
+
+例 5\quad 求证 $\cos(\alpha+\beta)\cos(\alpha-\beta)$
+\[=\cos^{2}\alpha-\sin^{2}\beta=\cos^{2}\beta-\sin^{2}\alpha.\]
+证明\quad $\cos(\alpha+\beta)\cos(\alpha-\beta)$
+\[\begin{aligned}
+&=\cos^{2}\alpha\cos^{2}\beta-\sin^{2}\alpha\sin^{2}\beta\\
+&=\cos^{2}\alpha(1-\sin^{2}\beta)-(1-\cos^{2}\alpha)\sin^{2}\beta\\
+&=\cos^{2}\alpha-\sin^{2}\beta.
+\end{aligned}\]
+同理可证
+\[\cos(\alpha+\beta)\cos(\alpha-\beta)=\cos^{2}\beta-\sin^{2}\alpha.\]
+
+\zxswsec{第四节\quad 倍角的三角函数}
+
+所谓倍角的三角函数，就是指角 $k\alpha$ 的三角函数，其中 $k$ 为整数。我们主要研究角 $2\alpha$ 的三角函数。
+
+\zxswsub{一\quad 角 $2\alpha$ 的正弦和余弦的图象}
+
+\zxswsub{1. 正弦 $\rho=\sin 2\alpha$ 的图象}
+
+先给出角 $\alpha$ 的一系列值：$0^{\circ}$，$15^{\circ}$，$30^{\circ}$，…；从而得到角 $2\alpha$ 的一系列值：$0^{\circ}$，$30^{\circ}$，$60^{\circ}$，…；再计算出极径 $\rho$ 的相应值：$0$，$\dfrac{1}{2}$，$\dfrac{\sqrt{3}}{2}$，…。列成下表：
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|ccccccc}
+\hline
+$\alpha$ & $0^{\circ}$ & $15^{\circ}$ & $30^{\circ}$ & $45^{\circ}$ & $60^{\circ}$ & $75^{\circ}$ & $90^{\circ}$ \\
+\hline
+$2\alpha$ & $0^{\circ}$ & $30^{\circ}$ & $60^{\circ}$ & $90^{\circ}$ & $120^{\circ}$ & $150^{\circ}$ & $180^{\circ}$ \\
+\hline
+$\rho$ & $0$ & $\dfrac{1}{2}$ & $\dfrac{\sqrt{3}}{2}$ & $1$ & $\dfrac{\sqrt{3}}{2}$ & $\dfrac{1}{2}$ & $0$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+\begin{zxswsmalltable}
+\begin{tabular}{c|cccccc}
+\hline
+$\alpha$ & $105^{\circ}$ & $120^{\circ}$ & $135^{\circ}$ & $150^{\circ}$ & $165^{\circ}$ & $180^{\circ}$ \\
+\hline
+$2\alpha$ & $210^{\circ}$ & $240^{\circ}$ & $270^{\circ}$ & $300^{\circ}$ & $330^{\circ}$ & $360^{\circ}$ \\
+\hline
+$\rho$ & $-\dfrac{1}{2}$ & $-\dfrac{\sqrt{3}}{2}$ & $-1$ & $-\dfrac{\sqrt{3}}{2}$ & $-\dfrac{1}{2}$ & $0$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+因为正弦 $\rho=\sin 2\alpha$ 的周期是 $\pi$，因此上表只列 $0^{\circ}$—$180^{\circ}$ 的值。在平面上作出满足极坐标 $(0,\ 0^{\circ})$，$\left(\dfrac{1}{2},\ 30^{\circ}\right)$，$\left(\dfrac{\sqrt{3}}{2},\ 60^{\circ}\right)$，… 的点，再用一条平滑的曲线把这些点顺次连结起来，就得到如图 2.13 所示的函数 $\rho=\sin 2\alpha$ 的图象。
+
+\zxswfig{0.52}{figures/p0071_344_495.png}{图 2.13}
+
+函数 $\rho=\sin 2\alpha$ 的图象也可以用图 2.13 所示的几何法作出：当角 $\alpha$ 变化时，在它的终边上顺次截取相应的极径 $\rho=\sin 2\alpha$，注意使其正负一致，再用一条平滑的曲线顺次连结这些截点，则可得到函数 $\rho=\sin 2\alpha$ 的图象，我们称它为四叶正玫瑰线。
+
+\zxswsub{2. 余弦 $\rho=\cos 2\alpha$ 的图象}
+
+类似于函数 $\rho=\sin 2\alpha$ 的图象的作法，我们可以作出如图 2.14 所示的函数 $\rho=\cos 2\alpha$ 的图象，称它为四叶余玫瑰线。
+
+\zxswfig{0.48}{figures/p0072_111_165.png}{图 2.14}
+
+\zxswsub{二\quad 倍角公式}
+
+所谓倍角公式，就是用角 $\alpha$ 的三角函数表示角 $k\alpha$ 的三角函数的公式，其中 $k$ 为整数。我们主要研究角 $2\alpha$ 的三角函数的公式。
+
+在加法定理的公式 $S_{\alpha+\beta}$，$C_{\alpha+\beta}$，$T_{\alpha+\beta}$ 和 $T'_{\alpha+\beta}$ 中，令 $\alpha=\beta$，则容易推出角 $2\alpha$ 的三角函数的公式。
+\[\sin 2\alpha=2\sin\alpha\cos\alpha,\tag{$S_{2\alpha}$}\]
+\[\cos 2\alpha=\cos^{2}\alpha-\sin^{2}\alpha=1-2\sin^{2}\alpha=2\cos^{2}\alpha-1,\tag{$C_{2\alpha}$}\]
+\[\tg 2\alpha=\frac{2\tg\alpha}{1-\tg^{2}\alpha},\tag{$T_{2\alpha}$}\]
+\[\ctg 2\alpha=\frac{\ctg^{2}\alpha-1}{2\ctg\alpha}.\tag{$T'_{2\alpha}$}\]
+公式 $S_{2\alpha}$、$C_{2\alpha}$、$T_{2\alpha}$ 和 $T'_{2\alpha}$ 统称为两倍角公式。
+
+\zxswsub{三\quad 几何意义}
+
+如图 2.15 所示，设 $M_{1}$ 和 $M_{2}$ 是角 $\alpha$ 和 $2\alpha$ 的正弦点，则
+
+$OM_{1}=\sin\alpha$，$OM_{2}=\sin 2\alpha$，过 $M_{1}$ 作 $M_{1}D\perp OM_{2}$，且交 $OM_{2}$ 于 $D$ 点，则 $OM_{2}=OD+DM_{2}$，在 $\mathrm{Rt}\triangle ODM_{1}$ 中，有 $OD=OM_{1}\cdot\cos\alpha=\sin\alpha\cos\alpha$。在 $\mathrm{Rt}\triangle M_{1}DM_{2}$ 中，$\angle DM_{2}M_{1}=\alpha$，由第三节引理 2，有 $M_{1}M_{2}=\sin\alpha$，所以 $DM_{2}=M_{1}M_{2}\cos\alpha=\sin\alpha\cdot\cos\alpha$。故
+
+\zxswfig{0.34}{figures/p0073_620_042.png}{图 2.15}
+
+\[\sin 2\alpha=2\sin\alpha\cos\alpha.\]
+
+这里应该说明，我们是把倍角公式作为加法定理的推论。事实上，倍角公式完全可以用证明加法定理的方法，由几何推理得到。希读者试证之。
+
+例 1\quad 求证
+
+(1) $\tg\theta=\dfrac{2\tg\dfrac{\theta}{2}}{1-\tg^{2}\dfrac{\theta}{2}}$；
+
+(2) $\sin\theta=\dfrac{2\tg\dfrac{\theta}{2}}{1+\tg^{2}\dfrac{\theta}{2}}$；$\left(\cos\dfrac{\theta}{2}\neq 0\right)$
+
+(3) $\cos\theta=\dfrac{1-\tg^{2}\dfrac{\theta}{2}}{1+\tg^{2}\dfrac{\theta}{2}}$。
+
+证明
+
+(1) $\tg\theta=\tg\left(2\cdot\dfrac{\theta}{2}\right)=\dfrac{2\tg\dfrac{\theta}{2}}{1-\tg^{2}\dfrac{\theta}{2}}$；
+
+(2) $\sin\theta=\sin\left(2\cdot\dfrac{\theta}{2}\right)=2\sin\dfrac{\theta}{2}\cos\dfrac{\theta}{2}$
+\[\begin{aligned}
+&=\frac{2\sin\dfrac{\theta}{2}\cos\dfrac{\theta}{2}}{\cos^{2}\dfrac{\theta}{2}+\sin^{2}\dfrac{\theta}{2}}\\
+&=\frac{\dfrac{2\sin\dfrac{\theta}{2}\cos\dfrac{\theta}{2}}{\cos^{2}\dfrac{\theta}{2}}}{\dfrac{\cos^{2}\dfrac{\theta}{2}+\sin^{2}\dfrac{\theta}{2}}{\cos^{2}\dfrac{\theta}{2}}}\\
+&=\frac{2\tg\dfrac{\theta}{2}}{1+\tg^{2}\dfrac{\theta}{2}}.
+\end{aligned}\]
+
+(3) $\cos\theta=\sin\theta\ctg\theta$
+\[\begin{aligned}
+&=\frac{2\tg\dfrac{\theta}{2}}{1+\tg^{2}\dfrac{\theta}{2}}\cdot\frac{1-\tg^{2}\dfrac{\theta}{2}}{2\tg\dfrac{\theta}{2}}=\frac{1-\tg^{2}\dfrac{\theta}{2}}{1+\tg^{2}\dfrac{\theta}{2}}.
+\end{aligned}\]
+
+例 2\quad 用 $\sin\alpha$ 表示 $\sin 3\alpha$，用 $\cos\alpha$ 表示 $\cos 3\alpha$。
+
+解\quad $\sin 3\alpha=\sin(2\alpha+\alpha)=\sin 2\alpha\cos\alpha+\cos 2\alpha\sin\alpha$
+\[\begin{aligned}
+&=2\sin\alpha\cos^{2}\alpha+(1-2\sin^{2}\alpha)\sin\alpha\\
+&=2\sin\alpha(1-\sin^{2}\alpha)+\sin\alpha-2\sin^{3}\alpha\\
+&=3\sin\alpha-4\sin^{3}\alpha,
+\end{aligned}\]
+\[\begin{aligned}
+\cos 3\alpha&=\cos(2\alpha+\alpha)=\cos 2\alpha\cos\alpha-\sin 2\alpha\sin\alpha\\
+&=(2\cos^{2}\alpha-1)\cos\alpha-2\sin^{2}\alpha\cos\alpha\\
+&=2\cos^{3}\alpha-\cos\alpha-2(1-\cos^{2}\alpha)\cos\alpha\\
+&=4\cos^{3}\alpha-3\cos\alpha.
+\end{aligned}\]
+
+\zxswsec{第五节\quad 半角的三角函数}
+
+这一节我们主要研究半角的三角函数，即角 $\dfrac{\alpha}{2}$ 的三角函数。
+
+\zxswsub{一\quad 角 $\dfrac{\alpha}{2}$ 的正弦和余弦的图象}
+
+\zxswsub{1. 函数 $\rho=\sin\dfrac{\alpha}{2}$ 的图象}
+
+先给出角 $\alpha$ 的一系列值：$0^{\circ}$，$30^{\circ}$，$45^{\circ}$，…；从而得到角 $\dfrac{\alpha}{2}$ 的一系列值：$0^{\circ}$，$15^{\circ}$，$22^{\circ}30'$，…；再计算出极径 $\rho=\sin\dfrac{\alpha}{2}$ 的相应值：$0$，$\dfrac{\sqrt{2}}{4}(\sqrt{3}-1)$，$\dfrac{1}{2}\sqrt{2-\sqrt{2}}$，…。列出下表：
+
+\begin{zxswsmalltable}
+\fontsize{7.5bp}{12bp}\selectfont
+\begin{tabular}{c|cccccc}
+\hline
+$\alpha$ & $0^{\circ}$ & $30^{\circ}$ & $45^{\circ}$ & $60^{\circ}$ & $90^{\circ}$ & $120^{\circ}$ \\
+\hline
+$\dfrac{\alpha}{2}$ & $0^{\circ}$ & $15^{\circ}$ & $22^{\circ}30'$ & $30^{\circ}$ & $45^{\circ}$ & $60^{\circ}$ \\
+\hline
+$\rho$ & $0$ & $\dfrac{\sqrt{2}}{4}(\sqrt{3}-1)$ & $\dfrac{1}{2}\sqrt{2-\sqrt{2}}$ & $\dfrac{1}{2}$ & $\dfrac{\sqrt{2}}{2}$ & $\dfrac{\sqrt{3}}{2}$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+\begin{zxswsmalltable}
+\fontsize{7.5bp}{12bp}\selectfont
+\begin{tabular}{c|ccccc}
+\hline
+$\alpha$ & $180^{\circ}$ & $240^{\circ}$ & $270^{\circ}$ & $300^{\circ}$ & $360^{\circ}$ \\
+\hline
+$\dfrac{\alpha}{2}$ & $90^{\circ}$ & $120^{\circ}$ & $135^{\circ}$ & $150^{\circ}$ & $180^{\circ}$ \\
+\hline
+$\rho$ & $1$ & $\dfrac{\sqrt{3}}{2}$ & $\dfrac{\sqrt{2}}{2}$ & $\dfrac{1}{2}$ & $0$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+因为函数 $\rho=\sin\dfrac{\alpha}{2}$ 的周期是 $4\pi$，且它是奇函数，其图象关于通过极点且垂直于极轴的直线对称，因此，上表只列 $0^{\circ}$—$360^{\circ}$ 的值。在平面上作出满足极坐标 $(0,\ 0^{\circ})$，$\left(\dfrac{\sqrt{2}}{4}(\sqrt{3}-1),\ 15^{\circ}\right)$，… 的点，再用一条平滑的曲线把这些点顺次连接起来，就得到如图 2.16 所示的函数 $\rho=\sin\dfrac{\alpha}{2}$ 的图象。
+
+\zxswfig{0.52}{figures/p0076_220_250.png}{图 2.16}
+
+函数 $\rho=\sin\dfrac{\alpha}{2}$ 的图象也可以用图 2.16 所示的几何方法作出：当角 $\alpha$ 变化时，在它的终边上顺次截取相应的极径 $\rho=\sin\dfrac{\alpha}{2}$，并使它们的正负一致，再用一条平滑的曲线顺次连结这些截点，则可得到函数 $\rho=\sin\dfrac{\alpha}{2}$ 的图象。
+
+\zxswsub{2. 函数 $\rho=\cos\dfrac{\alpha}{2}$ 的图象}
+
+类似于函数 $\rho=\sin\dfrac{\alpha}{2}$ 的图象的作法，我们可以作出函数 $\rho=\cos\dfrac{\alpha}{2}$ 的图象，如图 2.17 所示。
+
+\zxswfig{0.52}{figures/p0077_223_031.png}{图 2.17}
+
+\zxswsub{二\quad 半角公式}
+
+所谓半角公式，就是用角 $\alpha$ 的三角函数表示角 $\dfrac{\alpha}{2}$ 的三角函数的公式。
+
+在公式 $C_{2\alpha}$ 中将自变量 $\alpha$ 换成 $\dfrac{\alpha}{2}$，则
+\[\cos^{2}\frac{\alpha}{2}-\sin^{2}\frac{\alpha}{2}=\cos\alpha,\]
+与恒等式
+\[\cos^{2}\frac{\alpha}{2}+\sin^{2}\frac{\alpha}{2}=1,\]
+联立成方程组。解出 $\cos\dfrac{\alpha}{2}$ 和 $\sin\dfrac{\alpha}{2}$，有
+\[\cos\frac{\alpha}{2}=\pm\sqrt{\frac{1+\cos\alpha}{2}},\tag{$C_{\alpha/2}$}\]
+\[\sin\frac{\alpha}{2}=\pm\sqrt{\frac{1-\cos\alpha}{2}}.\tag{$S_{\alpha/2}$}\]
+由公式 $C_{\alpha/2}$ 和 $S_{\alpha/2}$ 容易求得：
+\[\tg\frac{\alpha}{2}=\pm\sqrt{\frac{1-\cos\alpha}{1+\cos\alpha}},\tag{$T_{\alpha/2}$}\]
+\[\ctg\frac{\alpha}{2}=\pm\sqrt{\frac{1+\cos\alpha}{1-\cos\alpha}}.\tag{$T'_{\alpha/2}$}\]
+根号前的符号由角 $\dfrac{\alpha}{2}$ 所在的象限确定。
+
+例 1\quad 证明
+
+(1) $\tg\dfrac{\alpha}{2}=\dfrac{\sin\alpha}{1+\cos\alpha}=\dfrac{1-\cos\alpha}{\sin\alpha}$；
+
+(2) $\ctg\dfrac{\alpha}{2}=\dfrac{1+\cos\alpha}{\sin\alpha}=\dfrac{\sin\alpha}{1-\cos\alpha}$。
+
+证明
+
+(1) $\tg\dfrac{\alpha}{2}=\dfrac{\sin\dfrac{\alpha}{2}}{\cos\dfrac{\alpha}{2}}=\dfrac{2\sin\dfrac{\alpha}{2}\cos\dfrac{\alpha}{2}}{2\cos^{2}\dfrac{\alpha}{2}}=\dfrac{\sin\alpha}{1+\cos\alpha}$；
+\[\tg\frac{\alpha}{2}=\frac{\sin\dfrac{\alpha}{2}}{\cos\dfrac{\alpha}{2}}=\frac{2\sin^{2}\dfrac{\alpha}{2}}{2\cos\dfrac{\alpha}{2}\sin\dfrac{\alpha}{2}}=\frac{1-\cos\alpha}{\sin\alpha}.\]
+
+(2) 根据公式 $\tg\alpha\cdot\ctg\alpha=1$，易证：
+\[\ctg\frac{\alpha}{2}=\frac{1+\cos\alpha}{\sin\alpha}=\frac{\sin\alpha}{1-\cos\alpha}.\]
+
+例 2\quad 化简
+\[\frac{1+\sin\theta-\cos\theta}{1+\sin\theta+\cos\theta}.\]
+解\quad $\dfrac{1+\sin\theta-\cos\theta}{1+\sin\theta+\cos\theta}=\dfrac{\dfrac{1-\cos\theta}{\sin\theta}+1}{\dfrac{1+\cos\theta}{\sin\theta}+1}$
+\[=\frac{\tg\dfrac{\theta}{2}+1}{\dfrac{1}{\tg\dfrac{\theta}{2}}+1}=\tg\frac{\theta}{2}.\]
+
+例 3\quad 设 $\dfrac{3}{2}\pi<\alpha<2\pi$，且 $\cos\alpha=\dfrac{5}{13}$，求 $\sin\dfrac{\alpha}{2}$、$\cos\dfrac{\alpha}{2}$ 和 $\tg\dfrac{\alpha}{2}$ 的值。
+
+解\quad 因为 $\dfrac{3}{2}\pi<\alpha<2\pi$，所以 $\dfrac{3}{4}\pi<\dfrac{\alpha}{2}<\pi$，因此 $\dfrac{\alpha}{2}$ 是第二象限的角。则
+\[\sin\frac{\alpha}{2}=+\sqrt{\frac{1-\cos\alpha}{2}}=\sqrt{\frac{1-\dfrac{5}{13}}{2}}=\frac{2}{\sqrt{13}};\]
+\[\cos\frac{\alpha}{2}=-\sqrt{\frac{1+\cos\alpha}{2}}=-\sqrt{\frac{1+\dfrac{5}{13}}{2}}=-\frac{3}{\sqrt{13}};\]
+\[\tg\frac{\alpha}{2}=\frac{\sin\dfrac{\alpha}{2}}{\cos\dfrac{\alpha}{2}}=-\frac{2}{3}.\]
+
+例 4\quad 求证
+\[\sin^{4}\alpha=\frac{3}{8}-\frac{1}{2}\cos 2\alpha+\frac{1}{8}\cos 4\alpha.\]
+证明\quad $\sin^{4}\alpha=(\sin^{2}\alpha)^{2}=\dfrac{1}{4}(1-2\cos 2\alpha+\cos^{2}2\alpha)$
+\[=\frac{3}{8}-\frac{1}{2}\cos 2\alpha+\frac{1}{8}\cos 4\alpha.\]
+
+\zxswsec{第六节\quad 三角函数的积化和差的公式}
+
+在三角函数的计算和化简中，经常需要把积化为和差的形式。现在，我们来建立三角函数的积化和差公式。
+
+[定理]\quad 对于任意的角 $\alpha$ 和 $\beta$，均有
+\[\sin\alpha\cos\beta=\frac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)],\tag{$S\cdot C$}\]
+\[\cos\alpha\sin\beta=\frac{1}{2}[\sin(\alpha+\beta)-\sin(\alpha-\beta)],\tag{$C\cdot S$}\]
+\[\cos\alpha\cos\beta=\frac{1}{2}[\cos(\alpha+\beta)+\cos(\alpha-\beta)],\tag{$C\cdot C$}\]
+\[\sin\alpha\sin\beta=-\frac{1}{2}[\cos(\alpha+\beta)-\cos(\alpha-\beta)],\tag{$S\cdot S$}\]
+成立。
+
+证明\quad 第一种方法：
+
+将公式 $\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta$，
+\[\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta,\]
+相加、减，得 $\sin(\alpha+\beta)+\sin(\alpha-\beta)=2\sin\alpha\cos\beta$，
+\[\sin(\alpha+\beta)-\sin(\alpha-\beta)=2\cos\alpha\sin\beta.\]
+
+将公式 $\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta$，
+\[\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta,\]
+相加、减，得
+\[\begin{gathered}
+\cos(\alpha+\beta)+\cos(\alpha-\beta)=2\cos\alpha\cos\beta,\\
+\cos(\alpha+\beta)-\cos(\alpha-\beta)=-2\sin\alpha\sin\beta.
+\end{gathered}\]
+于是
+\[\begin{gathered}
+\sin\alpha\cos\beta=\frac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)],\\
+\cos\alpha\sin\beta=\frac{1}{2}[\sin(\alpha+\beta)-\sin(\alpha-\beta)],\\
+\cos\alpha\cos\beta=\frac{1}{2}[\cos(\alpha+\beta)+\cos(\alpha-\beta)],\\
+\sin\alpha\sin\beta=-\frac{1}{2}[\cos(\alpha+\beta)-\cos(\alpha-\beta)].
+\end{gathered}\]
+
+第二种方法：
+
+因为正弦和余弦的周期均为 $2\pi$，不失一般性，不妨设 $0\leqslant\alpha,\ \beta<2\pi$。如图 2.18 所示，设 $M$、$M_{1}$ 和 $M_{2}$ 分别是角 $\alpha$、$\alpha-\beta$ 和角 $\alpha+\beta$ 的正弦点，则
+\[\begin{gathered}
+|OM|=OM=\sin\alpha,\\
+|OM_{1}|=OM_{1}=\sin(\alpha-\beta),\\
+|OM_{2}|=OM_{2}=\sin(\alpha+\beta).
+\end{gathered}\]
+由第三节引理 2，有
+\[\begin{gathered}
+|M_{1}M_{2}|=M_{1}M_{2}=\sin 2\beta,\\
+|MM_{1}|=MM_{1}=\sin\beta,\\
+|MM_{2}|=MM_{2}=\sin\beta.
+\end{gathered}\]
+根据托勒密定理，有
+\[|OM|\cdot|M_{1}M_{2}|=|OM_{2}|\cdot|MM_{1}|+|OM_{1}|\cdot|MM_{2}|,\]
+于是 $\sin\alpha\sin 2\beta=\sin\beta\sin(\alpha+\beta)+\sin\beta\sin(\alpha-\beta)$，
+\[2\sin\alpha\cos\beta\sin\beta=\sin\beta\sin(\alpha+\beta)+\sin\beta\sin(\alpha-\beta).\]
+故 $\sin\alpha\cos\beta=\dfrac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)]$。
+
+\zxswfig{0.48}{figures/p0081_213_496.png}{图 2.18}
+
+上面我们对角 $\alpha$ 和 $\beta$ 按图 2.18 的分布证明了公式 ($S\cdot C$) 的正确性。
+
+事实上，角 $\alpha$ 和 $\beta$ 的终边分布有下列 10 种情况：
+
+(I, I)，(I, II)，(I, III)，(I, IV)，(II, II)，(II, III)，(II, IV)，(III, III)，(III, IV)，(IV, IV)。因此，对任意的角 $\alpha$ 和 $\beta$，都可以类似地加以证明。
+
+例如，如图 2.19 所示，设 $M$、$M_{1}$ 和 $M_{2}$ 分别是角 $\alpha$、$\alpha-\beta$ 和 $\alpha+\beta$ 的正弦点。则
+\[\begin{gathered}
+|OM|=OM=\sin\alpha,\\
+|OM_{1}|=-OM_{1}=-\sin(\alpha-\beta),\\
+|OM_{2}|=-OM_{2}=-\sin(\alpha+\beta).
+\end{gathered}\]
+因为 $\angle M_{1}OM_{2}=2\beta-2\pi$，$\angle M_{1}OM=\angle MOM_{2}=\dfrac{1}{2}\angle M_{1}OM_{2}=\beta-\pi$。
+
+由第三节引理 2，有
+\[\begin{gathered}
+|M_{1}M_{2}|=-M_{1}M_{2}=-\sin(2\beta-2\pi)=\sin 2\beta,\\
+|MM_{1}|=+MM_{1}=+\sin(\beta-\pi)=-\sin\beta,\\
+|MM_{2}|=+MM_{2}=+\sin(\beta-\pi)=-\sin\beta.
+\end{gathered}\]
+再根据托勒密定理，有
+\[|OM|\cdot|M_{1}M_{2}|=|OM_{2}|\cdot|MM_{1}|+|OM_{1}|\cdot|MM_{2}|\]
+于是 $\sin\alpha\sin 2\beta=\sin\beta\sin(\alpha+\beta)+\sin\beta\sin(\alpha-\beta)$。
+
+故 $\sin\alpha\cos\beta=\dfrac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)]$。
+
+这就证明了公式 ($S\cdot C$)。当把角 $\alpha$ 和 $\beta$ 的位置调换时，就得到公式 ($C\cdot S$)：
+\[\cos\alpha\sin\beta=\frac{1}{2}[\sin(\alpha+\beta)-\sin(\alpha-\beta)].\]
+
+\zxswfig{0.36}{figures/p0083_528_036.png}{图 2.19}
+
+对于任意取定的角 $\beta$，$\cos\beta$ 是常数。如图 2.20 所示，若将函数 $\rho=\sin\alpha$、$\rho=\sin(\alpha-\beta)$ 和 $\rho=\sin(\alpha+\beta)$ 的图象作负旋转角 $\dfrac{\pi}{2}$，则它们分别与函数 $\rho=\cos\alpha$、$\rho=\cos(\alpha-\beta)$ 和 $\rho=\cos(\alpha+\beta)$ 的图象重合。根据图形变换 (5)，公式 ($S\cdot C$) 变为：
+\[\begin{aligned}
+&\sin\left(-\frac{\pi}{2}+\alpha\right)\cos\beta\\
+=\,&\frac{1}{2}\left[\sin\left(-\frac{\pi}{2}+\alpha+\beta\right)\right.\\
+&\left.+\sin\left(-\frac{\pi}{2}+\alpha-\beta\right)\right],
+\end{aligned}\]
+故 $\cos\alpha\cos\beta=\dfrac{1}{2}[\cos(\alpha+\beta)+\cos(\alpha-\beta)]$。
+
+由角 $\beta$ 的任意性，这就证明了公式 ($C\cdot C$)。
+
+\zxswfig{0.56}{figures/p0083_193_565.png}{图 2.20}
+
+对于任意取定的角 $\beta$，$\sin\beta$ 是常数。如图 2.21 所示，若将函数 $\rho=\cos\alpha$、$\rho=\sin(\alpha+\beta)$ 和 $\rho=-\sin(\alpha-\beta)$ 的图象作正旋转角 $\dfrac{\pi}{2}$，则它们分别与函数 $\rho=\sin\alpha$、$\rho=-\cos(\alpha+\beta)$ 和 $\rho=\cos(\alpha-\beta)$ 的图象重合。根据图形变换 (5)，公式 ($C\cdot S$) 变为
+\[\begin{aligned}
+\cos\left(-\frac{\pi}{2}+\alpha\right)\sin\beta
+=\frac{1}{2}\Bigl[&\sin\left(-\frac{\pi}{2}+\alpha+\beta\right)\\
+&-\sin\left(-\frac{\pi}{2}+\alpha-\beta\right)\Bigr],
+\end{aligned}\]
+故 $\sin\alpha\sin\beta=-\dfrac{1}{2}[\cos(\alpha+\beta)-\cos(\alpha-\beta)]$。
+
+由角 $\beta$ 的任意性，这就证明了公式 ($S\cdot S$)。
+
+\zxswfig{0.54}{figures/p0084_193_257.png}{图 2.21}
+
+第一个证明说明积化和差公式是加法定理的推论，第二个证明利用了几何推理的方法和诱导公式，并且 $\sin 2\beta=2\sin\beta\cos\beta$ 也可以用几何推理证明，因而加法定理可以作为积化和差公式的推论。事实上，若 ($S\cdot C$)$+$($C\cdot S$)，有
+\[\sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta,\]
+若 ($S\cdot C$)$-$($C\cdot S$)，有
+\[\sin(\alpha-\beta)=\sin\alpha\cos\beta-\cos\alpha\sin\beta,\]
+若 ($C\cdot C$)$+$($S\cdot S$)，有
+\[\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta,\]
+若 ($C\cdot C$)$-$($S\cdot S$)，有
+\[\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\]
+这也是加法定理的证明。
+
+例 1\quad 求 $\sin\dfrac{\pi}{12}\cos\dfrac{5}{12}\pi$ 的值。
+
+解\quad $\sin\dfrac{\pi}{12}\cos\dfrac{5}{12}\pi$
+\[\begin{aligned}
+&=\frac{1}{2}\left[\sin\left(\frac{\pi}{12}+\frac{5}{12}\pi\right)+\sin\left(\frac{\pi}{12}-\frac{5}{12}\pi\right)\right]\\
+&=\frac{1}{2}\left[\sin\frac{\pi}{2}+\sin\left(-\frac{\pi}{3}\right)\right]=\frac{1}{2}\left(1-\frac{\sqrt{3}}{2}\right).
+\end{aligned}\]
+
+例 2\quad 化简
+\[\begin{gathered}
+\cos(\alpha+\beta)\cos(\alpha-\beta)-\cos(\beta+\gamma)\cos(\beta-\gamma)\\
++\cos(\alpha+\gamma)\cos(\alpha-\gamma).
+\end{gathered}\]
+解\quad 因为
+\[\begin{gathered}
+\cos(\alpha+\beta)\cos(\alpha-\beta)=\frac{1}{2}(\cos 2\alpha+\cos 2\beta),\\
+-\cos(\beta+\gamma)\cos(\beta-\gamma)=-\frac{1}{2}(\cos 2\beta+\cos 2\gamma),\\
+\cos(\alpha+\gamma)\cos(\alpha-\gamma)=\frac{1}{2}(\cos 2\alpha+\cos 2\gamma),
+\end{gathered}\]
+\zxswerrata{所示}{原书误植为“所示”，应为“所以”。}
+\[\begin{gathered}
+\cos(\alpha+\beta)\cos(\alpha-\beta)-\cos(\beta+\gamma)\cos(\beta-\gamma)\\
++\cos(\alpha+\gamma)\cos(\alpha-\gamma)=\cos 2\alpha.
+\end{gathered}\]
+
+例 3\quad 求证
+\[\sin(\alpha+\beta)\sin(\alpha-\beta)=\sin^{2}\alpha-\sin^{2}\beta.\]
+证明\quad $\sin(\alpha+\beta)\sin(\alpha-\beta)$
+% <<<PART_END>>>

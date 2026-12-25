@@ -1,0 +1,139 @@
+% PART_START_P1
+% <<<PART_START>>> PDF p1
+\definecolor{zxswcovNavy12}{HTML}{183153}
+\definecolor{zxswcovPanel12}{HTML}{214166}
+\definecolor{zxswcovCoral12}{HTML}{E05A47}
+\definecolor{zxswcovCream12}{HTML}{F6EFE2}
+\definecolor{zxswcovGold12}{HTML}{D9A84E}
+\definecolor{zxswcovMute12}{HTML}{9BB2CE}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      % 深海军蓝底与复古双线金框
+      \fill[zxswcovNavy12] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovGold12, line width=1pt] (16,16) rectangle (352.5,505.57);
+      \draw[zxswcovGold12, line width=0.4pt] (20.5,20.5) rectangle (348,501.07);
+
+      % 丛书名与拼音
+      \draw[zxswcovGold12, line width=0.8pt] (46,478) -- (96,478);
+      \draw[zxswcovGold12, line width=0.8pt] (272.5,478) -- (322.5,478);
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovCream12] at (184.25,478)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \node[font=\sffamily\fontsize{7.2bp}{10bp}\selectfont, text=zxswcovMute12] at (184.25,457)
+        {Z H O N G X U E S H E N G \quad W E N K U};
+
+      % 书名上方菱形小饰
+      \draw[zxswcovGold12, line width=0.7pt] (140,435) -- (173,435);
+      \draw[zxswcovGold12, line width=0.7pt] (195.5,435) -- (228.5,435);
+      \fill[zxswcovGold12] (184.25,439) -- (188.25,435) -- (184.25,431) -- (180.25,435) -- cycle;
+
+      % 书名与作者
+      \node[font=\heiti\bfseries\fontsize{32bp}{38bp}\selectfont, text=zxswcovCream12] at (184.25,397)
+        {奇\hspace{5bp}数\hspace{5bp}和\hspace{5bp}偶\hspace{5bp}数};
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovCream12] at (184.25,355)
+        {常庚哲\hspace{20bp}苏\hspace{4bp}淳};
+
+      % 主题图版：7x7 奇偶交错点阵（呼应本书例1与奇偶分类思想）
+      \fill[zxswcovPanel12] (84.25,120) rectangle (284.25,320);
+      \draw[zxswcovGold12, line width=0.8pt] (84.25,120) rectangle (284.25,320);
+      \draw[zxswcovGold12, opacity=0.45, line width=0.4pt] (89.25,125) rectangle (279.25,315);
+
+      % 底纹细格线
+      \begin{scope}[draw=zxswcovCream12, opacity=0.16, line width=0.4pt]
+        \foreach \k in {0,...,6} {
+          \draw ({116.75},{220+(\k-3)*22.5}) -- ({251.75},{220+(\k-3)*22.5});
+          \draw ({184.25+(\k-3)*22.5},{152.5}) -- ({184.25+(\k-3)*22.5},{287.5});
+        }
+      \end{scope}
+
+      % 25 个实心珊瑚圆（奇）与 24 个空心象牙圆（偶）
+      \foreach \i in {0,...,6} {
+        \foreach \j in {0,...,6} {
+          \pgfmathtruncatemacro{\parity}{mod(\i+\j,2)}
+          \ifnum\parity=0
+            \fill[zxswcovCoral12] ({184.25+(\i-3)*22.5},{220+(\j-3)*22.5}) circle (7bp);
+          \else
+            \fill[zxswcovPanel12] ({184.25+(\i-3)*22.5},{220+(\j-3)*22.5}) circle (7.6bp);
+            \draw[zxswcovCream12, line width=1.15bp] ({184.25+(\i-3)*22.5},{220+(\j-3)*22.5}) circle (7bp);
+          \fi
+        }
+      }
+
+      % 图例：$2n+1$ 与 $2n$
+      \fill[zxswcovCoral12] (117,96) circle (5.2bp);
+      \node[anchor=west, font=\fontsize{11bp}{14bp}\selectfont, text=zxswcovCream12] at (127,96) {$2n+1$};
+      \fill[zxswcovNavy12] (213,96) circle (5.2bp);
+      \draw[zxswcovCream12, line width=1.1bp] (213,96) circle (5.2bp);
+      \node[anchor=west, font=\fontsize{11bp}{14bp}\selectfont, text=zxswcovCream12] at (223,96) {$2n$};
+
+      % 出版社
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont, text=zxswcovCream12] at (184.25,50)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{奇数和偶数}{常庚哲\quad 苏淳}{上海教育出版社}
+
+% 版权页（原书 PDF 第 2 页）
+\thispagestyle{empty}
+\begingroup
+\setlength{\parindent}{0pt}
+\vspace*{16mm}
+\begin{center}
+  {\heiti\fontsize{10bp}{18bp}\selectfont
+    责任编辑\quad 王文才\par
+    封面设计\quad 范一辛\par}
+\end{center}
+\vspace{24mm}
+\begin{center}
+  {\heiti\bfseries\fontsize{11bp}{16bp}\selectfont 中学生文库\quad 奇数和偶数\par}
+  \vspace{2mm}
+  {\zhsong\fontsize{10bp}{14bp}\selectfont 常庚哲\quad 苏淳\par}
+  \vspace{3mm}
+  {\rule{0.96\textwidth}{1.2pt}}\par
+  \vspace{4mm}
+  {\zhsong\fontsize{10bp}{15bp}\selectfont 上海教育出版社出版\par}
+  {\zhsong\fontsize{8.5bp}{13bp}\selectfont （上海永福路123号）\par}
+  \vspace{2.5mm}
+  {\kaishu\fontsize{9.5bp}{14bp}\selectfont 新华书店上海发行所发行\quad 江苏启东印刷厂印刷\par}
+  \vspace{2mm}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 开本 $787\times1092$ $1/32$\quad 印张 $2.875$\quad 插页 $2$\quad 字数 $58{,}000$\par}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 1986年8月第1版\quad 1986年8月第1次印刷\par}
+  {\fontsize{8.5bp}{13.5bp}\selectfont 印数 $1$—$13{,}900$ 本\par}
+  \vspace{4mm}
+  {\rule{0.96\textwidth}{1.2pt}}\par
+  \vspace{3mm}
+  {\heiti\fontsize{9bp}{14bp}\selectfont 统一书号：7150$\cdot$3704\qquad 定价：0.44元\par}
+\end{center}
+\endgroup
+
+\zxswfrontmatter
+
+\zxswfrontsec{写\quad 在\quad 前\quad 面}
+
+小学生都知道：$1, 3, 5, 7, \cdots$是奇数，$2, 4, 6, 8, \cdots$是偶数。全部整数可以分为两大类：奇数和偶数，凡是能被 $2$ 整除的是偶数，不能被 $2$ 整除的是奇数。
+
+奇数和偶数各自都有一些特殊性质。利用奇和偶的分类，利用它们的特殊性质，可以很方便、很迅速地求解一些数学问题，包括一些看上去比较难的题目。这本书的主旨就是向读者介绍“奇偶性分析”在解数学题中的作用。
+
+我们一直在努力，想使得这一本书的内容尽可能地浅显，让初中同学都能读得懂它的大部分。现在可以说，这一要求基本上是达到了，除了最后几节谈到组合数时需要一点点高中代数的知识而外，大部分内容是初中学生能完全接受的。除了少数几节，节与节之间的关联并不很大，读者既可以从头至尾地读下去，也可以只挑那些你所感兴趣的部分来读。
+
+在本书的最后三节里，我们介绍了数的二进位制最基本的概念。一方面，二进位制与奇数和偶数关系密切；更重要的是，它对电子计算机的产生有着关键的意义。在这三节中，利用二进位制来作奇偶性分析，有时是很简洁、明快的。
+
+本书没有介绍多少新的理论，只是通过大量的例子来展示解法的思路。这些例子，大多数来自国内、外数学竞赛题，但是我们只对其中的少数注明了出处。
+
+建议大家认真做一做书后的练习题。虽然这些题目做起来并不都很容易，但是只有通过自己的实践，才能把书上介绍的方法变成自己的得心应手的工具。
+
+感谢我们的同事、数学系副教授单墫博士的建议，这些建议使本书增色不少。
+
+\zxswsignature{作\quad 者\\1985年11月于\\中国科学技术大学}
+
+\makezxswtoc
+\zxswmainmatter
+
+% <<<PART_END>>> PDF p5
+% PART_END_P5

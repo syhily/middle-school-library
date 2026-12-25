@@ -1,0 +1,747 @@
+% <<<PART_START>>> book=29 part=part_02 pdf=29-55
+从而有
+\[ V=1, \]
+又第一式与第二式相减，得
+\[ y_3=y_1, \]
+从而又知道
+\[ y_2=1-2y_1 \geqslant 0, \]
+即必须
+\[ y_1 \leqslant \frac{1}{2}. \]
+可是
+\[ y_1+y_2+y_3 \leqslant \frac{1}{2}+y_2+\frac{1}{2}=1, \]
+即
+\[ 1 \leqslant 1+y_2 \leqslant 1, \]
+所以必须是
+\[ y_3=0. \]
+这就得到，局中人 I 的最优策略为
+\[ X^{*}=\left(\frac{1}{2},\ \frac{1}{2}\right), \]
+局中人 II 的最优策略是
+\[ Y^{*}=\left(\frac{1}{2},\ 0,\ \frac{1}{2}\right), \]
+对策的值
+\[ V=1. \]
+
+\zxswsec{四、一种求解的简便方法}
+
+对于矩阵对策，当赢得矩阵的阶数很大时，求解、求值都是一件很困难的事，有时甚至靠笔算是不可能的。这样，是否可以设法给出一个普遍的方法，简化所有的求解与求值过程呢？
+
+就一般对策而言，目前尚无更好的办法，甚至要找一个较好一点的普遍方法也是困难的。然而，对于具有某些特性的对策，简便的求值方法还是有的。下面通过一些实例，介绍对一些特殊情况的简便方法。
+
+[例 1] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 3 & 4 & 0 & 3 & 0 \\ 5 & 0 & 2 & 5 & 9 \\ 7 & 3 & 9 & 5 & 9 \\ 4 & 6 & 8 & 7 & 6 \\ 6 & 0 & 8 & 8 & 3 \end{pmatrix}, \]
+求对策 $\Gamma$ 的解与值。
+
+\textbf{解}\quad 由于 $A$ 的第四行比第一行的对应元素都大，说明在对策的过程中，局中人 I 不会采用策略 $\alpha_1$，这就可以看作是局中人 I 以概率为 $0$ 选取纯策略 $\alpha_1$。又由于 $A$ 的第三行比第二行的对应元素均大（或相等），因此又可以看作是局中人 I 以概率为 $0$ 选取纯策略 $\alpha_2$。这说明局中人 I 最多能用到 $\alpha_3$、$\alpha_4$、$\alpha_5$，因为他用这三个纯策略的任何一个收入都不会比用 $\alpha_1$、$\alpha_2$ 小，从而局中人 I 在任何情况下都不会去用 $\alpha_1$ 与 $\alpha_2$。所以只需考虑如下的矩阵就可以了：
+\[ A_1=\begin{pmatrix} 7 & 3 & 9 & 5 & 9 \\ 4 & 6 & 8 & 7 & 6 \\ 6 & 0 & 8 & 8 & 3 \end{pmatrix}. \]
+
+另一方面，从局中人 II 的利益来看，$\beta_3$ 是最不好的，肯定不能用。于是可看成是以概率为 $0$ 选取 $\beta_3$。而 $\beta_2$ 又比 $\beta_5$ 好，因此任何情况下局中人 II 都不会舍去 $\beta_2$ 而用 $\beta_5$。于是，又可以看作是局中人 II 以概率为 $0$ 选取 $\beta_5$。又由于 $\beta_2$ 还比 $\beta_4$ 好，因此同样可以看作以概率为 $0$ 选取 $\beta_4$。这样，问题归结为考虑如下的矩阵了：
+\[ A_2=\begin{pmatrix} 7 & 3 \\ 4 & 6 \\ 6 & 0 \end{pmatrix}. \]
+
+又，从 $A_2$ 来看，局中人 I 在任何情况下都不会用 $\alpha_5$。于是余下的只是看如下的矩阵了：
+\[ A_3=\begin{pmatrix} 7 & 3 \\ 4 & 6 \end{pmatrix}. \]
+
+这样，运用混合扩充的办法，求解以下两组不等式
+\[ 1^{\circ}\quad \begin{cases}
+7x_3+4x_4 \geqslant V, \\
+3x_3+6x_4 \geqslant V; \\
+x_3 \geqslant 0,\ x_4 \geqslant 0, \\
+x_3+x_4=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+7y_1+3y_2 \leqslant V, \\
+4y_1+6y_2 \leqslant V; \\
+y_1 \geqslant 0,\ y_2 \geqslant 0, \\
+y_1+y_2=1.
+\end{cases} \]
+
+当我们取等号时，由 $1^{\circ}$ 的两式相加，有
+\[ 10x_3+10x_4=2V, \]
+从而得到
+\[ V=5. \]
+相应的
+\[ x_3^{*}=\frac{1}{3},\quad x_4^{*}=\frac{2}{3}. \]
+同理，解 $2^{\circ}$ 可得到
+\[ y_1^{*}=\frac{1}{2},\quad y_2^{*}=\frac{1}{2}. \]
+于是，对策 $\Gamma$ 的解和值分别是：
+\[ X^{*}=\left(0,\ 0,\ \frac{1}{3},\ \frac{2}{3},\ 0\right), \]
+\[ Y^{*}=\left(\frac{1}{2},\ \frac{1}{2},\ 0,\ 0,\ 0\right); \]
+\[ V=5. \]
+
+[例 2] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 3 & 2 & 4 & 0 \\ 3 & 4 & 2 & 4 \\ 4 & 2 & 4 & 0 \\ 0 & 4 & 0 & 8 \end{pmatrix}, \]
+求对策 $\Gamma$ 的解与值。
+
+\textbf{解}\quad 由于第一行的对应元素都不超过第三行，因此，局中人 I 必然要用 $\alpha_3$ 代替 $\alpha_1$，于是考虑以下矩阵
+\[ A_1=\begin{pmatrix} 3 & 4 & 2 & 4 \\ 4 & 2 & 4 & 0 \\ 0 & 4 & 0 & 8 \end{pmatrix}. \]
+
+由于在 $A_1$ 中，第一列的对应元素都不小于第三列的对应元素，于是，局中人 II 必然不会采用 $\beta_1$，而用 $\beta_3$ 代替。所以转而考察如下矩阵：
+\[ A_2=\begin{pmatrix} 4 & 2 & 4 \\ 2 & 4 & 0 \\ 4 & 0 & 8 \end{pmatrix}. \]
+
+现在，解下列两个不等式组：
+\[ 1^{\circ}\quad \begin{cases}
+4x_2+2x_3+4x_4 \geqslant V, \\
+2x_2+4x_3 \geqslant V, \\
+4x_2 \quad\ +8x_4 \geqslant V; \\
+x_i \geqslant 0, \\
+x_2+x_3+x_4=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+4y_2+2y_3+4y_4 \leqslant V, \\
+2y_2+4y_3 \leqslant V, \\
+4y_2 \quad\ +8y_4 \leqslant V; \\
+y_j \geqslant 0, \\
+y_2+y_3+y_4=1.
+\end{cases} \]
+
+我们先取等号，由于 $1^{\circ}$ 中的第二式与第三式之和为
+\[ 6x_2+4x_3+8x_4=2V, \]
+即
+\[ 3x_2+2x_3+4x_4=V. \]
+上式与 $1^{\circ}$ 中的第一式比较，得
+\[ x_2=0. \]
+所以
+\[ 4x_3=V,\quad 8x_4=V. \]
+故
+\[ x_3=2x_4. \]
+从而有
+\[ x_3^{*}=\frac{2}{3},\quad x_4^{*}=\frac{1}{3}. \]
+于是有
+\[ X^{*}=\left(0,\ 0,\ \frac{2}{3},\ \frac{1}{3}\right). \]
+同理，也有
+\[ Y^{*}=\left(0,\ 0,\ \frac{2}{3},\ \frac{1}{3}\right). \]
+对策的值为：
+\[ V=\frac{8}{3}. \]
+
+[例 3] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 1 & 0 & 3 & 4 \\ -1 & 4 & 0 & 1 \\ 2 & 2 & 2 & 3 \\ 0 & 4 & 1 & 1 \end{pmatrix}, \]
+求其最优策略及值。
+
+\textbf{解}\quad 对 $A$ 来说，由于第四列的元素比第一列及第三列的对应元素都大，因此，对局中人 II 来说，肯定不会采用 $\beta_4$ 的。进一步，也可肯定局中人 II 不会采用 $\beta_3$ 的，因 $\beta_1$ 代替 $\beta_3$ 与 $\beta_4$，会取得好的结果。于是，余下来就是考虑以下的矩阵了：
+\[ A_2=\begin{pmatrix} 1 & 0 \\ -1 & 4 \\ 2 & 2 \\ 0 & 4 \end{pmatrix}. \]
+
+又，从 $A_2$ 中可以看出，局中人 I 不会采用 $\alpha_1$，而代替 $\alpha_1$ 的是 $\alpha_3$；而 $\alpha_2$ 又必然会被 $\alpha_4$ 所代替。因此，余下来就是只考虑以下的矩阵：
+\[ A_3=\begin{pmatrix} 2 & 2 \\ 0 & 4 \end{pmatrix}. \]
+
+又由 $A_3$ 可以看出，局中人 II 必然要用 $\beta_1$，而不用 $\beta_2$。从而，余下的只是以下的矩阵
+\[ A_4=\begin{pmatrix} 2 \\ 0 \end{pmatrix}. \]
+
+再从 $A_4$ 又可以看出来，局中人 I 会用 $\alpha_3$，而不去用 $\alpha_4$。这样，最后就找到了最优策略是
+\[ X^{*}=(0,\ 0,\ 1,\ 0), \]
+\[ Y^{*}=(1,\ 0,\ 0,\ 0). \]
+对策的值
+\[ V=2. \]
+
+这个例子表明，先前讲的纯策略不扩充时的解，只是扩充后的一个特例，只不过是以概率为 $1$ 而取得了那个纯策略，以概率为 $0$ 选取其他的纯策略。
+
+以下再介绍一种方法。
+
+在一个矩阵对策中，把矩阵的元素普遍加上一个数，可使得对策的解不变，只是值增了一个数。我们还是通过一个例子来加以说明。
+
+[例 4] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 1 & -1 & -1 \\ -1 & -1 & 3 \\ -1 & 2 & -1 \end{pmatrix}, \]
+求对策的解与值。
+
+\textbf{解}\quad 按前述方法，就得解如下的两不等式组：
+\[ 1^{\circ}\quad \begin{cases}
+x_1-x_2-x_3 \geqslant V, \\
+-x_1-x_2+2x_3 \geqslant V, \\
+-x_1+3x_2-x_3 \geqslant V; \\
+x_i \geqslant 0, \\
+x_1+x_2+x_3=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+y_1-y_2-y_3 \leqslant V, \\
+-y_1-y_2+3y_3 \leqslant V, \\
+-y_1+2y_2-y_3 \leqslant V; \\
+y_j \geqslant 0, \\
+y_1+y_2+y_3=1.
+\end{cases} \]
+
+由这两组不等式，我们取等号，可解得
+\[ x_1=\frac{6}{13},\quad x_2=\frac{3}{13},\quad x_3=\frac{4}{13}, \]
+\[ y_1=\frac{6}{13},\quad y_2=\frac{4}{13},\quad y_3=\frac{3}{13}, \]
+\[ V=-\frac{1}{13}. \]
+
+如果把这一问题换成另一问题，考虑另一个矩阵对策 $\Gamma^{*}$，其赢得矩阵为
+\[ A=\begin{pmatrix} 2 & 0 & 0 \\ 0 & 0 & 4 \\ 0 & 3 & 0 \end{pmatrix}. \]
+
+这时，解如下的两不等式组
+\[ 1^{\circ}\quad \begin{cases}
+2x_1 \geqslant V, \\
+4x_2 \geqslant V, \\
+3x_3 \geqslant V; \\
+x_i \geqslant 0, \\
+x_1+x_2+x_3=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+2y_1 \leqslant V, \\
+3y_2 \leqslant V, \\
+4y_3 \leqslant V; \\
+y_j \geqslant 0, \\
+y_1+y_2+y_3=1.
+\end{cases} \]
+
+解这两组不等式，我们取等号，由 $1^{\circ}$ 有
+\[ 12x_1+12x_2+12x_3=6V+3V+4V, \]
+可知 $V=\dfrac{12}{13}$。于是很快就可解得
+\[ x_1=\frac{6}{13},\quad x_2=\frac{3}{13},\quad x_3=\frac{4}{13}, \]
+\[ y_1=\frac{6}{13},\quad y_2=\frac{4}{13},\quad y_3=\frac{3}{13}, \]
+\[ V=\frac{12}{13}. \]
+
+可以看到，这组解与先前那组解是完全一样的，只是值差了一个 $1$。其实，后一个对策的矩阵与前一个矩阵之间的差别，在于把前面的矩阵的每个元素都加了 $1$。这就告诉我们，可以在矩阵的每一元素普遍加上一个数，用以简化计算。
+
+这一方法可以推广到一般情形，这就是下面的定理。
+
+\textbf{定理}\quad 给定两个矩阵对策：
+\[ \Gamma_1=\langle S_1,\ S_2,\ \mathrm{I},\ \mathrm{I};\ (a_{ij})\rangle, \]
+\[ \Gamma_2=\langle S_1,\ S_2,\ \mathrm{I},\ \mathrm{II};\ (a_{ij}+a)\rangle, \]
+其中 $a$ 是一个常数，则两个对策的解不变，其值相差一个 $a$，即
+\[ V_2=V_1+a, \]
+其中 $V_1$ 与 $V_2$ 分别是对策 $\Gamma_1$ 与 $\Gamma_2$ 的值。
+
+\textbf{证明}\quad 设给定 $\Gamma_1$ 的矩阵 $A_1$ 为
+\[ A_1=\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \cdots & \cdots & \cdots & \cdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \end{pmatrix}, \]
+对策 $\Gamma_2$ 的矩阵为
+\[ A_2=\begin{pmatrix} a_{11}+a & a_{12}+a & \cdots & a_{1n}+a \\ a_{21}+a & a_{22}+a & \cdots & a_{2n}+a \\ \cdots & \cdots & \cdots & \cdots \\ a_{m1}+a & a_{m2}+a & \cdots & a_{mn}+a \end{pmatrix}. \]
+于是，$E_2(X, Y)$ 有
+\[ \begin{aligned}
+E_2(X, Y) &= \sum_{i=1}^{m}\sum_{j=1}^{n}(a_{ij}+a)x_i y_j \\
+&= \sum_{i=1}^{m}\sum_{j=1}^{n}a_{ij}x_i y_j+\sum_{i=1}^{m}\sum_{j=1}^{n}a x_i y_j.
+\end{aligned} \]
+
+又因为有下式成立
+\[ \begin{aligned}
+\sum_{i=1}^{m}\sum_{j=1}^{n}ax_iy_j &= a\cdot\sum_{i=1}^{m}\left(\sum_{j=1}^{n}x_iy_j\right) \\
+&= a\cdot\sum_{i=1}^{m}\left(x_i\sum_{j=1}^{n}y_j\right) = a\cdot\sum_{i=1}^{m}x_i = a,
+\end{aligned} \]
+因此有
+\[ E_2(X, Y) = E_1(X, Y) + a. \]
+
+[例 5] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 3 & -2 & 4 \\ -1 & 4 & 2 \\ 2 & 2 & 6 \end{pmatrix}, \]
+求解及值。
+
+\textbf{解}\quad 对于 $A$ 来说，含有最多的元素是 $2$。于是，根据上定理，对 $A$ 的所有元素减去 $2$，即得
+\[ A_1=\begin{pmatrix} 1 & -4 & 2 \\ -3 & 2 & 0 \\ 0 & 0 & 4 \end{pmatrix}. \]
+从而转化为它的等价问题。对 $A_1$，只需解如下不等式组：
+\[ 1^{\circ}\quad \begin{cases}
+x_1-3x_2 \geqslant V_1, \\
+-4x_1+2x_2 \geqslant V_1, \\
+2x_1 \quad\ +4x_3 \geqslant V_1; \\
+x_i \geqslant 0, \\
+x_1+x_2+x_3=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+y_1-4y_2+2y_3 \leqslant V_1, \\
+-3y_1+2y_2 \quad\ \leqslant V_1, \\
+\qquad\qquad\ 4y_3 \leqslant V_1; \\
+y_j \geqslant 0, \\
+y_1+y_2+y_3=1.
+\end{cases} \]
+
+解这两组不等式，我们知道取等号是不行的，必须取如下的两组
+\[ 1^{\circ}\quad \begin{cases}
+x_1-3x_2 \quad\ =V_1, \\
+-4x_1+2x_2 =V_1, \\
+2x_1 \quad\ +4x_3 > V_1; \\
+x_i \geqslant 0, \\
+x_1+x_2+x_3=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+y_1-4y_2+2y_3 < V_1, \\
+-3y_1+2y_2 \quad\ \ =V_1, \\
+\qquad\qquad\ 4y_3 = V_1; \\
+y_j \geqslant 0, \\
+y_1+y_2+y_3=1.
+\end{cases} \]
+
+由 $1^{\circ}$ 与 $2^{\circ}$，当然有两个特定的解为
+\[ x_1=0,\quad y_3=0, \]
+于是问题变成了解如下的两个方程组
+\[ \begin{cases} -3x_2=V_1, \\ \quad 2x_2=V_1 \end{cases} \]
+与
+\[ \begin{cases} -3y_1+2y_2 = V_1, \\ \qquad\quad 4y_3=V_1. \end{cases} \]
+由 $4y_3=V_1$ 可知 $V_1=0$、$x_2=0$，所以有
+\[ x_3=1, \]
+以及
+\[ 3y_1=2y_2. \]
+所以又有
+\[ y_1=\frac{2}{5},\quad y_2=\frac{3}{5}. \]
+最后得到解为
+\[ x_1=0,\quad x_2=0,\quad x_3=1; \]
+\[ y_1=\frac{2}{5},\quad y_2=\frac{3}{5},\quad y_3=0. \]
+而值 $V$ 应当是
+\[ V_1+2=0+2=V, \]
+即对策的值为 $V=2$。
+
+[例 6] 给定一个矩阵对策 $\Gamma$，其赢得矩阵为
+\[ A=\begin{pmatrix} 1 & 2 & 3 \\ 3 & 1 & 2 \\ 2 & 3 & 1 \end{pmatrix}, \]
+求解及值。
+
+\textbf{解}\quad 可将 $A$ 变成
+\[ A_1=\begin{pmatrix} 0 & 1 & 2 \\ 2 & 0 & 1 \\ 1 & 2 & 0 \end{pmatrix}, \]
+解两不等式组：
+\[ 1^{\circ}\quad \begin{cases}
+2x_2+x_3 \geqslant V_1, \\
+x_1 \quad\ +2x_3 \geqslant V_1, \\
+2x_1+x_2 \quad\ \geqslant V_1; \\
+x_i \geqslant 0, \\
+x_1+x_2+x_3=1.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+y_1 \quad\ +2y_3 < V_1, \\
+2y_1 \quad\ +y_3 < V_1, \\
+y_1+2y_2 \quad\ < V_1; \\
+y_j \geqslant 0, \\
+y_1+y_2+y_3=1.
+\end{cases} \]
+
+我们先取等号。将 $1^{\circ}$ 的三个式子相加，可得 $V_1=1$。于是又可解出：
+\[ x_1=\frac{1}{3},\quad x_2=\frac{1}{3},\quad x_3=\frac{1}{3}. \]
+用同样的方法，又可得到
+\[ y_1=\frac{1}{3},\quad y_2=\frac{1}{3},\quad y_3=\frac{1}{3}. \]
+故有原来对策的值为
+\[ V=V_1+1=2. \]
+
+[例 7] 有两个乒乓球队，双方各自出三个队员，对甲队来说赢得情况是
+\[ \begin{pmatrix} 3 & 1 & 1 \\ 1 & 1 & 5 \\ 1 & 4 & 1 \end{pmatrix}, \]
+求这个对策的解。
+
+\textbf{解}\quad 对这个对策，可以考虑如下的矩阵
+\[ \begin{pmatrix} 2 & 0 & 0 \\ 0 & 0 & 4 \\ 0 & 3 & 0 \end{pmatrix}, \]
+解以下的两不等式组：
+\[ 1^{\circ}\quad \begin{cases}
+2x_1 \quad\ \qquad \geqslant V_1, \\
+\quad 4x_2 \quad\ \ \geqslant V_1, \\
+\qquad 3x_3 \geqslant V_1; \\
+x_1+x_2+x_3=1, \\
+x_1,\ x_2,\ x_3 \geqslant 0.
+\end{cases} \]
+\[ 2^{\circ}\quad \begin{cases}
+2y_1 \quad\ \qquad \leqslant V_1, \\
+\quad 3y_2 \quad\ \ \leqslant V_1, \\
+\qquad 4y_3 \leqslant V_1; \\
+y_1+y_2+y_3=1, \\
+y_1,\ y_2,\ y_3 \geqslant 0.
+\end{cases} \]
+
+由 $1^{\circ}$ 可知，当取等号时，有
+\[ x_1+x_2+x_3=\frac{V_1}{2}+\frac{V_1}{4}+\frac{V_1}{3}=1. \]
+从而解得：
+\[ V_1=\frac{12}{13}, \]
+\[ x_1=\frac{6}{13},\quad x_2=\frac{3}{13},\quad x_3=\frac{4}{13}. \]
+同理，可求得
+\[ y_1=\frac{6}{13},\quad y_2=\frac{4}{13},\quad y_3=\frac{3}{13}. \]
+所以，最优解为
+\[ X^{*}=\left(\frac{6}{13},\ \frac{3}{13},\ \frac{4}{13}\right), \]
+\[ Y^{*}=\left(\frac{6}{13},\ \frac{4}{13},\ \frac{3}{13}\right); \]
+对策的值为
+\[ V_1=\frac{12}{13}. \]
+再将 $1$ 加到 $V_1$ 上，则得原对策的值为
+\[ V=1+V_1=1+\frac{12}{13}=\frac{25}{13}. \]
+此解与第 $17$ 页例 $2$ 的结论完全一致，可见采用这方法可简化计算。
+
+\zxswsec{五、线性规划法}
+
+我们已经知道，对于扩充后的矩阵对策来说，求最优解就是去解下述两不等式组：
+\[ 1^{\circ}\quad \sum_{i=1}^{m}a_{ij}x_i \geqslant V,\ (j=1,\ 2,\ \cdots,\ n); \]
+\[ x_i \geqslant 0,\quad \sum_{i=1}^{m}x_i=1. \]
+\[ 2^{\circ}\quad \sum_{j=1}^{n}a_{ij}y_j \leqslant V,\ (i=1,\ 2,\ \cdots,\ m); \]
+\[ y_j \geqslant 0,\quad \sum_{j=1}^{n}y_j=1. \]
+
+这里的 $V$ 是：
+\[ V=\max_{X^{*}\in S_1^{*}}\ \min_{1 \leqslant j < n}\ \sum_{i=1}^{m}a_{ij}x_i, \]
+也有如下的
+\[ V=\min_{Y^{*}\in S_2^{*}}\ \max_{1 \leqslant i < m}\ \sum_{j=1}^{n}a_{ij}y_j. \]
+
+如果作如下的变换：对于 $1^{\circ}$ 来说，
+\[ x_i'=\frac{x_i}{V},\quad (i=1,\ 2,\ \cdots,\ m). \]
+于是，$1^{\circ}$ 就成为：
+\[ \sum_{i=1}^{m}a_{ij}x_i' \geqslant 1,\quad (j=1,\ 2,\ \cdots,\ n); \]
+\[ \sum_{i=1}^{m}x_i'=\frac{1}{V}, \]
+\[ x_i' \geqslant 0,\quad i=1,\ 2,\ \cdots,\ m. \]
+这样，就把问题归结为求一组满足约束条件：
+\[ 1^{\circ\prime}\quad \begin{aligned}
+&\sum_{i=1}^{m}a_{ij}x_i' \geqslant 1,\quad (j=1,\ 2,\ \cdots,\ n); \\
+&x_i' \geqslant 0\quad (i=1,\ 2,\ \cdots,\ m)
+\end{aligned} \]
+的解 $x_i^{*}(i=1,\ 2,\ \cdots,\ m)$，使得目标函数
+\[ S(X'^{*})=\sum_{i=1}^{m}x_i'^{*} \]
+达到最小。
+
+同样，对于局中人 II 来说，求最优策略问题可化为求满足约束条件：
+\[ 2^{\circ\prime}\quad \begin{aligned}
+&\sum_{j=1}^{n}a_{ij}y_j' \leqslant 1,\quad (i=1,\ 2,\ \cdots,\ m); \\
+&y_j' \geqslant 0\quad (j=1,\ 2,\ \cdots,\ n)
+\end{aligned} \]
+的一组解 $y_j'^{*}$，使得目标函数
+\[ S(Y'^{*})=\sum_{j=1}^{n}y_j'^{*} \]
+达到最大。这里
+\[ y_j'=\frac{y_j}{V},\quad (j=1,\ 2,\ \cdots,\ n); \]
+\[ V=\min_{Y\in S_2^{*}}\ \max_{1 \leqslant i < m}\ \sum_{j=1}^{n}a_{ij}y_j. \]
+我们知道，这就是线性规划的典型问题。
+
+[例 1] 给定矩阵对策的赢得矩阵是
+\[ A=\begin{pmatrix} 1 & 3 & 3 \\ 4 & 2 & 1 \\ 3 & 2 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 用刚才讲过的理论，把它化为以下的两个线性规划问题：
+\[ \text{i)}\quad \begin{cases}
+x_1'+4x_2'+3x_3' \geqslant 1, \\
+3x_1'+2x_2'+2x_3' \geqslant 1, \\
+3x_1'+x_2'+2x_3' \geqslant 1; \\
+x_i' \geqslant 0,\ i=1,\ 2,\ 3.
+\end{cases} \]
+解这一组不等式，使得目标函数
+\[ S(X'^{*})=x_1'^{*}+x_2'^{*}+x_3'^{*} \]
+达到极小。
+
+解 i)，得到一组解
+\[ x_1'^{*}=\frac{1}{7},\quad x_2'^{*}=0,\quad x_3'^{*}=\frac{2}{7}; \]
+\[ S(X'^{*})=\frac{1}{7}+0+\frac{2}{7}=\frac{3}{7}=\frac{1}{V}. \]
+所以对策的值是
+\[ V=\frac{7}{3}. \]
+又代回原式，求得
+\[ x_1^{*}=Vx_1'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ x_2^{*}=Vx_2'^{*}=\frac{7}{3}\times 0=0, \]
+\[ x_3^{*}=Vx_3'^{*}=\frac{7}{3}\cdot\frac{2}{7}=\frac{2}{3}. \]
+因此，局中人 I 的最优策略是
+\[ X^{*}=\left(\frac{1}{3},\ 0,\ \frac{2}{3}\right). \]
+
+同样，解另一组不等式
+\[ \text{ii)}\quad \begin{cases}
+y_1'+3y_2'+3y_3' \leqslant 1, \\
+4y_1'+2y_2'+y_3' \leqslant 1, \\
+3y_1'+2y_2'+2y_3' \leqslant 1; \\
+y_j' \geqslant 0,\ j=1,\ 2,\ 3.
+\end{cases} \]
+解得
+\[ y_1'^{*}=\frac{1}{7},\quad y_2'^{*}=\frac{1}{7},\quad y_3'^{*}=\frac{1}{7}. \]
+目标函数
+\[ S(Y'^{*})=\frac{1}{7}+\frac{1}{7}+\frac{1}{7}=\frac{3}{7}=\frac{1}{V}, \]
+所以有
+\[ V=\frac{7}{3}. \]
+又因为
+\[ y_1^{*}=V\cdot y_1'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ y_2^{*}=V\cdot y_2'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ y_3^{*}=V\cdot y_3'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+因此局中人 II 的最优策略为
+\[ Y^{*}=\left(\frac{1}{3},\ \frac{1}{3},\ \frac{1}{3}\right). \]
+综合上述结果，即知给定这个矩阵对策的解是
+\[ X^{*}=\left(\frac{1}{3},\ 0,\ \frac{2}{3}\right), \]
+\[ Y^{*}=\left(\frac{1}{3},\ \frac{1}{3},\ \frac{1}{3}\right). \]
+\[ V=E(X^{*},\ Y^{*})=\frac{7}{3}. \]
+
+\zxswsec{六、矩阵对策的图解法}
+
+这里，我们通过例题，介绍一种求矩阵对策最优策略的图解法。理论方面的证明，本书从略。
+
+[例 1] 给定一个矩阵对策 $\Gamma$，矩阵为
+\[ A=\begin{pmatrix} 2 & 3 & 12 \\ 9 & 10 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 假定局中人 I 采用的混合策略为
+\[ X=(x,\ 1-x),\ 0 \leqslant x \leqslant 1. \]
+于是，当局中人 II 采用 $\beta_1$ 时，局中人 I 的赢得是
+\[ 2x+9(1-x)=9-7x; \]
+如果局中人 II 采用 $\beta_2$ 时，局中人 I 的赢得是
+\[ 3x+10(1-x)=10-7x; \]
+如果局中人 II 采用 $\beta_3$ 时，局中人 I 的赢得是
+\[ 12x+2(1-x)=2+10x. \]
+现在，用所得的三个方程，于区间 $[0,\ 1]$ 上作出三条直线：
+
+\zxswfig{0.42}{figures/p0047_406_327.png}{}
+
+显然，对局中人 I 来说，他希望取到尽可能大的值。而在交点 $A_1$ 与 $A_2$ 处，显然 $A_2$ 处取到的 $V$ 比 $A_1$ 处要大。实际上，局中人 I 的最优策略是由以下方程组所得到：
+\[ \begin{cases} 9-7x=V, \\ 2+10x=V. \end{cases} \quad 0 \leqslant x \leqslant 1 \]
+解上方程组，得
+\[ x=\frac{7}{17},\quad V=6\frac{2}{17} \]
+于是，局中人 I 的最优策略是
+\[ X^{*}=\left(\frac{7}{17},\ \frac{10}{17}\right) \]
+
+对局中人 II 来说，由于 $\beta_1$ 对应的直线完全落于 $\beta_2$ 对应的直线之下，因此取 $\beta_2$ 的概率就是 $0$，即 $y_2=0$。所以，求局中人 II 的最优策略，可以由以下的矩阵中求得：
+\[ B=\begin{pmatrix} 2 & 12 \\ 9 & 2 \end{pmatrix}. \]
+在不等式组中，我们取等号，则有
+\[ 2y_1+12(1-y_1)=6\frac{2}{17}, \]
+\[ 0 \leqslant y_1 \leqslant 1. \]
+于是，求得
+\[ y_1=\frac{10}{17}. \]
+从而有
+\[ y_3=\frac{7}{17}. \]
+所以，局中人 II 的最优策略是
+\[ Y^{*}=\left(\frac{10}{17},\ 0,\ \frac{7}{17}\right). \]
+
+[例 2] 给定矩阵对策 $\Gamma$，矩阵为
+\[ A=\begin{pmatrix} 2 & 3 & 11 \\ 7 & 3 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 假定局中人 I 的混合策略为
+\[ X=(x,\ 1-x),\ 0 \leqslant x \leqslant 1. \]
+于是，当局中人 II 分别采取 $\beta_1$、$\beta_2$ 与 $\beta_3$ 时，局中人 I 的赢得分别是
+\[ 2x+7(1-x)=7-5x \geqslant V, \]
+\[ 3x+3(1-x)=3 \quad \geqslant V, \]
+\[ 11x+2(1-x)=2+9x \geqslant V; \]
+\[ 0 \leqslant x \leqslant 1. \]
+
+我们取等号，分别划出三条直线如下：
+
+\zxswfig{0.40}{figures/p0049_319_125.png}{}
+
+很快就得到
+\[ x \in \left[\frac{1}{9},\ \frac{4}{5}\right]. \]
+说明 $x$ 为 $\left[\dfrac{1}{9},\ \dfrac{4}{5}\right]$ 内任意点，都是局中人 I 的最优策略，即
+\[ X^{*}=(x,\ 1-x),\quad x \in \left[\frac{1}{9},\ \frac{4}{5}\right]. \]
+而局中人 II 的最优策略，应由下方程组求得：
+\[ \begin{cases}
+2y_1+3y_2+11(1-y_1-y_2) \leqslant 3, \\
+7y_1+3y_2+2(1-y_1-y_2) \leqslant 3.
+\end{cases} \]
+对此方程组取等号，可解得：
+\[ y_1=0,\quad y_2=\frac{31}{31}=1,\quad y_3=0. \]
+于是，局中人 II 的最优策略是
+\[ Y^{*}=(0,\ 1,\ 0). \]
+由于 $y_2=1$，可知有 $3\cdot 1 \leqslant V$，又由第一个方程组中的第 $2$ 个式子，可知 $3 \geqslant V$，于是对策的值 $V=3$。
+
+从刚才的两个例题可以看到，对于 $A_{2\times m}$ 的矩阵，方法是一样的。这里仅就 $A_{m\times 2}$ 或 $A_{2\times m}$ 的情况给出了说明，至于一般形式的 $A_{m\times n}$，这里不加讨论，因为高于三维空间的图是画不出的。
+
+\zxswsec{练\quad 习\quad 题}
+
+1. 求下列矩阵的 $\min\limits_{j}\max\limits_{i}a_{ij}$ 以及 $\max\limits_{i}\min\limits_{j}a_{ij}$：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 0 & 2 & 4 \\ 1 & 0 & 2 \\ 5 & 1 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 3 & 1 & 6 \\ 1 & 2 & 3 \\ 2 & 7 & 1 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 0 & 1 & 2 \\ 2 & 0 & 1 \\ 1 & 2 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 1 & -1 & 7 \\ 3 & -2 & 9 \\ 0 & 1 & 0 \end{pmatrix}.$
+\end{minipage}
+
+2. 求给定矩阵对策的最优策略与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 27 & 10 & 31 \\ 30 & 1 & 5 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 11 & 12 & 12 \\ 10 & 32 & 9 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 4 & 5 & 4 \\ 2 & 20 & 10 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} -6 & 2 & 0 & 19 \\ 4 & 4 & 3 & 5 \\ -5 & -3 & -1 & -6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(5)\quad $A=\begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 2 & 3 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(6)\quad $A=\begin{pmatrix} 1 & 3 \\ -2 & 6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(7)\quad $A=\begin{pmatrix} 3 & 6 & 2 & 4 \\ 2 & 9 & 1 & 1 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(8)\quad $A=\begin{pmatrix} 4 & 5 & 2 & 7 \\ 2 & 4 & 1 & 3 \end{pmatrix}.$
+\end{minipage}
+
+3. 假定要用某台机床加工大、中、小三种零件，每一种工件都有两道工序。现在要考虑如何进行加工，能使消耗费用最省？
+
+这个问题可以看成一个矩阵对策，假定局中人 I 是机床，局中人 II 是加工零件。局中人 I 有两个策略 $x_1$ 与 $x_2$：
+
+\hspace{2em}$x_1$：每一个工件两道工序都加工完后，再加工另一个工件；
+
+\hspace{2em}$x_2$：将所有工件的第一道工序都加工完，再加工所有工件的第二道工序。
+
+局中人 II 有三个策略：
+
+\hspace{2em}$y_1$：加工大工件；
+
+\hspace{2em}$y_2$：加工中等工件；
+
+\hspace{2em}$y_3$：加工小工件。
+
+按如下的矩阵表示 I 的赢得：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{cc} x_1 & x_2 \end{array} \\
+\begin{array}{c} y_1 \\ y_2 \\ y_3 \end{array} &
+\begin{pmatrix} -100 & -200 \\ -85 & -98 \\ -95 & -90 \end{pmatrix}
+\end{array}
+\]
+
+求这个对策的值并求最优策略。
+
+4. 设甲乙两国进行乒乓球团体赛，每队由三个人组成一个队参加比赛。甲的人员可组成 $4$ 个队，乙的人员可组成 $3$ 个队。根据以往的比赛记录，可知各种组成队法，相遇会反映在下面的矩阵里（代表甲的得分）：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{ccc} \text{第一队} & \text{第二队} & \text{第三队（乙）} \end{array} \\
+\begin{array}{c} \text{第 1 队} \\ \text{第 2 队} \\ \text{第 3 队} \\ \text{第 4 队} \end{array} &
+\left(\text{甲}\right)\begin{pmatrix} -6 & 1 & -8 \\ 3 & 2 & 4 \\ 9 & -1 & -9 \\ -3 & -1 & 6 \end{pmatrix}
+\end{array}
+\]
+问双方由哪个队上场是不冒风险的作法？
+
+5. 求给定矩阵对策在混合扩充后的最优策略和值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 0 & 1 & 2 \\ 2 & 0 & 1 \\ 1 & 2 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 0 & 5 & -4 \\ 3 & 9 & -6 \\ 3 & -1 & 2 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 2 & -2 & -2 \\ -2 & -2 & 6 \\ -2 & 4 & -2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 2 & 1 & -4 \\ 0 & -3 & 2 \\ 4 & 0 & 0 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(5)\quad $A=\begin{pmatrix} 10 & 0 & -8 \\ 18 & 6 & -12 \\ -2 & 6 & 4 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(6)\quad $A=\begin{pmatrix} 1 & 0 & 1 & 8 & 2 \\ 6 & 4 & 2 & 13 & 7 \\ 5 & 6 & 1 & 8 & 6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(7)\quad $A=\begin{pmatrix} 6 & 2 & 2 \\ 2 & 2 & 10 \\ 2 & 8 & 2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(8)\quad $A=\begin{pmatrix} 2 & 2 & 6 \\ 2 & 10 & 2 \\ 8 & 2 & 2 \end{pmatrix}.$
+\end{minipage}
+
+（注意：(7) 与 (8) 的解之间有何关系）
+
+6. 用简便方法，求给定矩阵对策的解与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} -1 & -1 & 2 & 2 & 5 \\ 1 & 8 & 4 & 4 & -1 \\ 8 & 8 & 4 & 6 & 3 \\ 7 & 5 & 6 & 3 & 6 \\ 7 & 2 & 7 & 5 & -1 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 4 & 8 & 6 & 0 \\ 8 & 4 & 6 & 8 \\ 4 & 8 & 8 & 0 \\ 8 & 0 & 0 & 16 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 1 & 7 & 4 \\ 6 & 2 & 6 \\ 5 & 1 & 6 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 0 & 4 & 1 & 3 \\ -1 & 3 & 0 & 2 \\ -1 & -1 & 4 & 1 \end{pmatrix}.$
+\end{minipage}
+
+7. 某厂加工一批控制柜，想在包装、发运上节省些时间。按往常情况下可有四种包装方法，分①②③④四种；运输上也有三种运输的方法，分①②③三种。由于包装的简易关系，运输的损坏程度，统计规律可见下表：
+
+\begin{center}
+\begin{tabular}{c|ccc}
+ & ① & ② & ③ \\ \hline
+① & $2$ & $3$ & $4$ \\
+② & $1$ & $-7$ & $-8$ \\
+③ & $-1$ & $16$ & $-9$ \\
+④ & $0$ & $-3$ & $5$
+\end{tabular}
+\end{center}
+
+有的人向调度提议采用③种包装法，希望能得到②种运输方法。可是调度没有采纳这种意见，而是采用了①的包装法。问①包装法好的理由何在？
+
+8. 证明下列各题：
+
+（1）如果给定对策的赢得矩阵为
+\[ A=\begin{pmatrix} 0 & 1 & 2 \\ -1 & 0 & 3 \\ -2 & -3 & 0 \end{pmatrix}, \]
+求证：$1^{\circ}$ 对策的值是 $0$；$2^{\circ}$ 如 $(X^{*},\ Y^{*})$ 是解，那么 $(Y^{*},\ X^{*})$ 也是其解。
+
+（2）把上题的结论推广到一般：如果赢得矩阵 $A$ 是主对角线为 $0$ 的反对称矩阵，即 $a_{ii}=0$，当 $i \neq j$ 时 $a_{ij}=-a_{ji}$，求证：$1^{\circ}$ 对策的值是 $0$；$2^{\circ}$ 如 $(X^{*},\ Y^{*})$ 是解，那么 $(Y^{*},\ X^{*})$ 也是其解。
+
+（3）给定两个对策，其赢得矩阵分别为 $A_{m\times n}=(a_{ij})$ 和 $B_{m\times n}=(ka_{ij})$，其中 $k>0$。证明：这两个对策具有相同的最优策略，且它们的值之间具有关系 $kV_A=V_B$。
+
+9. 用线性规划的方法，求下列矩阵对应的对策的解与值：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 8 & 2 & 4 \\ 2 & 6 & 6 \\ 6 & 4 & 4 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 0 & 2 & 2 \\ 3 & 0 & 1 \\ 2 & 1 & 1 \end{pmatrix}.$
+\end{minipage}
+
+10. 用图解法，求给定矩阵对策的解与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 2 & 3 & 11 \\ 7 & 5 & 2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 2 & 4 & 11 \\ 7 & 4 & 2 \end{pmatrix}.$
+\end{minipage}
+
+11. 证明下列各题：
+
+（1）给定一矩阵对策，其赢得矩阵为
+\[ A=\begin{pmatrix} a & 0 & 0 \\ 0 & b & 0 \\ 0 & 0 & c \end{pmatrix}, \]
+证明这一对策有解，且其解是唯一确定的；然后求出其解与值。其中 $a>b>c>0$。
+
+（2）给定一矩阵对策，其赢得矩阵为
+\[ A=\begin{pmatrix} a & 0 & 1 \\ 1 & a & 0 \\ 0 & 1 & a \end{pmatrix}, \]
+证明这一对策有唯一解。其中 $a>0$。
+
+（3）给定两个矩阵对策，其赢得矩阵分别为
+\[ A_1=\begin{pmatrix} a & 0 & 0 \\ 0 & a & 0 \\ 0 & 0 & a \end{pmatrix},\qquad A_2=\begin{pmatrix} 0 & a & 0 \\ 0 & 0 & a \\ a & 0 & 0 \end{pmatrix}, \]
+这两对策是否有相同的解？为什么？
+
+（4）一个 $m$ 阶方阵，它的每一行与每一列的元素都是由 $1$ 到 $m$ 的正整数组成的，这样的矩阵称为拉丁方阵。证明：如果一个矩阵对策的赢得矩阵为 $m$ 阶拉丁方阵时，这一对策的值就是 $V=\dfrac{m+1}{2}$。
+
+12. 设 $K$ 方用两个步兵营去夺取 $C$ 方的某个据点，每一个营都可以沿道路 $\mathrm{I}$ 与 $\mathrm{II}$ 中任何一条去攻取，$C$ 方用三个步兵营守自己的据点，可以用任何方式将三个营分配于道路 $\mathrm{I}$ 与 $\mathrm{II}$ 上去。如果在道路上 $K$ 方一个营与 $C$ 方一个营相遇，经过战斗，这时 $K$ 方胜 $C$ 方占领据点的概率为 $p_1$，败于 $C$ 方而撤退的概率为 $1-p_1$。如果在道路上 $K$ 方两个营与 $C$ 方两个营相遇开战，这时 $K$ 方胜 $C$ 方攻取据点的概率为 $p_2$，败的概率为 $1-p_2$。如果 $K$ 方被 $C$ 方三个营在同一处挡住，则 $K$ 方是当然败退。这样一来，$K$ 方有三个策略：$K_1$——两个营都沿 $\mathrm{I}$ 攻 $C$，$K_2$——两个营都沿 $\mathrm{II}$ 攻 $C$，$K_3$——每条道路上各配一个营攻。而 $C$ 方有四个策略，$C_1$——全部兵力守在 $\mathrm{I}$ 上，$C_2$——全部兵力守在 $\mathrm{II}$ 上，$C_3$——在 $\mathrm{I}$ 上部署一个营，在 $\mathrm{II}$ 上部署两个营，$C_4$——在 $\mathrm{I}$ 上部署两个营，在 $\mathrm{II}$ 上部署一个营。于是对策的
+
+矩阵为
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{cccc} C_1 & C_2 & C_3 & C_4 \end{array} \\
+\begin{array}{c} K_1 \\ K_2 \\ K_3 \end{array} &
+\begin{pmatrix} 0 & 1 & 1 & p_2 \\ 1 & 0 & p_2 & 1 \\ 1 & 1 & p_1 & p_1 \end{pmatrix}
+\end{array}
+\]
+求双方的最优策略以及对策的值。
+
+13. $K$ 方派出两架轰炸机去袭击 $C$ 方的某个设施，每一架轰炸机都带有巨大的杀伤武器。只要有一架飞到目的地，这个设施就肯定被摧毁。轰炸机可以从 $\mathrm{I}$、$\mathrm{II}$、$\mathrm{III}$ 三个方向任选一个方向接近目标。$C$ 方可以将高射炮配置在三个方面中的任何一个方面。$K$ 方有两个策略：$K_1$——两轰炸机各从一方接近目标；$K_2$——两架轰炸机从同一个方向接近目标。$C$ 方有三个策略，$C_1$——三个方面各配置一门炮；$C_2$——一个方面配置两门炮，另一个方面配置一门炮，第三个方面不配置炮；$C_3$——三门炮全配置在同一个方面上。其对策矩阵如下：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{ccc} C_1 & C_2 & C_3 \end{array} \\
+\begin{array}{c} K_1 \\ K_2 \end{array} &
+\begin{pmatrix} 0 & \dfrac{2}{3} & 1 \\[4pt] 1 & \dfrac{2}{3} & \dfrac{2}{3} \end{pmatrix}
+\end{array}
+\]
+求双方的最优策略。
+
+\zxswsec{练习题答案}
+
+{\small
+
+1. (1) $\min\limits_j\max\limits_i a_{ij}=2$，$\max\limits_i\min\limits_j a_{ij}=0$；(2) $\min\limits_j\max\limits_i a_{ij}=3$，$\max\limits_i\min\limits_j a_{ij}=1$；(3) $\min\limits_j\max\limits_i a_{ij}=2$，$\max\limits_i\min\limits_j a_{ij}=0$；(4) $\min\limits_j\max\limits_i a_{ij}=\max\limits_i\min\limits_j a_{ij}=1$\footnote{校订注：第 1(4) 题矩阵按原题计算应为 $\min_j\max_i a_{ij}=1$，$\max_i\min_j a_{ij}=0$，原书此处印有误。}。
+
+2. (1) $(\alpha_1,\ \beta_2)$，$V=10$；(2) $(\alpha_1,\ \beta_1)$，$V=11$；(3) $(\alpha_1,\ \beta_1)$，$V=4$；(4) $(\alpha_2,\ \beta_3)$，$V=3$；(5) $(\alpha_1,\ \beta_1)$、$(\alpha_1,\ \beta_2)$、$(\alpha_2,\ \beta_1)$、$(\alpha_2,\ \beta_2)$，$V=1$；(6) $(\alpha_1,\ \beta_1)$，$V=1$；(7) $(\alpha_1,\ \beta_3)$，$V=2$；(8) $(\alpha_1,\ \beta_3)$，$V=2$。
+
+3. $V=-100$，$(x_1,\ y_1)$。
+
+4. 甲方第 $2$ 队，乙方第二队。
+
+5. (1) $X^{*}=\left(\dfrac{1}{3},\ \dfrac{1}{3},\ \dfrac{1}{3}\right)$，$Y^{*}=\left(\dfrac{1}{3},\ \dfrac{1}{3},\ \dfrac{1}{3}\right)$，$V=1$；(2) $X^{*}=\left(0,\ \dfrac{1}{6},\ \dfrac{5}{6}\right)$，$Y^{*}=\left(0,\ \dfrac{4}{9},\ \dfrac{5}{9}\right)$，$V=\dfrac{2}{3}$；(3) $X^{*}=\left(\dfrac{15}{31},\ \dfrac{6}{31},\ \dfrac{10}{31}\right)$，$Y^{*}=\left(\dfrac{15}{31},\ \dfrac{10}{31},\ \dfrac{6}{31}\right)$，$V=\dfrac{1}{31}$；(4) $X^{*}=(0,\ 0,\ 1)$，$Y^{*}=\left(0,\ \dfrac{2}{5},\ \dfrac{3}{5}\right)$，$V=0$；(5) $X^{*}=\left(\dfrac{1}{4},\ 0,\ \dfrac{3}{4}\right)$，$Y^{*}=\left(\dfrac{1}{2},\ 0,\ \dfrac{1}{2}\right)$，$V=1$；(6) $X^{*}=(0,\ 1,\ 0)$，$Y^{*}=(0,\ 0,\ 1,\ 0,\ 0)$，$V=2$；(7) $X^{*}=\left(\dfrac{6}{13},\ \dfrac{3}{13},\ \dfrac{4}{13}\right)$，$Y^{*}=\left(\dfrac{6}{13},\ \dfrac{4}{13},\ \dfrac{3}{13}\right)$，$V=3\dfrac{11}{13}$；(8) $X^{*}=\left(\dfrac{6}{13},\ \dfrac{4}{13},\ \dfrac{3}{13}\right)$，$Y^{*}=\left(\dfrac{6}{13},\ \dfrac{3}{13},\ \dfrac{4}{13}\right)$，$V=3\dfrac{11}{13}$。
+
+6. (1) $X^{*}=\left(0,\ 0,\ \dfrac{1}{2},\ \dfrac{1}{2},\ 0\right)$，$Y^{*}=\left(0,\ 0,\ 0,\ \dfrac{1}{2},\ \dfrac{1}{2}\right)$，$V=4\dfrac{1}{2}$；(2) $X^{*}=\left(0,\ 0,\ \dfrac{2}{3},\ \dfrac{1}{3}\right)$，$Y^{*}=\left(0,\ \dfrac{2}{3},\ 0,\ \dfrac{1}{3}\right)$，$V=-\dfrac{16}{3}$；(3) $X^{*}=\left(\dfrac{2}{5},\ \dfrac{3}{5},\ 0\right)$，$Y^{*}=\left(\dfrac{1}{2},\ \dfrac{1}{2},\ 0\right)$，$V=4$；(4) $X^{*}=(1,\ 0,\ 0)$，$Y^{*}=(1,\ 0,\ 0,\ 0)$，$V=0$。
+
+9. (1) $X^{*}=\left(\dfrac{1}{4},\ \dfrac{1}{2},\ \dfrac{1}{4}\right)$，$Y^{*}=\left(\dfrac{1}{2},\ \dfrac{1}{2},\ 0\right)$，$V=\dfrac{9}{2}$；(2) $X^{*}=\left(0,\ \dfrac{1}{3},\ \dfrac{2}{3}\right)$，$Y^{*}=\left(\dfrac{2}{3},\ \dfrac{1}{3},\ 0\right)$，$V=\dfrac{2}{3}$。
+
+10. (1) $X^{*}=\left(\dfrac{3}{11},\ \dfrac{8}{11}\right)$，$Y^{*}=\left(0,\ \dfrac{9}{11},\ \dfrac{2}{11}\right)$，$V=\dfrac{49}{11}$；(2) $X^{*}=(x,\ 1-x)$，其中 $\dfrac{2}{9} \leqslant x \leqslant \dfrac{3}{5}$，$Y^{*}=(0,\ 1,\ 0)$，$V=4$。
+
+12. $X^{*}=\left(\dfrac{1-p_1}{p_2-2p_1+2},\ \dfrac{1-p_1}{p_2-2p_1+2},\ \dfrac{p_2}{p_2-2p_1+2}\right)$，
+\[ Y^{*}=\left(\frac{1}{2(2+p_2-2p_1)},\ \frac{1}{2(2+p_2-2p_1)},\ \frac{1+p_2-2p_1}{2(2+p_2-2p_1)},\ \frac{1+p_2-2p_1}{2(2+p_2-2p_1)}\right), \]
+\[ V=\frac{p_2-p_1+1}{p_2-2p_1+2}. \]
+
+13. $X^{*}=\left(\dfrac{1}{3},\ \dfrac{2}{3}\right)$，$Y^{*}=(0,\ 1,\ 0)$，$V=\dfrac{2}{3}$。
+
+}
+
+% <<<PART_END>>>

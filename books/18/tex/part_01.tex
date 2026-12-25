@@ -1,0 +1,440 @@
+% <<<PART_START>>> book=17 part=part_01 pdf=6-30
+\zxswchapter{一、平面向量}
+
+\zxswsec{1. 什么是向量}
+
+\textbf{什么是向量呢？}
+
+要回答这个问题，让我们先来看一些例子。
+
+从家里向东走 300 米到学校，向北走 300 米到工厂（图 1·1）。同样从家里出发，同样走 300 米，由于所走的方向不同，到达的地点也不同。这样的两个移动，虽然距离相等，但因方向不同，所以是两个不同的移动。这就是说，一个移动，既要考虑它的大小\footnote{本书所说的大小，都是指非负值，即绝对值。}，又要考虑它的方向。
+
+\zxswfigpair{figures/p0006_211_665.png}{图 1·1}{figures/p0006_667_728.png}{图 1·2}
+
+如图 1·2，春天里的一天，刮 2 米/秒的东风（从东刮来的风）；冬天里的一天，刮 2 米/秒的西北风（从西北刮来的风）。用示意图表示，如图 1·2 所示。这两个速度的大小虽然相同，都是 2 米/秒，但是方向不同，一是从东向西，一是从西北向东南，所以是不同的速度。这就是说，一个速度，既要考虑它的大小，又要考虑它的方向。
+
+现实世界中，像这样既有大小又有方向的量是很多的。
+
+再举一些例子。
+
+一条线段，指定它的一个端点作为起点，另一个端点作为终点，就是一个既有大小又有方向的量。它的大小就是线段的长度，方向就是从起点到终点所指的方向。如图 1·3 中的线段 $AB$，把 $A$ 作为起点，$B$ 作为终点，就是一个既有大小又有方向的量，它的大小是 3 厘米，方向就是从 $A$ 到 $B$ 的方向。又如线段 $OD$，把 $O$ 和 $D$ 分别作为起点和终点，也是一个既有大小又有方向的量，它的大小是 2.3 厘米，方向就是从 $O$ 到 $D$ 的方向。
+
+\zxswfig{0.4}{figures/loc_p0007_071_391.png}{}
+
+一个力 $\boldsymbol{F}_{1}$，它的大小是 2 牛顿，方向向下；另一个力 $\boldsymbol{F}_{2}$，它的大小是 2 牛顿，方向向上（图 1·4）。对于力来说，不但它的大小很有关系，而且它的方向也很有关系。如图 1·4 中的 $\boldsymbol{F}_{1}$ 和 $\boldsymbol{F}_{2}$，虽然同是 2 牛顿，但 $\boldsymbol{F}_{1}$ 向下，$\boldsymbol{F}_{2}$ 向上，方向不同，所以是两个不同的力\footnote{力的作用点，同样十分重要。}。
+
+\zxswfig{0.32}{figures/loc_p0007_485_688.png}{图 1·4}
+
+我们从这些量中抽出它们既有大小又有方向这一共同性质，而舍弃某种具体的量（如力、速度）的其他性质，就得到向量的概念。
+
+我们把既有大小又有方向的量叫做向量（有的书上也叫矢量，矢是箭的意思）。
+
+两个向量，如果大小不同，方向不同，当然是不相等的向量；即使大小相同，但方向不同，或者方向相同，但大小不同，也都是不相等的向量；只有大小相同，方向也相同，才是相等的向量。就是说，相等的向量，起点的位置在哪里是没有关系的。例如，图 1·5 中的三个向量，大小相同，方向也相同，它们的起点虽然不同，也是相等的向量。
+
+\zxswfig{0.3}{figures/loc_p0008_659_394.png}{}
+
+但要注意，两个向量，虽然互相平行或共线，如图 1·6 的两个向量，它们的指向不同，一向右，一向左，也不能算是方向相同。这本小册子里所说的方向相同，是指既要互相平行或共线，又要指向相同（有的书上把互相平行或共线就叫做方向相同，互相平行或共线而且指向相同的叫做指向相同）。
+
+\zxswfig{0.28}{figures/loc_p0008_236_645.png}{图 1·6}
+
+知道了什么是向量，那么怎样表示一个向量呢？各本书上有一些不同的表示方法。有的用一个黑体字母来表示一个向量，如 $\boldsymbol{a}$，有的在黑体字母上面还添加一个箭头，如 $\vec{\boldsymbol{a}}$，有的不用黑体，而用普通字母上面添加一个箭头，如 $\vec{f}$，有的先写表示起点的字母，后写表示终点的字母，上面添加一个箭头，如 $\overrightarrow{AB}$，来表示向量（图 1·7）。
+
+\zxswfig{0.38}{figures/loc_p0009_046_174.png}{}
+
+这本小册子采用一个黑体字母来表示向量，或用两个大写字母上面添加箭头的方法来表示向量，如 $\overrightarrow{AB}$。
+
+用图来表示时，一般就画一条带箭头的线段来表示一个向量。这条线段的长度表示这个向量的大小，箭头所指的方向就是这个向量的方向。例如图 1·1 中，我们用带箭头的线段表示移动，每厘米长的线段表示 100 米的移动；图 1·2 中，用带箭头的线段表示速度，每厘米长的线段表示 1 米/秒的速度；图 1·4 中，用带箭头的线段表示力，每厘米长的线段表示 1 牛顿的力。箭头所指的方向就是它所表示的向量的方向。像这样，我们就可用一条带箭头的线段来表示一般的向量。
+
+一个向量 $\boldsymbol{a}$ 的大小（不管它的方向）记作 $|\boldsymbol{a}|$。例如，以牛顿为单位，图 1·4 中的两个向量，有 $|\boldsymbol{F}_{1}|=2$，又有 $|\boldsymbol{F}_{2}|=2$。
+
+只用一个实数（正数、零、负数）就可明确表示的量，如时间、温度、功、等等，叫做数量（有的书上也叫纯量，标量）。
+
+\zxswsub{练习题一}
+
+1. 温度有零上温度和零下温度，温度是不是一个向量？为什么？
+
+2. 各画一条线段，分别表示一个向西南的 4 公里/小时的速度和一个向东南的 3 公里/小时的速度，用 1 厘米长的线段表示 1 公里/小时的速度。
+
+3. 各画一条线段，分别表示一个向上的 18 牛顿的力和一个向下的 28 牛顿的力，用 1 厘米长的线段表示 10 牛顿的力。
+
+4. 相等的向量，如果有相同的起点，那么它们的终点是不是相同？
+
+5. 不等的向量，如果有相同的起点，那么它们的终点是不是相同？
+
+6. （1）向量 $\overrightarrow{AB}$ 的起点是什么？终点是什么？向量 $\overrightarrow{BA}$ 的起点是什么？终点是什么？
+
+（2）向量 $\overrightarrow{AB}$ 的大小怎样表示？向量 $\overrightarrow{BA}$ 的大小怎样表示？这两个向量大小是不是相等？
+
+\zxswsec{2. 向量的加法}
+
+我们先看一些实际例子。
+
+\zxswfig{0.5}{figures/p0011_129_117.png}{图 1·8}
+
+一辆汽车从 $A$ 到 $B$，再从 $B$ 到 $C$，结果就是从 $A$ 到 $C$（图 1·8）。
+
+一块平板在桌上以 3 厘米/秒的速度向东移动（图 1·9 中的 $\boldsymbol{a}$），一只蚂蚁在板上以 3 厘米/秒的速度向南移动（图 1·9 中的 $\boldsymbol{b}$），结果 1 秒钟后蚂蚁的位置对于桌面来说，在原来的东南 $3\sqrt{2}$ 厘米处（图 1·9 中的 $\boldsymbol{c}$）。这说明一个向东 3 厘米/秒的速度与一个向南 3 厘米/秒的速度合起来跟一个向东南 $3\sqrt{2}$ 厘米/秒的速度是等效的，即后者是前两个速度的合速度。
+
+湖面上一个力 $\boldsymbol{f}_{1}$ 和一个力 $\boldsymbol{f}_{2}$ 同时拉一条船（图 1·10），结果就等于一个力 $\boldsymbol{f}$ 在拉这条船。
+
+\zxswfig{0.85}{figures/loc_p0011_071_622.png}{}
+
+上面的一些实例，说明了向量的一种运算——向量的加法。
+
+向量的加法是这样进行的。要把两个向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 相加，可以先画向量 $\boldsymbol{a}$，再以 $\boldsymbol{a}$ 的终点为起点，接画向量 $\boldsymbol{b}$，那么从 $\boldsymbol{a}$ 的起点到 $\boldsymbol{b}$ 的终点的向量 $\boldsymbol{c}$，就是向量 $\boldsymbol{a}$ 加上向量 $\boldsymbol{b}$ 所得的结果（图 1·11）。这就是说，$\boldsymbol{a}$ 加 $\boldsymbol{b}$ 的和是 $\boldsymbol{c}$，记作
+\[\boldsymbol{a}+\boldsymbol{b}=\boldsymbol{c}.\]
+
+\zxswfig{0.35}{figures/loc_p0012_605_156.png}{}
+
+可以看到，图 1·8 中的向量 $\overrightarrow{AC}$ 就是向量 $\overrightarrow{AB}$ 加上向量 $\overrightarrow{BC}$ 所得的和，图 1·9 中的向量 $\boldsymbol{c}$ 就是向量 $\boldsymbol{b}$ 加上向量 $\boldsymbol{a}$ 的和。
+
+在两个向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 不是互相平行或共线的时候，$\boldsymbol{a}$ 与 $\boldsymbol{b}$ 的加法还可以像下面这样来进行。以同一个点（如图 1·12 中的 $O$）为起点画向量 $\overrightarrow{OP}=\boldsymbol{a}$，$\overrightarrow{OQ}=\boldsymbol{b}$。以 $OP$、$OQ$ 为两条邻边画平行四边形 $OPRQ$，那么从 $O$ 出发的对角线 $OR$ 所表示的向量 $\boldsymbol{c}$ 就是向量 $\boldsymbol{a}$ 加上向量 $\boldsymbol{b}$ 的和。
+
+\zxswfig{0.4}{figures/loc_p0012_199_489.png}{图 1·12}
+
+在图 1·12 的平行四边形 $OPRQ$ 中，$PR\mathrel{\underline{\parallel}}OQ$，所以 $\overrightarrow{PR}=\boldsymbol{b}$。因此，这里的向量 $\overrightarrow{OR}$ 也就是在画出向量 $\boldsymbol{a}$ 以后，以 $\boldsymbol{a}$ 的终点 $P$ 为起点接画向量 $\overrightarrow{PR}=\boldsymbol{b}$，从 $\boldsymbol{a}$ 的起点 $O$ 到接画的 $\boldsymbol{b}$ 的终点的向量。
+
+这就是说，这里所说的向量加法的法则与前面所说的向量加法的法则是一样的。这里所说的向量加法的法则叫做向量加法的平行四边形法则；前面所说的向量加法的法则叫做向量加法的三角形法则。图 1·10 中的 $\boldsymbol{f}$ 就是按向量加法的平行四边形法则进行的向量 $\boldsymbol{f}_{1}$ 加上向量 $\boldsymbol{f}_{2}$ 所得的和。
+
+两个向量 $\boldsymbol{a}$ 与 $\boldsymbol{b}$ 互相平行或共线时，$\boldsymbol{a}$ 加上 $\boldsymbol{b}$ 的和 $\boldsymbol{a}+\boldsymbol{b}$ 也和它们平行或共线。它的指向和大小可从图 1·13 中看出。
+
+\zxswfig{0.8}{figures/loc_p0013_098_410.png}{图 1·13}
+
+两个向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 互相垂直时（图 1·14），$\boldsymbol{a}$ 加上 $\boldsymbol{b}$ 的和 $\boldsymbol{c}$ 的大小可以通过勾股定理求得，即由
+\[OR=\sqrt{OP^{2}+OQ^{2}},\]
+可得
+\[|\boldsymbol{c}|=\sqrt{|\boldsymbol{a}|^{2}+|\boldsymbol{b}|^{2}}.\]
+$\boldsymbol{c}$ 与 $\boldsymbol{a}$ 所成的角 $\angle ROP$ 可以通过
+\[\cos ROP=\frac{OP}{OR}=\frac{|\boldsymbol{a}|}{|\boldsymbol{c}|}\]
+或
+\[\sin ROP=\frac{OQ}{OR}=\frac{|\boldsymbol{b}|}{|\boldsymbol{c}|}\]
+求得。
+
+\zxswfigpair{figures/p0014_216_125.png}{图 1·14}{figures/p0014_598_124.png}{图 1·15}
+
+两个向量 $\boldsymbol{a}$ 与 $\boldsymbol{b}$ 斜交，所成的角为 $\theta$ 时（图 1·15），$\boldsymbol{a}$ 加上 $\boldsymbol{b}$ 的和 $\boldsymbol{c}$ 的大小和方向可以通过解斜三角形求得。
+
+因为在 $\triangle OPR$ 中，$PR\mathrel{\underline{\parallel}}OQ$，$\angle OPR=180^{\circ}-\angle POQ=180^{\circ}-\theta$，所以根据余弦定理，
+\[\begin{aligned}
+OR&=\sqrt{OP^{2}+PR^{2}-2\cdot OP\cdot PR\cdot\cos OPR}\\
+&=\sqrt{OP^{2}+OQ^{2}-2\cdot OP\cdot OQ\cdot\cos(180^{\circ}-\theta)}\\
+&=\sqrt{OP^{2}+OQ^{2}+2\cdot OP\cdot OQ\cdot\cos\theta}.
+\end{aligned}\]
+（因为 $\cos(180^{\circ}-\theta)=-\cos\theta$。）由此可得 $\boldsymbol{c}$ 的大小是
+\[|\boldsymbol{c}|=\sqrt{|\boldsymbol{a}|^{2}+|\boldsymbol{b}|^{2}+2|\boldsymbol{a}|\cdot|\boldsymbol{b}|\cos\theta}.\]
+
+又根据正弦定理，
+\[\begin{aligned}
+\sin POR&=\frac{PR\sin OPR}{OR}\\
+&=\frac{OQ\sin(180^{\circ}-\theta)}{OR}\\
+&=\frac{OQ\sin\theta}{OR}.
+\end{aligned}\]
+（因为 $\sin(180^{\circ}-\theta)=\sin\theta$。）即
+\[\sin POR=\frac{|\boldsymbol{b}|\sin\theta}{|\boldsymbol{c}|}.\]
+
+或根据余弦定理，
+\[\cos POR=\frac{OP^{2}+OR^{2}-PR^{2}}{2\cdot OP\cdot OR}=\frac{OP^{2}+OR^{2}-OQ^{2}}{2\cdot OP\cdot OR}.\]
+即
+\[\cos POR=\frac{|\boldsymbol{a}|^{2}+|\boldsymbol{c}|^{2}-|\boldsymbol{b}|^{2}}{2\cdot|\boldsymbol{a}|\cdot|\boldsymbol{c}|}.\]
+
+由此可以求得 $\boldsymbol{c}$ 与 $\boldsymbol{a}$ 所成的角 $POR$，从而确定 $\boldsymbol{c}$ 的方向。
+
+\textbf{例}\quad 一个 38 牛顿的力 $\overrightarrow{OA}$，方向是北 $72^{\circ}$ 东，又一个 45 牛顿的力 $\overrightarrow{OB}$，方向是北 $68^{\circ}$ 西。求它们的合力的大小和方向（图 1·16）。
+
+\zxswfig{0.4}{figures/p0015_084_245.png}{图 1·16}
+
+解\quad 设它们的合力是 $\overrightarrow{OC}$。
+\[\angle AOB=72^{\circ}+68^{\circ}=140^{\circ}.\]
+\[\begin{aligned}
+\therefore\ |\overrightarrow{OC}|&=\sqrt{38^{2}+45^{2}+2\times 38\times 45\times\cos 140^{\circ}}\\
+&=29.14.
+\end{aligned}\]
+\[\cos AOC=\frac{38^{2}+29.14^{2}-45^{2}}{2\times 38\times 29.14}=0.1211,\]
+\[\therefore\ \angle AOC=83^{\circ}3^{\prime}.\]
+\[83^{\circ}3^{\prime}-72^{\circ}=11^{\circ}3^{\prime}.\]
+
+答：合力的大小是 29.14 牛顿，方向是北 $11^{\circ}3^{\prime}$ 西。
+
+从上面所说可以看到，向量的加法和数的加法有很大的不同。向量的加法不但要考虑到向量的大小，而且要考虑到向量的方向。
+
+向量的加法和数的加法有相同之处，即同样适合加法运算律。就是说，向量的加法也适合下列运算律。
+
+（i）加法交换律\quad $\boldsymbol{a}+\boldsymbol{b}=\boldsymbol{b}+\boldsymbol{a}$。
+
+（ii）加法结合律\quad $(\boldsymbol{a}+\boldsymbol{b})+\boldsymbol{c}=\boldsymbol{a}+(\boldsymbol{b}+\boldsymbol{c})$。
+
+\zxswfigpair{figures/p0016_259_110.png}{图 1·17}{figures/p0016_577_126.png}{图 1·18}
+
+加法交换律的正确性可以从图 1·17 看出。无论是 $\boldsymbol{a}+\boldsymbol{b}$ 还是 $\boldsymbol{b}+\boldsymbol{a}$，都得到同样的结果 $\boldsymbol{c}$。
+
+加法结合律的正确性可以从图 1·18 看出。$\boldsymbol{a}+\boldsymbol{b}$ 的结果是 $\boldsymbol{d}$，$(\boldsymbol{a}+\boldsymbol{b})+\boldsymbol{c}$ 就是 $\boldsymbol{d}+\boldsymbol{c}$。$\boldsymbol{b}+\boldsymbol{c}$ 的结果是 $\boldsymbol{e}$，$\boldsymbol{a}+(\boldsymbol{b}+\boldsymbol{c})$ 就是 $\boldsymbol{a}+\boldsymbol{e}$。无论是 $\boldsymbol{d}+\boldsymbol{c}$ 还是 $\boldsymbol{a}+\boldsymbol{e}$，结果都是 $\boldsymbol{f}$。这就说明了 $(\boldsymbol{a}+\boldsymbol{b})+\boldsymbol{c}=\boldsymbol{a}+(\boldsymbol{b}+\boldsymbol{c})$。
+
+要注意，并不是任何数的加法适合交换律和结合律的。对于每一种新的数学对象，它的加法是不是适合交换律和结合律，都要经过一番新的考察。考察的结果，这种新的数学对象，可能被证明是适合加法交换律和结合律的，也可能并不适合。事实上，对于向量来说，虽然向量的加法适合交换律和结合律，但在这本小册子的后面可以看到，向量有一种乘法，并不适合结合律；另有向量的一种乘法，既不适合交换律，也不适合结合律。
+
+向量的加法既然适合交换律和结合律，那么多个向量的加法就可以按照任意的次序和任意的组合来进行了。例如
+\[(\boldsymbol{a}+\boldsymbol{b})+(\boldsymbol{c}+\boldsymbol{d})=(\boldsymbol{b}+\boldsymbol{d})+(\boldsymbol{a}+\boldsymbol{c});\]
+\[\boldsymbol{a}+\boldsymbol{b}+\boldsymbol{c}+\boldsymbol{d}+\boldsymbol{e}=[\boldsymbol{d}+(\boldsymbol{a}+\boldsymbol{c})]+(\boldsymbol{b}+\boldsymbol{e}).\]
+
+\zxswsub{练习题二}
+
+1. 按下列已知条件求 $\boldsymbol{a}+\boldsymbol{b}$ 的大小和方向：
+
+（1）$\boldsymbol{a}$：8 厘米向西，$\boldsymbol{b}$：5 厘米向西；
+
+（2）$\boldsymbol{a}$：8 厘米向西，$\boldsymbol{b}$：5 厘米向东；
+
+（3）$\boldsymbol{a}$：5 厘米向西，$\boldsymbol{b}$：8 厘米向东。
+
+2. $|\boldsymbol{a}+\boldsymbol{b}|=|\boldsymbol{a}|+|\boldsymbol{b}|$，对不对？为什么？
+
+3. 渡船以 8 公里/小时的速度向垂直于对岸的方向开动，同时河水以 2 公里/小时的速度流向下游。渡船实际航行的速度的大小和方向是怎样的？
+
+4. 两个力，一是 50 牛顿，一是 78 牛顿，作用于同一点，所夹的角是 $105^{\circ}$。求它们的合力是多少牛顿，并求合力与这两个力各成多少度的角。
+
+5. 飞机从甲地按北 $25^{\circ}$ 西的方向飞行 1400 公里到乙地，再从乙地按南 $68^{\circ}$ 东的方向飞行 1800 公里到丙地。那么丙地在甲地的什么方向？丙地与甲地距离多远？
+
+6. 用交换律和结合律证明：
+
+（1）$\boldsymbol{a}+(\boldsymbol{b}+\boldsymbol{c})=(\boldsymbol{c}+\boldsymbol{a})+\boldsymbol{b}$；
+
+（2）$(\boldsymbol{a}+\boldsymbol{b})+(\boldsymbol{c}+\boldsymbol{d})=(\boldsymbol{b}+\boldsymbol{d})+(\boldsymbol{a}+\boldsymbol{c})$。
+
+7. 勘察队从 $A$ 地按北 $32^{\circ}$ 东的方向行进 7.2 公里到 $B$ 地，再从 $B$ 地按北 $18^{\circ}$ 西的方向行进 6.5 公里到 $C$ 地，再从 $C$ 地按南 $84^{\circ}$ 西的方向行进 8.1 公里到 $D$ 地，再从 $D$ 地按南 $33^{\circ}$ 西的方向行进 4.7 公里到 $E$ 地。用图解法求出 $E$ 地大致在 $A$ 地的什么方向，距离多少。
+
+\zxswsec{3. 向量的减法}
+
+想一想，什么是向量的减法？
+
+向量的减法就是向量的加法的逆运算。
+
+向量 $\boldsymbol{a}$ 减去向量 $\boldsymbol{b}$，就是要求一个向量 $\boldsymbol{c}$，使它和向量 $\boldsymbol{b}$ 相加，可以得到向量 $\boldsymbol{a}$。这样的向量 $\boldsymbol{c}$，就是向量 $\boldsymbol{a}$ 减去向量 $\boldsymbol{b}$ 所得的差。
+
+这就是说，$\boldsymbol{a}-\boldsymbol{b}=\boldsymbol{c}$，这个 $\boldsymbol{c}$ 就是能使 $\boldsymbol{b}+\boldsymbol{c}=\boldsymbol{a}$ 的 $\boldsymbol{c}$。
+
+向量的加法有两种方法，相应地向量的减法也有两种方法。
+
+一种方法是按向量加法的三角形法则来考虑的。
+
+从图 1·19 可以看出，$\boldsymbol{b}+\boldsymbol{c}=\boldsymbol{a}$，就是 $\boldsymbol{a}-\boldsymbol{b}=\boldsymbol{c}$。因此，要从向量 $\boldsymbol{a}$ 减去向量 $\boldsymbol{b}$，只要从同一个起点画出向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$，那么从 $\boldsymbol{b}$ 的终点到 $\boldsymbol{a}$ 的终点的向量 $\boldsymbol{c}$ 就是 $\boldsymbol{a}-\boldsymbol{b}$ 的差。
+
+注意，在图 1·19 中，一定要从 $\boldsymbol{b}$ 的终点到 $\boldsymbol{a}$ 的终点作向量 $\boldsymbol{c}$，那么 $\boldsymbol{c}$ 才是 $\boldsymbol{a}-\boldsymbol{b}$ 的差。如果方向反了，像在图 1·20 中那样，从 $\boldsymbol{a}$ 的终点到 $\boldsymbol{b}$ 的终点作向量 $\boldsymbol{c}$，那么就不是 $\boldsymbol{c}=\boldsymbol{a}-\boldsymbol{b}$，而是 $\boldsymbol{c}=\boldsymbol{b}-\boldsymbol{a}$ 了。这就是说，求起点相同的两个向量的差，一定要从作为减数的向量的终点到作为被减数的向量的终点作向量。
+
+\zxswfigpair{figures/p0019_162_135.png}{图 1·19}{figures/p0019_514_118.png}{图 1·20}
+
+\zxswfigpair{figures/p0019_105_336.png}{图 1·21}{figures/p0019_455_333.png}{图 1·22}
+
+请你看图 1·21，想一想，（1）$\overrightarrow{DE}-\overrightarrow{DF}$ 的差是 $\overrightarrow{EF}$ 还是 $\overrightarrow{FE}$？（2）$\overrightarrow{DF}-\overrightarrow{DE}$ 的差是 $\overrightarrow{EF}$ 还是 $\overrightarrow{FE}$？（答：（1）$\overrightarrow{FE}$；（2）$\overrightarrow{EF}$。）
+
+向量减法的另一种方法是按向量加法的平行四边形法则来考虑的。
+
+从图 1·22 看出，在平行四边形 $ABCD$ 中，$\boldsymbol{b}+\boldsymbol{c}=\boldsymbol{a}$。那么你想一想，$\boldsymbol{a}-\boldsymbol{b}$ 的差是什么呢？$\boldsymbol{a}-\boldsymbol{b}$ 的差就是 $\boldsymbol{c}$。因此，求 $\boldsymbol{a}-\boldsymbol{b}$ 的差，可以先作 $\overrightarrow{AC}=\boldsymbol{a}$，$\overrightarrow{AB}=\boldsymbol{b}$，再作 $\square ABCD$，使 $AB$ 为一边，$\zxswerrata{$AO$}{应为 $AC$}$ 为对角线，那么 $AB$ 的邻边 $\overrightarrow{AD}$ 就是所求的 $\boldsymbol{a}-\boldsymbol{b}=\boldsymbol{c}$，这里作 $\square ABCD$，可以作 $AD\parallel BC$，$CD\parallel BA$，那么 $AD$ 和 $CD$ 的交点就是 $D$，由此可以作出 $\square ABCD$。
+
+\textbf{例 1}\quad 设已知两个向量的和是 $\boldsymbol{c}=\overrightarrow{MP}$，其中一个向量是 $\boldsymbol{a}=\overrightarrow{MN}$（图 1·23），画出另一个向量 $\boldsymbol{b}$。
+
+\zxswfig{0.36}{figures/p0020_621_228.png}{图 1·23}
+
+解\quad 因为 $\boldsymbol{a}+\boldsymbol{b}=\boldsymbol{c}$，所以 $\boldsymbol{b}=\boldsymbol{c}-\boldsymbol{a}$，这就是要画出 $\boldsymbol{c}-\boldsymbol{a}$ 的差。
+
+用上面所说的第一种方法，$\boldsymbol{c}-\boldsymbol{a}$ 的差就是 $\boldsymbol{b}=\overrightarrow{NP}$（$N$ 是 $\boldsymbol{a}$ 的终点，$P$ 是 $\boldsymbol{c}$ 的终点）。
+
+用上面所说的第二种方法，作 $MQ\parallel NP$，$PQ\parallel NM$，$MQ$ 和 $PQ$ 相交于 $Q$，那么 $\overrightarrow{MQ}$ 就是 $\boldsymbol{c}-\boldsymbol{a}$ 的差 $\boldsymbol{b}$。
+
+事实上，在 $\square MNPQ$ 中，$MQ\mathrel{\underline{\parallel}}NP$，$\overrightarrow{MQ}$ 和 $\overrightarrow{NP}$ 的指向也相同，所以两种方法求得的差是一样的。
+
+当两个向量互相平行或共线时，求它们的差比较简单。只要把它们的起点移到同一个点，那么它们就都在同一条直线上，于是仍然可以从作为减数的向量的终点到作为被减数的向量的终点作向量，就得到它们的差。例如，在图 1·24 中，不管 $A$、$B$、$C$ 三点的相关位置怎样，$\overrightarrow{AB}-\overrightarrow{AC}$ 的差都是 $\overrightarrow{CB}$。
+
+\zxswfig{0.45}{figures/part01_p020_f124.png}{图 1·24}
+
+当两个向量相等时，求它们的差，产生一种特殊情况。如图 1·25，向量 $\overrightarrow{AB}$ 和 $\overrightarrow{AC}$ 相等，求它们的差 $\overrightarrow{AB}-\overrightarrow{AC}$ 时，把它们的起点放在同一点 $A$，那么它们的终点 $B$ 和 $C$ 重合在一起，所以从 $C$ 到 $B$ 画不出一条线段，而只是一个点。在这种情况，我们仍然认为这样的一个点是一个向量，这就是大小为零的向量。一个向量，既然大小为零，它的方向也就无法确定。但是我们还是承认它是一个向量，因为有时有用。大小为零的向量叫做零向量，它的方向不能确定。零向量只能用一点表示。零向量一般记作 $\mathbf{0}$。于是就有
+\[\overrightarrow{AB}-\overrightarrow{AB}=\mathbf{0}.\]
+要注意，这里的 $\mathbf{0}$，是作为一个向量的，与数字 $0$ 并不相同。
+
+\zxswfig{0.3}{figures/p0021_089_535.png}{图 1·26}
+
+这本小册子中，以下所说的向量，除了特别指明的以外，都是指非零向量。
+
+一个向量减去一个和它相等的向量，可以得到零向量。一个向量加上一个和它大小相等指向相反的向量，也可以得到零向量。例如，在图 1·26 中，有
+\[\overrightarrow{AB}+\overrightarrow{BA}=\mathbf{0}.\]
+
+两个向量，如果大小相等，指向相反，这两个向量就叫做互为相反的向量。例如，$\overrightarrow{AB}$ 与 $\overrightarrow{BA}$ 互为相反的向量。与向量 $\overrightarrow{AB}$ 相反的向量可以记作 $-\overrightarrow{AB}$，这就有
+\[\overrightarrow{BA}=-\overrightarrow{AB}.\]
+两个互为相反的向量的和是零向量，如
+\[\overrightarrow{AB}+(-\overrightarrow{AB})=\mathbf{0}.\]
+
+一个向量的相反的向量也可以看作是由零向量减去这个向量而得到的，如
+\[-\overrightarrow{AB}=\mathbf{0}-\overrightarrow{AB}.\]
+
+关于向量的加减法，代数中整式加减法的一些性质也都适合。例如，对于向量来说，也有添括号和去括号的法则：
+\[\begin{gathered}
+\boldsymbol{a}+(\boldsymbol{b}+\boldsymbol{c})=\boldsymbol{a}+\boldsymbol{b}+\boldsymbol{c};\\
+\boldsymbol{a}+(\boldsymbol{b}-\boldsymbol{c})=\boldsymbol{a}+\boldsymbol{b}-\boldsymbol{c};\\
+\boldsymbol{a}-(\boldsymbol{b}+\boldsymbol{c})=\boldsymbol{a}-\boldsymbol{b}-\boldsymbol{c};\\
+\boldsymbol{a}-(\boldsymbol{b}-\boldsymbol{c})=\boldsymbol{a}-\boldsymbol{b}+\boldsymbol{c}.
+\end{gathered}\]
+
+\textbf{例 2}\quad 如图 1·27，向量 $\overrightarrow{AB}$ 的大小是 3.2 厘米，$\overrightarrow{AC}$ 的大小是 4.8 厘米，$\overrightarrow{AB}$ 与 $\overrightarrow{AC}$ 成 $50^{\circ}$ 角。求 $\overrightarrow{AB}-\overrightarrow{AC}$ 的差的大小及其与 $\overrightarrow{AB}$ 所成的角。
+
+\zxswfig{0.28}{figures/loc_p0022_619_479.png}{}
+
+解\quad 作 $\square ACBD$，使 $AC$ 为一边，$AB$ 为一条对角线。$\overrightarrow{AB}-\overrightarrow{AC}$ 的差就是 $\overrightarrow{AD}$，也就是 $\overrightarrow{CB}$。
+
+在 $\triangle ABC$ 中，
+\[\begin{aligned}
+CB&=\sqrt{AC^{2}+AB^{2}-2\cdot AC\cdot AB\cdot\cos BAC}\\
+&=\sqrt{4.8^{2}+3.2^{2}-2\times 4.8\times 3.2\times\cos 50^{\circ}}\\
+&=3.679,
+\end{aligned}\]
+\[\sin ACB=\frac{AB\cdot\sin BAC}{BC}=\frac{3.2\times\sin 50^{\circ}}{3.679}=0.6663,\]
+\[\therefore\ \angle ACB=41^{\circ}47^{\prime}.\]
+\[\begin{aligned}
+\angle CAD&=180^{\circ}-\angle ACB=180^{\circ}-41^{\circ}47^{\prime}\\
+&=138^{\circ}13^{\prime}.\\
+\angle BAD&=\angle CAD-\angle CAB=138^{\circ}13^{\prime}-50^{\circ}\\
+&=88^{\circ}13^{\prime}.
+\end{aligned}\]
+所以 $\overrightarrow{AB}-\overrightarrow{AC}$ 的差的大小是 3.679 厘米，与 $\overrightarrow{AB}$ 所成的角是 $88^{\circ}13^{\prime}$。
+
+\textbf{例 3}\quad 一个 78 牛顿的力 $\boldsymbol{f}_{1}=\overrightarrow{OA}$ 的方向是北 $65^{\circ}$ 东，另一个 90 牛顿的力 $\boldsymbol{f}_{2}=\overrightarrow{OB}$ 的方向是北 $47^{\circ}$ 西。求这两个力的平衡力 $\boldsymbol{f}=\overrightarrow{OD}$ 的大小和方向（图 1·28）。
+
+\zxswfig{0.28}{figures/part01_p023_f128.png}{图 1·28}
+
+说明\quad 两个或几个力的平衡力，就是能够和这些力相平衡（也即相抵消）的一个力。也就是这样的一个力，它和原来的那些力在一起，所有这些力的合力是零。
+
+从向量来看，两个向量 $\boldsymbol{f}_{1}$ 和 $\boldsymbol{f}_{2}$ 所表示的力的平衡力，也就是这样的一个向量 $\boldsymbol{f}$ 所表示的力，它能使三个向量 $\boldsymbol{f}_{1}$、$\boldsymbol{f}_{2}$、$\boldsymbol{f}$ 的和为零向量。
+
+求两个或几个力的平衡力，可以先求这些力的合力，那么和这个合力大小相等指向相反的力就是这些力的平衡力，也就是说，和表示合力的向量相反的向量就表示平衡力。
+
+解\quad 先求 $\boldsymbol{f}_{1}$ 和 $\boldsymbol{f}_{2}$ 的合力 $\boldsymbol{f}^{\prime}$。
+\[\begin{aligned}
+OC&=\sqrt{OA^{2}+OB^{2}+2\cdot OA\cdot OB\cdot\cos AOB}\\
+&=\sqrt{78^{2}+90^{2}+2\times 78\times 90\times\cos(65^{\circ}+47^{\circ})}\\
+&=94.47,
+\end{aligned}\]
+\[\begin{aligned}
+\sin AOC&=\frac{AC\sin CAO}{OC}=\frac{OB\sin(180^{\circ}-\angle AOB)}{OC}\\
+&=\frac{90\times\sin(180^{\circ}-65^{\circ}-47^{\circ})}{94.47}=0.8833,
+\end{aligned}\]
+\[\therefore\ \angle AOC=62^{\circ}3^{\prime}.\]
+\[65^{\circ}-\angle AOC=65^{\circ}-62^{\circ}3^{\prime}=2^{\circ}57^{\prime}.\]
+
+表示平衡力 $\boldsymbol{f}$ 的向量是和 $\boldsymbol{f}^{\prime}$ 相反的向量。
+
+所以平衡力 $\boldsymbol{f}$ 的大小是 94.47 牛顿，方向是南 $2^{\circ}57^{\prime}$ 西。
+
+\zxswsub{练习题三}
+
+1. 用两种方法画出向量 $\boldsymbol{a}$ 减去向量 $\boldsymbol{b}$ 的差，这里 $\boldsymbol{a}$ 是向东的 2 厘米的线段，$\boldsymbol{b}$ 是向西北的 4 厘米的线段。
+
+2. 两个力作用于同一点，合力是 18 牛顿，其中一个力是 5 牛顿，与合力成 $60^{\circ}$ 角，求另一个力的大小及其与合力所成的角。
+
+3. 河水流速是向东 2 公里/小时，渡船在水流影响下，以 16 公里/小时的航速正好从北岸直对南岸航行。求渡船在静水中的航速及开动时的方向。
+
+4. 两个向量成 $140^{\circ}$ 角，其中一个向量的大小为 75，它们的和的大小为 50，求另一个向量的大小。
+
+5. 设有 $\triangle ABC$。三个向量的大小分别等于这个三角形三边 $AB$、$BC$、$CA$ 的长度，方向就是从 $A$ 到 $B$、从 $B$ 到 $C$、从 $C$ 到 $A$ 的方向。求这三个向量的和。
+
+6. 作用于同一点的三个力大小相等，互成 $120^{\circ}$ 角。求证它们的合力为零。
+
+7. （1）两个力作用于同一点，大小分别为 7.5 牛顿和 4.8 牛顿，成 $144^{\circ}$ 角，求它们的平衡力。
+
+（2）四个力 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$、$\overrightarrow{OD}$ 分别为 8 牛顿、5 牛顿、7 牛顿、9 牛顿。按逆时针方向，$\angle AOB=110^{\circ}$，$\angle BOC=95^{\circ}$，$\angle COD=105^{\circ}$。用图解法求出它们的平衡力。
+
+\zxswsec{4. 向量的数乘}
+
+我们看两个相同的向量 $\boldsymbol{a}$ 相加：
+\[\boldsymbol{a}+\boldsymbol{a}.\]
+
+由图 1·29，可见 $\boldsymbol{a}+\boldsymbol{a}=\overrightarrow{OA}+\overrightarrow{AB}=\overrightarrow{OB}$。所得的向量的大小是向量 $\boldsymbol{a}$ 的大小的 2 倍，方向与向量 $\boldsymbol{a}$ 的方向相同。
+
+我们可以把 $\boldsymbol{a}+\boldsymbol{a}$ 记作 $2\boldsymbol{a}$。同样，可以把 $\boldsymbol{a}+\boldsymbol{a}+\boldsymbol{a}$ 记作 $3\boldsymbol{a}$。$3\boldsymbol{a}$ 是一个向量，它的大小是向量 $\boldsymbol{a}$ 的大小的 3 倍，方向与向量 $\boldsymbol{a}$ 的方向相同。
+
+\zxswfig{0.28}{figures/part01_p025_f129.png}{图 1·29}
+
+进一步推广，如果 $k$ 是一个正数，我们可以用 $k\boldsymbol{a}$ 表示一个向量，它的大小是向量 $\boldsymbol{a}$ 的大小的 $k$ 倍，方向与向量 $\boldsymbol{a}$ 的方向相同。
+
+如果 $k$ 是一个负数，容易想到，我们可以把 $k\boldsymbol{a}$ 规定为一个向量，它的大小是向量 $\boldsymbol{a}$ 的大小的 $|k|$ 倍，方向与向量 $\boldsymbol{a}$ 的方向相反。这就是（$k$ 是负数）
+\[k\boldsymbol{a}=-(|k|\cdot\boldsymbol{a}).\]
+
+例如，$(-2)\boldsymbol{a}=-(2\boldsymbol{a})$，就是说，我们把 $(-2)\boldsymbol{a}$ 表示这样的一个向量，它的大小是向量 $\boldsymbol{a}$ 的大小的 2 倍，方向与向量 $\boldsymbol{a}$ 的方向相反。又如，$(-4.5)\boldsymbol{a}=-(4.5\boldsymbol{a})$，就是说，$(-4.5)\boldsymbol{a}$ 表示这样的一个向量，它的大小是向量 $\boldsymbol{a}$ 的大小的 4.5 倍，而方向与向量 $\boldsymbol{a}$ 的方向相反。
+
+那么如果 $k$ 等于 $0$ 呢？这时，也很容易想到，可以把 $k\boldsymbol{a}$ 即 $0\boldsymbol{a}$ 规定为零向量 $\mathbf{0}$，这就是 $0\boldsymbol{a}=\mathbf{0}$。
+
+这样，不管 $k$ 是正数、负数或零，我们都规定了 $k\boldsymbol{a}$ 的意义。我们把 $k\boldsymbol{a}$ 叫做向量 $\boldsymbol{a}$ 与数 $k$ 相乘的积。向量与数相乘，可以简单说成是向量的数乘。
+
+关于向量的数乘，容易看到有下面的性质：
+
+（i）$h\cdot(k\boldsymbol{a})=(hk)\cdot\boldsymbol{a}$；
+
+（ii）$(h+k)\cdot\boldsymbol{a}=h\boldsymbol{a}+k\boldsymbol{a}$；
+
+（iii）$k\cdot(\boldsymbol{a}+\boldsymbol{b})=k\boldsymbol{a}+k\boldsymbol{b}$。
+
+这里 $h$、$k$ 是数，$\boldsymbol{a}$、$\boldsymbol{b}$ 表示向量。这些性质，和数的运算性质十分相像，所以容易记忆。但要注意它们表示的意义。例如，性质（iii）是说两个向量的和的 $k$ 倍等于各个向量的 $k$ 倍的和。如在图 1·30 中，$\overrightarrow{OA}=\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$，$\overrightarrow{OC}=\boldsymbol{a}+\boldsymbol{b}$，如果 $\overrightarrow{OA'}=k\boldsymbol{a}$，$\overrightarrow{OB'}=k\boldsymbol{b}$，那么 $\overrightarrow{OC}$ 的 $k$ 倍 $\overrightarrow{OC'}$ 就是 $\overrightarrow{OA'}$ 与 $\overrightarrow{OB'}$ 的和。
+
+\zxswfig{0.35}{figures/p0027_068_148.png}{图 1·30}
+
+利用上面的公式，可以进行关于向量的一些运算。例如，
+\[3\times(4\boldsymbol{a})=(3\times 4)\boldsymbol{a}=12\boldsymbol{a};\]
+\[(5+9)\boldsymbol{a}=5\boldsymbol{a}+9\boldsymbol{a};\]
+\[\frac{1}{2}(\boldsymbol{a}+\boldsymbol{b})=\frac{1}{2}\boldsymbol{a}+\frac{1}{2}\boldsymbol{b}.\]
+
+当然，上面的公式还可以反过来用。例如，
+\[4\boldsymbol{a}+7\boldsymbol{a}=(4+7)\boldsymbol{a}=11\boldsymbol{a};\]
+\[8\boldsymbol{a}+8\boldsymbol{b}=8(\boldsymbol{a}+\boldsymbol{b}).\]
+
+有了向量的数乘以后，我们就可以把所有和某一个向量平行或共线的向量，用简单的形式表示。只要取其中的一个向量作为单位向量，用 $\boldsymbol{e}$ 表示，那么一切与它平行或共线的向量，就都可以表示为 $k\boldsymbol{e}$ 的形式，这里 $k$ 为正数，如 $2\boldsymbol{e}$（图 1·31），$k$ 也可为负数，如 $-3.8\boldsymbol{e}$（图 1·31），$k$ 也可为零（零向量可以看作平行于任何向量）。反过来，一切形如 $k\boldsymbol{e}$（$k>0$，$k<0$，或 $k=0$）的向量，都是与单位向量 $\boldsymbol{e}$ 平行或共线的向量。这样的一个单位向量 $\boldsymbol{e}$，叫做这样的一组平行或共线向量的一个基底。
+
+\zxswfig{0.3}{figures/loc_p0027_491_699.png}{}
+
+对于所有的平面向量，也有类似的情况。在平面内取两个不平行也不共线的单位向量 $\boldsymbol{e}$ 和 $\boldsymbol{f}$，那么容易看到，任何一个平面向量都可以表示成 $h\boldsymbol{e}+k\boldsymbol{f}$ 的形式，这里 $h$、$k$ 是正数，负数或零。例如，设有任意一个平面向量 $\overrightarrow{OC}$（图 1·32），要把它表示成 $h\boldsymbol{e}+k\boldsymbol{f}$ 的形式，可以先作向量 $\overrightarrow{OA}=\boldsymbol{e}$，$\overrightarrow{OB}=\boldsymbol{f}$。过 $C$ 点作平行于 $\overrightarrow{OB}$ 的直线，与 $\overrightarrow{OA}$ 所在的直线交于 $M$；又过 $C$ 点作平行于 $\overrightarrow{OA}$ 的直线，与 $\overrightarrow{OB}$ 所在的直线交于 $N$。如果 $\overrightarrow{OM}=1.8\boldsymbol{e}$，$\overrightarrow{ON}=0.7\boldsymbol{f}$，那么由于 $\overrightarrow{OC}=\overrightarrow{OM}+\overrightarrow{ON}$，所以就可把向量 $\overrightarrow{OC}$ 写成 $1.8\boldsymbol{e}+0.7\boldsymbol{f}$ 的形式。
+
+\zxswfig{0.3}{figures/p0028_698_249.png}{图 1·32}
+
+反过来，也容易看到，形如 $h\boldsymbol{e}+k\boldsymbol{f}$ 的向量都是 $\boldsymbol{e}$ 和 $\boldsymbol{f}$ 所确定的平面内的向量，其中 $h$、$k$ 可以为正，为负或为零。如在图 1·33 中，设向量 $\overrightarrow{OA}=\boldsymbol{e}$，$\overrightarrow{OB}=\boldsymbol{f}$，那么 $0.5\boldsymbol{e}+(-2)\boldsymbol{f}$ 就是向量 $\overrightarrow{OD}$。
+
+\zxswfig{0.36}{figures/loc_p0028_208_647.png}{图 1·33}
+
+像这样的两个不平行也不共线的单位向量 $\boldsymbol{e}$ 和 $\boldsymbol{f}$，叫做平面向量的一组基底。有了平面向量的一组基底 $\boldsymbol{e}$ 和 $\boldsymbol{f}$，就可以把任何一个平面向量表示成 $h\boldsymbol{e}+k\boldsymbol{f}$ 的形式，反过来，所有 $h\boldsymbol{e}+k\boldsymbol{f}$ 形式的向量都是平面向量（$h$、$k$ 可以为正，为负或为零）。把任意一个平面向量 $\boldsymbol{a}$ 写成 $h\boldsymbol{e}+k\boldsymbol{f}$ 的形式，叫做把向量 $\boldsymbol{a}$ 按照这组基底 $\boldsymbol{e}$、$\boldsymbol{f}$ 进行分解。任何一个平面向量，都可以按照某一组基底进行分解。
+
+\textbf{例 1}\quad 已知向量 $\boldsymbol{i}$、$\boldsymbol{j}$（图 1·34），画出向量 $-2.5\boldsymbol{i}+3\boldsymbol{j}$。
+
+解\quad 作 $\overrightarrow{OA}=-2.5\boldsymbol{i}$，又作 $\overrightarrow{OB}=3\boldsymbol{j}$。完成平行四边形 $OACB$，那么 $\overrightarrow{OC}$ 就是求作的向量 $-2.5\boldsymbol{i}+3\boldsymbol{j}$。
+
+\zxswfig{0.85}{figures/loc_p0029_059_417.png}{}
+
+\textbf{例 2}\quad 在 $\triangle ABC$ 中，已知 $\overrightarrow{AB}=\boldsymbol{a}$，$\overrightarrow{AC}=\boldsymbol{b}$，$AD$ 为 $BC$ 边上的中线。用 $\boldsymbol{a}$、$\boldsymbol{b}$ 表示 $\overrightarrow{AD}$（图 1·35）。
+
+解\quad $\overrightarrow{BC}=\overrightarrow{AC}-\overrightarrow{AB}=\boldsymbol{b}-\boldsymbol{a}$，
+\[\overrightarrow{BD}=\frac{1}{2}\overrightarrow{BC}=\frac{1}{2}(\boldsymbol{b}-\boldsymbol{a}).\]
+\[\begin{aligned}
+\therefore\ \overrightarrow{AD}&=\overrightarrow{AB}+\overrightarrow{BD}=\boldsymbol{a}+\frac{1}{2}(\boldsymbol{b}-\boldsymbol{a})\\
+&=\frac{1}{2}(\boldsymbol{a}+\boldsymbol{b}).
+\end{aligned}\]
+
+也可以把 $\overrightarrow{AD}$ 延长到 $E$，使 $DE=AD$。那么 $ABEC$ 是平行四边形，所以 $\overrightarrow{AE}=\overrightarrow{AB}+\overrightarrow{AC}=\boldsymbol{a}+\boldsymbol{b}$，而
+\[\overrightarrow{AD}=\frac{1}{2}\overrightarrow{AE}=\frac{1}{2}(\boldsymbol{a}+\boldsymbol{b}).\]
+
+\textbf{例 3}\quad 如图 1·36，单位向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 成 $120^{\circ}$ 角。向量 $\overrightarrow{OC}$ 的长度为 5 个单位，$\overrightarrow{OC}$ 与 $\overrightarrow{OA}$ 成 $25^{\circ}$ 角。把 $\overrightarrow{OC}$ 按照基底 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 进行分解。
+
+\zxswfig{0.34}{figures/loc_p0030_625_249.png}{图 1·36}
+
+解\quad 过 $C$ 作 $CD\parallel OB$，$CD$ 与 $OA$ 相交于 $D$。又过 $C$ 作 $CE\parallel OA$，$CE$ 与 $OB$ 相交于 $E$。
+
+在 $\triangle OCD$ 中，$\angle COD=25^{\circ}$，
+\[\begin{aligned}
+\angle ODC&=180^{\circ}-\angle AOB=180^{\circ}-120^{\circ}=60^{\circ}.\\
+\angle OCD&=180^{\circ}-\angle COD-\angle ODC\\
+&=180^{\circ}-25^{\circ}-60^{\circ}=95^{\circ}.
+\end{aligned}\]
+
+由正弦定理，
+\[\frac{OD}{\sin OCD}=\frac{DC}{\sin COD}=\frac{OC}{\sin ODC},\]
+即
+\[\frac{OD}{\sin 95^{\circ}}=\frac{DC}{\sin 25^{\circ}}=\frac{5}{\sin 60^{\circ}}.\]
+
+由此可得：
+\[OD=5.752,\quad OE=DC=2.440.\]
+
+因此，
+\[\overrightarrow{OC}=5.752\overrightarrow{OA}+2.440\overrightarrow{OB}.\]
+% <<<PART_END>>>

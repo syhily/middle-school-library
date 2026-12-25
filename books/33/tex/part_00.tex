@@ -1,0 +1,177 @@
+% PART_START_P1
+\renewcommand{\zxswbooktitle}{反射和反演}
+\definecolor{zxswcovbgBks}{HTML}{14294B}
+\definecolor{zxswcovpanelBks}{HTML}{0C1B34}
+\definecolor{zxswcovgoldBks}{HTML}{E8B84B}
+\definecolor{zxswcovcoralBks}{HTML}{E86A4A}
+\definecolor{zxswcovtealBks}{HTML}{4FC3B8}
+\definecolor{zxswcovcreamBks}{HTML}{F7F3E8}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[zxswcovbgBks] (current page.south west) rectangle (current page.north east);
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      % 复古双线外框
+      \draw[zxswcovgoldBks, line width=1pt] (14,14) rectangle (354.5,507.57);
+      \draw[zxswcovgoldBks, line width=0.4pt, opacity=0.65] (18,18) rectangle (350.5,503.57);
+
+      % 角落淡雅圆与对称轴水印
+      \begin{scope}[shift={(52,82)},opacity=0.13]
+        \draw[zxswcovcreamBks, line width=0.8pt] (0,0) circle (30bp);
+        \draw[zxswcovcreamBks, line width=0.8pt] (0,0) circle (15bp);
+        \draw[zxswcovgoldBks, line width=0.8pt, dashed] (-38,0) -- (38,0);
+      \end{scope}
+      \begin{scope}[shift={(316,82)},opacity=0.13]
+        \draw[zxswcovcreamBks, line width=0.8pt] (0,0) circle (28bp);
+        \draw[zxswcovgoldBks, line width=0.8pt] (-36,22) -- (36,22);
+        \draw[zxswcovgoldBks, line width=0.8pt] (0,-36) -- (0,36);
+      \end{scope}
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11.5bp}{15bp}\selectfont, text=zxswcovcreamBks] at (184.25,483)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldBks, line width=0.8pt] (68,483) -- (92,483);
+      \draw[zxswcovgoldBks, line width=0.8pt] (276.5,483) -- (300.5,483);
+
+      % 中央主题图版：反射变换与反演变换
+      \fill[zxswcovpanelBks, rounded corners=9bp] (36,212) rectangle (332.5,448);
+      \draw[zxswcovgoldBks, line width=1pt, rounded corners=9bp] (36,212) rectangle (332.5,448);
+      \draw[zxswcovgoldBks, line width=0.4pt, opacity=0.65, rounded corners=6bp] (40.5,216.5) rectangle (328,443.5);
+      \draw[zxswcovgoldBks, line width=0.5pt, opacity=0.28, dashed] (184.25,248) -- (184.25,428);
+
+      % 左半：关于直线 l 的反射（轴对称）
+      \begin{scope}[shift={(108,340)}]
+        % 对应点连线（垂直于反射轴）
+        \draw[zxswcovcreamBks, opacity=0.55, dashed, line width=0.7pt]
+          (-58,34) -- (58,34)
+          (-20,48) -- (20,48)
+          (-34,-30) -- (34,-30);
+        % 原象三角形 F 与反射象三角形 F_1
+        \fill[zxswcovgoldBks, opacity=0.24] (-58,34) -- (-20,48) -- (-34,-30) -- cycle;
+        \draw[zxswcovgoldBks, line width=1.5pt] (-58,34) -- (-20,48) -- (-34,-30) -- cycle;
+        \fill[zxswcovtealBks, opacity=0.24] (58,34) -- (20,48) -- (34,-30) -- cycle;
+        \draw[zxswcovtealBks, line width=1.5pt] (58,34) -- (20,48) -- (34,-30) -- cycle;
+        % 反射轴 l 与直角记号
+        \draw[zxswcovcreamBks, line width=1.1pt] (0,-62) -- (0,62);
+        \draw[zxswcovcreamBks, line width=0.6pt]
+          (-4,38) -- (-4,34) -- (0,34)
+          (-4,52) -- (-4,48) -- (0,48)
+          (-4,-26) -- (-4,-30) -- (0,-30);
+        % 顶点
+        \foreach \p in {(-58,34),(-20,48),(-34,-30)} \fill[zxswcovgoldBks] \p circle (2bp);
+        \foreach \p in {(58,34),(20,48),(34,-30)} \fill[zxswcovtealBks] \p circle (2bp);
+        % 标注
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcreamBks] at (4,64) {$l$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovgoldBks] at (-65,34) {$A$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovgoldBks] at (-21,58) {$B$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovgoldBks] at (-42,-32) {$C$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovtealBks] at (66,34) {$A_1$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovtealBks] at (21,58) {$B_1$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovtealBks] at (43,-32) {$C_1$};
+      \end{scope}
+      \node[font=\heiti\fontsize{9bp}{12bp}\selectfont, text=zxswcovgoldBks] at (110,229)
+        {反射变换};
+
+      % 右半：关于圆 O(R) 的反演（直线 m 与过反演中心的圆互为反演象）
+      \begin{scope}[shift={(250,336)}]
+        % 反演圆与圆心
+        \draw[zxswcovcreamBks, line width=1.2pt] (0,0) circle (34bp);
+        \fill[zxswcovcreamBks] (0,0) circle (1.6bp);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcreamBks] at (-7,-8) {$O$};
+        % 直线 m: x = 48（不过反演中心 O）
+        \draw[zxswcovcoralBks, line width=1.3pt] (48,-56) -- (48,56);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcoralBks] at (48,64) {$m$};
+        \pgfmathsetmacro{\rad}{34*34/(2*48)}
+        \draw[zxswcovcoralBks, line width=1.3pt] (\rad,0) circle (\rad bp);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcoralBks] at (\rad+3,-\rad-8) {$m_1$};
+        % 点 P 在直线 m 上，P_1 为其在反演象圆 m_1 上的反演点（同一射线与两曲线之交点）
+        \coordinate (P) at (48,{48*tan(34)});
+        \coordinate (P1) at ({2*\rad*cos(34)*cos(34)},{2*\rad*cos(34)*sin(34)});
+        \draw[zxswcovgoldBks, dashed, line width=0.8pt] (0,0) -- (P);
+        \fill[zxswcovcoralBks] (P) circle (2.1bp);
+        \fill[zxswcovtealBks] (P1) circle (2.1bp);
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovcoralBks] at (57,{48*tan(34)+3}) {$P$};
+        \node[font=\fontsize{8.5bp}{10bp}\selectfont, text=zxswcovtealBks] at ({2*\rad*cos(34)*cos(34)-4},{2*\rad*cos(34)*sin(34)+8}) {$P_1$};
+        % 反演半径示意刻度
+        \draw[zxswcovgoldBks, line width=1pt] (0,0) -- (0,34);
+        \node[font=\fontsize{8bp}{10bp}\selectfont, text=zxswcovgoldBks] at (-6,20) {$R$};
+      \end{scope}
+      \node[font=\heiti\fontsize{9bp}{12bp}\selectfont, text=zxswcovtealBks] at (258,229)
+        {反演变换};
+
+      % 书名上方装饰
+      \fill[zxswcovgoldBks] (184.25,201) -- (189.5,196) -- (184.25,191) -- (179,196) -- cycle;
+      \draw[zxswcovgoldBks, line width=0.7pt] (122,196) -- (171,196);
+      \draw[zxswcovgoldBks, line width=0.7pt] (197.5,196) -- (246.5,196);
+
+      % 书名、作者、出版社
+      \node[font=\heiti\bfseries\fontsize{28bp}{34bp}\selectfont, text=zxswcovcreamBks] at (184.25,158)
+        {反射和反演};
+      \draw[zxswcovcoralBks, line width=1.4pt] (152.25,131) -- (216.25,131);
+
+      \node[font=\zhsong\fontsize{14bp}{20bp}\selectfont, text=zxswcovcreamBks] at (184.25,107)
+        {严\quad 镇\quad 军};
+
+      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont, text=zxswcovgoldBks] at (184.25,46)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \node[font=\heiti\fontsize{12bp}{16bp}\selectfont] at (184.25,454)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswrule, line width=0.6pt] (39.7,438) -- (328.8,438);
+      \node[font=\zhsong\bfseries\fontsize{24bp}{32bp}\selectfont] at (184.25,388)
+        {反射和反演};
+      \node[font=\zhsong\fontsize{13bp}{20bp}\selectfont] at (184.25,350)
+        {严\quad 镇\quad 军};
+      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont] at (184.25,68)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+% 版权页（原书 PDF 第 2 页）
+\thispagestyle{empty}%
+\vspace*{\fill}
+\begin{center}
+  \begin{minipage}{0.94\textwidth}
+    \centering
+    {\heiti\fontsize{9.5bp}{14bp}\selectfont 中学生文库\qquad 反射和反演\par}
+    \vspace{4bp}
+    {\color{black}\hrule height 0.8pt}
+    \vspace{10bp}
+    {\zhsong\fontsize{9bp}{14bp}\selectfont
+      严\quad 镇\quad 军\par
+      上海教育出版社出版\par
+      （上海永福路123号）\par}
+    \vspace{4bp}
+    {\fontsize{8.5bp}{13.5bp}\selectfont
+      江苏启东印刷厂印刷\quad 新华书店上海发行所发行\par
+      开本 $787\times 1092$ $1/32$\quad 印张 $3.25$\quad 字数 $65{,}000$\par
+      1981年9月第1版\quad 1986年8月第4次印刷\par
+      印数 $63{,}101$—$103{,}100$ 本\par}
+    \vspace{8bp}
+    {\color{black}\hrule height 0.8pt}
+    \vspace{8bp}
+    {\fontsize{8.5bp}{14bp}\selectfont
+      统一书号：$7150\cdot 2470$\qquad 定价：$0.41$元\par}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\clearpage
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+本书从平面几何对称的知识出发，介绍了反射变换的概念、性质和它在几何极值问题、等周问题、光的传播原理等方面的有趣的应用；在此基础上引出了一般的平面变换的概念，介绍平移变换、旋转变换和相似变换在证明几何问题方面的应用；然后介绍一种尚未纳入国内中学数学教材的反演变换及其应用；最后把代数和几何联系起来，介绍平面变换和复数的关系，利用复数作出各种平面变换的表达式，并介绍更为一般的平面变换。书中还配备少量的习题和解答概要，供选用。本书有助于读者更好地理解、掌握平面几何的某些知识和它的应用。
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P4

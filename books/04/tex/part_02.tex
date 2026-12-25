@@ -1,0 +1,898 @@
+% <<<PART_START>>> book=03 part=part_02 pdf=24-45
+
+\zxswsec{三、用配方法分解因式}
+
+配方法在数学中的应用比较广泛。在这一节里，我们先来讨论它在多项式的因式分解中的应用。
+
+还是从一元二次三项式的因式分解谈起。下面我们先来看一个例子。
+
+[例 1]\quad 把 $3x^2-16x+5$ 分解因式\footnote{在本书中，如不说明在什么数向范围内分解因式，指的都是在有理数范围内。}。
+
+\textbf{解}
+
+\[
+\begin{aligned}
+3x^2-16x+5 &= 3\left(x^2-\frac{16}{3}x+\frac{5}{3}\right) \\
+&= 3\left[x^2-\frac{16}{3}x+\left(\frac{8}{3}\right)^2-\left(\frac{8}{3}\right)^2+\frac{5}{3}\right] \\
+&= 3\left[\left(x-\frac{8}{3}\right)^2-\frac{49}{9}\right] \\
+&= 3\left(x-\frac{8}{3}+\frac{7}{3}\right)\left(x-\frac{8}{3}-\frac{7}{3}\right) \\
+&= 3\left(x-\frac{1}{3}\right)(x-5)=(3x-1)(x-5).
+\end{aligned}
+\]
+
+上面这个例子中，我们先通过配方把原二次三项式化成平方差的形式，然后再用乘法公式进行因式分解。
+
+现在我们来看，对于一般一元二次三项式 $ax^2+bx+c\ (a\neq 0)$，怎样应用配方法来分解因式\footnote{校订注：下页推导原书第二行“$\frac{b}{a}a$”中的“$a$”系“$x$”之误植，第三行分母“$4x^2$”系“$4a^2$”之误植，今均已改正。}。
+
+\[
+\begin{aligned}
+ax^2+bx+c &= a\left(x^2+\frac{b}{a}x+\frac{c}{a}\right) \\
+&= a\left[x^2+\frac{b}{a}x+\left(\frac{b}{2a}\right)^2-\left(\frac{b}{2a}\right)^2+\frac{c}{a}\right] \\
+&= a\left[\left(x+\frac{b}{2a}\right)^2-\frac{b^2-4ac}{4a^2}\right].
+\end{aligned}
+\]
+
+很明显，当 $\Delta=b^2-4ac$ 是有理数的平方时，$\dfrac{\sqrt{b^2-4ac}}{2a}$ 是有理数。这时，
+
+\[
+\begin{aligned}
+& \left(x+\frac{b}{2a}\right)^2-\frac{b^2-4ac}{4a^2}=\left(x+\frac{b}{2a}\right)^2-\left(\frac{\sqrt{b^2-4ac}}{2a}\right)^2 \\
+& \quad =\left[\left(x+\frac{b}{2a}\right)+\frac{\sqrt{b^2-4ac}}{2a}\right]\left[\left(x+\frac{b}{2a}\right)-\frac{\sqrt{b^2-4ac}}{2a}\right].
+\end{aligned}
+\]
+
+\[
+\therefore\quad ax^2+bx+c=a\left(x-\frac{-b+\sqrt{b^2-4ac}}{2a}\right)\left(x-\frac{-b-\sqrt{b^2-4ac}}{2a}\right).
+\]
+
+这就是说，当 $\Delta=b^2-4ac$ 是有理数的平方时，二次三项式 $ax^2+bx+c\ (a\neq 0)$ 可以分解成两个一次因式的乘积。
+
+反过来，如果二次三项式 $ax^2+bx+c\ (a\neq 0)$ 可以分解成两个一次因式的乘积，那么，$\Delta=b^2-4ac$ 是有理数的平方，这个结论是否也成立呢？
+
+如果二次三项式 $ax^2+bx+c\ (a\neq 0)$ 可以分解成两个一次因式的乘积，不妨设
+
+\[
+ax^2+bx+c=(kx+l)(mx+n),
+\]
+这里，$k$、$l$、$m$ 和 $n$ 都是有理数，那么
+
+\[
+ax^2+bx+c=kmx^2+(kn+lm)x+ln.
+\]
+由此可以得到：
+
+\[
+\begin{cases}
+km=a, \\
+kn+lm=b, \\
+ln=c.
+\end{cases}
+\]
+
+\[
+\begin{aligned}
+\therefore\quad \Delta &= b^2-4ac \\
+&= (kn+lm)^2-4\cdot km\cdot ln=(kn-lm)^2.
+\end{aligned}
+\]
+
+这就是说，$\Delta=b^2-4ac$ 是有理数的平方。
+
+所以，如果二次三项式 $ax^2+bx+c\ (a\neq 0)$ 可以分解成两个一次因式的乘积，那么，$\Delta=b^2-4ac$ 是有理数的平方。
+
+容易知道，对于二元二次齐次式 $ax^2+bxy+cy^2$（$a$、$c$ 不同时等于零），我们可以得到同样的结论。
+
+[例 2]\quad 下列各多项式是不是可以分解因式？如果可以分解，就把它分解成两个一次因式的乘积：
+
+(1) $10m^2-17m+3$；
+
+(2) $2x^2-3xy-4y^2$。
+
+\textbf{解}\quad (1) 这里，$a=10$，$b=-17$，$c=3$。
+
+\[
+\therefore\quad \Delta=(-17)^2-4\times 10\times 3=169=13^2.
+\]
+所以，二次三项式 $10m^2-17m+3$ 可以分解因式。
+
+\[
+10m^2-17m+3=(2m-3)(5m-1).
+\]
+
+(2) 这里，$a=2$，$b=-3$，$c=-4$。
+
+\[
+\therefore\quad \Delta=(-3)^2-4\times 2\times (-4)=41.
+\]
+这就是说，$\Delta=b^2-4ac$ 不是有理数的平方，所以，二次三项式 $2x^2-3xy-4y^2$ 不可以分解因式。
+
+[例 3]\quad $a$ 取什么正整数时，$ax^2-3x+2$ 可以分解因式？
+
+\textbf{解}\quad $\Delta=(-3)^2-4\cdot a\cdot 2=9-8a$。
+
+要使 $\Delta$ 是有理数的平方，首先必须使
+
+\[
+9-8a>0.
+\]
+也就是 $a<\dfrac{9}{8}$。
+
+而 $a$ 是正整数。
+
+所以，只有当 $a=1$ 时，$\Delta=9-8a=1^2$，它是有理数的平方。这时，$ax^2-3x+2$ 才可以分解因式。
+
+一元二次三项式的因式分解不一定要采用配方法，有时也可以用“十字相乘法”等方法。不过，“十字相乘法”虽然用起来比较简便，但它只提供了具体的分解方法。而配方法不仅指出怎样来分解，更重要的是，在理论上解决了一个二次三项式在什么条件下才可以分解因式的问题。这是把一个二次三项式进行因式分解的前提。如果一个多项式不可以分解因式，那就没有必要再去研究怎样进行分解了。而且，用配方法还可以解决象例 3 这一类问题。而对于这类问题，如果采用十字相乘法，就无法解决了。
+
+下面我们来研究一元双二次三项式 $ax^4+bx^2+c\ (a\neq 0)$ 的因式分解。
+
+先看下面的两个例子。
+
+[例 4]\quad 把 $x^4-10x^2+9$ 分解因式。
+
+分析：如果把其中的 $x^2$ 看作 $y$，就可以把它当作二次三项式来进行分解。
+
+\textbf{解法一}
+
+\[
+\begin{aligned}
+x^4-10x^2+9 &= x^4-10x^2+25-16 \\
+&= (x^2-5)^2-16 \\
+&= (x^2-1)(x^2-9) \\
+&= (x+1)(x-1)(x+3)(x-3).
+\end{aligned}
+\]
+
+这个题目也可以先通过加上 $6x^2$，把其中的 $x^4+9$ 配成完全平方式，以便把原来的多项式化为平方差的形式，然后再用乘法公式进行分解。
+
+\textbf{解法二}
+
+\[
+\begin{aligned}
+x^4-10x^2+9 &= x^4+6x^2+9-16x^2 \\
+&= (x^2+3)^2-16x^2 \\
+&= (x^2+4x+3)(x^2-4x+3) \\
+&= (x+1)(x-1)(x+3)(x-3).
+\end{aligned}
+\]
+
+[例 5]\quad 把 $x^4-6x^2+1$ 分解因式。
+
+分析：如果按照上面第一种方法，就 $x^4-6x^2$ 这两项来配方，得到：
+
+\[
+x^4-6x^2+1=x^4-6x^2+9-8=(x^2-3)^2-8.
+\]
+
+因为 $8$ 不是有理数的平方，这样就不能再分解下去。但是我们能不能就说，这个多项式不可以分解因式呢？还不能。因为这种情形只告诉我们，应用第一种方法不能把这个多项式分解因式。如果用第二种方法，先就 $x^4+1$ 这两项来配方，那么就可以分解下去了。
+
+\textbf{解}
+
+\[
+\begin{aligned}
+x^4-6x^2+1 &= x^4-2x^2+1-4x^2 \\
+&= (x^2-1)^2-4x^2 \\
+&= (x^2+2x-1)(x^2-2x-1).
+\end{aligned}
+\]
+
+从上面这两个例子我们可以看到，用配方法把一元双二次三项式 $ax^4+bx^2+c$ 分解因式，可能有两种途径：一种是先把 $ax^4+bx^2$ 配成完全平方式，再应用平方差公式进行分解；另一种是先把 $ax^4+c$ 配成完全平方式，再应用平方差公式进行分解。
+
+我们要问，在什么条件下，一个一元双二次三项式可以分解因式呢？如果可以分解，那么在哪种情形下可以按照第一种途径来分解？而在哪种情形下则必须按照第二种途径来分解？
+
+下面我们就来回答这个问题。
+
+为了研究方便起见，我们先讨论首项系数是 $1$ 的情形，就是一元双二次三项式 $x^4+px^2+q$ 的因式分解问题。
+
+用第一种方法来配方，可以得到：
+
+\[
+\begin{aligned}
+x^4+px^2+q &= x^4+px^2+\left(\frac{p}{2}\right)^2-\left(\frac{p}{2}\right)^2+q \\
+&= \left(x^2+\frac{p}{2}\right)^2-\frac{p^2-4q}{4}.
+\end{aligned}
+\]
+
+如果 $p^2-4q$ 是有理数的平方，那么
+
+\[
+x^4+px^2+q=\left(x^2-\frac{-p+\sqrt{p^2-4q}}{2}\right)\left(x^2-\frac{-p-\sqrt{p^2-4q}}{2}\right).
+\]
+
+这就是说，当 $p^2-4q$ 是有理数的平方时，一元双二次三项式 $x^4+px^2+q$ 可以分解成两个二次因式的乘积。
+
+如果用第二种方法来配方，那么首先必须使 $q$ 是有理数的平方，这样，才可以得到下面的结果。就是：
+
+\[
+\begin{aligned}
+x^4+px^2+q &= x^4+2\sqrt{q}x^2+q-(2\sqrt{q}-p)x^2 \\
+&= (x^2+\sqrt{q})^2-(2\sqrt{q}-p)x^2;
+\end{aligned}
+\]
+或者
+
+\[
+\begin{aligned}
+x^4+px^2+q &= x^4-2\sqrt{q}x^2+q-(-2\sqrt{q}-p)x^2 \\
+&= (x^2-\sqrt{q})^2-(-2\sqrt{q}-p)x^2.
+\end{aligned}
+\]
+
+如果 $2\sqrt{q}-p$ 或者 $-2\sqrt{q}-p$ 是有理数的平方，那么
+
+\[
+\begin{aligned}
+x^4+px^2+q &= (x^2+\sqrt{2\sqrt{q}-p}x+\sqrt{q}) \\
+&\quad (x^2-\sqrt{2\sqrt{q}-p}x+\sqrt{q});
+\end{aligned}
+\]
+或者
+
+\[
+x^4+px^2+q=(x^2+\sqrt{-2\sqrt{q}-p}x-\sqrt{q})(x^2-\sqrt{-2\sqrt{q}-p}x-\sqrt{q}).
+\]
+
+这就是说，当 $q$ 是有理数的平方，并且 $2\sqrt{q}-p$ 或者 $-2\sqrt{q}-p$ 也是有理数的平方时，一元双二次三项式 $x^4+px^2+q$ 可以分解成两个二次因式的乘积。
+
+由此可以得到下面的结论：
+
+如果 $p^2-4q$ 是有理数的平方，那么一元双二次三项式 $x^4+px^2+q$ 可以分解成两个二次因式的乘积；
+
+或者，如果 $q$ 和 $2\sqrt{q}-p$（或 $-2\sqrt{q}-p$）都是有理数的平方，那么一元双二次三项式 $x^4+px^2+q$ 可以分解成两个二次因式的乘积。
+
+同时，我们也可以看到，前一种情形，是按照第一种途径配方并分解因式的，而后一种情形，则是按照第二种途径配方并分解因式的。
+
+反过来，如果一元双二次三项式 $x^4+px^2+q$ 可以分解成两个二次因式的乘积，那么 $p^2-4q$ 是有理数的平方；或者 $q$ 和 $2\sqrt{q}-p$（或 $-2\sqrt{q}-p$）都是有理数的平方。这个结论是否也成立呢？
+
+如果 $x^4+px^2+q$ 可以分解成两个二次因式的乘积，设
+
+\[
+x^4+px^2+q=(x^2+kx+l)(x^2+mx+n),
+\]
+这里，$p$、$q$、$k$、$l$、$m$ 和 $n$ 都是有理数，那么
+
+\[
+\begin{aligned}
+x^4+px^2+q &= x^4+(k+m)x^3 \\
+&\quad +(l+km+n)x^2+(lm+kn)x+ln.
+\end{aligned}
+\]
+由此可以得到：
+
+\[
+\left\{
+\begin{array}{l@{\qquad}r}
+k+m=0, & (1)\\
+l+km+n=p, & (2)\\
+lm+kn=0, & (3)\\
+ln=q. & (4)
+\end{array}
+\right.
+\]
+
+由 (1)，得 $k=-m$。
+
+代入 (3)，得 $lm-mn=0$，
+
+就是 $m=0$，或者 $l=n$。
+
+代入 (2) 和 (4)，得
+
+\[
+\left\{
+\begin{array}{l}
+l+n=p,\\
+ln=q;
+\end{array}
+\right. \tag{I}
+\]
+或者
+
+\[
+\left\{
+\begin{array}{l}
+2l-k^2=p,\\
+l^2=q.
+\end{array}
+\right. \tag{II}
+\]
+
+由 (I)，得
+
+\[
+p^2-4q=(l+n)^2-4ln=(l-n)^2.
+\]
+所以，$p^2-4q$ 是有理数的平方。
+
+由 (II)，得 $q=l^2$。
+
+所以 $q$ 是有理数的平方。这时，
+
+(1) 如果 $\sqrt{q}=l$，那么
+
+\[
+2\sqrt{q}-p=2l-(2l-k^2)=k^2.
+\]
+所以，$2\sqrt{q}-p$ 是有理数的平方。
+
+(2) 如果 $\sqrt{q}=-l$，那么
+
+\[
+-2\sqrt{q}-p=-2(-l)-(2l-k^2)=k^2.
+\]
+所以，$-2\sqrt{q}-p$ 是有理数的平方。
+
+这就是说，如果 $x^4+px^2+q$ 可以分解成两个二次因式的乘积，那么 $p^2-4q$ 是有理数的平方；或者 $q$ 和 $2\sqrt{q}-p$（或 $-2\sqrt{q}-p$）都是有理数的平方。
+
+对于首项系数不是 $1$ 的双二次三项式 $ax^4+bx^2+c\ (a\neq 0)$ 的因式分解，我们可以先把它的首项系数 $a$ 提取出来，就是：
+
+\[
+ax^4+bx^2+c=a\left(x^4+\frac{b}{a}x^2+\frac{c}{a}\right),
+\]
+从而把问题转化为首项系数是 $1$ 的双二次三项式的因式分解问题来加以讨论。
+
+容易知道，用同样的方法可以证明，二元四次齐次式 $ax^4+bx^2y^2+cy^4$（$a$、$c$ 不同时等于零）也有相同的结论。
+
+[例 6]\quad 下列各式是否可以分解成两个二次因式的乘积？如果可以分解的话，把它分解成两个二次因式的乘积。
+
+(1) $2x^4-9x^2-5$；\qquad (2) $x^4-7x^2+81$；
+
+(3) $x^4+9x^2y^2+16y^4$。
+
+\textbf{解}\quad (1) $2x^4-9x^2-5=2\left(x^4-\dfrac{9}{2}x^2-\dfrac{5}{2}\right)$。
+
+这里，$p=-\dfrac{9}{2}$，$q=-\dfrac{5}{2}$。
+
+\[
+\therefore\quad p^2-4q=\left(-\frac{9}{2}\right)^2-4\left(-\frac{5}{2}\right)=\frac{121}{4}=\left(\frac{11}{2}\right)^2.
+\]
+所以，$2x^4-9x^2-5$ 可以分解成两个二次因式的乘积。
+
+\[
+2x^4-9x^2-5=(2x^2+1)(x^2-5).
+\]
+
+(2) 这里，$p=-7$，$q=81$。
+
+因为 $q=9^2$，
+
+又 $2\sqrt{q}-p=2\sqrt{81}-(-7)=25=5^2$。
+
+所以，$x^4-7x^2+81$ 可以分解成两个二次因式的乘积。
+
+\[
+\begin{aligned}
+x^4-7x^2+81 &= x^4+18x^2+81-25x^2 \\
+&= (x^2+9)^2-25x^2 \\
+&= (x^2+5x+9)(x^2-5x+9).
+\end{aligned}
+\]
+
+(3) 这里，$p=9$，$q=16$。
+
+\[
+\therefore\quad p^2-4q=9^2-4\times 16=17.
+\]
+所以，$p^2-4q$ 不是有理数的平方。
+
+而 $q=16=4^2$。
+
+但
+
+\[
+\begin{aligned}
+2\sqrt{q}-p &= 2\sqrt{16}-9=-1,\\
+-2\sqrt{q}-p &= -2\sqrt{16}-9=-17,
+\end{aligned}
+\]
+它们都不是有理数的平方。
+
+所以，$x^4+9x^2y^2+16y^4$ 不可以分解成两个二次因式的乘积。
+
+如果一个双二次三项式可以分解成两个二次因式的乘积，那么我们可以把这两个二次因式分别作为二次三项式，再讨论把它们分解因式的可能性。
+
+还必须注意，如果说一个双二次三项式不可以分解成两个二次因式的乘积，那仅仅指的是在有理数范围内，而决不排除在实数范围或者复数范围内把它分解因式的可能性。
+
+最后，我们来讨论二元二次六项式 $ax^2+bxy+cy^2+dx+ey+f$（$a$、$c$ 不同时等于零）的因式分解。
+
+还是先从具体例子出发来进行研究。
+
+[例 7]\quad 把 $x^2+3xy+2y^2+4x+5y+3$ 分解因式。
+
+分析：如果我们把这个多项式看成是 $x$ 的二次三项式，就可以应用配方法来分解因式了。
+
+\textbf{解}
+
+\[
+\begin{aligned}
+x^2+3xy+2y^2+4x+5y+3
+&= x^2+(3y+4)x+2y^2+5y+3 \\
+&= x^2+2\left(\frac{3y+4}{2}\right)x+\left(\frac{3y+4}{2}\right)^2 \\
+&\quad -\left(\frac{3y+4}{2}\right)^2+2y^2+5y+3 \\
+&= \left(x+\frac{3y+4}{2}\right)^2-\frac{y^2+4y+4}{4} \\
+&= \left(x+\frac{3y+4}{2}\right)^2-\left(\frac{y+2}{2}\right)^2 \\
+&= \left(x+\frac{3y+4}{2}+\frac{y+2}{2}\right)\!\left(x+\frac{3y+4}{2}-\frac{y+2}{2}\right) \\
+&= (x+2y+3)(x+y+1).
+\end{aligned}
+\]
+
+下面我们来研究在什么条件下，一个二元二次六项式可以分解因式。现在先看，如果一个二元二次六项式可以分解因式，我们可以得到什么结论。
+
+设在二元二次六项式 $ax^2+bxy+cy^2+dx+ey+f$ 中，$a$、$c$ 不同时等于零，我们不妨设 $a\neq 0$。先把这个多项式表示成 $x$ 的二次三项式，就是：
+
+\[
+\begin{aligned}
+ax^2+bxy+cy^2+dx+ey+f &= ax^2+(by+d)x+cy^2+ey+f.
+\end{aligned}
+\]
+
+如果这个多项式可以分解因式，那么
+
+\[
+\begin{aligned}
+\Delta_1 &= (by+d)^2-4a(cy^2+ey+f) \\
+&= (b^2-4ac)y^2+(2bd-4ae)y+d^2-4af,
+\end{aligned}
+\]
+它是完全平方式。所以
+
+\[
+\Delta_2=(2bd-4ae)^2-4(b^2-4ac)(d^2-4af)=0,
+\]
+并且，$b^2-4ac$ 是有理数的平方。
+{\renewcommand{\thefootnote}{}%
+\footnotetext{校订注：上式原书误印为“$\Delta_2=a(4acf+bde-ae^2-cd^2-fb^2)=0$”，漏印系数“$-16$”；因后文只取其等于零的条件，结论不受影响。又例 7 解中“$3y+4$”原书个别处误植为“$3y+1$”，已一并改正。}}
+
+\[
+\because\quad \Delta_2=-16a(4acf+bde-ae^2-cd^2-fb^2)=0,
+\]
+而 $a\neq 0$，
+
+\[
+\therefore\quad 4acf+bde-ae^2-cd^2-fb^2=0.
+\]
+
+如果用行列式来表示，就是：
+
+\[
+D=\begin{vmatrix}
+2a & b & d\\
+b & 2c & e\\
+d & e & 2f
+\end{vmatrix}=0.
+\]
+
+由此可以得到：
+
+如果二元二次六项式 $ax^2+bxy+cy^2+dx+ey+f$ 可以分解成两个一次因式的乘积，那么
+
+\[
+D=\begin{vmatrix}
+2a & b & d\\
+b & 2c & e\\
+d & e & 2f
+\end{vmatrix}=0,
+\]
+并且 $\Delta_{xy}$ 是有理数的平方。这里，$\Delta_{xy}=b^2-4ac$。
+
+如果我们把上面的过程逆推上去，就可以得到：当 $D=0$，并且 $\Delta_{xy}$ 是有理数的平方时，$ax^2+bxy+cy^2+dx+ey+f$ 可以分解成两个一次因式的乘积。
+
+容易知道，对于三元二次齐次式 $ax^2+bxy+cy^2+dxz+eyz+fz^2$，我们也可以得到相同的结论。
+
+[例 8]\quad 下列各多项式是否可以分解成两个一次因式的乘积？如果可以的话，试用配方法把它分解成两个一次因式的乘积。
+
+(1) $2a^2-ab-6b^2+4a-b-5$；
+
+(2) $2x^2-9y^2-8xz+8z^2$；
+
+(3) $6x^2+xy-12y^2+x+10y-2$。
+
+\textbf{解}\quad (1) 这里
+
+\[
+D=\begin{vmatrix}
+4 & -1 & 4\\
+-1 & -12 & -1\\
+4 & -1 & -10
+\end{vmatrix}=686\neq 0.
+\]
+
+所以，这个多项式不可以把它分解成两个一次因式的乘积。
+
+(2) 这里，$\Delta_{xy}=0^2-4\times 2\times (-9)=72$，
+
+它不是有理数的平方。
+
+所以，这个多项式不可以把它分解成两个一次因式的乘积。
+
+(3) 这里
+
+\[
+D=\begin{vmatrix}
+12 & 1 & 1\\
+1 & -24 & 10\\
+1 & 10 & -4
+\end{vmatrix}=0,
+\]
+并且 $\Delta_{xy}=1^2-4\times 6\times (-12)=289=17^2$。
+
+所以，这个多项式可以把它分解成两个一次因式的乘积。
+
+\[
+\begin{aligned}
+& 6x^2+xy-12y^2+x+10y-2 \\
+&\quad =6x^2+(y+1)x-12y^2+10y-2 \\
+&\quad =6\left(x^2+\frac{y+1}{6}x-\frac{12y^2-10y+2}{6}\right) \\
+&\quad =6\left[x^2+2\left(\frac{y+1}{12}\right)x+\left(\frac{y+1}{12}\right)^2\right. \\
+&\qquad\quad \left.-\left(\frac{y+1}{12}\right)^2-\frac{12y^2-10y+2}{6}\right] \\
+&\quad =6\left[\left(x+\frac{y+1}{12}\right)^2-\frac{289y^2-238y+49}{144}\right] \\
+&\quad =6\left[\left(x+\frac{y+1}{12}\right)^2-\left(\frac{17y-7}{12}\right)^2\right] \\
+&\quad =6\left(x+\frac{3y-1}{2}\right)\left(x-\frac{4y-2}{3}\right) \\
+&\quad =(2x+3y-1)(3x-4y+2).
+\end{aligned}
+\]
+
+这里，还必须指出，对于二元二次六项式 $ax^2+bxy+cy^2+dx+ey+f$（$a$、$c$ 不同时等于零）的因式分解，应用配方法的主要目的是，为了解决它在什么条件下才可以分解因式的问题。至于怎样求出它的两个一次因式，那就可以用配方法，也可以用求根公式法、待定系数法，或者十字相乘法等。上面这个多项式就可以应用这些方法来分解因式。
+
+例如，用十字相乘法把这个多项式分解因式。
+
+先把 $12y^2-10y+2$ 分解因式，就是：
+\begin{center}
+\begin{tikzpicture}[baseline=(current bounding box.center), scale=0.85]
+  \node at (-0.7,0.4) {$3$};
+  \node at (-0.7,-0.4) {$4$};
+  \node at (0.9,0.4) {$-1$};
+  \node at (0.9,-0.4) {$-2$};
+  \draw (-0.45,0.3) -- (0.55,-0.3);
+  \draw (-0.45,-0.3) -- (0.55,0.3);
+\end{tikzpicture}
+\end{center}
+
+\[
+\therefore\quad 12y^2-10y+2=(3y-1)(4y-2).
+\]
+
+再把 $6x^2+(y+1)x-(3y-1)(4y-2)$ 分解因式，就是：
+\begin{center}
+\begin{tikzpicture}[baseline=(current bounding box.center), scale=0.85]
+  \node at (-0.7,0.4) {$2$};
+  \node at (-0.7,-0.4) {$3$};
+  \node at (1.2,0.4) {$3y-1$};
+  \node at (1.3,-0.4) {$-(4y-2)$};
+  \draw (-0.45,0.3) -- (0.55,-0.3);
+  \draw (-0.45,-0.3) -- (0.55,0.3);
+\end{tikzpicture}
+\end{center}
+
+\[
+\begin{aligned}
+\therefore\quad & 6x^2+(y+1)x-(3y-1)(4y-2) \\
+&\quad =[2x+(3y-1)][3x-(4y-2)].
+\end{aligned}
+\]
+
+也就是\footnote{校订注：下式第二、三行“$6x^2-(y+1)x$”原书误印为减号，应为“$6x^2+(y+1)x$”。}
+
+\[
+\begin{aligned}
+& 6x^2+xy-12y^2+x+10y-2 \\
+&\quad =6x^2+(y+1)x-(12y^2-10y+2) \\
+&\quad =6x^2+(y+1)x-(3y-1)(4y-2) \\
+&\quad =[2x+(3y-1)][3x-(4y-2)] \\
+&\quad =(2x+3y-1)(3x-4y+2).
+\end{aligned}
+\]
+
+读者可以试着用其他几种方法来把这多项式分解因式。
+
+[例 9]\quad $k$ 取什么数值时，多项式 $2x^2+xy+ky^2-2xz+17yz-12z^2$ 可以分解成两个一次因式的乘积？
+
+\textbf{解}\quad 这里
+
+\[
+D=\begin{vmatrix}
+4 & 1 & -2\\
+1 & 2k & 17\\
+-2 & 17 & -24
+\end{vmatrix}=0.
+\]
+由此得出：
+
+\[
+k=-6,
+\]
+代入 $\Delta_{xy}$，得
+
+\[
+\Delta_{xy}=1^2-4\times 2\times k=1^2-4\times 2\times (-6)=49=7^2.
+\]
+
+所以，当 $k=-6$ 时，这个多项式可以分解成两个一次因式的乘积。
+
+上面我们研究了用配方法把几种常见的多项式分解因式。有时，一些比较复杂的多项式，也可以用配方法把它们分解因式。下面我们举几个例子来加以说明。
+
+[例 10]\quad 把 $x^4+y^4+16z^4-2x^2y^2-8x^2z^2-8y^2z^2$ 分解因式。
+
+\textbf{解}
+
+\[
+\begin{aligned}
+& x^4+y^4+16z^4-2x^2y^2-8x^2z^2-8y^2z^2 \\
+&\quad =x^4+2x^2y^2+y^4-8x^2z^2-8y^2z^2+16z^4-4x^2y^2 \\
+&\quad =(x^2+y^2)^2-8z^2(x^2+y^2)+16z^4-4x^2y^2 \\
+&\quad =(x^2+y^2-4z^2)^2-4x^2y^2 \\
+&\quad =(x^2+2xy+y^2-4z^2)(x^2-2xy+y^2-4z^2) \\
+&\quad =[(x+y)^2-4z^2][(x-y)^2-4z^2] \\
+&\quad =(x+y+2z)(x+y-2z)(x-y+2z)(x-y-2z).
+\end{aligned}
+\]
+
+上面这个例子中，我们先把 $-2x^2y^2$ 拆成 $2x^2y^2$ 和 $-4x^2y^2$ 两项，然后把 $x^4+y^4+16z^4-8x^2z^2-8y^2z^2$\footnote{校订注：此处“$16z^4$”原书误印为“$-16z^4$”。}加上 $2x^2y^2$ 配成三项式 $x^2+y^2-4z^2$ 的完全平方式，再分解因式。
+
+[例 11]\quad 把 $a^4+b^4+(a+b)^4$ 分解因式。
+
+\textbf{解}
+
+\[
+\begin{aligned}
+& a^4+b^4+(a+b)^4 \\
+&\quad =a^4+2a^2b^2+b^4-2a^2b^2+(a+b)^4 \\
+&\quad =(a^2+b^2)^2-2a^2b^2+(a+b)^4 \\
+&\quad =(a^2+2ab+b^2-2ab)^2-2a^2b^2+(a+b)^4 \\
+&\quad =[(a+b)^2-2ab]^2-2a^2b^2+(a+b)^4 \\
+&\quad =(a+b)^4-4ab(a+b)^2+4a^2b^2-2a^2b^2+(a+b)^4 \\
+&\quad =2(a+b)^4-4ab(a+b)^2+2a^2b^2 \\
+&\quad =2[(a+b)^4-2ab(a+b)^2+a^2b^2] \\
+&\quad =2[(a+b)^2-ab]^2=2(a^2+ab+b^2)^2.
+\end{aligned}
+\]
+
+上面这个例子中，我们进行了两次配方，第一次加上 $2a^2b^2$ 后把 $a^4+b^4$ 配成 $(a^2+b^2)^2$，第二次加上 $2ab$ 后把 $a^2+b^2$ 配成 $(a+b)^2$，然后再分解因式。
+
+\zxswsub{练\quad 习\quad 三}
+
+1. 判定下列多项式是否可以分解因式：
+
+(1) $2x^2-5x+3$；\qquad (2) $3y^2+2y-3$；
+
+(3) $abx^2-(ac-b^2)xy-bcy^2$；
+
+(4) $5m^4+14m^2-3$；
+
+(5) $a^4-30a^2b^2+49b^4$；
+
+(6) $p^4-5p^2+16$；
+
+(7) $2x^2-xy-6y^2+2x+17y-12$；
+
+(8) $10a^2-23ab-5b^2+13ac+8bc-c^2$；
+
+(9) $2m^2-3n^2-12ml+18l^2$；
+
+(10) $4a^2x^2-4abxy-3b^2y^2-4ax+10by-3$。
+
+2. (1) 已知 $p$、$q$、$r$ 是有理数，求证：多项式 $(p+q+r)x^2-2(p+q)x+(p+q-r)$ 可以把它分解因式。
+
+(2) 已知 $a$ 是有理数，求证：多项式 $(a^2-2a-3)x^2+(2a^2-3a-1)xy+(a^2-a)y^2$ 可以把它分解因式。
+
+3. 当 $k$ 取什么数值时，多项式 $3x^2+kxy-10y^2+2xz-7yz-z^2$ 可以把它分解因式？
+
+4. 当 $m$ 取什么数值时，方程 $mx^2-2xy-3y^2+3x-5y+2=0$ 的图形是两条直线？
+
+5. 用配方法分解下列各式的因式：
+
+(1) $x^8+x^4+1$；\footnote{校订注：本小题原书首项指数印作“$5$”（$x^5+x^4+1$），据书末答案 $(x^2+x+1)(x^2-x+1)(x^4-x^2+1)$ 校订为 $x^8+x^4+1$。}
+
+(2) $x^4+x^2-2ax-a^2+1$；
+
+(3) $a^4-2(m^2+n^2)a^2+(m^2-n^2)^2$；
+
+(4) $(x+1)^4+(x^2-1)^2+(x-1)^4$；
+
+(5) $a^2-b^2-3c^2-2ac+4bc$。
+
+\zxswsec{四、用配方法化简二次根式 $\sqrt{a\pm 2\sqrt{b}}$}
+
+形如 $\sqrt{a\pm 2\sqrt{b}}$ 的根式（$a$、$b$ 是正有理数，$b$ 不是完全平方数），如果它的被开方式能够配成完全平方的形式，就可以把它化简。
+
+[例 1]\quad 计算：$\sqrt{4+2\sqrt{3}}$。
+
+\textbf{解}\footnote{校订注：下式第一行根号内原书误印为“$3-2\sqrt{3}-1$”，应为“$3+2\sqrt{3}+1$”。}
+
+\[
+\begin{aligned}
+\sqrt{4+2\sqrt{3}} &= \sqrt{3+2\sqrt{3}+1} \\
+&= \sqrt{(\sqrt{3})^2+2\sqrt{3}\times 1+1^2} \\
+&= \sqrt{(\sqrt{3}+1)^2} \\
+&= \sqrt{3}+1.
+\end{aligned}
+\]
+
+解这个问题的关键是，要把被开方式 $4+2\sqrt{3}$ 配成 $(\sqrt{3}+1)^2$ 的形式。
+
+那么，在什么条件下，被开方式 $a\pm 2\sqrt{b}$ 可以配成完全平方的形式呢？
+
+要使 $a\pm 2\sqrt{b}$ 可以配成完全平方的形式，必须使
+
+\[
+a\pm 2\sqrt{b}=(\sqrt{x}\pm\sqrt{y})^2,
+\]
+这里 $x$、$y$ 都是正有理数，并且 $x>y$。
+
+就是
+
+\[
+a\pm 2\sqrt{b}=x+y\pm 2\sqrt{xy}.
+\]
+
+由此可得：
+
+\[
+\begin{cases}
+x+y=a\footnotemark\,,\\
+xy=b.
+\end{cases}
+\]
+\footnotetext{这个结论可以这样来证明：设 $a\pm 2\sqrt{b}=x+y\pm 2\sqrt{xy}$。移项，得 $\pm 2\sqrt{xy}=(a-x-y)\pm 2\sqrt{b}$。两边平方，得 $4xy=(a-x-y)^2+4b\pm 4(a-x-y)\sqrt{b}$，即 $\pm 4(a-x-y)\sqrt{b}=4(xy-b)-(a-x-y)^2$。因为 $b$ 不是完全平方数，所以 $\sqrt{b}$ 是无理数。这样，要使等式成立，必须使 $a-x-y=0$。因为如果 $a-x-y\neq 0$，那么 $\sqrt{b}=\dfrac{4(xy-b)-(a-x-y)^2}{\pm 4(a-x-y)}$（原书分子“$xy-b$”误植为“$xy-t$”，今已改正），这就得出一个无理数与有理数相等的结论。很明显，这是不可能的。所以 $x+y=a$。于是 $2\sqrt{xy}=2\sqrt{b}$，就是 $xy=b$。}
+
+解这个方程组，得
+
+\[
+\left\{
+\begin{array}{l}
+x=\dfrac{a+\sqrt{a^2-4b}}{2},\\[6pt]
+y=\dfrac{a-\sqrt{a^2-4b}}{2},
+\end{array}
+\right.\quad
+\left\{
+\begin{array}{l}
+x=\dfrac{a-\sqrt{a^2-4b}}{2},\\[6pt]
+y=\dfrac{a+\sqrt{a^2-4b}}{2}.
+\end{array}
+\right.
+\]
+\[
+\because\quad x>y,
+\]
+\[
+\therefore\quad
+\left\{
+\begin{array}{l}
+x=\dfrac{a+\sqrt{a^2-4b}}{2},\\[6pt]
+y=\dfrac{a-\sqrt{a^2-4b}}{2}.
+\end{array}
+\right.
+\]
+
+只有当 $a^2-4b$ 是完全平方数时，$x$、$y$ 的值才都是正有理数。这时，我们可以把 $a\pm 2\sqrt{b}$ 配成完全平方的形式。就是：
+\[
+a\pm 2\sqrt{b}=(\sqrt{x}\pm\sqrt{y})^2.
+\]
+
+也只有在这个条件下，才可以把根式 $\sqrt{a\pm 2\sqrt{b}}$ 化简\footnote{如果 $a^2-4b$ 不是完全平方数，我们也可以证得
+\[\sqrt{a\pm 2\sqrt{b}}=\sqrt{\frac{a+\sqrt{a^2-4b}}{2}}\pm\sqrt{\frac{a-\sqrt{a^2-4b}}{2}}.\]
+不过，这样得到的结果比原式反而复杂。}。
+
+[例 2]\quad 计算：$\sqrt{7-2\sqrt{10}}$。
+
+解\quad 这里，$a^2-4b=7^2-4\times 10=9$，它是完全平方数，所以，这个根式可以把它化简。
+\[
+\begin{aligned}
+\sqrt{7-2\sqrt{10}} &= \sqrt{5-2\cdot\sqrt{5}\cdot\sqrt{2}+2} \\
+&= \sqrt{(\sqrt{5}-\sqrt{2})^2}=\sqrt{5}-\sqrt{2}.
+\end{aligned}
+\]
+
+[例 3]\quad 如果 $a>1$，化简 $\sqrt{a+2\sqrt{a-1}}$。
+
+解\footnote{校订注：下式左边根号内原书印作“$a-2\sqrt{a-1}$”，依题意及下文配方应为“$a+2\sqrt{a-1}$”。}\quad
+\[
+\begin{aligned}
+\sqrt{a+2\sqrt{a-1}} &= \sqrt{a-1+2\sqrt{a-1}+1} \\
+&= \sqrt{(\sqrt{a-1}+1)^2}=\sqrt{a-1}+1.
+\end{aligned}
+\]
+
+也有些根式，原来不是 $\sqrt{a\pm 2\sqrt{b}}$ 的形式，但是通过变形，可以化成这种形式。
+
+[例 4]\quad 计算：$\sqrt{9+6\sqrt{2}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{9+6\sqrt{2}} &= \sqrt{9+2\sqrt{18}}=\sqrt{6+2\cdot\sqrt{6}\cdot\sqrt{3}+3} \\
+&= \sqrt{(\sqrt{6}+\sqrt{3})^2}=\sqrt{6}+\sqrt{3}.
+\end{aligned}
+\]
+
+[例 5]\quad 计算：$\sqrt{4-\sqrt{15}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{4-\sqrt{15}} &= \sqrt{\frac{8-2\sqrt{15}}{2}} \\
+&= \frac{\sqrt{5-2\cdot\sqrt{5}\cdot\sqrt{3}+3}}{\sqrt{2}}=\frac{\sqrt{(\sqrt{5}-\sqrt{3})^2}}{\sqrt{2}} \\
+&= \frac{\sqrt{5}-\sqrt{3}}{\sqrt{2}}=\frac{1}{2}(\sqrt{10}-\sqrt{6}).
+\end{aligned}
+\]
+
+[例 6]\quad 计算：$\sqrt{14-5\sqrt{3}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{14-5\sqrt{3}} &= \sqrt{14-\sqrt{75}}=\sqrt{\frac{28-2\sqrt{75}}{2}} \\
+&= \frac{\sqrt{25-2\cdot 5\cdot\sqrt{3}+3}}{\sqrt{2}}=\frac{\sqrt{(5-\sqrt{3})^2}}{\sqrt{2}} \\
+&= \frac{5-\sqrt{3}}{\sqrt{2}}=\frac{1}{2}(5\sqrt{2}-\sqrt{6}).
+\end{aligned}
+\]
+
+[例 7]\quad 计算：$\sqrt[4]{17+12\sqrt{2}}$。
+
+解\footnote{校订注：下式第二行右边根号内“$9-2\cdot\sqrt{9}\cdot\sqrt{8}+8$”原书中间印作“$-$”，应为“$+$”（即 $9+2\sqrt{72}$ 的配方项）。}
+\[
+\begin{aligned}
+\sqrt[4]{17+12\sqrt{2}} &= \sqrt{\sqrt{17+12\sqrt{2}}} \\
+&= \sqrt{\sqrt{17+2\sqrt{72}}}=\sqrt{\sqrt{9+2\cdot\sqrt{9}\cdot\sqrt{8}+8}} \\
+&= \sqrt{\sqrt{(3+2\sqrt{2})^2}}=\sqrt{3+2\sqrt{2}} \\
+&= \sqrt{2+2\cdot\sqrt{2}\cdot 1+1}=\sqrt{(\sqrt{2}+1)^2} \\
+&= \sqrt{2}+1.
+\end{aligned}
+\]
+
+[例 8]\quad 计算：$\sqrt{3+\sqrt{5-\sqrt{13+4\sqrt{3}}}}$。
+
+解
+\[
+\begin{aligned}
+& \sqrt{3+\sqrt{5-\sqrt{13+4\sqrt{3}}}} \\
+&\quad =\sqrt{3+\sqrt{5-\sqrt{13+2\sqrt{12}}}} \\
+&\quad =\sqrt{3+\sqrt{5-\sqrt{(\sqrt{12}+1)^2}}} \\
+&\quad =\sqrt{3+\sqrt{5-(2\sqrt{3}+1)}} \\
+&\quad =\sqrt{3+\sqrt{4-2\sqrt{3}}}=\sqrt{3+\sqrt{(\sqrt{3}-1)^2}} \\
+&\quad =\sqrt{3+(\sqrt{3}-1)}=\sqrt{2+\sqrt{3}}=\sqrt{\frac{4+2\sqrt{3}}{2}} \\
+&\quad =\frac{\sqrt{(\sqrt{3}+1)^2}}{\sqrt{2}}=\frac{1}{2}(\sqrt{6}+\sqrt{2}).
+\end{aligned}
+\]
+
+类似地，形如 $\sqrt{a+2\sqrt{b}+2\sqrt{c}+2\sqrt{d}}$ 的根式（$a$、$b$、$c$、$d$ 都是正有理数，$b$、$c$、$d$ 都不是完全平方数），如果它的被开方式能够表示成完全平方式，那么也可以把它化简。
+
+[例 9]\quad 计算：$\sqrt{8+2\sqrt{2}+2\sqrt{5}+2\sqrt{10}}$。
+
+解
+\[
+\begin{aligned}
+& \sqrt{8+2\sqrt{2}+2\sqrt{5}+2\sqrt{10}} \\
+&\quad =\sqrt{5+2+1+2\cdot\sqrt{5}\cdot\sqrt{2}+2\cdot\sqrt{5}\cdot 1+2\cdot\sqrt{2}\cdot 1} \\
+&\quad =\sqrt{(\sqrt{5}+\sqrt{2}+1)^2}=\sqrt{5}+\sqrt{2}+1.
+\end{aligned}
+\]
+
+\zxswsub{练\quad 习\quad 四}
+
+1. 计算下列各式：
+
+(1) $\sqrt{10+2\sqrt{21}}$；\qquad (2) $\sqrt{8-2\sqrt{15}}$；
+
+(3) $\sqrt{9-\sqrt{56}}$；\qquad (4) $\sqrt{12+4\sqrt{5}}$；
+
+(5) $\sqrt{3-\sqrt{5}}$；\qquad (6) $\sqrt{1-\dfrac{2}{3}\sqrt{2}}$；
+
+(7) $\sqrt{6-3\sqrt{3}}$；\qquad (8) $\sqrt[4]{28-16\sqrt{3}}$；
+
+(9) $\sqrt{6-4\sqrt{3}+\sqrt{16-8\sqrt{3}}}$；
+
+(10) $\sqrt{6-2\sqrt{2}+2\sqrt{3}+2\sqrt{6}}$。
+
+2. (1) 如果 $m>2$，化简 $\sqrt{2m+2\sqrt{m^2-4}}$。
+
+(2) 化简：$\sqrt{x-1+2\sqrt{x-2}}+\sqrt{x-1-2\sqrt{x-2}}$。
+
+3. 计算：$\log_{\sqrt{2}}(\sqrt{6+4\sqrt{2}}-\sqrt{6-4\sqrt{2}})$。
+
+4. 求证：$\dfrac{1}{\sqrt{12-\sqrt{140}}}-\dfrac{1}{\sqrt{8-\sqrt{60}}}=\dfrac{2}{\sqrt{10+\sqrt{84}}}$。
+
+5. 求证：$\sqrt{2x^2+y^2+2x\sqrt{x^2+y^2}}-\sqrt{x^2+2y^2-2y\sqrt{x^2+y^2}}=x+y$。
+
+6. 解方程：$\sqrt{x-2+2\sqrt{x-3}}+\sqrt{x+1+4\sqrt{x-3}}=5$。
+
+% <<<PART_END>>>

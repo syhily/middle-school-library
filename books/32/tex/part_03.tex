@@ -1,0 +1,491 @@
+% <<<PART_START>>> book=31 part=part_03 pdf=57-81
+
+\zxswsec{31. 利用三角板画蜗线}
+
+如图 31.1，先作一个半径为 $l$ 的辅助圆，设圆心为 $A$。再在平面内取一点 $O$，设 $OA = 2r$。让三角板的一条直角边与圆 $A$ 相切（切点为 $D$），另一条直角边通过 $O$ 点，则三角板的直角顶点 $M$ 就是蜗线 $\rho = 2r\cos\theta + l$ 上的一个点。继续这样求出若干点后，就可根据它们描出蜗线来了。
+
+\zxswfig{0.32}{figures/p0057_640_278.png}{图 31.1}
+
+为了证明上述作法的正确性，可作 $AN \perp OM$，垂足为 $N$。设 $\angle AOM = \theta$。若 $N$ 在 $O$ 与 $M$ 之间，则
+\[
+\begin{aligned}
+\rho &= OM = ON + NM = OA\cos\theta + AD \\
+&= 2r\cos\theta + l,
+\end{aligned}
+\]
+所以 $M(\rho, \theta)$ 是蜗线 $\rho = 2r\cos\theta + l$ 上的点。若 $M_{1}$ 在 $O$ 与 $N$ 之间（图 31.1），则把 $M_{1}$ 的极角看成 $\theta_{1} = \theta + \pi$，因而它的极半径 $\rho_{1}$ 是负的：
+\[
+\begin{aligned}
+\rho_{1} &= -OM_{1} = -ON + M_{1}N = -OA\cos\theta + D_{1}A \footnote{原书此处 $-ON$ 误印为 $-QN$，已改正。} \\
+&= -2r\cos\theta + l = 2r\cos(\theta + \pi) + l \\
+&= 2r\cos\theta_{1} + l,
+\end{aligned}
+\]
+所以 $M_{1}(\rho_{1}, \theta_{1})$ 也是蜗线 $\rho = 2r\cos\theta + l$ 上的点。
+
+利用垂足曲线的概念（第 10 节），可以把上面证明的事实叙述成：定圆关于它所在平面内任一定点的垂足曲线是帕斯卡蜗线。当定点在圆外时（$2r > l$），得到有绕扣的蜗线；当定点在圆周上时（$2r = l$），得到有尖点的蜗线，即心脏线；当定点在圆内时（$2r < l$），得到无绕扣又无尖点的蜗线。当定点为圆心这一特殊情形时，$r = 0$，垂足曲线仍为原来的圆 $\rho = l$。
+
+\zxswsec{32. 柴油机与垂足曲线}
+
+为了说明在柴油机中怎样巧妙地利用曲线的性质，需要简短地回顾几项已经知道的事实：第一，当机器中的某个部件需要以很快的节奏作往返直线运动时，为了在改变运动方向时减小撞击力，最好使它的位移按余弦规律变化（第 23 节）；第二，对于帕斯卡蜗线 $\rho = 2r\cos\theta + l$（第 30 节），当极角 $\theta$ 随时间匀速变化时，极半径 $\rho$ 按余弦规律变化；第三，圆 $O$ 关于任意点 $F$ 的垂足曲线是帕斯卡蜗线，只有当点 $F$ 与圆心 $O$ 重合时，垂足曲线仍为圆 $O$（第 31 节）。
+
+我们知道，柴油发动机工作情形是周而复始的。每个周期由进气、压缩、做功、排气四个步骤组成，这四步叫做四个冲程。为了保证这四个冲程能顺次衔接，循环不已，柴油机的进气阀门和排气阀门必须按一定规律周期性地定时开闭。阀门打开或关闭，是靠一根挺杆沿直线往返运动，从而顶起或放下阀门。由于柴油机转速很快，所以为了减小撞击力，挺杆沿直线往返运动时的行程最好能按余弦规律变化。在柴油机中利用如图 32.1 所示的凸轮来控制挺杆的运动。凸轮的轮廓由四段圆弧光滑连接而成：$\overset{\frown}{ABC}$，圆心是 $O$；$\overset{\frown}{CD}$，圆心是 $M$；$\overset{\frown}{DEF}$，圆心是 $P$；$\overset{\frown}{FA}$，圆心是 $N$。凸轮和挺杆按图 32.2 所示的方式配合：挺杆的中心线 $l$ 通过凸轮的旋转中心 $O$，挺杆的下端是垂直于 $l$ 的一个平面，设这个平面与 $l$ 的交点是 $Y$，与凸轮的接触点是 $X$，则 $XY$ 是凸轮轮廓曲线的切线，并且 $OY \perp XY$。因而当点 $X$ 沿着凸轮的轮廓曲线 $c$ 移动时，对应的点 $Y$ 就画出曲线 $c$ 关于点 $O$ 的垂足曲线。曲线 $c$ 上的圆弧 $\overset{\frown}{CD}$、$\overset{\frown}{DEF}$ 和 $\overset{\frown}{FA}$ 的圆心都不是 $O$，所以这三部分的垂足曲线都是帕斯卡蜗线，随着凸轮绕 $O$ 点匀速旋转，挺杆沿直线 $l$ 按余弦规律作往返运动，完成开阀门和关阀门的动作。曲线 $c$ 上的圆弧 $\overset{\frown}{ABC}$ 的圆心就是 $O$ 点，因而这段弧关于 $O$ 点的垂足曲线还是它自己，这时点 $Y$ 与 $X$ 重合，当凸轮用这段弧与挺杆接触时，挺杆保持不动，使阀门保持关闭状态。
+
+\zxswfigpair{figures/p0059_229_084.png}{图 32.1}{figures/p0059_622_053.png}{图 32.2}
+
+从上面的分析看出，为了使挺杆能迅速而平稳地完成开门和关门的动作，需要使挺杆中心线上的点 $Y$ 在凸轮平面内的轨迹是帕斯卡蜗线。由于设计者把挺杆与凸轮的接触面做成垂直于 $l$ 的平面，巧妙地利用了垂足曲线的性质，使凸轮的轮廓曲线简化为几段圆弧。制造圆弧轮廓的凸轮，比制造蜗线轮廓的凸轮容易得多了。
+
+\zxswsec{33. 蜗线也是外摆线}
+
+如图 33.1，设动圆 $C$ 和定圆 $O$ 的半径相等，$P$ 是在动圆平面内与动圆固定连接的一点。当圆 $C$ 在圆 $O$ 外面绕着圆 $O$ 无滑动地滚动时，$P$ 点的轨迹是一条帕斯卡蜗线，证明如下。
+
+\zxswfigpair{figures/p0060_166_381.png}{图 33.1}{figures/p0060_528_411.png}{图 33.2}
+
+设圆 $O$ 和圆 $C$ 的半径为 $\dfrac{l}{2}$，$CP = r$。如图 33.2，$C$ 和 $P$ 的初始位置 $C_{0}$ 和 $P_{0}$ 在 $x$ 轴上，$E$ 是圆 $O$ 和圆 $C_{0}$ 的切点。当圆 $C$ 滚动到图 33.2 的位置时，因为圆 $C$ 和圆 $O$ 相等，$\overset{\frown}{DE} = \overset{\frown}{DF}$，所以可设 $\angle COE = \angle OCF = \theta$，于是 $\overrightarrow{OP}$ 的幅角 $\alpha = 2\theta$，由 $\overrightarrow{OP} = \overrightarrow{OC} + \overrightarrow{CP}$ 得向量 $\overrightarrow{OP}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= (l\cos\theta, l\sin\theta) + (r\cos\alpha, r\sin\alpha) \\
+&= (l\cos\theta + r\cos2\theta,\ l\sin\theta + r\sin2\theta).
+\end{aligned}
+\]
+在图 33.2 中，取 $OO_{1} = OP = r$，把坐标原点平移到 $O_{1}$，得到 $P$ 点的新坐标为
+\[
+\begin{gathered}
+X = l\cos\theta + r\cos2\theta + r, \\
+Y = l\sin\theta + r\sin2\theta.
+\end{gathered}
+\]
+取 $O_{1}$ 为极点，$O_{1}O$ 为极轴，设 $P$ 点的极坐标为 $(\rho, \theta)$，则易证
+\[
+\angle OO_{1}P = \theta,\quad O_{1}P = \rho = \sqrt{X^{2} + Y^{2}} = 2r\cos\theta + l.
+\]
+这就证明了 $P$ 点的轨迹是帕斯卡蜗线 $\rho = 2r\cos\theta + l$。
+
+当 $P$ 点在动圆外部时，$P$ 到圆心 $C$ 的距离 $r$ 大于圆 $O$ 的半径 $\dfrac{l}{2}$，即 $2r > l$，这时得到带绕扣的蜗线。当 $P$ 在动圆的圆周上时，$r = \dfrac{l}{2}$，即 $2r = l$，这时得到带尖点的蜗线，即心脏线。当 $P$ 在动圆内部时，$r < \dfrac{l}{2}$，即 $2r < l$，这时得到无绕扣又无尖点的蜗线。
+
+\zxswsec{34. 变幅外摆线}
+
+设圆 $O$ 是一个定圆，圆 $O_{1}$ 是与圆 $O$ 相切的动圆，$M$ 是固定在圆 $O_{1}$ 平面内的一点，但不在圆 $O_{1}$ 的圆周上。当圆 $O_{1}$ 在圆 $O$ 外面绕圆 $O$ 无滑动地滚动时，$M$ 的轨迹叫做变幅外摆线。
+
+变幅外摆线可分成两类：当 $M$ 在动圆 $O_{1}$ 内部时，曲线叫做短幅外摆线；当 $M$ 在动圆 $O_{1}$ 外部时，曲线叫做长幅外摆线。
+
+例如，当动圆与定圆相等时，根据第 33 节可知长幅外摆线成为带绕扣的帕斯卡蜗线，短幅外摆线是无绕扣又无尖点的蜗线，而外摆线则是带尖点的蜗线，即心脏线。
+
+\zxswfig{0.34}{figures/p0062_153_215.png}{图 34.1}
+
+如图 34.1，设定圆 $O$ 的半径为 $R$，动圆 $O_{1}$ 的半径为 $r$，点 $M$ 到 $O_{1}$ 的距离为 $h$。取 $O$ 为坐标原点，并且选取 $x$ 轴，使当 $O_{1}$ 转动到 $x$ 轴正半轴上时，射线 $O_{1}M$ 与 $O_{1}O$ 同向。又设当圆 $O_{1}$ 滚动到图 34.1 中的任意位置时，点 $M$ 的坐标为 $(x, y)$，$\angle OO_{1}M = t$。仿照 27 节外摆线的求法，知 $\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - \pi + t$。因为 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$，所以向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= \left((R + r)\cos\frac{r}{R}t,\ (R + r)\sin\frac{r}{R}t\right) + (h\cos\alpha,\ h\sin\alpha) \\
+&= \left((R + r)\cos\frac{r}{R}t - h\cos\left(t + \frac{r}{R}t\right),\ (R + r)\sin\frac{r}{R}t\right. \\
+&\qquad \left. - h\sin\left(t + \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
+\[
+\left\{
+\begin{aligned}
+x &= (R + mR)\cos mt - h\cos(t + mt), \\
+y &= (R + mR)\sin mt - h\sin(t + mt).
+\end{aligned}
+\right. \qquad (m > 0)
+\]
+当 $h > mR$ 时曲线为长幅外摆线，$h < mR$ 时为短幅外摆线。若 $h = mR$，则上述方程化为外摆线的方程。
+
+在图 34.2～34.4 中分别画出了 $m = \dfrac{1}{4}$ 时的长幅外摆线、外摆线和短幅外摆线。
+
+\zxswfigtriple{figures/p0063_257_160.png}{图 34.2}{figures/p0063_466_162.png}{图 34.3}{figures/p0063_666_166.png}{图 34.4}
+
+由于变幅外摆线和外摆线的方程可以写成上面的统一形式，所以有时也把它们统称为外摆线族曲线。
+
+外摆线族曲线的方程还可写成其它形式。例如，设 $W$ 是与 $M$ 关于 $O_{1}$ 对称的点，那么 $W$ 的轨迹与 $M$ 的轨迹形状相同，仅仅是位置不同。如图 34.5，有
+\[
+\angle OO_{1}M = t,\quad O_{1}W = h,
+\]
+向量 $\overrightarrow{O_{1}W}$ 的幅角
+\[
+\beta = t + \frac{r}{R}t = t + mt,
+\]
+所以由 $\overrightarrow{OW} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}W}$ 可以得到点 $W$ 的坐标是
+\[
+\left\{
+\begin{aligned}
+x &= (R + mR)\cos mt + h\cos(t + mt), \\
+y &= (R + mR)\sin mt + h\sin(t + mt).
+\end{aligned}
+\right. \qquad (m > 0)
+\]
+
+\zxswfig{0.3}{figures/p0063_575_456.png}{图 34.5}
+
+\zxswsec{35. 变幅内摆线}
+
+设 $r < R$，当半径为 $r$ 的动圆 $O_{1}$ 在半径为 $R$ 的定圆 $O$ 内无滑动地滚动时，在圆 $O_{1}$ 平面内与圆 $O_{1}$ 固定连结但不在 $O_{1}$ 圆周上的一点 $M$ 的轨迹叫做变幅内摆线。
+
+变幅内摆线可分成两类：当 $M$ 在圆 $O_{1}$ 外部时，曲线称为长幅内摆线；而当 $M$ 在圆 $O_{1}$ 内部时，称为短幅内摆线。
+
+如果 $M$ 在圆 $O_{1}$ 的圆周上，那么 $M$ 的轨迹成为内摆线，这在前面第 24 节中已经讨论过。内摆线和变幅内摆线统称为内摆线族曲线。
+
+例如，在第 22 节中讨论卡丹的转盘问题时，我们实际上已经证明了，当动圆半径等于定圆半径的一半时，长幅内摆线和短幅内摆线都是椭圆。
+
+\zxswfig{0.28}{figures/p0064_158_606.png}{图 35.1}
+
+下面推导变幅内摆线的方程。如图 35.1，取定圆的圆心 $O$ 为坐标原点，并且选取 $x$ 轴的方向，使动圆的圆心落在 $x$ 轴正半轴上时，$M$ 的位置离 $O$ 点最远。设动圆 $O_{1}$ 滚动到图 35.1 中的任意位置，这时 $M$ 的坐标是 $(x, y)$，并且两圆的切点是 $N$。仿 24 节内摆线的求法，设
+\[\angle MO_{1}N = t,\]
+则 $\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - t$，记 $O_{1}M = h$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$ 得
+\[
+\begin{aligned}
+(x, y) &= \left((R - r)\cos\frac{r}{R}t,\ (R - r)\sin\frac{r}{R}t\right) \\
+&\quad + (h\cos\alpha,\ h\sin\alpha) \\
+&= \left((R - r)\cos\frac{r}{R}t + h\cos\left(t - \frac{r}{R}t\right),\right. \\
+&\qquad \left.(R - r)\sin\frac{r}{R}t - h\sin\left(t - \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
+\[
+\left\{
+\begin{aligned}
+x &= (R - mR)\cos mt + h\cos(t - mt), \\
+y &= (R - mR)\sin mt - h\sin(t - mt).
+\end{aligned}
+\right. \qquad (0 < m < 1)
+\]
+这里，由于 $0 < r < R$，所以 $0 < m < 1$。当 $h > mR$ 时得到长幅内摆线，$h < mR$ 时得到短幅内摆线。若 $h = mR$，则得到内摆线。所以上述方程是内摆线族曲线的统一方程。
+
+在图 35.2～35.4 中分别画出了 $m = \dfrac{1}{4}$ 时的长幅内摆线、内摆线（星形线）和短幅内摆线。
+
+\zxswfigtriple{figures/p0065_200_640.png}{图 35.2}{figures/p0065_424_642.png}{图 35.3}{figures/p0065_638_636.png}{图 35.4}
+
+\zxswsec{36. 内外摆线本是一家}
+
+在第 35 节中，我们刚刚导出了内摆线族曲线的参数方程
+\[
+\begin{gathered}
+x = (R - mR)\cos mt + h\cos(t - mt), \\
+y = (R - mR)\sin mt - h\sin(t - mt),
+\end{gathered}
+\]
+并且强调其中的 $m$ 值应该在 0 与 1 之间。现在我们倒过来考虑，从上面的参数方程出发，给定了常数 $R$、$h$ 和 $m$ 之后，就可用描点法画出对应的曲线。如果我们在这方程中令 $m$ 取大于 1 的数值，结果画出的曲线会具有怎样的形状呢？
+
+为了解答这个问题，我们限定
+\[ m > 1, \]
+并且令
+\[ m_{1} = m - 1,\quad h_{1} = mR - R,\quad R_{1} = \frac{h}{m}, \]
+则有 $m_{1} > 0$，$h_{1} > 0$，$R_{1} > 0$，并且
+\[ m = m_{1} + 1,\quad h = mR_{1} = R_{1} + m_{1}R_{1}. \]
+将这些关系式代入上面的参数方程，得到
+\[
+\begin{gathered}
+x = -h_{1}\cos(t + m_{1}t) + (R_{1} + m_{1}R_{1})\cos(-m_{1}t), \\
+y = -h_{1}\sin(t + m_{1}t) - (R_{1} + m_{1}R_{1})\sin(-m_{1}t),
+\end{gathered}
+\]
+即
+\[
+\begin{gathered}
+x = (R_{1} + m_{1}R_{1})\cos m_{1}t - h_{1}\cos(t + m_{1}t), \\
+y = (R_{1} + m_{1}R_{1})\sin m_{1}t - h_{1}\sin(t + m_{1}t),
+\end{gathered}
+\]
+其中 $R_{1}$、$h_{1}$ 和 $m_{1}$ 都是正数。这正是第 34 节中导出的外摆线族曲线的方程。
+
+进而，当 $h = mR$ 时，有
+\[
+\begin{gathered}
+R_{1} = \frac{h}{m} = \frac{mR}{m} = R, \\
+h_{1} = mR - R = (m - 1)R = m_{1}R_{1},
+\end{gathered}
+\]
+因而这时得到外摆线。
+
+当 $h > mR$ 时，有
+\[
+\begin{gathered}
+R_{1} = \frac{h}{m} > \frac{mR}{m} = R, \\
+h_{1} = (m - 1)R = m_{1}R < m_{1}R_{1},
+\end{gathered}
+\]
+因而这时得到短幅外摆线。
+
+当 $h < mR$ 时，有
+\[
+\begin{gathered}
+R_{1} = \frac{h}{m} < \frac{mR}{m} = R, \\
+h_{1} = (m - 1)R = m_{1}R > m_{1}R_{1},
+\end{gathered}
+\]
+因而这时得到长幅外摆线。
+
+由此可见，内摆线族曲线和外摆线族曲线都属于一个更大的曲线族，它们的方程可以统一写成
+\[
+\begin{gathered}
+x = (R - mR)\cos mt + h\cos(t - mt), \\
+y = (R - mR)\sin mt - h\sin(t - mt),
+\end{gathered}
+\]
+其中 $R$、$h$、$m$ 都是正数。当 $0 < m < 1$ 时得到内摆线族曲线，$m > 1$ 时得到外摆线族曲线。当 $m = 1$ 时曲线退缩为一点 $(h, 0)$。特别，内摆线和外摆线的方程可以统一写成形式
+\[
+\begin{gathered}
+x = (R - mR)\cos mt + mR\cos(t - mt), \\
+y = (R - mR)\sin mt - mR\sin(t - mt),
+\end{gathered}
+\]
+当 $0 < m < 1$ 时为内摆线，$m > 1$ 时为外摆线。
+
+\zxswsec{37. 套藤圈}
+
+在节日游艺会上常常做套藤圈的游戏。在地上竖几个小圆柱，手里拿一把藤圈，一只一只地对准小圆柱掷过去。如果有一只藤圈套中小圆柱，这只藤圈就会借着运动的惯性在圆柱周围绕上若干圈（图 37.1）。这种有趣的现象，引起下面一个轨迹问题：
+
+\zxswfig{0.18}{figures/p0068_153_272.png}{图 37.1}
+
+设动圆 $C$ 的半径大于定圆 $O$ 的半径。当动圆 $C$ 保持与定圆 $O$ 内切，并且绕圆 $O$ 无滑动地滚动时，圆 $C$ 的圆周上一点 $B$ 画出什么曲线？动圆 $C$ 的平面内与圆 $C$ 固定连结的一点 $M$ 画出什么曲线？
+
+这个问题解决了，就可以想象出当藤圈套在小圆柱外面绕圈子的时候，藤圈上的一点画出的是什么曲线。
+
+前面在讨论内摆线族曲线时，动圆总是在定圆的内部，而现在动圆 $C$ 却在定圆 $O$ 的外部，看来所求的轨迹不大像是内摆线族曲线。
+
+前面在讨论外摆线族曲线时，不但动圆的圆周在定圆外部，而且动圆所包围的圆形区域也整个地位于定圆外部，动圆与定圆的接触方式是外切；而现在的情形，虽然动圆 $C$ 的圆周在定圆 $O$ 的外部，但是动圆 $C$ 所包围的圆形区域却有一部分出现在定圆 $O$ 的内部，动圆 $C$ 与定圆 $O$ 的接触方式是内切。所以，也很难贸然断定所求的轨迹一定是外摆线族曲线。
+
+如图 37.2，设圆 $O$ 的半径是 $R$，圆 $C$ 的半径是 $mR$，这里 $m > 1$。又设 $\angle NCB = t$，则从圆 $C$ 的 $\overset{\frown}{NB}$ 的长度等于圆 $O$ 的 $\overset{\frown}{NA}$ 的长度，得到
+\[
+\begin{gathered}
+\angle AON = mt, \\
+\overrightarrow{OC}\text{ 的幅角 }\alpha = mt - \pi, \\
+\overrightarrow{CM}\text{ 的幅角 }\beta = mt - t.
+\end{gathered}
+\]
+
+\zxswfig{0.28}{figures/p0069_593_102.png}{图 37.2}
+
+设 $CM = h$，$M$ 点的坐标为 $(x, y)$，由 $\overrightarrow{OM} = \overrightarrow{OC} + \overrightarrow{CM}$，得到向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= ((mR - R)\cos\alpha,\ (mR - R)\sin\alpha) \\
+&\quad + (h\cos\beta,\ h\sin\beta) \\
+&= (-(mR - R)\cos mt,\ -(mR - R)\sin mt) \\
+&\quad + (h\cos(mt - t),\ h\sin(mt - t)).
+\end{aligned}
+\]
+所以
+\[
+\left\{
+\begin{aligned}
+x &= (R - mR)\cos mt + h\cos(t - mt), \\
+y &= (R - mR)\sin mt - h\sin(t - mt).
+\end{aligned}
+\right. \qquad (m > 1)
+\]
+从方程的形式（与 59 页的形式一致）和条件 $m > 1$，知道所求的轨迹是外摆线族曲线。特别，当 $h = mR$，即 $M$ 点在动圆圆周上时，轨迹是外摆线（只要令 $m' = m - 1$，就可从上面的参数方程得出 44 页上的外摆线参数方程）。
+
+上面的轨迹问题，虽然是从套藤圈的游戏说起的，但在工业生产中却有很具体的应用价值。从这个问题知道，有两种不同的形成外摆线族曲线的方法：一种是让动圆在滚动过程中保持与定圆外切，叫做无包心形成法，因为用这种方法形成曲线时，定圆的圆心始终不会包含在动圆内部；另一种是动圆比定圆大，并且使动圆在滚动过程中保持与定圆内切，叫做包心形成法，因为用这种方法形成曲线时，定圆的圆心始终包含在动圆内部。
+
+工厂里制造具有外摆线轮廓的零件时，常需根据具体情况，适当选用包心形成法或无包心形成法。
+
+\zxswsec{38. 美丽的玫瑰线}
+
+意大利数学家格兰弟（1671～1742）发现了一种象花朵一样美丽的曲线，叫做玫瑰线。他在 1713 年写给莱布尼兹的信中，用语言描述了这种曲线的作法。
+
+玫瑰线的极坐标方程可以写成
+\[ \rho = a\sin b\theta, \]
+其中常数 $a$ 和 $b$ 都是任意正数。玫瑰线的形状由 $b$ 的数值决定。图 38.1 中分别画出了 $b = 3$、$2$、$\dfrac{5}{3}$、$\dfrac{4}{3}$ 时的玫瑰线。
+
+\zxswfig{0.85}{figures/part03_p070_roses.png}{图 38.1}
+
+从图中看出，$b = 3$ 的玫瑰线有三个花瓣，叫做三叶玫瑰线；$b = 2$ 的玫瑰线有四个花瓣，叫做四叶玫瑰线。三叶玫瑰线和四叶玫瑰线的方程和图形都比较简单，所以人们谈到玫瑰线时，常用三叶玫瑰线和四叶玫瑰线做例子。
+
+玫瑰线的一个花瓣叫做一叶。常数 $b$ 的数值可以决定玫瑰线的叶数：
+
+若 $b$ 为奇数，则 $\rho = a\sin b\theta$ 有 $b$ 叶；
+
+若 $b$ 为偶数，则 $\rho = a\sin b\theta$ 有 $2b$ 叶；
+
+若 $b$ 可化为既约分数 $\dfrac{n}{m}$，则当 $n$ 和 $m$ 都是奇数时，$\rho = a\sin b\theta$ 有 $n$ 叶，当 $n$ 和 $m$ 一奇一偶时，$\rho = a\sin b\theta$ 有 $2n$ 叶；
+
+若 $b$ 为无理数，则 $\rho = a\sin b\theta$ 有无穷多叶。
+
+例如 $\rho = a\sin 3\theta$、$\rho = a\sin\dfrac{3\theta}{5}$ 等有 3 叶（不过习惯上已把“三叶玫瑰线”作为 $\rho = a\sin 3\theta$ 的专用名词了）；$\rho = a\sin 2\theta$、$\rho = a\sin\dfrac{2\theta}{3}$、$\rho = a\sin\dfrac{2\theta}{5}$ 等有四叶；$\rho = a\sin\sqrt{2}\theta$、$\rho = a\sin\pi\theta$ 等有无穷多叶。
+
+为了证明上述计算叶数的法则的正确性，我们注意玫瑰线 $\rho = a\sin b\theta$ 的每一叶上有且仅有一个点到极点的距离等于 $a$。要计算这条曲线有几叶，只需看曲线上有多少个点满足 $|\rho| = a$，即 $\sin b\theta = \pm 1$。这些点所对应的 $\theta$ 值应满足
+\[ b\theta = k\pi + \frac{\pi}{2},\quad (k\text{ 为整数}) \]
+由此得到
+\[ \theta = \frac{2k + 1}{2b}\pi.\quad (k\text{ 为整数}) \]
+上式决定的 $\theta$ 值有无穷多个。但是由于不同的极坐标 $(\rho, \theta)$ 可能对应于同一个点，所以还要判断这些 $\theta$ 值究竟对应于曲线上多少个不同的点。考虑到直角坐标 $(x, y)$ 与平面上的点一一对应，所以我们试把极坐标化成直角坐标：
+\[
+\begin{aligned}
+x &= \rho\cos\theta = a\sin b\theta\cos\theta = \frac{a}{2}[\sin(b + 1)\theta + \sin(b - 1)\theta], \\
+y &= \rho\sin\theta = a\sin b\theta\sin\theta = \frac{a}{2}[\cos(b - 1)\theta - \cos(b + 1)\theta].
+\end{aligned}
+\]
+函数 $\sin(b + 1)\theta$ 和 $\cos(b + 1)\theta$ 的周期都是
+\[ T_{1} = \frac{2\pi}{b + 1}, \]
+函数 $\sin(b - 1)\theta$ 和 $\cos(b - 1)\theta$ 的周期是
+\[ T_{2} = \frac{2\pi}{|b - 1|}. \]
+如果 $\dfrac{T_{1}}{T_{2}}$ 是有理数，把它表示成既约分数 $\dfrac{q}{p}$，令
+\[ T = pT_{1} = qT_{2},\quad (p\text{ 与 }q\text{ 互质}) \]
+则 $x$ 和 $y$ 都是以 $T$ 为周期的函数，因而只要看从 0 到 $T$ 这一个周期内有多少个形如 $\dfrac{2k + 1}{2b}\pi$ 的 $\theta$ 值，就能知道曲线有多少叶。如果 $\dfrac{T_{1}}{T_{2}}$ 是无理数，那么 $x$ 和 $y$ 不是周期函数，因而每个形如 $\dfrac{2k + 1}{2b}\pi$ 的 $\theta$ 值都对应于曲线的一叶，共有无穷多叶。
+
+如果 $b$ 是无理数，那么 $\dfrac{T_{1}}{T_{2}}$ 不可能是有理数。这是因为如果 $\dfrac{T_{1}}{T_{2}}$ 是有理数 $\dfrac{q}{p}$（既约分数）的话，那么从
+\[ \frac{q}{p} = \frac{T_{1}}{T_{2}} = \frac{|b - 1|}{b + 1}, \]
+可得出 $b$ 也是个有理数，矛盾。所以这时 $\dfrac{T_{1}}{T_{2}}$ 是无理数，从而玫瑰线有无穷多叶。
+
+如果 $b$ 是奇数，由于
+\[
+\frac{q}{p} = \frac{T_{1}}{T_{2}} = \frac{|b - 1|}{b + 1} = \frac{|(b + 1) - 2|}{b + 1},
+\]
+上式右端分子分母的最大公约数是 2，约简成既约分数后得到
+\[ p = \frac{b + 1}{2},\quad q = \frac{|b - 1|}{2}, \]
+\[\therefore\quad T = pT_{1} = \frac{b + 1}{2}\cdot\frac{2\pi}{b + 1} = \pi.\]
+满足 $0 \leqslant \theta < \pi$，且形如 $\dfrac{2k + 1}{2b}\pi$ 的 $\theta$ 值共有 $b$ 个（$k = 0, 1, \ldots, b - 1$），因而这时玫瑰线有 $b$ 叶。
+
+如果 $b$ 是偶数，则 $\dfrac{|b - 1|}{b + 1}$ 的分子与分母互质，所以
+\[ p = b + 1,\quad q = |b - 1|, \]
+\[\therefore\quad T = pT_{1} = (b + 1)\cdot\frac{2\pi}{b + 1} = 2\pi.\]
+满足 $0 \leqslant \theta < 2\pi$，并且形如 $\dfrac{2k + 1}{2b}\pi$ 的 $\theta$ 值共有 $2b$ 个（$k = 0, 1, \ldots, 2b - 1$），因而这时玫瑰线共有 $2b$ 叶。
+
+如果 $b$ 不是整数，但是能表示成既约分数 $\dfrac{n}{m}$，我们同样能证明法则的正确，不过在这个细节处，我们不想多花笔墨了。喜欢寻根究底的读者不妨自己试着证一证。
+
+\zxswsec{39. 四叶玫瑰线与星形线}
+
+考虑一个简单的轨迹问题：
+
+定长线段 $AB$ 的两端分别在 $x$ 轴和 $y$ 轴上滑动，由原点 $O$ 作这线段的垂线，求垂足 $M$ 的轨迹。
+
+\zxswfig{0.28}{figures/p0074_164_100.png}{图 39.1}
+
+如图 39.1，设垂足为 $M(x, y)$。先考虑 $M$ 在第一象限的情形。作 $MP \perp OA$，垂足为 $P$，则 $OP = x$，$PM = y$，因而从直角三角形 $OMA$ 得到 $y^{2} = x\cdot PA$，所以
+\[ PA = \frac{y^{2}}{x}, \]
+\[ MA = \sqrt{y^{2} + PA^{2}} = \sqrt{y^{2} + \frac{y^{4}}{x^{2}}} = \frac{y}{x}\sqrt{x^{2} + y^{2}}. \]
+又从 $PM \parallel OB$，得到
+\[ \frac{MA}{BA} = \frac{PA}{OA}. \]
+记 $AB = 2a$，并将各有关线段的表达式代入，得
+\[ \frac{\dfrac{y}{x}\sqrt{x^{2} + y^{2}}}{2a} = \frac{\dfrac{y^{2}}{x}}{x + \dfrac{y^{2}}{x}}, \]
+化简后得到
+\[ \left(\sqrt{x^{2} + y^{2}}\right)^{3} = 2axy. \]
+化为极坐标方程，得到
+\[ \rho^{3} = 2a\cdot\rho\cos\theta\cdot\rho\sin\theta, \]
+即
+\[ \rho = a\sin 2\theta, \]
+上式正是四叶玫瑰线的方程（见第 38 节），可见轨迹在第一象限内的部分是四叶玫瑰线的一叶，因而整个轨迹就是四叶玫瑰线。
+
+另一方面，根据星形线的性质（第 25 节），两端在坐标轴上且有定长 $2a$ 的线段 $AB$，是星形线 $x = 2a\cos^{3}\varphi$，$y = 2a\sin^{3}\varphi$ 的切线。所以从上面的轨迹问题推出，四叶玫瑰线 $\rho = a\sin 2\theta$ 是星形线 $x = 2a\cos^{3}\varphi$，$y = 2a\sin^{3}\varphi$ 关于其对称中心的垂足曲线。
+
+\zxswsec{40. 电子探针中的四叶玫瑰线}
+
+1949 年以后，出现了一种分析物质中化学元素成分的精密仪器，叫做“电子探针 X 射线显微分析仪”，简称“电子探针”。只要从样品上取出直径为千分之一毫米的微尘，用一束电子作为“探针”射到微尘上，使它激发出 X 光，然后对这 X 光进行光谱分析，就能知道样品中含有哪些化学元素。
+
+在一些电子探针的仪器内部可以看到两条曲线槽，其中的一条是圆弧槽，另一条就是四叶玫瑰线的一段弧。这两条曲线槽的形状，是根据下面的轨迹问题确定的：
+
+设四边形 $OAMN$ 的一个顶点 $O$ 是定点，边 $ON$、$MN$ 和对角线 $AN$ 都等于定长 $R$，$AM = AO$，顶点 $A$ 在定直线 $OX$ 上滑动，求点 $N$ 的轨迹和 $M$ 的轨迹（参见图 40.1）。
+
+由于 $O$ 为定点，$ON$ 为定长 $R$，立刻知道 $N$ 的轨迹是圆。电子探针中的圆弧槽，就是从这里得来的。
+
+为了求 $M$ 的轨迹，如图 40.1，选取极坐标系，使 $O$ 为极点，$OX$ 为极轴。设 $M$ 的极坐标为 $(\rho, \theta)$，则
+\[ OM = \rho,\quad \angle XOM = \theta. \]
+
+\zxswfig{0.3}{figures/p0076_153_033.png}{图 40.1}
+
+由于 $AM = AO$，所以
+\[ \angle AMO = \angle AOM = \theta. \]
+又因为 $NO = NA = NM = R$，所以 $O$、$A$、$M$ 三点都在以 $N$ 为圆心、$R$ 为半径的圆上。在圆 $N$ 中，$\overset{\frown}{AM}$ 所对的圆周角是 $\angle AOM$，圆心角是 $\angle ANM$，所以
+\[ \angle ANM = 2\angle AOM = 2\theta. \]
+设弦 $OM$ 与半径 $NA$ 的交点为 $D$，从直角三角形 $NDM$ 得到
+\[
+\begin{gathered}
+DM = NM\sin2\theta = R\sin2\theta, \\
+\therefore\quad OM = 2DM = 2R\sin2\theta,
+\end{gathered}
+\]
+即
+\[ \rho = 2R\sin2\theta. \]
+上述方程表明，$M$ 的轨迹是四叶玫瑰线。电子探针里的四叶玫瑰线槽就是从这里来的。
+
+至于在电子探针里为什么要考虑上面的轨迹问题，那就牵涉到物理学中关于光的衍射理论的某些比较专门的知识，不能在这里介绍了。
+
+\zxswsec{41. 利用滚动得到玫瑰线}
+
+玫瑰线是变幅内摆线和变幅外摆线的特殊情形。要证明这个事实并不困难。先看变幅内摆线。在第 35 节的推导过程中，我们取 $h = R - mR = R - r$ 的特殊情形。如图 41.1，设定圆半径为 $R$，动圆半径为 $r$，$\dfrac{r}{R} = m$。$O_{1}M = OO_{1} = R - r = h$，$\angle MO_{1}N = t$，$\angle xON = mt$，若设 $O$ 点为极点，$Ox$ 轴为极轴，$M$ 点的极坐标为 $(\rho, \theta)$，则
+\[
+\begin{aligned}
+\rho &= OM = 2OO_{1}\cos\angle O_{1}OM \\
+&= 2(R - r)\cos\frac{t}{2} = 2h\cos\frac{t}{2}.
+\end{aligned}
+\]
+
+\zxswfig{0.32}{figures/p0077_528_057.png}{图 41.1}
+
+因为 $\theta = \angle xOM = mt - \dfrac{t}{2}$，所以 $\dfrac{t}{2} = \dfrac{\theta}{2m - 1}$。记 $b = \dfrac{1}{2m - 1}$，得 $\rho = 2h\cos b\theta$。再旋转极轴，使新坐标系中的极角 $\theta_{1}$ 由下式决定：
+\[ \theta_{1} = \theta + \frac{\pi}{2b}, \]
+就使曲线方程化成
+\[ \rho = 2h\sin b\theta_{1}, \]
+可见曲线是玫瑰线。由于这时 $0 < m < 1$，所以从 $b = \dfrac{1}{2m - 1}$ 得到对应的 $|b| > 1$。
+
+再看变幅外摆线，在第 34 节的推导过程中，我们取 $h = R + mR = R + r$ 的特殊情形。如图 41.2，$O_{1}M = OO_{1} = R + r = h$，$\angle MO_{1}O = t$，$\dfrac{r}{R} = m$，$\angle xOO_{1} = mt$，若设 $O$ 为极点，$Ox$ 为极轴，$M$ 点的极坐标为 $(\rho, \theta)$，则
+\[ \rho = OM = 2OO_{1}\sin\frac{t}{2} = 2h\sin\frac{t}{2}. \]
+
+\zxswfig{0.32}{figures/p0077_153_610.png}{图 41.2}
+
+因为 $mt - \theta = \dfrac{\pi}{2} - \dfrac{t}{2}$，所以
+\[ \theta = mt + \frac{t}{2} - \frac{\pi}{2},\quad \frac{t}{2} = \frac{\pi + 2\theta}{2(2m + 1)}, \]
+记 $b = \dfrac{1}{2m + 1}$，得 $\rho = 2h\sin\left(\dfrac{b\pi}{2} + b\theta\right)$，再旋转极轴，使新坐标系中的极角 $\theta_{1} = \dfrac{\pi}{2} + \theta$，就使曲线方程化成
+\[ \rho = 2h\sin b\theta_{1}, \]
+所以这时也得到玫瑰线。由于现在 $m > 0$，所以从 $b = \dfrac{1}{2m + 1}$ 得到 $0 < b < 1$。
+
+因而最后结论是：玫瑰线 $\rho = a\sin b\theta$，当 $0 < b < 1$ 时是变幅外摆线，$b > 1$ 时是变幅内摆线。当 $b = 1$ 时曲线化为圆周 $\rho = a\sin\theta$。
+
+例如，最常见的三叶玫瑰线（$b = 3$）和四叶玫瑰线（$b = 2$）都是变幅内摆线。
+
+\zxswsec{42. 繁花规}
+
+从百货公司可以买到一种价廉物美的儿童玩具，叫做繁花规。繁花规由一套彩色塑料齿轮组成。一个大齿轮是环状的，牙齿做在里面；几个小齿轮的牙齿做在外面，小齿轮内部有一些小圆洞和几个其他形状的较大的洞。玩的时候，用左手按住大齿轮，让它紧贴在纸上，不能移动，在大齿轮里放一只小齿轮，如图 42.1(1) 所示，把笔尖插进小齿轮的某一个洞里，让小齿轮紧贴大齿轮内壁滚动，笔尖就会在纸上画出美丽的曲线花纹。利用不同的小齿轮和小齿轮上不同的洞，可以画出很多不同形状的复杂精巧的花纹。图 42.1(2)～(5) 就是用繁花规画出的几幅花纹图案，它们都是变幅内摆线，不过为了美观，有几幅图中的变幅内摆线只画了一部分。
+
+\zxswfig{0.72}{figures/part03_p079_f421.png}{图 42.1}
+
+\zxswsec{43. 两个旋转运动的合成}
+
+设有动点 $A$ 绕定点 $O$ 逆时针匀速旋转，角速度为 $\omega$，同时有一个以 $A$ 为圆心的圆盘绕 $A$ 顺时针匀速旋转，角速度为 $\dfrac{\omega}{m}$，$m > 0$。求圆盘边缘上一点 $M$ 的轨迹。
+
+选取计时起点，使当 $t = 0$ 时 $M$ 在线段 $OA$ 的延长线上。再选取坐标系，使 $O$ 为原点，并使 $x$ 轴的正半轴与圆 $O$ 的交点 $D$ 恰好是 $t = 0$ 时动点 $A$ 所占据的位置。设在时刻 $t$，点 $A$ 和 $M$ 运动到图 43.1 中的位置，这时 $OA$ 延长线与圆 $A$ 的交点为 $E$。设 $OA = l$，$AM = h$，在这段时间内 $M$ 点顺时针转过的角 $\angle EAM = \theta$，则从 $\theta = \dfrac{\omega}{m}t = \dfrac{1}{m}\angle DOA$ 得 $\angle DOA = m\theta$，$\overrightarrow{AM}$ 的幅角 $\alpha = m\theta - \theta$。由 $\overrightarrow{OM} = \overrightarrow{OA} + \overrightarrow{AM}$ 得向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= (l\cos m\theta,\ l\sin m\theta) + (h\cos\alpha,\ h\sin\alpha) \\
+&= (l\cos m\theta + h\cos(\theta - m\theta),\ l\sin m\theta \\
+&\qquad - h\sin(\theta - m\theta)).
+\end{aligned}
+\]
+所以 $M$ 点的坐标为
+\[
+\begin{gathered}
+x = l\cos m\theta + h\cos(\theta - m\theta), \\
+y = l\sin m\theta - h\sin(\theta - m\theta).
+\end{gathered}
+\]
+在图 43.1 中画出的是 $m > 1$ 的情形（$\angle AOD > \angle EAM$），容易验证当 $0 < m \leqslant 1$ 时仍有同样结果。
+
+\zxswfig{0.32}{figures/p0081_588_312.png}{图 43.1}
+
+若 $m = 1$，则
+\[ x = l\cos\theta + h,\quad y = l\sin\theta, \]
+即
+\[ (x - h)^{2} + y^{2} = l^{2}, \]
+这时 $M$ 的轨迹是以点 $(h, 0)$ 为圆心、$l$ 为半径的圆。
+
+若 $m < 1$，则可令 $l = R - mR$，得
+\[
+\begin{gathered}
+x = (R - mR)\cos m\theta + h\cos(\theta - m\theta), \\
+y = (R - mR)\sin m\theta - h\sin(\theta - m\theta),
+\end{gathered}
+\]
+式中 $R$、$h$ 为正数，$0 < m < 1$，因而轨迹为内摆线或变幅内摆线，视 $h = mR$ 或 $h \neq mR$ 而定（参考第 35 节）。
+
+若 $m > 1$，则可令
+\[ m - 1 = m_{1},\quad l = h_{1},\quad h = R + m_{1}R, \]
+这里 $R$、$h_{1}$ 和 $m_{1}$ 都是正数，并且曲线方程化成
+\[
+\begin{gathered}
+x = h_{1}\cos(\theta + m_{1}\theta) + (R + m_{1}R)\cos m_{1}\theta, \\
+y = h_{1}\sin(\theta + m_{1}\theta) + (R + m_{1}R)\sin m_{1}\theta,
+\end{gathered}
+\]
+
+% <<<PART_END>>>

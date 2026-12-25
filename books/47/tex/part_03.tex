@@ -1,0 +1,752 @@
+% <<<PART_START>>> book=46 part=part_03 pdf=56-84
+分别以正方形 $ABCD$ 各边为一边，向内作正 $\triangle ABE$、$\triangle BCF$、$\triangle CDG$、$\triangle DAH$（图 3-8）。那么，可以证明，正方形 $ABCD$ 的任何内接正三角形，必至少有一条边过 $E$、$F$、$G$、$H$ 之一，且被它平分。设内接正 $\triangle PQR$ 的边 $QR$ 过点 $E$。那么，当 $R$ 和 $D$ 重合时，$QR$ 就取得自己的最大值（在 $E$ 平分 $QR$ 的条件下）$y=2\sqrt{2-\sqrt{3}}a$。这时，求得的就是最大的内接三角形。反之，能覆盖边长为 $y$ 的正三角形的最小正方形的边长为
+\[
+a=\frac{y}{2\sqrt{2-\sqrt{3}}}.
+\]
+
+覆盖和嵌入的一个重要特例，是填充或铺砌，也就是用全等的图形（组）不重迭地铺满整个平面（叫做铺砌平面）。这类问题的研究，有很高的理论和实用价值。
+
+\zxswfig{0.69}{figures/loc_p0056_107_562.png}{图 3-9}
+
+首先，我们知道，平行四边形可以铺砌平面，因为将平行四边形沿着一组对边的两个方向平移，可以铺砌两条平行线间的带形，再将带形沿任何不与带形边平行的方向平移或翻折（图 3-9），即可铺砌平面。当然，还可以有别的铺砌方法。但承认这个事实，就可以证明：
+
+\textbf{定理}\quad 三角形可以铺砌平面。
+
+事实上，任意两个全等的三角形为一组，可以拼合成一个平行四边形块，而这种平行四边形块，是可以铺砌平面的。
+
+由此不难看出，正六边形可以铺砌平面。这是因为它可以看作由六个全等的等边三角形（或三个全等的菱形）拼合而成的。
+
+【例9】求证：任意四边形可以铺砌平面。
+
+实际上，“对角线分四边形为两个三角形”这一事实和平行移动的方法，启示我们可以按图 3-10 所示的方法铺砌平面。有趣的是，这种铺砌方法，不仅适用于凸四边形，而且也适用于凹四边形。
+
+\zxswfig{0.69}{figures/loc_p0057_216_474.png}{图 3-10}
+
+对五边形，以及六条边以上的一般多边形，事情就不那么简单了。
+
+\zxswsub{3. 着色问题及其他}
+
+1947 年，匈牙利数学竞赛出了这样一道题：证明任何六个人中，总有三个人彼此认识或不认识。后来，在美国图论专家哈拉利（Harary）建议下，又被列为劳威尔普特曼数学竞赛试题。从此，这类题目倍受青睐。怎样分析这道题？如果把“人”看作平面上的点，“认识”和“不认识”分别以红线和蓝线段连结来表示，从而可以通过分析构图中三角形的方法来巧妙地解决这一问题，也就是把问题转化为如下图论问题。
+
+【例10】任给三三不共线的六个点，每两点用红线段或蓝线段连结，试证：其中一定有边的颜色相同的三角形（叫做单色三角形）。
+
+\zxswfig{0.5}{figures/loc_p0058_191_421.png}{图 3-11}
+
+把六个点记为 $A_{1}$，$A_{2}$，…，$A_{6}$。那么五条线段 $A_{1}A_{2}$，$A_{1}A_{3}$，$A_{1}A_{4}$，$A_{1}A_{5}$，$A_{1}A_{6}$ 分别为两种颜色之一，因此总有三条颜色相同（想想，这是根据什么“原理”？），为确定起见，设三条线段 $A_{1}A_{2}$，$A_{1}A_{3}$，$A_{1}A_{4}$ 颜色相同，且为红色（图 3-11 中，实线表红色，点画线表蓝色）。现在看看 $A_{2}A_{3}$，$A_{3}A_{4}$，$A_{4}A_{2}$ 如何：如果其中有一条，例如 $A_{2}A_{3}$ 是红色，则 $\triangle A_{1}A_{2}A_{3}$ 为单色三角形；如果它们都是蓝色，则 $\triangle A_{2}A_{3}A_{4}$ 为单色三角形。
+
+当然还可以进而证明，在例 10 的构图中，至少存在两个单色三角形。可是只要减少一点，就可能出现连一个单色三角形也没有的情形（如图 3-11(ii)）。那么，对 7 点呢？一般地，设有（三三不共线的）$n$ 点，每两点以线段连结，得到的图形叫做 $n$ 阶完全图，记作 $K_{n}$。如果 $K_{n}$ 每边染上 $t$ 种颜色之一，就称 $K_{n}$ 为 $t$ 色完全图。例 10 中讨论的是二色完全图 $K_{6}$ 中单色三角形的个数问题。研究二色或三色完全图 $K_{n}$ 中，单色三角形个数（最小值），是困难而有趣的问题。对 $t=3$，只对少数几个具体的 $n$，问题已得到解决。再看一例。
+
+【例11】17 位科学家中，每个人都和其他人通信讨论三个题目中的一个，求证：至少有三位科学家相互间讨论同一个题目。
+
+科学家 $A_{1}$ 和其他 16 位讨论三个题目，$16=3\times 5+1$，因此 $A_{1}$ 至少同其中的 6 位讨论同一题目，设为题目 I。这六位中，如有两位也讨论 I，则结论得证。设这六位间只讨论题目 II 和 III，应用例 10 的结果，知必有三位讨论同一题目。
+
+例 11 的讨论，实际上证明了三色完全图 $K_{17}$ 至少有一个单色三角形。
+
+除了边着色以外，三角形顶点着色也是颇有兴味的。
+
+【例12】将等边 $\triangle ABC$ 边界上的每一点染红色或蓝色。对任一种染法，问能否找到同色三点构成的直角三角
+形？
+
+分别在 $\triangle ABC$ 的边 $AB$、$BC$、$CA$ 上取点 $M$、$N$、$P$，使
+\[
+\frac{AM}{MB}=\frac{BN}{NC}=\frac{CP}{PA}=\frac{1}{2},
+\]
+则 $\triangle AMP$、$\triangle BNM$、$\triangle CPN$ 都是直角三角形（图 3-12），且 $M$、$N$、$P$ 三点中，至少两点同色。不妨设 $M$、$N$ 同为红色。如果除 $N$ 外，$BC$ 上还有红点 $Q$，则 $M$、$N$、$Q$ 即为所求。如果 $BC$ 上除 $N$ 外全是蓝点，那么 $AB$ 上只要有一个蓝点（例如点 $R$），问题也就解决。设在 $AB$ 上全是红点，则 $N$ 在 $AB$ 上的射影 $S$ 也是红点，则 $M$、$N$、$S$ 为所求。
+
+\zxswfig{0.28}{figures/loc_p0060_081_303.png}{图 3-12}
+
+总之，对 $\triangle ABC$ 三边上点的任何一种 2-着色，总可找到同色三点构成直角三角形。
+
+点着色，实际上就是对点进行分类。用集合的语言，例 12 可以叙述成：设 $E$ 为 $\triangle ABC$ 边界点的集合，对每个把 $E$ 分成两个不相交子集的划分，两个子集中至少有一个包含着直角三角形的三个顶点吗？
+
+【例13】用任意方式给平面上的点染黑或白色，求证：一定存在一个边长等于 $1$ 或 $\sqrt{3}$，顶点为单色的正三角形。
+
+和上题一样，用构造法来考虑这个问题。任作一个单位正 $\triangle ABC$（图 3-13）。如三点同色，则命题得证。现设 $A$、$B$ 两点不同色：$A$ 为黑色、$B$ 为白色。取 $D$ 点，使 $AD=BD=2$。不妨设 $D$ 与 $B$ 同色。取 $AD$ 中点 $E$，则 $E$ 为黑或白，不妨设 $E$ 为白，则以 $ED$ 为一边向两侧作正 $\triangle EDF$ 和正 $\triangle EDG$，其边长为 $1$；正 $\triangle AFG$ 边长为 $\sqrt{3}$。如 $F$、$G$ 中有一点（例如 $F$）为白，则 $\triangle EDF$ 为所求；否则，$\triangle AFG$ 为所求。
+
+\zxswfig{0.34}{figures/loc_p0061_596_129.png}{图 3-13}
+
+我们知道，坐标平面上纵、横坐标均为整数的点，称为\textbf{整点}；三顶点均为整点的三角形称为\textbf{整点三角形}。如果把平面上整点染红色，非整点染蓝色，那么整点三角形问题也是一种着色问题。
+
+【例14】求证：如果整点三角形边上无整点，而内部有唯一整点，则这整点即为三角形重心。
+
+我们把边上（除顶点外）和内部均不含整点的整点三角形称为\textbf{基本整点三角形}。任一整点矩形（四个顶点均为整点的矩形）可划分为若干个基本整点三角形，这些基本整点三角形的角按顶点位置可分为三类：
+
+i) 顶点为矩形顶点，这种角的总和为 $4\times 90^{\circ}$；
+
+ii) 顶点不是矩形顶点但在矩形边上，这类角的总和为 $m\times 180^{\circ}$（其中 $m$ 是矩形边上除顶点外的整点数）；
+
+iii) 顶点在矩形内部，这类角的总和为 $n\times 360^{\circ}$（其中 $n$ 为矩形内的整点数）。
+
+设矩形共划分为 $k$ 个基本整点三角形，则
+\[
+\begin{aligned}
+k\times 180^{\circ}&=4\times 90^{\circ}+m\times 180^{\circ}+n\times 360^{\circ}.\\
+k&=2n+m+2\text{（定数）}.
+\end{aligned}
+\]
+但有一种分法：先把整点矩形划分为单位正方形，再将每个单位正方形划分为两个等腰的基本整点三角形，其面积均为 $\dfrac{1}{2}$，那么整点矩形面积 $S=\dfrac{1}{2}k$。但任意基本整点三角形总有一组底和高均为整数，因此每个基本整点三角形面积 $\geqslant\dfrac{1}{2}$。那么，按这种算法，同一整点矩形面积 $S\geqslant\dfrac{1}{2}k$。但已知 $S=\dfrac{1}{2}k$，说明“$>$”不会成立。因此，任何基本整点三角形面积 $=\dfrac{1}{2}$。
+
+设 $P$ 为整点三角形 $ABC$ 内唯一整点，边上也再无整点，则 $\triangle APB$、$\triangle BPC$、$\triangle CPA$ 均为基本整点三角形，那么
+\[
+S_{\triangle CPA}=S_{\triangle BPC}=S_{\triangle APB}=\frac{1}{2}.
+\]
+可见，$P$ 是 $\triangle ABC$ 重心。
+
+关于整点三角形，有人证明了一个有趣的公式：
+\[
+S=N+\frac{L}{2}-1,
+\]
+其中 $S$ 为整点三角形面积、$N$ 为内部整点数、$L$ 为周界上的整点数。值得指出的是，上述分类计角的方法，有着广泛的用途。比如，对本章例 4 中的 $P(n)$，即可试用此法去探索它的表达式。
+
+下面的例题则巧妙地运用了本例中分类探讨的思路。一般说来，这样的题目用其他方法不易奏效。
+
+【例15】在平面上，任给三三不共线的六个点，证明：可以从中挑出三个点，使得这三点构成的三角形有一个角不小于 $120^{\circ}$。
+
+六个点可以这样按位置来分类：
+
+i) 构成凸六边形：凸六边形至少有一个内角 $\geqslant 120^{\circ}$；
+
+ii) 其中三点构成三角形，或四点构成凸四边形，或五点构成凸五边形，剩下的点在其内部。
+
+\zxswfig{0.73}{figures/loc_p0063_204_445.png}{图 3-14}
+
+图 3-14 提示我们怎样逐一地证明；而且告诉我们，如果把 $120^{\circ}$ 改成 $120^{\circ}1''$，结论就不再成立。
+
+\zxswsub{4. 三角形序列}
+
+近几年来，对三角形序列（如三角形套）的研究，越来越引起人们的兴趣。
+
+【例16】设 $\triangle A_{1}B_{1}C_{1}$ 的内切圆分别切三边于点 $A_{2}$、$B_{2}$、$C_{2}$，$\triangle A_{2}B_{2}C_{2}$ 的内切圆分别切三边于 $A_{3}$、$B_{3}$、$C_{3}$，…，$\triangle A_{n-1}B_{n-1}C_{n-1}$ 内切圆分别切三边于 $A_{n}$、$B_{n}$、$C_{n}$，求 $A_{n}$、$B_{n}$、$C_{n}$，并证明 $\triangle A_{n}B_{n}C_{n}$ 的极限是（无穷小）正三角形。
+
+\zxswfig{0.25}{figures/loc_p0064_081_277.png}{图 3-15}
+
+由于“相邻”两个三角形的关系总是一样的。我们考虑 $\triangle A_{n}B_{n}C_{n}$ 同 $\triangle A_{n-1}B_{n-1}C_{n-1}$ 角间的关系（图 3-15）。不难看出
+\[
+A_{n}=90^{\circ}-\frac{1}{2}A_{n-1},
+\]
+其中 $n=2,3,4,\dots$。这就是 $A_{n}$ 同 $A_{n-1}$ 间的函数关系式。为了便于“迭代”，我们把它写成一种“通用”的形式：
+\[
+A_{n}-60^{\circ}=-\frac{1}{2}(A_{n-1}-60^{\circ}),\qquad n=2,3,4,\dots.
+\]
+写出
+\[
+\begin{aligned}
+A_{n-1}-60^{\circ}&=-\frac{1}{2}(A_{n-2}-60^{\circ}),\ \dots,\\
+A_{2}-60^{\circ}&=-\frac{1}{2}(A_{1}-60^{\circ}),
+\end{aligned}
+\]
+反复代入上式：
+\[
+\begin{aligned}
+A_{n}-60^{\circ}&=\left(-\frac{1}{2}\right)^{2}(A_{n-2}-60^{\circ})\\
+&=\dots=\left(-\frac{1}{2}\right)^{n-1}(A_{1}-60^{\circ}).\\
+A_{n}&=\left(-\frac{1}{2}\right)^{n-1}(A_{1}-60^{\circ})+60^{\circ}.
+\end{aligned}
+\]
+同理，得：
+\[
+\begin{aligned}
+B_{n}&=\left(-\frac{1}{2}\right)^{n-1}(B_{1}-60^{\circ})+60^{\circ},\\
+C_{n}&=\left(-\frac{1}{2}\right)^{n-1}(C_{1}-60^{\circ})+60^{\circ}.
+\end{aligned}
+\]
+由于 $\lim\limits_{n\to\infty}\left(-\dfrac{1}{2}\right)^{n-1}=0$，知 $\lim\limits_{n\to\infty}A_{n}=\lim\limits_{n\to\infty}B_{n}=\lim\limits_{n\to\infty}C_{n}=60^{\circ}$。
+
+例 16 中的三角形序列，形成了角间的变换。下面我们考察一种由边的变换而形成的一种“边平均三角形序列”，并讨论它的一个重要应用。
+
+设 $\triangle ABC$ 边为 $a$、$b$、$c$，面积为 $\Delta$，周长为 $L$；$\triangle A_{1}B_{1}C_{1}$ 边为 $a_{1}=\dfrac{b+c}{2}$，$b_{1}=\dfrac{c+a}{2}$，$c_{1}=\dfrac{a+b}{2}$，面积为 $\Delta_{1}$，周长为 $L_{1}$，那么，称 $\triangle A_{1}B_{1}C_{1}$ 为 $\triangle ABC$ 的\textbf{边平均三角形}。类似地，定义 $\triangle A_{n-1}B_{n-1}C_{n-1}$ 的边平均三角形 $\triangle A_{n}B_{n}C_{n}$；并以 $\Delta_{n}$ 和 $L_{n}$ 分别表示面积和周长，那么，容易证明
+\[
+\begin{aligned}
+L&=L_{1}=L_{2}=\dots=L_{n},\\
+\Delta&\leqslant\Delta_{1}\leqslant\Delta_{2}\leqslant\dots\leqslant\Delta_{n}.
+\end{aligned}
+\]
+应用归纳法，不难求出
+\[
+a_{n}=\frac{1}{2^{n}}\left(\frac{2^{n}+(-1)^{n-1}}{3}(b+c)+\frac{2^{n}+2(-1)^{n}}{3}a\right)
+\]
+和 $b_{n}$、$c_{n}$ 的类似表达式。
+
+【例17】求证 $\lim\limits_{n\to\infty}\Delta_{n}$ 存在，且 $\triangle A_{n}B_{n}C_{n}$ 的极限三角形是正三角形。
+
+事实上，
+\[
+a_{n}=\frac{1}{3}\left[(a+b+c)+\frac{(-1)^{n-1}}{2^{n}}(b+c)+\frac{(-1)^{n}}{2^{n-1}}a\right].
+\]
+因此
+\[
+\lim_{n\to\infty}a_{n}=\frac{1}{3}L.
+\]
+同样，
+\[
+\lim_{n\to\infty}b_{n}=\lim_{n\to\infty}c_{n}=\frac{1}{2}L.
+\]
+（上式右端系数 $\dfrac{1}{2}$ 照原书著录\footnote{原书此式 $\dfrac{1}{2}$ 疑为 $\dfrac{1}{3}$ 之误。}。）但
+\[
+\Delta_{n}=\frac{1}{16}\sqrt{L_{n}(L_{n}-2a_{n})(L_{n}-2b_{n})(L_{n}-2c_{n})},
+\]
+故 $\lim\limits_{n\to\infty}\Delta_{n}$ 存在，且 $\lim\limits_{n\to\infty}\Delta_{n}=\Delta_{0}\geqslant\Delta$，这里 $\Delta_{0}$ 是边长为 $\dfrac{L}{3}$ 的正三角形的面积。
+
+例 17 的结论，实际上证明了三角形的等周定理。
+
+如果我们称由三角形三条中位线构成的三角形为中位三角形，那么中位三角形序列将收缩为三角形的重心。我们看看这个事实的一个有趣的应用。
+
+\zxswfig{0.26}{figures/loc_p0066_097_644.png}{图 3-16}
+
+【例18】求到已知 $\triangle ABC$ 的顶点 $A$、$B$、$C$ 距离的平方和为最小的点。
+
+设 $P$ 为任一点，$\triangle A_{1}B_{1}C_{1}$ 为中位三角形（图 3-16）。为了应用有关性质，作平行四边形 $PBQC$，于是
+\[
+2(PB^{2}+PC^{2})=PQ^{2}+BC^{2}=4PA_{1}^{2}+a^{2}.
+\]
+类似地，
+\[
+\begin{aligned}
+2(PC^{2}+PA^{2})&=4PB_{1}^{2}+b^{2},\\
+2(PA^{2}+PB^{2})&=4PC_{1}^{2}+c^{2}.
+\end{aligned}
+\]
+三式相加，所得等式两边各除以 4，记 $\varphi_{0}(P)=PA^{2}+PB^{2}+PC^{2}$、$\varphi_{1}(P)=PA_{1}^{2}+PB_{1}^{2}+PC_{1}^{2}$，于是
+\[
+\varphi_{0}(P)=\varphi_{1}(P)+\frac{1}{4}(a^{2}+b^{2}+c^{2}).
+\]
+这就把关于 $\triangle ABC$ 求最小值的问题，归结为关于中位 $\triangle A_{1}B_{1}C_{1}$ 求最小值问题。考虑 $\triangle A_{1}B_{1}C_{1}$ 的中位 $\triangle A_{2}B_{2}C_{2}$，…，$\triangle A_{n-1}B_{n-1}C_{n-1}$ 的中位 $\triangle A_{n}B_{n}C_{n}$，易得
+\[
+\begin{gathered}
+\varphi_{1}(P)=\varphi_{2}(P)+\frac{1}{4}(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}),\\
+\dots\dots\dots\dots\dots\dots,\\
+\varphi_{n-1}(P)=\varphi_{n}(P)+\frac{1}{4}(a_{n}^{2}+b_{n}^{2}+c_{n}^{2})
+\end{gathered}
+\]
+其中 $\varphi_{k}(P)=PA_{k}^{2}+PB_{k}^{2}+PC_{k}^{2}$，$k=1,2,\dots,n$。由于 $a_{k}=a/2^{k}$，$b_{k}=b/2^{k}$，$c_{k}=c/2^{k}$，把后面式子反复代入 $\varphi_{0}(P)$ 的表达式：
+\[
+\varphi_{0}(P)=\varphi_{n}(P)+\left(\frac{1}{4}+\frac{1}{4^{2}}+\dots+\frac{1}{4^{n}}\right)(a^{2}+b^{2}+c^{2}).
+\]
+当 $n\to\infty$ 时，应用“无穷递缩等比数列各项和公式”：
+\[
+\frac{1}{4}+\frac{1}{4^{2}}+\dots+\frac{1}{4^{n}}+\dots=\frac{1}{3},
+\]
+而这时 $\triangle A_{n}B_{n}C_{n}$ 缩为一点 $G$（$\triangle ABC$ 的重心），即
+\[
+\lim_{n\to\infty}\varphi_{n}(P)=\lim_{n\to\infty}(PA_{n}^{2}+PB_{n}^{2}+PC_{n}^{2})=3PG^{2}.
+\]
+因此
+
+\[
+\varphi_{0}(P)=3PG^{2}+\frac{1}{3}(a^{2}+b^{2}+c^{2}).
+\]
+其中 $\dfrac{1}{3}(a^{2}+b^{2}+c^{2})$ 为定数，因此，当 $P$ 和重心 $G$ 重合时，$\varphi_{0}(P)$ 达到自己的最小值 $\varphi_{0}(G)$。
+
+上面的最后一式还说明：
+
+① 当 $P$ 点在任意的 $\odot G$ 上运动时，$\varphi_{0}(P)$ 为定值；
+
+② $P$ 离 $G$ 越近，$\varphi_{0}(P)$ 越小。
+
+我们知道，任何三角形三条中线，总是可以构成三角形；高却不然。我们以 $\Delta$ 表示 $\triangle ABC$ 的面积，$h_{a}$，$h_{b}$，$h_{c}$ 分别表示 $BC$、$CA$、$AB$ 边上的高，则
+\[
+h_{a}=\frac{2\Delta}{a},\qquad h_{b}=\frac{2\Delta}{b},\qquad h_{c}=\frac{2\Delta}{c}.
+\]
+于是
+\[
+\left\{\begin{array}{l}
+h_{a}+h_{b}>h_{c},\\
+h_{b}+h_{c}>h_{a},\\
+h_{c}+h_{a}>h_{b}
+\end{array}\right.\Longleftrightarrow\left\{\begin{array}{l}
+\dfrac{1}{a}+\dfrac{1}{b}>\dfrac{1}{c},\\[4pt]
+\dfrac{1}{b}+\dfrac{1}{c}>\dfrac{1}{a},\\[4pt]
+\dfrac{1}{c}+\dfrac{1}{a}>\dfrac{1}{b}.
+\end{array}\right.
+\]
+例如，只要 $a>\sqrt{2}$，则边长分别为 $a$、$a+1$、$a+2$ 的三角形，其高就能构成三角形。下面以 $\Delta_{i}$（$i=1,2,\dots$）表示三角形 $\triangle_{i}$ 的面积。
+
+【例19】试证：
+
+i) 如 $\triangle_{0}$ 的高能构成 $\triangle_{1}$，则 $\triangle_{1}$ 的高也能构成三角形。
+
+ii) 按 i) 的方法构成的三角形序列 $\triangle_{0}$，$\triangle_{1}$，$\triangle_{2}$，…，是“隔一个相似”的。
+
+证明很简单。设 $\triangle_{0}$ 的边为 $a_{0}$、$b_{0}$、$c_{0}$，$\triangle_{i-1}$ 的高为 $a_{i}$、$b_{i}$、$c_{i}$，$i=1,2,\dots$。则
+\[
+\begin{aligned}
+a_{0}a_{1}&=b_{0}b_{1}=c_{0}c_{1}=2\Delta_{0},\\
+a_{1}a_{2}&=b_{1}b_{2}=c_{1}c_{2}=2\Delta_{1},
+\end{aligned}
+\]
+\[\therefore\quad \frac{a_{0}}{a_{2}}=\frac{b_{0}}{b_{2}}=\frac{c_{0}}{c_{2}}=\frac{\Delta_{0}}{\Delta_{1}}.\]
+可见，如 $\triangle_{0}$ 的高 $a_{1}$、$b_{1}$、$c_{1}$ 能构成 $\triangle_{1}$，则 $\triangle_{1}$ 的高 $a_{2}$、$b_{2}$、$c_{2}$ 同 $\triangle_{0}$ 各边对应成比例，因此能构成 $\triangle_{2}$，且 $\triangle_{2}\backsim\triangle_{0}$。
+
+类似地，可以证明：
+\[
+\begin{gathered}
+\triangle_{0}\backsim\triangle_{2}\backsim\triangle_{4}\backsim\dots\dots,\\
+\triangle_{1}\backsim\triangle_{3}\backsim\triangle_{5}\backsim\dots\dots.
+\end{gathered}
+\]
+
+\zxswsub{练习3}
+
+1. 举例说明：不是所有的四边形，都能剖分为有限多个全等的三角形。
+
+2. 过 $\triangle ABC$ 重心 $G$ 作直线，将它分为两部分，证明：这两部分的差不大于 $\dfrac{1}{9}S_{\triangle ABC}$。
+
+3. (1) 用反证法，证明“抽屉原则”；
+
+(2) $P$ 为 $\triangle ABC$ 内一点，$AP$、$BP$、$CP$ 延长分别交对边于 $D$、$E$、$F$，求证：$AP/PD$，\zxswerrata{$BP/PC$，$CP/PA$}{原书分母疑误，应为 $BP/PE$、$CP/PF$} 中，至少有一个不小于 2，一个不大于 2。
+
+4. 试证明：三角形覆盖它的内切圆。
+
+5. $\triangle ABC$ 能覆盖 $\triangle A_{1}B_{1}C_{1}$ 的充分必要条件是什么？
+
+6. 能嵌入 $\mathrm{Rt}\triangle ABC$（直角边 $BC=a$，$CA=b$）的最大正方形的边长是多少？
+
+7. 试证：二色完全图 $K_{6}$ 至少有两个单色三角形。
+
+8. 试证：二色完全图 $K_{7}$ 至少有 4 个单色三角形。
+
+9. 画图说明，用不等边三角形铺砌平面有多少种方法。用平行四边形呢？
+
+10. 正多边形中，哪几种可以铺砌平面？
+
+11. (1) 试证明：一个三角形的三条中线，必可构成三角形。
+
+(2) $\triangle_{0}$ 的中线构成 $\triangle_{1}$，$\triangle_{1}$ 的中线构成 $\triangle_{2}$，…。在三角形序列
+\[
+\triangle_{0},\ \triangle_{1},\ \triangle_{2},\ \dots,\ \triangle_{n-1},\ \dots
+\]
+中，试证明：$\triangle_{0}\backsim\triangle_{2}\backsim\triangle_{4}\backsim\dots$，$\triangle_{1}\backsim\triangle_{3}\backsim\triangle_{5}\backsim\dots$。
+
+(3) 相似比是多少？
+
+12. $P$ 为 $\triangle A_{1}B_{1}C_{1}$ 内一点，$A_{1}P$、$B_{1}P$、$C_{1}P$ 延长后分别交对边于 $A_{2}$、$B_{2}$、$C_{2}$，得 $\triangle A_{2}B_{2}C_{2}$。对 $\triangle A_{2}B_{2}C_{2}$，如法炮制，得 $\triangle A_{3}B_{3}C_{3}$，…。试证明：序列 $\triangle A_{1}B_{1}C_{1}$，$\triangle A_{2}B_{2}C_{2}$，…，$\triangle A_{n}B_{n}C_{n}$…必收缩于点 $P$。
+
+\zxswsec{四、三角形边角的一般关系}
+
+\zxswsub{1. 基本关系}
+
+在 $\triangle ABC$ 中，最基本的关系是
+
+① $A+B+C=180^{\circ}$（或 $\pi$），（$A,B,C>0$）
+
+② $a+b>c$，$b+c>a$，$c+a>b$，（$a,b,c>0$）
+
+由此，已能导出很多重要的关系式。
+
+【例1】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+(1)\quad &\frac{1}{A^{2}}+\frac{1}{B^{2}}+\frac{1}{C^{2}}\geqslant\frac{27}{\pi^{2}},\\
+(2)\quad &\frac{\pi^{2}}{aA+bB+cC}\leqslant\frac{A}{a}+\frac{B}{b}+\frac{C}{c}\\
+&\hspace{5em}\leqslant\frac{3\pi}{a+b+c}\text{（非钝角三角形）}.
+\end{aligned}
+\]
+其中等号对且仅对正 $\triangle ABC$ 成立。
+
+我们熟悉基本不等式 $x^{3}+y^{3}+z^{3}\geqslant 3xyz$（其中 $x\geqslant 0$，$y\geqslant 0$，$z\geqslant 0$），两次用它，再用①，就得 (1)：
+
+\[
+\begin{aligned}
+\frac{1}{A^{2}}+\frac{1}{B^{2}}+\frac{1}{C^{2}}&\geqslant 3\sqrt[3]{\frac{1}{A^{2}B^{2}C^{2}}}=3\left(\frac{1}{\sqrt[3]{ABC}}\right)^{2}\\
+&\geqslant 3\left(\frac{3}{A+B+C}\right)^{2}=\frac{27}{\pi^{2}}.
+\end{aligned}
+\]
+如果知道 $f(x)=\dfrac{x}{\sin x}$ 在区间 $\left(0,\dfrac{\pi}{2}\right]$ 是增函数，再用基本不等式，就可以证明 (2)。而 (1)、(2) 中，等号成立条件的充分性是明显的，必要性则属于三角形定型问题，它可由证明过程中所用基本不等式中等号成立的必要条件转化而来。
+
+为了导出更多的关系式，我们还要利用三角形的几何性质和三角函数。例如
+
+③ 正弦定理：$\dfrac{a}{\sin A}=2R$；
+
+④ 第一余弦定理：$a^{2}=b^{2}+c^{2}-2bc\cos A$；
+
+⑤ 第二余弦定理（或叫射影定理）：
+\[
+a=b\cos C+c\cos B.
+\]
+这里说一下关于轮换对称的问题。设 $f(x,y,z)$ 是关于三个字母 $x$、$y$、$z$ 的数学式，如果
+\[
+f(x,y,z)\equiv f(z,x,y)\equiv f(y,z,x)
+\]
+成立，则 $f(x,y,z)$ 叫做关于 $x$、$y$、$z$ 是轮换对称的。本章我们研究的很多关系式具有这个特点，这是由任意三角形三边间、三角间的“平等”关系造成的。如果关于三角形的式子不具有这一特点，那么就一定有三个。如三角形三边不等式②就有三个，正、余弦定理中包含的式子，也各有三个。以后，凡属这种情况的，我们只写出其中的一个，因为通过轮换关系，不难写出另外两个。
+
+⑥ 面积公式：如
+\[
+\begin{aligned}
+\Delta&=\frac{1}{2}ah_{a}=\frac{1}{2}ab\sin C=\sqrt{pp_{a}p_{b}p_{c}}\\
+&=pr=\frac{abc}{4R}.
+\end{aligned}
+\]
+
+⑦ 正切定理：$\dfrac{a-b}{a+b}=\dfrac{\tg\dfrac{A-B}{2}}{\tg\dfrac{A+B}{2}}$。
+
+⑧ 半角定理：$\sin\dfrac{A}{2}=\sqrt{\dfrac{p_{b}p_{c}}{bc}}$，$\cos\dfrac{A}{2}=\sqrt{\dfrac{pp_{a}}{bc}}$，
+\[
+\tg\frac{A}{2}=\frac{r}{p_{a}}=\frac{a^{2}-(b-c)^{2}}{4\Delta}.
+\]
+
+【例2】求证：$\triangle ABC$ 的三边 $a$、$b$、$c$ 满足
+\[
+\begin{gathered}
+a(b^{2}+c^{2})+b(c^{2}+a^{2})+c(a^{2}+b^{2})\\
+>a^{3}+b^{3}+c^{3}+2abc.
+\end{gathered}
+\]
+可以用比较法试一试：
+\[
+\begin{aligned}
+\text{左}-\text{右}&=a(b^{2}+c^{2}-a^{2})+b(c^{2}+a^{2}-b^{2})\\
+&\quad +c(a^{2}+b^{2}-c^{2})-2abc\\
+&=a(b^{2}-2bc+c^{2}-a^{2})+b(c^{2}+2ca+a^{2}-b^{2})\\
+&\quad +c(a^{2}-2ab+b^{2}-c^{2})\\
+&=(a-b+c)[a(-b+c-a)+b(c+a+b)\\
+&\quad +c(a-b-c)]\\
+&=(a-b+c)(-a^{2}+2ac-c^{2}+b^{2})\\
+&=(c+a-b)(a+b-c)(b+c-a)>0.
+\end{aligned}
+\]
+由分解的最后结果，不难猜测原不等式的来源。
+
+【例3】$a$，$b$，$c$ 是三角形三边长，求证：
+\[
+a^{2}b(a-b)+b^{2}c(b-c)+c^{2}a(c-a)\geqslant 0.
+\]
+并说明上式中的等号在何时成立。
+
+这是 1983 年举行的第 24 届国际数学竞赛的最后一题。后来，我国有不少人提出了自己简单的证明。杨克昌 1986 年给出的证法是通过一个巧妙的代换，并进行因式分解：记 $x=p_{a}$，$y=p_{b}$，$z=p_{c}$，从而
+\[
+a=y+z,\qquad b=z+x,\qquad c=x+y.
+\]
+\[
+\begin{aligned}
+\text{左边}&=(y+z)^{2}(z+x)(y-x)+(z+x)^{2}(x+y)(z-y)\\
+&\quad +(x+y)^{2}(y+z)(x-z)\\
+&=2(xy^{3}+yz^{3}+zx^{3}-x^{2}yz-xy^{2}z-xyz^{2})\\
+&=2[(xy^{3}-2xy^{2}z+xyz^{2})+(yz^{3}-2xyz^{2}+x^{2}yz)\\
+&\quad +(zx^{3}-2x^{2}yz+xy^{2}z)]\\
+&=2xy(z-y)^{2}+2yz(x-z)^{2}+2zx(y-x)^{2}\geqslant 0.
+\end{aligned}
+\]
+当且仅当 $x=y=z$ 即 $a=b=c$（即对正三角形）时，等号成立。
+
+上面的解法中，通过代换和配方，使我们顺度难关。然而，最简洁巧妙的，莫过于联邦德国中学生伯尔哈德·李的证法，他因此而获得这一届数学竞赛的特别奖。
+
+他的证法是：不等式左边表达式可改写为
+\[
+I=a(b-c)^{2}(b+c-a)+b(a-b)(a-c)(a+b-c).
+\]
+其中第一项 $\geqslant 0$，由于原式关于三个字母轮换对称，故可设 $a\geqslant b$ 且 $a\geqslant c$（或 $a\leqslant b$ 且 $a\leqslant c$），那么第二项 $\geqslant 0$。从而 $I\geqslant 0$。当且仅当两项均为零，即 $a=b=c$ 时 $I=0$。
+
+看！轮换对称在这个证明中起了关键作用。
+
+可喜的是，在 1984 年 3 月，湖南临澧一中高二学生杨承红提出一个漂亮的证明，是基于下述原理：欲证 $A\geqslant B$，如确认它与 $C\geqslant D$ 同真假，则只要证 $A+C\geqslant B+D$ 就可以了。由于 $I\geqslant 0$ 与 $I'=b^{2}a(b-a)+c^{2}b(c-b)+a^{2}c(a-c)\geqslant 0$ 同真假，而 $I+I'=ab(a-b)^{2}+bc(b-c)^{2}+ca(c-a)^{2}\geqslant 0$，故原不等式成立。
+
+【例4】试证：正弦定理和余弦定理等价。
+
+由于 $\sin^{2}A-\sin^{2}B-\sin^{2}C=-2\sin B\sin C\cos A$，若正弦定理成立，则
+\[
+\begin{aligned}
+b^{2}+c^{2}-2bc\cos A&=4R^{2}(\sin^{2}B+\sin^{2}C\\
+&\quad -2\sin B\sin C\cos A)\\
+&=4R^{2}\sin^{2}A=a^{2}.
+\end{aligned}
+\]
+反之，由余弦定理：\zxswerrata{$\cos A=-\dfrac{b^{2}+c^{2}-a^{2}}{2bc}$}{原书多一负号，应为 $\cos A=\dfrac{b^{2}+c^{2}-a^{2}}{2bc}$} 知：
+\[
+\begin{aligned}
+\frac{a}{\sin A}&=\frac{a}{\sqrt{1-\cos^{2}A}}=\frac{a}{\sqrt{1-\left(\dfrac{b^{2}+c^{2}-a^{2}}{2bc}\right)^{2}}}\\
+&=\frac{2abc}{\sqrt{2b^{2}c^{2}+2c^{2}a^{2}+2a^{2}b^{2}-a^{4}-b^{4}-c^{4}}}\\
+&=\frac{2abc}{4\sqrt{pp_{a}p_{b}p_{c}}}=\frac{abc}{2\Delta}=2R.
+\end{aligned}
+\]
+因最后得出的是关于 $a$、$b$、$c$ 的轮换对称式，因而也同
+
+时证明了 $\dfrac{b}{\sin B}=\dfrac{c}{\sin C}=2R$。
+
+【例5】应用余弦定理，重证例 2。
+
+原不等式等价于 $a(b^{2}+c^{2}-a^{2})+b(c^{2}+a^{2}-b^{2})+c(a^{2}+b^{2}-c^{2})>2abc$，即
+\[
+\frac{b^{2}+c^{2}-a^{2}}{2bc}+\frac{c^{2}+a^{2}-b^{2}}{2ca}+\frac{a^{2}+b^{2}-c^{2}}{2ab}>1.
+\]
+由于显然的角间关系式
+\[
+\cos A+\cos B+\cos C=1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}>1,
+\]
+知这是成立的。
+
+上面不仅重新证明了例 2，有意思的是还“透露”出了原不等式的另一“来历”。
+
+\zxswsub{2. 角间关系式}
+
+从 $A+B+C=180^{\circ}$ 出发，运用和积互化、倍角公式和各种技巧，已推证出角之间成百个恒等式、不等式。有没有统一的规律呢？
+
+先看看正弦三和化积公式：
+\[
+\begin{gathered}
+\sin A+\sin B+\sin C=4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\\
+\sin 2A+\sin 2B+\sin 2C=4\sin A\sin B\sin C,\\
+\sin 3A+\sin 3B+\sin 3C=-4\cos\frac{3A}{2}\cos\frac{3B}{2}\cos\frac{3C}{2},\\
+\sin 4A+\sin 4B+\sin 4C=-4\sin 2A\sin 2B\sin 2C.
+\end{gathered}
+\]
+从中可以看出某些规律：
+
+① 积的系数为 $\pm 4$；
+
+② 和化积，角化半；
+
+③ 奇变，偶不变；
+
+④ 符号变化的周期是 4。
+
+经过验证，它们在一般情形下也对。我们有
+
+\textbf{定理1}\quad 在 $\triangle ABC$ 中，有（$k\in\mathbf{N}$）：
+\[
+\begin{gathered}
+\sin kA+\sin kB+\sin kC\\
+=
+\begin{cases}
+4\sin\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2}, & \text{当 }k=4n\pm1\text{ 时；}\\[8pt]
+-4\cos\frac{k\pi}{2}\sin\frac{kA}{2}\sin\frac{kB}{2}\sin\frac{kC}{2}, & \text{当 }k=4n-1\pm1\text{ 时。}
+\end{cases}
+\end{gathered}
+\]
+采用通常的三角式变形方法，当 $k=4n\pm 1$ 时：
+\[
+\begin{aligned}
+&\sin kA+\sin kB+\sin kC\\
+&\quad =2\sin\frac{kA+kB}{2}\cos\frac{kA-kB}{2}+\sin kC\\
+&\quad =\pm 2\sin\left[2n\pi\pm\left(\frac{\pi}{2}\mp\frac{kC}{2}\right)\right]\cos\frac{kA-kB}{2}+\sin kC\\
+&\quad =\pm 2\cos\frac{kC}{2}\cos\frac{kA-kB}{2}+2\sin\frac{kC}{2}\cos\frac{kC}{2}\\
+&\quad =\pm 2\cos\frac{kC}{2}\left(\cos\frac{kA-kB}{2}+\cos\frac{kA+kB}{2}\right)\\
+&\quad =\pm 4\cos\frac{kC}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\\
+&\quad =4\sin\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2}.
+\end{aligned}
+\]
+另一种情形，可类似推导。
+
+再看余弦的三和化积：
+\[
+\begin{gathered}
+\cos A+\cos B+\cos C=1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},\\
+\cos 2A+\cos 2B+\cos 2C=-1-4\cos A\cos B\cos C,\\
+\cos 3A+\cos 3B+\cos 3C=1-4\sin\frac{3A}{2}\sin\frac{3B}{2}\sin\frac{3C}{2},\\
+\cos 4A+\cos 4B+\cos 4C=-1+4\cos 2A\cos 2B\cos 2C.
+\end{gathered}
+\]
+由此不难发现和证明如下命题：
+
+\textbf{定理2}\quad 在 $\triangle ABC$ 中，对 $k\in\mathbf{N}$，有
+\[
+\begin{gathered}
+\cos kA+\cos kB+\cos kC\\
+=
+\begin{cases}
+1+4\sin\frac{k\pi}{2}\sin\frac{kA}{2}\sin\frac{kB}{2}\sin\frac{kC}{2}, & \text{当 }k=4n\pm1\text{ 时；}\\[8pt]
+-1-4\cos\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2}, & \text{当 }k=4n-1\pm1\text{ 时。}
+\end{cases}
+\end{gathered}
+\]
+
+通过对恒等式由左到右的观察对比，我们发现了定理 1 和 2；现在我们来“横向”看一看：由一组公式到另一组公式，角变化同正、余（弦、切）函数记号的变化有什么关系。如果不很明显，我们再看两组公式（凡有 $\tg x$ 出现，即认为 $x$ 非直角）：
+\[
+\left\{
+\begin{aligned}
+&\tg A+\tg B+\tg C=\tg A\tg B\tg C,\\
+&\tg\frac{A}{2}\tg\frac{B}{2}+\tg\frac{B}{2}\tg\frac{C}{2}+\tg\frac{C}{2}\tg\frac{A}{2}=1;
+\end{aligned}
+\right.
+\]
+\[
+\left\{
+\begin{aligned}
+&\ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2},\\
+&\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1.
+\end{aligned}
+\right.
+\]
+应用组间对比，北京市第四中学的潘子奇、张静终于发现了“角化半（倍）、正变余”的规律，证明了如下的定理 3。
+
+\textbf{定理3}\quad 在非直角 $\triangle ABC$ 中，
+\[
+\begin{aligned}
+\text{i)}\quad &f(\tg A,\tg B,\tg C)\equiv 0(\geqslant 0)\\
+&\hspace{3em}\Longleftrightarrow f\left(\ctg\frac{A}{2},\ctg\frac{B}{2},\ctg\frac{C}{2}\right)\equiv 0(\geqslant 0);\\[4pt]
+\text{ii)}\quad &f(\ctg A,\ctg B,\ctg C)\equiv 0(\geqslant 0)\\
+&\hspace{3em}\Longleftrightarrow f\left(\tg\frac{A}{2},\tg\frac{B}{2},\tg\frac{C}{2}\right)\equiv 0(\geqslant 0).
+\end{aligned}
+\]
+只须用代换，即可看清楚：$A$，$B$，$C\in(0,\pi)$ 且 $\neq\dfrac{\pi}{2}$，则 $\dfrac{A}{2}$，$\dfrac{B}{2}$，$\dfrac{C}{2}\in\left(0,\dfrac{\pi}{2}\right)$。命 $A'=\dfrac{\pi}{2}-\dfrac{A}{2}$，$B'=\dfrac{\pi}{2}-\dfrac{B}{2}$，$C'=\dfrac{\pi}{2}-\dfrac{C}{2}$，则 $A'$，$B'$，$C'\in(0,\pi)$ 且 $\neq\dfrac{\pi}{2}$，而 $A'+B'+C'=\pi$。因此，若 $f(\tg A,\tg B,\tg C)\equiv 0(\geqslant 0)$，则
+\[
+\begin{aligned}
+f\left(\ctg\frac{A}{2},\ctg\frac{B}{2},\ctg\frac{C}{2}\right)&\equiv f(\tg A',\tg B',\tg C')\\
+&\equiv 0(\geqslant 0).
+\end{aligned}
+\]
+反过来也对。并可类似证明 ii)。
+
+可同样证明
+
+\textbf{定理 $3'$}\quad 在 $\triangle ABC$ 中，
+\[
+\begin{aligned}
+\text{i)}\quad &f(\sin A,\sin B,\sin C)\equiv 0(\geqslant 0)\\
+&\hspace{3em}\Longleftrightarrow f\left(\cos\frac{A}{2},\cos\frac{B}{2},\cos\frac{C}{2}\right)\equiv 0(\geqslant 0);\\[4pt]
+\text{ii)}\quad &f(\cos A,\cos B,\cos C)\equiv 0(\geqslant 0)\\
+&\hspace{3em}\Longleftrightarrow f\left(\sin\frac{A}{2},\sin\frac{B}{2},\sin\frac{C}{2}\right)\equiv 0(\geqslant 0).
+\end{aligned}
+\]
+比如，由不等式 $1<\cos A+\cos B+\cos C\leqslant\dfrac{3}{2}$ 立刻可知不等式 $1<\sin\dfrac{A}{2}+\sin\dfrac{B}{2}+\sin\dfrac{C}{2}\leqslant\dfrac{3}{2}$ 成立。反之亦然。
+
+他们还把定理 3 推广到凸 $n$ 边形。
+
+【例6】有哪些方法可以证明：在 $\triangle ABC$ 中，
+\[
+\cos A\cos B\cos C\leqslant\frac{1}{8}\text{？}
+\]
+例如，有：$1^{\circ}$ 积化和差法：
+\[
+\begin{aligned}
+\cos A\cos B\cos C&=\frac{1}{2}(-\cos C+\cos(A-B))\cos C\\
+&=-\frac{1}{2}\left[\cos C-\frac{1}{2}\cos(A-B)\right]^{2}\\
+&\quad +\frac{1}{8}\cos^{2}(A-B)\\
+&\leqslant\frac{1}{8}\cos^{2}(A-B)\leqslant\frac{1}{8}.
+\end{aligned}
+\]
+
+$2^{\circ}$ 判别式法：
+\[
+\begin{aligned}
+y&=\cos A\cos B\cos C\\
+&=-\frac{1}{2}\cos^{2}C+\frac{1}{2}\cos(A-B)\cos C
+\end{aligned}
+\]
+看作关于 $\cos C$ 的二次方程，应用判别式。
+
+$3^{\circ}$ 余弦定理法：用第一或第二余弦定理，再用基本不等式（或相反），如：
+\[
+\begin{aligned}
+\cos A\cos B\cos C&=\frac{1}{8abc}\cdot 2\sqrt{bc\cos B\cos C}\\
+&\quad \cdot 2\sqrt{ca\cos C\cos A}\\
+&\quad \cdot 2\sqrt{ab\cos A\cos B}\\
+&\leqslant\frac{1}{8abc}(b\cos C+c\cos B)(c\cos A\\
+&\quad +a\cos C)(a\cos B+b\cos A)\\
+&=\frac{1}{8abc}\cdot abc=\frac{1}{8}.
+\end{aligned}
+\]
+
+$4^{\circ}$ 递推方法：因有
+\[
+\begin{aligned}
+\cos x\cos y&=\frac{1}{2}[\cos(x+y)+\cos(x-y)]\\
+&=\cos^{2}\frac{x+y}{2}-\sin^{2}\frac{x-y}{2}\leqslant\cos^{2}\frac{x+y}{2},
+\end{aligned}
+\]
+于是
+\[
+\begin{aligned}
+\cos A\cos B\cos C&=2\cos A\cos B\cdot\cos C\cos 60^{\circ}\\
+&\leqslant 2\cdot\cos^{2}\frac{A+B}{2}\cdot\cos^{2}\frac{C+60^{\circ}}{2}\\
+&\leqslant 2\cdot\cos^{4}\frac{A+B+C+60^{\circ}}{4}=\frac{1}{8}.
+\end{aligned}
+\]
+此法的优点在于：它预示了不等式的一种推广：对 $0<x_{1},\dots,x_{n}<\dfrac{\pi}{2}$，且 $x_{1}+\dots+x_{n}=\text{定值}$，有
+\[
+\cos x_{1}\cos x_{2}\dots\cos x_{n}\leqslant\cos^{n}\frac{x_{1}+x_{2}+\dots+x_{n}}{n}.
+\]
+
+【例7】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+(1)\quad &\cos A+\cos B+\cos C\leqslant\frac{3}{2};\\
+(2)\quad &\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}.
+\end{aligned}
+\]
+定理 $3'$ 和例 6 告诉我们：$\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}\leqslant\dfrac{1}{8}$。再用余弦三和化积公式，即得 (1)。又，
+\[
+\begin{aligned}
+\sin^{2}A+\sin^{2}B+\sin^{2}C&=2+2\cos A\cos B\cos C\\
+&\leqslant 2+\frac{1}{4}=\frac{9}{4},\\
+(\sin A+\sin B+\sin C)^{2}&\leqslant 3(\sin^{2}A+\sin^{2}B+\sin^{2}C)\\
+&\leqslant\frac{27}{4}.
+\end{aligned}
+\]
+两边开方，取算术根，即得 (2)。
+
+【例8】求证：在 $\triangle ABC$ 中，成立如下不等式串
+\[
+\begin{aligned}
+3\sqrt{3}\cos A\cos B\cos C&\leqslant\sin A\sin B\sin C\\
+&\leqslant 3\sqrt{3}\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+&\leqslant\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\\
+&\leqslant 3\sqrt{3}\sin\frac{\pi-A}{4}\sin\frac{\pi-B}{4}\sin\frac{\pi-C}{4}\\
+&\leqslant\cos\frac{\pi-A}{4}\cos\frac{\pi-B}{4}\cos\frac{\pi-C}{4}\\
+&\leqslant\frac{3\sqrt{3}}{8}.
+\end{aligned}
+\]
+所有等号当且仅当 $\triangle ABC$ 为正三角形时成立。
+
+我们说一下证明的思路。要从如下两个不等式出发：
+\[
+\begin{aligned}
+\text{(i)}\quad &\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8};\\
+\text{(ii)}\quad &\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\leqslant\frac{\sqrt{3}}{9}.
+\end{aligned}
+\]
+例 8 中的不等式，由左到右依次记作 I，II，…，VI。
+
+首先，$\dfrac{\pi-A}{2}$，$\dfrac{\pi-B}{2}$，$\dfrac{\pi-C}{2}$ 为一个锐角三角形的内角，分别以之代替 (i) 中的 $A$、$B$、$C$，即得 VI；代 (ii) 中 $A$、$B$、$C$，即得 V；VI 乘以
+\[
+8\sin\frac{\pi-A}{4}\sin\frac{\pi-B}{4}\sin\frac{\pi-C}{4},
+\]
+用倍角公式得 IV；(ii) 直接给出 III；(i) 乘以
+\[
+8\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}
+\]
+得 II；若 $\triangle ABC$ 非锐角三角形，I 显然，如 $\triangle ABC$ 为锐角三角形，则 $\pi-2A$、$\pi-2B$，$\pi-2C$ 为一个三角形的内角，以之分别代替 (ii) 中的 $A$、$B$、$C$，得
+\[
+\ctg A\ctg B\ctg C\leqslant\frac{\sqrt{3}}{9},
+\]
+这就是 I。
+
+类似地，可以证明如下各不等式串：
+\[
+\begin{aligned}
+(1)\quad \ctg A\ctg B\ctg C&\leqslant\frac{8\sqrt{3}}{9}\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+&\leqslant\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\\
+&\leqslant\frac{8}{27}\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{\sqrt{3}}{9}\\
+&\leqslant\frac{1}{27}\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}.
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(2)\quad \sin 2A+\sin 2B+\sin 2C&\leqslant\sin A+\sin B+\sin C\\
+&\leqslant\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}.
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(3)\quad -(\cos 2A&+\cos 2B+\cos 2C)\\
+&\leqslant\cos A+\cos B+\cos C\\
+&\leqslant\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant\frac{3}{2}.
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(4)\quad \sin^{2}A&+\sin^{2}B+\sin^{2}C\\
+&\leqslant\cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}\leqslant\frac{3}{4}\\
+&\leqslant 3\left(\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}\right)\\
+&\leqslant 3(\cos^{2}A+\cos^{2}B+\cos^{2}C).
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(5)\quad 3(\cos A\cos B&+\cos B\cos C+\cos C\cos A)\\
+&\leqslant\sin A\sin B+\sin B\sin C+\sin C\sin A\\
+&\leqslant 3\left(\sin\frac{A}{2}\sin\frac{B}{2}+\sin\frac{B}{2}\sin\frac{C}{2}\right.\\
+&\quad \left.+\sin\frac{C}{2}\sin\frac{A}{2}\right)
+\end{aligned}
+\]
+
+% <<<PART_END>>>

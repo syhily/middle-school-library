@@ -1,0 +1,394 @@
+% <<<PART_START>>> book=46 part=part_08 pdf=183-203
+
+的耶姆什应用分析公共弦从等圆上截下等弧的方法，也都巧妙地给出了证明，时间恰巧也是 1916 年，真是无巧不成书，这也许意味着还有别的证法。
+
+\zxswsub{练习7}
+
+1. 三角形内心和旁心两两连线，共 $C_{4}^{2}=6$ 条，试证明这六条线段的中点共圆，即三角形外接圆。
+
+2. 求证：三角形一边中点、此边上高的垂足以及此边两端点在其对角平分线上的射影，这四点共圆。
+
+3. 非直角 $\triangle ABC$ 中，$H$ 为垂心，$P$、$Q$、$R$ 分别为 $AH$、$BH$、$CH$ 中点，$D$ 为 $A$ 在 $BC$ 上的射影，$A_{1}$、$B_{1}$、$C_{1}$ 分别为 $BC$、$CA$、$AB$ 的中点，求证 $\triangle PQR \cong \triangle A_{1}B_{1}C_{1} \cong \triangle DB_{1}C_{1}$。
+
+4. 三角形一边和其对角不变，九心的轨迹是什么？
+
+5. 已知 $\triangle ABC$ 的一个顶点 $A$，九心 $N$，垂心 $H$，求作 $\triangle ABC$。
+
+6. 设三角形三个角均小于 $120^{\circ}$，如果符合下列条件之一，必为正三角形：
+
+$1^{\circ}$ 费马点与外心重合；
+
+$2^{\circ}$ 费马点与九心重合。
+
+7. $\triangle ABC$ 的 $\angle A=60^{\circ}$，试证 $B$、$C$、$I$、$H$ 共圆。
+
+8. 分别在 $\triangle ABC$ 两边 $AB$、$BC$ 上向外侧作正方形 $ABED$ 和 $BCGF$，再以第三边为对角线作正方形 $AKCH$，则三个正方形外接圆交于一点。
+
+9. 若圆内接四边形对角线互相垂直，则对角线交点在各边上的射影同各边中点这八点共圆。
+
+10. $P$、$Q$、$R$、$S$ 为平面四点，若 $PQ \perp RS$，$PR \perp QS$，则 $P$、$Q$、$R$、$S$ 为垂心组。
+
+11. 过一点 $H$ 的三个等圆的另外三个交点为 $A$、$B$、$C$，则 $A$、$B$、$C$、$H$ 为垂心组。
+
+12. 过 $\triangle ABC$ 各顶点分别作对边的平行线，交出 $\triangle XYZ$，则 $\triangle ABC$ 的九点圆分别同 $\triangle XBC$、$\triangle YCA$、$\triangle ZAB$ 的九点圆相切于边 $BC$、$CA$、$AB$ 的中点。
+
+\zxswsec{八、三角形的共线点与共点线}
+
+\zxswsub{1. 塞瓦定理}
+
+我们知道，三角形三内角平分线，三边中线和三条高分别共点，所共的点分别为内、重、垂三心；还有九心和费马点，也是从三顶点引出的某种线的交点，我们已经分别考察了它们的性质。有统一的处理方法吗？意大利数学家塞瓦（G. Ceva，1648—1734）研究了这些点的共同性质，于 1678 年发表了如下定理。
+
+\textbf{定理1（塞瓦）}\quad $P$ 为 $\triangle ABC$ 所在平面上一点，直线 $AP$、$BP$、$CP$ 分别交对边所在直线于 $L$、$M$、$N$，则
+\[
+\frac{BL}{LC}\cdot\frac{CM}{MA}\cdot\frac{AN}{NB}=1.\tag{1}
+\]
+
+对图 8-1 中的三种情形，均可用共边定理（第六章定理 1）加以验证：
+\[
+\frac{BL}{LC}\cdot\frac{CM}{MA}\cdot\frac{AN}{NB}
+=\frac{S_{\triangle ABP}}{S_{\triangle ACP}}\cdot\frac{S_{\triangle BCP}}{S_{\triangle ABP}}\cdot\frac{S_{\triangle ACP}}{S_{\triangle BCP}}=1.
+\]
+
+\zxswfig{0.72}{figures/loc_p0186_095_152.png}{}
+
+但图中画的都是 $P$ 在 $\triangle ABC$ 边所在直线外的情形（这是最基本最重要的），如果 $P$ 在某一边所在直线上，那么分子、分母各自的三条线段中，各有一条缩为点，如把 (1) 写为
+\[
+BL\cdot CM\cdot AN=LC\cdot MA\cdot NB
+\]
+可知仍然成立，但已不说明什么问题，以后我们不考虑这种情形。
+
+【例1】如图 8-2，$PQ \parallel BC$，求证：$BQ$、$CP$ 的交点 $X$ 在 $BC$ 边的中线上，反之亦然。
+
+\zxswfig{0.26}{figures/loc_p0186_088_600.png}{图 8-2}
+
+设 $AX$ 延长线交 $BC$ 于 $A_{1}$，则
+\[
+\frac{BA_{1}}{A_{1}C}\cdot\frac{CQ}{QA}\cdot\frac{AP}{PB}=1.\tag{2}
+\]
+
+但由 $PQ \parallel BC$ 知 $\dfrac{AP}{PB}=\dfrac{QA}{CQ}$；代入 (2)，得 $BA_{1}=A_{1}C$。
+
+反之，设 $X$ 为中线 $AA_{1}$ 上任一点，则 (2) 成立且 $BA_{1}=A_{1}C$，于是 $\dfrac{AP}{PB}=\dfrac{QA}{CQ}$，故 $PQ \parallel BC$。
+
+塞瓦定理虽然说的是由三角形顶点引出的共点线的性质，但也可以用来判定三线共点问题，证明它的逆定理就是一例。
+
+\textbf{定理2（塞瓦逆定理）}\quad 设 $L$、$M$、$N$ 分别为 $\triangle ABC$ 的边 $BC$、$CA$、$AB$ 所在直线上的点，若 (1) 成立，则 $AL$、$BM$、$CN$ 共点。
+
+为此，设 $AL$、$BM$ 交于点 $P$（图 8-2），$CP$ 交直线 $AB$ 于 $N'$（在 iii 的情形下，有可能 $CP \parallel AB$，这里不考虑），则
+\[
+\frac{AN'}{N'B}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1.
+\]
+但已知 (1) 成立，从而 $\dfrac{AN'}{N'B}=\dfrac{AN}{NB}$。线段定比分点是唯一的，所以 $N'$ 与 $N$ 重合，即 $AL$、$BM$、$CN$ 交于一点。
+
+\zxswfig{0.28}{figures/loc_p0187_229_623.png}{}
+
+\textbf{推论1（重心定理）}\quad 三角形三条中线交于一点。
+
+\textbf{推论2（内心定理）}\quad 三角形三内角平分线共点。
+
+\textbf{推论3（旁心定理）}\quad 三角形一条内角平分线与另两角的外角平分线共点。
+
+\textbf{推论4（垂心定理）}\quad 三角形三条高共点。
+
+作非直角 $\triangle ABC$ 各边上的高（图 8-3），则
+\[
+\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}
+=\frac{c\cos B}{b\cos C}\cdot\frac{a\cos C}{c\cos A}\cdot\frac{b\cos A}{a\cos B}=1.
+\]
+
+【例2】设 $\triangle ABC$ 内切圆同边 $BC$、$CA$、$AB$ 的切点分别为 $P$、$Q$、$R$，求证 $AP$、$BQ$、$CR$ 交于一点。
+
+由于 $AQ=AR=p_{a}$，$BR=BP=p_{b}$，$CP=CQ=p_{c}$，定理 2 的条件很容易验证。
+
+如果取三个旁切圆分别同三边的切点 $P'$、$Q'$、$R'$，由于 $BP'=Q'A=p_{c}$，$P'C=AR'=p_{b}$，$CQ'=R'B=p_{a}$，结论仍然成立。
+
+以后，我们称 $AP$、$BQ$、$CR$ 的交点 $G'$ 为格尔刚（Gergonne）点，$AP'$、$BQ'$、$CR'$ 的交点 $N'$ 为纳格尔（Nagel）点，这也是三角形中两个重要的点。
+
+【例3】以 $\triangle ABC$ 三边为底，分别向外（内）侧作相似的等腰三角形 $\triangle ABC'$、$\triangle BCA'$、$\triangle CAB'$，则 $AA'$、$BB'$、$CC'$ 三线共点。
+
+\zxswfig{0.56}{figures/loc_p0188_171_604.png}{图 8-4}
+
+由于（见图 8-4）$\angle CBC'=\angle ABA'$，$\dfrac{BA}{BC}=\dfrac{BC'}{BA'}$，那么 $S_{\triangle ABA'}=S_{\triangle CBC'}$。同样，
+\[
+S_{\triangle BCB'}=S_{\triangle ACA'},\quad S_{\triangle CAC'}=S_{\triangle BAB'}.
+\]
+故
+\[
+\begin{aligned}
+&\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}\\
+&\qquad =\frac{S_{\triangle ABA'}}{S_{\triangle ACA'}}\cdot\frac{S_{\triangle BCB'}}{S_{\triangle BAB'}}\cdot\frac{S_{\triangle CAC'}}{S_{\triangle CBC'}}=1.
+\end{aligned}
+\]
+由定理 2 知结论成立。
+
+这是新疆巴音郭楞的张启渠发现并证明的美妙定理，是对三角形三边上作等边三角形（如拿破仑问题）这一类问题的推广。他还把命题推广到具有外接圆的相似多边形。
+
+应用面积方法，还可以解决由三角形顶点引出的共点线被交点截出的线段的比例问题。我们有
+
+\textbf{定理3}\quad $P$ 为 $\triangle ABC$ 内一点，$AP$、$BP$、$CP$ 延长线分别交对边于点 $L$、$M$、$N$，则
+\[
+\frac{AP}{PL}=\frac{AM}{MC}+\frac{AN}{NB}.
+\]
+
+\zxswfig{0.30}{figures/loc_p0189_659_446.png}{图 8-5}
+
+分别作 $BD \parallel AL$、$CE \parallel AL$（图 8-5），应用相似三角形很容易证。也可以用面积法：
+\[
+\begin{aligned}
+\frac{AP}{PL}&=\frac{S_{\triangle APB}+S_{\triangle APC}}{S_{\triangle BPC}}\\
+&=\frac{S_{\triangle APB}}{S_{\triangle BPC}}+\frac{S_{\triangle APC}}{S_{\triangle BPC}}
+=\frac{AM}{MC}+\frac{AN}{NB}.
+\end{aligned}
+\]
+如果让 $P$ 分别重于 $G$、$I$、$H$、$G'$，就得出一些有用的公式：
+\[
+\begin{aligned}
+\frac{AG}{GL}&=1+1=2.\\
+\frac{AI}{IL}&=\frac{b}{a}+\frac{c}{a}=\frac{b+c}{a}.\\
+\frac{AH}{HL}&=\frac{c\cos A}{a\cos C}+\frac{b\cos A}{a\cos B}
+=\ctg A(\tg B+\tg C).\\
+\frac{AG'}{G'L}&=\frac{p_{a}}{p_{b}}+\frac{p_{a}}{p_{c}}=\frac{ap_{a}}{p_{b}p_{c}}.
+\end{aligned}
+\]
+
+\zxswsub{2. 梅内劳斯定理}
+
+共点线问题和共线点问题是有着密切联系的，因此，塞瓦和梅内劳斯（d. Menelaus）的名字常常被人们相提并论，然而，上节我们说过，塞瓦是 17～18 世纪的意大利人，而梅内劳斯是公元一世纪的希腊数学家，如果一直活着，要比塞瓦大 1600 多岁。
+
+\textbf{定理4（梅内劳斯）}\quad 不经过顶点的直线交 $\triangle ABC$ 或其延长线于点 $X$、$Y$、$Z$，则
+\[
+\frac{AX}{XB}\cdot\frac{BY}{YC}\cdot\frac{CZ}{ZA}=1.\tag{3}
+\]
+图 8-6 中画出了两种可能的情形，应用面积方法：
+\[
+\begin{aligned}
+&\frac{AX}{XB}\cdot\frac{BY}{YC}\cdot\frac{CZ}{ZA}\\
+&\qquad =\frac{S_{\triangle AYZ}}{S_{\triangle BYZ}}\cdot\frac{S_{\triangle BYZ}}{S_{\triangle CYZ}}\cdot\frac{S_{\triangle CYZ}}{S_{\triangle AYZ}}=1.
+\end{aligned}
+\]
+这是三角形三边上共线点的性质，这性质是否也为四边形所具有呢？无锡二中学生（当时上高中三年级）周敏和杨洪于 1986 年证明了如下定理。
+
+\zxswfig{0.68}{figures/loc_p0191_265_189.png}{}
+
+\textbf{定理5（周敏-杨洪）}\quad 不过顶点的直线交凸四边形 $ABCD$ 各边或其延长线于点 $H$、$F$、$G$、$E$，则
+\[
+\frac{AH}{HB}\cdot\frac{BF}{FC}\cdot\frac{CG}{GD}\cdot\frac{DE}{EA}=1.\tag{4}
+\]
+图 8-7 中画出了两种可能的情形。采用多边形常用的处理手法：作对角线化为三角形来考虑，两条对角线中，至少有一条与直线 $EF$ 相交。设 $AC$ 与直线交于 $O$，那么在 $\triangle ABC$ 和 $\triangle ADC$ 中分别用定理 4，将所得到的两式相乘就可以了。
+
+\zxswfig{0.54}{figures/loc_p0191_357_730.png}{图 8-7}
+
+顺着这条思路，可否推广到多边形或凹四边形上去呢？
+
+为了判断分别在三角形三边上的点是否共线，需要
+
+\textbf{定理6（梅内劳斯逆定理）}\quad 在三角形三边或其延长线上分别取点 $X$、$Y$、$Z$（至少有一点在边的延长线上），若 (3) 式成立，则 $X$、$Y$、$Z$ 三点共线。
+
+设 $XY$ 交 $AC$ 或其延长线于 $Z'$（图 8-6），象证明塞瓦逆定理那样，易证定理 6。
+
+此定理的用途是非常广泛的。例如，由于内、外角平分线的性质，可证明，三角形两内角平分线与第三角的外角平分线各自同对边相交的三个交点共线，三个角的外角平分线同对边相交的三个交点共线，特别，由于一个锐角三角形的三边分别是它垂足三角形的外角平分线，因此，如果垂足三角形三边与已知三角形的相应边相交，则三个交点共线。
+
+【例4】如果过三角形三个顶点作其外接圆的切线都与对边相交，那么三交点共线。
+
+\zxswfig{0.32}{figures/loc_p0192_090_571.png}{图 8-8}
+
+如图 8-8，$\angle LAC=\angle B$，$\triangle ALB \backsim \triangle CLA$，$AL:LC=AB:AC=c:b$，又 $AL^{2}=LB\cdot LC$，
+\[
+\therefore\quad LB\cdot LC:LC^{2}=AL^{2}:LC^{2}=c^{2}:b^{2},
+\]
+即 $\dfrac{LB}{LC}=\dfrac{c^{2}}{b^{2}}$，
+
+同样 $\dfrac{MC}{MA}=\dfrac{a^{2}}{c^{2}}$，$\dfrac{NA}{NB}=\dfrac{b^{2}}{a^{2}}$，
+
+因此
+\[
+\frac{LB}{LC}\cdot\frac{MC}{MA}\cdot\frac{NA}{NB}=1,
+\]
+$L$、$M$、$N$ 三点共线。
+
+巧妙地计算 $\dfrac{LB}{LC}$ 是解此题的关键。我们再看一个同对称点有关的共线问题。
+
+【例5】三角形任何截线同各边交点关于该边中点的对称点共线。
+
+以 $L'$、$M'$、$N'$ 表示 $BC$、$CA$、$AB$ 上的点 $L$、$M$、$N$ 关于各自中点的对称点，则 $BL'=LC$ 等等。因此
+\[
+\frac{BL'}{L'C}\cdot\frac{CM'}{M'A}\cdot\frac{AN'}{N'B}
+=\frac{LC}{BL}\cdot\frac{MA}{CM}\cdot\frac{NB}{AN}.
+\]
+如果 $L$、$M$、$N$ 共线，等式右边为 1，故 $L'$、$M'$、$N'$ 共线。
+
+\zxswsub{3. 类似重心}
+
+三角形一条中线关于从同一顶点引出的内角平分线的对称线，称为三角形的类似中线。三角形有三条类似中线。
+
+为了讨论类似中线的性质，应当了解逆平行线的概念。
+
+如果 $ABCD$ 为圆内接四边形，那么一组对边就称为另一组对边的逆平行线。例如图 8-9 中，$NBCM$ 为圆内接四边形，$NB$ 和 $MC$ 就是（关于 $MN$ 和 $BC$ 的）一组逆平行线。类似中线有下列性质。
+
+\textbf{性质 $1^{\circ}$}\quad 从三角形一角顶点引出的类似中线同这角一边的夹角等于中线同另一边的夹角。
+
+\textbf{性质 $2^{\circ}$}\quad 三角形一条边的类似中线，平分此边的逆平行线。
+
+以 $\angle A$ 平分线 $AD$ 为轴，翻折 $\triangle AMN$，使 $AM$ 与 $AM'$ 重合，那么 $BC$ 的逆平行线 $MN$ 变成 $BC$ 的平行线 $M'N'$，类似中线 $AA_{1}$ 变成中线 $AA'$（图 8-9），$AA_{1}$ 与 $MN$ 的交点 $F$ 变为 $M'N'$ 中点 $F'$，因此 $F$ 为 $MN$ 中点。
+
+\zxswfig{0.28}{figures/part08_p194_f89.png}{图 8-9}
+
+就如同三角形一边的中线是三角形中平行于这边的线段中点的轨迹一样，由性质 $2^{\circ}$ 及其逆命题（也是正确的）可知，类似中线为这边逆平行线段中点的轨迹。
+
+\textbf{性质 $3^{\circ}$}\quad 类似中线上任一点到夹此类似中线的两边的距离比，等于两边之比。
+
+由于中线将原三角形分为两个等积的三角形，因此，中线上任一点到夹此中线的两边的距离比等于该两边之反比，再由类似中线定义即知。
+
+性质 $3^{\circ}$ 的逆命题也真：到三角形两边距离比等于此两边之比的点，必在类似中线上。
+
+\textbf{性质 $4^{\circ}$}\quad 三角形一边被类似中线分成的两部分的比，等于两邻边的平方比。
+
+由图 8-10 及性质 $3^{\circ}$，有
+\[
+\frac{A_{1}B}{A_{1}C}=\frac{S_{\triangle AA_{1}B}}{S_{\triangle AA_{1}C}}
+=\frac{cx}{by}=\frac{c}{b}\cdot\frac{x}{y}=\frac{c^{2}}{b^{2}}.
+\]
+
+此性质预示了三角形三条类似中线共点。
+
+\textbf{性质 $5^{\circ}$}\quad 三角形一边的类似中线（或中线）上任一点，在两邻边上射影的连线，垂直于同一顶点引出的中线（类似中线）。
+
+设 $M$ 为类似中线 $AA_{1}$ 上任一点，$AA'$ 为中线（图 8-10），$D$、$E$ 为 $M$ 的射影，则 $A$、$D$、$M$、$E$ 共圆，$\angle DEM=\angle DAM=\angle A'AE$，$ME \perp AC$，故 $DE \perp AA'$。
+
+\zxswfig{0.30}{figures/loc_p0195_647_199.png}{图 8-10}
+
+\textbf{性质 $6^{\circ}$}\quad 三角形一边的类似中线过三角形外接圆在此边两端点的切线的交点。
+
+\zxswfig{0.54}{figures/part08_p195_f811.png}{图 8-11}
+
+首先，过三角形一顶点的切线，例如 $BP$，由于 $\angle CBP=\angle A=\angle FDB$，所以它平行于垂足三角形 $EFD$ 的一边 $DF$，而 $DF$ 同 $AC$ 为逆平行线（图 8-11(i)），因此，三角形的截线只要平行于 $BP$，就是 $AC$ 边的逆平行线。在图 8-11(ii) 中：$P$ 是两条切线的交点，$AP$ 交 $BC$ 边于 $Q$，作 $QS \parallel BP$、$QT \parallel PC$，则 $QS=QT$，而 $QS$ 和 $QT$ 分别为 $AC$ 和 $AB$ 的逆平行线；过 $Q$ 作 $BC$ 的逆平行线 $XY$，交 $AC$ 于 $X$，交 $AB$ 延长线于 $Y$，则 $\angle Y=\angle C=\angle QSY$，$\angle QXT=\angle QBY=\angle QTX$，即 $YQ=QS=QT=QX$，由性质 $2^{\circ}$ 的逆命题知，$AP$ 是类似中线，即类似中线过 $P$ 点。
+
+\textbf{定理7（类似重心定理）}\quad 三角形三条类似中线共点。
+
+此定理的证法甚多，最简单的莫过于应用性质 $4^{\circ}$ 和塞瓦逆定理：设 $AA_{1}$、$BB_{1}$、$CC_{1}$ 为 $\triangle ABC$ 的类似中线，同 $BC$、$CA$、$AB$ 分别交于 $A_{1}$、$B_{1}$、$C_{1}$，那末
+\[
+\frac{BA_{1}}{A_{1}C}\cdot\frac{CB_{1}}{B_{1}A}\cdot\frac{AC_{1}}{C_{1}B}
+=\frac{c^{2}}{b^{2}}\cdot\frac{a^{2}}{c^{2}}\cdot\frac{b^{2}}{a^{2}}=1.
+\]
+因此 $AA_{1}$、$BB_{1}$、$CC_{1}$ 共点。
+
+我们称三条类似中线的交点为三角形的类似重心或来莫恩（Lemoine）点，常以 $L$ 表示，它有如下性质：
+
+$1^{\circ}$ 设类似重心 $L$ 在 $\triangle ABC$ 三边的射影分别为 $K$、$M$、$N$，则 $\triangle KMN$ 的重心就是 $L$。
+
+$2^{\circ}$ 连结三角形各边中点与该边上高的中点，所得的三条线交于一点，这点为类似重心。
+
+【例6】在 $\triangle ABC$ 各边上向外侧作正方形，此三个正方形的外侧边向两端延长构成 $\triangle A'B'C'$，则两个三角形对应顶点连线交于一点，这点为 $\triangle ABC$ 的类似重心。
+
+容易看出（图 8-12）$\triangle ABC$ 与 $\triangle A'B'C'$ 为位似形（见本章第 4 节），所以 $AA'$、$BB'$、$CC'$ 共点 $L$，又 $A'$ 到 $AB$、$AC$ 的距离分别为 $c$、$b$，即与此两边成比例，因而 $A'A$ 是 $\triangle ABC$（以及 $\triangle A'B'C'$）的类似中线。同样，$B'B$ 和 $C'C$ 也是类似中线，所以 $L$ 为 $\triangle ABC$（也是 $\triangle A'B'C'$）的类似重心。
+
+\zxswfigpair{figures/part08_p197_f812_t.png}{图 8-12}{figures/part08_p197_f813_t.png}{图 8-13}
+
+\textbf{定理8}\quad 过类似重心分别平行于三角形三边的直线，同三边相交的六个点共圆。
+
+$L$ 为 $\triangle ABC$ 的类似重心（图 8-13），过 $L$ 分别平行于三边的直线为 $JI$、$ED$、$FG$。平行四边形 $AFLD$ 对角线 $FD$ 被 $AL$ 平分，但 $AL$ 为类似中线，故 $FD$ 为 $BC$ 的逆平行线，$JI \parallel BC$，$JI$ 与 $FD$ 互为逆平行线，即 $D$、$F$、$J$、$I$ 共圆，同样，$JE$ 为 $AC$ 的逆平行线，$\angle BJE=\angle C=\angle AFD$，四边形 $JEDF$ 为等腰梯形。可见，$E$ 在 $\odot FJD$ 上，类似证 $G$ 在 $\odot FJD$ 上，可见六点共圆。
+
+可以证明，定理 8 中说的圆，其圆心在 $LO$ 中点 $L_{1}$。$\odot L_{1}$ 就叫做第一来莫恩圆。由于三角形三边过类似重心 $L$ 的逆平行线相等且被 $L$ 平分，因而与三边的六个交点也共圆，圆心为 $L$，$\odot L$ 称为第二来莫恩圆或余弦圆。
+
+\zxswsub{4. 德沙格定理}
+
+应用梅内劳斯定理和塞瓦定理，我们可以证明两条集共线共点问题之大成的重要射影几何定理，这是法国建筑师德沙格（G. Desargue，1591—1661）发现的。
+
+\zxswfig{0.40}{figures/loc_p0198_062_338.png}{图 8-14}
+
+\textbf{定理9（德沙格）}\quad 若 $\triangle ABC$ 与 $\triangle A'B'C'$ 对应顶点连线 $AA'$、$BB'$、$CC'$ 交于一点，那么 $AB$ 与 $A'B'$，$BC$ 与 $B'C'$，$CA$ 与 $C'A'$ 的交点 $F$、$D$、$E$ 共线。
+
+要证 $D$、$E$、$F$ 共线，就要把它们看作某个三角形（例如 $\triangle ABC$）边所在直线上的点，作出三个比的乘积，并证明它等于 1（图 8-14）：
+\[
+\frac{AF}{FB}\cdot\frac{BD}{DC}\cdot\frac{CE}{EA}=1?
+\]
+为了应用已知条件，可以考虑直线 $FA'$ 截 $\triangle SAB$，$DB'$ 截 $\triangle SBC$，$EC'$ 截 $\triangle SCA$，得到的等式分别为
+\[
+\frac{SA'}{A'A}\cdot\frac{AF}{FB}\cdot\frac{BB'}{B'S}=1,\quad
+\frac{SB'}{B'B}\cdot\frac{BD}{DC}\cdot\frac{CC'}{C'S}=1,
+\]
+\[
+\frac{SC'}{C'C}\cdot\frac{CE}{EA}\cdot\frac{AA'}{A'S}=1.
+\]
+注意到字母的顺序不影响线段的长度，三式相乘，就是所要的等式。
+
+反过来，由三角形对应边交点共线，我们也可以证明对应顶点连线交于一点。
+
+\textbf{定理10（德沙格逆定理）}\quad 若 $\triangle ABC$ 和 $\triangle A'B'C'$ 对应边 $BC$ 与 $B'C'$，$CA$ 与 $C'A'$，$AB$ 与 $A'B'$ 的交点 $D$、$E$、$F$ 共线，则对应顶点连线 $AA'$、$BB'$、$CC'$ 共点。
+
+和前边一样，要证三线共点，可以化成三点共线的问题来解决。比如，设 $AA'$、$BB'$ 交于 $S$（图 8-14），只要证 $S$、$C$、$C'$ 三点共线就行了。于是，可以考虑 $\triangle BB'D$（或 $\triangle AA'E$），即只要证
+\[
+\frac{BS}{SB'}\cdot\frac{B'C'}{C'D}\cdot\frac{DC}{CB}=1
+\]
+就行了。而由已知条件，确可办到这一点。
+
+应当说明，定理中的“共点”，是包含“平行”在内的。因为射影几何认为“平行”是相交于“无穷远点”，是共点的一种特殊情形。因此，定理 9、10 也可以叙述成：若 $\triangle ABC$ 和 $\triangle A'B'C'$ 对应顶点连线 $AA'$、$BB'$、$CC'$ 互相平行或交于一点，那么对应边 $AB$ 与 $A'B'$，$BC$ 与 $B'C'$，$CA$ 与 $C'A'$ 互相平行或各自相交而三个交点共线，反之亦然。
+
+\textbf{推论}\quad 对应边平行的两个三角形必为位似形。
+
+因为，根据德沙格定理，这两个三角形对应顶点连线互相平行或交于一点，它们本为相似形，因此位似。上节的例 6 中，我们曾经用到这一点。
+
+这定理如果在空间，那是非常明显的，两个三角形实际上是一个三棱锥（柱）面的两个截口，因此，要“直接”证明，可先证空间情形，对平面情形，可在平面外作一个“媒介三角形”来证。因为应用塞瓦和梅内劳斯定理，“平行”的情形实际上未予考虑。
+
+应用德沙格定理证题常常是非常简明的，其关键在于找到一对适当的三角形。
+
+【例7】在 $\triangle ABC$ 各边上向外侧作正 $\triangle BCD$、$\triangle CAE$、$\triangle ABF$，则 $EF$ 与 $BC$、$FD$ 与 $CA$、$DE$ 与 $AB$ 的交点 $X$、$Y$、$Z$ 共线。
+
+在讨论费马问题和拿破仑三角形时，我们见过类似的构图（如图 7-13），因已知 $AD$、$BE$、$CF$ 共点，$X$、$Y$、$Z$ 自应共线。
+
+【例8】直线 $AB$ 与 $CD$ 交于 $U$，$AC$ 与 $BD$ 交于 $V$，$UV$ 分别交 $AD$、$BC$ 于 $F$、$G$，直线 $BF$ 与 $AC$ 交于 $L$（图 8-15），求证：三直线 $LG$、$CF$、$AU$ 共点。
+
+\zxswfig{0.32}{figures/part08_p200_f815_t.png}{图 8-15}
+
+寻找对应边交点共线的两个适当的三角形，是解此题的关键；而直线 $BVD$ 启发我们：可考虑 $\triangle AFL$ 和 $\triangle UCG$。
+
+【例9】试证：任意四边形两组对边中点连线与两对角线中点连线共点。
+
+通常证法要证两个平行四边形，而用对角线互相平分的性质。应用德沙格定理，只要证 $\triangle EHN$ 和 $\triangle GFM$ 三组对边分别平行，即知对应顶点连线共点。这里，我们又一次遇到位似形。
+
+\zxswfig{0.30}{figures/part08_p200_f816_t.png}{图 8-16}
+
+\zxswsub{练习8}
+
+1. 应用塞瓦逆定理，证明其推论 1～3。
+
+2. 试证：梯形两腰延长线交点、两对角线交点同两底中点共线。
+
+3. $P$ 为 $\triangle ABC$ 内一点，延长 $AP$、$BP$、$CP$，分别交对边于 $L$、$M$、$N$，求证：
+\[
+\frac{PL}{AL}+\frac{PM}{BM}+\frac{PN}{CN}=1;
+\]
+试问：
+\[
+\frac{AP}{AL}+\frac{BP}{BM}+\frac{CP}{CN}=?
+\]
+
+4. 自一点 $P$ 引线段 $PA$、$PB$、$PC$（顺时针排列），如果 $\angle APB+\angle BPC<180^{\circ}$，试证明 $A$、$B$、$C$ 三点共线的条件是
+\[
+S_{\triangle APB}+S_{\triangle BPC}=S_{\triangle APC}.
+\]
+
+5. 一个圆和 $\triangle ABC$ 的边 $BC$、$CA$、$AB$ 分别交于 $A_{1}$，$A_{2}$；$B_{1}$，$B_{2}$；$C_{1}$，$C_{2}$，若由 $A_{1}$、$B_{1}$、$C_{1}$ 引各自所在边的垂线共点，则由 $A_{2}$、$B_{2}$、$C_{2}$ 引各自所在边的垂线也共点。
+
+6. $P$ 为 $\triangle ABC$ 内一点，$L$、$M$、$N$ 分别为 $AP$、$BP$、$CP$ 中点，$A'$，$B'$，$C'$ 分别为 $BC$、$CA$、$AB$ 中点，则 $LA'$、$MB'$、$NC'$ 三线共点。
+
+7. $D$、$E$、$F$ 分别为 $\triangle ABC$ 的边 $BC$、$CA$、$AB$ 上的点，过 $D$、$E$、$F$ 分别作其所在边的垂线，这些垂线共点的充要条件是
+\[
+AF^{2}+BD^{2}+CE^{2}=FB^{2}+DC^{2}+EA^{2}.
+\]
+
+8. 求证：直角三角形的类似重心是它弦上高的中点。
+
+9. 求证：类似重心 $L$ 总在三角形外接圆内，$L$ 是否总在三角形内？
+
+10. 在一个三角形中，较大边上的类似中线较小；如两边上的类似中线相等，则这两边也相等。
+
+11. 自一顶点引出的三角形类似中线与中线的比，等于两邻边之积的 2 倍同此两边平方和的比。
+
+12. $\triangle ABC$ 三条类似中线分别交其外接圆于 $P$，$Q$、$R$，求证：$\triangle PQR$ 和 $\triangle ABC$ 有同一类似重心。
+
+13. $\triangle DEF$ 为 $\triangle ABC$ 的垂足三角形，求证：两三角形对应边交点共线。
+
+14. 圆内接六边形 $ABCDEF$ 对边 $AB$ 与 $DE$、$BC$ 和 $EF$、$CD$ 和 $FA$ 延长线分别交于 $X$、$Y$、$Z$，求证：$X$、$Y$、$Z$ 共线。
+
+% <<<PART_END>>>

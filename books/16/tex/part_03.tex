@@ -1,0 +1,566 @@
+% <<<PART_START>>> book=15 part=part_03 pdf=57-73
+
+\zxswsec{六、二阶递归数列的求和问题}
+
+数列 $\{a_n\}$ 的求和问题，关键是求出它的通项公式，再求其和. 但是，对于一个递归数列的求和问题，我们可以不求出它的通项，而直接从它所适合的递归方程中求出这个递归数列的前 $n$ 项的和.
+
+设数列 $\{a_n\}$ 是二阶递归数列，它所适合的二阶线性齐次递归方程为
+\[
+a_{n+2} + p_1 a_{n+1} + p_2 a_n = 0, \tag{6.1}
+\]
+其中 $p_1, p_2$ 是常数.
+
+将 $a_n = S_n - S_{n-1}\ (n\geqslant 2)$ 代入 (6.1) 中，得
+\[
+(S_{n+2} - S_{n+1}) + p_1(S_{n+1} - S_n) + p_2(S_n - S_{n-1}) = 0, \tag{6.2}
+\]
+整理，得
+\[
+S_{n+2} + (p_1 - 1)S_{n+1} + (p_2 - p_1)S_n - p_2 S_{n-1} = 0. \tag{6.3}
+\]
+这样，数列的求和问题就化为求递归方程 (6.3) 的解的问题.
+
+令 $S_n = y^n$，代入 (6.2)，得
+\[
+\begin{aligned}
+&(y^{n+2} - y^{n+1}) + p_1(y^{n+1} - y^n) + p_2(y^n - y^{n-1}) = 0. \\
+&(y^3 - y^2) + p_1(y^2 - y) + p_2(y - 1) = 0, \\
+&(y - 1)(y^2 + p_1 y + p_2) = 0.
+\end{aligned} \tag{6.4}
+\]
+从而得到 (6.2) 的特征方程为 (6.4)，而 (6.1) 的特征方程是
+\[
+f(x) = x^2 + p_1 x + p_2 = 0, \tag{6.5}
+\]
+于是 (6.4) 可简写为
+\[
+(x - 1)f(x) = 0.
+\]
+
+由上分析，得出如下结论：若二阶递归数列 $\{a_n\}$ 对应的特征方程是 $f(x) = 0$（二次多项式），那么 $\{a_n\}$ 的前 $n$ 项和 $S_n$ 所对应的递归方程的特征方程是 $(x-1)f(x)=0$，它比 $\{a_n\}$ 的特征方程只多了一个特征根 $x=1$. 这样求递归数列 $\{a_n\}$ 前 $n$ 项的和的问题便可直接通过递归方程 (6.3) 及其特征方程 (6.4) 求解.
+
+[例 1] 已知递归数列 $\{a_n\}$ 满足
+\[
+3a_{n+2} + 5a_{n+1} + 2a_n = 0, \tag{1}
+\]
+且 $a_1 = 5, a_2 = 10$，求数列 $\{a_n\}$ 的前 $n$ 项的和 $S_n$.
+
+解 先写出 (1) 的特征方程
+\[
+3x^2 + 5x + 2 = 0,
+\]
+得到 $S_n$ 所对应的特征方程是
+\[
+(x - 1)(3x^2 + 5x + 2) = 0, \tag{2}
+\]
+则 (2) 的解为 $x_1 = 1, x_2 = -\dfrac{2}{3}, x_3 = -1$.
+
+\[
+\therefore\quad S_n = c_1 + c_2\left(-\frac{2}{3}\right)^n + c_3(-1)^n.
+\]
+由初始条件 $a_1 = 5, a_2 = 10$，由 (1)，得 $a_3 = -20$，$\therefore S_1 = 5, S_2 = 15, S_3 = -5$，
+
+于是有
+\[
+\begin{cases}
+c_1 + c_2\left(-\dfrac{2}{3}\right) - c_3 = 5, \\
+c_1 + c_2 \times \dfrac{4}{9} + c_3 = 15, \\
+c_1 + c_2\left(-\dfrac{8}{27}\right) - c_3 = -5.
+\end{cases}
+\]
+解得 $c_1 = 7, c_2 = -27, c_3 = 20$.
+\[
+\therefore\quad S_n = 7 - 27\left(-\frac{2}{3}\right)^n + 20(-1)^n.
+\]
+
+[例 2] 利用递归方程，求数列 $\{n^2\}$ 的前 $n$ 项的和.
+
+解 应用递归方程求和，关键在于找出这个数列的递推关系式.
+\[
+\begin{aligned}
+\because\quad & S_n - S_{n-1} = n^2, \quad S_{n-1} - S_{n-2} = (n-1)^2, \\
+\therefore\quad & S_n - 2S_{n-1} + S_{n-2} = 2n - 1, \\
+& S_{n-1} - 2S_{n-2} + S_{n-3} = 2n - 3.
+\end{aligned}
+\]
+两式相减得 $S_n - 3S_{n-1} + 3S_{n-2} - S_{n-3} = 2,$
+
+同样 $\quad S_{n-1} - 3S_{n-2} + 3S_{n-3} - S_{n-4} = 2;$
+
+上面两式再相减得
+\[
+S_n - 4S_{n-1} + 6S_{n-2} - 4S_{n-3} + S_{n-4} = 0.
+\]
+这是线性齐次方程，它对应的特征方程是
+\[
+x^4 - 4x^3 + 6x^2 - 4x + 1 = 0.
+\]
+初始条件是 $S_0 = 0, S_1 = 1, S_2 = 5, S_3 = 14$.
+
+解得 $(x - 1)^4 = 0,\ x_1 = x_2 = x_3 = x_4 = 1.$
+
+其通解为 $S_n = (A + Bn + Cn^2 + Dn^3).$
+
+再由初始条件确定 $A, B, C, D$.
+\[
+\left\{
+\begin{aligned}
+&A = 0, \\
+&B + C + D = 1, \\
+&2B + 4C + 8D = 5, \\
+&3B + 9C + 27D = 14,
+\end{aligned}
+\right.
+\quad\Rightarrow\quad
+\left\{
+\begin{aligned}
+&A = 0, \\
+&B = \frac{1}{6}, \\
+&C = \frac{1}{2}, \\
+&D = \frac{1}{3}.
+\end{aligned}
+\right.
+\]
+\[
+\therefore\quad S_n = \frac{1}{6}n + \frac{1}{2}n^2 + \frac{1}{3}n^3 = \frac{1}{6}n(n+1)(2n+1).
+\]
+
+[例 3] 利用递归方程求数列 $\{\sin n\theta\}\ (\theta \neq k\pi)$ 的前 $n$ 项的和.
+
+解 $S_n - S_{n-1} = \sin n\theta$ 为非齐次方程. 它所对应的齐次方程的通解 $\bar{S}_n = c$（常数）
+
+设非齐次方程的特解为 $\bar{S}_n^*$.
+
+令 $S_n^* = c_1\cos n\theta + c_2\sin n\theta$ 代入非齐次方程化简得，
+\[
+\begin{aligned}
+&\cos n\theta(c_1 - c_1\cos\theta + c_2\sin\theta) \\
+&\qquad + \sin n\theta(c_2 - c_1\sin\theta - c_2\cos\theta) \\
+&\qquad = \sin n\theta.
+\end{aligned}
+\]
+比较两边系数得
+\[
+\begin{cases}
+c_1(1 - \cos\theta) + c_2\sin\theta = 0, \\
+-c_1\sin\theta + c_2(1 - \cos\theta) = 1.
+\end{cases}
+\]
+解出 $c_1 = -\dfrac{1}{2}\ctg\dfrac{\theta}{2},\ c_2 = \dfrac{1}{2}$.
+
+\[
+\therefore\quad S_n^* = -\frac{1}{2}\ctg\frac{\theta}{2}\cdot\cos n\theta + \frac{1}{2}\sin n\theta.
+\]
+\[
+S_n = \bar{S}_n + S_n^* = c_0 - \frac{1}{2}\ctg\frac{\theta}{2}\cos n\theta + \frac{1}{2}\sin n\theta.
+\]
+又
+\[
+\begin{aligned}
+&\because\quad S_1 = \sin\theta, \\
+&\therefore\quad c_0 - \frac{1}{2}\ctg\frac{\theta}{2}\cos\theta + \frac{1}{2}\sin\theta = \sin\theta, \\
+&\therefore\quad c_0 = \frac{1}{2}\ctg\frac{\theta}{2}. \\
+&\therefore\quad S_n = \frac{1}{2}\ctg\frac{\theta}{2} - \frac{1}{2}\ctg\frac{\theta}{2}\cos n\theta + \frac{1}{2}\sin n\theta.
+\end{aligned}
+\]
+
+\zxswsub{练习题二}
+
+\textbf{1. 求满足下列方程的数列的通项：}
+
+(1) $a_{n+2} - 5a_{n+1} + 6a_n = 3^n$;
+
+(2) $a_{n+2} + 4a_{n+1} + a_n = -\dfrac{ql^2}{2}\ (q, l$ 为常数);
+
+(3) $a_{n+2} + a_{n+1} + a_n = n^2 + n + 1$;
+
+(4) $a_{n+1} - a\cdot a_n = \cos n\theta$;
+
+(5) $a_{n+1} - 3a_n = n + 2^n$;
+
+(6) $a_{n+1} - a\cdot a_n = (2n+1)a^n$;
+
+(7) $a_{n+2} - 2a_{n+1} + a_n = 2^n + n^2 - n$;
+
+(8) $a_{n+2} = \dfrac{1}{2}(a_{n+1} + a_n)$，且 $a_1 = a, a_2 = b$;
+
+(9) $a_n - 3a_{n-1} + 2a_{n-2} = 3^n\cos n\theta$;
+
+(10) 已知数列 $\{a_n\}$ 满足 $a_1 = \dfrac{5}{6}, a_{n+1} = \dfrac{1}{3}a_n + \left(\dfrac{1}{2}\right)^{n+1}$，$(n\geqslant 1)$ 且 $a_2 - \dfrac{1}{2}a_1,\ a_3 - \dfrac{1}{2}a_2,\ a_4 - \dfrac{1}{2}a_3,\ \cdots,\ a_{n+1} - \dfrac{1}{2}a_n\cdots$ 是公比为 $\dfrac{1}{3}$ 的等比数列，求数列 $\{a_n\}$ 的通项公式.
+
+\textbf{2. 解下列递归方程组：}
+
+(1) $\begin{cases} a_{n+1} - b_n = 2^n, \\ b_{n+1} - a_n = 0; \end{cases}$
+
+(2) $\begin{cases} a_{n+1} + 2b_{n+1} - a_n = 0, \\ b_{n+1} - 2a_n - b_n = a^n; \end{cases}$
+
+(3) $\begin{cases} a_{n+1} - b_n = 2n, \\ b_{n+1} - a_n = -2n. \end{cases}$
+
+\textbf{3.} 已知递归数列 $\{a_n\}$ 满足
+\[
+a_{n+3} + 2a_{n+2} - a_{n+1} - 2a_n = 0,
+\]
+且 $a_1 = 3, a_2 = 10, a_3 = 7$，求数列 $\{a_n\}$ 的前 $n$ 项的和 $S_n$.
+
+\textbf{4.} 已知递归数列 $\{a_n\}$ 满足非齐次方程
+\[
+a_{n+2} - 5a_{n+1} + 6a_n = 4^n,
+\]
+且 $a_1 = 2, a_2 = 9$，求数列 $\{a_n\}$ 的前 $n$ 项的和 $S_n$.
+
+\textbf{5.} 试用递归方程证明等比数列 $a_n = aq^{n-1}\ (q \neq 1)$ 前 $n$ 项的和 $S_n = \dfrac{a(1 - q^n)}{1 - q}$.
+
+\zxswsec{七、递归方程的其他各种解法}
+
+前面部分，介绍了常系数线性齐次和常系数线性非齐次递归方程的解法. 一般是先把递归方程转化为特征方程，再利用求特征方程（代数方程）的根，来求得递归方程的解. 我们不妨称这种方法为特征方程法. 特征方程法虽在理论上解决了常系数线性递归方程的解法，但当特征方程的根不易求出或求不出时，或当递归方程不是线性的或常系数时，就需要通过其他的途径求解了. 下面就介绍几种常用的初等求解方法.
+
+\zxswsec{1. 数学归纳法}
+
+在讲述本小节时，读者可能已经了解数学归纳法的原理了. 数学归纳法有如下的两种形式.
+
+第一类数学归纳法：
+
+i) 当 $n = 1$ 时，证明命题正确；\footnote{第一、二类数学归纳法的 i) 中，$n$ 不一定从 1 开始，也可以从它的起始值 $n_0$ 开始。}
+
+ii) 假设当 $n = k$ 时，命题正确，可以证出当 $n = k + 1$ 时，命题也正确，则此命题对一切自然数 $n \in N$ 都正确.
+
+第二类数学归纳法（或称强数学归纳法）：
+
+i) 当 $n = 1$ 时，证明命题正确；
+
+ii) 假设当 $n = 1, 2, 3, \cdots, k$ 时，即 $n \leqslant k$ 时，命题正确，证出当 $n = k + 1$ 时命题也正确. 则此命题对一切自然数 $n \in N$ 都正确.
+
+利用这两类数学归纳法，便可以证明所推得的递归数列的通项公式是正确的. 具体步骤是：
+
+(1) 利用已知的递归方程逐次推出前若干项 $a_1, a_2, \cdots, a_k$.
+
+(2) 根据推出的 $k$ 项数列的规律，推想出 $a_n$ 的一般表达式.
+
+(3) 用数学归纳法证明推想的表达式是正确的.
+
+[例 1] 已知实数 $a\ (a \neq 0)$，且关系式
+\[
+a_{n+1} = a_n(2 - a\cdot a_n).
+\]
+对一切自然数 $n$ 都成立，又设 $b = 1 - a\cdot a_1$，求数列 $\{a_n\}$ 的通项公式.
+
+解 这个递归方程是非线性的.
+\[
+\begin{aligned}
+\because\quad & b = 1 - a\cdot a_1, \\
+\therefore\quad & a_1 = \frac{1}{a}(1 - b).
+\end{aligned}
+\]
+
+利用方程的递推关系：
+
+当 $n = 1$ 时，$a_2 = a_1\cdot(2 - a\cdot a_1) = \dfrac{1}{a}\left(1 - b^{2^{2-1}}\right)$;
+
+当 $n = 2$ 时，$a_3 = a_2\cdot(2 - a\cdot a_2) = \dfrac{1}{a}\left(1 - b^{2^{3-1}}\right)$;
+
+当 $n = 3$ 时，$a_4 = a_3\cdot(2 - a\cdot a_3) = \dfrac{1}{a}\left(1 - b^{2^{4-1}}\right)$;
+
+$\cdots\cdots$
+
+由此推想：$\quad a_n = \dfrac{1}{a}\left(1 - b^{2^{n-1}}\right)$.
+
+下面用数学归纳法证明上述推想是正确的.
+
+i) 当 $n = 1$ 时，$a_1 = \dfrac{1}{a}\left(1 - b^{2^{1-1}}\right) = \dfrac{1}{a}(1 - b)$ 正确；
+
+ii) 假设当 $n = k$ 时，$a_k = \dfrac{1}{a}\left(1 - b^{2^{k-1}}\right)$ 正确，则当 $n = k + 1$ 时，
+\[
+\begin{aligned}
+a_{k+1} &= a_k(2 - a\cdot a_k) = \frac{1}{a}\left(1 - b^{2^{k-1}}\right)\left(2 - 1 + b^{2^{k-1}}\right) \\
+&= \frac{1}{a}\left(1 - b^{2^k}\right).
+\end{aligned}
+\]
+
+所以，由 i)，ii) 对一切自然数 $n$，$a_n = \dfrac{1}{a}\left(1 - b^{2^{n-1}}\right)$ 正确.
+
+[例 2] 已知 $a, b$ 为正数，数列 $\{x_n\}, \{y_n\}$ 满足：设直线 $y = b - \dfrac{b}{a}x$ 和直线 $y = \dfrac{b}{a}x$ 的交点为 $(x_1, y_1)$. 对 $n = 2, 3, \cdots$ 设通过两点 $(0, b)$ 和 $(x_{n-1}, 0)$ 的直线与直线 $y = \dfrac{b}{a}x$ 相交的交点为 $(x_n, y_n)$，求数列 $\{x_n\}, \{y_n\}$ 的通项.
+
+解 $\because$
+\[
+\begin{cases}
+y = b - \dfrac{b}{a}x, \\
+y = \dfrac{b}{a}x,
+\end{cases}
+\quad\text{得}\quad
+\begin{cases}
+x_1 = \dfrac{a}{2}, \\
+y_1 = \dfrac{b}{2}.
+\end{cases}
+\]
+过 $(0, b)$，$(x_{n-1}, 0)$ 的直线为 $y - b = -\dfrac{b}{x_{n-1}}x$，
+
+$\therefore (x_n, y_n)$ 的点适合
+\[
+\begin{cases}
+y = -\dfrac{b}{x_{n-1}}x + b, \\
+y = \dfrac{b}{a}x.
+\end{cases}
+\]
+解得
+\[
+x_n = \frac{ax_{n-1}}{x_{n-1} + a}, \tag{1}
+\]
+\[
+y_n = \frac{bx_{n-1}}{x_{n-1} + a}. \tag{2}
+\]
+这是两个非线性的递归方程，对于 $\{x_n\}$，由 (1) 可得
+\[
+x_1 = \frac{a}{2}, x_2 = \frac{a}{3}, x_3 = \frac{a}{4}, x_4 = \frac{a}{5}.
+\]
+对于 $\{y_n\}$，由 (2) 及 (1) 可逐次推得
+\[
+y_1 = \frac{b}{2}, y_2 = \frac{b}{3}, y_3 = \frac{b}{4}, y_4 = \frac{b}{5}.
+\]
+由此可推想出 $\quad x_n = \dfrac{a}{n+1},\ y_n = \dfrac{b}{n+1}$.
+
+用数学归纳法对上述推想加以证明.
+
+i) 当 $n = 1$ 时，$x_1 = \dfrac{a}{2}, y_1 = \dfrac{b}{2}$ 正确，
+
+ii) 设 $n = k$ 时，$x_k = \dfrac{a}{k+1}, y_k = \dfrac{b}{k+1}$ 正确，当 $n = k + 1$ 时，由方程 (1)
+\[
+x_{k+1} = \frac{ax_k}{x_k + a} = \frac{a\cdot\dfrac{a}{k+1}}{\dfrac{a}{k+1} + a} = \frac{a}{k+2},
+\]
+由方程 (2)
+\[
+y_{k+1} = \frac{bx_k}{x_k + a} = \frac{b\cdot\dfrac{a}{k+1}}{\dfrac{a}{k+1} + a} = \frac{b}{k+2}.
+\]
+
+即命题也正确.
+
+所以由 i)、ii) 对一切自然数 $n$，$x_n = \dfrac{a}{n+1}, y_n = \dfrac{b}{n+1}$ 成立.
+
+[例 3] 若 $(n+1)a_{n+1} - (b+n)a_n + ba_{n-1} = 0$，且 $a_0 = 1, a_1 = b$，求递归数列 $\{a_n\}$ 的通项公式.
+
+解 这是一个变系数递归方程，不能用特征方程求解. 现在用数学归纳法进行求解.
+
+由递归方程
+\[
+(n+1)a_{n+1} - (b+n)a_n + ba_{n-1} = 0, \tag{3}
+\]
+和已知条件
+\[
+a_0 = 1,\qquad a_1 = b,
+\]
+可得，当 $n = 1$ 时，有
+\[
+2a_2 - (b+1)a_1 + ba_0 = 0,
+\]
+则
+\[
+a_2 = \frac{b^2}{2\cdot 1};
+\]
+
+当 $n = 2$ 时，有
+\[
+3a_3 - (b+2)a_2 + ba_1 = 0,
+\]
+则
+\[
+a_3 = \frac{b^3}{3\cdot 2\cdot 1};
+\]
+当 $n = 3$ 时，有
+\[
+4a_4 - (b+3)a_3 + ba_2 = 0,
+\]
+则
+\[
+a_4 = \frac{b^4}{4\cdot 3\cdot 2\cdot 1}
+\]
+$\cdots\cdots$
+
+推想出递归数列 $\{a_n\}$ 的通项公式为
+\[
+a_n = \frac{b^n}{n!}\qquad (n = 0, 1, 2, \cdots) \tag{4}
+\]
+再用数学归纳法来证明 (4) 式是递归方程 (3) 的解.
+
+i) 当 $n = 0$ 时，由 (4) 得 $a_0 = 1$;
+
+当 $n = 1$ 时，$a_1 = \dfrac{b}{1!} = b$;
+
+显然满足所给的递归方程 (3) 的初始值.
+
+ii) 假设当 $n \leqslant k$ 时，(4) 式都适合递归方程 (3) 的解，则当 $n = k + 1$ 时，
+
+由 (3) 得，
+\[
+\begin{aligned}
+a_{k+2} &= \frac{b+k+1}{k+2}\,a_{k+1} - \frac{b}{k+2}\,a_k \\
+&= \frac{b+k+1}{k+2}\cdot\frac{b^{k+1}}{(k+1)!} - \frac{b}{k+2}\cdot\frac{b^k}{k!} \\
+&= \frac{b^{k+2}}{(k+2)!}.
+\end{aligned}
+\]
+
+显然，当 $n = k + 1$ 时，$a_{k+2} = \dfrac{b^{k+2}}{(k+2)!}$ 也适合递归方程 (3) 的解.
+
+所以由 i)、ii) 对一切自然数 $n$，(4) 皆是递归方程的解.
+
+\zxswsec{2. 迭代法与逐差法}
+
+有些递归方程还可用迭代法或逐差法来求解.
+
+下面分别介绍三类递归方程，可用迭代法或逐差法来求出其数列的通项. 我们先看下面的例子.
+
+(1) 若 $a_1 = a, a_{n+1} = a_n + f(n)\ (n = 1, 2, \cdots)$，求数列 $\{a_n\}$ 的通项.
+
+解法一 用逐差法来解.
+\[
+\begin{aligned}
+\because\quad & a_{n+1} - a_n = f(n), \\
+\therefore\quad & a_2 - a_1 = f(1), \\
+& a_3 - a_2 = f(2), \\
+& a_4 - a_3 = f(3), \\
+& \cdots\cdots \\
+& a_n - a_{n-1} = f(n-1).
+\end{aligned}
+\]
+将这 $n-1$ 个式子相加，得 $a_n = a_1 + \sum\limits_{i=1}^{n-1} f(i)$. 此解法是利用方程中两项的差为一个已知函数，把 $n = 1, 2, \cdots$ 代入后得到 $n$ 个差式方程，然后相加而得到所求的通项表达式，这种方法称为逐差法，在数列求通项或求和中是常用的一种方法.
+
+解法二 用迭代法求解.
+\[
+\begin{aligned}
+\because\quad a_{n+1} &= a_n + f(n) = f(n) + f(n-1) + a_{n-1} \\
+&= f(n) + f(n-1) + f(n-2) + a_{n-2} = \cdots \\
+&= f(n) + f(n-1) + \cdots + f(1) + a_1 \\
+\therefore\quad a_{n+1} &= \sum_{i=1}^{n} f(i) + a_1.
+\end{aligned}
+\]
+
+这种解法利用了递归方程前后两项的递推关系，反复迭代而解得的，这种方法称为迭代法.
+
+(2) 若 $a_1 = a, a_{n+1} = pa_n + f(n)\ (n = 1, 2, \cdots)$，求数列 $\{a_n\}$ 的通项.
+
+我们将已知条件改写为
+\[
+a_{n+1} - pa_n = f(n).
+\]
+令 $a_n = p^n b_n$，代入方程得
+\[
+\begin{aligned}
+p^{n+1}(b_{n+1} - b_n) &= f(n), \\
+b_{n+1} - b_n &= \frac{f(n)}{p^{n+1}}.
+\end{aligned}
+\]
+
+这样，这类问题就化为第 (1) 类问题，再利用逐差法或迭代法求解.
+
+(3) 若 $a_1 = a, a_2 = b, a_{n+2} = pa_{n+1} + qa_n\ (n = 1, 2, \cdots)$，$p$、$q$ 为常数，求数列 $\{a_n\}$ 的通项.
+
+将原方程改写为
+\[
+(a_{n+2} - ma_{n+1}) = k(a_{n+1} - ma_n), \quad (k, m\text{ 待定}) \tag{1}
+\]
+展开得
+\[
+\begin{cases}
+k + m = p, \\
+km = -q.
+\end{cases}
+\]
+因此 $k, m$ 是方程 $x^2 - px - q = 0$ 的两个根，令
+\[
+b_n = a_{n+1} - ma_n,\quad \text{且}\ b_1 = b - ma. \tag{2}
+\]
+则方程 (1) 为 $b_{n+1} = kb_n$，$\{b_n\}$ 为等比数列，公比为 $k$.
+\[
+\therefore\quad b_n = b_1\cdot k^{n-1} = (b - ma)k^{n-1}.
+\]
+代入 (2)，得
+\[
+a_{n+1} - ma_n = (b - ma)k^{n-1}. \tag{3}
+\]
+这样上述问题就化为第 (2) 类问题，再用代换将问题化为第 (1) 类问题，最后用逐差法或迭代法求得 $a_n$ 的表达式.
+
+[例 4] 在数列 $\{a_n\}$ 中，当 $a_1 = \dfrac{1}{3}$ 时，$\dfrac{1}{a_{n+1}} - \dfrac{1}{a_n} = 2n + 3$，求：(1) 通项 $a_n$ 的表达式；(2) 前 $n$ 项的和.
+
+解 (1) 令 $b_n = \dfrac{1}{a_n},\ b_1 = \dfrac{1}{a_1} = 3$，
+
+则
+\[
+\begin{aligned}
+b_{n+1} - b_n &= 2n + 3, \\
+b_2 - b_1 &= 2\cdot 1 + 3, \\
+b_3 - b_2 &= 2\cdot 2 + 3, \\
+b_4 - b_3 &= 2\cdot 3 + 3, \\
+&\cdots\cdots \\
+b_n - b_{n-1} &= 2(n-1) + 3.
+\end{aligned}
+\]
+相加得 $b_n - b_1 = (2\cdot 1 + 3) + (2\cdot 2 + 3) + \cdots$
+\[
+\begin{aligned}
+&\qquad + [2(n-1) + 3] \\
+&= 2[1 + 2 + 3 + \cdots + (n-1)] + 3(n-1) \\
+&= n^2 - n + 3(n-1), \\
+&\qquad b_n = n^2 + 2n = n(n+2),
+\end{aligned}
+\]
+则
+\[
+a_n = \frac{1}{n(n+2)} = \frac{1}{2}\left(\frac{1}{n} - \frac{1}{n+2}\right).
+\]
+
+(2)
+\[
+\begin{aligned}
+S_n &= a_1 + a_2 + \cdots + a_n = \frac{1}{2}\left[1 + \frac{1}{2} - \frac{1}{n+1} - \frac{1}{n+2}\right] \\
+&= \frac{1}{2}\left(\frac{3}{2} - \frac{1}{n+1} - \frac{1}{n+2}\right).
+\end{aligned}
+\]
+
+[例 5] 有三个竹桩 $A$、$B$、$C$，把 $n$ 个圆盘按照由小到大的尺寸穿在一个竹桩 $A$ 上，最大的在底下，现在打算搬动这些圆盘，把这个竹桩上的圆盘都移到另一个竹桩上，规定每次只能搬一个，并且任何时候都不许把较大圆盘放在较小圆盘的上面. 问要完成这个转移必须搬动的次数是多少？
+
+解 设 $a_n$ 为转移这 $n$ 个圆盘而所需搬动的次数. $n = 0, 1, 2, \cdots$，显然 $a_0 = 0, a_1 = 1, a_2 = 3$，我们来找 $a_n$ 的递推关系. 为了把这 $n$ 个圆盘从 $A$ 桩移到 $C$ 桩上，可先把 $A$ 桩顶上的 $(n-1)$ 个圆盘移到 $B$ 桩上，此时搬动了 $a_{n-1}$ 次，再把 $A$ 桩上最大的那个圆盘直接移到 $C$ 桩上，然后把 $B$ 桩上的 $(n-1)$ 个圆盘转移到 $C$ 桩上，同样地又搬动了 $a_{n-1}$ 次. 这样就完成了题目中所要求的转移. 显然，最大的一个圆盘只搬动了一次，而其余 $(n-1)$ 个圆盘，经过了 $2a_{n-1}$ 次搬动，于是得到如下关系式：
+\[
+a_n = 2a_{n-1} + 1,\ a_0 = 0.
+\]
+用迭代法，
+\[
+\begin{aligned}
+a_n &= 2a_{n-1} + 1 = 2(2a_{n-2} + 1) + 1 \\
+&= 2^2(2a_{n-3} + 1) + 2 + 1 \\
+&= 2^3 a_{n-3} + 2^2 + 2 + 1 \\
+&= \cdots\cdots \\
+&= 2^n a_0 + 2^{n-1} + 2^{n-2} + \cdots + 2^2 + 2 + 1 \\
+&= 2^{n-1} + 2^{n-2} + \cdots + 2^2 + 2 + 1 \\
+&= 2^n - 1.
+\end{aligned}
+\]
+所以转移这 $n$ 个圆盘需要搬动 $a_n = 2^n - 1$ 次.
+
+[例 6] 求证：$(n+1)a_n = na_{n+1} + a_1$ 所确定的数列 $\{a_n\}$ 是常数列.
+
+证明 这是个变系数递归方程，我们设法用逐差法进行证明.
+\[
+\begin{aligned}
+\because\quad &(n+1)a_n - na_{n+1} = a_1, \\
+\therefore\quad &\frac{a_n}{n} - \frac{a_{n+1}}{n+1} = \frac{a_1}{n(n+1)}.
+\end{aligned}
+\]
+令 $b_n = \dfrac{a_n}{n},\ b_1 = a_1$.
+\[
+\therefore\quad b_n - b_{n+1} = a_1\left(\frac{1}{n} - \frac{1}{n+1}\right),
+\]
+\[
+\begin{aligned}
+b_1 - b_2 &= a_1\left(1 - \frac{1}{2}\right), \\
+b_2 - b_3 &= a_1\left(\frac{1}{2} - \frac{1}{3}\right), \\
+&\cdots\cdots \\
+b_{n-1} - b_n &= a_1\left(\frac{1}{n-1} - \frac{1}{n}\right),
+\end{aligned}
+\]
+相加，得
+\[
+b_1 - b_n = a_1\left(1 - \frac{1}{n}\right).
+\]
+\[
+b_n = b_1 - a_1 + \frac{a_1}{n} = \frac{a_1}{n}.
+\]
+
+% <<<PART_END>>>

@@ -1,0 +1,734 @@
+% <<<PART_START>>> book=04 part=part_01 pdf=6-28
+\zxswchapter{一、二次方程根的判别式的应用}
+
+\zxswsec{1. 二次方程根的判别式}
+
+我们知道，对于一般二次方程 $ax^2+bx+c=0$（$a \neq 0$），可以用配方法，求得它的根，就是
+
+将方程两边同除以二次项系数，得
+\[ x^2+\frac{b}{a}x+\frac{c}{a}=0. \]
+
+把常数项移到方程的右边，得
+\[ x^2+\frac{b}{a}x=-\frac{c}{a}. \]
+
+方程两边同加上一次项系数的一半的平方，得
+\[ x^2+\frac{b}{a}x+\left(\frac{b}{2a}\right)^2=-\frac{c}{a}+\left(\frac{b}{2a}\right)^2, \]
+即
+\[ \left(x+\frac{b}{2a}\right)^2=\frac{b^2-4ac}{4a^2}. \]
+
+当 $b^2-4ac \geqslant 0$ 时，根据平方根的意义，得
+\[ x+\frac{b}{2a}=\pm\sqrt{\frac{b^2-4ac}{4a^2}}=\pm\frac{\sqrt{b^2-4ac}}{2a}, \]
+即
+\begin{gather*}
+x=-\frac{b}{2a}\pm\frac{\sqrt{b^2-4ac}}{2a}, \\
+\therefore\ x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}.
+\end{gather*}
+
+如果 $b^2-4ac>0$，方程有两个不等的实数根
+\[ x_1=\frac{-b+\sqrt{b^2-4ac}}{2a},\quad x_2=\frac{-b-\sqrt{b^2-4ac}}{2a}. \]
+
+如果 $b^2-4ac=0$，方程有两个相等的实数根
+\[ x_1=\frac{-b}{2a},\quad x_2=\frac{-b}{2a}. \]
+
+如果 $b^2-4ac<0$，那末，不论 $x$ 是任何实数都不适合这个方程，因为任何实数，它的平方不等于负数。这时方程没有实数根。
+
+从以上对方程 $ax^2+bx+c=0$ 的求根过程中可以得到如下定理。
+
+\textbf{定理}\quad 对于二次方程 $ax^2+bx+c=0$，
+
+(1) 如果 $b^2-4ac>0$，那末方程有两个不等的实数根；
+
+(2) 如果 $b^2-4ac=0$，那末方程有两个相等的实数根；
+
+(3) 如果 $b^2-4ac<0$，那末方程没有实数根。
+
+这个定理的逆命题也是正确的。
+
+\textbf{逆定理}\quad 对于二次方程 $ax^2+bx+c=0$，
+
+(1) 如果有两个不等的实数根，那末 $b^2-4ac>0$；
+
+(2) 如果有两个相等的实数根，那末 $b^2-4ac=0$；
+
+(3) 如果没有实数根，那末 $b^2-4ac<0$。
+
+\textbf{证明}\quad (1) 如果方程有两个不等的实数根，证明 $b^2-4ac>0$。用反证法证明。假设 $b^2-4ac=0$，由原定理得方程有两个相等的实数根，这与题设相矛盾。假设 $b^2-4ac<0$，由原定理得方程没有实数根，这也与题设相矛盾。所以 $b^2-4ac>0$ 成立。
+
+同理可证，如果方程有两个相等的实数根，则 $b^2-4ac=0$；如果方程没有实数根，则 $b^2-4ac<0$。
+
+由原、逆两定理，我们得到，二次方程 $ax^2+bx+c=0$ 有两个不等的实数根的充分必要条件是 $b^2-4ac>0$；有两个相等的实数根的充分必要条件是 $b^2-4ac=0$；没有实数根的充分必要条件是 $b^2-4ac<0$。
+
+由于根据 $b^2-4ac$ 的值可以判定二次方程 $ax^2+bx+c=0$ 的根的性质，因此我们把 $b^2-4ac$ 叫做一元二次方程 $ax^2+bx+c=0$ 的根的判别式，并记为 $\Delta=b^2-4ac$。
+
+在解一元二次方程时，一般先用根的判别式去鉴别一下方程的根的情况，然后求根。若求出判别式 $\Delta<0$，那末这个方程无实数根，就不必去解方程了。
+
+下面我们侧重谈谈怎样用二次方程的根的判别式来判定根的性质以及根据二次方程的根的性质来确定方程中的参数的值。
+
+\zxswsub{(1) 判别二次方程根的性质}
+
+\textbf{[例1]}\quad 不解方程，判别它们的根的性质：
+
+(1) $3x^2+4x-4=0$；
+
+(2) $9x^2-12x+4=0$；
+
+(3) $5y^2-7y+10=0$。
+
+\textbf{解}\quad (1) $\Delta=b^2-4ac=4^2-4\cdot 3(-4)=16+48>0$，
+
+$\therefore$ 这个方程有两个不相等的实数根。
+
+(2) $\Delta=b^2-4ac=(-12)^2-4\cdot 9\cdot 4=144-144=0$，
+
+$\therefore$ 这个方程有两个相等的实数根。
+
+(3) $\Delta=b^2-4ac=(-7)^2-4\cdot 5\cdot 10=49-200<0$，
+
+$\therefore$ 这个方程没有实数根。
+
+\textbf{[例2]}\quad 不解方程，判别下列方程的根的性质：
+
+(1) $(n^2+1)x^2-2nx+(n^2+4)=0$；（$n$ 为实数）
+
+(2) $x^2-(a+b)x+(ab-c^2)=0$。（$a$、$b$、$c$ 为实数）
+
+\textbf{解}\quad (1)
+\begin{align*}
+\Delta &= (-2n)^2-4(n^2+1)(n^2+4) \\
+&= 4n^2-4n^4-20n^2-16 \\
+&= -4(n^4+4n^2+4)=-4(n^2+2)^2.
+\end{align*}
+
+不论 $n$ 是什么实数，$(n^2+2)^2$ 都是正数，所以 $-4(n^2+2)^2$ 是负数，$\Delta<0$，所以方程没有实数根。
+
+(2) $\Delta=(a+b)^2-4(ab-c^2)=(a-b)^2+4c^2 \geqslant 0$。
+
+所以方程有两个实数根。
+
+当 $a=b$，$c=0$ 时，方程有两个相等的实数根；
+
+当 $a \neq b$，$c \neq 0$ 时，方程有两个不相等的实数根。
+
+\textbf{[例3]}\quad $a$、$b$、$c$ 为 $\triangle ABC$ 的三边，讨论方程
+\[ x^2+2ax+b^2+c^2=0 \]
+的根的情况。
+
+\textbf{解}\quad
+\[ \Delta=4a^2-4(b^2+c^2). \tag{1} \]
+
+$\because$ $a$、$b$、$c$ 为 $\triangle ABC$ 的三边，由余弦定理得
+\[ a^2=b^2+c^2-2bc\cos A. \]
+
+代入 (1) 式，得
+\begin{align*}
+\Delta &= 4(b^2+c^2-2bc\cos A)-4(b^2+c^2) \\
+&= -8bc\cos A.
+\end{align*}
+
+$\because$ $a$、$b$、$c$ 为 $\triangle ABC$ 的三边，$\therefore a>0,\ b>0,\ c>0$。
+
+当 $\angle A$ 为锐角时，$\cos A>0$，
+$\therefore \Delta<0$，方程没有实数根；
+
+当 $\angle A=90^\circ$ 时，$\cos A=0$，
+$\therefore \Delta=0$，方程有两个相等的实数根；
+
+当 $\angle A$ 为钝角时，$\cos A<0$，
+$\therefore \Delta>0$，方程有两个不等的实数根。
+
+\textbf{[例4]}\quad 若 $a$、$b$、$c$ 为不相等的实数，证明以下三个二次方程：
+\begin{gather*}
+ax^2+2bx+c=0, \\
+bx^2+2cx+a=0, \\
+cx^2+2ax+b=0
+\end{gather*}
+不可能都得到等根。
+
+\textbf{证明}\quad 若三个二次方程都得到等根，则
+\begin{align}
+4b^2-4ac &= 0, \tag{1} \\
+4c^2-4ab &= 0, \tag{2} \\
+4a^2-4bc &= 0. \tag{3}
+\end{align}
+
+$[(1)+(2)+(3)]\div 2$，得
+\[ 2a^2+2b^2+2c^2-2ac-2ab-2bc=0, \]
+即
+\begin{gather*}
+(a-b)^2+(b-c)^2+(c-a)^2=0, \\
+\therefore\ a=b=c.
+\end{gather*}
+
+这与假设 $a$、$b$、$c$ 为不相等的实数相矛盾，所以三个二次方程不可能都得到等根。
+
+\textbf{[例5]}\quad 已知方程
+\[ x^2+px+q=0 \]
+有两个相等的实数根，求证方程
+\[ (p^2-2q+2)x^2-2p(1+q)x+p^2+2q^2-2q=0 \]
+也有两个相等的实数根。
+
+\textbf{证明}\quad 由题设条件
+\[ \Delta_1=p^2-4q=0,\quad \therefore\ p^2=4q. \]
+
+将 $p^2=4q$ 代入第二个方程的判别式，得
+\begin{align*}
+\Delta_2 &= [2p(1+q)]^2-4(p^2-2q+2)(p^2+2q^2-2q) \\
+&= 4[p^2+2p^2q+p^2q^2 \\
+&\quad -(p^4-4p^2q+2p^2q^2-4q^3+8q^2+2p^2-4q)] \\
+&= 4[p^2+2p^2q+p^2q^2-p^4+4p^2q \\
+&\quad -2p^2q^2+4q^3-8q^2-2p^2+4q] \\
+&= 4[-p^2+6p^2q-p^2q^2-p^4+4q^3-8q^2+4q] \\
+&= 4[-4q+24q^2-4q^3-16q^2+4q^3-8q^2+4q] \\
+&= 4\cdot 0=0.
+\end{align*}
+
+所以第二个方程也有两相等的实数根。
+
+\zxswsub{(2) 确定二次方程中的参数}
+
+应用二次方程根的判别式，由二次方程根的性质，可以确定方程中的参数。
+
+\textbf{[例6]}\quad 当 $a$ 为何值时，方程 $ax^2-12x+9=0$ 有两个相等的实数根？
+
+\textbf{解}\quad 要使方程有两个相等的实数根，必须 $\Delta=0$，即
+\[ \Delta=(-12)^2-4\cdot a\cdot 9=0. \]
+
+解这个方程，得 $a=4$。
+
+$\therefore$ 当 $a=4$ 时，方程有两个相等的实数根。
+
+\textbf{[例7]}\quad 当 $k$ 为何值时，方程 $4x^2-8x+k=0$ 有两个不相等的实数根？
+
+\textbf{解}\quad 要使方程有两个不相等的实数根，必须 $\Delta>0$，即
+\[ \Delta=(-8)^2-4\cdot 4\cdot k>0. \]
+
+解这个不等式，得
+\[ k<4. \]
+
+$\therefore$ 当 $k<4$ 时，原方程有两个不相等的实数根。
+
+\textbf{[例8]}\quad 已知方程 $2x^2-4x\cos\theta+3\sin\theta=0$ 的两根相等，且 $\theta$ 是锐角，求 $\theta$ 和这个方程的两个根。
+
+\textbf{解}\quad 要使方程有两个相等的实数根，必须 $\Delta=0$，即
+\[ \Delta=16\cos^2\theta-24\sin\theta=0. \]
+
+解这个方程，得
+\begin{gather*}
+8(2\cos^2\theta-3\sin\theta)=0, \\
+2-2\sin^2\theta-3\sin\theta=0, \\
+(\sin\theta+2)(2\sin\theta-1)=0.
+\end{gather*}
+
+$\therefore\ \sin\theta=\dfrac{1}{2},\ \sin\theta=-2$。（不适合，舍去）
+
+$\because\ \theta$ 为锐角，$\therefore\ \theta=\dfrac{\pi}{6}$。
+
+将 $\sin\theta=\dfrac{1}{2}$ 代入原方程，得
+\begin{gather*}
+2x^2-2\sqrt{3}x+\frac{3}{2}=0, \\
+\left(x-\frac{\sqrt{3}}{2}\right)^2=0, \\
+\therefore\ x_1=\frac{\sqrt{3}}{2},\quad x_2=\frac{\sqrt{3}}{2}.
+\end{gather*}
+
+\textbf{[例9]}\quad 若整数系数方程
+\[ 2ax^2+2(2a-b-1)x+(2a-2b-1)=0 \]
+和
+\[ x^2+(2a+b+3)x+(a^2+ab+6)=0 \]
+都有两个相等的实数根。求 $a$、$b$ 的值。
+
+\textbf{解}\quad 由题意知这两个方程的根的判别式皆等于零，即
+\[ \begin{cases} 4(2a-b-1)^2-8a(2a-2b-1)=0, \\ (2a+b+3)^2-4(a^2+ab+6)=0. \end{cases} \]
+
+化简整理，得
+\[ \begin{cases} b^2-2a+2b+1=0, \\ b^2+12a+6b-15=0. \end{cases} \]
+
+解方程组，得
+\[ \begin{cases} a=2, \\ b=-3; \end{cases} \qquad \begin{cases} a=\dfrac{50}{49}, \\[4bp] b=\dfrac{3}{7}. \end{cases} \]
+
+因为原方程为整数系数方程，所以 $a=2,\ b=-3$ 为所求的值。
+
+\textbf{[例10]}\quad 若实数 $a$、$b$、$c$、$d$ 都不等于零，且满足
+\[ (a^2+b^2)d^2-2b(a+c)d+b^2+c^2=0, \]
+求证 $a$、$b$、$c$ 成等比数列，且公比为 $d$。
+
+\textbf{证明}\quad 把 $(a^2+b^2)d^2-2b(a+c)d+b^2+c^2=0$ 看作未知数为 $d$ 的二次方程，因为 $a$、$b$、$c$、$d$ 是实数，所以 $d$ 的二次方程的根的判别式 $\Delta$ 不小于 $0$，即
+\[ [-2b(a+c)]^2-4(a^2+b^2)(b^2+c^2) \geqslant 0. \]
+
+化简，得
+\[ -4(b^2-ac)^2 \geqslant 0, \]
+即
+\[ (b^2-ac)^2 \leqslant 0. \]
+
+$\because$ $a$、$b$、$c$ 都为实数，$\therefore (b^2-ac)^2 \geqslant 0$。
+
+既要使 $(b^2-ac)^2 \leqslant 0$，必须 $b^2-ac=0$，即 $\Delta=0$。
+
+$\therefore\ b^2=ac$，$a$、$b$、$c$ 成等比数列。
+
+又
+\[ \because\ d=\frac{2b(a+c)\pm\sqrt{\Delta}}{2(a^2+b^2)}=\frac{2b(a+c)}{2(a^2+ac)}=\frac{b}{a}, \]
+\[ (a+c \neq 0) \]
+
+$\therefore\ d$ 为公比。
+
+\zxswsec{2. 二次三项式的值的讨论}
+
+实系数二次三项式 $ax^2+bx+c$ 与二次方程 $ax^2+bx+c=0$ 是有一定联系的。二次方程 $ax^2+bx+c=0$ 的根就是使二次三项式 $ax^2+bx+c$ 的值为零的 $x$ 的值，所以二次方程 $ax^2+bx+c=0$ 的根也叫做二次三项式的根。下面我们讨论二次三项式 $ax^2+bx+c$ 的值的符号与二次方程 $ax^2+bx+c=0$ 的根的判别式之间的关系。
+\begin{align*}
+ax^2+bx+c &= a\left(x^2+\frac{b}{a}x+\frac{c}{a}\right) \\
+&= a\left[\left(x+\frac{b}{2a}\right)^2+\frac{c}{a}-\frac{b^2}{4a^2}\right] \\
+&= a\left[\left(x+\frac{b}{2a}\right)^2-\frac{b^2-4ac}{4a^2}\right].
+\end{align*}
+
+(1) 若 $b^2-4ac<0$，
+\[ \because\ b^2-4ac<0,\quad \therefore\ -\frac{b^2-4ac}{4a^2}>0, \]
+
+而
+\[ \left(x+\frac{b}{2a}\right)^2 \geqslant 0,\quad \therefore\ \left(x+\frac{b}{2a}\right)^2-\frac{b^2-4ac}{4a^2}>0. \]
+
+当 $a>0$ 时，$ax^2+bx+c>0$；
+
+当 $a<0$ 时，$ax^2+bx+c<0$。
+
+因此有，当 $\Delta=b^2-4ac<0$ 时，二次三项式 $ax^2+bx+c$ 的值的符号与 $a$ 的符号相同。
+
+(2) 若 $b^2-4ac=0$，则
+\[ ax^2+bx+c=a\left(x+\frac{b}{2a}\right)^2. \]
+
+(i) 如果 $x=-\dfrac{b}{2a}$，那末 $\left(x+\dfrac{b}{2a}\right)^2=0$，因此 $ax^2+bx+c$ 的值等于零。
+
+(ii) 如果 $x \neq -\dfrac{b}{2a}$，那末 $\left(x+\dfrac{b}{2a}\right)^2>0$。
+
+当 $a>0$ 时，有 $ax^2+bx+c>0$；
+
+当 $a<0$ 时，有 $ax^2+bx+c<0$。
+
+因此有，当 $\Delta=b^2-4ac=0$ 时，若 $x=-\dfrac{b}{2a}$，则 $ax^2+bx+c=0$，若 $x \neq -\dfrac{b}{2a}$，则二次三项式 $ax^2+bx+c$ 的值的符号与 $a$ 的符号相同。
+
+(3) 若 $b^2-4ac>0$，
+\begin{align*}
+ax^2+bx+c &= a\left[\left(x+\frac{b}{2a}\right)^2-\left(\frac{\sqrt{b^2-4ac}}{2a}\right)^2\right] \\
+&= a\left(x+\frac{b}{2a}+\frac{\sqrt{b^2-4ac}}{2a}\right) \\
+&\quad \cdot\left(x+\frac{b}{2a}-\frac{\sqrt{b^2-4ac}}{2a}\right) \\
+&= a\left(x-\frac{-b-\sqrt{b^2-4ac}}{2a}\right) \\
+&\quad \cdot\left(x-\frac{-b+\sqrt{b^2-4ac}}{2a}\right).
+\end{align*}
+
+这里 $\dfrac{-b-\sqrt{b^2-4ac}}{2a}$ 和 $\dfrac{-b+\sqrt{b^2-4ac}}{2a}$ 就是二次方程 $ax^2+bx+c=0$，当 $b^2-4ac>0$ 时的两个根，显然
+\[ \frac{-b-\sqrt{b^2-4ac}}{2a}<\frac{-b+\sqrt{b^2-4ac}}{2a}. \]
+
+用 $x_1$ 表示较小的根，$x_2$ 表示较大的根，则
+\[ ax^2+bx+c=a(x-x_1)(x-x_2). \]
+
+(i) 如果 $x_1<x<x_2$，
+则 $x-x_1>0,\ x-x_2<0$。因此
+\[ (x-x_1)(x-x_2)<0. \]
+
+当 $a>0$ 时，有 $ax^2+bx+c<0$；
+
+当 $a<0$ 时，有 $ax^2+bx+c>0$。
+
+因此有，若 $b^2-4ac>0$，$x_1<x<x_2$，则二次三项式 $ax^2+bx+c$ 的值的符号与 $a$ 的符号相反。
+
+(ii) 如果 $x<x_1$，则 $x-x_1<0$，因为 $x_1<x_2$，所以 $x<x_2$，则 $x-x_2<0$，因此 $(x-x_1)(x-x_2)>0$。
+
+当 $a>0$ 时，$ax^2+bx+c>0$；
+
+当 $a<0$ 时，$ax^2+bx+c<0$。
+
+因此有，若 $b^2-4ac>0$，$x<x_1$，则二次三项式 $ax^2+bx+c$ 的值的符号与 $a$ 的符号相同。
+
+(iii) 如果 $x>x_2$，则 $x-x_2>0$，因为 $x_2>x_1$，所以 $x>x_1$，则 $x-x_1>0$，因此 $(x-x_1)(x-x_2)>0$。
+
+当 $a>0$ 时，$ax^2+bx+c>0$；
+
+当 $a<0$ 时，$ax^2+bx+c<0$。
+
+因此有，当 $b^2-4ac>0$，$x>x_2$ 时，二次三项式 $ax^2+bx+c$ 的值的符号与 $a$ 的符号相同。
+
+(iv) 若 $x=x_1$，则 $x-x_1=0$，$ax^2+bx+c=0$；
+
+若 $x=x_2$，则 $x-x_2=0$，$ax^2+bx+c=0$。
+
+因此有，当 $b^2-4ac>0$ 时，$x=x_1$ 或 $x=x_2$ 时，二次三项式 $ax^2+bx+c$ 的值为零。
+
+由以上讨论可以知道：
+当 $x$ 取实数值时，实系数二次三项式 $ax^2+bx+c$ 的值的符号由下面的条件来决定：
+
+(1) 如果 $\Delta<0$，那末 $ax^2+bx+c$ 的值与 $a$ 同号。
+
+(2) 如果 $\Delta=0$，而 $x=-\dfrac{b}{2a}$，那末 $ax^2+bx+c$ 的值等于零，如果 $\Delta=0$，而 $x \neq \dfrac{b}{2a}$，那末 $ax^2+bx+c$ 的值与 $a$ 同号。
+
+(3) 如果 $\Delta>0$，而 $x=x_1$ 或 $x=x_2$，那末 $ax^2+bx+c$ 等于零，如果 $\Delta>0$，而 $x<x_1$ 或者 $x>x_2$，那末 $ax^2+bx+c$ 和 $a$ 同号；如果 $\Delta>0$，而 $x_1<x<x_2$，那末 $ax^2+bx+c$ 和 $a$ 异号。
+
+这里 $\Delta=b^2-4ac$、$x_1$、$x_2$ 是 $\Delta>0$ 时，二次方程 $ax^2+bx+c=0$ 的两根，并且 $x_1<x_2$。
+
+\textbf{[例1]}\quad 讨论 $4ax-a^2-4x^2$ 的值的符号。
+
+\textbf{解}\quad $\Delta=(4a)^2-4(-4)(-a^2)=0$，
+
+又二次三项式的根是 $\dfrac{a}{2}$，二次项系数小于零，因此
+
+当 $x=\dfrac{a}{2}$ 时，
+\[ 4ax-a^2-4x^2=0; \]
+
+当 $x \neq \dfrac{a}{2}$ 时，
+\[ 4ax-a^2-4x^2<0. \]
+
+\textbf{[例2]}\quad 讨论 $x^2-4x-12$ 的值的符号。
+
+\textbf{解}\quad $\Delta=(-4)^2-4\cdot 1\cdot(-12)=64>0$。
+
+二次三项式的两根 $x_1=-2,\ x_2=6$，又 $a>0$，因此
+
+当 $-2<x<6$ 时，
+\[ x^2-4x-12<0; \]
+
+当 $x<-2$ 或 $x>6$ 时，
+\[ x^2-4x-12>0; \]
+
+当 $x=-2$ 或 $x=6$ 时，
+\[ x^2-4x-12=0. \]
+
+\textbf{[例3]}\quad 当 $x$ 为任何实数时，总有
+\[ kx^2-2x+k<0. \]
+求实数 $k$ 的取值范围。
+
+\textbf{解}\quad 因为 $x$ 为任何实数时，要使二次三项式的值小于零，必须 $\Delta<0$，$k<0$。即
+\[ 4-4k^2<0,\quad k<0. \]
+
+由 $4-4k^2<0$，得
+\[ k>1 \quad \text{或} \quad k<-1, \quad \text{又} \quad k<0, \]
+所以 $k$ 的取值范围为 $k<-1$。
+
+\textbf{[例4]}\quad 当 $x$ 取相同的实数值时，判定下式中哪一式的值较大？
+\[ x^3+3x^2+x-4 \quad \text{和} \quad x^3+4x^2-x+2. \]
+
+\textbf{解}\quad
+\begin{align*}
+&(x^3+3x^2+x-4)-(x^3+4x^2-x+2) \\
+&\quad = -x^2+2x-6. \\
+&\Delta=4-4(-1)(-6)=-20<0,
+\end{align*}
+
+$\therefore$ $x$ 为任何实数时，
+\[ -x^2+2x-6<0. \]
+
+所以当 $x$ 取任何相同的实数时，
+\[ x^3+3x^2+x-4<x^3+4x^2-x+2. \]
+
+二次三项式与二次函数也有着密切的联系，二次三项式 $ax^2+bx+c$ 的值就是二次函数 $y=ax^2+bx+c$ 的值，因此对二次三项式的值的符号的讨论就是对二次函数的零点和正、负值区间的讨论（即二次函数当函数值为零或正、负值时，自变量 $x$ 的取值范围的讨论）。
+
+根据二次三项式值的符号确定的条件，相应地可以得到二次函数 $y=ax^2+bx+c$ 函数值符号确定的条件：
+
+(1) 当 $\Delta<0$，$a>0$，$x$ 取一切实数值时，总有 $y>0$，它的图象抛物线与 $x$ 轴没有交点，并且在 $x$ 轴的上方（图 1）。
+
+\zxswfigpair{figures/p0019_173_249.png}{图 1}{figures/p0019_527_248.png}{图 2}
+
+(2) 当 $\Delta<0$，$a<0$，$x$ 取一切实数值时，总有 $y<0$，它的图象抛物线与 $x$ 轴没有交点，且在 $x$ 轴的下方（图 2）。
+
+(3) 当 $\Delta=0$，$a>0$，$x=-\dfrac{b}{2a}$ 时，$y=0$；$x \neq -\dfrac{b}{2a}$ 时，$y>0$。它的图象与 $x$ 轴交于点 $\left(-\dfrac{b}{2a},0\right)$，除点 $\left(-\dfrac{b}{2a},0\right)$ 在 $x$ 轴上外，图象上其它所有的点都在 $x$ 轴的上方［图 3(1)］；
+
+当 $\Delta=0$，$a<0$，$x=-\dfrac{b}{2a}$ 时，$y=0$；$x \neq -\dfrac{b}{2a}$ 时，$y<0$。它的图象与 $x$ 轴交于点 $\left(-\dfrac{b}{2a},0\right)$，除点 $\left(-\dfrac{b}{2a},0\right)$ 在 $x$ 轴上外，图象上其它所有的点都在 $x$ 轴的下方［图 3(2)］。
+
+(4) 当 $\Delta>0$，$a>0$，$x=x_1$ 或 $x=x_2$ 时，$y=0$。
+
+当 $x_1<x<x_2$ 时，$y<0$；
+
+当 $x<x_1$ 或 $x>x_2$ 时，$y>0$。
+
+\zxswfigpair{figures/p0020_212_095.png}{图 3(1)}{figures/p0020_533_092.png}{图 3(2)}
+
+它的图象与 $x$ 轴交于两点 $(x_1,0)$ 和 $(x_2,0)$。当 $x_1<x<x_2$ 时，曲线在 $x$ 轴的下方；当 $x<x_1$ 和 $x>x_2$ 时，曲线在 $x$ 轴的上方（图 4）。
+
+(5) 当 $\Delta>0$，$a<0$，$x=x_1$ 或 $x=x_2$ 时，$y=0$。
+
+当 $x_1<x<x_2$ 时，$y>0$；
+
+当 $x<x_1$ 或 $x>x_2$ 时，$y<0$。
+
+它的图象与 $x$ 轴交于两点 $(x_1,0)$ 和 $(x_2,0)$。当 $x_1<x<x_2$ 时，曲线在 $x$ 轴的上方；当 $x<x_1$ 和 $x>x_2$ 时，曲线在 $x$ 轴的下方（图 5）。
+
+\zxswfigpair{figures/p0020_204_351.png}{图 4}{figures/p0020_550_348.png}{图 5}
+
+\textbf{[例5]}\quad 确定函数 $y=2x^2+5x-12$ 的零点和正、负值区间。
+
+\textbf{解}\quad $\because\ \Delta=25-4\cdot 2\cdot(-12)=121>0$，
+
+$\therefore$ 函数 $y=2x^2+5x-12$ 有两个零点，它们分别为：
+\begin{gather*}
+x_1=\frac{-5-\sqrt{121}}{4}=\frac{-5-11}{4}=-4, \\
+x_2=\frac{-5+\sqrt{121}}{4}=\frac{-5+11}{4}=\frac{3}{2}.
+\end{gather*}
+
+$\because$ 二次项系数 $2>0$，
+
+$\therefore$ 当 $-4<x<\dfrac{3}{2}$ 时，$y<0$；
+
+当 $x<-4$ 和 $x>\dfrac{3}{2}$ 时，$y>0$；
+
+当 $x=-4$ 和 $x=\dfrac{3}{2}$ 时，$y=0$。
+
+\textbf{[例6]}\quad 函数 $y=2x-x^2-k$ 中，当 $k$ 为何值时，函数的图象与 $x$ 轴交于两点，相切，不相交。
+
+\textbf{解}\quad $\Delta=4-4(-1)(-k)=4-4k=4(1-k)$。
+
+当 $\Delta>0$，即 $k<1$ 时，函数的图象与 $x$ 轴交于两点；
+
+当 $\Delta=0$，即 $k=1$ 时，函数的图象与 $x$ 轴相切；
+
+当 $\Delta<0$，即 $k>1$ 时，函数的图象与 $x$ 轴不相交。
+
+\zxswsec{3. 解不等式和不等式的证明}
+
+\zxswsub{(1) 解一元二次不等式}
+
+我们知道，含有一个未知数并且未知数的最高次数是二次的不等式叫做一元二次不等式。它的一般形式是
+\[ ax^2+bx+c>0, \tag{1} \]
+或者
+\[ ax^2+bx+c<0; \tag{2} \]
+这里 $a \neq 0$。
+
+一元二次不等式和二次三项式、二次函数都有密切的联系。求不等式 (1) 的解，就是求使二次三项式 $ax^2+bx+c$ 的值大于零的 $x$ 的取值范围。也就是求二次函数 $y=ax^2+bx+c$ 的正值区间。
+
+求不等式 (2) 的解，就是求使二次三项式 $ax^2+bx+c$ 的值小于零的 $x$ 的取值范围。也就是求二次函数 $y=ax^2+bx+c$ 的负值区间。
+
+由上节的讨论可知：
+
+(i) 当 $\Delta<0$，$a>0$，对于 $x$ 的所有实数值，总有 $ax^2+bx+c>0$。所以不等式 $ax^2+bx+c>0$ 的解为一切实数；不等式 $ax^2+bx+c<0$ 无解。
+
+(ii) 当 $\Delta<0$，$a<0$，对于 $x$ 的所有实数值，总有 $ax^2+bx+c<0$。所以不等式 $ax^2+bx+c>0$ 无解；不等式 $ax^2+bx+c<0$ 的解为一切实数。
+
+(iii) 当 $\Delta=0$，$a>0$，$x \neq -\dfrac{b}{2a}$ 时，总有 $ax^2+bx+c>0$。所以不等式 $ax^2+bx+c>0$ 的解为 $x \neq -\dfrac{b}{2a}$ 的其它一切实数；不等式 $ax^2+bx+c<0$ 无解。
+
+(iv) 当 $\Delta=0$，$a<0$，$x \neq -\dfrac{b}{2a}$ 时，总有 $ax^2+bx+c<0$。所以不等式 $ax^2+bx+c>0$ 无解；不等式 $ax^2+bx+c<0$ 的解为 $x \neq -\dfrac{b}{2a}$ 的其它一切实数。
+
+(v) 当 $\Delta>0$，$a>0$。
+
+设二次方程 $ax^2+bx+c=0$ 的两根为 $x_1$，$x_2$，且 $x_1<x_2$。
+
+当 $x_1<x<x_2$ 时，
+\[ ax^2+bx+c<0; \]
+
+当 $x<x_1$ 和 $x>x_2$ 时，
+\[ ax^2+bx+c>0. \]
+
+所以不等式 $ax^2+bx+c>0$ 的解为 $x<x_1$ 和 $x>x_2$。不等式 $ax^2+bx+c<0$ 的解为 $x_1<x<x_2$。
+
+(vi) 当 $\Delta>0$，$a<0$。
+
+设二次方程 $ax^2+bx+c=0$ 的两根为 $x_1$，$x_2$，且 $x_1<x_2$。
+
+当 $x_1<x<x_2$ 时，
+\[ ax^2+bx+c>0; \]
+
+当 $x<x_1$ 和 $x>x_2$ 时，
+\[ ax^2+bx+c<0. \]
+
+所以不等式 $ax^2+bx+c>0$ 的解为 $x_1<x<x_2$。不等式 $ax^2+bx+c<0$ 的解为 $x<x_1$ 和 $x>x_2$。
+
+因此，对于一元二次不等式 $ax^2+bx+c>0$ 或 $ax^2+bx+c<0$，可根据 $a$ 的符号和二次方程根的判别式 $\Delta$ 和二次方程的根，求出它的解。
+
+\textbf{[例1]}\quad 解不等式 $-4x^2+12x-9<0$。
+
+\textbf{解}\quad
+\begin{align*}
+\Delta &= (12)^2-4\cdot(-4)(-9) \\
+&= 144-144=0.
+\end{align*}
+
+二次方程 $-4x^2+12x-9=0$ 的根是 $x=\dfrac{3}{2}$。
+
+$\because\ a=-4<0$，
+
+$\therefore$ 不等式的解为 $x \neq \dfrac{3}{2}$ 的一切实数。
+
+\textbf{[例2]}\quad 解不等式 $2x^2-5x-8>0$。
+
+\textbf{解}\quad $\Delta=(-5)^2-4\cdot 2\cdot(-8)=25+64=89>0$。
+
+二次方程 $2x^2-5x-8=0$ 的两根
+\[ x_1=\frac{5-\sqrt{89}}{4},\quad x_2=\frac{5+\sqrt{89}}{4}. \]
+
+$\because\ a=2>0$，
+
+$\therefore\ x<\dfrac{5-\sqrt{89}}{4}$ 和 $x>\dfrac{5+\sqrt{89}}{4}$ 时，
+\[ 2x^2-5x-8>0. \]
+
+所以不等式的解为 $x<\dfrac{5-\sqrt{89}}{4}$ 和 $x>\dfrac{5+\sqrt{89}}{4}$。
+
+\textbf{[例3]}\quad 解不等式
+\[ \frac{x^2-3x+2}{x^2-2x+3}<0. \]
+
+\textbf{解}\quad
+\begin{align*}
+\Delta_1 &= (-3)^2-4\cdot 1\cdot 2=9-8=1>0, \\
+\Delta_2 &= (-2)^2-4\cdot 1\cdot 3=4-12=-8<0.
+\end{align*}
+
+二次三项式 $x^2-2x+3$ 的 $\Delta_2<0$，且 $a>0$，
+
+$\therefore$ 对于 $x$ 的一切实数值，总有 $x^2-2x+3>0$。
+
+因此解不等式 $\dfrac{x^2-3x+2}{x^2-2x+3}<0$，只需解不等式
+\[ x^2-3x+2<0. \]
+
+二次三项式 $x^2-3x+2$，由于 $\Delta_1=1>0$，它的两根为 $x_1=1,\ x_2=2$。
+
+$\because\ a>0$，
+
+$\therefore$ 当 $1<x<2$ 时，
+\[ x^2-3x+2<0. \]
+
+$\therefore$ 不等式 $\dfrac{x^2-3x+2}{x^2-2x+3}<0$ 的解为 $1<x<2$。
+
+\textbf{[例4]}\quad 解不等式
+\[ \frac{x^2-3x+2}{x^2-2x-3}<0. \]
+
+\textbf{解}\quad
+\begin{align*}
+\Delta_1 &= (-3)^2-4\cdot 1\cdot 2=9-8=1>0, \\
+\Delta_2 &= (-2)^2-4\cdot 1\cdot(-3)=4+12=16>0.
+\end{align*}
+
+$\because\ \Delta_1>0,\ a>0$，二次三项式 $x^2-3x+2$ 的根 $x_1=1,\ x_2=2$，
+
+当 $1<x<2$ 时，
+\[ x^2-3x+2<0; \]
+
+当 $x<1$ 和 $x>2$ 时，
+\[ x^2-3x+2>0. \]
+
+$\because\ \Delta_2>0,\ a>0$，二次三项式 $x^2-2x-3$ 的根为 $x_2=3,\ x_1=-1$，
+
+当 $-1<x<3$ 时，
+\[ x^2-3x+2<0; \]
+
+当 $x<-1$ 和 $x>3$ 时，
+\[ x^2-3x+2>0. \]
+
+不等式
+\[ \frac{x^2-3x+2}{x^2-2x-3}<0 \]
+可以分成下面两个不等式组来解。\footnote{校订注：前面在 $-1<x<3$ 和 $x<-1$、$x>3$ 时得出的两式，左边原书均误植为 $x^2-3x+2$，应为 $x^2-2x-3$。}
+
+\[ \text{(I)}\quad \begin{cases} x^2-3x+2>0, \qquad (1) \\ x^2-2x-3<0; \qquad (2) \end{cases} \]
+
+\[ \text{(II)}\quad \begin{cases} x^2-3x+2<0, \qquad (3) \\ x^2-2x-3>0. \qquad (4) \end{cases} \]
+
+解不等式组 (I)。
+
+由不等式 (1)，得 $x<1$ 和 $x>2$。
+
+由不等式 (2)，得 $-1<x<3$。
+
+因此不等式组 (I) 的解是
+\[ -1<x<1 \quad \text{和} \quad 2<x<3. \]
+
+解不等式组 (II)。
+
+由不等式 (3)，得 $1<x<2$，
+
+由解不等式 (4)，得 $x<-1$ 和 $x>3$。
+
+因此不等式组 (II) 无解。
+
+由此可知，原不等式的解是
+\[ -1<x<1 \quad \text{和} \quad 2<x<3. \]
+
+\zxswsub{(2) 不等式的证明}
+
+我们知道，如果对于未知量的一切值，二次三项式的值恒为正（恒为非负）或恒为负，则它的判别式 $\Delta<0$（$\Delta \leqslant 0$），利用不等式 $\Delta<0$ 来证明一个重要的不等式——柯西不等式。
+
+\textbf{柯西不等式}\quad 设 $a_1$、$a_2$、$\cdots$、$a_n$ 和 $b_1$、$b_2$、$\cdots$、$b_n$ 是两组实数，则
+\begin{align*}
+&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2 \\
+&\quad \leqslant (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2).
+\end{align*}
+其中当且仅当 $\dfrac{b_1}{a_1}=\dfrac{b_2}{a_2}=\cdots=\dfrac{b_n}{a_n}$ 时，上式取等号。
+
+作二次函数
+\begin{align*}
+y={}&(a_1^2+a_2^2+\cdots+a_n^2)x^2-2(a_1b_1+a_2b_2+\cdots+a_nb_n)x \\
+&+(b_1^2+b_2^2+\cdots+b_n^2).
+\end{align*}
+
+\begin{align*}
+\because\ &(a_1^2+a_2^2+\cdots+a_n^2)x^2-2(a_1b_1+a_2b_2+\cdots+a_nb_n)x \\
+&+(b_1^2+b_2^2+\cdots+b_n^2) \\
+={}&(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2.
+\end{align*}
+
+而这个等式的右边永远大于或等于零，所以左边关于 $x$ 的二次三项式的值大于或等于零。当 $a_1$、$a_2$、$\cdots$、$a_n$ 不全为零时，二次函数的二次项系数 $(a_1^2+a_2^2+\cdots+a_n^2)>0$。所以二次三项式的判别式小于或等于零。即
+\begin{align*}
+&4(a_1b_1+a_2b_2+\cdots+a_nb_n)^2-4(a_1^2+a_2^2+\cdots+a_n^2) \\
+&\quad \cdot(b_1^2+b_2^2+\cdots+b_n^2) \leqslant 0.
+\end{align*}
+
+由此得
+\begin{align*}
+&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2 \\
+&\quad \leqslant (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2).
+\end{align*}
+
+其次，这个不等式，当且仅当在 $\Delta=0$ 时取等号。即二次三项式有等根 $k$ 时，取等号。用 $x=k$ 代入二次三项式，它的值等于零。即
+\[ (a_1k-b_1)^2+(a_2k-b_2)^2+\cdots+(a_nk-b_n)^2=0. \]
+
+这就是说，在 $a_1k-b_1=0,\ a_2k-b_2=0,\ \cdots,\ a_nk-b_n=0$ 时不等式取等号。
+
+即 $\dfrac{b_1}{a_1}=\dfrac{b_2}{a_2}=\cdots=\dfrac{b_n}{a_n}=k$ 时，不等式取等号。
+
+\textbf{[例5]}\quad 求证：$a^2+b^2+c^2 \geqslant ab+bc+ca$。当且仅当 $a=b=c$ 时取等号。
+
+\textbf{证明}\quad 由柯西不等式，得
+\[ (a^2+b^2+c^2)(b^2+c^2+a^2) \geqslant (ab+bc+ca)^2, \]
+即
+\[ (a^2+b^2+c^2)^2 \geqslant (ab+bc+ca)^2. \]
+\[ \therefore\ a^2+b^2+c^2 \geqslant ab+bc+ca. \]
+
+式中当且仅当 $\dfrac{a}{b}=\dfrac{b}{c}=\dfrac{c}{a}$ 时取等号，也就是 $a=b=c$ 时取等号。
+
+此例也可直接用二次三项式的判别式来证明。
+
+要证 $a^2+b^2+c^2 \geqslant ab+bc+ca$，
+
+只需证 $(a^2+b^2+c^2)^2 \geqslant (ab+bc+ca)^2$。
+
+作二次函数
+\[ y=(a^2+b^2+c^2)x^2-2(ab+bc+ca)x+(a^2+b^2+c^2). \]
+
+\begin{align*}
+\because\ &(a^2+b^2+c^2)x^2-2(ab+bc+ca)x+a^2+b^2+c^2 \\
+={}&(ax-b)^2+(bx-c)^2+(cx-a)^2 \geqslant 0.
+\end{align*}
+
+又二次三项式的二次项系数 $a^2+b^2+c^2>0$，所以这个二次三项式的判别式小于或等于零，即
+\[ 4(ab+bc+ca)^2-4(a^2+b^2+c^2)(a^2+b^2+c^2) \leqslant 0. \]
+
+由此得 $(ab+bc+ca)^2 \leqslant (a^2+b^2+c^2)^2$。
+
+\[ \therefore\ a^2+b^2+c^2 \geqslant ab+bc+ca. \]
+
+当且仅当 $a=b=c$ 时上式取等号。
+
+\textbf{[例6]}\quad 求证：对任意实数 $a_1$、$a_2$ 和 $b_1$、$b_2$，有
+\[ \sqrt{a_1^2+a_2^2}+\sqrt{b_1^2+b_2^2} \geqslant \sqrt{(a_1+b_1)^2+(a_2+b_2)^2}. \]
+
+其中当且仅当 $a_1=kb_1,\ a_2=kb_2$ 时等号成立。
+
+\textbf{分析}\quad 要证原不等式成立，只需证
+\[ (\sqrt{a_1^2+a_2^2}+\sqrt{b_1^2+b_2^2})^2 \geqslant (a_1+b_1)^2+(a_2+b_2)^2 \]
+成立。
+
+\textbf{证明}\quad $\because\ (\sqrt{a_1^2+a_2^2}+\sqrt{b_1^2+b_2^2})^2$
+\[ = (a_1^2+a_2^2)+(b_1^2+b_2^2)+2\sqrt{(a_1^2+a_2^2)(b_1^2+b_2^2)}. \]
+
+由柯西不等式，得
+\[ (a_1^2+a_2^2)(b_1^2+b_2^2) \geqslant (a_1b_1+a_2b_2)^2, \]
+
+其中当且仅当 $\dfrac{a_1}{b_1}=\dfrac{a_2}{b_2}=k$ 时等号成立。
+
+\begin{align*}
+\therefore\ &(\sqrt{a_1^2+a_2^2}+\sqrt{b_1^2+b_2^2})^2 \geqslant (a_1^2+a_2^2)+(b_1^2+b_2^2) \\
+&+2(a_1b_1+a_2b_2)=(a_1+b_1)^2+(a_2+b_2)^2.
+\end{align*}
+% <<<PART_END>>>

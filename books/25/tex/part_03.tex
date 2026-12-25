@@ -1,0 +1,534 @@
+% <<<PART_START>>> book=24 part=part_03 pdf=50-71
+\zxswsec{二、$\triangle ABC$ 中的不等式证明}
+
+比较起来，三角形中的不等式是更难处理的。这是因为不等式的限制条件更加复杂，因而证明的方法更加多样。在本节中，我们希望能介绍一点基本的证明方法和一些常用的三角形内的不等式。
+
+\zxswsub{1. 两种基本的证明方法}
+
+\zxswsub{（1）因式分解法与配方法}
+
+“如果 $A$、$B$ 同号，那么 $AB>0$”，这个简单的事实是许多不等式的依据。特别地当 $A=B\,(\neq 0)$ 时，就得到“$A$ 为任意非零实数时，$A^{2}>0$”这个常用的结论。于是，为了证明 $P>0$，我们常常对 $P$ 作因式分解：$P=AB$，再证明 $A$、$B$ 同号就行了。作为特例，则是对 $P$ 施行配方变换：$P=A^{2}$，只要 $A\neq 0$，就有 $P=A^{2}>0$。上述方法对于代数不等式和三角不等式的证明都有着重要的意义。
+
+\textbf{[例 1]}\quad 求证，在 $\triangle ABC$ 中，$a \geqslant b$ 的充要条件是
+\[ a+h_{a} \geqslant b+h_{b}. \]
+
+\textbf{证明}\quad $(a+h_{a})-(b+h_{b})=a+b\sin C-b-a\sin C$
+\[ =(a-b)(1-\sin C). \]
+\[ \because\quad 1-\sin C \geqslant 0, \]
+\[ \therefore\quad (a+h_{a})-(b+h_{b}) \geqslant 0 \Leftrightarrow a \geqslant b, \]
+\[ \therefore\quad a+h_{a} \geqslant b+h_{b} \Leftrightarrow a \geqslant b. \]
+
+\textbf{[例 2]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \leqslant 1+\frac{1}{2}\cos^{2}\frac{A-B}{4}. \]
+
+\textbf{证明}\quad 本例显然是第 7 页例 2 的加强，采用那里的方法已经不灵了，于是先用和差化积变形看看。
+\begin{align*}
+\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}
+&=2\sin\frac{A+B}{4}\cos\frac{A-B}{4}+1-2\sin^{2}\frac{A+B}{4} \\
+&=-2\left(\sin^{2}\frac{A+B}{4}-\sin\frac{A+B}{4}\cos\frac{A-B}{4}\right. \\
+&\quad \left.+\frac{1}{4}\cos^{2}\frac{A-B}{4}\right)+1+\frac{1}{2}\cos^{2}\frac{A-B}{4} \\
+&=-2\left(\sin\frac{A+B}{4}-\frac{1}{2}\cos\frac{A-B}{4}\right)^{2} \\
+&\quad +1+\frac{1}{2}\cos^{2}\frac{A-B}{4} \leqslant 1+\frac{1}{2}\cos^{2}\frac{A-B}{4}.
+\end{align*}
+
+要是直接利用代数不等式
+\[ \frac{(x+y)^{2}}{4} \geqslant xy, \]
+就可以免去配方过程：
+\begin{align*}
+\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}
+&=2\sin\frac{A+B}{4}\cos\frac{A-B}{4}+1-2\sin^{2}\frac{A+B}{4} \\
+&=2\sin\frac{A+B}{4}\left(\cos\frac{A-B}{4}-\sin\frac{A+B}{4}\right)+1 \\
+&\leqslant 2\cdot\frac{\left(\sin\frac{A+B}{4}+\cos\frac{A-B}{4}-\sin\frac{A+B}{4}\right)^{2}}{4}+1 \\
+&=\frac{1}{2}\cos^{2}\frac{A-B}{4}+1.
+\end{align*}
+
+从本例我们还能推出些什么？
+
+把本例的不等式再进行一次“放缩”，就得到
+\[ \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \leqslant \frac{1}{2}\cos^{2}\frac{A-B}{4}+1 \leqslant \frac{3}{2}. \]
+这正是第 7 页例 2 当 $m=2$ 的情形。
+
+由本例还不难得到：
+\begin{align*}
+&\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \\
+&\quad \leqslant 1+\frac{1}{6}\left(\cos^{2}\frac{B-C}{4}+\cos^{2}\frac{C-A}{4}+\cos^{2}\frac{A-B}{4}\right), \\
+&\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \\
+&\quad \leqslant \frac{5}{4}+\frac{1}{12}\left(\cos\frac{B-C}{2}+\cos\frac{C-A}{2}+\cos\frac{A-B}{2}\right), \\
+&\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \\
+&\quad \leqslant \frac{7}{6}+\frac{1}{3}\cos\frac{A-B}{4}\cos\frac{B-C}{4}\cos\frac{C-A}{4}.
+\end{align*}
+
+这三个不等式只是形式不同，实际上从其中任何一个都可以推出另一个。这是因为这些不等式右边只是作了恒等变形而已。我们把这种可以互相推出的不等式，称为等价不等式。
+
+一般地，如果从不等式 (1) 可以推出不等式 (2)，而从 (2) 不能推出 (1)，我们就说 (1) 比 (2) 强，而 (2) 比 (1) 弱。如果 (1) 可以推出 (2) 并且 (2) 也能推出 (1)，就说 (1) 与 (2) 是等价的不等式或简称 (1) 与 (2) 等价。弄清一些现有不等式的强弱、等价关系，或者是寻求比现有不等式更强的不等式，这些都是很有意义的工作。
+
+\textbf{[例 3]}\quad 证明，如果 $p+q=1$，那么在 $\triangle ABC$ 中，
+\[ p\sin^{2}A+q\sin^{2}B>pq\sin^{2}C. \]
+
+\textbf{证明}\quad 因为不等式是正弦函数的齐次式，所以可令 $2R=1$ 并用正弦定理把角换成边，则有
+\[ p\sin^{2}A+q\sin^{2}B-pq\sin^{2}C=pa^{2}+qb^{2}-pqc^{2}. \]
+用余弦定理化去 $c$，得出 $a$、$b$、$C$，则有
+\begin{align*}
+pa^{2}+qb^{2}-pqc^{2}
+&=pa^{2}+qb^{2}-pq(a^{2}+b^{2}-2ab\cos C) \\
+&=p(1-q)a^{2}+q(1-p)b^{2}+2pqab\cos C \\
+&=p^{2}a^{2}+q^{2}b^{2}+2pqab\cos C \\
+&>p^{2}a^{2}+q^{2}b^{2}-2|pqab| \\
+&=(|pa|-|qb|)^{2} \geqslant 0.
+\end{align*}
+所以原不等式得证。
+
+下面我们利用配方法证明一个很有用的命题。
+
+\textbf{命题 7}\quad 如果 $x$、$y$、$z$ 是任意实数，$A+B+C=\pi$，那么
+\[ x^{2}+y^{2}+z^{2} \geqslant 2yz\cos A+2zx\cos B+2xy\cos C. \]
+其中等号当且仅当
+\[ \begin{cases} x=y\cos C+z\cos B, \\ y\sin C=z\sin B \end{cases} \]
+时成立。
+
+\textbf{证明}\quad
+\begin{align*}
+&x^{2}+y^{2}+z^{2}-2yz\cos A-2zx\cos B-2xy\cos C \\
+&=x^{2}-2x(y\cos C+z\cos B) \\
+&\quad +y^{2}+z^{2}-2yz\cos A \\
+&=(x-y\cos C-z\cos B)^{2} \\
+&\quad -(y\cos C+z\cos B)^{2}+y^{2}+z^{2}-2yz\cos A \\
+&\geqslant -(y\cos C+z\cos B)^{2}+y^{2}+z^{2}-2yz\cos A \\
+&=-y^{2}\cos^{2}C-z^{2}\cos^{2}B-2yz\cos C\cos B \\
+&\quad +y^{2}+z^{2}-2yz\cos A \\
+&=y^{2}\sin^{2}C+z^{2}\sin^{2}B-2yz \\
+&\quad \times [\cos C\cos B-\cos(B+C)] \\
+&=y^{2}\sin^{2}C+z^{2}\sin^{2}B-2yz\sin B\sin C \\
+&=(y\sin C-z\sin B)^{2} \geqslant 0.
+\end{align*}
+容易看出，其中等号当且仅当
+\[ \begin{cases} x=y\cos C+z\cos B, \\ y\sin C=z\sin B \end{cases} \]
+时成立。
+
+当 $x$、$y$、$z$；$\sin A$、$\sin B$、$\sin C \neq 0$ 时，等号成立的条件可化成
+\begin{align*}
+y:z&=\sin B:\sin C, \\
+x:y&=\cos C+\frac{z}{y}\cos B=\cos C+\frac{\sin C}{\sin B}\cos B \\
+&=\frac{\sin B\cos C+\sin C\cos B}{\sin B}=\frac{\sin A}{\sin B}.
+\end{align*}
+即
+\[ x:y:z=\sin A:\sin B:\sin C. \]
+
+这是一个很重要的命题，其中 $A$、$B$、$C$ 只要求 $A+B+C=\pi$，自然也包括了 $A$、$B$、$C$ 是三角形三内角的情况。$x$、$y$、$z$ 只要求是实数，因而也包括了 $x$、$y$、$z$ 是任一三角形（不一定是 $\triangle ABC$）三条边的情况。
+
+利用命题 7，又可以反过来证明一些代数不等式。例如在其中令 $A=B=C=\dfrac{\pi}{3}$，即得
+\[ x^{2}+y^{2}+z^{2} \geqslant xy+yz+zx. \]
+因此命题 7 又可以看成是上述代数不等式的加强。
+
+为了说明这个命题的用途，下面举几个例子。
+
+\textbf{[例 4]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \cos A+\cos B+\cos C \leqslant \frac{3}{2}. \]
+
+\textbf{证明}\quad 这只要在命题 7 中令 $x=y=z=1$ 就行了。这也就是第 9 页曾提出的问题。
+
+\textbf{[例 5]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \frac{\cos\dfrac{B-C}{2}}{\cos\dfrac{A}{2}}+\frac{\cos\dfrac{C-A}{2}}{\cos\dfrac{B}{2}}+\frac{\cos\dfrac{A-B}{2}}{\cos\dfrac{C}{2}} \leqslant 2(\ctg A+\ctg B+\ctg C). \]
+
+\textbf{证明}\quad 不等式左边是复杂角的三角函数，我们先把左边变形。因为左边三项是对称的，所以先对其中一项变形：
+\begin{align*}
+\frac{\cos\dfrac{B-C}{2}}{\cos\dfrac{A}{2}}
+&=\frac{2\cos\dfrac{B+C}{2}\cos\dfrac{B-C}{2}}{2\sin\dfrac{B+C}{2}\cos\dfrac{B+C}{2}} \\
+&=\frac{\cos B+\cos C}{\sin A}.
+\end{align*}
+\begin{align*}
+\therefore\quad \frac{\cos\dfrac{B-C}{2}}{\cos\dfrac{A}{2}}-2\ctg A
+&=\frac{\cos B+\cos C-2\cos A}{\sin A} \\
+&=\frac{2bc(\cos B+\cos C-2\cos A)}{2bc\sin A} \\
+&=\frac{1}{4\Delta}(2bc\cos B+2bc\cos C-4bc\cos A) \\
+&=\frac{1}{4\Delta}[2bc\cos B+2bc\cos C-2(b^{2}+c^{2}-a^{2})].
+\end{align*}
+\begin{align*}
+\therefore\quad
+&\frac{\cos\dfrac{B-C}{2}}{\cos\dfrac{A}{2}}+\frac{\cos\dfrac{C-A}{2}}{\cos\dfrac{B}{2}}+\frac{\cos\dfrac{A-B}{2}}{\cos\dfrac{C}{2}} \\
+&\quad -2(\ctg A+\ctg B+\ctg C) \\
+&=\frac{1}{4\Delta}[2bc\cos B+2bc\cos C+2ca\cos C+2ca\cos A \\
+&\quad +2ab\cos A+2ab\cos B-2(a^{2}+b^{2}+c^{2})] \\
+&=\frac{1}{4\Delta}[2ab\cos A+2bc\cos B+2ca\cos C \\
+&\quad -(a^{2}+b^{2}+c^{2})+2ca\cos A+2ab\cos B \\
+&\quad +2bc\cos C-(a^{2}+b^{2}+c^{2})] \leqslant 0.
+\end{align*}
+
+\zxswsub{（2）边角互换}
+
+利用正弦定理、余弦定理等，我们可以把 $\triangle ABC$ 中一个关于角的三角不等式转换成关于边的三角不等式；或者反过来，把一个关于边的三角不等式转换成关于角的三角不等式。而且转换前后的不等式是等价的。至于究竟朝哪个方向变换，要看方便而定。
+
+\textbf{[例 6]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \frac{\sin(B+C)}{\sin B+\sin C}+\frac{\sin(C+A)}{\sin C+\sin A}+\frac{\sin(A+B)}{\sin A+\sin B} \geqslant \frac{3}{2}. \]
+
+\textbf{证明}\quad 利用正弦定理可把原不等式化为边的形式：
+\[ \frac{a}{b+c}+\frac{b}{c+a}+\frac{c}{a+b} \geqslant \frac{3}{2}. \]
+这个不等式可以借助代数基本不等式来证。
+\begin{align*}
+&\left(\frac{a}{b+c}+\frac{b}{c+a}+\frac{c}{a+b}\right)+3 \\
+&=\left(\frac{a}{b+c}+1\right)+\left(\frac{b}{c+a}+1\right)+\left(\frac{c}{a+b}+1\right) \\
+&=\frac{a+b+c}{b+c}+\frac{b+c+a}{c+a}+\frac{c+a+b}{a+b} \\
+&=(a+b+c)\left(\frac{1}{b+c}+\frac{1}{c+a}+\frac{1}{a+b}\right) \\
+&=\frac{1}{2}[(b+c)+(c+a)+(a+b)] \\
+&\quad \times\left(\frac{1}{b+c}+\frac{1}{c+a}+\frac{1}{a+b}\right) \geqslant \frac{9}{2}, \\
+\therefore\quad
+&\frac{a}{b+c}+\frac{b}{c+a}+\frac{c}{a+b} \geqslant \frac{9}{2}-3=\frac{3}{2}.
+\end{align*}
+
+\textbf{[例 7]}\quad 证明，在 $\triangle ABC$ 中，
+\[ a^{2}(-a+b+c)+b^{2}(a-b+c)+c^{2}(a+b-c) \leqslant 3abc. \]
+
+\textbf{证明}\quad
+\begin{align*}
+&a^{2}(-a+b+c)+b^{2}(a-b+c)+c^{2}(a+b-c) \\
+&\quad =a(-a^{2}+b^{2}+c^{2})+b(a^{2}-b^{2}+c^{2}) \\
+&\quad \quad +c(a^{2}+b^{2}-c^{2}) \\
+&\quad =2abc(\cos A+\cos B+\cos C).
+\end{align*}
+于是本例与 $\cos A+\cos B+\cos C \leqslant \dfrac{3}{2}$ 等价，而后者已在本节例 4 中得证了。
+
+从本例和第 30 页例 5，我们可以得出
+\[ (-a+b+c)(a-b+c)(a+b-c) \leqslant abc, \]
+即
+\[ \frac{(-a+b+c)(a-b+c)(a+b-c)}{abc} \leqslant 1, \tag{*} \]
+因为\footnote{原书此处半角公式根号内误印为 $(s-a)(s-c)$，应为 $(s-b)(s-c)$。} $-a+b+c=2s-2a$（等等），$\sin\dfrac{A}{2}=\sqrt{\dfrac{(s-a)(s-c)}{bc}}$（等等）；
+所以 (*) 式等价于
+\[ \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} \leqslant \frac{1}{8}. \]
+这就顺便得出了一个新的不等式。
+
+\zxswsub{2. 边、角的对称三角不等式}
+
+\zxswsub{（1）内角三角函数的基本对称式}
+
+类似于 $\sin A+\sin B+\sin C$，
+\[ \cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}, \]
+这种三角函数的对称式构成的不等式，用处很大。比如说，不少“关于边的不等式”就可以归结为此。这里集中作一些讨论。
+
+根据 $\sqrt[3]{abc} \leqslant \dfrac{a+b+c}{3} \leqslant \sqrt{\dfrac{a^{2}+b^{2}+c^{2}}{3}}$，
+
+首先弄清 $\sin^{2}A+\sin^{2}B+\sin^{2}C$ 的最大值是有用的。
+
+\textbf{命题 8}\quad 在 $\triangle ABC$ 中，
+\[ \sin^{2}A+\sin^{2}B+\sin^{2}C \leqslant \frac{9}{4}. \]
+等号当且仅当 $A=B=C=\dfrac{\pi}{3}$ 时成立。
+
+\textbf{证明}\quad 首先利用倍角公式降次。
+\begin{align*}
+&\sin^{2}A+\sin^{2}B+\sin^{2}C \\
+&=\frac{1-\cos 2A}{2}+\frac{1-\cos 2B}{2}+\frac{1-\cos 2C}{2} \\
+&=\frac{3}{2}-\frac{1}{2}(\cos 2A+\cos 2B+\cos 2C) \\
+&=\frac{3}{2}-\cos(A+B)\cos(A-B)-\cos^{2}C+\frac{1}{2} \\
+&=2+\cos C\cos(A-B)-\cos^{2}C \\
+&\leqslant 2+|\cos C|-\cos^{2}C \\
+&=-\left(|\cos C|-\frac{1}{2}\right)^{2}+\frac{9}{4} \leqslant \frac{9}{4}.
+\end{align*}
+
+利用这个命题，立刻可证
+
+\textbf{[例 1]}\quad 在 $\triangle ABC$ 中，有
+\begin{align*}
+&\text{(1)}\ \sin A+\sin B+\sin C \leqslant \frac{3}{2}\sqrt{3}, \\
+&\text{(2)}\ \sin A\sin B\sin C \leqslant \frac{3}{8}\sqrt{3}, \\
+&\text{(3)}\ \cos 2A+\cos 2B+\cos 2C \geqslant -\frac{3}{2}, \\
+&\text{(4)}\ \cos^{2}A+\cos^{2}B+\cos^{2}C \geqslant \frac{3}{4}, \\
+&\text{(5)}\ \cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2} \leqslant \frac{3}{8}\sqrt{3}, \\
+&\text{(6)}\ \cos A\cos B\cos C \leqslant \frac{1}{8}.
+\end{align*}
+
+\textbf{证明}\quad 因为 $\sin A$、$\sin B$、$\sin C>0$，所以可用平均不等式。
+\[ \therefore\quad \cos A\cos B\cos C \leqslant \frac{1}{8}. \]
+
+(2)～(6) 中的等号也都是仅当 $A=B=C=\dfrac{\pi}{3}$ 时取到。
+
+\textbf{[例 2]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \frac{3}{4} \leqslant \sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}<1. \]
+
+\textbf{证明}\quad
+\begin{align*}
+&\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2} \\
+&\quad =\frac{3}{2}-\frac{1}{2}(\cos A+\cos B+\cos C).
+\end{align*}
+由第 8 页例 3 与 50 页例 4，有
+\begin{gather*}
+1<\cos A+\cos B+\cos C \leqslant \frac{3}{2}, \\
+\therefore\quad \frac{3}{4} \leqslant \sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}<1.
+\end{gather*}
+
+左边等号成立的条件是 $A=B=C=\dfrac{\pi}{3}$，右边趋于 $1$ 的条件是 $A$、$B$、$C$ 中至少有一趋于零。
+
+从本例立刻可以得出
+\[ 2<\cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2} \leqslant \frac{9}{4}. \]
+
+注意，模仿例 1，由本例也可得到
+\[ \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \leqslant \sqrt{3}\sqrt{\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}}<\sqrt{3}. \]
+但上式中“$\leqslant$”里“$=$”成立的条件（$A=B=C=\dfrac{\pi}{3}$），与 $\sin^{2}\dfrac{A}{2}+\sin^{2}\dfrac{B}{2}+\sin^{2}\dfrac{C}{2}$ 趋于 $1$ 的条件（$A$、$B$、$C$ 中至少有一趋于零）不一致。如果在第 7 页例 2 中令 $m=2$，则可以得出更强的不等式：
+\[ \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2} \leqslant \frac{3}{2}\quad (<\sqrt{3}). \]
+
+\textbf{[例 3]}\quad 求证，在 $\triangle ABC$ 中，有
+\[ \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} \leqslant \frac{1}{8}. \]
+
+\textbf{证明}\quad 前面已经给出过一个证明，这里利用平均不等式证。
+\begin{align*}
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}
+&\leqslant \left(\frac{\sin\dfrac{A}{2}+\sin\dfrac{B}{2}+\sin\dfrac{C}{2}}{3}\right)^{3} \\
+&\leqslant \left(\frac{3}{2}\cdot\frac{1}{3}\right)^{3}=\frac{1}{8}.
+\end{align*}
+
+本例还可以有更简洁的证明：
+\begin{align*}
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}
+&=\frac{1}{2}\left(\cos\frac{A-B}{2}-\cos\frac{A+B}{2}\right)\sin\frac{C}{2} \\
+&\leqslant \frac{1}{2}\left(1-\sin\frac{C}{2}\right)\sin\frac{C}{2} \\
+&\leqslant \frac{1}{2}\left(\frac{1-\sin\dfrac{C}{2}+\sin\dfrac{C}{2}}{2}\right)^{2}=\frac{1}{8}.
+\end{align*}
+
+这个不等式虽不很强，但不少三角函数的对称式可以化成用 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 表示，因而有一些用处。
+
+\textbf{[例 4]}\quad 在 $\triangle ABC$ 中，证明
+\[ \cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}>2. \]
+
+\textbf{证明}\quad 因为 $A<\pi$，所以 $\dfrac{A}{4}<\dfrac{\pi}{4}$，
+\[ \therefore\ \cos\frac{A}{4}>\cos\frac{\pi}{4}=\frac{1}{\sqrt{2}},\quad \therefore\ 2\cos^{2}\frac{A}{4}>1. \]
+\[ \therefore\quad 2\sin^{2}\frac{A}{4}\left(2\cos^{2}\frac{A}{4}-1\right)>0. \]
+即
+\[ 4\sin^{2}\frac{A}{4}\cos^{2}\frac{A}{4}=\sin^{2}\frac{A}{2}>2\sin^{2}\frac{A}{4}, \]
+于是
+\begin{align*}
+&2\left(\sin^{2}\frac{A}{4}+\sin^{2}\frac{B}{4}+\sin^{2}\frac{C}{4}\right) \\
+&\quad <\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}, \\
+\therefore\quad
+&\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2} \\
+&\quad =3-2\left(\sin^{2}\frac{A}{4}+\sin^{2}\frac{B}{4}+\sin^{2}\frac{C}{4}\right) \\
+&\quad >3-\left(\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}\right)>2.
+\end{align*}
+最后一步用到了例 2 的结果。
+
+对于一些常用的三角形内角三角函数的对称式，我们把其取值范围用表格列出如下。表头的含义是：当 $x=\sin A$ 时，$\prod x=\sin A\sin B\sin C$，$\sum x=\sin A+\sin B+\sin C$，$\sum x^{2}=\sin^{2}A+\sin^{2}B+\sin^{2}C$，等等。
+
+记忆这张表（实际上是 24 个不等式）是没有意义的，重要的还是得出这些结论的方法。知道了这些对称式的取值范围，有时可以使复杂题目的解法简单一些。特别是对于一些边的对称式构成的不等式的证明有用处，这就是下面的内容。
+
+\zxswsub{（2）包含边长的各种对称式}
+
+\begin{center}
+$\triangle ABC$ 中一些三角函数对称式的值域
+\end{center}
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$x$ & $\prod x$ & $\sum x$ & $\sum x^{2}$ \\ \hline
+$\sin A$ & $\left(0,\ \dfrac{3}{8}\sqrt{3}\right]$ & $\left(0,\ \dfrac{3}{2}\sqrt{3}\right]$ & $\left(0,\ \dfrac{9}{4}\right]$ \\ \hline
+$\sin\dfrac{A}{2}$ & $\left(0,\ \dfrac{1}{8}\right]$ & $\left(1,\ \dfrac{3}{2}\right]$ & $\left[\dfrac{3}{4},\ 1\right)$ \\ \hline
+$\cos A$ & $\left(-1,\ \dfrac{1}{8}\right]$ & $\left(1,\ \dfrac{3}{2}\right]$ & $\left[\dfrac{3}{4},\ 3\right)$ \\ \hline
+$\cos\dfrac{A}{2}$ & $\left(0,\ \dfrac{3}{8}\sqrt{3}\right]$ & $\left(2,\ \dfrac{3}{2}\sqrt{3}\right]$ & $\left(2,\ \dfrac{9}{4}\right]$ \\ \hline
+\end{tabular}
+\end{zxswsmalltable}
+
+在涉及到边长的对称式 $a^{2}+b^{2}+c^{2}$，$a+b+c$，$abc$ 等的各种不等式中，往往还包含面积 $\Delta$，外接圆半径 $R$，内切圆半径 $r$，等等，因此这些不等式同时也给出了对于 $\Delta$、$R$、$r$ 等的估计。
+
+关于这类不等式，首先可以利用角的三角函数对称式作边角互换而得，其中往往要结合着使用代数不等式。
+
+\textbf{[例 5]}\quad 证明，在 $\triangle ABC$ 中，
+\begin{align*}
+&\text{(1)}\ a^{2}+b^{2}+c^{2} \leqslant 9R^{2}; \\
+&\text{(2)}\ a+b+c \leqslant 3\sqrt{3}\,R; \\
+&\text{(3)}\ (abc)^{1/3} \leqslant \sqrt{3}\,R.
+\end{align*}
+其中的等号当且仅当 $a=b=c$ 时成立。
+
+\textbf{证明}\quad 把正弦定理用在
+$\sin^{2}A+\sin^{2}B+\sin^{2}C \leqslant \dfrac{9}{4}$，
+\[ \sin A+\sin B+\sin C \leqslant \frac{3}{2}\sqrt{3},\quad \sin A\sin B\sin C \leqslant \frac{3}{8}\sqrt{3} \]
+上就可以了。证毕。
+
+\textbf{[例 6]}\quad 证明，在 $\triangle ABC$ 中，
+\begin{align*}
+&\text{(1)}\ \Delta \leqslant \frac{3}{4}\frac{abc}{\sqrt{a^{2}+b^{2}+c^{2}}}; \\
+&\text{(2)}\ \Delta \leqslant \frac{3}{4}\sqrt{3}\,\frac{abc}{a+b+c}; \\
+&\text{(3)}\ \Delta \leqslant \frac{\sqrt{3}}{4}(abc)^{2/3}.
+\end{align*}
+其中等号当且仅当 $a=b=c$ 时成立。
+
+\textbf{证明}\quad 只要用 $R=abc/4\Delta$ 代入上例，就可以了。证毕。
+
+例 5 与例 6 也可以先用 $\sin^{2}A+\sin^{2}B+\sin^{2}C \leqslant \dfrac{9}{4}$ 得出 $a^{2}+b^{2}+c^{2} \leqslant 9R^{2}$ 和 $\Delta \leqslant \dfrac{3}{4}\dfrac{abc}{\sqrt{a^{2}+b^{2}+c^{2}}}$，然后再用
+\[ \sqrt[3]{abc} \leqslant \frac{a+b+c}{3} \leqslant \sqrt{\frac{a^{2}+b^{2}+c^{2}}{3}} \tag{*} \]
+来证出其他的式子。有趣的是对例 6 中的 (3) 再用 (*) 这一行式子，就可以得出关于 $\Delta$ 的一个不断放大（因而也是不断减弱）的不等式序列：
+\begin{align*}
+\Delta &\leqslant \frac{3}{4}\frac{abc}{\sqrt{a^{2}+b^{2}+c^{2}}} \leqslant \frac{3}{4}\sqrt{3}\,\frac{abc}{a+b+c} \\
+&\leqslant \frac{\sqrt{3}}{4}(abc)^{2/3} \leqslant \frac{\sqrt{3}}{36}(a+b+c)^{2} \\
+&\leqslant \frac{\sqrt{3}}{12}(a^{2}+b^{2}+c^{2}).
+\end{align*}
+放大到最后一步就是魏岑伯克（Weitzenböck）不等式：
+\[ a^{2}+b^{2}+c^{2} \geqslant 4\sqrt{3}\,\Delta. \]
+可见这个不等式还是比较弱的。
+
+下面一个例子是关于 $r$ 与边长及 $\Delta$、$R$ 的关系的。
+
+\textbf{[例 7]}\quad 证明，在 $\triangle ABC$ 中，
+\begin{align*}
+(1)\quad r &\leqslant \frac{3}{2}\frac{abc}{\sqrt{a^{2}+b^{2}+c^{2}}(a+b+c)} \\
+&\leqslant \frac{3}{2}\sqrt{3}\,\frac{abc}{(a+b+c)^{2}} \leqslant \frac{\sqrt{3}}{2}\frac{(abc)^{2/3}}{a+b+c} \\
+&\leqslant \frac{\sqrt{3}}{18}(a+b+c) \leqslant \frac{\sqrt{a^{2}+b^{2}+c^{2}}}{6}.
+\end{align*}
+\[ \text{(2)}\quad \Delta \geqslant 3\sqrt{3}\,r^{2}. \]
+\[ \text{(3)}\quad R \geqslant 2r. \]
+等号当且仅当 $a=b=c$ 时成立。
+
+\textbf{证明}\quad (1) 用 $\Delta=sr=\dfrac{(a+b+c)r}{2}$ 代入上例不等式序列，即可得到前四个不等号。最后一个不等号是用
+\[ a+b+c \leqslant \sqrt{3}\cdot\sqrt{a^{2}+b^{2}+c^{2}} \]
+得出的。等号成立的条件是显然的。
+
+(2) 由 (1)，因为
+\[ r \leqslant \frac{\sqrt{3}}{18}(a+b+c)=\frac{\sqrt{3}}{18}\cdot\frac{2\Delta}{r}, \]
+\[ \therefore\ r^{2} \leqslant \frac{\sqrt{3}}{9}\Delta, \]
+即 $3\sqrt{3}\,r^{2} \leqslant \Delta$。
+
+(3) 由 (1) 及例 5，
+\[ r \leqslant \frac{\sqrt{3}}{18}(a+b+c) \leqslant \frac{\sqrt{3}}{18}\cdot 3\sqrt{3}\,R=\frac{R}{2}, \]
+\[ \therefore\quad R \geqslant 2r. \]
+
+由于 (1) 及例 5 等号成立的条件是 $a=b=c$，所以 (2)、(3) 等号成立的条件也是 $a=b=c$。
+
+关于这类不等式，也有一些有普遍意义的命题可用。
+
+\textbf{命题 9}\quad 在 $\triangle ABC$ 中，有
+\[ \text{(1)}\quad \lambda\mu\nu(\lambda a^{2}+\mu b^{2}+\nu c^{2}) \leqslant R^{2}(\lambda\mu+\mu\nu+\nu\lambda)^{2}; \]
+\[ \text{(2)}\quad 16\lambda\mu\nu(\lambda a^{2}+\mu b^{2}+\nu c^{2})\Delta^{2} \leqslant a^{2}b^{2}c^{2}(\lambda\mu+\mu\nu+\nu\lambda)^{2}. \]
+其中 $\lambda$、$\mu$、$\nu$ 是任意实数，当 $\lambda\mu\nu \neq 0$，$A$、$B$、$C$ 中无直角时，等号当且仅当
+\[ \mu\nu:\nu\lambda:\lambda\mu=\sin 2A:\sin 2B:\sin 2C \]
+时成立。
+
+\textbf{证明}\quad (1)
+\[ \begin{aligned}
+&(\lambda\mu+\mu\nu+\nu\lambda)^{2}-4\lambda\mu\nu(\lambda\sin^{2}A+\mu\sin^{2}B+\nu\sin^{2}C) \\
+&=\lambda^{2}\mu^{2}+\mu^{2}\nu^{2}+\nu^{2}\lambda^{2}+2\lambda^{2}\mu\nu(1-2\sin^{2}A) \\
+&\quad +2\lambda\mu^{2}\nu(1-2\sin^{2}B)+2\lambda\mu\nu^{2}(1-2\sin^{2}C) \\
+&=\lambda^{2}\mu^{2}+\mu^{2}\nu^{2}+\nu^{2}\lambda^{2}+2\lambda^{2}\mu\nu\cos 2A \\
+&\quad +2\lambda\mu^{2}\nu\cos 2B+2\lambda\mu\nu^{2}\cos 2C \\
+&=\lambda^{2}\mu^{2}+\mu^{2}\nu^{2}+\nu^{2}\lambda^{2}-2\lambda\mu\cdot\nu\lambda\cos(\pi-2A) \\
+&\quad -2\lambda\mu\cdot\mu\nu\cos(\pi-2B)-2\mu\nu\cdot\nu\lambda\cos(\pi-2C) \geqslant 0.
+\end{aligned} \tag{*} \]
+即
+\[ \lambda\mu\nu(\lambda a^{2}+\mu b^{2}+\nu c^{2}) \leqslant R^{2}(\lambda\mu+\mu\nu+\nu\lambda)^{2}. \]
+这里用到了命题 7（因为 $\pi-2A+\pi-2B+\pi-2C=\pi$）。同时又可以看出，如果令 $\lambda\mu=x$，$\mu\nu=y$，$\nu\lambda=z$，$\pi-2A=A'$，$\pi-2B=B'$，$\pi-2C=C'$，命题 9(1) 中 (*) 的成立又可推出命题 7 的成立。
+
+等号当且仅当
+\[ \begin{cases} \lambda\mu=\mu\nu\cos(\pi-2B)+\nu\lambda\cos(\pi-2A), \\ \mu\nu\sin(\pi-2B)=\nu\lambda\sin(\pi-2A), \end{cases} \]
+即
+\[ \begin{cases} \lambda\mu+\mu\nu\cos 2B+\nu\lambda\cos 2A=0, \\ \mu\nu\sin 2B=\nu\lambda\sin 2A \end{cases} \]
+时成立。
+
+当 $\lambda\mu\nu \neq 0$，$\sin 2A$，$\sin 2B$，$\sin 2C \neq 0$ 时，等号成立的条件变为
+\[ \lambda\mu:\mu\nu:\nu\lambda=\sin 2C:\sin 2A:\sin 2B. \]
+或
+\[ \frac{1}{\lambda}:\frac{1}{\mu}:\frac{1}{\nu}=\sin 2A:\sin 2B:\sin 2C. \]
+
+(2) 在 (1) 中用 $R=\dfrac{abc}{4\Delta}$ 代入，即可。
+
+\textbf{推论}\quad 在 $\triangle ABC$、$\triangle A'B'C'$ 中，有
+\[ \frac{a^{2}}{a'}+\frac{b^{2}}{b'}+\frac{c^{2}}{c'} \leqslant R^{2}\frac{(a'+b'+c')^{2}}{a'b'c'}. \]
+
+\textbf{证明}\quad 在命题 9(1) 中令 $\lambda=\dfrac{1}{a'}$，$\mu=\dfrac{1}{b'}$，$\nu=\dfrac{1}{c'}$，即可得证。当 $A$、$B$、$C$ 中无直角时，等号成立的条件变为
+\[ a':b':c'=\sin 2A:\sin 2B:\sin 2C. \]
+从这个推论可以推出不少具体的三角不等式，读者可以自行推导。也可参见《解三角形》（上海教育出版社，1981 年版，第 176 页）。
+
+\textbf{[例 8]}\quad 证明，在 $\triangle ABC$ 中，
+\[ \Delta \leqslant \frac{(abc)^{2/3}(\lambda\mu+\mu\nu+\nu\lambda)}{4\sqrt{3}\,(\lambda\mu\nu)^{2/3}}, \]
+其中 $\lambda$、$\mu$、$\nu$ 是任意正数。
+
+\textbf{证明}\quad 因为
+\[ \frac{\lambda a^{2}+\mu b^{2}+\nu c^{2}}{3} \geqslant (\lambda\mu\nu a^{2}b^{2}c^{2})^{1/3}, \]
+所以，代入命题 9(2)，有
+\begin{align*}
+\Delta
+&\leqslant \frac{abc(\lambda\mu+\mu\nu+\nu\lambda)}{4\sqrt{\lambda\mu\nu}\cdot\sqrt{3}\,(\lambda\mu\nu a^{2}b^{2}c^{2})^{1/6}} \\
+&=\frac{(abc)^{2/3}(\lambda\mu+\mu\nu+\nu\lambda)}{4\sqrt{3}\,(\lambda\mu\nu)^{2/3}}.
+\end{align*}
+
+\textbf{命题 10}\quad 在 $\triangle ABC$ 中，有
+\[ 16(\lambda\mu+\mu\nu+\nu\lambda)\Delta^{2} \leqslant (\lambda a^{2}+\mu b^{2}+\nu c^{2})^{2}, \]
+其中 $\lambda$、$\mu$、$\nu$ 是任意实数，当 $\lambda\mu\nu \neq 0$，$A$、$B$、$C$ 中无直角时，等号当且仅当
+\[ \lambda a^{2}:\mu b^{2}:\nu c^{2}=\sin 2A:\sin 2B:\sin 2C \]
+时成立。
+
+特别地，当 $\lambda$、$\mu$、$\nu>0$ 时，有 $\Delta \leqslant \dfrac{\lambda a^{2}+\mu b^{2}+\nu c^{2}}{4\sqrt{\lambda\mu+\mu\nu+\nu\lambda}}$。
+
+\textbf{证明}\quad 这个命题似乎很复杂，其实只要用熟知的配方法就可以解决。这在《几何不等式》（上海教育出版社，1980 年）一书第 49 页已经提到，这里不再重述。这里要用命题 7 给出一个证明。\footnote{原书下式第三行首三项印作 $\lambda^{2}a^{4}+\mu^{2}b^{2}+\nu^{2}c^{2}$，其中 $\mu^{2}b^{2}$、$\nu^{2}c^{2}$ 应为 $\mu^{2}b^{4}$、$\nu^{2}c^{4}$。}
+\[ \begin{aligned}
+&(\lambda a^{2}+\mu b^{2}+\nu c^{2})^{2}-16\lambda\mu\Delta^{2}-16\mu\nu\Delta^{2}-16\nu\lambda\Delta^{2} \\
+&=\lambda^{2}a^{4}+\mu^{2}b^{4}+\nu^{2}c^{4}+2\lambda\mu a^{2}b^{2} \\
+&\quad +2\mu\nu b^{2}c^{2}+2\nu\lambda c^{2}a^{2}-4\lambda\mu a^{2}b^{2}\sin^{2}C \\
+&\quad -4\mu\nu b^{2}c^{2}\sin^{2}A-4\nu\lambda c^{2}a^{2}\sin^{2}B \\
+&=\lambda^{2}a^{4}+\mu^{2}b^{2}+\nu^{2}c^{2}+2\lambda\mu a^{2}b^{2}\cos 2C \\
+&\quad +2\mu\nu b^{2}c^{2}\cos 2A+2\nu\lambda c^{2}a^{2}\cos 2B \\
+&=x^{2}+y^{2}+z^{2}-2xy\cos C' \\
+&\quad -2yz\cos A'-2zx\cos B' \geqslant 0.
+\end{aligned} \tag{*} \]
+
+其中 $x=\lambda a^{2}$，$y=\mu b^{2}$，$z=\nu c^{2}$，$A'=\pi-2A$，$B'=\pi-2B$，$C'=\pi-2C$。由于 $A'+B'+C'=\pi$，所以可用命题 7（从 (*) 这个式子显然也可推出命题 7 的成立）。从而对任意实数 $\lambda$、$\mu$、$\nu$ 都有
+\[ 16(\lambda\mu+\mu\nu+\nu\lambda)\Delta^{2} \leqslant (\lambda a^{2}+\mu b^{2}+\nu c^{2})^{2}, \]
+当 $\lambda\mu\nu \neq 0$，$A$、$B$、$C$ 中无直角时，等号当且仅当
+\[ \lambda a^{2}:\mu b^{2}:\nu c^{2}=\sin 2A:\sin 2B:\sin 2C \]
+时成立。
+
+利用正弦定理和余弦定理，可把这一条件化成仅用边表示的形式：
+\[ \lambda a^{2}:\mu b^{2}:\nu c^{2}=\sin 2A:\sin 2B:\sin 2C, \]
+即 $\lambda a\cdot 2R\sin A:\mu b\cdot 2R\sin B:\nu c\cdot 2R\sin C$
+\[ =2\sin A\cos A:2\sin B\cos B:2\sin C\cos C, \]
+于是 $\lambda a:\mu b:\nu c=\cos A:\cos B:\cos C$，
+即 $\lambda\cdot 2abc:\mu\cdot 2abc:\nu\cdot 2abc$
+\[ =2bc\cos A:2ca\cos B:2ab\cos C, \]
+即 $\lambda:\mu:\nu=(b^{2}+c^{2}-a^{2}):(c^{2}+a^{2}-b^{2}):(a^{2}+b^{2}-c^{2})$。
+
+下面一个例题涉及了 $n$ 个三角形。
+
+\textbf{[例 9]}\quad 在 $\triangle A_{i}B_{i}C_{i}$，$i=1,\ 2,\ \cdots,\ n$ 中，有
+\begin{align*}
+\text{(1)}\quad
+\prod_{i=1}^{n}a_{i}^{\alpha}+\prod_{i=1}^{n}b_{i}^{\alpha}+\prod_{i=1}^{n}c_{i}^{\alpha}
+&\geqslant 2^{n\alpha}\cdot 3^{\frac{4-n\alpha}{4}}\prod_{i=1}^{n}\Delta_{i}^{\frac{\alpha}{2}} \\
+&\geqslant 2^{n\alpha}\cdot 3^{\frac{2+n\alpha}{2}}\prod_{i=1}^{n}r_{i}^{\alpha}; \\
+\text{(2)}\quad
+a_{1}^{\alpha_{1}}a_{2}^{\alpha_{2}}+b_{1}^{\alpha_{1}}b_{2}^{\alpha_{2}}+c_{1}^{\alpha_{1}}c_{2}^{\alpha_{2}}
+&\leqslant 9\cdot 2^{\alpha_{1}+\alpha_{2}-2}R_{1}^{\alpha_{1}}R_{2}^{\alpha_{2}},\quad (\alpha_{1},\ \alpha_{2} \geqslant 1).
+\end{align*}
+
+\textbf{证明}\quad (1) 由算术平均与几何平均的关系，
+\[ \prod_{i=1}^{n}a_{i}^{\alpha}+\prod_{i=1}^{n}b_{i}^{\alpha}+\prod_{i=1}^{n}c_{i}^{\alpha} \geqslant 3\prod_{i=1}^{n}(a_{i}b_{i}c_{i})^{\alpha/3}. \]
+由于 $a_{i}b_{i}c_{i} \geqslant \left(\dfrac{4}{\sqrt{3}}\,\Delta_{i}\right)^{3/2}$，
+\begin{align*}
+\therefore\quad
+\prod_{i=1}^{n}a_{i}^{\alpha}+\prod_{i=1}^{n}b_{i}^{\alpha}+\prod_{i=1}^{n}c_{i}^{\alpha}
+&\geqslant 3\prod_{i=1}^{n}\left[\left(\frac{4}{\sqrt{3}}\,\Delta_{i}\right)^{3/2}\right]^{\alpha/3} \\
+&=2^{n\alpha}\cdot 3^{\frac{4-n\alpha}{4}}\prod_{i=1}^{n}\Delta_{i}^{\frac{\alpha}{2}}.
+\end{align*}
+
+由本节例 7(2)，有 $\Delta \geqslant 3\sqrt{3}\,r^{2}$，
+\begin{align*}
+\therefore\quad
+\prod_{i=1}^{n}a_{i}^{\alpha}+\prod_{i=1}^{n}b_{i}^{\alpha}+\prod_{i=1}^{n}c_{i}^{\alpha}
+&\geqslant 2^{n\alpha}\cdot 3^{\frac{4-n\alpha}{4}}\prod_{i=1}^{n}\Delta_{i}^{\frac{\alpha}{2}} \\
+&\geqslant 2^{n\alpha}\cdot 3^{\frac{4-n\alpha}{4}}\prod_{i=1}^{n}(3\sqrt{3}\,r_{i}^{2})^{\frac{\alpha}{2}} \\
+&=2^{n\alpha}\cdot 3^{\frac{2+n\alpha}{2}}\prod_{i=1}^{n}r_{i}^{\alpha}.
+\end{align*}
+于是 (1) 得证。
+
+(2) 由柯西不等式，有
+\begin{align*}
+&a_{1}^{\alpha_{1}}a_{2}^{\alpha_{2}}+b_{1}^{\alpha_{1}}b_{2}^{\alpha_{2}}+c_{1}^{\alpha_{1}}c_{2}^{\alpha_{2}} \\
+&\quad \leqslant (a_{1}^{2\alpha_{1}}+b_{1}^{2\alpha_{1}}+c_{1}^{2\alpha_{1}})^{\frac{1}{2}}(a_{2}^{2\alpha_{2}}+b_{2}^{2\alpha_{2}}+c_{2}^{2\alpha_{2}})^{\frac{1}{2}}.
+\end{align*}
+但
+\begin{align*}
+a_{i}^{2\alpha_{i}}+b_{i}^{2\alpha_{i}}+c_{i}^{2\alpha_{i}}
+&=(2R_{i})^{2\alpha_{i}}(\sin^{2\alpha_{i}}A_{i}+\sin^{2\alpha_{i}}B_{i}+\sin^{2\alpha_{i}}C_{i}) \\
+&\leqslant (2R_{i})^{2\alpha_{i}}(\sin^{2}A_{i}+\sin^{2}B_{i}+\sin^{2}C_{i}) \\
+&\leqslant (2R_{i})^{2\alpha_{i}}\cdot\frac{9}{4},
+\end{align*}
+\begin{align*}
+\therefore\quad
+&a_{1}^{\alpha_{1}}a_{2}^{\alpha_{2}}+b_{1}^{\alpha_{1}}b_{2}^{\alpha_{2}}+c_{1}^{\alpha_{1}}c_{2}^{\alpha_{2}} \\
+&\quad \leqslant \left[(2R_{1})^{2\alpha_{1}}\cdot\frac{9}{4}\right]^{\frac{1}{2}}\left[(2R_{2})^{2\alpha_{2}}\cdot\frac{9}{4}\right]^{\frac{1}{2}} \\
+&\quad =9\cdot 2^{\alpha_{1}+\alpha_{2}-2}R_{1}^{\alpha_{1}}R_{2}^{\alpha_{2}}.
+\end{align*}
+% <<<PART_END>>>

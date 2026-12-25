@@ -1,0 +1,735 @@
+% <<<PART_START>>> book=30 part=part_01 pdf=4-25
+\zxswsec{一、单位根的基本性质}
+
+先看一个简单而有趣的例题\footnote{如无说明，本书中字母代表复数。}：
+
+[例 1]\quad 已知 $a^2+a+1=0$，求证
+\[
+a^{1979}+\left(\frac{1}{a}\right)^{1979}=a^{2000}+\left(\frac{1}{a}\right)^{2000}.
+\]
+
+\textbf{证}\quad 从条件 $a^2+a+1=0$ 可以得到 $a^3=1$，这是因为：
+\[
+a^3=(a^3-1)+1=(a-1)(a^2+a+1)+1=1.
+\]
+所以
+\begin{align*}
+a^{1979}&=a^{3\times 659+2}=(a^3)^{659}\cdot a^2=a^2,\\
+\left(\frac{1}{a}\right)^{1979}&=\frac{1}{a^{1979}}=\frac{1}{a^2}=\frac{a}{a^3}=a,\\
+a^{2000}&=a^{3\times 666+2}=(a^3)^{666}\cdot a^2=a^2,\\
+\left(\frac{1}{a}\right)^{2000}&=\frac{1}{a^{2000}}=\frac{1}{a^2}=a.
+\end{align*}
+由此立刻得到
+\[
+a^{1979}+\left(\frac{1}{a}\right)^{1979}=a^{2000}+\left(\frac{1}{a}\right)^{2000}.
+\]
+事实上，我们不仅能证明上述等式成立，而且能把每端的值也求出来：
+\[
+a^{1979}+\left(\frac{1}{a}\right)^{1979}=a^2+a=(a^2+a+1)-1=-1.
+\]
+用类似的方法，可以解答下面这个更一般的例题：
+
+[例 2]\quad 若 $a^2+a+1=0$，$n$ 为某一自然数，求 $a^n+\left(\dfrac{1}{a}\right)^n$.
+
+\textbf{解}\quad $a^n+\left(\dfrac{1}{a}\right)^n=\begin{cases}-1, & \text{当 } n \text{ 不是 } 3 \text{ 的倍数};\\ 2 & \text{当 } n \text{ 是 } 3 \text{ 的倍数}.\end{cases}$
+
+详细的解答过程这里就不写了，请读者补出。很容易看出，解答例 2 的关键步骤，仍在于发现并利用等式
+\[
+a^3=1.
+\]
+
+不单是这两个例题，而且本书以下将要讨论的大部分的问题和练习题，都要涉及到一个如下形式的等式：
+\[
+a^n=1, \quad n \text{ 为某一自然数}.
+\]
+那么满足这个等式的 $a$ 究竟是些什么数呢？
+
+从一个角度讲，$a^n=1$ 中的 $a$ 就是 $1$ 的 $n$ 次方根。高中数学告诉我们，在复数范围里，由于
+\[
+1=\cos 0+i\sin 0,
+\]
+由复数开方法则，就得到 $1$ 的 $n$ 次方根为
+\[
+\varepsilon_k=\cos\frac{2k\pi}{n}+i\sin\frac{2k\pi}{n}.\tag{1}
+\]
+其中 $k$ 为任意的整数。在本书中，$\varepsilon_k$ 始终取这个含义。当 $k$ 取 $0,1,\cdots,n-1$ 时 $\varepsilon_k$ 有 $n$ 个各不相同的值，而当 $k$ 取其他数值时，$\varepsilon_k$ 就要和 $\varepsilon_0,\varepsilon_1,\cdots,\varepsilon_{n-1}$ 中的一个相同，这从“正弦和余弦都是周期为 $2\pi$ 的周期函数”不难证得，通常 $1$ 的任何一个 $n$ 次方根又叫 $n$ 次单位根或单位根，上述结果就是说：$n$ 次单位根有并且只有 $n$ 个不同的值，为
+\[
+\varepsilon_0,\ \varepsilon_1,\ \varepsilon_2,\ \cdots,\ \varepsilon_{n-1}.
+\]
+我们特别注意到 $\varepsilon_0=1$.
+
+从另一个角度讲，$n$ 次单位根又是方程
+\[
+x^n-1=0\tag{2}
+\]
+的根。或者说，$\varepsilon_0,\varepsilon_1,\cdots,\varepsilon_{n-1}$ 是方程 (2) 的 $n$ 个不同的（也是全部的）根。更进一步，由于
+\[
+x^n-1=(x-1)(x^{n-1}+x^{n-2}+\cdots+x+1),
+\]
+所以 $\varepsilon_1,\varepsilon_2,\cdots,\varepsilon_{n-1}$ 恰是方程
+\[
+x^{n-1}+x^{n-2}+\cdots+x+1=0
+\]
+的全部根。由此，我们立刻可以得到
+\begin{gather*}
+x^n-1=(x-1)(x-\varepsilon_1)(x-\varepsilon_2)\cdots(x-\varepsilon_{n-1}),\tag{3}\\
+x^{n-1}+x^{n-2}+\cdots+x+1=(x-\varepsilon_1)(x-\varepsilon_2)\cdots(x-\varepsilon_{n-1}).\tag{4}
+\end{gather*}
+
+为了使读者对单位根有些感性知识，我们先具体地讨论一下 $n=3$ 的情况。
+
+[例 3]\quad 三次单位根
+\begin{align*}
+\varepsilon_0&=1,\\
+\varepsilon_1&=\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}=-\frac{1}{2}+\frac{\sqrt{3}}{2}i,\\
+\varepsilon_2&=\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}=-\frac{1}{2}-\frac{\sqrt{3}}{2}i.
+\end{align*}
+习惯上，对三次单位根常用 $\omega$ 来记 $\varepsilon_1$，这时，
+\begin{align*}
+\omega^2=\varepsilon_1^2&=\left(-\frac{1}{2}+\frac{\sqrt{3}}{2}i\right)^2=\frac{1}{4}-\frac{\sqrt{3}}{2}i-\frac{3}{4}\\
+&=-\frac{1}{2}-\frac{\sqrt{3}}{2}i=\varepsilon_2,
+\end{align*}
+因此恰有 $\varepsilon_2=\omega^2$。本书中以后总以 $1,\omega,\omega^2$ 记三次单位根。再明确一下，
+\[
+\omega=-\frac{1}{2}+\frac{\sqrt{3}}{2}i,\quad \omega^2=-\frac{1}{2}-\frac{\sqrt{3}}{2}i.
+\]
+我们现在来罗列一下三次单位根的性质：
+
+(1) 三次单位根的模都是 $1$，即
+\[
+|1|=|\omega|=|\omega^2|=1.
+\]
+
+(2) $1,\omega,\omega^2$ 是 $x^3-1=0$ 的根，而 $\omega,\omega^2$ 又是 $x^2+x+1=0$ 的根，由根和系数的关系，立刻得
+\[
+1+\omega+\omega^2=0 \quad \text{或} \quad \omega+\omega^2=-1.
+\]
+读者现在可以想一想，在例 1、例 2 中怎么会想到 $a^3=1$ 的？
+
+(3) 不仅 $\varepsilon_1^2=\varepsilon_2$，而且 $\varepsilon_2^2=\varepsilon_1$。事实上
+\[
+\varepsilon_2^2=(\omega^2)^2=\omega^3\cdot\omega=\omega=\varepsilon_1.
+\]
+这说明，如果我们规定 $\varepsilon_2=\omega$，那就有 $\varepsilon_1=\omega^2$，而三次单位根仍然是 $1,\omega,\omega^2$ 这样的形式。但本书中为了使 $\omega,\omega^2$ 的几何意义更确定，总规定 $\varepsilon_1=\omega$。
+
+\zxswfig{0.28}{figures/part01_p007_fig1_v3.png}{图 1}
+
+(4) 在复数平面上标出三次单位根时，它们恰恰把一个半径为 $1$ 的圆——单位圆三等分（图 1），而且其中的一个分点是 $(1,0)$。
+
+(5) $\overline{\omega}=\omega^2$，$\overline{\omega^2}=\omega$。
+
+这从 $\omega,\omega^2$ 的值和图 1 上都很容易看出。
+
+(6) $1^n+\omega^n+(\omega^2)^n=\begin{cases}3, & \text{当 } n \text{ 是 } 3 \text{ 的倍数时};\\ 0, & \text{当 } n \text{ 不是 } 3 \text{ 的倍数时}.\end{cases}$
+
+设 $r$ 是 $n$ 除以 $3$ 的余数，即 $n=3q+r$，$0\leqslant r<3$。则有
+\begin{align*}
+1^n+\omega^n+(\omega^2)^n&=(1^3)^m\cdot 1^r+(\omega^3)^m\cdot\omega^r+(\omega^3)^{2m}\cdot\omega^{2r}\\
+&=1+\omega^r+\omega^{2r},
+\end{align*}
+而当 $n$ 是 $3$ 的倍数时余数 $r=0$，当 $n$ 不是 $3$ 的倍数时余数 $r=1$ 或 $r=2$，用 $r$ 的这些值代入后立刻可以算得。
+
+现在我们来介绍 $n$ 次单位根的性质，读者可以看出上面罗列的性质不过是 $n=3$ 时的特例。
+
+\textbf{性质 1}\quad $n$ 次单位根的模是 $1$，即
+\[
+|\varepsilon_k|=1,\quad k \text{ 为任意整数}.
+\]
+\textbf{证}\quad 从 $\varepsilon_k$ 的表示式 (1) 中立刻可得。
+
+这个性质还说明，$n$ 次单位根都不是 $0$。
+
+\textbf{性质 2}\quad 两个 $n$ 次单位根 $\varepsilon_j,\varepsilon_k$ 的乘积仍然是一个 $n$ 次单位根，具体地，有
+\[
+\varepsilon_j\cdot\varepsilon_k=\varepsilon_{j+k}.\tag{5}
+\]
+其中 $j,k$ 是任意整数。
+
+\textbf{证}\quad 由 (1) 式和复数乘法法则，得
+\begin{align*}
+\varepsilon_j\cdot\varepsilon_k&=\left(\cos\frac{2j\pi}{n}+i\sin\frac{2j\pi}{n}\right)\cdot\left(\cos\frac{2k\pi}{n}+i\sin\frac{2k\pi}{n}\right)\\
+&=\cos\frac{2(j+k)\pi}{n}+i\sin\frac{2(j+k)\pi}{n}=\varepsilon_{j+k}.
+\end{align*}
+这是单位根的一个非常重要而基本的性质，由此可以得出一系列有用的推论。
+
+\textbf{推论 1}\quad $(\varepsilon_j)^{-1}=\varepsilon_{-j}$。
+
+\textbf{证}\quad 根据复数中负指数的定义，$(\varepsilon_j)^{-1}=\dfrac{1}{\varepsilon_j}$，但
+\begin{align*}
+\varepsilon_j\cdot\varepsilon_{-j}&=\varepsilon_{j+(-j)}=\varepsilon_0=1,\quad \varepsilon_j\neq 0,\\
+\therefore\quad (\varepsilon_j)^{-1}&=\frac{1}{\varepsilon_j}=\varepsilon_{-j}.
+\end{align*}
+
+\textbf{推论 2}\quad 对任何整数 $m$，有
+\[
+(\varepsilon_k)^m=\varepsilon_{mk}.
+\]
+\textbf{证}\quad 分三种情况讨论：
+
+i) 当 $m$ 是正整数时，取 $m$ 个 $\varepsilon_k$ 连乘并利用 (5) 式，即得
+\[
+(\varepsilon_k)^m=\varepsilon_{mk}.
+\]
+
+ii) 当 $m=0$ 时，注意到非零复数的零指数的意义，有
+\[
+(\varepsilon_k)^0=1=\varepsilon_0.
+\]
+结论也成立。
+
+iii) 当 $m$ 是负整数时，$-m$ 就是正整数，从而
+\[
+(\varepsilon_j)^m=\frac{1}{(\varepsilon_j)^{-m}}=\frac{1}{\varepsilon_{-mj}}=\varepsilon_{mj}.
+\]
+
+\textbf{推论 3}\quad 若 $k$ 除以 $n$ 的余数为 $r$，则
+\[
+\varepsilon_k=\varepsilon_r.
+\]
+由此立刻可得 $\varepsilon_k=\varepsilon_l$ 的充分必要条件是 $k$ 与 $l$ 除以 $n$ 后余数相同，或者说 $k$ 与 $l$ 的差是 $n$ 的倍数。
+
+\textbf{证}\quad 由题设，$k=nq+r$，其中 $q$ 是整数，$0\leqslant r<n-1$\footnote{原书此处印为 $0\leqslant r<n-1$，按余数定义通常写作 $0\leqslant r<n$（或 $0\leqslant r\leqslant n-1$），这里照原书保留。}。那么
+\[
+\varepsilon_k=\varepsilon_{nq+r}=\varepsilon_{nq}\cdot\varepsilon_r=(\varepsilon_q)^n\cdot\varepsilon_r=\varepsilon_r.
+\]
+其中 $(\varepsilon_q)^n=1$ 是因为 $\varepsilon_q$ 也是 $n$ 次单位根。
+
+作为这条性质的特例，我们得到：$\varepsilon_k=1$ 的充分必要条件是 $r=0$，即 $k$ 是 $n$ 的倍数。
+
+由于余数只可能是 $0,1,\cdots,n-1$ 这 $n$ 个，我们再次肯定了任何 $n$ 次单位根的值只有
+\[
+\varepsilon_0,\ \varepsilon_1,\ \cdots,\ \varepsilon_{n-1}\tag{6}
+\]
+这 $n$ 个不同的值。为了叙述的方便，以后凡说到“所有 $n$ 次单位根”，就是指 $n$ 个互不相等的 $n$ 次单位根，特别地，它们可以用 (6) 式作为代表。
+
+\textbf{推论 4}\quad 任何一个单位根都可以写成 $\varepsilon_1$ 的幂，具体地说，
+\[
+\varepsilon_k=(\varepsilon_1)^k.
+\]
+这是推论 2 的明显结果。
+
+现在问，所有 $n$ 次单位根中，除了 $\varepsilon_1$ 外，还有没有另一个单位根 $\varepsilon_l$，能使得任何一个单位根都是 $\varepsilon_l$ 的幂？
+
+这是可能有的。以三次单位根为例，除了 $\varepsilon_1$ 能使
+\[
+\omega=\varepsilon_1,\quad \omega^2=(\varepsilon_1)^2,\quad 1=(\varepsilon_1)^3
+\]
+外，$\varepsilon_2$ 也有这样的性质，因为
+\[
+\varepsilon_2=\varepsilon_2,\quad \varepsilon_1=\omega=\omega^4=(\varepsilon_2)^2,\quad 1=(\varepsilon_2)^3.
+\]
+有这种性质的 $n$ 次单位根，称为是 $n$ 次本原单位根，简称为 $n$ 次原根或原根。
+
+$n$ 次单位根中除 $\varepsilon_1$ 外哪些是原根？这一点放在第七节中介绍。
+
+从这个推论我们知道，所有 $n$ 次单位根还可以写成
+\[
+\varepsilon_1,\ \varepsilon_1^2,\ \cdots,\ \varepsilon_1^{n-1},\ \varepsilon_1^n\ (=\varepsilon_0=1).\tag{7}
+\]
+
+\textbf{推论 5}\quad 一个 $n$ 次单位根的共轭也是一个 $n$ 次单位根，具体地说，
+\[
+\overline{\varepsilon}_k=\varepsilon_{n-k}.
+\]
+\textbf{证}\quad 由复数性质 $z\cdot\bar{z}=|z|^2$ 和 $|\varepsilon_k|=1$，得
+\[
+\overline{\varepsilon}_k=\frac{|\varepsilon_k|^2}{\varepsilon_k}=\frac{1}{\varepsilon_k}=\varepsilon_{-k}=\varepsilon_{n-k}.
+\]
+最后一个等号是因为 $-k$ 和 $n-k$ 的差是 $n$。
+
+从证明过程中我们看到单位根的倒数还可写成其共轭：
+\[
+\frac{1}{\varepsilon_k}=\overline{\varepsilon}_k.
+\]
+这个推论说明，所有虚的 $n$ 次单位根都成对共轭。
+
+\textbf{推论 6}\quad 对任何整数 $k,l$，有
+\[
+(\varepsilon_k)^l=(\varepsilon_l)^k.
+\]
+\textbf{证}\quad $(\varepsilon_k)^l=\varepsilon_{kl}=(\varepsilon_l)^k$。
+
+\textbf{性质 3}\quad 设 $m$ 是整数，则
+\[
+1+\varepsilon_1^m+\varepsilon_2^m+\cdots+\varepsilon_{n-1}^m=\begin{cases}n, & \text{当 } m \text{ 是 } n \text{ 的倍数时};\\ 0, & \text{当 } m \text{ 不是 } n \text{ 的倍数时}.\end{cases}
+\]
+
+\textbf{证}\quad 当 $m$ 是 $n$ 的倍数时，$(\varepsilon_k)^m=1$ 对任何 $k$ 都成立，故
+\[
+1+\varepsilon_1^m+\varepsilon_2^m+\cdots+\varepsilon_{n-1}^m=n.
+\]
+当 $m$ 不是 $n$ 的倍数时，$(\varepsilon_1)^m=\varepsilon_m\neq 1$，故
+\begin{align*}
+&1+\varepsilon_1^m+\varepsilon_2^m+\cdots+\varepsilon_{n-1}^m=1+\varepsilon_1^m+(\varepsilon_1^2)^m+\cdots+(\varepsilon_1^{n-1})^m\\
+={}&1+\varepsilon_1^m+(\varepsilon_1^m)^2+\cdots+(\varepsilon_1^m)^{n-1}\\
+={}&\frac{1-(\varepsilon_1^m)^n}{1-\varepsilon_1^m}=\frac{1-(\varepsilon_1^n)^m}{1-\varepsilon_1^m}=\frac{1-1}{1-\varepsilon_1^m}=0.
+\end{align*}
+
+\textbf{推论 1}\quad 全部单位根的和为 $0$，即
+\[
+1+\varepsilon_1+\varepsilon_2+\cdots+\varepsilon_{n-1}=0.
+\]
+\textbf{证}\quad 这是性质 3 中 $m=1$ 的特例。又从全部 $n$ 次单位根是 $x^n-1=0$ 的根并结合根与系数的关系也可证明这个推论。
+
+\textbf{推论 2}\quad 设 $n$ 次单位根 $\varepsilon_k\neq 1$，则
+\[
+1+\varepsilon_k+(\varepsilon_k)^2+\cdots+(\varepsilon_k)^{n-1}=0
+\]
+\textbf{证}\quad 由于 $\varepsilon_k\neq 1$，故 $k$ 不是 $n$ 的倍数，利用性质 2 的推论 6 和性质 3，有
+\begin{align*}
+&1+\varepsilon_k+(\varepsilon_k)^2+\cdots+(\varepsilon_k)^{n-1}\\
+={}&1+(\varepsilon_1)^k+(\varepsilon_2)^k+\cdots+(\varepsilon_{n-1})^k=0.
+\end{align*}
+
+\textbf{性质 4}\quad 全部单位根正好把复平面上的单位圆 $n$ 等分，即构成了外接圆半径为 $1$ 的正 $n$ 边形顶点，并且一个分点或顶点是 $(1,0)$。
+
+高中数学课本中已有这一性质的证明，这里从略。
+
+现在我们继续研究一些习题：
+
+[例 4]\quad 求五次单位根。
+
+\textbf{解}\quad 可以证明（见书末练习题 1）：
+\[
+\sin 18^\circ=\frac{\sqrt{5}-1}{4},
+\]
+所以
+\begin{align*}
+\cos\frac{2\pi}{5}&=\cos 72^\circ=\sin 18^\circ=\frac{\sqrt{5}-1}{4},\\
+\sin\frac{2\pi}{5}&=\sqrt{1-\cos^2\frac{2\pi}{5}}=\frac{1}{4}\sqrt{10+2\sqrt{5}}.
+\end{align*}
+由此得到
+\begin{align*}
+\varepsilon_0&=1,\\
+\varepsilon_1&=\frac{\sqrt{5}-1}{4}+\frac{1}{4}\sqrt{10+2\sqrt{5}}i.
+\end{align*}
+由性质 2 推论 4，得到
+\begin{align*}
+\varepsilon_2&=\left(\frac{\sqrt{5}-1}{4}+\frac{1}{4}\sqrt{10+2\sqrt{5}}i\right)^2\\
+&=-\frac{\sqrt{5}+1}{4}+\frac{1}{4}\sqrt{10-2\sqrt{5}}i.
+\end{align*}
+再利用性质 2 推论 5，又得到
+\begin{align*}
+\varepsilon_3&=\overline{\varepsilon}_2=-\frac{\sqrt{5}+1}{4}-\frac{1}{4}\sqrt{10-2\sqrt{5}}i,\\
+\varepsilon_4&=\overline{\varepsilon}_1=\frac{\sqrt{5}-1}{4}-\frac{1}{4}\sqrt{10+2\sqrt{5}}i.
+\end{align*}
+
+[例 5]\quad 求六次单位根。
+
+\textbf{解}\quad $\varepsilon_0=1$,
+\begin{align*}
+\varepsilon_1&=\cos\frac{2\pi}{6}+i\sin\frac{2\pi}{6}=\frac{1}{2}+\frac{\sqrt{3}}{2}i,\\
+\varepsilon_2&=\cos\frac{4\pi}{6}+i\sin\frac{4\pi}{6}=-\frac{1}{2}+\frac{\sqrt{3}}{2}i=\omega,\\
+\varepsilon_3&=\cos\frac{6\pi}{6}+i\sin\frac{6\pi}{6}=-1,\\
+\varepsilon_4&=\cos\frac{8\pi}{6}+i\sin\frac{8\pi}{6}=-\frac{1}{2}-\frac{\sqrt{3}}{2}i=\omega^2,\\
+\varepsilon_5&=\cos\frac{10\pi}{6}+i\sin\frac{10\pi}{6}=\frac{1}{2}-i\frac{\sqrt{3}}{2}.
+\end{align*}
+
+读者可以验证一下对五、六次单位根来说，是否满足单位根的诸性质。
+
+[例 6]\quad 求
+\[
+1+C_n^3+C_n^6+C_n^9+\cdots+C_n^{3l-3}+C_n^{3l}.
+\]
+其中 $3l$ 是不大于 $n$ 的最大的 $3$ 的倍数。
+
+\textbf{分析}\quad 这道题目就是要从组合数的序列
+\[
+C_n^0,\ C_n^1,\ C_n^2,\ C_n^3,\ \cdots,\ C_n^{n-1},\ C_n^n
+\]
+中，从第一个开始，每隔两个取出一个求和。
+
+回忆一下我们熟知的
+\[
+C_n^0+C_n^2+C_n^4+\cdots=2^{n-1}
+\]
+是怎样求出的。一种求法是，在
+\[
+C_n^0+C_n^1x+C_n^2 x+\cdots+C_n^n x^n=(1+x)^n
+\]
+中\footnote{上一行展开式右端第二项原书印作 $C_n^2 x$，系漏印指数 $2$，应为 $C_n^2 x^2$；本式照原书保留原样。}，分别令 $x=+1,-1$（注意这也就是二次单位根），然后相加，得
+\begin{align*}
+&2C_n^0+C_n^1[1+(-1)]+C_n^2[1^2+(-1)^2]+C_n^3[1^3+(-1)^3]\\
+&\quad+\cdots+C_n^n[1^n+(-1)^n]=(1+1)^n+(1-1)^n,
+\end{align*}
+等号左边逢奇项为 $0$，逢偶项方括号中为 $2$，故
+\begin{align*}
+2(C_n^0+C_n^2+C_n^4+\cdots)&=2^n\\
+\text{故}\quad C_n^0+C_n^2+C_n^4+\cdots&=2^{n-1}.
+\end{align*}
+根据性质 3，三次单位根有性质：
+\[
+1+\omega^m+(\omega^2)^m=\begin{cases}3, & \text{当 } m \text{ 是 } 3 \text{ 的倍数时};\\ 0, & \text{当 } m \text{ 不是 } 3 \text{ 的倍数时}.\end{cases}
+\]
+恰好能用于本题。
+
+\textbf{证}\quad 在
+\[
+C_n^0+C_n^1 x+C_n^2 x^2+C_n^3 x^3+\cdots+C_n^n x^n=(1+x)^n
+\]
+中，分别令 $x=1,\omega,\omega^2$，然后相加，得
+\begin{align*}
+&3C_n^0+(1+\omega+\omega^2)C_n^1+[1^2+\omega^2+(\omega^2)^2]C_n^2\\
+&\quad+[1^3+\omega^3+(\omega^2)^3]C_n^3+\cdots+[1^n+\omega^n+(\omega^2)^n]C_n^n\\
+={}&(1+1)^n+(1+\omega)^n+(1+\omega^2)^n.
+\end{align*}
+由于性质 3，左边的系数恰恰是从第一项起隔两项为 $3$，其余为 $0$，故
+\[
+3C_n^0+3C_n^3+3C_n^6+\cdots+3C_n^{3l}=2^n+(-\omega^2)^n+(-\omega)^n.
+\]
+即
+\begin{align*}
+&C_n^0+C_n^3+C_n^6+\cdots+C_n^{3l}=\frac{1}{3}\left[2^n+(-\omega^2)^n+(-\omega)^n\right]\\
+={}&\frac{1}{3}\left[2^n+\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)^n+\left(\cos\frac{-\pi}{3}+i\sin\frac{-\pi}{3}\right)^n\right]\\
+={}&\frac{1}{3}\left(2^n+2\cos\frac{n\pi}{3}\right).
+\end{align*}
+
+\zxswsec{二、单位根与整除性}
+
+设 $f(x)$ 和 $p(x)$ 是两个已知的多项式，并且假定可找到第三个多项式 $q(x)$，使得
+\[
+f(x)=p(x)\cdot q(x).\tag{1}
+\]
+如果这三个多项式 $f(x),p(x)$ 和 $q(x)$ 的系数都是整数，就说在整系数范围内 $f(x)$ 被 $p(x)$ 整除，或者说 $p(x)$ 是 $f(x)$ 的因式。
+
+类似地，如果 (1) 式中多项式 $f(x)$，\zxswerrata{$v(x)$}{原书此处印为 $v(x)$，应为 $p(x)$} 和 $q(x)$ 的系数都是有理数，就说在有理系数范围内 $f(x)$ 被 $p(x)$ 整除，而如果 (1) 式中三个多项式 $f(x)$，$p(x)$ 和 $q(x)$ 的系数都是实数，或者都是复数，则相应地说在实系数范围内或在复系数范围内 $f(x)$ 被 $p(x)$ 整除。
+
+中学数学里常见的系数允许范围，不外乎整数、有理数、实数和复数四种情形，其中尤以整系数多项式的整除性问题最为常见。
+
+[例 1]\quad 若
+\[
+f(x)=x^2-1,\quad p(x)=2x+2,
+\]
+则 $f(x)$ 和 $p(x)$ 都是整系数多项式。但在整系数范围内，$f(x)$ 却不能被 $p(x)$ 整除，因为虽然我们可写出形如 (1) 式的等式
+\[
+x^2-1=(2x+2)\left(\frac{1}{2}x-\frac{1}{2}\right),
+\]
+但是右端第二个多项式 $\dfrac{1}{2}x-\dfrac{1}{2}$ 的系数已不是整数了。
+
+如果扩大讨论范围，把 $x^2-1$ 和 $2x+2$ 都看成有理系数多项式，则在有理系数范围内，多项式 $x^2-1$ 又能被 $2x+2$ 整除了。
+
+例 1 表明，整除性与系数允许范围有很大关系。给定了两个多项式 $f(x)$ 和 $p(x)$，即使能找到第三个多项式 $q(x)$，使 (1) 式成立，仍不能贸然断定 $f(x)$ 被 $p(x)$ 整除，还要看三个多项式 $f(x)$，$p(x)$ 和 $q(x)$ 的系数是否都在我们研究的范围之内。其中，$f(x)$ 和 $p(x)$ 既然是已知多项式，它们的系数当然都应该包括在允许范围之内，因而关键就在于考察多项式 $q(x)$ 的系数是否仍属于允许范围了。但是由 (1) 式知道，$q(x)$ 的系数可由 $f(x)$ 的系数和 $p(x)$ 的系数决定，所以为了使检查系数范围的这一步手续得到简化，我们考虑下面的问题：
+
+设多项式 $f(x)$ 和 $p(x)$ 的系数都属于同一允许范围，并且知道存在某个多项式 $q(x)$，使
+\[
+f(x)=p(x)\cdot q(x),
+\]
+问在什么条件下，$q(x)$ 的系数也属于这一允许范围？
+
+为了讨论这个问题，设两已知多项式为
+\begin{gather*}
+f(x)=f_0 x^m+f_1 x^{m-1}+\cdots+f_{m-1} x+f_m,\tag{2}\\
+p(x)=p_0 x^n+p_1 x^{n-1}+\cdots+p_{n-1} x+p_n,\tag{3}
+\end{gather*}
+它们的系数 $f_0,f_1,\cdots,f_m$，$p_0,p_1,\cdots,p_n$ 都属于某一允许范围，并且
+\[
+p_0\neq 0,\quad m\geqslant n.
+\]
+又设
+\[
+q(x)=q_0 x^{m-n}+q_1 x^{m-n-1}+\cdots+q_{m-n-1} x+q_{m-n},\tag{4}
+\]
+并且乘积 $p(x)\cdot q(x)$ 恒等于 $f(x)$。将 (3) 式右端和 (4) 式右端的表达式相乘，展开后合并同类项，并与 (2) 式右端比较对应项的系数，得到：
+\begin{align*}
+&f_0=p_0 q_0,\\
+&f_1=p_0 q_1+p_1 q_0,\\
+&f_2=p_0 q_2+p_1 q_1+p_2 q_2,\\
+&\cdots\cdots,\\
+&f_k=p_0 q_k+p_1 q_{k-1}+\cdots+p_{k-1} q_1+p_k q_0,\\
+&\cdots\cdots,\\
+&f_{m-n}=p_0 q_{m-n}+p_1 q_{m-n-1}+\cdots+p_{m-n} q_0\\
+&\cdots\cdots,
+\end{align*}
+其中当 $l>n$ 时 $p_l=0$。
+
+由于 $p_0\neq 0$，前 $m-n+1$ 个等式可改写成
+\begin{align*}
+&q_0=f_0\div p_0,\\
+&q_1=(f_1-p_1 q_0)\div p_0,\\
+&q_2=(f_2-p_1 q_1-p_2 q_0)\div p_0,\\
+&\cdots\cdots,\\
+&q_{m-n}=(f_{m-n}-p_1 q_{m-n-1}-\cdots-p_{m-n} q_0)\div p_0.
+\end{align*}
+这就是说，从所得到的一连串等式，可由已知多项式 $f(x)$ 和 $p(x)$ 的系数顺次求出多项式 $q(x)$ 的各个系数 $q_0,q_1,\cdots,q_{m-n}$，并且在计算过程中只用到加、减、乘、除四则运算，而且每次作为除数的总是同一个非零系数 $p_0$。由于复数间进行四则运算的结果仍得到复数，而实数进行四则运算的结果仍得到实数，有理数四则运算的结果仍得到有理数，这样就得到下面的结论：
+
+设多项式 $f(x)$ 等于多项式 $p(x)$ 与 $q(x)$ 的乘积，那末：
+
+(1) 若 $f(x)$ 和 $p(x)$ 的系数都是复数，则 $q(x)$ 的系数也是复数；
+
+(2) 若 $f(x)$ 和 $p(x)$ 的系数都是实数，则 $q(x)$ 的系数也是实数；
+
+(3) 若 $f(x)$ 和 $p(x)$ 的系数都是有理数，则 $q(x)$ 的系数也是有理数。
+
+进而，如果 $p_0$ 等于 $1$，那末在求 $q(x)$ 的各项系数时只须进行加、减、乘三种运算，而从若干整数进行加、减、乘的结果仍得到整数，所以又得到一个结论：
+
+(4) 设多项式 $f(x)$ 等于 $p(x)$ 与 $q(x)$ 的乘积，并且多项式 $f(x)$ 和 $p(x)$ 的系数都是整数，$p(x)$ 的最高次项系数 $p_0$ 等于 $1$，则多项式 $q(x)$ 的系数也都是整数。
+
+在一个多项式中，次数最高的项叫做首项，$p_0$ 就是多项式 $p(x)$ 的首项的系数。
+
+利用这些结论和术语，并且回顾前面关于多项式整除性的定义，可得到一个较方便的判别法如下：
+
+\textbf{法则 1}\quad 设 $f(x)$ 和 $p(x)$ 是两个已知的多项式，并设存在第三个多项式 $q(x)$，使得
+\[
+f(x)=p(x)\cdot q(x),
+\]
+那末在这样的条件下，有：
+
+1) 若已知多项式 $f(x)$ 和 $p(x)$ 的系数都是复数，则在复系数范围内 $f(x)$ 被 $p(x)$ 整除；
+
+2) 若 $f(x)$ 和 $p(x)$ 的系数都是实数，则在实系数范围内 $f(x)$ 被 $p(x)$ 整除；
+
+3) 若 $f(x)$ 和 $p(x)$ 的系数都是有理数，则在有理系数范围内 $f(x)$ 被 $p(x)$ 整除；
+
+4) 若 $f(x)$ 和 $p(x)$ 的系数都是整数，并且 $p(x)$ 的首项系数是 $1$，则在整系数范围内 $f(x)$ 被 $p(x)$ 整除。
+
+根据这个法则，在讨论多项式整除性的问题时，在什么数的范围内整除，除了必须有 $q(x)$ 使 $f(x)=p(x)\cdot q(x)$ 之外，$q(x)$ 的系数范围完全由已知多项式 $f(x)$ 和 $p(x)$ 的系数所属范围决定。因而我们在下面讨论整除性问题时，一般不再强调系数允许范围。
+
+中学里我们学过一个著名的定理：
+
+\textbf{余数定理}\quad 多项式 $f(x)$ 被 $x-a$ 除，所得的余数等于 $f(a)$。
+
+从余数定理立刻推出
+
+\textbf{法则 2}\quad 为了使多项式 $f(x)$ 被 $x-a$ 整除，必须且只须 $f(a)=0$。
+
+注意，由于这里除式 $x-a$ 的首项系数为 $1$，所以法则 2 对于整系数、有理系数、实系数和复系数四种不同情形都适用。
+
+从法则 2 可推得
+
+\textbf{法则 3}\quad 若多项式 $f(x)$ 满足条件
+\[
+f(a)=f(b)=0,\quad a\neq b,
+\]
+则 $f(x)$ 被 $x^2-(a+b)x+ab$ 整除。
+
+\textbf{证}\quad 从 $f(a)=0$，知 $f(x)$ 被 $x-a$ 整除，即存在多项式 $q(x)$，使
+\[f(x)=(x-a)q(x).\]
+因而
+\[(b-a)q(b)=f(b)=0.\]
+但 $b\neq a$，故 $q(b)=0$。由此知 $q(x)$ 被 $x-b$ 整除，即存在多项式 $s(x)$，使
+\[
+q(x)=(x-b)s(x).
+\]
+这样就得到
+\begin{align*}
+f(x)&=[(x-a)(x-b)]s(x)\\
+&=[x^2-(a+b)x+ab]s(x),
+\end{align*}
+所以 $f(x)$ 被 $x^2-(a+b)x+ab$ 整除。
+
+推论 1\quad 若实系数多项式 $f(x)$ 满足等式 $f(\alpha+\beta i)=0$，其中 $\alpha$ 和 $\beta$ 是实数且 $\beta\neq 0$，则 $f(x)$ 被 $x^2-2\alpha x+(\alpha^2+\beta^2)$ 整除。
+
+\textbf{证}\quad 由于 $f(x)$ 是实系数多项式，中学课本中指出，从条件
+\[f(\alpha+\beta i)=0,\]
+可得
+\[f(\alpha-\beta i)=0.\]
+因 $\beta\neq 0$，得 $\alpha+\beta i\neq\alpha-\beta i$。应用法则 3，就得到所需证明的结论。
+
+推论 1 的如下特例特别有用：
+
+推论 2\quad 若整系数多项式 $f(x)$ 满足条件
+\[
+f(\omega)=0,\quad \omega=-\frac{1}{2}+i\frac{\sqrt{3}}{2},
+\]
+则 $f(x)$ 被 $x^2+x+1$ 整除。
+
+注意，根据本节法则 1 可知，法则 3 对于复系数、实系数、有理系数和整系数四种范围内的整除性问题都适用。推论 1 的作用在于借助虚数论证实系数范围内的整除性问题，而推论 2 则更进一步借助三次虚单位根 $\omega$ 讨论整系数范围内的整除性问题。
+
+仿照法则 3，可证明下面的
+
+\textbf{法则 4}\quad 若多项式 $f(x)$ 满足条件
+\[
+f(a_1)=f(a_2)=\cdots=f(a_n)=0,
+\]
+并且数 $a_1,a_2,\cdots,a_n$ 互不相等，则 $f(x)$ 被乘积 $(x-a_1)(x-a_2)\cdots(x-a_n)$ 整除。
+
+由于
+\[
+x^{n-1}+x^{n-2}+\cdots+x+1=(x-\varepsilon_1)(x-\varepsilon_2)\cdots(x-\varepsilon_{n-1}),
+\]
+其中 $\varepsilon_1,\varepsilon_2,\cdots,\varepsilon_{n-1}$ 是除 $1$ 之外的全部 $n$ 次单位根，并且注意 $n$ 次虚单位根成对共轭，立刻得到
+
+推论\quad 设 $\varepsilon_k$ 是 $n$ 次单位根，若整系数多项式 $f(x)$ 满足一组等式
+\[
+f(\varepsilon_k)=0,\quad \text{其中 } k \text{ 取 }
+\begin{cases}1,2,\cdots,\dfrac{n}{2}, & \text{当 } n \text{ 为偶数};\\[4pt]
+1,2,\cdots,\dfrac{n-1}{2}, & \text{当 } n \text{ 为奇数},\end{cases}
+\]
+则 $f(x)$ 被 $x^{n-1}+x^{n-2}+\cdots+x+1$ 整除。
+
+这个推论的作用在于借助 $n$ 次复单位根研究整系数范围内的多项式整除性问题。尽管讨论过程中出现复数，但因已知多项式 $f(x)$ 是整系数的，并且除式 $x^{n-1}+x^{n-2}+\cdots+x+1$ 是首项系数为 $1$ 的整系数多项式，所以由法则 1，可保证商式仍为整系数多项式。
+
+[例 2]\quad 设
+\[
+f(x)=x^{3m+1}+x^{3n+2}+1,
+\]
+其中 $m$ 和 $n$ 是任意整数。求证 $f(x)$ 被 $x^2+x+1$ 整除。
+
+\textbf{证}\quad $f(\omega)=\omega^{3m+1}+\omega^{3n+2}+1=\omega+\omega^2+1=0$，所以由法则 3 的推论 2，知道 $f(x)$ 被 $x^2+x+1$ 整除。
+
+[例 3]\quad 设 $n$ 为任意自然数，并且
+\[
+f(x)=x^{n+2}+(x+1)^{2n+1}.
+\]
+求证对于任意整数 $k$，$f(k)$ 是 $k^2+k+1$ 的倍数。
+
+\textbf{证}\quad
+\begin{align*}
+f(\omega)&=\omega^{n+2}+(\omega+1)^{2n+1}\\
+&=\omega^{n+2}+(-\omega^2)^{2n+1}\\
+&=\omega^{n+2}\cdot\omega^{3n}-\omega^{4n+2}=0,
+\end{align*}
+可知 $f(x)$ 被 $x^2+x+1$ 整除，其商式为 $x$ 的整系数多项式。因而对于任意整数 $k$，$f(k)$ 是 $k^2+k+1$ 的整数倍。
+
+[例 4]\quad 求 $x^{1001}-1$ 被 $x^4+x^3+2x^2+x+1$ 除得的余式。
+
+\textbf{解}\quad 记
+\begin{align*}
+x^{1001}-1&=f(x),\\
+x^4+x^3+2x^2+x+1&=p(x),
+\end{align*}
+并且设
+\[
+f(x)=p(x)\cdot q(x)+r(x),\tag{1}
+\]
+这里 $q(x)$ 是 $f(x)$ 被 $p(x)$ 除得的商式，$r(x)$ 是余式。由于除式 $p(x)$ 是四次多项式，所以 $r(x)$ 是最多三次的多项式。因而可设
+\[
+r(x)=ax^3+bx^2+cx+d,\tag{2}
+\]
+其中 $a,b,c,d$ 是待定的实系数。由于
+\[
+p(x)=(x^2+1)(x^2+x+1),
+\]
+得到
+\[
+p(i)=p(\omega)=0,\tag{3}
+\]
+因而从 (1) 式和 (3) 式得到
+\[
+f(i)=r(i),\quad f(\omega)=r(\omega).\tag{4}
+\]
+但
+\begin{align*}
+f(i)&=i^{1001}-1=i-1,\\
+r(i)&=-ai-b+ci+d;
+\end{align*}
+\begin{align*}
+f(\omega)&=\omega^{999+2}-1=\omega^2-1=-\frac{3}{2}-i\frac{\sqrt{3}}{2},\\
+r(\omega)&=a+b\omega^2+c\omega+d\\
+&=a+d-\frac{b}{2}-\frac{c}{2}+i\left(\frac{c\sqrt{3}}{2}-\frac{b\sqrt{3}}{2}\right),
+\end{align*}
+所以代入 (4) 式后分离实部和虚部，得到
+\[
+\begin{cases}
+d-b=-1,\\
+c-a=1;\\
+a+d-\dfrac{b}{2}-\dfrac{c}{2}=-\dfrac{3}{2},\\[6pt]
+\dfrac{c\sqrt{3}}{2}-\dfrac{b\sqrt{3}}{2}=-\dfrac{\sqrt{3}}{2}.
+\end{cases}
+\]
+由此容易解出
+\[
+a=-1,\quad b=1,\quad c=d=0,
+\]
+即余式为 $r(x)=-x^3+x^2$。
+
+[例 5]\quad 设 $P(x),Q(x)$ 和 $R(x)$ 和 $S(x)$ 都是多项式，满足条件
+\begin{align*}
+&P(x^5)+xQ(x^5)+x^2R(x^5)\\
+&\quad=(x^4+x^3+x^2+x+1)S(x),\tag{1}
+\end{align*}
+求证 $x-1$ 是 $P(x)$ 的因式。
+
+本题是 1976 年美国第五届中学数学竞赛的一条试题。这里介绍两种证法。
+
+\textbf{证法 1}\quad 由于 $P(x),Q(x)$ 和 $R(x)$ 都是多项式，所以从问题的条件推出 $S(x)$ 也是多项式。令
+\begin{align*}
+P(x)&=p_0+p_1x+p_2x^2+\cdots+p_mx^m,\\
+S(x)&=s_0+s_1x+s_2x^2+\cdots+s_nx^n.
+\end{align*}
+这里要注意，$P(x^5)$ 的各项的次数都具有 $5k$ 的形状，$k$ 是非负整数。而 $xQ(x^5)$ 各项的次数具有 $5k+1$ 的形状，$x^2R(x^5)$ 各项次数则为 $5k+2$ 形。因而，在 (1) 式左端，次数具有 $5k-1$ 形状的各项都是 $0$。再从右端计算 $5k-1$ 次方项的系数，由于它们都是 $0$，得到
+\[
+s_{5k-1}+s_{5k-2}+s_{5k-3}+s_{5k-4}+s_{5k-5}=0.\tag{2}
+\]
+另一方面，比较 (1) 式两边 $5k$ 次方项的系数，有
+\begin{gather*}
+p_0=s_0,\tag{3}\\
+p_k=s_{5k}+s_{5k-1}+s_{5k-2}+s_{5k-3}+s_{5k-4}.\quad (k\geqslant 1)\tag{4}
+\end{gather*}
+从 (2) 式和 (4) 式得到
+\[
+p_k=s_{5k}-s_{5k-5}.\quad (k\geqslant 1)\tag{5}
+\]
+现在我们来证明 $s_{5m}=0$，用反证法。因为当 $k>m$ 时 $p_k=0$，故 $p_{m+1}=p_{m+2}=\cdots=p_{m+h}=0$ 对任何 $h$ 都成立，所以
+\begin{align*}
+0&=p_{m+1}+p_{m+2}+\cdots+p_{m+h}=s_{5m+5}-s_{5m}+s_{5m+10}\\
+&\quad -s_{5m+5}+\cdots+s_{5m+5h}-s_{5m+5(h-1)}=s_{5m+5h}-s_{5m}.
+\end{align*}
+如果 $s_{5m}\neq 0$，则有对任何 $h$，$s_{5m+5h}\neq 0$，这与 $S(x)$ 是多项式，并有一个最高项相矛盾，故 $s_{5m}=0$。
+
+这样一来，由 $s_{5m}=0$ 就得到
+\begin{align*}
+P(x)&=s_0+(s_5-s_0)x+(s_{10}-s_5)x^2\\
+&\quad +\cdots+(s_{5m-5}-s_{5m-10})x^{m-1}-s_{5m-5}x^m,
+\end{align*}
+即 $P(x)=-(x-1)(s_0+s_5x+s_{10}x^2+\cdots+s_{5m-5}x^{m-1})$，所以 $x-1$ 是 $P(x)$ 的因式。
+
+\textbf{证法 2}\quad 设 $\varepsilon_k$ 是五次虚单位根，则
+\begin{gather*}
+(\varepsilon_k)^5=1,\quad (\varepsilon_k)^2=\varepsilon_{2k},\\
+(\varepsilon_k)^4+(\varepsilon_k)^3+(\varepsilon_k)^2+\varepsilon_k+1=0.
+\end{gather*}
+在问题的条件 (1) 中，将 $x$ 以值 $\varepsilon_k$ 代入，得
+\[
+P(1)+\varepsilon_k Q(1)+\varepsilon_{2k} R(1)=0.
+\]
+顺次取 $k=1,2$，并以五次单位根 $\varepsilon_1,\varepsilon_2$ 的值代入（见第一节
+例 4），并且分别考虑实部和虚部，就得到四个方程：
+\begin{gather*}
+P(1)+\frac{\sqrt{5}-1}{4}Q(1)-\frac{\sqrt{5}+1}{4}R(1)=0,\\
+P(1)-\frac{\sqrt{5}+1}{4}Q(1)+\frac{\sqrt{5}-1}{4}R(1)=0,\\
+\frac{1}{4}\sqrt{10+2\sqrt{5}}Q(1)+\frac{1}{4}\sqrt{10-2\sqrt{5}}R(1)=0,\\
+\frac{1}{4}\sqrt{10-2\sqrt{5}}Q(1)-\frac{1}{4}\sqrt{10+2\sqrt{5}}R(1)=0.
+\end{gather*}
+从中不难解出
+\[
+P(1)=Q(1)=R(1)=0.\tag{6}
+\]
+所以从余数定理知道 $P(x)$ 被 $x-1$ 整除，证完。
+
+从上面的证明过程，还得到一个意外的收获：从 (6) 式可知，$Q(x)$ 和 $R(x)$ 也含有 $x-1$ 的因式。因而，本题利用单位根来解，不但过程比较简洁，而且可以一举证明三个多项式 $P(x),Q(x)$ 和 $R(x)$ 都含 $x-1$ 的因式，从而 $S(x)$ 也含有 $(x-1)$ 的因子了，这就改进了原题结论。
+
+例 5 还可推广。我们先分析一下解法 1。因为根据问题条件中给出的等式 (1)，其右端 $5k-1$ 次方的项和 $5k-2$ 次方的项都应等于零。但在解法 1 中，只用到 $5k-1$ 次方的各项为零，没有用到 $5k-2$ 次方各项为零的条件。这就说明，在等式 (1) 的左端还可再添一项 $x^3T(x^5)$，其中 $T(x)$ 为某一多项式。因而，原题可推广为下面的
+
+[例 6]\quad 设 $P(x),Q(x),R(x)$ 和 $T(x)$ 是多项式，满足条件
+\[
+\begin{aligned}
+&P(x^5)+xQ(x^5)+x^2R(x^5)+x^3T(x^5)\\
+&\quad=(x^4+x^3+x^2+x+1)S(x),
+\end{aligned}
+\]
+求证 $x-1$ 是 $P(x)$ 的因式。
+
+\textbf{证法 1}\quad 几乎逐字逐句重复例 5 的证法 1，略去。
+
+\textbf{证法 2}\quad 在问题的条件中，令 $x=\varepsilon_k$，这里 $\varepsilon_k$ 是五次虚单位根，得到
+\[
+P(1)+\varepsilon_k Q(1)+\varepsilon_{2k} R(1)+\varepsilon_{3k} T(1)=0.
+\]
+取 $k=1,2$，并以第一节例 4 中的值代入，再分离实部和虚部，得到
+\begin{align*}
+&P(1)+\frac{\sqrt{5}-1}{4}Q(1)-\frac{\sqrt{5}+1}{4}R(1)\\
+&\quad-\frac{\sqrt{5}+1}{4}T(1)=0,\\
+&P(1)-\frac{\sqrt{5}+1}{4}Q(1)+\frac{\sqrt{5}-1}{4}R(1)\\
+&\quad+\frac{\sqrt{5}-1}{4}T(1)=0,\\
+&\frac{\sqrt{10+2\sqrt{5}}}{4}Q(1)+\frac{\sqrt{10-2\sqrt{5}}}{4}R(1)\\
+&\quad-\frac{\sqrt{10-2\sqrt{5}}}{4}T(1)=0,\\
+&\frac{\sqrt{10-2\sqrt{5}}}{4}Q(1)-\frac{\sqrt{10+2\sqrt{5}}}{4}R(1)\\
+&\quad+\frac{\sqrt{10+2\sqrt{5}}}{4}T(1)=0.
+\end{align*}
+由此得到
+\[
+P(1)=Q(1)=R(1)=T(1)=0.
+\]
+所以从余数定理知道，$x-1$ 是 $P(x)$ 的因式，同时也是 $Q(x),R(x)$ 和 $T(x)$ 的因式。
+% <<<PART_END>>>

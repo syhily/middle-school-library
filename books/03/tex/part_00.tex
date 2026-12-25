@@ -1,0 +1,115 @@
+% PART_START_P1
+\definecolor{zxswTwoBG}{HTML}{163A5F}
+\definecolor{zxswTwoDeep}{HTML}{0E2640}
+\definecolor{zxswTwoAmber}{HTML}{F2C14E}
+\definecolor{zxswTwoCoral}{HTML}{E76F51}
+\definecolor{zxswTwoTeal}{HTML}{3BB0A5}
+\definecolor{zxswTwoCream}{HTML}{FBF6E9}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1mm,y=1mm]
+      \fill[zxswTwoBG] (0,0) rectangle (130,184);
+      \fill[zxswTwoDeep] (0,0) rectangle (130,28);
+
+      % 圆规大圆弧背景意象（呼应原书封面圆规弧线）
+      \begin{scope}[shift={(8mm,138mm)}]
+        \foreach \r in {46,52,58,64} {
+          \draw[zxswTwoCream,opacity=0.13,line width=2.2mm]
+            (-28:\r mm) arc[start angle=-28,end angle=82,radius=\r mm];
+        }
+        \draw[zxswTwoAmber,opacity=0.22,line width=0.8pt]
+          (-20:70mm) arc[start angle=-20,end angle=70,radius=70mm];
+      \end{scope}
+
+      % 顶部丛书名与饰线
+      \draw[zxswTwoAmber,line width=0.6pt] (10,170) -- (37,170);
+      \draw[zxswTwoAmber,line width=0.6pt] (93,170) -- (120,170);
+      \node[text=zxswTwoCream,font=\heiti\fontsize{11bp}{14bp}\selectfont] at (65,170)
+        {中\quad 学\quad 生\quad 文\quad 库};
+
+      % 同底等高面积相等示意（同一底边 AB 与平行线 l 上的两个三角形）
+      \fill[zxswTwoAmber,opacity=0.88] (28,100) -- (88,100) -- (48,134) -- cycle;
+      \fill[zxswTwoCoral,opacity=0.80] (28,100) -- (88,100) -- (80,134) -- cycle;
+      \draw[zxswTwoCream,line width=0.9pt] (28,100) -- (48,134) -- (88,100);
+      \draw[zxswTwoCream,line width=0.9pt] (28,100) -- (80,134) -- (88,100);
+      \draw[zxswTwoCream,line width=0.9pt] (14,100) -- (116,100);
+      \draw[zxswTwoAmber,dashed,line width=0.8pt] (14,134) -- (114,134);
+
+      \draw[zxswTwoDeep,line width=0.7pt] (48,134) -- (48,100);
+      \draw[zxswTwoDeep,line width=0.7pt] (80,134) -- (80,100);
+      \draw[zxswTwoCream,line width=0.6pt] (48,103) -- (51,103) -- (51,100);
+      \draw[zxswTwoCream,line width=0.6pt] (80,103) -- (83,103) -- (83,100);
+
+      % 圆弧（扇形面积意象）
+      \begin{scope}[shift={(28mm,100mm)}]
+        \draw[zxswTwoTeal,line width=1.4pt]
+          (10.5:68.4mm) arc[start angle=10.5,end angle=55,radius=68.4mm];
+      \end{scope}
+
+      \node[text=zxswTwoCream,font=\fontsize{10bp}{12bp}\selectfont] at (26,95.5) {$A$};
+      \node[text=zxswTwoCream,font=\fontsize{10bp}{12bp}\selectfont] at (90,95.5) {$B$};
+      \node[text=zxswTwoAmber,font=\fontsize{10bp}{12bp}\selectfont] at (45,139.5) {$P_1$};
+      \node[text=zxswTwoAmber,font=\fontsize{10bp}{12bp}\selectfont] at (83,139.5) {$P_2$};
+      \node[text=zxswTwoAmber,font=\fontsize{10bp}{12bp}\selectfont] at (118,134) {$l$};
+
+      % 书名
+      \node[text=zxswTwoCream,font=\heiti\bfseries\fontsize{32bp}{38bp}\selectfont] at (65,82)
+        {面积关系};
+      \node[text=zxswTwoCream,font=\heiti\bfseries\fontsize{32bp}{38bp}\selectfont] at (65,68)
+        {帮你解题};
+      \draw[zxswTwoAmber,line width=1pt] (45,57.5) -- (85,57.5);
+      \fill[zxswTwoAmber] (65,57.5) circle[radius=1.1mm];
+
+      % 作者与出版社
+      \node[text=zxswTwoCream,font=\zhsong\fontsize{12bp}{16bp}\selectfont] at (65,47)
+        {张　景　中};
+      \node[text=zxswTwoCream,font=\heiti\fontsize{10.5bp}{14bp}\selectfont] at (65,14)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+\end{titlepage}
+
+\makezxswtitlepage{面积关系帮你解题}{张\quad 景\quad 中}{上海教育出版社}
+
+\thispagestyle{empty}%
+\vspace*{\fill}
+\begin{center}
+  \begin{minipage}{0.92\textwidth}
+    \centering
+    {\fontsize{8.5bp}{14bp}\selectfont
+      责任编辑　冯\quad 赞\par
+      封面设计　周培莉\par}
+    \vspace{16bp}
+    {\color{zxswrule}\hrule height 0.6pt}
+    \vspace{10bp}
+    {\heiti\fontsize{9bp}{14bp}\selectfont 中学生文库　面积关系帮你解题\par}
+    \vspace{4bp}
+    {\fontsize{8.5bp}{14bp}\selectfont
+      张景中\par
+      上海教育出版社出版\par
+      （上海永福路123号）\par
+      江苏溧阳印刷厂印刷　新华书店上海发行所发行\par
+      开本 $787\times1092$ $1/32$　印张 $3.75$　字数 $77{,}000$\par
+      1982年12月第1版　1986年8月第4次印刷\par
+      印数 $87{,}601$—$127{,}600$ 本\par}
+    \vspace{10bp}
+    {\color{zxswrule}\hrule height 0.6pt}
+    \vspace{8bp}
+    {\fontsize{8.5bp}{14bp}\selectfont
+      统一书号：$7150\cdot2813$\qquad 定价：$0.46$元\par}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+\newpage
+
+\zxswfrontmatter
+
+\zxswfrontsec{内\quad 容\quad 提\quad 要}
+
+本书利用面积公式揭示平面图形数量关系的特点，系统地介绍了用面积关系来证明平面图形中的相等、不等、成比例、共点线、共线点等初等几何性质，以及用面积关系作几何图形等问题。书中介绍的证明方法比较简便，有的较为巧妙，颇有启发性，对开扩学生解题思路有一定的帮助。本书在这基础上还初步介绍了带号面积和面积坐标知识，将面积与解析几何联系起来，以适当地扩展学生的数学知识。
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P6

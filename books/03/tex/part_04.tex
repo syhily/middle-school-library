@@ -1,0 +1,553 @@
+% <<<PART_START>>> book=02 part=part_04 pdf=80-105
+\def\zxswbsPartIV{\overline{S}}
+\def\zxswbtPartIV{\overline{\triangle}}
+\def\zxswdaPartIV{\measuredangle}
+\def\zxswfigPartIV#1#2#3{\par\addvspace{6bp plus 2bp}\begin{center}\begin{minipage}{\linewidth}\centering\includegraphics[width=#1\linewidth]{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\end{center}\addvspace{4bp plus 2bp}\par}
+式》、蔡宗熹著《等周问题》等。
+
+\zxswsub{练习题十一}
+
+1. 已知点 $G$ 是 $\triangle ABC$ 的重心，过 $G$ 点作直线分别交三角形的边 $AB$、$AC$ 于 $E$、$F$。求证：$EG \leqslant 2GF$。
+
+2. 求证：如果四面体的各个二面角都为锐角，那末这六个二面角的余弦的几何平均值不超过 $\dfrac{1}{3}$。
+
+3. (1) 如果锐角 $\alpha$、$\beta$、$\gamma$ 的和为 $90^{\circ}$。求证：
+\[\sin\alpha + \sin\beta + \sin\gamma \geqslant 1.\]
+
+(2) 如果锐角 $\alpha$、$\beta$、$\gamma$ 满足 $\alpha + \beta - \gamma = 90^{\circ}$。求证：
+\[\sin\alpha + \sin\beta - \sin\gamma \geqslant 1.\]
+
+4. 在正 $\triangle ABC$ 内任取一点 $P$，自 $P$ 向 $\triangle ABC$ 三边作垂线 $PD$、$PE$、$PF$，$D$、$E$、$F$ 为垂足，$Q$ 为平面上任一点。求证：
+\[QD + QE + QF \geqslant PD + PE + PF,\]
+等号当且仅当 $P$、$Q$ 重合时成立。
+
+5. $\triangle ABC$ 是正三角形，$P$ 为平面上任一点，求证：$PA + PB \geqslant PC$。在什么情况下等式成立？
+
+6. 凸四边形 $ABCD$ 对角线 $AC$、$BD$ 相交于 $O$，如果 $\triangle ADO \geqslant S$，$\triangle BCO \geqslant S$，求证：$\triangle ABO + \triangle CDO \geqslant 2S$。
+
+7. 在凸四边形 $ABCD$ 中，求证：
+\[\frac{AB + CD}{2} \cdot \frac{BC + AD}{2} \geqslant \frac{1}{2} AC \cdot BD.\]
+
+8. 求证：对任意 $\triangle ABC$ 有 $a^{2} + b^{2} + c^{2} \geqslant 4\sqrt{3} \cdot \triangle ABC$。
+
+9. 在 $\triangle ABC$ 内任取一点 $P$，由 $P$ 向三边作垂线，垂线的长为 $p$、$q$、$r$；又点 $P$ 到三顶点的距离为 $x$、$y$、$z$。求证：
+\[(1)\quad pqr \leqslant \frac{1}{8}xyz, \qquad (2)\quad pqr \leqslant \frac{\sqrt{3}}{72}abc.\]
+
+10. 已知 $a_{1} \geqslant a_{2} \geqslant \cdots \geqslant a_{n}$；$a_{1} + a_{2} + \cdots + a_{n} = 300$；而 $a_{1}^{2} + a_{2}^{2} + \cdots + a_{n}^{2} \geqslant 10000$。求证：$a_{1} + a_{2} + a_{3} > 100$。
+
+11. $\triangle ABC$ 外接圆半径为 $R$，内切圆半径为 $r$。求证：
+\[2r \leqslant R, \quad \text{或} \quad r \leqslant \frac{2}{3}(\sin A \cdot \sin B \cdot \sin C)^{\frac{2}{3}} R.\]
+
+12. $\triangle ABC$ 外接圆半径为 $R$，求证：$a^{2} + b^{2} + c^{2} \leqslant 9R^{2}$。
+
+\zxswsec{十三、几个著名定理的面积证法}
+
+这一节，我们来证明三个与不等式有关的著名定理。有趣的是，这三个定理在证明过程中都用到了面积关系。
+
+第一个与史坦纳（Steiner）问题有关。所谓史坦纳问题是这样的：有 $A$、$B$、$C$ 三个村庄，各村庄的小学生人数分别为 $a$、$b$、$c$，把学校建在什么地方，才能使所有学生所走的路程总和最短？即：给了平面上三个点，如何在三点所在的平面上选取点 $P$，使 $aPA + bPB + cPC$ 取得最小值？
+
+容易证明，$P$ 点在 $\triangle ABC$ 的外部是一定不行的。下面的定理告诉我们，应当如何在 $\triangle ABC$ 之内选择点 $P$。
+
+\textbf{[例 1]}\quad \textbf{史坦纳（Steiner）定理}\quad 设点 $M$ 是 $\triangle ABC$ 内一点，使
+\[\frac{\sin\angle BMC}{a} = \frac{\sin\angle CMA}{b} = \frac{\sin\angle AMB}{c},\]
+又设 $P$ 为 $\triangle ABC$ 内任一点。求证：
+\[aPA + bPB + cPC \geqslant aMA + bMB + cMC.\]
+其等号仅当 $P$ 与 $M$ 重合时成立。
+
+\textbf{证明}\quad 如图 51，过 $A$、$B$、$C$ 分别作 $MA$、$MB$、$MC$ 之垂线。设三垂线构成了三角形 $DEF$，那末
+\[\sin D = \sin\angle BMC, \quad \sin E = \sin\angle CMA, \quad \sin F = \sin\angle AMB.\]
+由正弦定理和题设的比例式，得
+
+\[\frac{EF}{a} = \frac{DF}{b} = \frac{DE}{c} = k.\quad (k > 0)\]
+
+\zxswfigPartIV{0.32}{figures/p0083_398_090.png}{图 51}
+
+由面积公式，得
+\[\begin{aligned}
+\triangle DEF &= \triangle FME + \triangle FMD + \triangle DME \\
+&= \frac{1}{2}(EF \cdot MA + FD \cdot MB + DE \cdot MC) \\
+&= \frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
+\end{aligned}\]
+
+另一方面有
+\[\begin{aligned}
+&\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
+&\quad = \frac{1}{2}(EF \cdot PA + FD \cdot PB + DE \cdot PC) \\
+&\quad \geqslant \triangle PEF + \triangle PDF + \triangle PDE = \triangle DEF. \\
+\therefore\quad &\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
+&\quad \geqslant \frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
+\end{aligned}\]
+
+想要等号成立，显然，必须有 $EF \perp PA$、$FD \perp PB$、$DE \perp PC$ 同时成立，也就是 $P$ 点与 $M$ 点必须重合。
+
+读者容易发现，假设 $P$ 点在 $\triangle ABC$ 内的条件是多余的。
+也就是说：$P$ 是平面上任意一点时，所证的不等式仍然成立。不过要细致地进行讨论。
+
+另外，满足题设条件的 $M$ 是否一定在 $\triangle ABC$ 内存在呢？显然不见得。因为，如果这样的 $M$ 存在，一定有一个非退化三角形，它的三边分别为 $a$、$b$、$c$。这样 $a$、$b$、$c$ 三个数中任一个必须小于另两个之和。如果不然，例如：$a \geqslant b + c$，这时，它的解就是把学校设在学生最多的那个村庄。想一想，为什么？
+
+另外，即使存在 $\triangle DEF$，使它的三边分别与 $a$、$b$、$c$ 成比例，显然还应当有
+\[\angle AMB > \angle ACB, \quad \angle CMA > \angle CBA, \quad \angle BMC > \angle BAC;\]
+也就是说，$\triangle DEF$ 的三个角 $D$、$E$、$F$ 和 $\triangle ABC$ 的三个角 $A$、$B$、$C$ 之间还应当有（位置如图 51）
+\[E + F > A, \quad D + F > B, \quad D + E > C.\]
+如果不然，当 $E + F \leqslant A$ 时，学校应设在 $A$ 处，等等。这些，这里不再细细讨论了。
+
+取 $a = b = c$ 的特例，所得的 $M$ 点显然应当满足 $\angle AMB = \angle BMC = \angle CMA = 120^{\circ}$。这样的点 $M$ 到 $A$、$B$、$C$ 三点距离之和最小，$M$ 叫做 $\triangle ABC$ 的费马点。有趣的是：如果分别在 $\triangle ABC$ 三边上向外作正三角形 $\triangle BCL$、$\triangle CAM$、$\triangle ABN$，则 $LA$、$MB$、$NC$ 三直线恰好交于 $\triangle ABC$ 的费马点 $M$。这一点，请读者参考练习题九第 10 题自己加以思考\footnote{关于这种特例的另一种证法还可参看 1978 年全国数学竞赛陕西省的题的题解。}。
+
+\textbf{[例 2]}\quad 光线由 $A$ 到 $B$，在介质分界面 $l$ 上折射。设 $C$ 为 $l$ 上一点，直线 $AC$、$BC$ 与 $l$ 所夹锐角分别为 $\theta_{1}$、$\theta_{2}$，又设 $C'$ 是 $l$ 上另一点。求证：当 $v_{1}$、$v_{2}$（光线在两种不同介质中的速度）满足
+\[v_{1} : v_{2} = \cos\theta_{1} : \cos\theta_{2}\]
+时，必有
+\[\frac{AC'}{v_{1}} + \frac{BC'}{v_{2}} > \frac{AC}{v_{1}} + \frac{BC}{v_{2}}.\]
+
+所要证的不等式的物理意义是：光线按折射定律运行时，所费时间最少。因而，如果我们承认了费马（Fermat）的光行最速原理，由这一数学命题，便可推出光的折射律。
+
+有趣的是：这个数学命题的提出，虽然已有三百多年了。但直到近代，还有好几位数学家，认为用初等几何或初等三角方法（即不用微积分）来证明它是很困难的。其实不然，人们后来发现这个命题的初等证法相当多，而且最早可追溯到 1690 年惠更斯（Huygens）的证法。有兴趣的读者可参看《初等数学论丛》（3）上，铁铮的文章。下面提供一个应用面积关系的证法。
+
+\zxswfigPartIV{0.36}{figures/p0085_563_552.png}{图 52}
+
+\textbf{证明}\quad 设 $B^{*}$ 是 $B$ 点关于 $l$ 的对称点（图 52），
+\[B^{*}C = BC, \quad B^{*}C' = BC'.\]
+过 $A$、$B^{*}$ 分别作 $CA$、$CB^{*}$ 的垂线，顺次交 $l$ 于 $E$、$D$；两直线交于 $F$。在 $\triangle DEF$ 中，
+\[\begin{aligned}
+&EF \cdot C'A + DF \cdot C'B^{*} > 2(\triangle C'EF + \triangle C'DF) \\
+&\quad = 2\triangle DEF = 2(\triangle CEF + \triangle CDF) \\
+&\quad = EF \cdot CA + DF \cdot CB^{*}.
+\end{aligned}\]
+
+由正弦定理，得
+\[\frac{EF}{DF} = \frac{\sin\angle FDE}{\sin\angle FED} = \frac{\cos\theta_{2}}{\cos\theta_{1}} = \frac{v_{2}}{v_{1}},\]
+\[\therefore\quad v_{2} \cdot AC' + v_{1} \cdot B^{*}C' > v_{2} \cdot AC + v_{1} \cdot B^{*}C.\]
+两端除以 $v_{1}v_{2}$，并以 $BC'$、$BC$ 代替 $B^{*}C'$、$B^{*}C$，即得所要证的不等式。$\qquad \square$
+
+第三个例子，是托勒密不等式。
+
+\zxswfigPartIV{0.32}{figures/p0086_122_233.png}{图 53}
+
+\textbf{[例 3]}\quad 如图 53，设 $ABCD$ 是凸四边形，求证：
+\[AC \cdot BD \leqslant AB \cdot CD + AD \cdot BC,\]
+等号当且仅当 $A$、$B$、$C$、$D$ 共圆时成立。
+
+\textbf{证明}\quad 等式成立的情形，我们在第八节已证明过了，这里，我们用面积关系再给出一个证明。
+
+作 $\triangle ABD$ 的外接圆 $\odot O$，不妨设 $C$ 不在圆外（否则可换作 $\triangle ABC$ 的外接圆，$D$ 不在圆外）。连结 $AC$，并延长交 $\overset{\frown}{BD}$ 于 $C^{*}$。过 $C^{*}$ 作直径 $A^{*}C^{*}$，作直线 $A^{*}B$、$A^{*}D$，又过 $C^{*}$ 作直线平行于 $AA^{*}$ 分别交直线 $A^{*}B$、$A^{*}D$ 于 $D^{*}$、$B^{*}$。于是
+\[\angle BAD = \angle B^{*}A^{*}D^{*}, \quad \angle D^{*} = \angle AA^{*}B = \angle ADB,\]
+\[\therefore\quad \triangle ABD \backsim \triangle A^{*}B^{*}D^{*}.\]
+\[A^{*}B^{*} = kAB, \quad A^{*}D^{*} = kAD, \quad B^{*}D^{*} = kBD,\]
+而且 $AC^{*}$ 等于 $\triangle A^{*}B^{*}D^{*}$ 在 $B^{*}D^{*}$ 上的高。因而
+\[\begin{aligned}
+BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*} + \triangle A^{*}C^{*}B^{*}) \\
+&= 2\triangle A^{*}B^{*}D^{*} = AC^{*} \cdot B^{*}D^{*}.
+\end{aligned}\]
+\[\therefore\quad BC^{*} \cdot AD + DC^{*} \cdot AB = AC^{*} \cdot BD.\]
+
+由此可见，如果 $A$、$B$、$C$、$D$ 共圆，即 $C$ 与 $C^{*}$ 重合时，所要证的不等式等号成立。
+
+如果 $C$ 与 $C^{*}$ 不重合，那末 $BC$、$DC$ 不都垂直于 $A^{*}D^{*}$、$A^{*}B^{*}$，因而
+\[\begin{aligned}
+&BC \cdot A^{*}D^{*} + CD \cdot A^{*}B^{*} + CC^{*} \cdot B^{*}D^{*} \\
+&\quad > 2(\triangle A^{*}D^{*}C + \triangle A^{*}B^{*}C + \triangle B^{*}D^{*}C) \\
+&\quad = 2\triangle A^{*}B^{*}D^{*} = AC^{*} \cdot B^{*}D^{*}. \\
+\therefore\quad &BC \cdot A^{*}D^{*} + CD \cdot A^{*}B^{*} > (AC^{*} - CC^{*}) \cdot B^{*}D^{*} \\
+&\hspace{7em} = AC \cdot B^{*}D^{*}.
+\end{aligned}\]
+再以 $A^{*}B^{*} = kAB$ 等代入，即得所要证的不等式；当 $A$、$B$、$C$、$D$ 共圆时，等号成立。$\qquad \square$
+
+附带提一句，托勒密不等式对任意四边形也成立。其它情形，略加讨论，就可化为凸四边形的情形，这里从略。
+
+\zxswsec{十四、带号面积和面积坐标}
+
+前面提到的面积，都是正的，但如果引进了带负号的面积，有时更为方便。
+
+按通常的约定，一个简单多边形的面积的正负，依照所规定的边界“走向”而定：如果指定边界走向为逆时针方向，那末面积为正；如果边界走向为顺时针方向，那末面积为负。至于边界的走向，可以在图上用箭头表示，也可以用顶点的排列顺序表明（图 54）。
+
+\zxswfigPartIV{0.76}{figures/part04_p088_fig54.png}{图 54}
+
+以后，为了区别带号与不带号面积，我们在表示面积的符号上划一横线，以表示带号面积。如
+\[\begin{aligned}
+\zxswbsPartIV_{ABCD} &= -\zxswbsPartIV_{DCBA}, \\
+\zxswbtPartIV ABC &= -\zxswbtPartIV BAC,
+\end{aligned}\]
+等等。
+
+采用带号面积，可以更为简洁地表达一些几何事实。例如，凸四边形 $ABCD$ 的面积，等于 $\triangle ABD$ 与 $\triangle BCD$ 面积的和，可表达为 $S_{ABCD} = \triangle ABD + \triangle BCD$；如果 $C$ 点在 $\triangle ABD$ 的内部，那末四边形 $ABCD$ 的面积可表达为
+\[S_{ABCD} = \triangle ABD - \triangle BCD.\]
+如果采用带号面积的记法，就可以统一表达为
+\[\zxswbsPartIV_{ABCD} = \zxswbtPartIV ABD + \zxswbtPartIV BCD.\]
+
+读者自己可检验如图 55 所示的四边形，不论 $ABCD$ 是顺时针还是逆时针旋转，这个关系总是成立的。有趣的是，两个三角形相合并时，公共边界上的走向彼此相反。把这条走向相反的边“抵消”后，剩下的恰是所并得的图形。
+
+\zxswfigPartIV{0.56}{figures/p0089_273_331.png}{图 55}
+
+类似地，引进“有向角”的概念。约定，如果 $\zxswbtPartIV ABC$ 的顶点 $A$—$B$—$C$ 按逆时针方向旋转，那末 $\angle ABC$ 为正角，反之为负角，并用记号 $\zxswdaPartIV ABC$ 表示有向角。显然，$\zxswdaPartIV ABC$ 所表示的正是由 $\overline{BC}$ 转到 $\overline{BA}$ 所转过的角度。按照这种记法，三角形带号面积公式为
+\[\begin{aligned}
+\zxswbtPartIV ABC &= \frac{1}{2}bc\sin\zxswdaPartIV CAB \\
+&= \frac{1}{2}ac\sin\zxswdaPartIV ABC = \frac{1}{2}ab\sin\zxswdaPartIV BCA.
+\end{aligned}\]
+
+而四边形带号面积公式为
+\[\zxswbsPartIV_{ABCD} = \frac{1}{2}AC \cdot BD \sin(\widehat{\overline{AC}}, \widehat{\overline{BD}}).\]
+这里 $\widehat{\overline{AC}}$、$\widehat{\overline{BD}}$ 表示由 $\overline{AC}$ 到 $\overline{BD}$ 所转过的角。这样的公式，把各种情形都统一起来了。即使在 $AB$ 和 $CD$ 相交时，它仍有意义，这时 $\zxswbsPartIV_{ABCD}$ 表示的是 $ABCD$ 由于边自交而形成的两块面积的代数和（图 56）。这一点，请读者自己检验。
+
+\zxswfigPartIV{0.80}{figures/p0090_103_309.png}{图 56}
+
+当把三角形面积比化为线段比时，可以相应地采用有向线段和带号比值。这样，在第六节里讲过的比例定理对于带号面积的比依然成立。即
+
+\textbf{比例定理}\quad 如果直线 $PQ$ 交直线 $AB$ 于 $M$（参见第 28 页图 14），那末
+\[\frac{\zxswbtPartIV PAB}{\zxswbtPartIV QAB} = \frac{\overline{PM}}{\overline{QM}}.\]
+式中的正、负号，留给读者自己验证。
+
+关于张角关系，一般表述如下：
+
+\textbf{张角关系}\quad 由 $P$ 点发出三射线 $PA$、$PB$、$PC$，$A$、$B$、$C$ 三点共线的充要条件是
+\[\frac{\sin\zxswdaPartIV APB}{PC} = \frac{\sin\zxswdaPartIV CPB}{PA} + \frac{\sin\zxswdaPartIV APC}{PB}.\]
+或者写成
+\[\frac{\sin\zxswdaPartIV BPC}{PA} + \frac{\sin\zxswdaPartIV CPA}{PB} + \frac{\sin\zxswdaPartIV APB}{PC} = 0.\]
+
+这样，在已知条件中就不必加上“点 $C$ 在 $AB$ 上”之类的说明了。
+
+我们用带号面积、有向角、带号比值叙述面积公式、张角关系、比例定理这些基本命题之后，就可以使过去证明过的许多结论变得应用更为广泛，证明更为简洁。例如，正弦加法定理和正弦减法定理便可以统一起来，第八节例 1 中的 $P$ 点可取在 $\triangle ABC$ 的外部（但结论用带号比值表示，三个比值之积为 $-1$），第十节例 6 的证明也可不再分两种情形讨论，等等，读者不妨自己验证一下这些结论。
+
+在带号面积的基础上，我们初步介绍一下“面积坐标”的概念、方法和基本公式。
+
+在平面上任取一个三角形 $\zxswbtPartIV A_{1}A_{2}A_{3}$，我们把它叫做坐标三角形。$A_{1}$、$A_{2}$、$A_{3}$ 叫做基点。对于平面上任一点 $M$，就有三个三角形：$\zxswbtPartIV MA_{2}A_{3}$，$\zxswbtPartIV MA_{3}A_{1}$，$\zxswbtPartIV MA_{1}A_{2}$，这三个三角形带号面积分别记作
+\[s_{1} = \zxswbtPartIV MA_{2}A_{3}, \quad s_{2} = \zxswbtPartIV MA_{3}A_{1}, \quad s_{3} = \zxswbtPartIV MA_{1}A_{2},\]
+那末把数组 $(s_{1}, s_{2}, s_{3})$ 称为 $M$ 的面积坐标，记作
+\[M = (s_{1}, s_{2}, s_{3}).\]
+
+显然，不同的点，它的坐标不会完全相同。但是，任给三个实数 $x$、$y$、$z$，这三个数不一定是某个点的面积坐标。因为容易验证
+
+\[\zxswbtPartIV MA_{2}A_{3} + \zxswbtPartIV MA_{3}A_{1} + \zxswbtPartIV MA_{1}A_{2} = \zxswbtPartIV A_{1}A_{2}A_{3},\]
+即，取定坐标三角形后，平面上任意一点，它的面积坐标的和恒等于坐标三角形的带号面积。并记作 $s = \zxswbtPartIV A_{1}A_{2}A_{3}$。如果 $s > 0$，把这个坐标系叫做右手系；$s < 0$，就叫做左手系。以下如果不加注明，所取的坐标系均为右手系。
+
+容易看到，任给三个数 $x$、$y$、$z$，只要有
+\[x + y + z = s,\]
+那末 $(x, y, z)$ 一定是平面上某点的面积坐标。由于这三个数中，有两个数是独立的，所以有时只要写出其中任意两个就可以，例如：$(a, b, *)$，$(3, *, 2)$，或 $(*, \pi, 7)$ 等（其中 $*$ 表示 $s$ 减去另两个坐标的差），都能表示某一个点。
+
+另一种确定点 $M$ 面积坐标 $(s_{1}, s_{2}, s_{3})$ 的方法是给出比值
+\[s_{1} : s_{2} : s_{3} = \mu_{1} : \mu_{2} : \mu_{3},\]
+这时，点 $M$ 的面积坐标可记作
+\[M = (\mu_{1} : \mu_{2} : \mu_{3}).\]
+并把 $(\mu_{1} : \mu_{2} : \mu_{3})$ 叫做点 $M$ 的齐次面积坐标，通常也叫做重心坐标。其物理意义是：如果给予 $A_{1}$、$A_{2}$、$A_{3}$ 以质量 $\mu_{1}$、$\mu_{2}$、$\mu_{3}$，那末质点 $A_{1}(\mu_{1})$、$A_{2}(\mu_{2})$、$A_{3}(\mu_{3})$ 的重心恰在 $M$ 处。重心坐标具有齐次性，即，对任意 $k \neq 0$，$(\mu_{1} : \mu_{2} : \mu_{3})$ 和 $(k\mu_{1} : k\mu_{2} : k\mu_{3})$ 代表同一个点。
+
+不难写出面积坐标与重心坐标之间的换算公式
+\[\left\{\begin{aligned}
+M &= (s_{1}, s_{2}, *) = (ks_{1} : ks_{2} : k(s - s_{1} - s_{2})), \\
+M &= (\mu_{1} : \mu_{2} : \mu_{3}) = \left(\frac{\mu_{1}s}{\mu_{1} + \mu_{2} + \mu_{3}}, \frac{\mu_{2}s}{\mu_{1} + \mu_{2} + \mu_{3}}, \frac{\mu_{3}s}{\mu_{1} + \mu_{2} + \mu_{3}}\right).
+\end{aligned}\right.\]
+
+如果 $\mu_{1} + \mu_{2} + \mu_{3} = 1$，那末 $(\mu_{1} : \mu_{2} : \mu_{3})$ 叫做规范重心坐标。
+
+显然，$A_{1}$、$A_{2}$、$A_{3}$ 的规范重心坐标分别是 $(1, 0, 0)$、$(0, 1, 0)$、$(0, 0, 1)$；当 $M$ 在 $A_{1}A_{2}$ 上时，它的第三坐标 $\mu_{3} = 0$，在 $A_{2}A_{3}$、$A_{3}A_{1}$ 上时，分别有 $\mu_{1}$、$\mu_{2}$ 为 $0$。
+
+\zxswfigPartIV{0.26}{figures/p0093_617_135.png}{图 57}
+
+坐标三角形的三边 $A_{2}A_{3}$、$A_{3}A_{1}$、$A_{1}A_{2}$ 把平面分成 7 个区域，各区域的规范重心坐标的正、负号如图 57 所示。
+
+刚才已指出，只要知道了 $M$ 的面积坐标中的任意两实数，便可以确定点 $M$ 的位置。习惯上常常用两个固定的坐标，例如 $(s_{1}, s_{2})$ 与 $s$ 的比来表示 $M$，即
+\[M = \left(\frac{s_{1}}{s}, \frac{s_{2}}{s}\right),\]
+这时，$\left(\dfrac{s_{1}}{s}, \dfrac{s_{2}}{s}\right)$ 叫做点 $M$ 在仿射坐标系 $\{A_{3}, \overline{A_{3}A_{1}}, \overline{A_{3}A_{2}}\}$ 下的仿射坐标。类似地，$\left(\dfrac{s_{2}}{s}, \dfrac{s_{3}}{s}\right)$、$\left(\dfrac{s_{3}}{s}, \dfrac{s_{1}}{s}\right)$ 分别是点 $M$ 在坐标系 $\{A_{1}, \overline{A_{1}A_{2}}, \overline{A_{1}A_{3}}\}$ 和 $\{A_{2}, \overline{A_{2}A_{3}}, \overline{A_{2}A_{1}}\}$ 下的仿射坐标。$A_{3}$、$A_{1}$、$A_{2}$ 分别叫做该坐标系的原点。
+
+显然，如果点 $M$ 在仿射坐标系 $\{A_{3}, \overline{A_{3}A_{1}}, \overline{A_{3}A_{2}}\}$ 下的坐标为 $(x, y)$，那末对应的面积坐标为 $(sx, sy, *)$。
+
+如果 $|\overline{A_{3}A_{1}}| = |\overline{A_{3}A_{2}}| = 1$，且 $\overline{A_{3}A_{1}} \perp \overline{A_{3}A_{2}}$，则称仿射坐标系 $\{A_{3}, \overline{A_{3}A_{1}}, \overline{A_{3}A_{2}}\}$ 为笛卡儿坐标系，即通常惯用的直角坐标系。
+
+这样，从面积出发，我们引入了面积坐标、重心坐标、仿射坐标和直角坐标，它们彼此间是互相联系的。如果在面积坐标系里推出一个公式或方程，就可以变换成其它几种坐标系里的公式和方程。
+
+下面，我们分别导出面积坐标系里的定比分点公式、直线方程、两点距离公式和三角形面积公式。
+
+\zxswfigPartIV{0.30}{figures/p0094_119_139.png}{图 58}
+
+\textbf{1. 定比分点公式}\quad 如图 58，如果点 $M$ 在直线 $M_{1}M_{2}$ 上，且 $\overline{M_{1}M} : \overline{MM_{2}} = \lambda : 1$，$M = (s_{1}, s_{2}, s_{3})$，$M_{i} = (s_{1}^{i}, s_{2}^{i}, s_{3}^{i})\ (i = 1, 2)$。
+
+求证：
+\[s_{j} = \frac{s_{j}^{1} + \lambda s_{j}^{2}}{1 + \lambda}.\quad (j = 1, 2, 3) \tag{1}\]
+
+\textbf{分析}\quad 要证 $s_{j} = \dfrac{s_{j}^{1} + \lambda s_{j}^{2}}{1 + \lambda}$，只要验证 $s_{1} = \dfrac{s_{1}^{1} + \lambda s_{1}^{2}}{1 + \lambda}$ 就可以了，$s_{2}$、$s_{3}$ 可类似地证得。
+
+\textbf{证明}\quad 根据 $s_{1}$ 的定义有
+\[\begin{aligned}
+s_{1}^{1} - s_{1} &= \zxswbtPartIV M_{1}A_{2}A_{3} - \zxswbtPartIV MA_{2}A_{3} = \zxswbtPartIV M_{1}MA_{3} - \zxswbtPartIV M_{1}MA_{2} \\
+&= \lambda(\zxswbtPartIV MM_{2}A_{3} - \zxswbtPartIV MM_{2}A_{2}) \\
+&= \lambda(\zxswbtPartIV MA_{2}A_{3} - \zxswbtPartIV M_{2}A_{2}A_{3}) \\
+&= \lambda(s_{1} - s_{1}^{2}).
+\end{aligned}\]
+\[\therefore\quad s_{1} = \frac{s_{1}^{1} + \lambda s_{1}^{2}}{1 + \lambda}.\]
+
+由此可推出仿射坐标、直角坐标以及规范重心坐标系里的类似公式。但必须注意：在一般重心坐标系里类似公式并不成立。因为每个点的坐标可乘以任意因子，这就破坏了定比组合性质。
+
+\textbf{2. 直线方程}\quad 从定比分点公式出发，设如前面一样的符号，那末它们的坐标必须满足下列方程组
+\[\left\{\begin{aligned}
+(1 + \lambda)s_{1} - s_{1}^{1} - \lambda s_{1}^{2} &= 0, \\
+(1 + \lambda)s_{2} - s_{2}^{1} - \lambda s_{2}^{2} &= 0, \\
+(1 + \lambda)s_{3} - s_{3}^{1} - \lambda s_{3}^{2} &= 0.
+\end{aligned}\right.\]
+
+消去参数 $\lambda$，得
+\[\begin{vmatrix}
+s_{1} & s_{1}^{1} & s_{1}^{2} \\
+s_{2} & s_{2}^{1} & s_{2}^{2} \\
+s_{3} & s_{3}^{1} & s_{3}^{2}
+\end{vmatrix} = 0. \tag{2}\]
+
+这既是 $M$、$M_{1}$、$M_{2}$ 三点共线的条件，也可以看成 $M$ 的面积坐标 $(s_{1}, s_{2}, s_{3})$ 所满足的直线方程。
+
+利用关系 $s_{1} + s_{2} + s_{3} = s$，可从 (2) 式中消去一个坐标，化为
+\[\begin{vmatrix}
+s_{1} & s_{1}^{1} & s_{1}^{2} \\
+s_{2} & s_{2}^{1} & s_{2}^{2} \\
+s & s & s
+\end{vmatrix} = 0.\]
+
+或更简单地，有
+\[\begin{vmatrix}
+s_{1} & s_{1}^{1} & s_{1}^{2} \\
+s_{2} & s_{2}^{1} & s_{2}^{2} \\
+1 & 1 & 1
+\end{vmatrix} = 0. \tag{3}\]
+
+把 (3) 式的前两行除以 $s$，即得仿射坐标系里直线 $M_{1}M_{2}$ 的方程，或 $M$、$M_{1}$、$M_{2}$ 三点共线条件。把 (2) 式的各列分别乘以三个非 $0$ 常数因子 $k_{1}$、$k_{2}$、$k_{3}$，即得在重心坐标系里的直线方程或共线条件
+\[\begin{vmatrix}
+\mu_{1} & \mu_{1}^{1} & \mu_{1}^{2} \\
+\mu_{2} & \mu_{2}^{1} & \mu_{2}^{2} \\
+\mu_{3} & \mu_{3}^{1} & \mu_{3}^{2}
+\end{vmatrix} = 0. \tag{4}\]
+
+也可以不从定比分点公式出发，直接利用面积关系导出直线方程，分两种情形：
+
+(1) 如果 $l$ 与坐标三角形某条边平行，例如 $l \parallel A_{2}A_{3}$，那末显然有，$l$ 上任意一点 $M(s_{1}, s_{2}, s_{3})$ 满足
+\[s_{1} = \zxswbtPartIV M_{0}A_{2}A_{3} = s_{0}.\]
+这里 $M_{0}$ 是 $l$ 上某个固定的点，这个方程也可化为重心坐标形式：
+\[\frac{s\mu_{1}}{\mu_{1} + \mu_{2} + \mu_{3}} = s_{0},\]
+即
+\[(s - s_{0})\mu_{1} - s_{0}\mu_{2} - s_{0}\mu_{3} = 0. \tag{5}\]
+
+(2) 如果 $l$ 不与任一条边平行，不妨设 $l$ 交 $A_{3}A_{1}$、$A_{3}A_{2}$ 于 $P$、$Q$，那末 $l$ 上任一点 $M(s_{1}, s_{2}, s_{3})$ 的坐标 $s_{1}$、$s_{2}$ 应满足的方程可由图 59 所示的面积关系导出，即
+
+\[\begin{aligned}
+&\zxswbtPartIV MQA_{3} + \zxswbtPartIV MA_{3}P = \zxswbtPartIV PQA_{3}, \quad \text{而} \\
+&\frac{\zxswbtPartIV MQA_{3}}{\zxswbtPartIV MA_{2}A_{3}} = \frac{\zxswbtPartIV MQA_{3}}{s_{1}} = \frac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}, \\
+&\frac{\zxswbtPartIV MA_{3}P}{\zxswbtPartIV MA_{3}A_{1}} = \frac{\zxswbtPartIV MA_{3}P}{s_{2}} = \frac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}, \\
+\therefore\quad &\frac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}s_{1} + \frac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}s_{2} = \zxswbtPartIV PQA_{3}.
+\end{aligned} \tag{6}\]
+
+\zxswfigPartIV{0.28}{figures/p0096_125_466.png}{图 59}
+
+这仍是一个一次方程，因为 $\dfrac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}$、$\dfrac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}$、$\zxswbtPartIV PQA_{3}$ 都是与 $l$ 有关的常数。
+
+利用 $s_{i} = \dfrac{s\mu_{i}}{\mu_{1} + \mu_{2} + \mu_{3}}$ 代换，又可把 (6) 式化为重心坐标系里的齐次一次方程。
+
+\textbf{（*）重心坐标系里直线方程的系数的意义}\quad 我们已经知道，一次齐次方程
+\[c_{1}\mu_{1} + c_{2}\mu_{2} + c_{3}\mu_{3} = 0 \tag{7}\]
+表示重心坐标系里的直线。那末，$c_{1}$、$c_{2}$、$c_{3}$ 的几何意义又是什么呢？
+
+设 $A_{1}$、$A_{2}$、$A_{3}$ 到直线 $l$ 的距离分别为 $h_{1}$、$h_{2}$、$h_{3}$，那末一定有
+\[c_{1} : c_{2} : c_{3} = h_{1} : h_{2} : h_{3}. \tag{8}\]
+
+这里，点到直线的距离是带有符号的。约定：如果 $A_{1}$、$A_{2}$ 位于 $l$ 的同侧，那末 $h_{1}$、$h_{2}$ 同号，否则，$h_{1}$、$h_{2}$ 异号。
+
+如图 60，设直线 $l$ 交 $A_{1}A_{2}$ 于 $P$，则点 $P$ 的坐标为 $(\mu_{1}, \mu_{2}, 0)$。因点 $P$ 在直线 $l$ 上，所以
+
+\[c_{1}\mu_{1} + c_{2}\mu_{2} = 0.\]
+\[\begin{aligned}
+\therefore\quad \frac{\overline{A_{1}Q_{1}}}{\overline{A_{2}Q_{2}}} &= \frac{\overline{A_{1}P}}{\overline{A_{2}P}} = \frac{\zxswbtPartIV A_{1}PA_{3}}{\zxswbtPartIV A_{2}PA_{3}} = -\frac{\zxswbtPartIV PA_{3}A_{1}}{\zxswbtPartIV PA_{2}A_{3}} \\
+&= -\frac{\mu_{2}}{\mu_{1}} = \frac{c_{1}}{c_{2}}.
+\end{aligned}\]
+即
+\[h_{1} : h_{2} = c_{1} : c_{2},\]
+同理可证
+\[h_{2} : h_{3} = c_{2} : c_{3}.\]
+
+\zxswfigPartIV{0.26}{figures/part04_p097_fig60.png}{图 60}
+
+\textbf{（3）两点之间距离的公式}\quad 如图 61，设 $M = (s_{1}, s_{2}, s_{3})$，$N = (t_{1}, t_{2}, t_{3})$。分别过 $M$、$N$ 作 $A_{1}A_{3}$ 的平行线交 $A_{3}A_{2}$ 于 $M'$、$N'$，作 $A_{3}A_{2}$ 的平行线交 $A_{1}A_{3}$ 于 $M''$、$N''$，又设 $MM'$ 与 $NN''$ 交于 $P$。
+
+\zxswfigPartIV{0.28}{figures/p0097_202_735.png}{图 61}
+
+那末
+\[\frac{\overline{MM'}}{\overline{A_{1}A_{3}}} = \frac{\zxswbtPartIV MA_{2}A_{3}}{\zxswbtPartIV A_{1}A_{2}A_{3}} = \frac{s_{1}}{s},\]
+\[\therefore\quad \overline{MM'} = \frac{s_{1}}{s}\overline{A_{1}A_{3}},\]
+同理
+\[\overline{PM'} = \frac{t_{1}}{s}\overline{A_{1}A_{3}}, \quad \therefore\quad \overline{PM} = (t_{1} - s_{1}) \cdot \frac{\overline{A_{1}A_{3}}}{s},\]
+同理
+\[\overline{NP} = \frac{(t_{2} - s_{2})}{s} \cdot \overline{A_{2}A_{3}}.\]
+
+设 $|\overline{A_{1}A_{3}}| = a_{2}$，$|\overline{A_{2}A_{3}}| = a_{1}$，$|\overline{A_{1}A_{2}}| = a_{3}$，由余弦定理，得
+\[\begin{aligned}
+|\overline{MN}|^{2} &= |\overline{PM}|^{2} + |\overline{NP}|^{2} - 2|\overline{NP}| \cdot |\overline{PM}| \cdot \cos\angle MPN \\
+&= \frac{1}{s^{2}}\bigl[a_{2}^{2}(t_{1} - s_{1})^{2} + a_{1}^{2}(t_{2} - s_{2})^{2} \\
+&\hspace{3em} + 2a_{1}a_{2}(t_{1} - s_{1})(t_{2} - s_{2})\cos A_{3}\bigr],
+\end{aligned}\]
+
+这就是面积坐标系里的两点距离公式。同理，这公式也可以用 $t_{1}, t_{3}, s_{1}, s_{3}$ 或 $t_{2}, t_{3}, s_{2}, s_{3}$ 来求，因而有恒等式
+\[\begin{aligned}
+|\overline{MN}|^{2} &= \frac{1}{s^{2}}\bigl[a_{2}^{2}(t_{1} - s_{1})^{2} + a_{1}^{2}(t_{2} - s_{2})^{2} \\
+&\hspace{3em} + 2a_{1}a_{2}(t_{1} - s_{1})(t_{2} - s_{2})\cos A_{3}\bigr] \\
+&= \frac{1}{s_{2}}\bigl[a_{3}^{2}(t_{2} - s_{2})^{2} + a_{2}^{2}(t_{3} - s_{3})^{2} \\
+&\hspace{3em} + 2a_{2}a_{3}(t_{2} - s_{2})(t_{3} - s_{3})\cos A_{1}\bigr] \\
+&= \frac{1}{s^{2}}\bigl[a_{1}^{2}(t_{3} - s_{3})^{2} + a_{3}^{2}(t_{1} - s_{1})^{2} \\
+&\hspace{3em} + 2a_{3}a_{1}(t_{3} - s_{3})(t_{1} - s_{1})\cos A_{2}\bigr].
+\end{aligned} \tag{9}\]
+
+具体计算时，看需要而选定用哪个公式\footnote{（9）式第二行分母原书误印为 $s_{2}$，应为 $s^{2}$。}。当 $|a_{1}| = |a_{2}| = 1$，且 $\overline{A_{1}A_{3}} \perp \overline{A_{2}A_{3}}$ 时，（9）式的第一个公式，正是直角坐标系里的距离公式。
+
+如果采取规范重心坐标，令
+\[\begin{aligned}
+M &= (\mu_{1} : \mu_{2} : \mu_{3}), \quad \left(\mu_{1} + \mu_{2} + \mu_{3} = 1, \quad \mu_{i} = \frac{s_{i}}{s}\right) \\
+N &= (\rho_{1} : \rho_{2} : \rho_{3}), \quad \left(\rho_{1} + \rho_{2} + \rho_{3} = 1, \quad \rho_{i} = \frac{t_{i}}{s}\right)
+\end{aligned}\]
+
+（9）式可略为简化成
+\[\begin{aligned}
+\overline{MN^{2}} &= a_{2}^{2}(\rho_{1} - \mu_{1})^{2} + a_{1}^{2}(\rho_{2} - \mu_{2})^{2} \\
+&\hspace{2em} + 2a_{1}a_{2}(\rho_{1} - \mu_{1})(\rho_{2} - \mu_{2})\cos A_{3} \\
+&= a_{3}^{2}(\rho_{2} - \mu_{2})^{2} + a_{2}^{2}(\rho_{3} - \mu_{3})^{2} \\
+&\hspace{2em} + 2a_{2}a_{3}(\rho_{2} - \mu_{2})(\rho_{3} - \mu_{3})\cos A_{1} \\
+&= a_{1}^{2}(\rho_{3} - \mu_{3})^{2} + a_{3}^{2}(\rho_{1} - \mu_{1})^{2} \\
+&\hspace{2em} + 2a_{3}a_{1}(\rho_{3} - \mu_{3})(\rho_{1} - \mu_{1})\cos A_{2}.
+\end{aligned} \tag{10}\]
+
+这些公式关于三个坐标是不对称的，如果化成对称形式，就是
+\[\overline{MN^{2}} = P_{1}(\rho_{1} - \mu_{1})^{2} + P_{2}(\rho_{2} - \mu_{2})^{2} + P_{3}(\rho_{3} - \mu_{3})^{2}. \tag{11}\]
+其中
+\[P_{1} = \frac{1}{2}(a_{2}^{2} + a_{3}^{2} - a_{1}^{2}) = a_{2}a_{3}\cos A_{1},\]
+\[P_{2} = \frac{1}{2}(a_{1}^{2} + a_{3}^{2} - a_{2}^{2}) = a_{1}a_{3}\cos A_{2},\]
+\[P_{3} = \frac{1}{2}(a_{1}^{2} + a_{2}^{2} - a_{3}^{2}) = a_{1}a_{2}\cos A_{3}.\]
+
+在（11）式中，以 $\rho_{3} = 1 - \rho_{1} - \rho_{2}$ 及 $\mu_{3} = 1 - \mu_{1} - \mu_{2}$ 代入，可化出（10）式的第一式。这些公式的推导，留给读者自己完成。
+
+\textbf{（4）三角形的面积公式}\quad 设三点：
+\[L = (r_{1}, r_{2}, r_{3}), \quad M = (s_{1}, s_{2}, s_{3}), \quad N = (t_{1}, t_{2}, t_{3}).\]
+分别过 $L$、$M$、$N$ 作 $A_{3}A_{2}$ 的平行线交 $A_{1}A_{3}$ 于 $L'$、$M'$、$N'$（图 62），那末显然有
+
+\zxswfigPartIV{0.28}{figures/p0100_329_129.png}{图 62}
+
+\[\zxswbtPartIV LMN = \zxswbsPartIV_{LMM'L'} + \zxswbsPartIV_{MNN'M'} + \zxswbsPartIV_{NLL'N'}.\]
+
+仿照求距离公式的方法可得
+\[\overline{LL'} = \frac{r_{2}}{s} \cdot \overline{A_{2}A_{3}}, \quad \overline{MM'} = \frac{s_{2}}{s}\overline{A_{2}A_{3}},\]
+\[\overline{M'A_{3}} = \frac{s_{1}}{s}\overline{A_{1}A_{3}}, \quad \overline{L'A_{3}} = \frac{r_{1}}{s} \cdot \overline{A_{1}A_{3}},\]
+\[\therefore\quad \overline{L'M'} = \overline{L'A_{3}} - \overline{M'A_{3}} = \frac{r_{1} - s_{1}}{s}\overline{A_{1}A_{3}}.\]
+
+由此求出梯形 $LMM'L'$ 的带号面积
+\[\begin{aligned}
+\zxswbsPartIV_{LMM'L'} &= \frac{1}{2}|\overline{M'L'}| \cdot |\overline{MM'} + \overline{LL'}| \\
+&\quad \times \sin(\overline{M'L'}, \overline{M'M}) \\
+&= \frac{1}{2} \cdot \left(\frac{r_{1} - s_{1}}{s}\right) |\overline{A_{3}A_{1}}| \cdot \left(\frac{r_{2} + s_{2}}{s}\right) \\
+&\quad \times |\overline{A_{3}A_{2}}| \sin(\overline{A_{3}A_{1}}, \overline{A_{3}A_{2}}) \\
+&= \frac{1}{s}(r_{1} - s_{1})(r_{2} + s_{2}).
+\end{aligned}\]
+
+同理
+\[\zxswbsPartIV_{MNN'M'} = \frac{1}{s}(s_{1} - t_{1})(s_{2} + t_{2}),\]
+\[\zxswbsPartIV_{NLL'N'} = \frac{1}{s}(t_{1} - r_{1})(t_{2} + r_{2}),\]
+
+\[\begin{aligned}
+\therefore\quad \zxswbtPartIV LMN &= \frac{1}{s}\bigl[(r_{1} - s_{1})(r_{2} + s_{2}) + (s_{1} - t_{1})(s_{2} + t_{2}) \\
+&\hspace{2em} + (t_{1} - r_{1})(t_{2} + r_{2})\bigr] \\
+&= \frac{1}{s}\bigl[r_{1}s_{2} - s_{1}r_{2} - s_{1}s_{2} + s_{1}s_{2} + s_{1}t_{2} \\
+&\hspace{2em} - t_{1}s_{2} + t_{1}r_{2} - r_{1}t_{2}\bigr] \\
+&= \frac{1}{s}\bigl[(r_{1} - s_{1})(s_{2} - t_{2}) - (r_{2} - s_{2})(s_{1} - t_{1})\bigr] \\
+&= \frac{1}{s}\begin{vmatrix} r_{1} - s_{1} & s_{1} - t_{1} \\ r_{2} - s_{2} & s_{2} - t_{2} \end{vmatrix} = \frac{1}{s}\begin{vmatrix} 1 & 1 & 1 \\ r_{1} & s_{1} & t_{1} \\ r_{2} & s_{2} & t_{2} \end{vmatrix}.
+\end{aligned} \tag{12}\]
+
+类似地，得到另外两个公式
+\[\begin{aligned}
+\zxswbtPartIV LMN &= \frac{1}{s}\begin{vmatrix} 1 & 1 & 1 \\ r_{1} & s_{1} & t_{1} \\ r_{2} & s_{2} & t_{2} \end{vmatrix} = \frac{1}{s}\begin{vmatrix} 1 & 1 & 1 \\ r_{2} & s_{2} & t_{2} \\ r_{3} & s_{3} & t_{3} \end{vmatrix} \\
+&= \frac{1}{s}\begin{vmatrix} 1 & 1 & 1 \\ r_{3} & s_{3} & t_{3} \\ r_{1} & s_{1} & t_{1} \end{vmatrix}.
+\end{aligned} \tag{13}\]
+
+把上式的第一行乘以 $s$，再减去第二、三行，得
+\[\zxswbtPartIV LMN = \frac{1}{s^{2}}\begin{vmatrix} r_{1} & s_{1} & t_{1} \\ r_{2} & s_{2} & t_{2} \\ r_{3} & s_{3} & t_{3} \end{vmatrix}. \tag{14}\]
+
+这就是面积坐标系里的三角形面积公式。
+
+将上式化成规范重心坐标形式，得
+\[\zxswbtPartIV LMN = s\begin{vmatrix} \lambda_{1} & \mu_{1} & \rho_{1} \\ \lambda_{2} & \mu_{2} & \rho_{2} \\ \lambda_{3} & \mu_{3} & \rho_{3} \end{vmatrix}.\]
+
+\[\left(\begin{aligned}
+L &= (\lambda_{1} : \lambda_{2} : \lambda_{3}), \quad \lambda_{1} + \lambda_{2} + \lambda_{3} = 1, \\
+M &= (\mu_{1} : \mu_{2} : \mu_{3}), \quad \mu_{1} + \mu_{2} + \mu_{3} = 1, \\
+N &= (\rho_{1} : \rho_{2} : \rho_{3}), \quad \rho_{1} + \rho_{2} + \rho_{3} = 1.
+\end{aligned}\right) \tag{15}\]
+
+如果令（14）式或（15）式的右端等于 $0$，这又可以得到 $L$、$M$、$N$ 三点共线的条件。
+
+应用面积坐标解三角形的几何题，有时显得特别方便，这里我们仅举一例。（有兴趣的读者请参看《初等数学论丛》（3）中杨路的文章：《谈谈重心坐标》。）
+
+\zxswfigPartIV{0.30}{figures/p0102_127_350.png}{图 63}
+
+\textbf{[例]}\quad 如图 63，$\triangle A_{1}A_{2}A_{3}$ 的外接圆半径为 $R$，圆心为 $O$。由平面上任一点 $P$ 作 $A_{2}A_{3}$、$A_{3}A_{1}$、$A_{1}A_{2}$ 的垂线，垂足顺次为 $P_{1}$、$P_{2}$、$P_{3}$。记 $\zxswbtPartIV A_{1}A_{2}A_{3} = s$，$\zxswbtPartIV P_{1}P_{2}P_{3} = \Delta$。求证：
+\[\overline{OP^{2}} = R^{2}\left(1 - \frac{4\Delta}{s}\right).\]
+
+\textbf{证明}\quad 设 $P$ 在右手系 $\zxswbtPartIV A_{1}A_{2}A_{3}$ 下的面积坐标为
+\[P = (s_{1}, s_{2}, s_{3}).\]
+设 $\triangle A_{1}A_{2}A_{3}$ 的三边为 $a_{1}$、$a_{2}$、$a_{3}$，$P$ 到 $A_{1}A_{2}$、$A_{2}A_{3}$、$A_{3}A_{1}$ 的带号距离分别为 $h_{3}$、$h_{1}$、$h_{2}$，并约定点 $P$ 在 $\triangle A_{1}A_{2}A_{3}$ 的内部时，$h_{1}$、$h_{2}$、$h_{3}$ 均为正，于是当 $\zxswbtPartIV A_{1}A_{2}A_{3} > 0$（即 $\zxswbtPartIV A_{1}A_{2}A_{3}$ 为右手系时），有
+\[h_{1} = \frac{2s_{1}}{a_{1}}, \quad h_{2} = \frac{2s_{2}}{a_{2}}, \quad h_{3} = \frac{2s_{3}}{a_{3}}.\]
+
+\[\begin{aligned}
+\therefore\quad \zxswbtPartIV P_{1}P_{2}P_{3} &= \zxswbtPartIV PP_{1}P_{2} + \zxswbtPartIV PP_{2}P_{3} + \zxswbtPartIV PP_{3}P_{1} \\
+&= \frac{1}{2}(h_{1}h_{2}\sin A_{3} + h_{2}h_{3}\sin A_{1} + h_{1}h_{3}\sin A_{2}) \\
+&= 2\left(\frac{s_{1}s_{2}}{a_{1}a_{2}}\sin A_{3} + \frac{s_{2}s_{3}}{a_{2}a_{3}}\sin A_{1} + \frac{s_{1}s_{3}}{a_{1}a_{3}}\sin A_{2}\right) \\
+&= \frac{1}{Ra_{1}a_{2}a_{3}}(s_{1}s_{2}a_{3}^{2} + s_{1}s_{3}a_{2}^{2} + s_{2}s_{3}a_{1}^{2}).
+\end{aligned}\]
+
+\[\begin{aligned}
+\therefore\quad R^{2}\left(1 - \frac{4\Delta}{s}\right) &= R^{2} - \frac{4R^{2}\Delta}{s} \\
+&= R^{2} - \frac{1}{s} \cdot \frac{4R^{2}}{Ra_{1}a_{2}a_{3}}(s_{1}s_{2}a_{3}^{2} + s_{1}s_{3}a_{2}^{2} + s_{2}s_{3}a_{1}^{2}) \\
+&= R^{2} - \frac{1}{s^{2}}(s_{1}s_{2}a_{3}^{2} + s_{1}s_{3}a_{2}^{2} + s_{2}s_{3}a_{1}^{2}).
+\end{aligned} \tag{1}\]
+
+另一方面，$O$ 点的面积坐标为
+\[\begin{aligned}
+O &= \left(\frac{1}{2}R^{2}\sin 2A_{1}, \quad \frac{1}{2}R^{2}\sin 2A_{2}, \quad \frac{1}{2}R^{2}\sin 2A_{3}\right) \\
+&= (R^{2}\cos A_{1}\sin A_{1}, \quad R^{2}\cos A_{2}\sin A_{2}, \quad R^{2}\cos A_{3}\sin A_{3}) \\
+&= \left(\frac{Ra_{1}\cos A_{1}}{2}, \quad \frac{Ra_{2}\cos A_{2}}{2}, \quad \frac{Ra_{3}\cos A_{3}}{2}\right) \\
+&= \left(\frac{Ra_{1}P_{1}}{2a_{2}a_{3}}, \quad \frac{Ra_{2}P_{2}}{2a_{1}a_{3}}, \quad \frac{Ra_{3}P_{3}}{2a_{1}a_{2}}\right).
+\end{aligned}\]
+
+由距离公式（9）第一式，得
+\[\begin{aligned}
+\overline{OP^{2}} &= \frac{1}{s^{2}}\left[a_{2}^{2}\left(\frac{Ra_{1}P_{1}}{2a_{2}a_{3}} - s_{1}\right)^{2} + a_{1}^{2}\left(\frac{Ra_{2}P_{2}}{2a_{1}a_{3}} - s_{2}\right)^{2}\right. \\
+&\left. \hspace{2em} + 2P_{3}\left(\frac{Ra_{1}P_{1}}{2a_{2}a_{3}} - s_{1}\right)\left(\frac{Ra_{2}P_{2}}{2a_{1}a_{3}} - s_{2}\right)\right] \\
+&= \frac{1}{s^{2}}\bigl[s_{1}^{2}a_{2}^{2} + s_{2}^{2}a_{1}^{2} + 2P_{3}s_{1}s_{2} \\
+&\hspace{2em} - s_{1}a_{2}^{2}R\left(\frac{a_{1}P_{1}}{a_{2}a_{3}} + \frac{P_{2}P_{3}}{a_{1}a_{2}a_{3}}\right) - s_{2}a_{1}^{2}R\left(\frac{a_{2}P_{2}}{a_{1}a_{3}} + \frac{P_{1}P_{3}}{a_{1}a_{2}a_{3}}\right) \\
+&\hspace{2em} + \frac{R^{2}}{4}\left(\frac{a_{1}^{2}P_{1}^{2}}{a_{3}^{3}} + \frac{a_{2}^{2}P_{2}^{2}}{a_{3}^{3}} + \frac{2P_{1}P_{2}P_{3}}{a_{3}^{3}}\right)\bigr]
+\end{aligned}\]
+
+利用关系式 $P_{1} + P_{2} = a_{3}^{2}$，$P_{2} + P_{3} = a_{1}^{2}$，$P_{3} + P_{1} = a_{2}^{2}$ 以及 $P_{1}P_{2} + P_{2}P_{3} + P_{3}P_{1} = 4s^{2}$，得\footnote{原书下面几式中有几处印刷误植：$OP^{2}$ 展开式末项括号内三个分母 $a_{3}^{3}$ 均应为 $a_{3}^{2}$；下一恒等式左端第一式第一个分子 $a_{1}P_{1}$ 应为 $a_{1}^{2}P_{1}$；再下一式方括号内第二、三项因子 $(P_{1}+P_{2})$ 应分别为 $(P_{2}+P_{3})$ 与 $(P_{3}+P_{1})$。}
+
+\[\begin{aligned}
+&\frac{a_{1}P_{1}}{a_{2}a_{3}} + \frac{P_{2}P_{3}}{a_{1}a_{2}a_{3}} = \frac{a_{2}P_{2}}{a_{1}a_{3}} + \frac{P_{1}P_{3}}{a_{1}a_{2}a_{3}} = \frac{1}{a_{1}a_{2}a_{3}} \cdot 4s^{2} = \frac{s}{R}. \\
+&\frac{a_{1}^{2}P_{1}^{2}}{a_{3}^{3}} + \frac{a_{2}^{2}P_{2}^{2}}{a_{3}^{3}} + \frac{2P_{1}P_{2}P_{3}}{a_{3}^{3}} \\
+&\quad = \frac{1}{a_{3}^{2}}\bigl[P_{1}P_{2}(P_{1} + P_{2}) + P_{2}P_{3}(P_{1} + P_{2}) \\
+&\hspace{4em} + P_{3}P_{1}(P_{1} + P_{2})\bigr] = 4s^{2}.
+\end{aligned}\]
+
+\[\begin{aligned}
+\therefore\quad \overline{OP^{2}} &= \frac{1}{s^{2}}\bigl[s_{1}^{2}a_{2}^{2} + s_{2}^{2}a_{1}^{2} + 2P_{3}s_{1}s_{2} - (s_{1}a_{2}^{2} + s_{2}a_{1}^{2})s \\
+&\hspace{2em} + R^{2}s^{2}\bigr] \\
+&= R^{2} - \frac{1}{s^{2}}\bigl[(s_{1}a_{2}^{2} + s_{2}a_{1}^{2})s - 2P_{3}s_{1}s_{2} \\
+&\hspace{3em} - s_{1}^{2}a_{2}^{2} - s_{2}^{2}a_{1}^{2}\bigr].
+\end{aligned} \tag{2}\]
+
+在（1）中利用 $s_{3} = s - s_{1} - s_{2}$ 消去 $s_{3}$，得
+\[\begin{aligned}
+R^{2}\left(1 - \frac{4\Delta}{s}\right) &= R^{2} - \frac{1}{s^{2}}\bigl[s_{1}s_{2}a_{3}^{2} + s_{1}(s - s_{1} - s_{2})a_{2}^{2} \\
+&\hspace{3em} + s_{2}(s - s_{1} - s_{2})a_{1}^{2}\bigr] \\
+&= R^{2} - \frac{1}{s^{2}}\bigl[(s_{1}a_{2}^{2} + s_{2}a_{1}^{2})s \\
+&\hspace{2em} - (a_{1}^{2} + a_{2}^{2} - a_{3}^{2})s_{1}s_{2} - s_{1}^{2}a_{2}^{2} - s_{2}^{2}a_{1}^{2}\bigr] \\
+&= R^{2} - \frac{1}{s^{2}}\bigl[(s_{1}a_{2}^{2} + s_{2}a_{1}^{2})s - 2P_{3}s_{1}s_{2} \\
+&\hspace{3em} - s_{1}^{2}a_{2}^{2} - s_{2}^{2}a_{1}^{2}\bigr].
+\end{aligned}\]
+
+即左边 $=$ 右边，从而证明了所要的等式。$\qquad \square$
+
+从等式
+\[R^{2} - R^{2} \cdot \frac{4\Delta}{s} = \overline{OP^{2}},\]
+得
+\[\frac{4\Delta}{s} = 1 - \frac{\overline{OP^{2}}}{R^{2}},\]
+
+显然，当点 $P$ 在 $\triangle A_{1}A_{2}A_{3}$ 的外接圆内部时，有 $\Delta > 0$，在圆外时，有 $\Delta < 0$，在圆上，即 $\overline{OP^{2}} = R^{2}$ 时，有 $\Delta = 0$，即 $P_{1}$、$P_{2}$、$P_{3}$ 共线，又得到了西姆松定理。
+
+这个例题是个十分有用的命题，关于它的多种推论，读者可参看《初等数学论丛》（3），程龙的文章《垂足三角形》。此题如果用直角坐标系来做，而不取以 $A_{1}$、$A_{2}$、$A_{3}$ 为基点的面积坐标，那末要难得多。
+
+% <<<PART_END>>>

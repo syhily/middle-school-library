@@ -1,0 +1,123 @@
+% <<<PART_START>>> book=18 part=part_00 pdf=1-3
+\definecolor{zxswcovbgE}{HTML}{153A52}
+\definecolor{zxswcovcardE}{HTML}{1E4E6E}
+\definecolor{zxswcovgoldE}{HTML}{E7BE68}
+\definecolor{zxswcovtealE}{HTML}{63C7B8}
+\definecolor{zxswcovcreamE}{HTML}{F7F4EA}
+\definecolor{zxswcovmutedE}{HTML}{8FB9C9}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \begingroup
+  \pagestyle{empty}%
+  \parindent=0pt \topskip=0pt \parskip=0pt
+  \begin{tikzpicture}[overlay, x=1mm, y=1mm]
+    \begin{scope}[shift={(-14mm, -168.5mm)}]
+      \fill[zxswcovbgE] (0,0) rectangle (130,184);
+      \draw[zxswcovgoldE, line width=1.1pt] (5.5,5.5) rectangle (124.5,178.5);
+      \draw[zxswcovgoldE, line width=0.4pt, opacity=0.8] (6.8,6.8) rectangle (123.2,177.2);
+
+      \node[font=\heiti\fontsize{11.5bp}{15bp}\selectfont, text=zxswcovcreamE] at (65,168.5)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldE, line width=0.7pt] (20,168.5) -- (33,168.5);
+      \draw[zxswcovgoldE, line width=0.7pt] (97,168.5) -- (110,168.5);
+
+      % 左上：对称（轴对称变换）
+      \fill[zxswcovcardE, rounded corners=2mm] (18,114) rectangle (62,146);
+      \draw[zxswcovgoldE, line width=0.5pt, rounded corners=2mm] (18,114) rectangle (62,146);
+      \begin{scope}[shift={(18,114)}]
+        \draw[zxswcovtealE, line width=0.8pt, dashed] (22,11.5) -- (22,28.5);
+        \draw[zxswcovcreamE, line width=1pt, fill=zxswcovcreamE, fill opacity=0.14]
+          (7,13) -- (17,13) -- (12.5,24.5) -- cycle;
+        \draw[zxswcovgoldE, line width=1pt] (37,13) -- (27,13) -- (31.5,24.5) -- cycle;
+        \draw[zxswcovmutedE, line width=0.45pt, opacity=0.65] (12.5,24.5) -- (31.5,24.5);
+        \node[font=\heiti\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamE] at (22,5.5) {对称};
+      \end{scope}
+
+      % 右上：旋转
+      \fill[zxswcovcardE, rounded corners=2mm] (68,114) rectangle (112,146);
+      \draw[zxswcovgoldE, line width=0.5pt, rounded corners=2mm] (68,114) rectangle (112,146);
+      \begin{scope}[shift={(68,114)}]
+        \draw[zxswcovcreamE, line width=1pt, fill=zxswcovcreamE, fill opacity=0.14]
+          (19,15) -- (31,14) -- (28,21) -- cycle;
+        \draw[zxswcovgoldE, line width=1pt, fill=zxswcovgoldE, fill opacity=0.12]
+          (19,15) -- (24.98,25.45) -- (17.36,25.69) -- cycle;
+        \begin{scope}[shift={(19,15)}]
+          \draw[zxswcovtealE, line width=0.8pt, -{Stealth[length=4bp]}] (3:13.5) arc (3:58:13.5);
+        \end{scope}
+        \fill[zxswcovcreamE] (19,15) circle (0.65);
+        \node[font=\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamE] at (16.5,12.6) {$O$};
+        \node[font=\heiti\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamE] at (24,5.5) {旋转};
+      \end{scope}
+
+      % 左下：平移
+      \fill[zxswcovcardE, rounded corners=2mm] (18,76) rectangle (62,108);
+      \draw[zxswcovgoldE, line width=0.5pt, rounded corners=2mm] (18,76) rectangle (62,108);
+      \begin{scope}[shift={(18,76)}]
+        \draw[zxswcovmutedE, line width=0.45pt, dashed, opacity=0.7] (6,13) -- (27.5,15.2);
+        \draw[zxswcovmutedE, line width=0.45pt, dashed, opacity=0.7] (16,13) -- (37.5,15.2);
+        \draw[zxswcovtealE, line width=0.9pt, -{Stealth[length=4.5bp]}] (11,23) -- (33.5,25.2);
+        \draw[zxswcovcreamE, line width=1pt, fill=zxswcovcreamE, fill opacity=0.14]
+          (6,13) -- (16,13) -- (11,23) -- cycle;
+        \draw[zxswcovgoldE, line width=1pt] (26,15) -- (36,15) -- (31,25) -- cycle;
+        \node[font=\heiti\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamE] at (22,5.5) {平移};
+      \end{scope}
+
+      % 右下：相似（位似变换）
+      \fill[zxswcovcardE, rounded corners=2mm] (68,76) rectangle (112,108);
+      \draw[zxswcovgoldE, line width=0.5pt, rounded corners=2mm] (68,76) rectangle (112,108);
+      \begin{scope}[shift={(68,76)}]
+        \coordinate (S) at (4,12);
+        \coordinate (A1) at (13,14);
+        \coordinate (B1) at (21,14);
+        \coordinate (C1) at (17,20);
+        \draw[zxswcovmutedE, line width=0.45pt, dashed, opacity=0.8]
+          (S) -- ($(S)!2.2!(A1)$)
+          (S) -- ($(S)!2.2!(B1)$)
+          (S) -- ($(S)!2.2!(C1)$);
+        \draw[zxswcovcreamE, line width=1pt, fill=zxswcovcreamE, fill opacity=0.14]
+          (A1) -- (B1) -- (C1) -- cycle;
+        \draw[zxswcovgoldE, line width=1pt] (22,16) -- (38,16) -- (30,28) -- cycle;
+        \fill[zxswcovtealE] (S) circle (0.7);
+        \node[font=\fontsize{8bp}{10bp}\selectfont, text=zxswcovtealE] at (2.6,9.4) {$S$};
+        \node[font=\heiti\fontsize{8bp}{10bp}\selectfont, text=zxswcovcreamE] at (25,5.5) {相似};
+      \end{scope}
+
+      \draw[zxswcovgoldE, line width=0.7pt] (45,67) -- (61,67);
+      \fill[zxswcovgoldE] (65,68.3) -- (66.3,67) -- (65,65.7) -- (63.7,67) -- cycle;
+      \draw[zxswcovgoldE, line width=0.7pt] (69,67) -- (85,67);
+
+      \node[font=\heiti\bfseries\fontsize{30bp}{36bp}\selectfont, text=zxswcovcreamE] at (65,53.5)
+        {几何变换};
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovgoldE] at (65,37.5)
+        {蒋\quad 声};
+      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont, text=zxswcovcreamE] at (65,19)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \par\vspace*{\fill}
+  \endgroup
+\end{titlepage}
+
+\makezxswtitlepage{几何变换}{蒋声}{上海教育出版社}
+
+\zxswfrontmatter
+
+\zxswfrontsec{前\quad 言}
+
+有些初等几何问题的已知条件分散，不易全部用上，因而难以找到解题途径。如果适当地运用对称、旋转、平移、相似等几何变换，将图形的某些部分分别转移到适当的新位置，往往可将分散的条件聚拢，从而化难为易，发现解题的途径。本书的前六节就是介绍怎样利用这些简单几何变换解初等几何问题的。
+
+第七至九节介绍反演、仿射和射影这三种变换的初步知识。利用它们，不但可以非常简洁地解答一些难度较高的初等几何问题，还可从已知的几何定理变换出许多新的有趣事实。
+
+几何变换固然是解答初等几何困难题目的锐利武器，然而更重要的是，它还在现代数学理论中发挥着巨大的作用。我们在最后的一节也就是第十节中简单介绍了变换群等进一步的知识，就是为了指明几何变换之路通向何方。
+
+书末附有一百多个练习题，供读者选作，通过这些习题，可以了解一些例题的变形、发展和应用，进一步熟悉利用几何变换解题的方法，体会若干有用的小技巧和小窍门，并且举一反三，触类旁通。最后附有练习题解法要点。
+
+几何变换这个题材，在数学领域中涉及面很广，可以从许多不同角度加以介绍。本书的重点是介绍这种数学方法的初等应用，顺便提提与大学课程的联系。希望能对正在学习中学数学或准备参加数学竞赛的中学生们有所帮助。熟悉大学课程的读者们，也许觉得作者是在尝试挖掘用高等数学方法解决初等数学问题的潜力。不管怎么说，揭示中学数学和大学数学课程之间的内在联系，总是一件很有意义的事。限于作者水平，书中难免有缺点和错误之处，请同志们批评指正。
+
+\zxswsignature{作\quad 者\\1980.4.5}
+
+\makezxswtoc
+\zxswmainmatter
+% <<<PART_END>>>
+% PART_END_P3

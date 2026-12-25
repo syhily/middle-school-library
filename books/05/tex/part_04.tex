@@ -1,0 +1,829 @@
+% <<<PART_START>>> book=04 part=part_04 pdf=73-89
+\[
+\therefore \quad \left(\frac{1}{\alpha}\right)^{3}+\left(\frac{1}{\beta}\right)^{3}
+=-\frac{5\cdot\dfrac{37}{9}+2\cdot\dfrac{5}{3}}{-3}
+=\frac{215}{27}=7\frac{26}{27}.
+\]
+
+\textbf{[例2]}\quad 若方程 $x^{2}+px+q=0$ 的两根为 $\alpha$、$\beta$，求下列各对称函数的值：
+
+(1) $\alpha^{4}+\beta^{4}$；
+
+(2) $\dfrac{\alpha}{\alpha+2\beta}+\dfrac{\beta}{\beta+2\alpha}$.
+
+\textbf{解}\quad (1)
+\[
+\begin{aligned}
+\alpha^{4}+\beta^{4}
+&=(\alpha^{2}+\beta^{2})^{2}-2\alpha^{2}\beta^{2}\\
+&=[(\alpha+\beta)^{2}-2\alpha\beta]^{2}-2(\alpha\beta)^{2}\\
+&=[(-p)^{2}-2q]^{2}-2q^{2}=p^{4}-4p^{2}q+2q^{2}.
+\end{aligned}
+\]
+
+(2)
+\[
+\begin{aligned}
+\frac{\alpha}{\alpha+2\beta}+\frac{\beta}{\beta+2\alpha}
+&=\frac{2(\alpha^{2}+\beta^{2})+2\alpha\beta}{2(\alpha^{2}+\beta^{2})+5\alpha\beta}\\
+&=\frac{2[(\alpha+\beta)^{2}-2\alpha\beta]+2\alpha\beta}{2[(\alpha+\beta)^{2}-2\alpha\beta]+5\alpha\beta}\\
+&=\frac{2p^{2}-2q}{2p^{2}+q}.
+\end{aligned}
+\]
+
+\textbf{[例3]}\quad 设 $x^{2}-11x+22=0$ 的两根为 $\alpha$、$\beta$，求作以 $(\alpha+\beta)$，$\left(\dfrac{\beta}{\alpha}+\dfrac{\alpha}{\beta}\right)$ 为两根的二次方程。
+
+\textbf{解}\quad 由韦达定理
+\[
+\alpha+\beta=11,\qquad \alpha\beta=22.
+\]
+\[
+\begin{aligned}
+\therefore \quad (\alpha+\beta)+\left(\frac{\beta}{\alpha}+\frac{\alpha}{\beta}\right)
+&=\frac{\alpha\beta(\alpha+\beta)+\alpha^{2}+\beta^{2}}{\alpha\beta}\\
+&=\frac{\alpha\beta(\alpha+\beta)+(\alpha+\beta)^{2}-2\alpha\beta}{\alpha\beta}\\
+&=\frac{22\times 11+11^{2}-2\times 22}{22}\\
+&=\frac{29}{2}.
+\end{aligned}
+\]
+\[
+\begin{aligned}
+(\alpha+\beta)\left(\frac{\beta}{\alpha}+\frac{\alpha}{\beta}\right)
+&=\frac{(\alpha+\beta)(\alpha^{2}+\beta^{2})}{\alpha\beta}\\
+&=\frac{(\alpha+\beta)[(\alpha+\beta)^{2}-2\alpha\beta]}{\alpha\beta}\\
+&=\frac{11[11^{2}-2\times 22]}{22}=\frac{77}{2}.
+\end{aligned}
+\]
+所以所求方程为
+\[
+x^{2}-\frac{29}{2}x+\frac{77}{2}=0,
+\]
+即
+\[
+2x^{2}-29x+77=0.
+\]
+
+\textbf{[例4]}\quad 若 $\alpha$ 和 $\beta$ 是 $2x^{2}-4x+3=0$ 的两个根，求对称多项式 $\alpha^{5}\beta^{3}-3\alpha^{3}\beta+2\alpha^{2}\beta+2\alpha\beta^{2}-3\alpha\beta^{3}+\alpha^{3}\beta^{5}$ 的值。
+
+\textbf{解}\quad 由韦达定理
+\[
+\alpha+\beta=2,\qquad \alpha\beta=\frac{3}{2}.
+\]
+\[
+\begin{aligned}
+&\alpha^{2}+\beta^{2}=(\alpha+\beta)^{2}-2\alpha\beta=4-3=1.\\
+&\alpha^{5}\beta^{3}-3\alpha^{3}\beta+2\alpha^{2}\beta+2\alpha\beta^{2}-3\alpha\beta^{3}+\alpha^{3}\beta^{5}\\
+&\quad =\alpha^{3}\beta^{3}(\alpha^{2}+\beta^{2})-3\alpha\beta(\alpha^{2}+\beta^{2})+2\alpha\beta(\alpha+\beta)\\
+&\quad =\frac{27}{8}\cdot 1-3\cdot\frac{3}{2}\cdot 1+2\cdot\frac{3}{2}\cdot 2=\frac{39}{8}.
+\end{aligned}
+\]
+
+\zxswsub{4. 解对称方程组}
+
+含有几个变量的方程，如果交换这几个变量的位置，方程不变，这样的方程叫做对称方程。
+
+例如，$x+y=6$，$xy=10$，$x^{2}y+xy^{2}=42$，$x^{3}+y^{3}=468$，$x^{2}+3xy+y^{2}+2x+2y=8$ 等，都是对称方程。
+
+由对称方程构成的方程组，叫做对称方程组。
+
+下面我们讨论最简对称方程组 $\begin{cases} x+y=a, \\ xy=b \end{cases}$ 的解法。
+
+将 $x$、$y$ 看作一元二次方程 $x^{2}+px+q=0$ 的两个根。
+\[
+\because \quad x+y=a,\qquad xy=b.
+\]
+由韦达定理
+\[
+p=-a,\qquad q=b.
+\]
+$\therefore$ $x$、$y$ 为方程 $x^{2}-ax+b=0$ 的根。
+
+解这个方程，得
+\[
+x_{1}=\frac{a-\sqrt{a^{2}-4b}}{2},\qquad x_{2}=\frac{a+\sqrt{a^{2}-4b}}{2}.
+\]
+所以方程组的解为
+\[
+\begin{cases}
+x=\dfrac{a-\sqrt{a^{2}-4b}}{2}, \\[6bp]
+y=\dfrac{a+\sqrt{a^{2}-4b}}{2};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=\dfrac{a+\sqrt{a^{2}-4b}}{2}, \\[6bp]
+y=\dfrac{a-\sqrt{a^{2}-4b}}{2}.
+\end{cases}
+\]
+
+为了解一般的二元 $n$ 次对称方程组，下面我们先来证明一个重要的结论。
+
+\textbf{二元 $n$ 次对称多项式可由二元基本对称多项式的和或积来表示。}
+
+\textbf{证明}\quad 设二元 $n$ 次对称多项式为
+\[
+f(x,y)=\sum_{j+k<n} a_{i}x^{j}y^{k},
+\]
+而二元基本对称多项式为
+\[
+\sigma_{1}=x+y,\qquad \sigma_{2}=x\cdot y.
+\]
+将 $f(x,y)$ 的各项按 $x$ 的降幂排列，对于 $x$ 的同次幂，则按 $y$ 的降幂排列\footnote{如多项式 $x^{4}y^{2}+x^{2}y^{4}+x^{5}y^{3}+x^{3}y^{5}+x+y$，必须排列成 $x^{5}y^{3}+x^{4}y^{2}+x^{3}y^{5}+x^{2}y^{4}+x+y$}。且设 $f(x,y)$ 的首项为 $a_{0}x^{k_{1}}y^{k_{2}}$，在这一项中未知量的指数必然适合不等式
+\[
+k_{1}>k_{2},
+\]
+这是因为，假定 $k_{1}<k_{2}$ 的话，那末多项式 $f(x,y)$ 必会有 $c_{0}x^{k_{2}}y^{k_{1}}$，根据按 $x$ 降幂排列的原则，可知 $c_{0}x^{k_{2}}y^{k_{1}}$ 应排在 $a_{0}x^{k_{1}}y^{k_{2}}$ 之前，这与 $a_{0}x^{k_{1}}y^{k_{2}}$ 是首项相矛盾。
+
+现在我们来构造一个新的多项式
+\[
+f(x,y)-a_{0}\sigma_{1}^{k_{1}-k_{2}}\sigma_{2}^{k_{2}}=\varphi_{1}(x,y).
+\]
+再设 $\varphi_{1}(x,y)$ 的首项为 $b_{0}x^{l_{1}}y^{l_{2}}$，这一项中未知量的指数必然适合不等式
+\[
+k_{1}>l_{1}>l_{2}.
+\]
+那末
+\[
+\varphi_{1}(x,y)-b_{0}\sigma_{1}^{l_{1}-l_{2}}\sigma_{2}^{l_{2}}=\varphi_{2}(x,y).
+\]
+按此方法继续进行，总可得到
+\[
+\varphi_{n-1}(x,y)-r_{0}\sigma_{1}^{r_{1}-r_{2}}\sigma_{2}^{r_{2}}=0.
+\]
+所以
+\[
+f(x,y)-a_{0}\sigma_{1}^{k_{1}-k_{2}}\sigma_{2}^{k_{2}}-b_{0}\sigma_{1}^{l_{1}-l_{2}}\sigma_{2}^{l_{2}}-\cdots-r_{0}\sigma_{1}^{r_{1}-r_{2}}\sigma_{2}^{r_{2}}=0,
+\]
+就是
+\[
+f(x,y)=a_{0}\sigma_{1}^{k_{1}-k_{2}}\sigma_{2}^{k_{2}}+b_{0}\sigma_{1}^{l_{1}-l_{2}}\sigma_{2}^{l_{2}}+\cdots+r_{0}\sigma_{1}^{r_{1}-r_{2}}\sigma_{2}^{r_{2}}.
+\]
+
+所以两变量 $x$、$y$ 的 $n$ 次对称多项式可用 $x+y$、$xy$ 的和或积来表示。
+
+因此，含有两个变量的 $n$ 次整式对称方程所构成的方程组，可以将各个方程化为含有 $x+y$ 及 $xy$ 的方程。令 $u=x+y$，$v=xy$，解出 $u$ 和 $v$。再由方程组 $\begin{cases} x+y=u, \\ xy=v \end{cases}$ 可求出 $x$ 和 $y$。
+
+\textbf{[例1]}\quad 解方程组
+\[
+\begin{cases}
+2x^{2}+2y^{2}+3x+3y=1, \qquad (1) \\
+x^{2}y^{2}+xy-2=0. \qquad (2)
+\end{cases}
+\]
+
+\textbf{解}\quad 以 $(x+y)^{2}-2xy$ 代 $x^{2}+y^{2}$，将(1)式变形为
+\[
+2(x+y)^{2}-4xy+3(x+y)=1. \tag{3}
+\]
+令 $x+y=u$，$xy=v$，代入(2)、(3)式，得
+\[
+\begin{cases}
+v^{2}+v-2=0, \qquad (4) \\
+2u^{2}-4v+3u=1. \qquad (5)
+\end{cases}
+\]
+解(4)，得 $v=-2$ 或 $v=1$。
+
+将 $v=-2$ 代入(5)，得
+\[
+2u^{2}+8+3u=1,
+\]
+这个方程无实数解。
+
+将 $v=1$ 代入(5)，得
+\[
+2u^{2}-4+3u=1.
+\]
+解这个方程，得
+\[
+u=1 \quad \text{或} \quad u=-\frac{5}{2}.
+\]
+所以得方程组
+\[
+\text{(I)}\begin{cases}
+x+y=1, \\
+xy=1;
+\end{cases}
+\qquad
+\text{(II)}\begin{cases}
+x+y=-\dfrac{5}{2}, \\[4bp]
+xy=1.
+\end{cases}
+\]
+
+解方程组(I)：
+
+将 $x$、$y$ 看作方程 $z^{2}-z+1=0$ 的两个根，
+
+$\because \Delta=b^{2}-4ac=1-4<0$，所以方程无实数解。
+
+解方程组(II)：
+
+将 $x$、$y$ 看作方程 $z^{2}+\dfrac{5}{2}z+1=0$ 的两个根，解这个方程，得
+\[
+z_{1}=\frac{-5+\sqrt{25-8}}{4}=\frac{-5+\sqrt{17}}{4},
+\]
+\[
+z_{2}=\frac{-5-\sqrt{17}}{4}.
+\]
+\[
+\therefore \begin{cases}
+x=\dfrac{-5+\sqrt{17}}{4}, \\[4bp]
+y=\dfrac{-5-\sqrt{17}}{4};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=\dfrac{-5-\sqrt{17}}{4}, \\[4bp]
+y=\dfrac{-5+\sqrt{17}}{4}.
+\end{cases}
+\]
+
+\textbf{[例2]}\quad 解方程组
+\[
+\begin{cases}
+2x^{2}+5xy+2y^{2}+x+y+1=0, \\
+x^{2}+4xy+y^{2}+12x+12y+10=0.
+\end{cases}
+\]
+
+\textbf{解}\quad 以 $(x+y)^{2}-2xy$ 代 $x^{2}+y^{2}$，将原方程组变形为
+\[
+\begin{cases}
+2(x+y)^{2}+xy+(x+y)+1=0, \qquad (1) \\
+(x+y)^{2}+2xy+12(x+y)+10=0. \qquad (2)
+\end{cases}
+\]
+$(1)\times 2-(2)$，得
+\[
+3(x+y)^{2}-10(x+y)-8=0. \tag{3}
+\]
+解(3)，得
+\[
+x+y=4 \quad \text{或} \quad x+y=-\frac{2}{3}.
+\]
+将 $x+y=4$ 代入(1)，得 $xy=-37$。
+
+将 $x+y=-\dfrac{2}{3}$ 代入(1)，得 $xy=-\dfrac{11}{9}$，
+\[
+\therefore \quad
+\text{(I)}\begin{cases}
+x+y=4, \\
+xy=-37;
+\end{cases}
+\qquad
+\text{(II)}\begin{cases}
+x+y=-\dfrac{2}{3}, \\[4bp]
+xy=-\dfrac{11}{9}.
+\end{cases}
+\]
+
+解方程组(I)：
+
+将 $x$、$y$ 看作方程 $z^{2}-4z-37=0$ 的两个根，解这个方程得
+\[
+z=2\pm\sqrt{41},
+\]
+\[
+\therefore \begin{cases}
+x=2+\sqrt{41}, \\
+y=2-\sqrt{41};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=2-\sqrt{41}, \\
+y=2+\sqrt{41}.
+\end{cases}
+\]
+
+解方程组(II)：
+
+$x$、$y$ 为方程 \zxswerrata{$z^{2}+\frac{2}{3}x-\frac{11}{9}=0$}{原书 $x$ 系 $z$ 之误，应为 $z^{2}+\frac{2}{3}z-\frac{11}{9}=0$} 的两个根，解这个方程得
+\[
+z=\frac{-1\pm 2\sqrt{3}}{3}.
+\]
+\[
+\begin{cases}
+x=\dfrac{-1+2\sqrt{3}}{3}, \\[4bp]
+y=\dfrac{-1-2\sqrt{3}}{3};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=\dfrac{-1-2\sqrt{3}}{3}, \\[4bp]
+y=\dfrac{-1+2\sqrt{3}}{3}.
+\end{cases}
+\]
+
+\textbf{[例3]}\quad 解方程组
+\[
+\begin{cases}
+x^{3}+y^{3}=468, \qquad (1) \\
+x^{2}y+xy^{2}=420. \qquad (2)
+\end{cases}
+\]
+
+\textbf{解}\quad 以 $x^{3}+y^{3}=(x+y)[(x+y)^{2}-3xy]$ 代入(1)，得
+\[
+(x+y)[(x+y)^{2}-3xy]=468. \tag{3}
+\]
+由(2)得
+\[
+xy(x+y)=420. \tag{4}
+\]
+令 $x+y=u$，$xy=v$，代入(3)与(4)，得
+\[
+\begin{cases}
+u^{3}-3uv=468, \\
+uv=420.
+\end{cases}
+\]
+解这个方程组，得
+\[
+u=12,\qquad v=35.
+\]
+即
+\[
+\begin{cases}
+x+y=12, \\
+xy=35.
+\end{cases}
+\]
+解得
+\[
+\begin{cases}
+x=5, \\
+y=7;
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=7, \\
+y=5.
+\end{cases}
+\]
+
+\textbf{[例4]}\quad 解方程组
+\[
+\begin{cases}
+x-y=d, \\
+xy=p.
+\end{cases}
+\]
+
+\textbf{解}\quad 原方程组可变形为
+\[
+\begin{cases}
+x+(-y)=d, \\
+x(-y)=-p.
+\end{cases}
+\]
+所以 $x$ 和 $(-y)$ 可以看作方程
+\[
+z^{2}-dz-p=0
+\]
+的两个根。
+
+解这个方程，得
+\[
+z=\frac{d\pm\sqrt{d^{2}+4p}}{2}.
+\]
+所以原方程组的解为
+\[
+\begin{cases}
+x=\dfrac{d+\sqrt{d^{2}+4p}}{2}, \\[6bp]
+y=\dfrac{-d+\sqrt{d^{2}+4p}}{2};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x=\dfrac{d-\sqrt{d^{2}+4p}}{2}, \\[6bp]
+y=\dfrac{-d-\sqrt{d^{2}+4p}}{2}.
+\end{cases}
+\]
+
+\textbf{[例5]}\quad 解方程组
+\[
+\begin{cases}
+x^{2}+y^{2}=6, \qquad (1) \\
+x-y=2. \qquad (2)
+\end{cases}
+\]
+
+这个方程组，经过同解变形后可以化为对称方程组来解。
+
+\textbf{解}\quad 把(2)式两边平方，得
+\[
+x^{2}-2xy+y^{2}=4. \tag{3}
+\]
+$(3)-(1)$，得
+\[
+-2xy=-2
+\]
+即
+\[
+x(-y)=-1.
+\]
+因此得方程组
+\[
+\begin{cases}
+x-y=2, \\
+x(-y)=-1.
+\end{cases}
+\]
+将 $x$，$-y$ 看作方程
+\[
+z^{2}-2z-1=0
+\]
+的两个根。
+
+解这个方程，得
+\[
+z_{1}=1+\sqrt{2},\qquad z_{2}=1-\sqrt{2}.
+\]
+\[
+\therefore \begin{cases}
+x_{1}=1+\sqrt{2}, \\
+-y_{1}=1-\sqrt{2};
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x_{2}=1-\sqrt{2}, \\
+-y_{2}=1+\sqrt{2}.
+\end{cases}
+\]
+所以原方程组的解为
+\[
+\begin{cases}
+x_{1}=1+\sqrt{2}, \\
+y_{1}=\sqrt{2}-1;
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x_{2}=1-\sqrt{2}, \\
+y_{2}=-\sqrt{2}-1.
+\end{cases}
+\]
+
+\textbf{[例6]}\quad 解方程组
+\[
+\begin{cases}
+\dfrac{1}{x^{3}}-\dfrac{1}{y^{3}}=26, \\[8bp]
+\dfrac{1}{x}-\dfrac{1}{y}=2.
+\end{cases}
+\]
+
+\textbf{解}\quad 设 $\dfrac{1}{x}=u$，$\dfrac{1}{y}=v$，那么原方程就是
+\[
+\begin{cases}
+u^{3}-v^{3}=26, \\
+u-v=2.
+\end{cases} \tag{I}
+\]
+将方程(I)变形为
+\[
+\begin{cases}
+(u-v)(u^{2}+uv+v^{2})=26, \qquad (1) \\
+u-v=2. \qquad (2)
+\end{cases}
+\]
+\[
+\because \quad u^{2}+v^{2}=(u-v)^{2}+2uv=4+2uv.
+\]
+$\therefore$ (1)式可以变形为
+\[
+2(4+2uv+uv)=26,
+\]
+解得
+\[
+uv=3.
+\]
+所以得方程组
+\[
+\begin{cases}
+u-v=2, \\
+u(-v)=-3.
+\end{cases}
+\]
+将 $u$、$-v$ 看作方程
+\[
+z^{2}-2z-3=0
+\]
+的两个根。
+
+解这个方程，得
+\[
+z_{1}=3,\qquad z_{2}=-1.
+\]
+\[
+\therefore \begin{cases}
+u=3, \\
+v=1;
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+u=-1, \\
+v=-3.
+\end{cases}
+\]
+所以原方程组的解为
+\[
+\begin{cases}
+x_{1}=\dfrac{1}{3}, \\[4bp]
+y_{1}=1;
+\end{cases}
+\quad \text{或} \quad
+\begin{cases}
+x_{2}=-1, \\[4bp]
+y_{2}=-\dfrac{1}{3}.
+\end{cases}
+\]
+
+\zxswsub{5. 圆锥曲线的切线的讨论}
+
+\textbf{(1) 圆锥曲线的切线存在的条件}
+
+在平面几何中已经知道，过平面上一点 $P$ 能否作圆的切线？可以作几条？这是根据 $P$ 点与圆的位置关系来确定的。如果 $P$ 点在圆外，则过 $P$ 点可作圆的两条切线；如果 $P$ 点在圆上，则过 $P$ 点可作圆的一条切线；如果 $P$ 点在圆内，则过 $P$ 点不存在圆的切线。
+
+设圆的方程为 $x^{2}+y^{2}=r^{2}$，$P$ 点的坐标为 $(x_{0},y_{0})$，若 $x_{0}^{2}+y_{0}^{2}>r^{2}$，即 $P(x_{0},y_{0})$ 到圆心 $O$ 的距离大于圆半径 $r$，则 $P(x_{0},y_{0})$ 在圆外，过 $P(x_{0},y_{0})$ 有圆的两条切线；若 $x_{0}^{2}+y_{0}^{2}=r^{2}$，即 $P(x_{0},y_{0})$ 到圆心 $O$ 的距离等于圆半径 $r$，则 $P(x_{0},y_{0})$ 在圆上，过 $P(x_{0},y_{0})$ 有圆的一条切线；若 $x_{0}^{2}+y_{0}^{2}<r^{2}$，即 $P(x_{0},y_{0})$ 到圆心 $O$ 的距离小于圆半径 $r$，过 $P(x_{0},y_{0})$ 不存在圆的切线。
+
+现在我们来讨论，平面上的点在什么条件下可以作圆锥曲线的切线，能够作几条。
+
+问题一：
+
+设椭圆的方程为 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$，平面上点 $P$ 的坐标为 $(x_{0},y_{0})$，在什么条件下，过 $P(x_{0},y_{0})$ 能作椭圆的切线？可以作几条？
+
+前面已经讲过，设切线的斜率为 $k$，则椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 的切线方程为
+\[
+y=kx\pm\sqrt{a^{2}k^{2}+b^{2}}.
+\]
+因为切线过点 $P(x_{0},y_{0})$，所以
+\[
+\begin{gathered}
+y_{0}=kx_{0}\pm\sqrt{a^{2}k^{2}+b^{2}},\\
+\text{即}\quad y_{0}-kx_{0}=\pm\sqrt{a^{2}k^{2}+b^{2}}.
+\end{gathered}
+\]
+两边平方，整理，得
+\[
+(a^{2}-x_{0}^{2})k^{2}+2x_{0}y_{0}k+b^{2}-y_{0}^{2}=0. \tag{1}
+\]
+这是关于 $k$ 的二次方程。
+
+如果方程(1)有两个不等的实数根 $k_{1}$、$k_{2}$，则过 $P(x_{0},y_{0})$ 有椭圆的两条切线。
+
+方程(1)有两个不等的实数根的充要条件是 $\Delta>0$，即
+\[
+\begin{aligned}
+&4x_{0}^{2}y_{0}^{2}-4(a^{2}-x_{0}^{2})(b^{2}-y_{0}^{2})>0,\\
+&x_{0}^{2}y_{0}^{2}-a^{2}b^{2}+b^{2}x_{0}^{2}+a^{2}y_{0}^{2}-x_{0}^{2}y_{0}^{2}>0,\\
+&b^{2}x_{0}^{2}+a^{2}y_{0}^{2}>a^{2}b^{2},
+\end{aligned}
+\]
+即
+\[
+\frac{x_{0}^{2}}{a^{2}}+\frac{y_{0}^{2}}{b^{2}}>1.
+\]
+
+如果方程(1)有相等的两个实数根，则过 $P(x_{0},y_{0})$ 有椭圆的一条切线。
+
+方程(1)有相等的两个实数根的充要条件是 $\Delta=0$，即
+\[
+4x_{0}^{2}y_{0}^{2}-4(a^{2}-x_{0}^{2})(b^{2}-y_{0}^{2})=0,
+\]
+就是
+\[
+\frac{x_{0}^{2}}{a^{2}}+\frac{y_{0}^{2}}{b^{2}}=1.
+\]
+
+如果方程(1)没有实数根，则过 $P(x_{0},y_{0})$ 的椭圆的切线不存在。
+
+方程(1)没有实数根的充要条件是 $\Delta<0$，即
+\[
+4x_{0}^{2}y_{0}^{2}-4(a^{2}-x_{0}^{2})(b^{2}-y_{0}^{2})<0,
+\]
+就是
+\[
+\frac{x_{0}^{2}}{a^{2}}+\frac{y_{0}^{2}}{b^{2}}<1.
+\]
+
+所以当 $\dfrac{x_{0}^{2}}{a^{2}}+\dfrac{y_{0}^{2}}{b^{2}}>1$ 时，过 $P(x_{0},y_{0})$ 有椭圆的两条切线；
+
+当 $\dfrac{x_{0}^{2}}{a^{2}}+\dfrac{y_{0}^{2}}{b^{2}}=1$ 时，过 $P(x_{0},y_{0})$ 有椭圆的一条切线；
+
+当 $\dfrac{x_{0}^{2}}{a^{2}}+\dfrac{y_{0}^{2}}{b^{2}}<1$ 时，过 $P(x_{0},y_{0})$ 的椭圆的切线不存在。
+
+问题二：
+
+设双曲线的方程为 $\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1$，平面上点 $P$ 的坐标为 $(x_{0},y_{0})$，在什么条件下，过 $P(x_{0},y_{0})$ 能作双曲线的切线？能够作几条？
+
+设切线的斜率为 $k$，则双曲线 $\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1$ 的切线方程为
+\[
+y=kx\pm\sqrt{a^{2}k^{2}-b^{2}}.
+\]
+因为切线过点 $P(x_{0},y_{0})$，所以
+\[
+\begin{gathered}
+y_{0}=kx_{0}\pm\sqrt{a^{2}k^{2}-b^{2}},\\
+\text{即}\quad y_{0}-kx_{0}=\pm\sqrt{a^{2}k^{2}-b^{2}}.
+\end{gathered}
+\]
+两边平方，整理，得
+\[
+(a^{2}-x_{0}^{2})k^{2}+2x_{0}y_{0}k-(b^{2}+y_{0}^{2})=0. \tag{2}
+\]
+这是一个关于 $k$ 的二次方程。
+
+如果方程(2)有两个不等的实数根 $k_{1}$、$k_{2}$，则过 $P(x_{0},y_{0})$ 有双曲线的两条切线。
+
+方程(2)有两个不等的实数根的充要条件是 $\Delta>0$，即
+\[
+\begin{aligned}
+&4x_{0}^{2}y_{0}^{2}+4(a^{2}-x_{0}^{2})(b^{2}+y_{0}^{2})>0.\\
+&x_{0}^{2}y_{0}^{2}+a^{2}b^{2}-b^{2}x_{0}^{2}+a^{2}y_{0}^{2}-x_{0}^{2}y_{0}^{2}>0,\\
+&b^{2}x_{0}^{2}-a^{2}y_{0}^{2}<a^{2}b^{2},
+\end{aligned}
+\]
+即
+\[
+\frac{x_{0}^{2}}{a^{2}}-\frac{y_{0}^{2}}{b^{2}}<1.
+\]
+
+如果方程(2)有两个相等的实数根 $k_{1}=k_{2}$，则过 $P(x_{0},y_{0})$ 有双曲线的一条切线。
+
+方程(2)有两个相等的实数根的充要条件是 $\Delta=0$，即
+\[
+4x_{0}^{2}y_{0}^{2}+4(a^{2}-x_{0}^{2})(b^{2}+y_{0}^{2})=0.
+\]
+即
+\[
+\frac{x_{0}^{2}}{a^{2}}-\frac{y_{0}^{2}}{b^{2}}=1.
+\]
+
+如果方程(2)没有实数根，则过 $P(x_{0},y_{0})$ 双曲线的切线不存在。
+
+方程(2)没有实数根的充要条件是 $\Delta<0$，即
+\[
+4x_{0}^{2}y_{0}^{2}+4(a^{2}-x_{0}^{2})(b^{2}+y_{0}^{2})<0,
+\]
+即
+\[
+\frac{x_{0}^{2}}{a^{2}}-\frac{y_{0}^{2}}{b^{2}}>1.
+\]
+
+所以当 $\dfrac{x_{0}^{2}}{a^{2}}-\dfrac{y_{0}^{2}}{b^{2}}<1$ 时，过 $P(x_{0},y_{0})$ 有双曲线的两条切线；
+
+当 $\dfrac{x_{0}^{2}}{a^{2}}-\dfrac{y_{0}^{2}}{b^{2}}=1$ 时，过 $P(x_{0},y_{0})$ 有双曲线的一条切线；
+
+当 $\dfrac{x_{0}^{2}}{a^{2}}-\dfrac{y_{0}^{2}}{b^{2}}>1$ 时，过 $P(x_{0},y_{0})$ 双曲线的切线不存在。
+
+问题三：
+
+设抛物线的方程为 $y^{2}=2px$，平面上点 $P$ 的坐标为 $(x_{0},y_{0})$，在什么条件下，过 $P(x_{0},y_{0})$ 能作抛物线的切线，能作几条？
+
+设切线的斜率为 $k$，则抛物线 $y^{2}=2px$ 的切线方程为
+\[
+y=kx+\frac{p}{2k}.
+\]
+因为切线过 $P(x_{0},y_{0})$，所以
+\[
+y_{0}=kx_{0}+\frac{p}{2k}.
+\]
+即
+\[
+2x_{0}k^{2}-2y_{0}k+p=0.
+\]
+这是一个关于 $k$ 的二次方程。
+
+如果方程有两个不等的实数根，则过 $P(x_{0},y_{0})$ 有抛物线的两条切线。方程有两个不等实数根的充要条件是 $\Delta>0$，即
+\[
+\begin{gathered}
+(2y_{0})^{2}-8x_{0}p>0.\\
+y_{0}^{2}>2px_{0}.
+\end{gathered}
+\]
+所以当 $y_{0}^{2}>2px_{0}$ 时，过 $P(x_{0},y_{0})$ 有抛物线的两条切线。
+
+仿上方法可得：
+
+当 $y_{0}^{2}=2px_{0}$ 时，过 $P(x_{0},y_{0})$ 有抛物线的一条切线。
+
+当 $y_{0}^{2}<2px_{0}$ 时，过 $P(x_{0},y_{0})$ 抛物线的切线不存在。
+
+\textbf{[例1]}\quad 过点 $(4,3)$ 能否作椭圆 $\dfrac{x^{2}}{9}+\dfrac{y^{2}}{4}=1$ 的切线？能够作几条？过 $(2,-1)$ 点呢？
+
+\textbf{解}\quad $\because \quad \dfrac{4^{2}}{9}+\dfrac{3^{2}}{4}>1$，
+
+$\therefore$ 过点 $(4,3)$ 能作椭圆 $\dfrac{x^{2}}{9}+\dfrac{y^{2}}{4}=1$ 的切线，且能作两条。
+
+$\because \quad \dfrac{4}{9}+\dfrac{1}{4}=\dfrac{25}{36}<1$，
+
+$\therefore$ 过点 $(2,-1)$ 不能作椭圆 $\dfrac{x^{2}}{9}+\dfrac{y^{2}}{4}=1$ 的切线。
+
+\textbf{[例2]}\quad 过点 $M(-6,3)$ 能否作抛物线 $2y^{2}=9x$ 的切线？如果能作，求出切线的方程。
+
+\textbf{解}\quad $\because \quad 2\cdot 3^{2}>9\cdot(-6)$.
+
+$\therefore$ 过点 $M(-6,3)$ 可作抛物线的两条切线。
+
+切线的斜率 $k$ 为方程 $2x_{0}k^{2}-2y_{0}k+p=0$ 的根。
+
+将 $p=\dfrac{9}{4}$、$x_{0}=-6$、$y_{0}=3$ 代入方程，得
+\[
+\begin{gathered}
+12k^{2}+6k-\frac{9}{4}=0,\\
+16k^{2}+8k-3=0,\\
+\therefore \quad k_{1}=\frac{1}{4},\qquad k_{2}=-\frac{3}{4},
+\end{gathered}
+\]
+所以所求方程为
+\[
+y-3=\frac{1}{4}(x+6) \quad \text{和} \quad y-3=-\frac{3}{4}(x+6).
+\]
+即
+\[
+y=\frac{1}{4}x+\frac{9}{2},
+\]
+和
+\[
+y=-\frac{3}{4}x-\frac{3}{2}.
+\]
+
+\textbf{(2) 垂直两切线的交点的轨迹}
+
+
+现在我们来讨论，点 $(x_{0},y_{0})$ 在圆锥曲线外部且过该点的两切线垂直，具有这样性质的点的轨迹是什么。
+
+问题一：
+
+求椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 的两条互相垂直的切线的交点的轨迹。
+
+斜率为 $k$ 的椭圆的切线方程为
+\[
+y=kx\pm\sqrt{a^{2}k^{2}+b^{2}},
+\]
+设两互相垂直的切线的交点的坐标为 $(x_{0},y_{0})$，因为切线过 $(x_{0},y_{0})$，所以
+\[
+\begin{gathered}
+y_{0}=kx_{0}\pm\sqrt{a^{2}k^{2}+b^{2}},\\
+\text{即}\quad y_{0}-kx_{0}=\pm\sqrt{a^{2}k^{2}+b^{2}}.
+\end{gathered}
+\]
+两边平方，整理，得
+\[
+(a^{2}-x_{0}^{2})k^{2}+2x_{0}y_{0}k+(b^{2}-y_{0}^{2})=0. \tag{1}
+\]
+这个方程的两个根 $k_{1}$ 和 $k_{2}$ 为两切线的斜率，因为两切线互相垂直，所以 $k_{1}k_{2}=-1$。
+
+由韦达定理，得
+\[
+\begin{gathered}
+k_{1}k_{2}=\frac{b^{2}-y_{0}^{2}}{a^{2}-x_{0}^{2}},\\
+\therefore \quad \frac{b^{2}-y_{0}^{2}}{a^{2}-x_{0}^{2}}=-1,\\
+b^{2}-y_{0}^{2}=-(a^{2}-x_{0}^{2}),\\
+x_{0}^{2}+y_{0}^{2}=a^{2}+b^{2}.
+\end{gathered}
+\]
+$\therefore$ 点 $(x_{0},y_{0})$ 在圆 $x^{2}+y^{2}=a^{2}+b^{2}$ 上。
+
+反之，如果 $(x_{0},y_{0})$ 是圆 $x^{2}+y^{2}=a^{2}+b^{2}$ 上任意一点。则
+\[
+\begin{gathered}
+x_{0}^{2}+y_{0}^{2}=a^{2}+b^{2},\\
+b^{2}-y_{0}^{2}=-(a^{2}-x_{0}^{2}).\\
+\therefore \quad \frac{b^{2}-y_{0}^{2}}{(a^{2}-x_{0}^{2})}=-1.
+\end{gathered}
+\]
+而
+\[
+k_{1}k_{2}=\frac{b^{2}-y_{0}^{2}}{a^{2}-x_{0}^{2}},
+\]
+\[
+\therefore \quad k_{1}k_{2}=-1.
+\]
+$\therefore$ 过 $(x_{0},y_{0})$ 的椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 的两切线垂直。
+
+所以椭圆 $\dfrac{x^{2}}{a^{2}}+\dfrac{y^{2}}{b^{2}}=1$ 的两条互相垂直的切线交点的轨迹是圆 $x^{2}+y^{2}=a^{2}+b^{2}$。
+
+问题二：
+
+求双曲线 $\dfrac{x^{2}}{a^{2}}-\dfrac{y^{2}}{b^{2}}=1$ 的两条互相垂直的切线交点的轨迹。
+
+斜率为 $k$ 的双曲线的切线方程为
+\[
+y=kx\pm\sqrt{a^{2}k^{2}-b^{2}}.
+\]
+设互相垂直的两切线交点的坐标为 $(x_{0},y_{0})$，因为切线过 $(x_{0},y_{0})$，所以
+\[
+\begin{gathered}
+y_{0}=kx_{0}\pm\sqrt{a^{2}k^{2}-b^{2}},\\
+\text{即}\quad y_{0}-kx_{0}=\pm\sqrt{a^{2}k^{2}-b^{2}}.
+\end{gathered}
+\]
+两边平方，整理，得
+\[
+(a^{2}-x_{0}^{2})k^{2}+2x_{0}y_{0}k-b^{2}-y_{0}^{2}=0.
+\]
+这个方程的两根 $k_{1}$ 和 $k_{2}$ 为两切线的斜率，因为两切线互相垂直，所以 $k_{1}k_{2}=-1$。
+
+由韦达定理，得
+\[
+k_{1}k_{2}=\frac{-b^{2}-y_{0}^{2}}{a^{2}-x_{0}^{2}},
+\]
+
+% <<<PART_END>>>

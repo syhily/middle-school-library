@@ -1,0 +1,86 @@
+% PART_START_P1
+\definecolor{zxswcovbgA31}{HTML}{1B4256}
+\definecolor{zxswcovgoldA31}{HTML}{E9BE6A}
+\definecolor{zxswcovcreamA31}{HTML}{FAF5E8}
+\definecolor{zxswcovcoralA31}{HTML}{E8876B}
+\definecolor{zxswcovtealA31}{HTML}{4A7E90}
+\definecolor{zxswcovshellA31}{HTML}{8CC0CE}
+
+\begin{titlepage}
+  \thispagestyle{empty}%
+  \null
+  \begin{tikzpicture}[remember picture,overlay]
+    \begin{scope}[shift={(current page.south west)},x=1bp,y=1bp]
+      \fill[zxswcovbgA31] (0,0) rectangle (368.5,521.57);
+      \draw[zxswcovgoldA31, line width=1pt] (14,14) rectangle (354.5,507.57);
+      \draw[zxswcovgoldA31, line width=0.4pt] (18,18) rectangle (350.5,503.57);
+
+      % 丛书名
+      \node[font=\heiti\fontsize{11bp}{15bp}\selectfont, text=zxswcovcreamA31] at (184.25,484)
+        {中\quad 学\quad 生\quad 文\quad 库};
+      \draw[zxswcovgoldA31, line width=0.6pt] (62,484) -- (86,484);
+      \draw[zxswcovgoldA31, line width=0.6pt] (282.5,484) -- (306.5,484);
+
+      % 左 medallion：四叶玫瑰线 r = a cos(2 theta)
+      \begin{scope}[shift={(108,358)}]
+        \draw[zxswcovtealA31, line width=0.6pt] (-56,0) -- (56,0) (0,-56) -- (0,56);
+        \draw[zxswcovcoralA31, line width=1.3pt, smooth, domain=0:360, samples=240]
+          plot ({46*cos(2*\x)*cos(\x)}, {46*cos(2*\x)*sin(\x)});
+        \fill[zxswcovgoldA31] (0,0) circle (2bp);
+      \end{scope}
+
+      % 右 medallion：对数螺线（致敬原书封面海螺螺旋与本书对数螺线一节）
+      \begin{scope}[shift={(260,358)}]
+        \foreach \a in {0,40,...,1520} {
+          \draw[zxswcovshellA31, line width=0.5pt]
+            ({8*exp(0.0011*\a)*cos(\a)}, {8*exp(0.0011*\a)*sin(\a)})
+            .. controls ({9.8*exp(0.0011*\a)*cos(\a+28)}, {9.8*exp(0.0011*\a)*sin(\a+28)}) ..
+            ({8*exp(0.0011*(\a+360))*cos(\a+360)}, {8*exp(0.0011*(\a+360))*sin(\a+360)});
+        }
+        \draw[zxswcovgoldA31, line width=1.5pt, smooth, domain=0:1650, samples=360]
+          plot ({8*exp(0.0011*\x)*cos(\x)}, {8*exp(0.0011*\x)*sin(\x)});
+      \end{scope}
+
+      % 下方：摆线与滚圆（生成圆与轨迹点）
+      \draw[zxswcovtealA31, line width=0.8pt] (86,228) -- (282.5,228);
+      \draw[zxswcovcreamA31, line width=1.5pt, smooth, domain=0:360, samples=120]
+        plot ({102.55 + 26*(\x*pi/180 - sin(\x))}, {228 + 26*(1 - cos(\x))});
+      \draw[zxswcovcreamA31, line width=0.7pt] (184.25,254) circle (26bp);
+      \draw[zxswcovgoldA31, line width=0.7pt] (184.25,254) -- (184.25,280);
+      \fill[zxswcovgoldA31] (184.25,254) circle (1.5bp);
+      \fill[zxswcovcoralA31] (184.25,280) circle (2.4bp);
+
+      % 分隔饰花
+      \fill[zxswcovgoldA31] (184.25,203) -- (188.5,198.5) -- (184.25,194) -- (180,198.5) -- cycle;
+      \draw[zxswcovgoldA31, line width=0.7pt] (130,198.5) -- (170,198.5);
+      \draw[zxswcovgoldA31, line width=0.7pt] (198.5,198.5) -- (238.5,198.5);
+
+      % 书名、作者、出版社
+      \node[font=\heiti\bfseries\fontsize{25bp}{32bp}\selectfont, text=zxswcovcreamA31] at (184.25,160)
+        {形形色色的曲线};
+      \node[font=\zhsong\fontsize{13bp}{18bp}\selectfont, text=zxswcovgoldA31] at (184.25,120)
+        {蒋\quad 声};
+      \node[font=\heiti\fontsize{11.5bp}{16bp}\selectfont, text=zxswcovcreamA31] at (184.25,52)
+        {上海教育出版社};
+    \end{scope}
+  \end{tikzpicture}%
+  \vspace*{\fill}
+\end{titlepage}
+
+\makezxswtitlepage{形形色色的曲线}{蒋声}{上海教育出版社}
+
+\zxswfrontmatter
+
+\zxswfrontsec{前\quad 言}
+
+各种各样的曲线，形状千姿百态，性质丰富多采，应用举不胜举。无论从哪一方面看，用“形形色色”这四个字来形容曲线，都显得十分恰当。这本以《形形色色的曲线》为题的小册子，就是试图在中学数学知识的基础上，谈谈各种著名的、美丽的和有用的特殊曲线。读者看这本书，一方面可以把刚刚学过的解析几何与微积分知识用起来，另一方面可以增长知识，弄清楚一些有趣事实的数学原理。
+
+你知道电影里是用什么方法来产生光芒四射的效果吗？那里就是利用了某一种曲线的性质，而且这种曲线还有许多奇妙的性质，以至于一位大名鼎鼎的数学家特地在遗嘱里吩咐要把它刻在自己的墓碑上。你一定知道两个物体从不同的高度一起下落，下面的物体先落地，然而你是不是知道，两个物体同时从不同的高度沿着某一种曲线下滑，却能同时滑到终端？……诸如此类，本书当然都要介绍。不过，为了让读者能从阅读中获得最大的乐趣，在前言里还是少说为宜。一面阅读，一面思考，一面联想，或许更有意思些。
+
+为了把一些专门知识通俗地叙述出来，本书难免出现各种缺点和错误，恳请读者多多批评指正。
+
+\zxswsignature{作\quad 者\\1983年8月1日于扬州}
+
+\makezxswtoc
+\zxswmainmatter
+% PART_END_P8

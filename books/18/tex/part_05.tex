@@ -1,0 +1,523 @@
+% <<<PART_START>>> book=17 part=part_05 pdf=89-113
+\[
+\begin{cases}
+a_{1}=\dfrac{3}{5},\\[4bp]
+a_{2}=-\dfrac{4}{5},
+\end{cases}
+\qquad
+\begin{cases}
+a_{1}=-\dfrac{3}{5},\\[4bp]
+a_{2}=\dfrac{4}{5}.
+\end{cases}
+\]
+因此所求的向量 $\overrightarrow{OA}$ 的坐标表示为 $\left(\dfrac{3}{5},\ -\dfrac{4}{5},\ 0\right)$ 或 $\left(-\dfrac{3}{5},\ \dfrac{4}{5},\ 0\right)$。
+
+\zxswsub{练习题十}
+
+1. 平面 $\alpha$ 内有互相垂直的向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$。平面 $\alpha$ 外有向量 $\boldsymbol{c}$，$\boldsymbol{c}$ 和 $\boldsymbol{a}$、$\boldsymbol{c}$ 和 $\boldsymbol{b}$ 都成 $60^{\circ}$ 角。已知向量 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 的长度分别是 $7$、$5$、$10$，求向量 $2\boldsymbol{a}-3\boldsymbol{b}+\boldsymbol{c}$ 与 $\boldsymbol{a}+\boldsymbol{b}-2\boldsymbol{c}$ 的数量积。
+
+\zxswfig{0.28}{figures/p0089_062_407.png}{（第1题）}
+
+2. 向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 必须满足什么条件，才能使 $\boldsymbol{a}+\boldsymbol{b}$ 和 $\boldsymbol{a}-\boldsymbol{b}$ 互相垂直？（各个向量都不是零向量。）
+
+3. 已知 $A$、$B$、$C$ 三点的坐标分别为 $A(3, -1, 7)$、$B(-1, 2, -5)$、$C(1, 0, 5)$，求向量 $\overrightarrow{AB}-2\overrightarrow{CB}$ 与 $2\overrightarrow{BC}+\overrightarrow{BA}$ 的数量积。
+
+4. 一个力 $\boldsymbol{f}=(3, 5, -4)$（以牛顿为单位）作用在一个物体上，产生了一个移动 $\boldsymbol{a}=(2, 6, -1)$（以米为单位）。求这个力所做的功。
+
+5. 已知两个向量的方向余弦分别是 $\cos\alpha_{1}$、$\cos\beta_{1}$、$\cos\gamma_{1}$ 和 $\cos\alpha_{2}$、$\cos\beta_{2}$、$\cos\gamma_{2}$，它们的夹角是 $\theta$，求证
+\[\cos\theta=\cos\alpha_{1}\cos\alpha_{2}+\cos\beta_{1}\cos\beta_{2}+\cos\gamma_{1}\cos\gamma_{2}.\]
+
+6. $\triangle ABC$ 的三个顶点的坐标是 $A(0, 0, 10)$、$B(-2, 4, 6)$、$C(2, 2, 2)$。求证这个三角形是直角三角形。
+
+7. $k$ 是什么值时，能使两个向量 $\boldsymbol{a}=(k, -5, 2)$ 与 $\boldsymbol{\beta}=(1, 7, -k)$ 互相垂直？
+
+8. 一个向量 $\boldsymbol{a}$ 的长度为 $7$，$\boldsymbol{a}$ 与向量 $\boldsymbol{\beta}=(2, 2, 3)$ 互相垂直，又 $\boldsymbol{a}$ 与向量 $\boldsymbol{\gamma}=(-22, -5, 18)$ 互相垂直。求 $\boldsymbol{a}$ 的坐标表示。
+
+\zxswsec{4. 向量的向量积}
+
+我们已经说过，向量和向量有两种乘法。在第一章第 6 节和第二章第 3 节中，我们讲了其中的一种乘法——向量的“点乘”。向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的点乘用 $\boldsymbol{a}\cdot\boldsymbol{b}$ 表示，其中的乘号为“$\cdot$”，点乘的结果就是向量的数量积，数量积是一个数量，而不是一个向量。
+
+向量和向量的另一种乘法是向量的“叉乘”。向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的叉乘用 $\boldsymbol{a}\times\boldsymbol{b}$ 表示，其中的乘号用“$\times$”，叉乘的结果得到向量的向量积，它是一个向量。
+
+那么什么是向量和向量的叉乘，什么是向量的向量积呢？
+
+我们先来看实际例子。
+
+一个力作用于一个物体上的 $A$ 点（图 2·27），产生一个力矩。这个力矩能使这个物体绕着一个轴 $O$ 转动。设力 $\boldsymbol{f}$ 的大小是 $f$ 牛顿，表示力臂的向量 $\boldsymbol{a}=\overrightarrow{OA}$ 的大小是 $a$ 米。那么当 $\boldsymbol{f}$ 与 $\overrightarrow{OA}$ 垂直时（图 2·28），力矩的大小是 $fa$ 牛顿·米。当 $\boldsymbol{f}$ 与 $\overrightarrow{OA}$ 成 $\theta$ 角时（图 2·29），力矩的大小是 $fa\sin\theta$ 牛顿·米（$f\sin\theta$ 就是力 $\boldsymbol{f}$ 在垂直于 $\boldsymbol{a}$ 的方向上的分力的大小）。当然，$\theta=90^{\circ}$ 时，$\sin\theta=1$，力矩的大小就是 $fa$ 牛顿·米。
+
+\zxswfigpair{figures/p0091_108_139.png}{图 2·27}{figures/p0091_518_146.png}{图 2·28}
+\zxswfig{0.28}{figures/p0091_086_331.png}{图 2·29}
+
+一个力矩可以用一个向量来表示。
+
+力 $\boldsymbol{f}$ 与力臂 $\boldsymbol{a}$ 所产生的力矩，可以用一个向量 $\boldsymbol{m}$ 来表示，它的大小就是 $fa\sin\theta$，它的方向是垂直于 $\boldsymbol{f}$ 和 $\boldsymbol{a}$ 所确定的平面的方向，而使 $\boldsymbol{a}$、$\boldsymbol{f}$ 和 $\boldsymbol{m}$ 构成右手系。
+
+如在图 2·30 中，力 $\boldsymbol{f}$ 和力臂 $\boldsymbol{a}$ 产生的力矩 $\boldsymbol{m}$，它的大小是 $|\boldsymbol{f}|\,|\boldsymbol{a}|\sin\theta$；在图 2·30（1）中，$\boldsymbol{a}$ 向右，$\boldsymbol{f}$ 向后，力矩 $\boldsymbol{m}$ 向上，而在图 2·30（2）中，$\boldsymbol{a}$ 向右，$\boldsymbol{f}$ 向前，则力矩 $\boldsymbol{m}$ 向下（请读者自己用右手试一试）。
+
+\zxswfigpair{figures/p0091_099_750.png}{图 2·30（1）}{figures/p0091_490_747.png}{图 2·30（2）}
+
+通过上面所说的实例，我们可以规定向量的另一种乘法——叉乘，及其所得的结果——向量的向量积的一般意义如下。
+
+一个向量 $\boldsymbol{a}$ 与另一个向量 $\boldsymbol{b}$ 相乘，我们规定它们的一种积是一个向量 $\boldsymbol{c}$，向量 $\boldsymbol{c}$ 的大小等于 $|\boldsymbol{a}|\,|\boldsymbol{b}|\sin\theta$（$\theta$ 是 $\boldsymbol{a}$ 与 $\boldsymbol{b}$ 的夹角），$\boldsymbol{c}$ 的方向垂直于 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 所确定的平面，而使 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 成为一个右手系（图 2·31）。
+
+\zxswfig{0.3}{figures/p0092_599_260.png}{图 2·31}
+
+向量的这种乘法叫做向量的叉乘。向量 $\boldsymbol{a}$ 与向量 $\boldsymbol{b}$ 的叉乘所得的积记作 $\boldsymbol{a}\times\boldsymbol{b}$，注意这里的乘号必须用“$\times$”号，不能不写，也不能用“$\cdot$”号。向量 $\boldsymbol{a}$ 和向量 $\boldsymbol{b}$ 的叉乘所得的积 $\boldsymbol{a}\times\boldsymbol{b}$ 叫做向量的向量积（也叫向量的外积，也叫矢量的矢量积）。例如上面所说的力矩 $\boldsymbol{m}$ 等于 $\boldsymbol{a}\times\boldsymbol{f}$。
+
+例 1 如图 2·32，两个向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 都在 $y$-$z$ 平面内，它们之间的夹角是 $\theta=45^{\circ}$，它们的大小分别是 $|\boldsymbol{a}|=6$，$|\boldsymbol{b}|=4$。求 $\boldsymbol{a}$ 叉乘 $\boldsymbol{b}$ 所得的向量积。
+
+\zxswfig{0.25}{figures/p0092_629_608.png}{图 2·32}
+
+解 向量 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 的向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 是一个向量 $\boldsymbol{c}$，它的大小是
+\[|\boldsymbol{c}|=|\boldsymbol{a}|\,|\boldsymbol{b}|\sin\theta=6\times 4\times\sin 45^{\circ}=12\sqrt{2}.\]
+
+向量 $\boldsymbol{c}$ 的方向是垂直于 $y$-$z$ 平面而使 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 成为右手系的方向，这就是 $x$ 轴的负半轴的方向（读者请用右手试一试）。
+
+从本节开头所说，可以看到向量的向量积有一个物理意义——力矩。向量的向量积还有一个几何意义。看图 2·33，设以向量 $\boldsymbol{a}=\overrightarrow{OA}$ 和 $\boldsymbol{b}=\overrightarrow{OB}$ 为两条邻边作成平行四边形 $OACB$，那么 $|\boldsymbol{a}|\sin\theta$ 就等于这个平行四边形在 $OB$ 边上的高 $AD$（长度单位数），而 $|\boldsymbol{a}|\,|\boldsymbol{b}|\sin\theta$ 就等于这个平行四边形的面积（面积单位数）。因此，向量 $\boldsymbol{a}$ 叉乘向量 $\boldsymbol{b}$ 所得的向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 是一个向量 $\boldsymbol{c}$，它的大小（长度单位数）等于以 $\boldsymbol{a}$ 和 $\boldsymbol{b}$ 为两条邻边的平行四边形的面积（面积单位数），它的方向垂直于这个平行四边形所在的平面，而使 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 成为右手系。
+
+\zxswfig{0.32}{figures/p0093_103_165.png}{图 2·33}
+
+现在来看向量的叉乘的一些性质。
+
+（i）向量的叉乘不适合交换律。就是说，$\boldsymbol{a}\times\boldsymbol{b}$ 不一定等于 $\boldsymbol{b}\times\boldsymbol{a}$。
+
+这是因为，$\boldsymbol{a}\times\boldsymbol{b}$ 和 $\boldsymbol{b}\times\boldsymbol{a}$ 虽然大小相等（都等于以 $\boldsymbol{a}$、$\boldsymbol{b}$ 为邻边的平行四边形面积的面积单位数），但是方向不同。如在图 2·33 中，使 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 成为右手系的 $\boldsymbol{c}$ 应是方向向上，而使 $\boldsymbol{b}$、$\boldsymbol{a}$、$\boldsymbol{c}^{\prime}$ 成为右手系的 $\boldsymbol{c}^{\prime}$ 应是方向向下。
+
+由此可见，$\boldsymbol{a}\times\boldsymbol{b}$ 和 $\boldsymbol{b}\times\boldsymbol{a}$ 正好大小相等而方向相反。就是说，$\boldsymbol{a}\times\boldsymbol{b}$ 和 $\boldsymbol{b}\times\boldsymbol{a}$ 正好是互为相反的向量。因此，$\boldsymbol{a}\times\boldsymbol{b}$ 和 $\boldsymbol{b}\times\boldsymbol{a}$ 并不相等，而有下面的关系
+\[\boldsymbol{a}\times\boldsymbol{b}=-\boldsymbol{b}\times\boldsymbol{a}.\]
+
+以前说过，向量的点乘适合交换律，$\boldsymbol{a}\cdot\boldsymbol{b}$ 与 $\boldsymbol{b}\cdot\boldsymbol{a}$ 完全一样。现在看到，向量的叉乘并不适合交换律，$\boldsymbol{a}\times\boldsymbol{b}$ 与 $\boldsymbol{b}\times\boldsymbol{a}$ 并不一样。所以在写出向量的向量积时，要注意哪个向量在前，哪个向量在后，次序不能随意颠倒。就是说，$\boldsymbol{a}\times\boldsymbol{b}$ 不能写成 $\boldsymbol{b}\times\boldsymbol{a}$。如有必要交换次序时，一定要加上负号。就是说，$\boldsymbol{a}\times\boldsymbol{b}$ 可以写成 $-\boldsymbol{b}\times\boldsymbol{a}$。
+
+（ii）向量的叉乘不适合结合律。就是说，$(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$ 不一定等于 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$。
+
+这可以从一个特殊的例子看出。
+
+如图 2·34，设 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 是同在平面 $\alpha$ 内的三个向量。
+
+\zxswfig{0.26}{figures/p0094_657_417.png}{图 2·34}
+
+先看 $(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$。$\boldsymbol{a}\times\boldsymbol{b}$ 既垂直于 $\boldsymbol{a}$ 又垂直于 $\boldsymbol{b}$，设为 $OP$ 方向的一个向量 $\boldsymbol{d}$（$OP\perp$ 平面 $\alpha$）。那么 $(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$ 即 $\boldsymbol{d}\times\boldsymbol{c}$ 既垂直于 $\boldsymbol{d}$ 又垂直于 $\boldsymbol{c}$，应是在平面 $\alpha$ 内垂直于 $\boldsymbol{c}$ 的一个向量。
+
+再看 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$。$\boldsymbol{b}\times\boldsymbol{c}$ 既垂直于 $\boldsymbol{b}$ 又垂直于 $\boldsymbol{c}$，设为 $OP$ 方向的一个向量 $\boldsymbol{e}$。那么 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$ 即 $\boldsymbol{a}\times\boldsymbol{e}$ 既垂直于 $\boldsymbol{a}$ 又垂直于 $\boldsymbol{e}$，应是在平面 $\alpha$ 内垂直于 $\boldsymbol{a}$ 的一个向量。
+
+但平面 $\alpha$ 内垂直于 $\boldsymbol{c}$ 的向量不一定垂直于 $\boldsymbol{a}$，所以 $(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$ 和 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$ 方向不一定相同，因此不一定相等。
+
+（iii）向量的叉乘适合关于加法的分配律，即
+\begin{gather*}
+(\boldsymbol{a}+\boldsymbol{b})\times\boldsymbol{c}=\boldsymbol{a}\times\boldsymbol{c}+\boldsymbol{b}\times\boldsymbol{c},\\
+\boldsymbol{a}\times(\boldsymbol{b}+\boldsymbol{c})=\boldsymbol{a}\times\boldsymbol{b}+\boldsymbol{a}\times\boldsymbol{c}.
+\end{gather*}
+
+这个性质可以像下面这样来证明。
+
+首先我们注意到，一个向量 $\boldsymbol{d}$ 叉乘一个向量 $\boldsymbol{e}$ 所得的向量积，可以用向量 $\boldsymbol{d}$ 垂直于向量 $\boldsymbol{e}$ 的分量 $\boldsymbol{d}^{\prime}$ 叉乘 $\boldsymbol{e}$ 所得的向量积来代替。如图 2·35，设 $D'D\parallel OE$ 而 $OD'\perp OE$，那么有
+\[\boldsymbol{d}\times\boldsymbol{e}=\boldsymbol{d}^{\prime}\times\boldsymbol{e},\]
+因为等号两边的两个向量积大小相等，方向相同。
+
+\zxswfig{0.25}{figures/p0095_077_219.png}{图 2·35}
+
+现在设有向量 $\overrightarrow{OA}=\boldsymbol{a}$，$\overrightarrow{AB}=\boldsymbol{b}$，$\overrightarrow{OC}=\boldsymbol{c}$（图 2·36）。
+
+过 $O$ 作平面 $\alpha$ 垂直于 $OC$。再过 $A$ 和 $B$ 分别作 $AA'\perp$ 平面 $\alpha$，$BB'\perp$ 平面 $\alpha$。那么 $A'A\parallel OC$，$B'B\parallel OC$，$OA'\perp OC$，$A'B'\perp OC$，$OB'\perp OC$。设 $\overrightarrow{OA'}=\boldsymbol{a}^{\prime}$，$\overrightarrow{A'B'}=\boldsymbol{b}^{\prime}$，那么按照上面所说的代替方法，就有
+
+\[\boldsymbol{a}\times\boldsymbol{c}=\boldsymbol{a}^{\prime}\times\boldsymbol{c},\tag{①}\]
+\[\boldsymbol{b}\times\boldsymbol{c}=\boldsymbol{b}^{\prime}\times\boldsymbol{c}.\tag{②}\]
+
+又 $\overrightarrow{OB}\times\overrightarrow{OC}$ 也可以用 $\overrightarrow{OB^{\prime}}\times\overrightarrow{OC}$ 来代替，而 $\overrightarrow{OB}=\boldsymbol{a}+\boldsymbol{b}$，$\overrightarrow{OB^{\prime}}=\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime}$，根据向量加法的三角形法则，所以有
+\[(\boldsymbol{a}+\boldsymbol{b})\times\boldsymbol{c}=(\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime})\times\boldsymbol{c}.\tag{③}\]
+
+\zxswfigpair{figures/part05_p095_f236.png}{图 2·36}{figures/part05_p095_f237.png}{图 2·37}
+
+现在来看 ①、②、③ 三式右边的三个向量积。$\boldsymbol{a}^{\prime}\times\boldsymbol{c}$ 既垂直于 $\boldsymbol{c}$ 又垂直于 $\boldsymbol{a}^{\prime}$，因此，它是在 $\alpha$ 平面内垂直于 $\boldsymbol{a}^{\prime}$ 的一个向量（图 2·37，注意右手系的问题），它的大小等于 $|\boldsymbol{a}^{\prime}|\,|\boldsymbol{c}|$（因为 $\boldsymbol{a}^{\prime}\perp\boldsymbol{c}$）。同样，$\boldsymbol{b}^{\prime}\times\boldsymbol{c}$ 和 $(\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime})\times\boldsymbol{c}$ 是在 $\alpha$ 平面内分别垂直于 $\boldsymbol{b}^{\prime}$ 和 $(\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime})$ 的向量，大小分别等于 $|\boldsymbol{b}^{\prime}|\,|\boldsymbol{c}|$ 和 $|\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime}|\,|\boldsymbol{c}|$。这就是说，如图 2·37，把 $\triangle OA'B'$ 的各边乘以 $|\boldsymbol{c}|$，并把整个三角形旋转 $90^{\circ}$ 到 $\triangle OA''B''$ 的位置，那么 $\triangle OA''B''\backsim\triangle OA'B'$，$\triangle OA''B''$ 的三边所表示的向量就正好是
+\[\overrightarrow{OA''}=\boldsymbol{a}^{\prime}\times\boldsymbol{c},\quad \overrightarrow{A''B''}=\boldsymbol{b}^{\prime}\times\boldsymbol{c},\]
+\[\overrightarrow{OB''}=(\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime})\times\boldsymbol{c}.\]
+
+但在 $\triangle OA''B''$ 中，根据向量加法的三角形法则，有
+\[\overrightarrow{OA''}+\overrightarrow{A''B''}=\overrightarrow{OB''}.\]
+
+这就是
+\[\boldsymbol{a}^{\prime}\times\boldsymbol{c}+\boldsymbol{b}^{\prime}\times\boldsymbol{c}=(\boldsymbol{a}^{\prime}+\boldsymbol{b}^{\prime})\times\boldsymbol{c}.\]
+
+于是，利用 ①、②、③ 三式代替回去，就证明了向量的叉乘关于向量的加法的分配律：
+\[\boldsymbol{a}\times\boldsymbol{c}+\boldsymbol{b}\times\boldsymbol{c}=(\boldsymbol{a}+\boldsymbol{b})\times\boldsymbol{c}.\]
+
+（iv）向量的叉乘与数乘可以像下面这样结合：
+\[(k\boldsymbol{a})\times\boldsymbol{b}=\boldsymbol{a}\times(k\boldsymbol{b})=k(\boldsymbol{a}\times\boldsymbol{b}).\]
+
+这个性质请读者自己证明。
+
+我们在第一章第 2 节中说过，并不能因为实数的加法和乘法适合交换律、结合律、乘法关于加法的分配律，而可以推断任何数学对象的加法和乘法都适合这些运算律。一种新的数学对象的加法和乘法是不是适合这些运算律，要经过一番新的考察，考察的结果，有些能够适合，有些不能适合。向量的点乘和叉乘，都说明这种情况。
+
+关于向量的向量积，还有下面的一个重要性质：
+
+两个非零向量 $\boldsymbol{a}$、$\boldsymbol{b}$ 的向量积等于零向量，是这两个向量平行或共线的充要条件。
+
+这是因为 $\boldsymbol{a}\times\boldsymbol{b}$ 是一个向量，它的大小是
+\[|\boldsymbol{a}|\,|\boldsymbol{b}|\sin\theta,\]
+其中 $\theta$ 是 $\boldsymbol{a}$、$\boldsymbol{b}$ 的夹角。既然 $\boldsymbol{a}$、$\boldsymbol{b}$ 是非零向量，就有 $|\boldsymbol{a}|\ne 0$，$|\boldsymbol{b}|\ne 0$。因此 $|\boldsymbol{a}|\,|\boldsymbol{b}|\sin\theta$ 等于零的充要条件是 $\sin\theta=0$，这就是 $\boldsymbol{a}$、$\boldsymbol{b}$ 平行或共线。
+
+用符号来表示，这个性质可以写成
+\[\boldsymbol{a}\times\boldsymbol{b}=\boldsymbol{0}\ \Leftrightarrow\ \boldsymbol{a}\text{、}\boldsymbol{b}\text{ 平行或共线},\]
+其中 $\boldsymbol{a}$、$\boldsymbol{b}$ 是非零向量。
+
+作为上面的性质的一个推论，有：一个向量和它本身的向量积一定是零向量，就是说，对于任何 $\boldsymbol{a}$，都有 $\boldsymbol{a}\times\boldsymbol{a}=\boldsymbol{0}$。这是因为 $\boldsymbol{a}$ 和 $\boldsymbol{a}$ 共线。
+
+例 2 设有 $\boldsymbol{a}\times\boldsymbol{b}=\boldsymbol{a}\times\boldsymbol{c}$，能不能从两边约去 $\boldsymbol{a}$ 而得 $\boldsymbol{b}=\boldsymbol{c}$？
+
+解 不能。因为 $\boldsymbol{a}\times\boldsymbol{b}=\boldsymbol{a}\times\boldsymbol{c}$ 就是 $\boldsymbol{a}\times(\boldsymbol{b}-\boldsymbol{c})=\boldsymbol{0}$，这里 $\boldsymbol{b}-\boldsymbol{c}$ 可能是与 $\boldsymbol{a}$ 平行或共线的向量，不一定是零向量，所以不一定有 $\boldsymbol{b}=\boldsymbol{c}$。
+
+例 3 化简 $(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{a}-\boldsymbol{b})$。
+
+这个问题很容易产生错误的解法，就是误用代数中的乘法公式，因而误认为
+\[(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{a}-\boldsymbol{b})=\boldsymbol{a}\times\boldsymbol{a}-\boldsymbol{b}\times\boldsymbol{b}=\boldsymbol{0}-\boldsymbol{0}=\boldsymbol{0}.\]
+
+错误的主要问题在于忽略了向量的叉乘并不适合交换律，就是说，$\boldsymbol{a}\times\boldsymbol{b}$ 并不等于 $\boldsymbol{b}\times\boldsymbol{a}$，而应有 $\boldsymbol{a}\times\boldsymbol{b}=-\boldsymbol{b}\times\boldsymbol{a}$。正确的解法如下：
+
+解
+\[\begin{aligned}
+&(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{a}-\boldsymbol{b})\\
+&\quad=\boldsymbol{a}\times(\boldsymbol{a}-\boldsymbol{b})+\boldsymbol{b}\times(\boldsymbol{a}-\boldsymbol{b}) &&\quad\text{（分配律）}\\
+&\quad=\boldsymbol{a}\times\boldsymbol{a}-\boldsymbol{a}\times\boldsymbol{b}+\boldsymbol{b}\times\boldsymbol{a}-\boldsymbol{b}\times\boldsymbol{b} &&\quad\text{（分配律）}\\
+&\quad=\boldsymbol{0}+\boldsymbol{b}\times\boldsymbol{a}+\boldsymbol{b}\times\boldsymbol{a}-\boldsymbol{0} &&\quad(\boldsymbol{a}\times\boldsymbol{b}=-\boldsymbol{b}\times\boldsymbol{a})\\
+&\quad=2\boldsymbol{b}\times\boldsymbol{a}.
+\end{aligned}\]
+
+从几何意义看，设 $\boldsymbol{a}=\overrightarrow{OA}$、$\boldsymbol{b}=\overrightarrow{OB}$ 是图 2·38 中的两个向量，那么 $\boldsymbol{a}+\boldsymbol{b}$、$\boldsymbol{a}-\boldsymbol{b}$ 就分别是平行四边形 $OACB$ 的两条对角线所表示的向量 $\overrightarrow{OC}$、$\overrightarrow{BA}$。可以看到，$(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{a}-\boldsymbol{b})$ 即 $\overrightarrow{OC}\times\overrightarrow{BA}$ 的方向与 $\boldsymbol{b}\times\boldsymbol{a}$ 的方向相同（都是垂直于纸面向下的方向），而 $(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{a}-\boldsymbol{b})$ 的大小等于以 $OC$、$BA$ 为邻边的平行四边形（图中用虚线画出）的面积，它等于平行四边形 $OACB$ 的面积的 2 倍，即 $\boldsymbol{b}\times\boldsymbol{a}$ 的大小的 2 倍。
+
+\zxswfig{0.3}{figures/p0098_624_639.png}{图 2·38}
+
+利用向量的向量积的性质，我们可以求得向量的向量积的坐标表示。
+
+容易看到，对于三个坐标轴上的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$（图 2·39），它们相互间的向量积如下：
+
+\zxswfig{0.24}{figures/p0099_073_168.png}{图 2·39}
+
+\begin{gather*}
+\boldsymbol{i}\times\boldsymbol{i}=\boldsymbol{0},\ \boldsymbol{j}\times\boldsymbol{j}=\boldsymbol{0},\ \boldsymbol{k}\times\boldsymbol{k}=\boldsymbol{0},\\
+\boldsymbol{j}\times\boldsymbol{k}=\boldsymbol{i},\ \boldsymbol{k}\times\boldsymbol{i}=\boldsymbol{j},\ \boldsymbol{i}\times\boldsymbol{j}=\boldsymbol{k},\\
+\boldsymbol{k}\times\boldsymbol{j}=-\boldsymbol{i},\ \boldsymbol{i}\times\boldsymbol{k}=-\boldsymbol{j},\ \boldsymbol{j}\times\boldsymbol{i}=-\boldsymbol{k}.
+\end{gather*}
+
+（请读者自己加以验证，注意使用右手系！）
+
+于是，设有两个向量 $\boldsymbol{a}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k}$，$\boldsymbol{b}=b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k}$，那么它们的向量积是
+\[\begin{aligned}
+\boldsymbol{a}\times\boldsymbol{b}&=(a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k})\times(b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k})\\
+&=a_{1}b_{1}\boldsymbol{i}\times\boldsymbol{i}+a_{2}b_{2}\boldsymbol{j}\times\boldsymbol{j}+a_{3}b_{3}\boldsymbol{k}\times\boldsymbol{k}+a_{2}b_{3}\boldsymbol{j}\times\boldsymbol{k}\\
+&\quad+a_{3}b_{2}\boldsymbol{k}\times\boldsymbol{j}+a_{3}b_{1}\boldsymbol{k}\times\boldsymbol{i}+a_{1}b_{3}\boldsymbol{i}\times\boldsymbol{k}\\
+&\quad+a_{1}b_{2}\boldsymbol{i}\times\boldsymbol{j}+a_{2}b_{1}\boldsymbol{j}\times\boldsymbol{i}\\
+&=(a_{2}b_{3}-a_{3}b_{2})\boldsymbol{i}+(a_{3}b_{1}-a_{1}b_{3})\boldsymbol{j}\\
+&\quad+(a_{1}b_{2}-a_{2}b_{1})\boldsymbol{k}.
+\end{aligned}\]
+
+这就得到下面的公式：
+
+设 $\boldsymbol{a}=(a_{1}, a_{2}, a_{3})$，$\boldsymbol{b}=(b_{1}, b_{2}, b_{3})$，则
+\[\boldsymbol{a}\times\boldsymbol{b}=(a_{2}b_{3}-a_{3}b_{2},\ a_{3}b_{1}-a_{1}b_{3},\ a_{1}b_{2}-a_{2}b_{1}).\]
+
+为了便于记忆，两个向量 $\boldsymbol{a}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k}$ 和 $\boldsymbol{b}=b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k}$ 的向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 可以写成行列式的形式，即
+\[\boldsymbol{a}\times\boldsymbol{b}=\begin{vmatrix}
+\boldsymbol{i} & \boldsymbol{j} & \boldsymbol{k}\\
+a_{1} & a_{2} & a_{3}\\
+b_{1} & b_{2} & b_{3}
+\end{vmatrix}.\]
+
+把这个行列式按第一行展开，就可得到和上面所说相同的结果。没有看到过行列式的读者，可以暂时不管这一点。
+
+例 4 已知 $\triangle ABC$ 的三个顶点的坐标为 $A(-1, -7, 1)$、$B(3, -7, -5)$、$C(7, -7, 5)$。求它的面积。
+
+解 两个向量 $\overrightarrow{AB}$、$\overrightarrow{AC}$ 的坐标表示分别为
+\[\overrightarrow{AB}=(4, 0, -6),\quad \overrightarrow{AC}=(8, 0, 4).\]
+
+它们的向量积的长度就是以 $AB$、$AC$ 为两邻边的平行四边形的面积，也就是 $\triangle ABC$ 的面积的 2 倍。
+
+向量积 $\overrightarrow{AB}\times\overrightarrow{AC}$ 的坐标表示为
+\[(0\times 4-(-6)\times 0,\ -6\times 8-4\times 4,\ 4\times 0-0\times 8),\]
+即 $(0, -64, 0)$，它的长度为
+\[\sqrt{0^{2}+(-64)^{2}+0^{2}}=64.\]
+
+因此所求的 $\triangle ABC$ 的面积为 $\dfrac{1}{2}\times 64$，即 $32$。
+
+例 5 求既垂直于向量 $\boldsymbol{a}=(6, 6, 3)$ 又垂直于向量 $\boldsymbol{b}=(-8, -10, -6)$ 而长度为 $9$ 的向量 $\boldsymbol{c}$。
+
+解 向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 的坐标表示为 $(-6, 12, -12)$，这个向量既垂直于向量 $\boldsymbol{a}$ 又垂直于向量 $\boldsymbol{b}$。
+
+一切既垂直于 $\boldsymbol{a}$ 又垂直于 $\boldsymbol{b}$ 的向量都可表示为 $k\boldsymbol{a}\times\boldsymbol{b}$ 的形式，因此所求的向量 $\boldsymbol{c}$ 的坐标表示可设为 $(-6k, 12k, -12k)$。由于向量 $\boldsymbol{c}$ 的长度为 $9$，故得
+\[\sqrt{(-6k)^{2}+(12k)^{2}+(-12k)^{2}}=9.\]
+
+由此解得
+\[k=\pm\frac{1}{2}.\]
+
+因此所求的向量 $\boldsymbol{c}$ 为
+\[\boldsymbol{c}=(-3, 6, -6)\quad\text{或}\quad\boldsymbol{c}=(3, -6, 6).\]
+
+\zxswsub{练习题十一}
+
+1. 平面向量有没有向量积？为什么？
+
+2. 三个向量 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 互相垂直，如图。试确定：
+（1）向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 的方向；
+（2）向量积 $\boldsymbol{a}\times\boldsymbol{c}$ 的方向；
+（3）向量积 $\boldsymbol{c}\times\boldsymbol{b}$ 的方向。
+
+\zxswfig{0.25}{figures/p0101_539_443.png}{（第2题）}
+
+3. 设有两个向量 $\boldsymbol{a}=\overrightarrow{OA}$，$\boldsymbol{b}=\overrightarrow{OB}$。求用向量积 $\boldsymbol{a}\times\boldsymbol{b}$ 表示 $\triangle OAB$ 的面积。
+
+4. 已知向量 $\boldsymbol{p}$ 和 $\boldsymbol{q}$ 的大小分别是 $|\boldsymbol{p}|=4$，$|\boldsymbol{q}|=5$，它们的夹角是 $30^{\circ}$。求它们的数量积 $\boldsymbol{p}\cdot\boldsymbol{q}$ 和向量积 $\boldsymbol{p}\times\boldsymbol{q}$。
+
+5. $(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$ 与 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$ 的方向不一定相同（见本节正文），那么它们的大小是不是一定相等？
+
+6. 已知两个向量 $\boldsymbol{f}$、$\boldsymbol{g}$ 的大小分别是 $|\boldsymbol{f}|=8$，$|\boldsymbol{g}|=3$，它们的夹角是 $60^{\circ}$，计算向量积 $(\boldsymbol{f}-2\boldsymbol{g})\times(2\boldsymbol{f}+\boldsymbol{g})$。
+
+7. 求向量 $\boldsymbol{a}=2\boldsymbol{i}-3\boldsymbol{j}+\boldsymbol{k}$ 和 $\boldsymbol{b}=3\boldsymbol{i}+2\boldsymbol{j}-\boldsymbol{k}$ 的夹角的正弦。
+
+8. 一个力 $\boldsymbol{f}=2\boldsymbol{i}-\boldsymbol{j}+3\boldsymbol{k}$（以牛顿为单位），作用于点 $A(1, -3, 2)$（长度单位为米），求它对点 $O(-4, 1, -3)$ 所产生的力矩。
+
+9. 利用向量积证明下列命题：“一个非零向量既垂直于非零向量 $\boldsymbol{a}$，又垂直于非零向量 $\boldsymbol{b}$，则必垂直于非零向量 $h\boldsymbol{a}+k\boldsymbol{b}$。”并说明这个命题的几何意义。
+
+10. 已知三个向量 $\boldsymbol{a}$、$\boldsymbol{b}$、$\boldsymbol{c}$ 的坐标表示分别为 $\boldsymbol{a}=(5, 4, -3)$、$\boldsymbol{b}=(0, -1, 7)$、$\boldsymbol{c}=(6, -2, 1)$，计算向量积：
+\[(\boldsymbol{a}+\boldsymbol{b})\times(\boldsymbol{b}-\boldsymbol{c}).\]
+
+11. $\triangle ABC$ 的三个顶点为 $A(0, 7, 2)$、$B(4, -5, 0)$、$C(6, 2, -1)$，求它的面积及它所在的平面的垂线的方向角。
+
+12. $A$、$B$、$C$ 三点的坐标分别为 $A(1, 0, 4)$、$B(0, 5, -1)$、$C(-6, -3, 0)$；$D$、$E$、$F$ 三点的坐标分别为 $D(-4, -10, 6)$、$E(1, 3, 0)$、$F(0, 8, -5)$。求证 $A$、$B$、$C$ 三点所确定的平面平行（或重合）于 $D$、$E$、$F$ 三点所确定的平面。
+
+\zxswsec{5. 空间向量在几何中的应用举例}
+
+前面我们在介绍空间向量时，已经接触到向量的一些应用。如在练习题九的第 11 题中，设有空间任意 4 点 $A$、$B$、$C$、$D$，$A$、$B$ 的中点是 $E$，从 $E$ 到 $C$ 三分之一处的点是 $F$；从 $F$ 到 $D$ 四分之一处的点是 $G$，我们根据 $A$、$B$、$C$、$D$ 的坐标，求得了 $G$ 点的坐标，由于结果的对称性，可知不管 $A$、$B$、$C$、$D$ 的次序如何，这样得到的都是同样的 $G$ 点，这点叫做 $A$、$B$、$C$、$D$ 四点的重心。重心的概念可以推广到空间任意的 $n$ 点（$n$ 是正整数），$n$ 点的重心有一些特殊的性质。下面再分别举例说明空间向量在平面几何、立体几何以及立体解析几何中的一些应用。
+
+例 1 在 $\triangle ABC$ 的两边 $AB$、$AC$ 的外侧，分别作正方形 $ABDE$、$ACFG$。$M$ 是 $EG$ 的中点（图 2·40）。求证
+\[AM\perp BC,\quad AM=\frac{1}{2}BC.\]
+
+\zxswfig{0.3}{figures/p0103_464_378.png}{图 2·40}
+
+证明 设 $\overrightarrow{AB}=\boldsymbol{b}$，$\overrightarrow{AC}=\boldsymbol{c}$。设想在 $A$ 点作一个垂直于纸面向上的单位向量 $\boldsymbol{i}$，则
+\[\overrightarrow{AE}=\boldsymbol{b}\times\boldsymbol{i},\quad \overrightarrow{AG}=-\boldsymbol{c}\times\boldsymbol{i},\]
+所以
+\[\overrightarrow{AM}=\frac{1}{2}(\overrightarrow{AE}+\overrightarrow{AG})=\frac{1}{2}(\boldsymbol{b}-\boldsymbol{c})\times\boldsymbol{i}.\]
+但因
+\[\overrightarrow{CB}=\boldsymbol{b}-\boldsymbol{c},\]
+故得
+\[AM\perp BC,\]
+且
+\[AM=\frac{1}{2}BC,\]
+
+例 2 四面体三组对棱的中点连线相交于一点，且在这一点互相平分。
+
+证明 设四面体 $ABCD$ 一组对棱 $AB$、$CD$ 的中点分别为 $E$、$F$，$EF$ 的中点为 $G$（图 2·41）。
+
+\zxswfig{0.24}{figures/p0104_668_152.png}{图 2·41}
+
+设以空间任意一点 $O$ 为原点，作成坐标系，$\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$、$\overrightarrow{OD}$ 的坐标表示分别为 $(a_{1}, a_{2}, a_{3})$、$(b_{1}, b_{2}, b_{3})$、$(c_{1}, c_{2}, c_{3})$、$(d_{1}, d_{2}, d_{3})$。则 $\overrightarrow{OE}$、$\overrightarrow{OF}$ 的坐标表示分别为
+\[\left(\frac{a_{1}+b_{1}}{2},\ \frac{a_{2}+b_{2}}{2},\ \frac{a_{3}+b_{3}}{2}\right),\]
+\[\left(\frac{c_{1}+d_{1}}{2},\ \frac{c_{2}+d_{2}}{2},\ \frac{c_{3}+d_{3}}{2}\right),\]
+
+$\overrightarrow{OG}$ 的坐标表示为
+\[\begin{aligned}
+&\left[\frac{1}{2}\left(\frac{a_{1}+b_{1}}{2}+\frac{c_{1}+d_{1}}{2}\right),\ \frac{1}{2}\left(\frac{a_{2}+b_{2}}{2}+\frac{c_{2}+d_{2}}{2}\right),\right.\\
+&\quad \left.\frac{1}{2}\left(\frac{a_{3}+b_{3}}{2}+\frac{c_{3}+d_{3}}{2}\right)\right],
+\end{aligned}\]
+
+即
+\[\frac{1}{4}(a_{1}+b_{1}+c_{1}+d_{1},\ a_{2}+b_{2}+c_{2}+d_{2},\ a_{3}+b_{3}+c_{3}+d_{3}).\]
+
+由于结果的对称性，可见对于其他两组对棱的中点连线的中点也都有相同的结果，因此命题得证。
+
+例 3 设在平行六面体中，相交于一个顶点 $O$ 的三条棱的长分别为 $OA=a$、$OB=b$、$OC=c$，每两条棱之间的夹角分别为 $\angle BOC=\alpha$、$\angle COA=\beta$、$\angle AOB=\gamma$。求对角线 $OD$ 的长（图 2·42）。
+
+解 设 $\overrightarrow{OA}=\boldsymbol{a}$，$\overrightarrow{OB}=\boldsymbol{b}$，$\overrightarrow{OC}=\boldsymbol{c}$，则 $\overrightarrow{OD}=\boldsymbol{a}+\boldsymbol{b}+\boldsymbol{c}$。
+\[\begin{aligned}
+|\overrightarrow{OD}|^{2}&=\overrightarrow{OD}\cdot\overrightarrow{OD}\\
+&=(\boldsymbol{a}+\boldsymbol{b}+\boldsymbol{c})\cdot(\boldsymbol{a}+\boldsymbol{b}+\boldsymbol{c})\\
+&=\boldsymbol{a}\cdot\boldsymbol{a}+\boldsymbol{b}\cdot\boldsymbol{b}+\boldsymbol{c}\cdot\boldsymbol{c}+2\boldsymbol{b}\cdot\boldsymbol{c}+2\boldsymbol{c}\cdot\boldsymbol{a}+2\boldsymbol{a}\cdot\boldsymbol{b}.
+\end{aligned}\]
+
+这就是
+\[OD^{2}=a^{2}+b^{2}+c^{2}+2bc\cos\alpha+2ca\cos\beta+2ab\cos\gamma,\]
+所以
+\[OD=\sqrt{a^{2}+b^{2}+c^{2}+2bc\cos\alpha+2ca\cos\beta+2ab\cos\gamma}.\]
+
+这个结果可以看作是余弦定理的推广。
+
+\zxswfigpair{figures/p0105_139_500.png}{图 2·42}{figures/p0105_476_492.png}{图 2·43}
+
+例 4 利用向量证明三垂线定理。
+
+设在平面 $\alpha$ 内的直线 $AB$ 垂直于斜线 $DC$ 的射影 $EC$，求证 $AB$ 垂直于斜线 $DC$（图 2·43）。
+
+证明 取向量 $\overrightarrow{AB}$、$\overrightarrow{DC}$、$\overrightarrow{EC}$、$\overrightarrow{DE}$。
+
+因为 $AB\perp DE$，所以 $\overrightarrow{AB}\cdot\overrightarrow{DE}=0$。
+
+又因 $AB\perp EC$，所以 $\overrightarrow{AB}\cdot\overrightarrow{EC}=0$。
+
+因此
+\[\begin{aligned}
+\overrightarrow{AB}\cdot\overrightarrow{DC}&=\overrightarrow{AB}\cdot(\overrightarrow{DE}+\overrightarrow{EC})\\
+&=\overrightarrow{AB}\cdot\overrightarrow{DE}+\overrightarrow{AB}\cdot\overrightarrow{EC}=0.
+\end{aligned}\]
+
+这就是 $AB\perp DC$。
+
+例 5 在正方体 $ABCD$-$EFGH$ 中，$I$、$J$、$K$ 分别是棱 $EH$、$HD$、$BC$ 的中点。求证对角线 $AG$ 垂直于 $I$、$J$、$K$ 所确定的平面（图 2·44）。
+
+\zxswfig{0.26}{figures/p0106_650_189.png}{图 2·44}
+
+证明 取 $A$ 点为原点，$AB$、$AD$、$AE$ 为 $x$ 轴、$y$ 轴、$z$ 轴的正半轴，作成坐标系。设 $\overrightarrow{AB}$、$\overrightarrow{AD}$、$\overrightarrow{AE}$ 的坐标表示分别为 $(2, 0, 0)$、$(0, 2, 0)$、$(0, 0, 2)$。则 $\overrightarrow{AI}$、$\overrightarrow{AJ}$、$\overrightarrow{AK}$ 的坐标表示分别为 $(0, 1, 2)$、$(0, 2, 1)$、$(2, 1, 0)$。$\overrightarrow{AG}$ 的坐标表示为 $(2, 2, 2)$。$\overrightarrow{IJ}$、$\overrightarrow{IK}$ 的坐标表示分别为 $(0, 1, -1)$、$(2, 0, -2)$。与 $I$、$J$、$K$ 所确定的平面垂直的向量 $\overrightarrow{IJ}\times\overrightarrow{IK}$ 的坐标表示为
+\[\begin{aligned}
+&(1\times(-2)-(-1)\times 0,\ (-1)\times 2-0\times(-2),\\
+&\quad 0\times 0-1\times 2),
+\end{aligned}\]
+即 $(-2, -2, -2)$。这个向量与 $\overrightarrow{AG}$ 平行。于是命题得证。
+
+例 6 图中长方体三条棱 $OA$、$OB$、$OC$ 的长分别为 $a$、$b$、$c$。求异面直线 $OD$ 和 $AB$ 间的最短距离（图 2·45）。
+
+\zxswfig{0.3}{figures/p0106_620_700.png}{图 2·45}
+
+解 异面直线 $OD$ 和 $AB$ 间的最短距离就是这两条异面直线的公垂线段的长。设公垂线段为 $MN$，并设 $\overrightarrow{OM}=m\cdot\overrightarrow{OD}$，$\overrightarrow{AN}=n\cdot\overrightarrow{AB}$。以 $O$ 为原点，$OA$、$OB$、$OC$ 分别为 $x$ 轴、$y$ 轴、$z$ 轴的正半轴，作成坐标系。则 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OD}$ 的坐标表示分别为 $(a, 0, 0)$、$(0, b, 0)$、$(a, 0, c)$。$\overrightarrow{AB}$ 的坐标表示为 $(-a, b, 0)$。$\overrightarrow{OM}$ 和 $\overrightarrow{AN}$ 的坐标表示分别为
+\[(ma, 0, mc),\quad (-na, nb, 0).\]
+
+$\overrightarrow{ON}=\overrightarrow{OA}+\overrightarrow{AN}$ 的坐标表示为 $(a-na, nb, 0)$，$\overrightarrow{MN}=\overrightarrow{ON}-\overrightarrow{OM}$ 的坐标表示为 $(a-na-ma, nb, -mc)$。同时垂直于 $\overrightarrow{OD}$ 及 $\overrightarrow{AB}$ 的向量 $\overrightarrow{OD}\times\overrightarrow{AB}$ 的坐标表示为 $(-bc, -ac, ab)$。因为 $\overrightarrow{MN}$ 平行于 $\overrightarrow{OD}\times\overrightarrow{AB}$，所以应有
+\[\frac{a-na-ma}{-bc}=\frac{nb}{-ac}=\frac{-mc}{ab}.\]
+
+由此可得
+\[m=\frac{a^{2}b^{2}}{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}},\]
+\[n=\frac{a^{2}c^{2}}{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}}.\]
+
+因而 $\overrightarrow{MN}$ 的坐标表示为
+\[\frac{1}{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}}(ab^{2}c^{2},\ a^{2}bc^{2},\ -a^{2}b^{2}c).\]
+
+$MN$ 的长度为 $\sqrt{|\overrightarrow{MN}|^{2}}$，即 $\sqrt{\overrightarrow{MN}\cdot\overrightarrow{MN}}$，等于
+\[\frac{1}{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}}\sqrt{(ab^{2}c^{2})^{2}+(a^{2}bc^{2})^{2}+(-a^{2}b^{2}c)^{2}},\]
+即
+\[\frac{abc}{\sqrt{a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}}},\]
+
+这就是异面直线 $OD$ 和 $AB$ 间的最短距离。
+
+例 7 求经过点 $A(2, 5, 3)$ 而垂直于向量 $\overrightarrow{OQ}$：$(10, 5, 12)$ 的平面的方程。
+
+解 设 $P(x, y, z)$ 是所求平面内的任意一点。则向量 $\overrightarrow{AP}$ 的坐标表示为 $(x-2, y-5, z-3)$。$\overrightarrow{AP}$ 垂直于 $\overrightarrow{OQ}$ 的充要条件是 $\overrightarrow{AP}\cdot\overrightarrow{OQ}=0$，即
+\[10(x-2)+5(y-5)+12(z-3)=0.\]
+
+这就是所求平面的方程。
+
+上面的方程也可改写成
+\[10x+5y+12z=81.\]
+
+从例 7 可以看到，方程
+\[l(x-a)+m(y-b)+n(z-c)=0\]
+表示经过点 $A(a, b, c)$ 而垂直于向量 $\overrightarrow{OQ}$：$(l, m, n)$ 的平面。
+
+例 8 求两个平面 $x+y-2z=6$ 和 $2x-y+3z=8$ 的交线的方向余弦。
+
+解 两个平面分别垂直于向量 $\overrightarrow{OP}$：$(1, 1, -2)$ 和 $\overrightarrow{OQ}$：$(2, -1, 3)$。它们的交线同时垂直于 $\overrightarrow{OP}$ 和 $\overrightarrow{OQ}$。因此，交线平行于向量 $\overrightarrow{OP}\times\overrightarrow{OQ}$：$(1, -7, -3)$，或向量 $\overrightarrow{OQ}\times\overrightarrow{OP}$：$(-1, 7, 3)$。所以两个平面的交线的方向余弦为
+\[\cos\alpha=\frac{1}{\sqrt{59}},\ \cos\beta=\frac{-7}{\sqrt{59}},\ \cos\gamma=\frac{-3}{\sqrt{59}},\]
+
+或
+\[\cos\alpha=\frac{-1}{\sqrt{59}},\ \cos\beta=\frac{7}{\sqrt{59}},\ \cos\gamma=\frac{3}{\sqrt{59}}.\]
+
+例 9 求经过点 $A(8, 4, -7)$ 而平行于向量 $\overrightarrow{OQ}$：$(5, -6, 3)$ 的直线的方程。
+
+解 设 $P(x, y, z)$ 是所求直线上的任意一点。向量 $\overrightarrow{AP}$ 的坐标表示为 $(x-8, y-4, z+7)$。向量 $\overrightarrow{AP}$ 平行于向量 $\overrightarrow{OQ}$ 的充要条件为
+\[\frac{x-8}{5}=\frac{y-4}{-6}=\frac{z+7}{3}.\]
+
+这就是所求的直线的方程。
+
+一条直线的方程，可以有多种形式。一条直线如果是两个平面 $a_{1}x+b_{1}y+c_{1}z=d_{1}$ 和 $a_{2}x+b_{2}y+c_{2}z=d_{2}$ 的交线，这条直线的方程就可写成
+\[\begin{cases}
+a_{1}x+b_{1}y+c_{1}z=d_{1},\\
+a_{2}x+b_{2}y+c_{2}z=d_{2}.
+\end{cases}\]
+
+又从例 9 可知，一条直线如果经过点 $A(a, b, c)$ 而平行于向量 $\overrightarrow{OQ}$：$(l, m, n)$，那么这条直线的方程就可写成
+\[\frac{x-a}{l}=\frac{y-b}{m}=\frac{z-c}{n},\]
+
+这是直线方程的另一种形式。
+
+例 10 求点 $P(5, 8, 4)$ 到平面 $\alpha$：$2x+3y+z=6$ 的距离。
+
+\zxswfig{0.25}{figures/p0109_093_741.png}{图 2·46}
+
+解 如图 2·46，设所求距离为 $PQ$。因为 $QP\perp$ 平面 $\alpha$，所以平面方程中 $x$、$y$、$z$ 的系数 $(2, 3, 1)$ 就是平行于 $QP$ 的一个向量的坐标表示。取平行于 $QP$ 的一个单位向量 $\overrightarrow{QE}$，那么 $\overrightarrow{QE}$ 的坐标表示就是
+\[\frac{1}{\sqrt{2^{2}+3^{2}+1^{2}}}(2, 3, 1),\]
+即
+\[\frac{1}{\sqrt{14}}(2, 3, 1).\]
+
+在平面 $\alpha$ 内取任意一点 $A(x_{1}, y_{1}, z_{1})$。向量 $\overrightarrow{AP}$ 的坐标表示就是 $(5-x_{1}, 8-y_{1}, 4-z_{1})$。计算数量积
+\[\overrightarrow{AP}\cdot\overrightarrow{QE}=\frac{2(5-x_{1})+3(8-y_{1})+1(4-z_{1})}{\sqrt{14}}.\tag{①}\]
+
+按照数量积的定义，$\overrightarrow{AP}\cdot\overrightarrow{QE}=|\overrightarrow{AP}|\,|\overrightarrow{QE}|\cos\theta$，这里 $\theta$ 是 $\overrightarrow{AP}$ 和 $\overrightarrow{QE}$ 的夹角。但因 $|\overrightarrow{QE}|=1$，$|\overrightarrow{QP}|$ 等于 $|\overrightarrow{AP}|\cos\theta$ 的绝对值，所以 $|\overrightarrow{QP}|$ 等于 $\overrightarrow{AP}\cdot\overrightarrow{QE}$ 的绝对值。又因 $A(x_{1}, y_{1}, z_{1})$ 在平面 $\alpha$ 内，所以 $2x_{1}+3y_{1}+z_{1}=6$。代入 ① 式，就得
+\[|\overrightarrow{QP}|=\left|\frac{2\times 5+3\times 8+1\times 4-6}{\sqrt{14}}\right|=\frac{32}{\sqrt{14}}.\]
+
+这就是所求的 $P$ 点到平面 $\alpha$ 的距离。
+
+按照例 10 的方法，可以求得点 $P(x_{0}, y_{0}, z_{0})$ 到平面 $\alpha$：$a x + b y + c z=d$ 的距离为
+\[\left|\frac{ax_{0}+by_{0}+cz_{0}-d}{\sqrt{a^{2}+b^{2}+c^{2}}}\right|.\]
+
+例 11 求点 $P(2, -1, 7)$ 到直线 $l$：$\dfrac{x+1}{3}=\dfrac{y+11}{2}=\dfrac{z-6}{-1}$ 的距离。
+
+解 可设 $\dfrac{x+1}{3}=\dfrac{y+11}{2}=\dfrac{z-6}{-1}=k$，则直线 $l$ 上任一点 $K$ 的坐标可以表示为 $x=3k-1$，$y=2k-11$，$z=-k+6$，这里 $k$ 为参数。
+
+平行于直线 $l$ 的一个向量的坐标表示为 $(3, 2, -1)$，向量 $\overrightarrow{PK}$ 的坐标表示为 $(3k-1-2, 2k-11+1, -k+6-7)$，即 $(3k-3, 2k-10, -k-1)$。要使这两个向量互相垂直，它们的数量积应为零，即
+\[3(3k-3)+2(2k-10)-(-k-1)=0.\]
+
+由此可得 $k=2$。因此 $P$、$K$ 的距离为
+\[\begin{aligned}
+\sqrt{|\overrightarrow{PK}|^{2}}&=\sqrt{\overrightarrow{PK}\cdot\overrightarrow{PK}}\\
+&=\sqrt{(3k-3)^{2}+(2k-10)^{2}+(-k-1)^{2}}\\
+&=3\sqrt{6}.
+\end{aligned}\]
+
+这就是所求的点 $P$ 到直线 $l$ 的距离。
+
+\zxswsub{练习题十二}
+
+1. 以平行四边形的两条对角线为两条邻边，这两条对角线原来的夹角为夹角所成的平行四边形的面积，等于原平行四边形的面积的 2 倍。
+
+2. 在梯形 $ABCD$ 中，$O$ 是一腰 $AD$ 的中点，求证 $\triangle OBC$ 的面积 $S_{\triangle OBC}$ 等于梯形 $ABCD$ 的面积 $S_{ABCD}$ 的一半。
+
+3. 以 $\triangle ABC$ 的各边为一边，各作正方形 $ABDE$、$ACFG$、$BCHK$，如图。求证
+\[AK\stackrel{\parallel}{=}GD,\quad BG\stackrel{\parallel}{=}KE.\]
+
+\zxswfigpair{figures/p0112_190_155.png}{（第2题）}{figures/p0112_470_118.png}{（第3题）}
+
+4. 在四面体中，从各个顶点到对面的重心的连线相交于一点，且从顶点到交点的距离等于交点到重心的距离的 3 倍。
+
+5. 设 $\triangle ABC$ 的重心为 $G$，$O$ 为空间任意一点，求证：
+\[OA^{2}+OB^{2}+OC^{2}=3OG^{2}+\frac{1}{3}(AB^{2}+BC^{2}+CA^{2}).\]
+
+6. 四面体六条棱的平方和等于三组对边中点连线的平方和的 4 倍。
+
+7. $\triangle ABC$ 中，$D$、$E$、$F$ 分别为 $BC$、$CA$、$AB$ 边的中点。设 $O$ 为空间任意一点，求证：
+\[\begin{aligned}
+&OA^{2}+OB^{2}+OC^{2}\\
+&\quad=OD^{2}+OE^{2}+OF^{2}+\frac{1}{4}(BC^{2}+CA^{2}+AB^{2}).
+\end{aligned}\]
+
+8. 设两向量的方向余弦分别为 $l$、$m$、$n$ 和 $l^{\prime}$、$m^{\prime}$、$n^{\prime}$，它们的夹角为 $\theta$，求证：
+\[\sin^{2}\theta=(mn^{\prime}-m^{\prime}n)^{2}+(nl^{\prime}-n^{\prime}l)^{2}+(lm^{\prime}-l^{\prime}m)^{2}.\]
+
+9. 四面体中，如果有两组对边互相垂直，那么第三组对边也互相垂直，并且各组对边长的平方和相等。
+
+10. 已知长方体在一个顶点处的三条棱的长为 $a$、$b$、$c$，在相交于这点的三个面内从这点引对角线，求每两条对角线间的夹角。
+
+11. 求经过 $A(4, 0, -7)$ 点而平行于两个向量 $\overrightarrow{OB}$：$(-3, 0, 4)$、$\overrightarrow{OC}$：$(3, 5, 1)$ 的平面的方程。
+
+12. 求平面 $9x-24y+32z=18$ 的法线的方向余弦。（平面的法线就是垂直于这平面的直线。）
+
+13. 求两个平面 $\alpha$：$2x+2z-5=0$ 和 $\beta$：$y+z+11=0$ 所成的二面角。
+
+14. 一条直线经过点 $A(-6, 7, -3)$，它的两个方向余弦是 $\cos\alpha=\dfrac{2\sqrt{2}}{7}$，$\cos\beta=\dfrac{5}{7}$。求这条直线的方程。
+
+15. 求经过两点 $A(5, 7, -4)$ 和 $B(-3, 3, -8)$ 的直线的方程。
+
+16. 求直线 $\dfrac{x}{5}=\dfrac{y-3}{4}=\dfrac{z+2}{-1}$ 和平面 $2x+10y+4z=81$ 所成的角。
+
+17. 求点 $A(4, -7, 3)$ 到平面 $\alpha$：$5x+4y-3z=15$ 的距离。
+
+18. （1）求证两个平面 $\alpha$：$2x-5y+4z=8$ 和 $\beta$：$4x-10y+8z+29=0$ 互相平行；
+
+（2）求第（1）小题中两个平行平面 $\alpha$ 和 $\beta$ 间的距离。
+
+% <<<PART_END>>>

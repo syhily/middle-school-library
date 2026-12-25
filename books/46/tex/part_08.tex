@@ -1,0 +1,382 @@
+% <<<PART_START>>> book=45 part=part_08 pdf=168-187
+\zxswsub{一个能够自动调节的时钟……}
+
+摆线是最速降线这一性质的历史也是很有意思的。详情可参见本章结尾处的评述部分。
+
+1696 年，约翰·贝努利向欧洲所有的数学家提出了一个挑战。其内容是这样一个问题：在竖直平面里取定 $A, B$ 两点，$A$ 的位置高于 $B$ 点，另外拿一根铁丝，在上面套一颗珠子；现在要问，铁丝取成什么形状，连结 $A, B$ 两点时，能使珠子从 $A$ 滑到 $B$ 所用的时间最短。
+
+好几位数学家都在规定的时限内解决了这个问题，其中包括牛顿，德·洛必达，莱布尼兹，雅各·贝努利（约翰的哥哥）。雅各·贝努利在解决这一问题时，用了一种很新颖的方法，近代数学的一个新的分支——变分法从此也就应运而生了。
+
+问题的解是摆线。这是一条如下图所示的从 $A$ 出发竖直往下到达 $B$ 点的摆线，即使有时可能要先下降后上升也照样如此！
+
+\zxswfig{0.49}{figures/loc_p0168_242_686.png}{}
+
+\zxswsub{约翰·贝努利的解法}
+
+雅各·贝努利的解法比较复杂。约翰·贝努利的解法则把物理和几何方法融合在一起，显得很巧妙，尽管不如他哥哥的方法来得更有一般性，更有生命力。下面我们来大致地看一下约翰是怎样考虑这个问题的。
+
+1）无论珠子沿怎样的路线运动，它下降距离 $h$ 后的速度总是 $\sqrt{2gh}$（自由落体定律）。但我们还不知道这个速度的方向是怎样的。
+
+\zxswfig{0.42}{figures/part08_p169_h.png}{}
+
+2）我们知道（费马原理）光线从一点跑到另一点，总是取费时最少的路径。
+
+3）如果光线在两种介质中的速度分别是 $v_1$ 和 $v_2$，那么根据折射定律就有
+\[
+\frac{\sin\mu_1}{v_1} = \frac{\sin\mu_2}{v_2} = \text{常数} = k.
+\]
+
+\zxswfig{0.56}{figures/loc_p0169_210_597.png}{}
+
+4）设想一种理想介质可以分成有限多个水平层面 $l_1, l_2, l_3, \dots\dots, l_n$，光线在这些层面中的速度分别为 $v_1, v_2, v_3, \dots\dots, v_n$，如下图所示。
+
+\zxswfig{0.66}{figures/loc_p0170_150_123.png}{}
+
+光线沿图示轨迹从 $A$ 到 $B$，而且
+\[
+\frac{\sin\mu_i}{v_i} = k,
+\]
+那么光线的这一路径就是从 $A$ 到 $B$ 的费时最少的路径！
+
+5）在我们的情况里，已知下降了距离 $h$ 时，速度正好是 $\sqrt{2gh}$。因而，费时最少的那条路径，应该就是一条光线在一种使光线在其中下行 $h$ 距离而速度保持为 $\sqrt{2gh}$ 的介质中所取的路径。然而对这条路径，我们已经知道总有
+\[
+\frac{\sin\mu}{\sqrt{2gh}} = k,
+\]
+其中 $\mu$ 是这条路径与铅垂线构成的夹角。
+
+\zxswfig{0.65}{figures/loc_p0170_169_642.png}{}
+
+6）于是，在每个高度取速度 $v = \sqrt{2gh}$ 的费时最少的曲线，就是满足 $\dfrac{\sin\mu}{\sqrt{2gh}} = k$ 的曲线。
+
+7）我们来说明摆线就是所求的曲线。
+
+\zxswfig{0.52}{figures/part08_p171_cyc.png}{}
+
+摆线的方程是
+\[
+\begin{cases}
+x = r\alpha - r\sin\alpha, \\
+y = r\cos\alpha - r.
+\end{cases}
+\]
+从而有
+\[
+\begin{cases}
+\dfrac{dx}{d\alpha} = r - r\cos\alpha, \\[6pt]
+\dfrac{dy}{d\alpha} = -r\sin\alpha.
+\end{cases}
+\]
+另一方面，
+\[
+\tg\mu = \frac{dx}{dy} = \frac{1 - \cos\alpha}{-\sin\alpha} = \tg\frac{\alpha}{2},
+\]
+因而，$\mu = \left|\dfrac{\alpha}{2}\right|$。同样，
+\[
+v = \sqrt{2gr(1 - \cos\alpha)} = 2\sqrt{gr}\sin\frac{\alpha}{2}.
+\]
+这样就得到了
+\[
+\frac{\sin\mu}{v} = \frac{\sin\dfrac{\alpha}{2}}{2\sqrt{gr}\sin\dfrac{\alpha}{2}} = \frac{1}{2\sqrt{gr}},
+\]
+这是与 $\alpha$ 无关的常数，因此，摆线具有我们所需的性质。
+
+同样，稍作计算就不难验证前面提到过的有关螺旋线的性质以及它与摆线、正弦曲线等等之间的关系。
+
+不难看出，螺旋线的参数方程（以 $\alpha$ 为参数）是
+\[
+\begin{cases}
+x = r\cos\alpha, \\
+y = r\sin\alpha, \\
+z = s\alpha.
+\end{cases}
+\]
+其中 $r$ 是圆柱的半径，$s$ 是一个与此半径及螺旋线的倾斜程度有关的常数。
+
+沿平行于 $Ox$ 轴的方向朝 $yOz$ 平面作投影，得到曲线
+\[
+\begin{cases}
+x = 0, \\
+y = r\sin\alpha, \\
+z = s\alpha.
+\end{cases}
+\qquad \text{即} \qquad
+\begin{cases}
+x = 0, \\
+y = r\sin\dfrac{z}{s}.
+\end{cases}
+\]
+
+\zxswfig{0.47}{figures/loc_p0172_225_403.png}{}
+
+这显然是一条位于 $x = 0$ 平面上的正弦曲线。
+
+螺旋线在参数 $\alpha = 0$ 处的切线是容易求出的：
+\[
+\begin{cases}
+x' = -r\sin\alpha, \\
+y' = r\cos\alpha, \\
+z' = s,
+\end{cases}
+\qquad \text{令 }\alpha = 0\text{，就有} \qquad
+\begin{cases}
+x' = 0, \\
+y' = r, \\
+z' = s.
+\end{cases}
+\]
+因而，螺旋线在 $\alpha = 0$ 即点 $(r, 0, 0)$ 处的切线的方向向量为 $(0, r, s)$。于是，沿这一方向并经过螺旋线上一般点
+\[
+\begin{cases}
+x = r\cos\alpha, \\
+y = r\sin\alpha, \\
+z = s\alpha
+\end{cases}
+\]
+的直线的方程是
+\[
+\frac{x - r\cos\alpha}{0} = \frac{y - r\sin\alpha}{r} = \frac{z - s\alpha}{s}.
+\]
+（其中分母的 $0$ 当然是一种形式上的写法）。与 $z = 0$ 平面的交点的轨迹是参数曲线（以 $\alpha$ 为参数）
+\[
+\begin{cases}
+x = r\cos\alpha, \\
+y = r\sin\alpha - r\alpha, \\
+z = 0.
+\end{cases}
+\]
+这显然是一条摆线。
+
+\zxswsub{一个新问题征解}
+
+在一个竖直的平面上给定两点 $A, B$，试找出一条路径 $AMB$，使动点 $M$ 在重力作用下从 $A$ 点滑到 $B$ 点所需的时间最短。
+
+为了给有兴趣尝试解决此题者鼓鼓劲，我想特地说明一下，这个问题并不像有些人可能会想的那样纯粹是个思辩的问题，而是确实有其实用意义的。这个问题尽管看上去不像有什么实用价值，但实际上在诸如力学等其他学科中是非常有用的。现在，为了避免让有些读者过早地下结论，我想指出一点，尽管直线段 $AB$ 是两点间的最短连线，但是并不是最速降线。这条曲线是一条您很熟悉的几何曲线。
+
+\zxswsub{变分学}
+
+1696 年在莱布尼兹创办的数学杂志《Acta Eruditorum》上，约翰·贝努利向他的同行们提出了最速降线的问题，并且说了这么一句话：这条曲线是一条大家熟悉的几何曲线，如果到年底还没人能找出答案，那么到时候我就来告诉大家这条曲线的名称。
+
+到了 1696 年底，可能是由于杂志寄送误时的缘故，除了这份杂志的编辑莱布尼兹提交的一份解答以外，没有收到任何别人寄来的解答，而莱布尼兹的解答，则是在他看到这个问题的当天就完成的。莱布尼兹劝约翰·贝努利把挑战的期限再放宽半年，而且这一回征解的对象是“分布在世界各地的所有最杰出的数学家”。莱布尼兹预言能解决这个问题的数学家会有约翰的哥哥雅各·贝努利，牛顿，德·洛必达侯爵和惠更斯——如果他还活着的话（但他已于 1695 年去世）。莱布尼兹的预言完全实现了。牛顿好像也是在收到问题的当天就作出解答的。
+
+约翰·贝努利的解答最为巧妙，但是雅各的解答意义最深刻，而且从中萌发出了数学分析的一个新的分支——变分学。在变分学的基础上，才有了今天的控制论这样一种在生产技术中发挥重要作用的理论。约翰·贝努利曾经说过，一些看上去没有什么意义的问题，往往会对数学的发展起一种无法预期的推动作用，他的话实现了。
+
+\zxswchapter{第13章\quad 一些题意很容易看懂的难题}
+
+数学中有许许多多悬而未决的问题，它们都是些古代或近代的谜，题目的叙述都相当简单，许许多多优秀的数学家都绞过了脑汁……但还是没能解开这些谜。您何不也来试试看呢？其实，考虑这些问题可能并不需要掌握很多知识，不过一定得有一种新颖的想法，得走一条至今为止还没有人走过的新路。而懂得太多，有时候也会成为一种累赘，使人不容易跳出旧的框框。
+
+所以，我想在全书即将结束的时候，提出一些这样的问题来让您去思考，说不定您真能想出几个新招来哩。这些问题，大部分引自奥吉尔维（Ogilvy）的那本引人入胜的书（参见书末的书目）。在这本书里，您还能找到许多同样有趣的其他问题。我衷心地希望有一天能收到您的来信，告诉我您已经找到了其中某几个谜的谜底。鼓足勇气干吧！
+
+许多这样的问题，看上去像是并没有多大意思似的。或许其中有一些的确就是如此；但到底怎样的问题能对数学或其他学科的发展产生深刻的影响，唯有时间才能作出回答。不过，有一点是可以肯定的，那就是有一些看上去同样不起眼的问题，它们的解决却已经在某些领域，诸如分子生物学，量子力学以及其他一些完全不容忽视的领域中起了重要的推动作用。
+
+\zxswsub{1. 集装箱问题}
+
+设想您是生活在一个平面里。那么您搞运输就占了便宜，因为您可以制造一种集装箱，它的边缘很结实，但一旦不装东西的时候，可以把它折拢来，只占很少的一点地方。比如说，一个四边坚硬的矩形，只要在顶点都装上铰链，就可以折成一个线段。
+
+然而您并不生活在一个平面里，而是生活在一个三维的空间里。于是问题来了：能否设计一种金属板壁、棱边全部铰接的集装箱，使得它能在不用时折成一个平面图形？至今还没有人能给出一个肯定或否定的答案。
+
+\zxswfig{0.72}{figures/loc_p0176_133_295.png}{}
+
+您可能会想到纸袋的情况，商店里把折好的纸袋撑开来，不就成了我们所要的那个形状了吗。不过并不是这么回事。把纸袋撑开，用到了纸袋的柔韧性，如果这个纸袋是用金属板做的，仅仅在棱边上装了铰链，那么它不是没法折拢，就是没法撑开，完全不可能像纸袋那样伸缩自如。
+
+\zxswsub{2. 旅行推销商问题}
+
+一个旅行推销商打算带着他的货物，从巴塞罗那出发，跑遍西班牙的 50 个大城市以后，再回到巴塞罗那。从任何一个城市到另外一个城市的旅费都是已知的，现在他想设计一条最省钱的路线，是否存在这样一种实用的设计方法呢？我说实用是有理由的。因为您可能会说，把所有可能的路线都排出来，分别算出所需的路费，然后挑出最省钱的那条路线，不就行了吗。可是您得知道，面对 $50! = 50 \times 49 \times 48 \times \dots\dots \times 2 \times 1$ 种可能的路线，即使用计算机来运算也是够呛的！
+
+\zxswsub{3. 突击测验悖论}
+
+“你们太不像话了，下星期要有一次很难的测验来罚罚你们”，那个叫人讨厌的老师说道，“这次测验放在下星期一到星期五当中某一天的下午，而且一定要让你们都意想不到，否则，要是有人事先能对我提出理由，说明他能肯定测验在或不在某一天举行，那么测验就不放在这一天。”到了星期一上午，班上的一个好学生雅克（Jacques）跑来对这位教师说：“老师，这个很难的测验您放在哪一天都不行啊。这不，照您的说法，星期五下午是不行的，因为到了星期五上午，就谁都知道唯一的可能就是那个下午了。可要是不放在星期五，那么剩下的可能就是星期一到星期四了。可是根据同样的道理，也不可能放在星期四，那么只剩下星期一到星期三了……那就不用再多说了，放在哪一天都不可能。”您能找出这个悖论的破绽来吗？假如这位让学生觉得讨厌的老师暗地里决定了把测验放在星期三下午，他究竟有没有办法让学生们全都措手不及呢？
+
+\zxswsub{4. $n$ 个重量不等的球的问题}
+
+您有一架很特别的秤，只能称出两边的秤盘哪一边的份量来得重。另外你有 $n$ 个球，其中任何两个的份量都是不同的。现在要把这些球按照份量的轻重一一排列起来。问最少得称多少次？您能说出这种称法的步骤吗？
+
+\zxswsub{5. 勒贝格通用覆盖问题}
+
+对于一个有界（亦即没有可以离得任意远的点）闭集（亦即 $A$ 包含边界的所有点在内）$A$ 来说，它的直径就是指 $A$ 中任意两点间的最大距离，勒贝格提出了如下的问题：能够覆盖直径为 1 的任何平面图形，而且本身面积最小的平面图形（如果存在的话）是怎样的，其面积是多少？我们把覆盖图形看作平面上剪下来的一个部分，可以在平面上任意移动，以便看出是否能盖住其他图形，所有能盖住直径为 1 的任何图形的覆盖图形，到底总数是多少，我们无法知道，但其中有一个面积是最小的，这一点是可肯定的。可是反过来，是否存在一个覆盖图形，其面积就是这面积，那就未必一定如此了，即使这样的图形存在，我们也还不知道它是什么形状的。至今为止，最好的通用覆盖就是斯普拉格（R. Sprague）给出的下面这个图形。
+
+\zxswfig{0.58}{figures/loc_p0178_205_284.png}{}
+
+这个图形是这样作出的。先作一个跟直径为 1 的圆盘外切的正六边形。在其中除去三角形 $ABC$ 和 $DEF$，其中 $AC$ 和 $DF$ 都和圆相切。以 $D$ 为圆心、1 为半径作圆弧 $HJ$，同样地以 $C$ 为圆心作圆弧 $KJ$，然后再除去区域 $HKJ$。剩下的图形，就是至今为止所知道的最小通用覆盖图形，您能尝试改进一下吗？
+
+\zxswsub{6. 小虫的盖被}
+
+虫妈妈在发愁，它的小宝宝每天夜里总要踢被子。她想要做条被子，既要做得尽可能小，又要让小宝宝夜里睡成任何姿势的时候都能盖住他。这条盖被得做成什么形状，得做多大？
+
+换一种说法，要能在一条长度为 1 的平面曲线任意弯曲时将它覆盖的最小面积的图形是什么，其面积（如果这样的图形存在的话）是多少？一个直径为 1 的半圆完全能覆盖各种情形的曲线段，但是它的面积并不是最小的。
+
+\zxswsub{7. 平面图形}
+
+周长和直径都固定的情形下，怎样的平面凸图形面积最小？
+
+\zxswsub{8. 这是一条有心曲线吗？}
+
+现在有一条平面闭曲线 $C$ 及平面上一点 $P$，已知曲线上任意一条过 $P$ 点的弦都将曲线 $C$ 的周长分成长度相等的两部分。这条曲线是否一定关于一点对称，也就是说，它是不是一定是有心曲线？答案是：不一定。为了相信这一点，您只要看看下面的图并作一些计算就可以了。
+
+\zxswfig{0.58}{figures/loc_p0179_184_502.png}{}
+
+下面是一个尚未解决的问题：如果除了上面的条件以外，还已知 $C$ 是一个凸形，那么它是否一定有心，也就是说，是否一定关于一点对称呢？
+
+\zxswsub{9. 如果它能保持平衡，就一定是个球吗？}
+
+有一个匀质的立体，您按任何一个位置把它放在水面上，它总能保持平衡。这是否意味着它就是个球呢？答案是未知的。
+
+\zxswsub{10. 如果它能任意转动而始终跟一个固定的三棱柱相切呢？}
+
+这时，这个图形非得是球吗？是否存在一个三维的立体图形，它不是球，但始终能跟一个三棱柱的三个面相切？
+
+在平面上，存在非圆的图形，能在两条固定的平行直线间任意转动，而且始终跟这两条直线相切。下面就是一例。
+
+\zxswfig{0.6}{figures/loc_p0180_153_406.png}{}
+
+$ABC$ 是一个正三角形，弧 $AB$ 是以 $C$ 为圆心作出的，弧 $AC$ 和 $BC$ 分别是以 $B$ 和 $A$ 为圆心作出的。在平面上可以找到许多这样的图形，它们的周长都是常数。
+
+\zxswsub{11. 五面体问题}
+
+一个匀质的五面体，是否至少在两个面上是稳定的？也就是说，是否总能找到至少两个面，当您把其中的某个面放在桌子上时，这个五面体总能保持不动？
+
+\zxswsub{12. 六条还是一条圆锥曲线？}
+
+平面上给定六个点。已知其中每五个点都确定一条圆锥曲线，而且这样确定出来的六条圆锥曲线是全等的，亦即通过运动是可以重合的。它们是不是同一条圆锥曲线呢？
+
+\zxswsub{13. 有多少根相切的管子？}
+
+这个问题是本世纪著名的分析学家利特沃德（Littlewood）提出来的。在空间放置若干条直线，要求其中任意两条间的距离都是 1，问这样的直线最多能放几条？换一种说法，就是问在空间能放多少根无限长的相同的圆管，使得其中每一根都和其他的圆管相切？能放 7 根吗？是不是最多就能放 7 根？
+
+\zxswsub{14. 一联邮票}
+
+您想必也碰到过这种情形，要把一本公路地图按原样折好时，觉得还真得费点劲哩。下面是个类似的问题。您有一条邮票，共 $n$ 张。有多少法子能将它们折成一张邮票大小的一叠呢？
+
+\zxswfig{0.72}{figures/loc_p0181_100_650.png}{}
+
+更难的问题是：要将一张共有 $m \times n$ 折的地图折拢来，一共有多少种不同的折法？
+
+\zxswsub{15. 路径的交点}
+
+平面上给定 $n$ 个点。把其中每个点都用连续曲线跟其他的点连结起来。这些曲线的最少交点数 $X_n$ 是多少？我们知道，$X_3 = 0$，$X_4 = 0$，$X_5 = 1$。我们猜测 $X_6 = 3$，但还没人能证明它。对于更大的 $n$，我们就更一无所知了。
+
+\zxswsub{希尔伯特的问题}
+
+要判断某个科学领域中目前以及今后是否具有旺盛的生命力，其中的一个标志就是看这个领域里是否有许多尚未解决的问题。
+
+在数学中，存在着大量的尚未解决，而且很有趣、很有挑战意味的问题。其中有些问题，诸如数论中出现的某些问题（费马猜想，哥德巴赫猜想，……），都是些古老的问题，而另一些则是随着每个时代的数学理论的发展而涌现出来的更为深刻的问题。其实，对于决定数学发展的道路而言，它们是比任何其他因素都更重要的决定因素。
+
+1900 年在巴黎召开了世界数学家大会，大卫·希尔伯特在会上作了题为《数学问题》的报告。他在其中这样说道：
+
+“我们中间有谁不想去揭开蒙在未来上面的那层帷幕，对我们的学科在将来的进展以及它在近几个世纪里发展的奥秘看上一眼呢？未来的几代最有影响的数学家们，他们的目标将会是什么呢？在数学思想的广阔天地里，他们在今后的几世纪里将会发现些什么新方法，将会得到怎样的结果呢？……某些问题，在整个数学科学的进展中起了重要的作用，而且在每个研究者的工作中起着决定性的作用，这都是不可抹煞的事实。当一个科学分支里问题充斥之时，它就是生气蓬勃的。没有了问题，就意味着这门学科独立发展的衰微和停滞。正像人类所有的事业都需要有目标一样，数学研究工作者也需要有待他们研究的问题。通过解决这些问题，他们会得到锻炼，会找到新的方法，会看到更加广阔的、任凭他们施展自己才华的新前景。”
+
+希尔伯特在他的报告中，提出了 23 个有待解决的问题。这些问题对于引导本世纪数学发展的潮流，起了至关重要的作用。
+
+\zxswchapter{参考书目}
+
+下面这份很完整的参考书目，能让您对数学游戏的历史渊源以及人们至今对它们所抱有的浓厚兴趣有个全面的印象：
+
+SCHAAF, W. L. : \textit{A Bibliography of Mathematical Recreations}, 4 vol., Washington D. C., National Council of Teachers of Mathematics, 1974.
+
+以下这些本世纪的经典著作，差不多都有较便宜的普及本：
+
+BALL, X. W. R. y H. S. M. COXETER : \textit{Mathematical recreations and Essays}, Toronto, University of Toronto Press, 1974 (1\textsuperscript{re} ed., 1892).
+
+DUDENEY, H. E. : \textit{Amusements in Mathematics}, Londres, Nelson, 1943.
+
+DUDENEY, H. E. : \textit{The Canterbury Puzzles}, New York, Dover, 1958.
+
+LOYD, S. : \textit{Mathematical Puzzles of Sam Loyd}, selected and edited by Martin Gardner, New Yord, Dover, vol. 1, 1959; vol. 2, 1960.
+
+LUCAS, E. : \textit{Récréations mathématiques}, 4 vol., Paris, Gauthiers-Villars, 1882 (réédité par Blanchard, Paris, 1960).
+
+O'BEIRNE, T. H. : \textit{Puzzles and Paradoxes}, Londres, Oxford University Press, 1965.
+
+SCHUH, F. : \textit{The Master Book of Mathematical Recreations}, New York, Dover, 1968.
+
+在本书中我曾多次提到下面这本非常有趣的书，您在其中可以看到许多至今尚未解决的“初等”数学问题：
+
+OGILVY, C. STANLEY : \textit{Tomorrow's Math}, New York, Oxford University Press, 1972.
+
+在当代的作者中，我特别推荐马丁·加德纳，他从 50 年代开始就为《科学美国人》撰写专栏文章，读者对象是年轻的数学工作者。他也出版了不少这方面的专著，其中最主要的有：
+
+\textit{The Scientific American Book of mathematical Puzzles and Diversions}, New York, Simon and Schuster, 1959.
+
+\textit{The Second Scientific American Book of Mathematical Puzzles and Diversions}, New York, Simon and Schuster, 1961.
+
+\textit{New Mathematical Diversions from Scientific American}, New York, Simon and Schuster, 1966.
+
+\textit{Circomatemático}, Madrid, Alianza, 1983.
+
+\textit{Further mathematical Diversions: The Paradox of the Unexpected Hanging and Others}, Londres, Allen and Unwin, 1970.
+
+\textit{The Sixth Book of mathematical Games from Scientific American}, San Francisco, Freeman and Co., 1971.
+
+\textit{Carnaval matemático}, Madrid, Alianza, 1983.
+
+\textit{Festival magico—matemático}, Madrid, Alianza, 1984.
+
+\textit{Ruedas, Vida y otras diversiones matemáticas}, Barcelona, Labor, 1985.
+
+\textit{¡Aja!} 3\textsuperscript{e} éd., Barcelona, Labor, 1985.
+
+\textit{Paradojas ¡Aja!} 3\textsuperscript{e} éd., Barcelona, Labor, 1986.
+
+在逻辑游戏方面，最引人注目的作者是斯沫利昂（R. Smullyan）。从数学的观点看，有关古典及近代的数学游戏的最深入的著作，当推 E. R. Berlekamp, J. H. Conway 和 R. K. Guy 的那本百科全书式的大作：
+
+\textit{Winning Ways for your Mathematical Plays}, 2 vol., Londres, Academic Press, 1982.
+
+有关数学问题的解题思路及具体解法，最了不起的作者是乔治·波利亚，他写过许多旨在通过解题改进数学教学的著作。
+
+以下是有关数学游戏的西班牙文书目：
+
+ALEM, J—P. : \textit{Juegos de ingenio y entretenimiento matemático}, vol. 1 et 2, Barcelona, Gedisa, 1984.
+
+DIENES, Z. P. : \textit{Lógica y juegos lógicos}, Madrid, Teide, 1980.
+
+DONAVAN, J. : \textit{Matemáticas más fáciles con manualidades de papel}, Madrid, Distein, 1975.
+
+ELFFERS, J. : \textit{El Tangram}, Barcelona, Labor, 1981.
+
+FRABETTI, C. : \textit{Problemas de ingenio}, Barcelona, Bruguera, 1982.
+
+GUZMAN, M. de : \textit{Mirar y ver}, Madrid, Alhambra, 1977.
+
+GUZMAN, M. de : \textit{Cuentos con cuentas}, Barcelona, Labor, 1984.
+
+HOGBEN, L. : \textit{El Universo e los números}, Madrid, Destini, 1966.
+
+LEWIS, B. : \textit{Matemáticas modernas. Aspectos recreativos}, Madrid, Alhambra, 1983.
+
+MATAIX, M. : \textit{Divertimientos lógicos y matemáticos}, Barcelona, Marcombo, 1979.
+
+MATAIX, M. : \textit{Cajón de sastre matemático}, Barcelona, Marcombo, 1981.
+
+MATAIX, M. : \textit{Fácil, menos fácil y difícil}, Barcelona, Marcombo, 1981.
+
+MATAIX, M. : \textit{El discreto encato de las matemáticas}, Barcelona, Marcombo, 1979.
+
+PEDOE, D. : \textit{La geometria en el arte}, Barcelona, G. Gili, 1979.
+
+PERELMAN, Y. : \textit{Problemas y experimentos recreativos}, Moscú, Mir, 1975.
+
+PERELMAN, Y. : \textit{Matemáticas recreativas}, Barcelona, Martínez Roca, 1968.
+
+PERELMAN, Y. : \textit{Álgebra recreativa}, Moscú, Mir, 1978.
+
+PERELMAN, Y. : \textit{El divertido juego de las matemáticas}, Madrid, Círculo de Lectores, 1970.
+
+RADEMACHER, H. et TOEPLITZ, O. : \textit{Números y figuras}, Madrid, Alianza, 1970.
+
+SMULLYAN, R. : \textit{La dama o el tigre? y otros pasatiempos lógicos}, Madrid, Cátedra, 1983.
+
+SMULLYAN, R. : \textit{¿Cómo se llama este libro? El enigma de Dracula y otros pasatiempos lógicos}, Madrid, Cátedra, 1981.
+
+TAHAN, MALBA, (pseudonyme de J. C. de MELHO) : \textit{El hombre que calculaba}, Madrid, Losada, 1980.
+
+THIO DE POL, S. : \textit{Primos y algunos dislates sobre números}, Madrid, Alhambra, 1975.
+
+UNICEF : \textit{Juegos de todo el mundo}, Zurich, UNICEF, 1978.
+
+VANNIER, E. et CHAUVEU, P. : \textit{Cómo jugar y divertirse con su calculadora de bolsillo}, Madrid, Altalena, 1978.
+
+VASILIEV, N. B. et GUTENMAJER, V. L. : \textit{Rectas y curvas}, Moscú, Mir, 1980.
+
+VIVES, P. : \textit{Juegos de ingenio}, Madrid, Círculo de Lectores, 1983.
+
+WARUSFEL : \textit{Los números y su misterios}, Barcelona, Martínez Roca, 1972.
+% <<<PART_END>>>

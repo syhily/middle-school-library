@@ -1,0 +1,461 @@
+% <<<PART_START>>> book=26 part=part_04 pdf=77-98
+
+又容易陷入某个特殊的直观图形，忽视对图形的各种可能情形进行考察，以至得出不完备甚至错误的结论（例如，对于例 6，有些同学往往只把锐角三角形的结果当作是问题的全部解答），这一点应引起我们的警惕。
+
+\zxswsub{2. 等周问题}
+
+先看一个简单的例题。
+
+\textbf{[例 8]}\quad 试证明：底边长一定，另两边长度之和为定值的所有三角形中，以等腰三角形的面积最大。
+
+\textbf{证明}\quad 如图 4-15，设 $\triangle ABC$ 为等腰三角形，在 $BC$ 边的同侧作一不等腰 $\triangle A'BC$，其公共底边 $BC$，且 $AB+AC=A'B+A'C=$ 定长。问题是要证明：$\triangle ABC$ 的面积 $>\triangle A'BC$ 的面积。
+
+\zxswfig{0.28}{figures/p0077_127_450.png}{图 4-15}
+
+过 $A$ 引直线 $l\parallel BC$。现在只须证明 $A'$ 点落在 $l$ 与 $BC$ 之间。用反证法，假设 $A'$ 点不落在 $BC$ 与 $l$ 之间，那么 $BA'$ 与 $l$ 相交（图 4-15），设交点为 $M$（也包含 $A'$ 点就在 $l$ 上，这时 $A'$ 点与 $M$ 点重合）。延长 $BA$ 至 $C'$，使 $AC'=AB=AC$，即 $C'$ 点是 $C$ 点关于 $l$ 的对称点。连 $CM$、$C'M$，则有
+\[
+\begin{aligned}
+A'B+A'C &\geqslant MB+MC=MB+C'M \\
+&> BC'=AB+AC'=AB+AC.
+\end{aligned}
+\]
+而这与 $A'B+A'C=AB+AC$ 矛盾，所以 $C'$ 点一定在 $l$ 与 $BC$ 之间。这就是说，$\triangle ABC$ 面积 $>\triangle A'BC$ 面积。
+
+象例 1\footnote{原文如此，当为例 8。}这样，对几何图形加上某种约束限制，要确定出具有最大面积（或体积）的几何图形的形状，这一类问题称为等周问题。等周问题是极值问题研究中的重要内容之一。
+
+在中学里，涉及等周问题有下面两个最基本的定理。
+
+定理 3\quad 在周长为定值的所有平面封闭曲线中，圆周所围的面积最大。
+
+定理 4\quad 在周长为定值的 $n$ 边形中，以正 $n$ 边形的面积最大。
+
+特别地，当 $n=3$ 时，定理 4 可叙述为：
+
+周长为定值的三角形中，以正三角形的面积最大。
+
+当 $n=4$ 时，定理 4 为：
+
+周长为定值的四边形中，以正方形的面积最大。
+
+一般说来，在一定的约束条件下，关于“最大值”的一条定理，总有关于“最小值”的一条定理相对应。这种现象称为极值问题的对偶性。上述两个定理的对偶定理是：
+
+定理 $3'$\quad 平面上封闭曲线中所围的面积一定的所有几何图形中，以圆的周长最小。
+
+定理 $4'$\quad 面积一定的 $n$ 边形，以正 $n$ 边形的周长最小。
+
+上述这些定理的证明，读者可在《等周问题》一书（人民教育出版社，1964 年版），或其他的几何书籍中找到。这些定理除本身的意义外，还有着广泛的应用。
+
+\textbf{[例 9]}\quad 若凸四边形 $ABCD$ 的三边之和 $AB+BC+CD=l$ 是定值，试确定四边形 $ABCD$ 面积最大时的形状。
+
+\textbf{解}\quad 如图 4-16(i)，四边形 $ABCD$ 三边之和 $AB+BC+CD=l$ 是定值，由于第四边 $AD$ 的长是可变的，我们设法将这一边除去。以 $AD$ 为对称轴，作出四边形 $ABCD$ 的对称图形 $AB'C'D$。这时，六边形 $ABCDC'B'$ 的面积是四边形 $ABCD$ 的面积的二倍。因此，当六边形面积达到最大时，四边形的面积也达到最大。
+
+由于六边形的周长恰是 $AB+BC+CD$ 的二倍，即等于 $2l$ 是定值。根据定理 4 可知，周长一定的六边形中，以正六边形的面积最大。显然，也就在这个时候，四边形 $ABCD$ 的面积也达到最大。
+
+\zxswfigpair{figures/p0079_127_291.png}{图 4-16 (i)}{figures/p0079_335_299.png}{图 4-16 (ii)}
+
+以 $\dfrac{l}{3}$ 为边长，作一个正六边形 $ABCDC'B'$（图 4-16(ii)）。作对角线 $AD$，则四边形 $ABCD$ 即为所求。
+
+本例所用的方法很有用，许多问题可以用这一方法而简便地解决。例如本书第 1 页所提到的 Dido 问题，可以类似地用这一方法给以证明：设牛皮条的长度为 $l$，用这根牛皮条沿海岸任意围成了一个图形 $S$（图 4-17）。现以海岸为对称轴，作出 $S$ 的轴对称图形 $S'$。于是，$S$ 和 $S'$ 联合起来构成的图形 $\phi$ 显然是周长为定长 $2l$ 的封闭图形。由定理 3 知，当 $\phi$ 为圆时，$\phi$ 的面积最大。因此，面积最大的 $S$ 应是以海岸为直径的半圆——这就从数学上证明了 Dido 的办法确实是最好的。
+
+\zxswfig{0.32}{figures/p0079_598_352.png}{图 4-17}
+
+等周问题在实际中有着广泛的用途。由于等周问题一般都要涉及到面积或周长的大小，而面积（周长）都可以利用公式来计算，因此，很多等周问题可以利用代数方法或三角方法来解决。读者在本书的前两章以及本章的习题中，都可看到用代数方法或三角方法解决等周问题的例题。这里就不多说了。
+
+\zxswsub{3. 等高线法与局部固定法}
+
+这一节介绍寻找极值点的两个方法。
+
+下面以一个简单的例子来说明等高线法。这个例题在本书第 61 页已经讨论过。
+
+\textbf{[例 10]}\quad 试在定圆 $O$ 的圆周上找一点 $P$，使 $P$ 到圆外的定点 $A$ 的距离 $AP$ 为：(i) 最短；(ii) 最长。
+
+\textbf{解}\quad 以定点 $A$ 为圆心，以 $r$ 为半径画圆。于是圆周上任一点到 $A$ 点的距离都相等，这个距离就等于半径 $r$。
+
+如果让 $r$ 从零逐渐变大，那么就得到一个一个的以 $A$ 为圆心的同心圆（图 4-18）。这时，同一个圆周上的点到 $A$ 点的距离都相等。因此，我们把这样的圆称为等值线，又叫等高线。等高线的名称是地理学中借用的，在地图绘制中，常把高度相同的点用线连起来，以便一目了然地看出地图上哪些地方高度相同，以及高度变化的情况。
+
+\zxswfig{0.38}{figures/p0080_598_517.png}{图 4-18}
+
+从图 4-18 可见，当 $r$ 较小时，圆 $A$ 与定圆 $O$ 没有交点。当 $r$ 变到某一个数值 $r_1$ 时，圆 $A(r_1)$ 与定圆 $O$ 相外切于 $R$ 点。当 $r>r_1$ 时，圆 $A$ 与圆 $O$ 相交，显然 $R$ 点就是圆 $O$ 上唯一与 $A$ 点距离最小的点，最小距离就是 $r_1$。当 $r$ 再逐渐变大到某一个数值 $r_2$ 时，圆 $A(r_2)$ 与圆 $O$ 相内切于 $Q$ 点，当 $r>r_2$ 时，圆 $A$ 与定圆 $O$ 不相交，显然 $Q$ 点就是圆 $O$ 上唯一与 $A$ 点距离最大的点，最大距离就是 $r_2$。
+
+综上所述，只要以 $A$ 为圆心，作一个圆与圆 $O$ 外切，则切点 $R$ 就是所求的最小点；作一个圆与圆 $O$ 内切，则切点 $Q$ 就是所求的最大点。我们知道，两圆相切时，切点在两圆的连心线上。因此，所求的点就是 $AO$ 与圆 $O$ 的交点。这与本书第 61 页的结果是一致的。
+
+上面所用的方法称为等高线法。可以看出，等高线法不仅可以帮助找到所要求的解，而且能使我们了解目标函数值（例 10 是以与点 $A$ 的距离为目标函数值）的变化情况。下面用等高线法解一般形式的米勒（J. Müller）问题。（米勒问题是指：一个具有定长的垂直于平面的悬杆，在平面上的哪一点可见悬杆的视角最大？）
+
+\zxswfigpair{figures/p0081_191_582.png}{图 4-19}{figures/p0081_473_578.png}{图 4-20}
+
+\textbf{[例 11]}\quad（一般的米勒问题）如图 4-19，点 $M$、$N$ 是锐角 $\angle AOB$ 的一边 $OA$ 上的两定点，试在 $OB$ 上找一点 $P$，使得 $\angle MPN$ 最大。
+
+\textbf{解}\quad 以 $MN$ 为弦，向 $OB$ 一侧作一系列圆弧（图 4-20）。我们知道，在弦的同侧圆弧上的点对弦所张的角都相等。因此，这一系列的圆弧是一系列的等高线（等角弧）。当圆弧逐渐变小时，圆弧上的点对 $MN$ 的张角将逐渐变大。由图 4-20 可见，当圆弧较大时，圆弧与 $OB$ 有两个交点，圆弧逐渐变小到某一时刻，圆弧与 $OB$ 相切于 $P$ 点，圆弧再变小时，圆弧与 $OB$ 就没有公共点了。显然，切点 $P$ 就是射线 $OB$ 上使 $\angle MPN$ 最大的点。
+
+由圆幂定理知，$OP^2=ON\cdot OM$。这就是说，$OP$ 的长是 $OM$ 与 $ON$ 的等比中项，据此可利用几何作图确定 $P$ 点的位置。
+
+以 $ON$ 为直径作半圆。过 $M$ 作 $MR\perp ON$，交半圆于 $R$。连结 $OR$。根据直角三角形的性质，易知 $OR^2=ON\cdot OM$。于是，在射线 $OB$ 上取 $OP=OR$，则 $P$ 点即为所求（图 4-21）。
+
+\zxswfig{0.3}{figures/p0082_696_421.png}{图 4-21}
+
+通过上述两个例题的解答，使我们看出，等高线法解极值问题的思路是：根据题意作出使目标函数值相等的一系列等高线，当某一条等高线与约束条件（例 10 的约束条件是圆 $O$，例 11 的约束条件是射线 $OB$）相切时的切点，就是问题的极值点。在本书的最后一章，我们还将用这种思想去解决简单的非线性规划问题。
+
+下面再介绍局部固定法。
+
+\textbf{[例 12]}\quad 已知 $\triangle ABC$ 的内角 $A>B>C$。在 $\triangle ABC$ 内（包括边界）找一点 $P$，使 $P$ 到三边的距离和为：(i) 最大；(ii) 最小。
+
+\textbf{解}\quad 在 $\triangle ABC$ 内任取一点 $P$，设 $P$ 到三边的距离分别为 $PD$、$PE$、$PF$。当 $P$ 点在 $\triangle ABC$ 内变动时，显然三个量 $PD$、$PE$、$PF$ 都在变化。为了易于考察 $PD+PE+PF$ 的极值，我们将其中的某个“局部”变量暂时先“固定”起来，看看余下的变量在变化时所可能达到的极值的情况。
+
+这里不妨先将 $PD$ 的长“固定”。这时，$P$ 点只在线段 $B'C'$ 上变动（如图 4-22，这里 $B'C'$ 是过 $P$ 点且与 $BC$ 平行的直线）。要考察此时的 $PD+PE+PF$ 的极值，只须考察 $PE+PF$ 的极值就行了。
+
+\zxswfig{0.32}{figures/p0083_119_171.png}{图 4-22}
+
+我们指出，当 $P$ 点在线段 $B'C'$ 上变动时，$PE+PF$ 的最大值与最小值是在线段 $B'C'$ 的端点达到。也就是，作 $B'M\perp AC$、$C'N\perp AB$，则有
+\[
+B'M\leqslant PE+PF\leqslant C'N.
+\]
+为此，作 $PN'\perp C'N$，则 $PN'NF$ 是矩形，即有 $PF=NN'$。要证 $PE+PF\leqslant C'N$，只须证 $PE\leqslant C'N'$。
+
+在直角 $\triangle PN'C'$ 与直角 $\triangle PEC'$ 中，$PC'$ 是公共斜边，且 $\angle N'PC'=\angle B<\angle C=\angle EC'P$，所以 $PE\leqslant C'N'$。其中等号只有当 $P$ 点与 $C'$ 点重合时成立。
+
+类似地可证 $PE+PF\geqslant B'M$。其中等号当且仅当 $P$ 点与 $B'$ 点重合时成立。
+
+这就是说，当 $P$ 点在 $B'C'$ 上变动时（即将局部 $PD$ 长固定），使 $PD+PE+PF$ 最大的点是端点 $C'$，最小的点是另一端点 $B'$。
+
+这样一来，当 $P$ 点在 $\triangle ABC$ 内变动时，使 $PD+PE+PF$ 达到最大值的点只需在 $AC$ 边上找；最小点只需在 $AB$ 上找。
+
+当 $P$ 点在 $AC$ 边变动时，由于 $A>C$，由上述讨论可知，$C$ 点是最大点。这就是说，由 $\triangle ABC$ 的最小角的顶点 $C$ 到三边的距离和为最大。
+
+当 $P$ 点在 $AB$ 边变动时，由于 $A>B$，所以 $A$ 点是最小点。这就是说，由 $\triangle ABC$ 的最大角的顶点 $A$ 到三边的距离和为最小。
+
+本例所采用的方法可以称为“局部固定法”。它主要应用在多变量的极值问题的求解中。由于问题里的变量较多，往往不易找出问题的解答，我们先假定其中的部分变量暂时固定不变，看看余下的（个数较少的）变量在变化时，目标函数所可能取得的极值，然后再综合起来考虑。由于每次考虑的变量比原来的少，这就使问题简化了，容易找出问题的解答。
+
+\textbf{[例 13]}\quad 已知锐角 $\angle BAC$ 及角内一个定圆 $O$，试在角的两边 $AB$、$AC$ 及圆周上各求一点 $Q$、$R$、$P$，使得 $\triangle PQR$ 的周长最小。
+
+\textbf{解}\quad 由于 $P$、$Q$、$R$ 三点都是在变化着的。为了易于研究，不妨先将其中的一点，例如 $P$ 点在圆周上“固定”不动，看看 $Q$、$R$ 两点变化时，$\triangle PQR$ 周长的最小值。
+
+当 $P$ 点固定时，要确定 $Q$、$R$ 的位置，使 $\triangle PQR$ 的周长最小，可采用化直法。在 $AB$ 上任取一点 $Q$，在 $AC$ 上任取一点 $R$，得到 $\triangle PQR$（图 4-23）。作 $P$ 点关于 $AB$ 的对称点 $P'$，关于 $AC$ 的对称点 $P''$。由于 $P$ 点固定，所以 $P'$、$P''$ 也是固定点。连结 $P'Q$、$P''R$。由对称性，显然有 $P'Q=PQ$；$P''R=PR$。因此，$\triangle PQR$ 的周长等于折线 $P'QRP''$ 之长。
+
+\zxswfig{0.42}{figures/p0084_547_631.png}{图 4-23}
+
+由于 $P'$ 点到 $P''$ 的最短线是线段 $P'P''$，而 $\angle BAC$ 是锐角，所以线段 $P'P''$ 与射线 $AB$、$AC$ 有交点，设交点为 $Q'$、$R'$。显然，$\triangle PQ'R'$ 的周长等于 $P'P''$ 的长。
+
+这就是说，当 $P$ 点固定时，$\triangle PQR$ 具有最小周长时，是 $Q$ 点变动到 $Q'$ 位置，$R$ 点变动到 $R'$ 的位置。这时最小周长等于 $P'P''$。
+
+现在再来确定 $P$ 点的位置，以使 $P'P''$ 最短。
+
+设 $PP'$ 与 $AB$ 交于 $M$ 点，$PP''$ 与 $AC$ 交于 $N$ 点。显然，$M$、$N$ 分别是 $PP'$、$PP''$ 的中点，因此有 $MN=\dfrac{1}{2}P'P''$。
+
+注意到 $PM\perp AB$，$PN\perp AC$，所以 $A$、$M$、$P$、$N$ 四点共圆，且这个圆的直径是 $AP$。也就是说，$\triangle AMN$ 的外接圆直径是 $AP$。由正弦定理，知 $MN=AP\cdot\sin\angle BAC$，即
+\[
+P'P''=2MN=2AP\cdot\sin\angle BAC.
+\]
+
+\zxswfig{0.35}{figures/p0085_103_616.png}{图 4-24}
+
+由于 $\angle BAC$ 是定角，因此要使 $P'P''$ 最短，只须使 $AP$ 最短。
+
+由第 61 页的例 1 可知，使 $AP$ 最短的 $P$ 点是线段 $AO$ 与圆周的交点。
+
+综合上面的讨论，得到本题的解答是：连结线段 $AO$，交圆周于 $P$ 点；作 $P$ 点关于 $AB$ 的对称点 $P'$，作关于 $AC$ 的对称点 $P''$；连结 $P'P''$，交 $AB$ 于 $Q$ 点，交 $AC$ 于 $R$ 点（图 4-24），则 $\triangle PQR$ 周长最小。
+
+\zxswsub{4. 代数方法与三角方法}
+
+前面各节所介绍的方法可称为几何方法。这一节介绍解决几何极值问题的代数方法与三角方法。
+
+用代数方法解几何极值问题的思路是，将问题里某些变化的几何量（较多的是长度）设为自变量，然后将问题里的约束条件和目标几何量表示成自变量的函数式，从而将几何极值问题归结为代数极值问题，进而便可利用第二章所介绍的方法来解决。
+
+下面用代数方法来解本书第 66 页的例 5。
+
+\textbf{[例 14]}\quad 在已知 $\triangle ABC$ 内作内接矩形 $DEMN$，使 $DE$ 在最大边 $BC$ 上，$M$、$N$ 分别在 $AC$、$AB$ 上，试确定矩形 $DEMN$ 的位置，使对角线 $DM$ 最小。
+
+\zxswfig{0.28}{figures/p0086_710_456.png}{图 4-25}
+
+\textbf{解}\quad 如图 4-25，设 $\triangle ABC$ 的底边 $BC=a$，$BC$ 边上的高 $AH=h$。这里 $a$、$h$ 均为定值。问题的目标几何量是矩形对角线 $DM$ 的长。设矩形的 $ND=ME=x$，$MN=DE=y$，对角线 $DM=l$。由勾股定理，得目标函数：
+\[
+l^2=x^2+y^2.
+\]
+但这里变量 $x$、$y$ 的变化是相互关连的（因矩形的顶点约束在 $\triangle ABC$ 的边上），注意到 $NM\parallel BC$，有 $\triangle ANM\backsim\triangle ABC$，记 $AH$ 与 $MN$ 的交点为 $K$，则有 $\dfrac{NM}{BC}=\dfrac{AK}{AH}$，即 $\dfrac{y}{a}=\dfrac{h-x}{h}$。从中解得
+\[
+y=\frac{a(h-x)}{h}.
+\]
+于是，目标函数为
+\[
+\begin{aligned}
+l^2 &= x^2+\left[\frac{a(h-x)}{h}\right]^2=x^2+\frac{a^2(h-x)^2}{h^2} \\
+&= \frac{a^2+h^2}{h^2}x^2-\frac{2a^2}{h}x+a^2.
+\end{aligned}
+\]
+上式 $l^2$ 是关于 $x$ 的二次函数（$x\in(0,h)$），且二次项系数为正，由本书第 9 页的定理 2 可知：当
+\[
+x=-\frac{b}{2a}=-\frac{-\dfrac{2a^2}{h}}{2\dfrac{a^2+h^2}{h^2}}=\frac{a^2h}{a^3+h^2}\in(0,h)
+\]
+\footnote{式中分母 $a^3+h^2$ 原文如此，当为 $a^2+h^2$。}时，$l^2$ 取得最小值。
+
+这就是说，当矩形的边长 $DN=\dfrac{a^2h}{a^2+h^2}$、$NM=\dfrac{a(h-x)}{h}=\dfrac{ah^2}{a^2+h^2}$ 时，$DN$ 取得最大值，最大值是 $\dfrac{ah}{\sqrt{a^2+h^2}}$。\footnote{原文如此，两处 $DN$ 当为 $DM$（或 $ND$ 与 $NM$），且应为 $DM$（对角线 $l$）取得最小值，最小值为 $\dfrac{ah}{\sqrt{a^2+h^2}}$。}
+
+不难验证，这里的结果与本书第 66 页用几何方法求得的结果是一致的。从这个例子的两种解法可以看出：几何方法形象直观，往往可借助于逻辑推理，无需多少计算就得到问题的直观解答，但解题思路有时比较曲折；而代数方法虽然需要依靠一些代数运算，但有一定的规律可循，思路是比较直捷的。
+
+用三角方法来解几何极值问题的思路是：首先根据题给的几何图形，恰当地选取一个变化的角度作为自变量（要注意这个角度的变化范围），然后根据题给的条件和有关知识，把所要考察的目标几何量化成这个角度的三角函数式，从而归结为三角式的极值问题，于是可用前述三角方法把问题解决。
+
+\textbf{[例 15]}\quad 扇形 $OAB$ 的中心角为 $45^\circ$，半径为 $R$。矩形 $PQMN$ 内接于这个扇形（如图 4-26），求矩形对角线长 $l$ 的最小值。
+
+\zxswfig{0.3}{figures/p0088_664_153.png}{图 4-26}
+
+\textbf{解}\quad 本例虽然和例 14 的目标几何量相同（都是内接矩形的对角线），但他们的约束条件不同。注意到本例中矩形 $PQMN$ 的位置主要取决于 $M$ 点的位置，连接 $OM$，则 $M$ 点的位置将由 $\angle AOM$ 的大小来确定。于是，设 $\angle AOM=\theta$（这里 $0^\circ<\theta<45^\circ$）。在直角 $\triangle QOM$ 中，有 $MQ=OM\sin\theta=R\sin\theta$，及 $OQ=R\cos\theta$。由于 $\angle AOB=45^\circ$。因此有 $OP=NP=MQ=R\sin\theta$，从而 $PQ=OQ-OP=R(\cos\theta-\sin\theta)$。由勾股定理，得目标函数：
+\[
+\begin{aligned}
+l^2 &= MQ^2+PQ^2=R^2\sin^2\theta+R^2(\cos\theta-\sin\theta)^2 \\
+&= R^2(2\sin^2\theta-2\sin\theta\cos\theta+\cos^2\theta).
+\end{aligned}
+\]
+这就把目标函数表示成关于变量 $\theta$（这里 $0^\circ<\theta<45^\circ$）的三角式，运用三角方法，可以求得 $l$ 的最小值。
+
+由倍角公式，得
+\[
+l^2=R^2\left[\frac{3}{2}-\left(\sin 2\theta+\frac{1}{2}\cos 2\theta\right)\right].
+\]
+记 $\mathrm{arc}\,\tg\dfrac{1}{2}=\varphi$，于是
+\[
+l^2=R^2\left[\frac{3}{2}-\frac{\sqrt{5}}{2}\sin(2\theta+\varphi)\right].
+\]
+所以，当 $\sin(2\theta+\varphi)=1$，即 $\theta=45^\circ-\dfrac{1}{2}\varphi$ 时（因 $\varphi=\mathrm{arc}\,\tg\dfrac{1}{2}<45^\circ$，这个 $\theta$ 是在 $(0^\circ,45^\circ)$ 内的），$l^2$ 取得最小值，且
+\[
+(l^2)_{\min}=R^2\left(\frac{3}{2}-\frac{\sqrt{5}}{2}\right)=\left(\frac{\sqrt{5}-1}{2}\right)^2R^2.
+\]
+这就是说，当 $\theta=45^\circ-\dfrac{1}{2}\varphi$ 时，有 $l_{\min}=\dfrac{\sqrt{5}-1}{2}R$。
+
+\textbf{[例 16]}\quad 锐角 $A$ 的内部有一已知点 $P$，求过 $P$ 作直线，交角的两边于 $B$、$C$，使 $\dfrac{1}{BP}+\dfrac{1}{CP}$ 最大。
+
+\zxswfig{0.32}{figures/p0089_111_242.png}{图 4-27}
+
+\textbf{解}\quad 如图 4-27，连结 $AP$。记 $\angle BAP=\alpha$，$\angle CAP=\beta$。显然，$\alpha$、$\beta$ 均为定值。由于本题的目标几何量将取决于直线 $BPC$ 与 $AP$ 的交角，因此，设 $\angle APB=\theta$（$0^\circ<\theta<180^\circ-\alpha$）。
+
+在 $\triangle ABP$ 中，由正弦定理，得
+\[
+\frac{\sin\alpha}{BP}=\frac{\sin[\pi-(\alpha+\theta)]}{AP}=\frac{\sin(\alpha+\theta)}{AP},
+\]
+即
+\[
+\frac{1}{BP}=\frac{\sin(\alpha+\theta)}{AP\cdot\sin\alpha}=\frac{1}{AP}(\sin\theta\cdot\ctg\alpha+\cos\theta);
+\]
+在 $\triangle ACP$ 中，由正弦定理，同理可得
+\[
+\frac{1}{CP}=\frac{\sin(\theta-\beta)}{AP\cdot\sin\beta}=\frac{1}{AP}(\sin\theta\cdot\ctg\beta-\cos\theta).
+\]
+于是，目标函数为
+\[
+\begin{aligned}
+\frac{1}{BP}+\frac{1}{CP} &= \frac{1}{AP}(\sin\theta\cdot\ctg\alpha+\sin\theta\cdot\ctg\beta) \\
+&= \frac{1}{AP}\sin\theta(\ctg\alpha+\ctg\beta).
+\end{aligned}
+\]
+因为 $\alpha$、$\beta$ 是定角，且都为锐角，所以当 $\sin\theta=1$，即 $\theta=90^\circ$ 时（因 $90^\circ\in(0^\circ,180^\circ-\alpha)$），$\dfrac{1}{BP}+\dfrac{1}{CP}$ 达到最大值 $\dfrac{1}{AP}(\ctg\alpha+\ctg\beta)$。即这时的直线 $BC$ 垂直于 $AF$。\footnote{原文如此，$AF$ 当为 $AP$。}
+
+\textbf{[例 17]}\quad 有一个半径为定长 $r$ 的球，试问：外切于该球的圆锥中，哪一个圆锥的全面积最小？
+
+\zxswfig{0.25}{figures/p0090_702_100.png}{图 4-28}
+
+\textbf{解}\quad 图 4-28 是本题的轴截面图。设圆锥母线与底面所成的角为 $2\theta$，注意到 $AB$、$BC$ 是圆的切线，所以 $\angle OBC=\theta$，这里 $\theta\in(0^\circ,45^\circ)$。因此
+
+圆锥底面半径
+\[
+R=\frac{r}{\tg\theta};
+\]
+圆锥母线
+\[
+l=\frac{R}{\cos 2\theta}=\frac{r}{\tg\theta\cdot\cos 2\theta}.
+\]
+于是，圆锥的全面积
+\[
+\begin{aligned}
+S &= \pi R^2+\pi Rl=\frac{\pi r^2}{\tg^2\theta}+\frac{\pi r^2}{\tg^2\theta\cdot\cos 2\theta} \\
+&= \frac{\pi r^2}{\tg^2\theta}\left(1+\frac{1}{\cos 2\theta}\right).
+\end{aligned}
+\]
+由万能置换公式 $\cos 2\theta=\dfrac{1-\tg^2\theta}{1+\tg^2\theta}$，得
+\[
+1+\frac{1}{\cos 2\theta}=\frac{2}{1-\tg^2\theta}.
+\]
+从而目标函数为
+\[
+S=\frac{2\pi r^2}{\tg^2\theta(1-\tg^2\theta)}.
+\]
+因为 $\theta\in(0^\circ,45^\circ)$，所以 $(1-\tg^2\theta)$ 是正数。并且，$\tg^2\theta+(1-\tg^2\theta)=1$ 是定值。根据平均不等式，当 $\tg^2\theta=1-\tg^2\theta=\dfrac{1}{2}$，即 $\theta=\mathrm{arc}\,\tg\dfrac{\sqrt{2}}{2}$ 时，$\tg^2\theta(1-\tg^2\theta)$ 达到最大值 $\dfrac{1}{4}$。也就在这时，圆锥的全面积最小，且 $S_{\min}=8\pi r^2$。
+
+本例在解答中还用到了平均不等式，这是三角方法与代数方法的综合运用。
+
+\zxswsub{5. 三角形中的极值点}
+
+当动点在三角形内变动时，使某个几何量达到最大值或最小值的点，叫做三角形中的极值点。求三角形的某个极值点，是中学生经常遇到的一类几何极值问题。
+
+\zxswfig{0.3}{figures/p0091_125_259.png}{图 4-29}
+
+\textbf{[例 18]}\quad $P$ 为 $\triangle ABC$ 内一点，$D$、$E$、$F$ 分别为 $P$ 到 $BC$、$CA$、$AB$ 各边的垂足。试确定 $P$ 点，使 $PD\cdot PE\cdot PF$ 最大。
+
+\textbf{解}\quad 记 $\triangle ABC$ 的三个内角为 $A$、$B$、$C$，其对边为 $a$、$b$、$c$。记 $\triangle ABC$ 的面积为 $\Delta$。（以下各题记号均同，不再注明。）
+
+设 $PD=x$、$PE=y$、$PF=z$。连结 $AP$、$BP$、$CP$。易知
+$\Delta_1=\triangle PBC$ 的面积 $=\dfrac{1}{2}ax$，$\Delta_2=\triangle PCA$ 的面积 $=\dfrac{1}{2}by$，$\Delta_3=\triangle PAB$ 的面积 $=\dfrac{1}{2}cz$。
+从而有 $ax+by+cz=2(\Delta_1+\Delta_2+\Delta_3)=2\Delta=$ 定值。由平均不等式，有
+\[
+ax\cdot by\cdot cz\leqslant\left(\frac{ax+by+cz}{3}\right)^3=\left(\frac{2\Delta}{3}\right)^3,
+\]
+即
+\[
+xyz\leqslant\frac{8\Delta^3}{3abc}.
+\]
+上式等号当且仅当 $ax=by=cz$ 时成立。\footnote{上式分母 $3abc$ 原文如此，当为 $27abc$。}这就是说，当 $\Delta_1=\Delta_2=\Delta_3=\dfrac{1}{3}\Delta$ 时，使 $xyz$ 的积达到最大。易知，使 $\Delta_1=\Delta_2=\Delta_3=\dfrac{1}{3}\Delta$ 的 $P$ 点，恰是 $\triangle ABC$ 的重心。
+
+\textbf{[例 19]}\quad 条件同例 18，试确定 $P$ 点，使 $\dfrac{BC}{PD}+\dfrac{CA}{PE}+\dfrac{AB}{PF}$ 最小。
+
+\textbf{解}\quad 本例的目标函数是 $\dfrac{a}{x}+\dfrac{b}{y}+\dfrac{c}{z}$。由例 18，知 $ax+by+cz=2\Delta$。于是，由柯西不等式（见练习一第 11 题），得
+\[
+\left(\frac{a}{x}+\frac{b}{y}+\frac{c}{z}\right)(ax+by+cz)\geqslant(a+b+c)^2,
+\]
+即
+\[
+\frac{a}{x}+\frac{b}{y}+\frac{c}{z}\geqslant\frac{(a+b+c)^2}{2\Delta}.
+\]
+上式等号当且仅当 $\dfrac{a}{x}:ax=\dfrac{b}{y}:by=\dfrac{c}{z}:cz$ 时，即 $x=y=z$ 时成立。显然，使 $x=y=z$ 的 $P$ 点是 $\triangle ABC$ 的内心。这就是说，使 $\dfrac{BC}{PD}+\dfrac{CA}{PE}+\dfrac{AB}{PF}$ 最小的极值点是三角形的内心。
+
+\textbf{[例 20]}\quad 在 $\triangle ABC$ 内确定一点 $P$，使 $AP^2+BP^2+CP^2$ 最小。
+
+\zxswfig{0.3}{figures/p0092_670_527.png}{图 4-30}
+
+\textbf{解}\quad 如图 4-30，作 $\triangle ABC$ 的三条中线 $AD$、$BE$、$CF$。记其重心为 $G$。连结 $PG$、$PD$。
+
+在 $\triangle APG$ 中，由余弦定理，有
+\[
+AP^2=AG^2+PG^2-2AG\cdot PG\cos\angle AGP. \tag{1}
+\]
+在 $\triangle DPG$ 中，由余弦定理，有
+\[
+PD^2=DG^2+PG^2-2DG\cdot PG\cos\angle DGP. \tag{2}
+\]
+因 $\cos\angle AGP=-\cos\angle DGP$ 及 $AG=2DG$，于是，$(1)+2\times(2)$ 得
+\[
+AP^2+2PD^2=AG^2+2DG^2+3PG^2. \tag{3}
+\]
+因 $PD$ 是 $\triangle BPC$ 的 $BC$ 边上的中线，由中线定理，得
+\[
+2PD^2=PB^2+PC^2-\frac{1}{2}BC^2. \tag{4}
+\]
+同样，$DG$ 是 $\triangle BGC$ 的中线，得
+\[
+2DG^2=BG^2+CG^2-\frac{1}{2}BC^2. \tag{5}
+\]
+将 (4)、(5) 两式代入 (3) 式，即得
+\[
+AP^2+BP^2+CP^2=AG^2+BG^2+CG^2+3PG^2.
+\]
+这里 $AG$、$BG$、$CG$ 是定值，因此，只有当 $PG=0$，即 $P$ 点与 $G$ 点重合时，$AP^2+BP^2+CP^2$ 最小。所以本题的极值点是三角形的重心。
+
+\textbf{[例 21]}\quad 条件同例 20，试确定 $P$ 点，使 $\max(AP, BP, CP)$ 最小。
+
+\textbf{解}\quad 本例是要使 $AP$、$BP$、$CP$ 中最长的取最小值。为便于入手，采用局部固定法。
+
+先暂时将 $AP$ 长固定，那末 $P$ 点就在 $\triangle ABC$ 内的圆弧上变动（图 4-31）。这时来考察使 $\max(BP, CP)$ 取得最小时 $P$ 点的位置。
+
+\zxswfig{0.3}{figures/p0093_127_578.png}{图 4-31}
+
+作 $BC$ 边的垂直平分线 $l$，交圆弧于 $C'$ 点。当 $P$ 点在 $l$ 的右边的圆弧上，易知这时 $BP>CP$，即 $\max(BP, CP)=BP$。当 $P$ 点向 $C'$ 点移动，较长的 $BP$ 将变小。当 $P$ 点与 $C'$ 重合时，有 $BP=BC'=CC'$。当 $P$ 点再向左移动时，这时 $\max(BP, CP)=CP$。而 $CP>CC'$。由此可见，极值点应在 $BC$ 边的垂直平分线上。
+
+类似地，再分别将 $BP$、$CP$ 暂时固定起来考虑，极值点应分别在 $AC$、$AB$ 的垂直平分线上。因此，极值点应是三条垂直平分线的交点，即三角形的外心 $O$。
+
+但是，上面结论只对锐角三角形和直角三角形成立。当 $\triangle ABC$ 是钝角三角形时，外心 $O$ 在三角形外（图 4-32），根据上述讨论，易知这时的极值点是钝角所对边的中点（即图中的 $D$ 点）。
+
+\zxswfigpair{figures/p0094_175_348.png}{图 4-32}{figures/p0094_468_309.png}{图 4-33}
+
+\textbf{[例 22]}\quad $P$ 为锐角 $\triangle ABC$ 内一点，连结 $AP$、$BP$、$CP$，并延长之，交对边于 $D$、$E$、$F$。试确定 $P$ 点，使 $\triangle DEF$ 的周长最小。
+
+\textbf{解}\quad 如图 4-33，将 $\triangle ABC$ 连续翻转。不难看出，$\triangle DEF$ 的周长的二倍等于折线 $FED'F'E'D''F''$ 的长。因此，要使 $\triangle DEF$ 的周长最小，就是使折线 $FED'F'E'D''F''$ 的长最短。
+
+注意到 $AB$、$A''B''$ 与 $A'B'$ 的夹角都等于 $180^\circ-2\angle ACB$，因此，$AB\parallel A''B''$。即有 $AF\underline{\parallel}A''F''$。从而 $FF''=AA''$。这就是说，使折线 $FED'F'E'D''F''$ 取得最短时的线段 $FF''$，等于定长 $AA''$。
+
+现在的问题是，在 $\triangle ABC$ 中有没有这样的 $P$ 点，由这点得到的 $\triangle DEF$，经图 4-32 的翻转后，使得折线 $FED'F'E'D''F''$ 是直线段 $FF''$。如果有，$P$ 点又是哪一点。
+
+\zxswfig{0.28}{figures/p0095_122_129.png}{图 4-34}
+
+不难看出，要使折线 $FED'F'E'D''F''$ 是直线段，必须且只须，$\angle AEF=\angle CED$；$\angle BFD=\angle AFE$；$\angle BDF=\angle CDE$。也就是说，现在需要考察在图 4-34 中，使得 $\angle 1=\angle 2$；$\angle 3=\angle 4$；$\angle 5=\angle 6$ 的 $P$ 点是 $\triangle ABC$ 的哪一点。
+
+\[
+\begin{aligned}
+&\because\quad \angle 1+\angle 3+\angle A=180^\circ,\\
+&\therefore\quad \frac{180^\circ-\angle FED}{2}+\frac{180^\circ-\angle EFD}{2}+\angle A=180^\circ,\\
+&\angle A=\frac{\angle FED+\angle EFD}{2}=\frac{180^\circ-\angle EDF}{2}=\angle 6.
+\end{aligned}
+\]
+从而 $A$、$B$、$D$、$E$ 四点共圆。
+
+同理可得 $A$、$C$、$D$、$F$ 共圆；$B$、$C$、$E$、$F$ 共圆。
+\[
+\begin{aligned}
+\therefore\quad &\angle EDA=\angle EBA=\angle FCA=\angle FDA,\\
+&\angle FDA+\angle 5=\angle EDA+\angle 6=90^\circ.
+\end{aligned}
+\]
+即 $AD$ 为高。同理，$BE$、$CF$ 为高。因此，$P$ 点应为 $\triangle ABC$ 的垂心。
+
+由于 $\triangle ABC$ 为锐角三角形，其垂心在三角形内。而且当 $P$ 点取在 $\triangle ABC$ 的垂心时，所得的垂足三角形 $DEF$，容易证得满足 $\angle 1=\angle 2$，$\angle 3=\angle 4$，$\angle 5=\angle 6$ 的条件。所以本题的极值点是 $\triangle ABC$ 的垂心。
+
+从以上数例可以看出，三角形的“心”（重心、内心、外心、垂心等），往往还是三角形的某种极值点。但是，绝非三角形的所有极值点都是三角形的心（例如下面两个有名的问题）。
+
+\textbf{[例 23]}\quad（费马问题）在 $\triangle ABC$ 内确定一点 $P$，使 $PA+PB+PC$ 最小。
+
+\textbf{解}\quad 首先考虑 $\triangle ABC$ 的每一个内角均小于 $120^\circ$ 时的情形。
+
+设 $P$ 为 $\triangle ABC$ 内任一点，将 $\triangle ACP$ 绕 $A$ 点旋转 $60^\circ$ 到 $\triangle AC'P'$ 的位置，这个旋转方向是将 $AC$ 转到 $\triangle ABC$ 之外，如图 4-35(i) 所示，即使 $AC$ 在 $AB$ 与 $AC'$ 之间。这时有 $C'P'=CP$，$AP'=AP$。又 $\angle P'AP=60^\circ$，所以 $\triangle P'AP$ 是正三角形，于是 $PP'=AP$。因此，$PA+PB+PC$ 等于折线 $C'P'PB$ 的长。由于 $C'$ 点和 $B$ 点都是定点。因此由 $C'$ 点到 $B$ 点的所有路径中，以线段 $BC'$ 最短（见图 4-35(ii)）。由此可知，极值点 $P$ 应在线段 $BC'$ 上。其位置可以由 $\angle APC'=60^\circ$ 来确定。
+
+\zxswfigpair{figures/p0096_279_346.png}{图 4-35 (i)}{figures/p0096_566_338.png}{图 4-35 (ii)}
+
+在图 4-35(ii) 中，因 $\angle APC'=\angle AP'B=60^\circ$，所以它们的补角 $\angle APB=\angle AP'C'=120^\circ$，而 $\angle APC=\angle AP'C'$，于是有
+\[
+\angle APB=\angle APC=\angle BPC=120^\circ. \tag{1}
+\]
+具有性质 (1) 的点称为三角形的费马点。这就是说，当 $\triangle ABC$ 内角均小于 $120^\circ$ 时，极值点 $P$ 就是费马点。
+
+具体确定费马点，还可以用下面的作图。
+
+以 $\triangle ABC$ 的任一边，例如以 $AC$ 边向 $\triangle ABC$ 外作正三角形 $ACC'$（图 4-36）。那么，$\triangle ACC'$ 的外接圆与线段 $BC'$ 的交点 $P$ 即为所求（读者不难证明，所作出的 $P$ 点具有 $\angle APB=\angle BPC=\angle CPA=120^\circ$，且 $BC'=AP+BP+CP$。）
+
+现在再考虑在 $\triangle ABC$ 中有一个内角（比如说 $A$）$\geqslant 120^\circ$ 时，极值点 $P$ 在哪里。（这时，三角形内没有费马点）
+
+\zxswfigpair{figures/p0097_162_293.png}{图 4-36}{figures/p0097_468_318.png}{图 4-37}
+
+如图 4-37 所示，设 $P$ 为 $\triangle ABC$ 内任一点，将 $\triangle APC$ 绕 $A$ 点旋转，使 $C$ 转到 $BA$ 延长线上的 $C'$ 点，$P$ 转到 $P'$。这时的旋转角度为 $180^\circ-A\leqslant 60^\circ$，所以 $PP'\leqslant AP$。于是
+\[
+PA+PB+PC\geqslant BP+PP'+P'C'\geqslant BC'=AB+AC.
+\]
+上式等号当且仅当 $P$ 点与 $A$ 点重合时成立。这就是说，当 $A\geqslant 120^\circ$ 时，极值点 $P$ 是顶点 $A$。
+
+综上可知，当 $\triangle ABC$ 的每一内角均小于 $120^\circ$ 时，使 $PA+PB+PC$ 最小的极值点是三角形的费马点；当有一个内角 $\geqslant 120^\circ$ 时，极值点是最大角的顶点。
+
+\textbf{[例 24]}\quad 条件同例 18，试确定 $P$ 点，使 $PD^2+PE^2+PF^2$ 最小。
+
+\textbf{解}\quad 本例的目标函数是 $x^2+y^2+z^2$（记号同例 18）。因为 $ax+by+cz=2\Delta$，于是由柯西不等式，有
+\[
+(x^2+y^2+z^2)(a^2+b^2+c^2)\geqslant(ax+by+cz)^2=4\Delta^2.
+\]
+即
+\[
+x^2+y^2+z^2\geqslant\frac{4\Delta^2}{a^2+b^2+c^2}.
+\]
+所以，当 $\dfrac{x}{a}=\dfrac{y}{b}=\dfrac{z}{c}$ 时，$x^2+y^2+z^2$ 最小。最小值是
+\[
+\frac{4\Delta^2}{a^2+b^2+c^2}.
+\]
+然而，本例的困难所在是，取得上述最小值的 $P$ 点究竟在哪里？也就是说，如何确定出 $P$ 点的位置，满足 $\dfrac{x}{a}=\dfrac{y}{b}=\dfrac{z}{c}$ 的要求，现给出具体作法如下：
+
+在 $\triangle ABC$ 内任取一点 $P'$，过 $P'$ 分别作三边 $BC$、$CA$、$AB$ 的垂线 $P'D'$、$P'E'$、$P'F'$，且使 $P'D'=a$，$P'E'=b$，$P'F'=c$。过 $D'$、$E'$、$F'$ 分别作 $BC$、$AC$、$AB$ 的平行线，其交点分别为 $A'$、$B'$、$C'$。连结 $A'P'$、$C'P'$。再过 $A$、$C$ 分别作 $A'P'$、$C'P'$ 的平行线，则其交点 $P$ 即为所求的极值点，理由如下：
+
+\zxswfig{0.5}{figures/p0098_523_411.png}{图 4-38}
+
+由作法易知，$\triangle A'B'C'$ 与 $\triangle ABC$ 相似，设其相似比为 $k$。而 $P$ 与 $P'$ 是两相似三角形中的对应点，因此其对应线段的比等于相似比，即有
+\[
+\frac{PD}{P'D'}=\frac{PE}{P'E'}=\frac{PF}{P'F'}=k.
+\]
+这就是
+\[
+\frac{x}{a}=\frac{y}{b}=\frac{z}{c}.
+\]
+这就证明了上述所作出的 $P$ 点即为所求。
+
+关于三角形的极值点，还有许许多多的问题，限于篇幅，就
+
+% <<<PART_END>>>

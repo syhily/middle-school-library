@@ -1,0 +1,805 @@
+% <<<PART_START>>> book=23 part=part_03 pdf=50-77
+\zxswsec{三、三角恒等式的应用}
+
+这本小册子主要的目的是介绍三角恒等式的应用，重点是用在平面几何上，也稍微涉及到代数用途。
+
+对于一个恒等式，只有充分地深刻地认识它，才能得心应手地巧妙地运用它。但是读者一定注意到，三角恒等式很多，如果愿意的话，甚至可以推导出无穷无尽的新恒等式来。把它们都作为需要熟练掌握的对象是不可能也不必要的。钥匙太多，用的时候选择钥匙就麻烦了。
+
+因此这里着重介绍如何应用几个最基本的、功能最大的三角恒等式。
+
+\zxswsub{1. A、B、C、D 四点共圆的条件}
+
+\textbf{定义}\quad 射线 $OA$ 沿逆时针方向绕 $O$ 转到射线 $OB$，所形成的图形称为 $\angle AOB$。当点 $A$ 在 $OA$ 上保持 $OA=R$ 时，$A$ 运动到 $B$ 所经过的路程记作 $\overset{\frown}{AB}$。
+
+\zxswfig{0.30}{figures/loc_p0050_555_610.png}{图 3.1}
+
+规定 $\angle AOB$ 的大小是以 $R$ 为单位去量 $\overset{\frown}{AB}$ 所得到的量数，即
+\[
+\angle AOB = \frac{\overset{\frown}{AB}}{R},
+\]
+正向为反时针方向。这种角的大小的单位叫弧度（或弪）。
+
+注意，这样能保证 $\angle AOB$ 的大小与 $R$ 无关吗？为什么能用单位圆定义三角函数？为什么圆周长与直径之比是常数 $\pi$？为什么圆面积与半径平方之比是常数 $\pi$？为什么扇形面积 $=\dfrac{1}{2}\times$ 半径 $\times$ 弧长？为什么边长 $a$ 的正方形面积为 $a^2$？为什么锐角三角函数定义与直角三角形大小无关？…，等等。为了不把话题拉得太远，本书不回答上述问题，而只把它的答案当作理由来用。
+
+圆内接 $\triangle ABC$ 的顶角叫圆周角。
+
+\textbf{圆周角定理}\quad 若 $A$、$B$、$C$ 在半径为 $R$ 的圆 $O$ 上，则
+\[
+\angle BAC = \frac{\overset{\frown}{BC}}{2R}.
+\]
+
+注意我们这里没有象通常那样去区分 $\overset{\frown}{BC}$ 是指优弧还是劣弧。原因是在前面的定义中角和弧都是有方向的，这也是我们对角和弧重新给以定义的原因。
+
+在解决关于圆的问题中，圆周角定理和下面的四点共圆定理是要特别注意的。四点共圆定理的各款在平面几何教科书中都有证明，我们这里提供的是三角证法。
+
+\zxswfig{0.26}{figures/loc_p0051_638_532.png}{图 3.2}
+
+\textbf{四点共圆定理}\quad 下面各个论断是互为充分必要的。
+
+(1) $A$、$B$、$C$、$D$ 四点共圆。
+
+(2) 有一点 $O$，使 $OA=OB=OC=OD$。
+
+(3) 若 $C$、$D$ 在 $AB$ 同侧，$\angle ACB=\angle ADB$。
+
+(4) 若 $C$、$D$ 在 $AB$ 同侧，$\angle BAD+\angle DCB=\pi$。
+
+(5) 若 $C$、$D$ 在 $AB$ 同侧，$\angle BAD=\pi-\angle DCB$。
+
+(6) 若 $AC$、$BD$ 交于 $P$（图 3.2），$PA\cdot PC=PB\cdot PD$。
+
+(7) 若 $AB$、$DC$ 交于 $Q$（图 3.2），$QA\cdot QB=QC\cdot QD$。
+
+(8) $AB\cdot DC+AD\cdot BC=AC\cdot BD$。
+
+\textbf{证明}\quad (1)$\iff$(2)：由圆的定义。
+
+(1)$\iff$(3)：令 $BD$ 交 $\triangle ABC$ 外接圆于 $D'$，则
+\[
+\angle ACB=\frac{\overset{\frown}{AB}}{2R}=\angle AD'B\ (\text{图 }3.3).
+\]
+若 (3) 不成立，即 $\angle ACB\ne\angle ADB$
+
+$\iff\angle AD'B\ne\angle ADB$
+
+$\iff D$、$D'$、$B$ 共线但 $B$、$D$、$D'$ 两两不重合
+
+$\iff D$ 不在 $\triangle ABC$ 外接圆上
+
+$\iff$ (1) 不成立。
+取逆否，即得 (1)$\iff$(3)。
+
+(1)$\iff$(4)：
+\[
+(1)\Longrightarrow \angle BAD+\angle DCB=\frac{\overset{\frown}{BCD}}{2R}+\frac{\overset{\frown}{DAB}}{2R}=\frac{2\pi R}{2R}=\pi.
+\]
+
+\zxswfigpair{figures/part03_p052_33.png}{图 3.3}{figures/part03_p052_34.png}{图 3.4}
+
+令 $C'$ 是 $\triangle ABD$ 外接圆上一点，$C$、$C'$ 在 $BD$ 同侧，则
+\[
+\angle BAD+\angle DC'B=\pi,
+\]
+(4) 即 $\angle BAD+\angle DCB=\pi\Longrightarrow\angle DCB=\angle DC'B\Longrightarrow C'$ 在 $B$、$D$、$C'$ 决定的圆上 $\Longrightarrow A$、$B$、$C$、$D$ 四点共圆即 (1)。
+
+(4)$\iff$(5)：显然。
+
+(3)$\iff$(6)：(3)$\Longrightarrow\angle ABD=\angle ACD$，$\angle CAB=\angle CDB\Longrightarrow PA\cdot PC=\dfrac{PB}{\sin\angle CAB}\sin\angle ABD\cdot\dfrac{PD}{\sin\angle ACD}\sin\angle CDB=PB\cdot PD\Longrightarrow(6)$。
+\[\begin{aligned}
+(6)&\Longrightarrow PA\cdot PC=\frac{PB}{\sin\angle CAB}\sin\angle ABD\\
+&\quad\cdot\frac{PD}{\sin\angle ACD}\sin\angle CDB=PB\cdot PD\\
+&\Longrightarrow\sin\angle ABD\cdot\sin\angle CDB=\sin\angle CAB\cdot\sin\angle ACD.
+\end{aligned}\]
+设 $\angle ABD=B$，$\angle CDB=D$，$\angle CAB=A$，$\angle ACD=C$。则
+\[\begin{aligned}
+&\Longrightarrow\cos(D-B)-\cos(D+B)=\cos(A-C)-\cos(A+C)\\
+&\Longrightarrow\cos(D+B)=\cos(A+C)\quad(\because A-C=D-B)\\
+&\Longrightarrow D+B=A+C\\
+&\Longrightarrow D=A,\ B=C\quad(\because A-C=D-B)\\
+&\Longrightarrow(3).
+\end{aligned}\]
+
+\zxswfigpair{figures/part03_p053_35.png}{图 3.5}{figures/part03_p053_36.png}{图 3.6}
+
+(3)$\iff$(7)：同上。
+
+(3)$\iff$(8)：先证“$\Longrightarrow$”。令 $2R=1$，$\overset{\frown}{DA}=2\alpha$，$\overset{\frown}{BC}=2\beta$，$\overset{\frown}{CD}=2\gamma$，$\overset{\frown}{AB}=2\delta$（图 3.6）。则
+\[\begin{aligned}
+&AB\cdot CD+AD\cdot BC=\sin\delta\sin\gamma+\sin\alpha\sin\beta\\
+&=\frac{1}{2}[\cos(\alpha-\beta)-\cos(\alpha+\beta)+\cos(\gamma-\delta)-\cos(\gamma+\delta)]\\
+&=\frac{1}{2}[\cos(\alpha-\beta)+\cos(\gamma-\delta)]\\
+&=\cos\frac{\alpha-\beta+\gamma-\delta}{2}\cos\frac{\alpha-\beta-\gamma+\delta}{2}\\
+&=\cos\left(\alpha+\gamma-\frac{\pi}{2}\right)\cos\left(\alpha+\delta-\frac{\pi}{2}\right)\\
+&=\sin(\alpha+\gamma)\sin(\alpha+\delta)=AC\cdot BD.
+\end{aligned}\]
+
+\zxswfig{0.34}{figures/part03_p054_37.png}{图 3.7}
+
+再证“$\Longleftarrow$”。不妨令 $\angle BAC<\angle BDC$，则凸 $ABCD$ 内有一点 $E$ 不在 $BD$ 上，使
+\[\begin{aligned}
+\angle EDC&=\angle BAC=\alpha,\\
+\angle ECD&=\angle BCA=\beta,
+\end{aligned}\]
+从而 $\angle BCE=\angle ACD=\gamma$（图 3.7），令 $DE=n_1$，$BE=n_2$，$CE=l$，则
+\[
+\because\quad\frac{m}{a}=\frac{\sin(\pi-\alpha-\beta)}{\sin\beta}=\frac{c}{n_1},
+\qquad\therefore\quad mn_1=ac, \tag{①}
+\]
+\[\begin{aligned}
+\because\quad\frac{m}{b}&=\frac{\sin(\pi-\alpha-\beta)}{\sin\alpha}=\frac{c}{l}=k,\\
+m&=bk,\quad c=lk.
+\end{aligned}\]
+由余弦定理
+\[
+d^2=m^2+c^2-2mc\cos\gamma=k^2(b^2+l^2-2bl\cos\gamma)=k^2n_2^2.
+\]
+\[
+\therefore\quad d=kn_2,\quad m=b\frac{d}{n_2},\quad mn_2=bd \tag{②}
+\]
+$\because\ E$ 不在 $BD$ 上，$\therefore\ n<n_1+n_2$。
+
+①+②，$mn<m(n_1+n_2)=ac+bd$。
+$\therefore\ \angle BAC<\angle BDC$（不妨令 $\angle BAC<\angle BDC$）$\Longrightarrow mn<ac+bd\Longrightarrow mn\ne ac+bd$,
+
+同理 $\angle BAC>\angle BDC\Longrightarrow mn\ne ac+bd$。
+取逆否得 (8)$\Longrightarrow$(3)。
+
+关于 (8) 的证明，我们从证“$\Longleftarrow$”中易知，当且仅当 $n_1+n_2=n$（即 $E$ 在 $BD$ 上时），有 $mn=ac+bd$，所以
+\[
+\angle BAC=\angle BDC\iff mn=ac+bd,
+\]
+因此“$\Longrightarrow$”的证明可以免去。
+
+此外，由四边形面积公式也可得 (8)$\iff$(4) 的证明。由
+\[\begin{aligned}
+16S^2&=4e^2f^2-(a^2-b^2+c^2-d^2)^2\quad(\text{见 }87\text{ 页例 }5)\\
+16S^2&=4(b^2c^2+a^2d^2)-(a^2-b^2-c^2+d^2)^2\\
+&\quad-8abcd\cos(A+C)\quad(\text{练习题九，}5)
+\end{aligned}\]
+可知
+\[\begin{aligned}
+4e^2f^2&=4b^2c^2+4a^2d^2+(a^2-b^2+c^2-d^2)^2\\
+&\quad-(a^2-b^2-c^2+d^2)^2-8abcd\cos(A+C)\\
+&=4b^2c^2+4a^2d^2+2(a^2-b^2)\cdot2(c^2-d^2)\\
+&\quad-8abcd\cos(A+C).\\
+e^2f^2&=a^2c^2+b^2d^2-2abcd\cos(A+C)\\
+&=(ac+bd)^2-2abcd[1+\cos(A+C)].
+\end{aligned}\]
+\[
+\therefore\quad ef=ac+bd\iff A+C=\pi.
+\]
+
+注意，(1)$\iff$(3) 实际上是圆周角定理及其逆定理。(1)$\iff$(4) 与 (1)$\iff$(5) 并不是简单重复，前者指圆内接四边形对角互补，后者指外角等于内对角。(1)$\iff$(6)，(1)$\iff$(7) 为相交弦定理。(1)$\iff$(8) 称为托勒密定理。
+
+从这个定理的证明中我们还看到，用三角方法证几何题，把各种几何量借助于三角函数表示出来后，要证明的结论就体现成一个三角恒等式，于是解决这个问题的关键一步就是证明一个适当的三角恒等式。
+
+\zxswfig{0.30}{figures/loc_p0056_524_242.png}{图 3.8}
+
+[例 1]\quad 求证，若 $\odot O$ 两弦 $AC$、$BD$ 垂直相交于 $P$，$M$、$N$ 是 $AD$、$BC$ 中点。则 $PN=OM$。
+
+\textbf{证明}\quad 设半径为 1，可如图 3.8 标出 $\alpha$、$\beta$，
+\[\begin{aligned}
+\because\quad\frac{\pi}{2}&=\angle BPC\\
+&=\angle BDC+\angle DCA=\angle BON+\angle MOA=\alpha+\beta,\\
+\therefore\quad PN&=BN=\sin\beta=\cos\alpha=OM.
+\end{aligned}\]
+
+这里抓住“垂直相交”先把 $\alpha+\beta=\dfrac{\pi}{2}$ 显示出来。下面的证明就不难了。
+
+与本题的证明过程推导 $\alpha+\beta=\dfrac{\pi}{2}$ 时类似，我们可以证明：若圆内接四边形 $ABCD$ 的对角线交点为 $P$，则
+\[\begin{aligned}
+\angle CPB&=\frac{1}{2}\left(\frac{\overset{\frown}{BC}}{2R}+\frac{\overset{\frown}{DA}}{2R}\right)\\
+&=\frac{1}{2}(\angle BOC+\angle DOA).
+\end{aligned}\]
+
+[例 2]\quad（蝴蝶定理）$ABCD$ 内接于 $\odot O$，$AC$、$BD$ 过弦 $MN$ 的中点 $P$，$MN$ 交 $AB$，$CD$ 于 $E$、$F$。证明 $PE=PF$。
+
+\textbf{证明}\quad 如图 3.9，对角作一些标记。
+
+\zxswfig{0.28}{figures/part03_p057_39.png}{图 3.9}
+
+\[\begin{aligned}
+&\frac{PM^2-PE^2}{PN^2-PF^2}\\
+&=\frac{(PM+PE)(PM-PE)}{(PN+PF)(PN-PF)}\\
+&=\frac{EN\cdot EM}{FM\cdot FN}=\frac{EA\cdot EB}{FC\cdot FD}\\
+&=\frac{\dfrac{PE}{\sin A}\sin\alpha\cdot\dfrac{PE}{\sin B}\sin\beta}{\dfrac{PF}{\sin C}\sin\alpha\cdot\dfrac{PF}{\sin D}\sin\beta}\\
+&=\frac{PE^2}{PF^2}=\frac{PM^2}{PN^2}=1.\qquad\therefore\quad PE=PF.
+\end{aligned}\]
+
+注意，这里把 $A$、$B$、$C$、$D$ 共圆全部体现在相交弦定理上，同时因为 $PM=PN$ 是条件，当然要用到。$PE=PF$ 是要证的。因此，设法从把 $PM$、$PN$、$PE$、$PF$ 都与相交弦联系起来，而把其他的都消去。
+
+\zxswfig{0.34}{figures/part03_p057_310.png}{图 3.10}
+
+[例 3]\quad 若 $\triangle ABT$ 的外接圆为 $\odot O$，$P$ 在 $BA$ 延线上，$TB'$ 为直径（如图 3.10），则下面的论断互为充分必要条件
+
+(1) $\angle PTO=\dfrac{\pi}{2}$.
+
+(2) $\angle PTA=\angle TBA$.
+
+(3) $PT^2=PA\cdot PB$.
+
+\textbf{证明}\quad 令 $\angle PTA=t$。
+\[
+\angle TAB'=\frac{\pi}{2}.
+\]
+(1)$\Longrightarrow$(2)：$t=\dfrac{\pi}{2}-\angle ATB'=\angle TB'A=\angle TBA$。
+\[\begin{aligned}
+(1)\Longleftarrow(2):\ \angle PTO&=t+\angle ATB'\\
+&=t+\frac{\pi}{2}-\angle TB'A=\frac{\pi}{2}+t-\angle TBA=\frac{\pi}{2}.
+\end{aligned}\]
+
+\[\begin{aligned}
+(2)\Longrightarrow(3):\ \because\quad\frac{PT}{PA}&=\frac{\sin(t+P)}{\sin t}=\frac{\sin(B+P)}{\sin B}\\
+&=\frac{PB}{PT},\qquad\therefore\quad PT^2=PA\cdot PB.
+\end{aligned}\]
+\[\begin{aligned}
+(2)\Longleftarrow(3):\ &\frac{\sin(t+P)}{\sin t}=\frac{PT}{PA}=\frac{PB}{PT}=\frac{\sin(B+P)}{\sin B}\\
+\Longrightarrow\;&\sin(t+P)\sin B=\sin(B+P)\sin t\\
+\Longrightarrow\;&\cos(P+t-B)-\cos(P+t+B)\\
+&=\cos(B+P-t)-\cos(B+P+t)\\
+\Longrightarrow\;&\cos(P+t-B)=\cos(B+P-t)\\
+\Longrightarrow\;&P+t-B=B+P-t\Longrightarrow B=t.
+\end{aligned}\]
+
+在本题的证明中，我们用角的顶点简记角，例如记 $\angle TPA$ 为 $P$，等等。今后在不会引起混淆时我们也将这样做。
+
+(1)$\iff$(2) 叫弦切角定理，(2)$\iff$(3) 叫切割线定理，它与前面的相交弦定理合称为圆幂定理。这里用圆周角定理把角转移到另一个位置，用正弦定理把一个比转化为另一个比。这种思想方法是常被采用的。
+
+\zxswsub{练习题七}
+
+1. 求证，若 $BD$ 切 $\odot O$ 于 $B$，$DA\perp OA$，$AB$ 交 $\odot O$ 于 $C$，$C$ 在 $A$、$B$ 之间，$CE$ 切 $\odot O$ 于 $C$，交 $DA$ 于 $E$，则 $AE=AD$。
+
+2. 两圆交弦 $CD$ 分别交公切线 $EF$，$GH$ 于 $A$、$B$，求证 $AB^2=CD^2+EF^2$。
+
+3. $\triangle ABC$ 中，$C=\dfrac{\pi}{2}$，$P$ 是高 $CD$ 的点，$PE\parallel BC$ 交 $AB$、$AC$ 于 $E$、$H$；$PF\parallel AB$ 交 $CB$、$CA$ 于 $F$、$I$；$PG\parallel CA$ 交 $BC$、$BA$ 于 $G$、$J$，$QE=QF=QG$，求证 $QG=GH=QI=QJ$。
+
+4. $\odot O$ 的弦 $BA$ 交切线 $PC$ 于 $P$，$AD\perp PC$ 于 $D$，$BE\perp PC$ 于 $E$，$CF\perp AB$ 于 $F$，求证 $CF^2=AD\cdot BE$。
+
+5. 求证，若 $A$ 在 $\odot O$ 外，$BC$ 是直径，$AD$ 切 $\odot O$ 于 $D$，在 $AB$ 上取 $AE=AD$，作 $EF\perp AB$ 交 $AC$ 于 $F$，则 $AE\cdot AF=AB\cdot AC$。
+
+6. 求证，若 $PA$、$PB$ 切 $\odot O$ 于 $A$、$B$，$PO$ 交 $AB$ 于 $M$，弦 $CD$ 过 $M$，则 $\angle DPO=\angle CPO$。
+
+7. 求证，若 $\triangle ABC$ 外接圆上一点 $P$ 在 $BC$、$CA$、$AB$ 上的投影为 $D$，$E$，$F$，$C$ 在 $A$，$E$ 之间，则 $\angle BDF=\angle CDE$。
+
+\zxswsub{2. 用三角比的定义证题}
+
+锐角三角函数又叫三角比，它把一个直角三角形中边与角联系起来了，从而使许多几何题目的证明有了纯粹几何证法所容纳不了的天地。我们在上一小节中实际上已多次用到这一点。直接用定义证题，思路往往是简短的。但是，我们要善于把简单问题复杂化，要善于从一个定义出发，演变出许多有用的定理来。我们更要善于把复杂问题简单化，要善于把似乎是复杂的问题归结到定义上来。这样，我们就会看到，光用三角比的定义，确实已经能证明许多并不容易的题目了。
+
+\zxswfig{0.34}{figures/part03_p059_311.png}{图 3.11}
+
+[例 1]\quad $ABCD$ 是矩形，$DP\perp AC$ 于 $P$，$PM\perp BC$ 于 $M$，$PN\perp AB$ 于 $N$（图 3.11），求证 $PM^{2/3}+PN^{2/3}=AC^{2/3}$。
+
+\[\begin{aligned}
+\textbf{证明}\quad PM&=PC\cos\alpha\\
+&=DC\cos^2\alpha\\
+&=AC\cos^3\alpha,\\
+PN=PA\sin\alpha&=AD\sin^2\alpha\\
+&=AC\sin^3\alpha,\\
+\therefore\quad PM^{2/3}+PN^{2/3}&=AC^{2/3}(\cos^2\alpha+\sin^2\alpha)=AC^{2/3}.
+\end{aligned}\]
+
+本来 $PM$、$PN$、$AC$ 的联系是不显然的。但通过正、余弦定义也就是用角 $\alpha$ 搭桥，却把 $PM$、$PN$ 与 $AC$ 挂上钩了。
+
+[例 2]\quad $AB$、$AC$ 切 $\odot O$ 于 $B$、$C$，$P$ 在 $\odot O$ 上，$PD$、$PE$、$PF$ 分别垂直 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$（图 3.12），求证 $PD^2=PE\cdot PF$。
+
+\zxswfig{0.25}{figures/loc_p0060_580_143.png}{}
+
+\[\begin{aligned}
+\textbf{证明}\quad PD^2&=PD\cdot PD\\
+&=PB\sin\beta\cdot PC\sin\alpha\\
+&=PB\sin\alpha\cdot PC\sin\beta\\
+&=PF\cdot PE.
+\end{aligned}\]
+
+[例 3]\quad $AD$、$DC$、$CB$ 切 $\odot O$ 于 $A$、$E$、$B$，$AB$ 过 $O$（图 3.13），求证 $AD\cdot BC=OE^2$。
+
+\textbf{证明}\quad 易证 $\angle DOC=\alpha+\beta=\dfrac{\pi}{2}$，$AD=DE$，$BC=EC$，
+\[
+\therefore\quad AD\cdot BC=DE\cdot EC=OE\tg\alpha\cdot OE\tg\beta=OE^2.
+\]
+
+\zxswfigpair{figures/part03_p060_313.png}{图 3.13}{figures/part03_p060_314.png}{图 3.14}
+
+[例 4]\quad 在 $\triangle ABC$ 中，$C=\dfrac{\pi}{2}$，$CD$、$DE$、$DF$ 各是 $\triangle ABC$、$\triangle CBD$、$\triangle ACD$ 斜边上的高（图 3.14），求证
+
+(1) $CD^3=AB\cdot DE\cdot DF$，
+
+(2) $\dfrac{BE}{AF}=\dfrac{BC^3}{AC^3}$。
+
+\[\begin{aligned}
+\textbf{证明}\quad(1)\ \frac{AB\cdot DE\cdot DF}{CD^3}&=\frac{AB}{CD}\cdot\frac{DE}{CD}\cdot\frac{DF}{CD}\\
+&=(\tg B+\ctg B)\cos B\sin B\\
+&=\sin^2B+\cos^2B=1.\\
+\therefore\quad CD^3&=AB\cdot DE\cdot DF.
+\end{aligned}\]
+\[
+(2)\ \frac{BE}{AF}=\frac{BD\sin A}{AD\cos A}=\frac{BC\sin^2A}{AC\cos^2A}=\tg^3A=\frac{BC^3}{AC^3}.
+\]
+
+[例 5]\quad $\triangle ABC$ 的内切圆 $\odot O$ 切 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$，过 $O$ 作 $OG\parallel EF$，$OG$ 交 $AB$、$AC$ 于 $G$、$H$（图 3.15），求证
+\[
+BG\cdot CH=\frac{1}{4}GH^2.
+\]
+
+\textbf{证明}\quad 连 $OF$、$OB$、$OA$，
+\[\begin{aligned}
+\text{则}\quad OF\perp AB,\quad AO\perp FE&\\
+\text{即}\quad AO\perp GH,\quad OG=OH.&
+\end{aligned}\]
+\[
+\therefore\quad\angle GOE=\angle FAO=\frac{A}{2},\quad\angle FBO=\frac{B}{2},
+\]
+\[\begin{aligned}
+\text{于是}\quad BG\cdot CH&=(BF-GF)(CE-HE)\\
+&=\left(\gamma\ctg\frac{B}{2}-\gamma\tg\frac{A}{2}\right)\left(\gamma\ctg\frac{C}{2}-\gamma\tg\frac{A}{2}\right)\\
+&=\gamma^2\frac{\cos\dfrac{A+B}{2}}{\sin\dfrac{B}{2}\cos\dfrac{A}{2}}\cdot\frac{\cos\dfrac{A+C}{2}}{\sin\dfrac{C}{2}\cos\dfrac{A}{2}}\\
+&=\left(\frac{\gamma}{\cos\dfrac{A}{2}}\right)^2=OG^2=\left(\frac{GH}{2}\right)^2=\frac{1}{4}GH^2.
+\end{aligned}\]
+
+\zxswfigpair{figures/part03_p062_315.png}{图 3.15}{figures/part03_p062_316.png}{图 3.16}
+
+[例 6]\quad $\triangle ABC$ 中，$C=\dfrac{\pi}{2}$，$BC=1$，$AC=\dfrac{7}{8}$，$D$ 在 $A$、$B$ 间，$BD=\dfrac{1}{2}$，$ED\perp BC$ 于 $E$，$DF\parallel AE$ 交 $BC$ 于 $F$（图 3.16），求证
+\[
+BF=\frac{355}{113}-3.
+\]
+
+\[\begin{aligned}
+\textbf{证明}\quad&\text{由勾股定理知}\\
+&AB=\frac{\sqrt{113}}{8},\\
+\therefore\quad&BE=\frac{1}{2}\cos B=\frac{1}{2}\times\frac{1}{AB}=\frac{4}{\sqrt{113}}.\\
+\because\quad&\frac{BF}{BE}=\frac{BD}{BA}=\frac{BE}{BC}=BE,\\
+\therefore\quad&BF=BE^2=\frac{16}{113}=\frac{355}{113}-3.
+\end{aligned}\]
+
+注意，$\dfrac{355}{113}$ 叫密率，是 $\pi$ 的较好的分数近似值，为我国古代数学家祖冲之最早发现。
+
+我们知道，无理数 $\sqrt{2}$ 的精确作图法是：作腰为 1 的等腰直角三角形，底就是 $\sqrt{2}$。由于 $\pi\approx\dfrac{355}{113}=BF+3$，因此本题实际上给出一种 $\pi$ 的近似作图法，并且近似的程度相当于祖冲之的密率。
+
+[例 7]\quad $\odot O$ 与 $\odot O'$ 的内公切线 $CD'$、$DC'$ 交外公切线 $AA'$ 于 $B$、$B'$，两圆半径各是 $R$、$R'$（图 3.17）求证
+
+(1) $AB=A'B'$，
+
+(2) $AB\cdot A'B=RR'$。
+
+\textbf{证明}\quad 设内、外公切线长为 $l_{\text{内}}$，$l_{\text{外}}$，因为
+\[\begin{aligned}
+l_{\text{内}}+AB&=D'C+BC=BD'=BA'=l_{\text{外}}-AB,\\
+\text{同理}\qquad l_{\text{内}}+A'B'&=l_{\text{外}}-A'B',\\
+\therefore\quad AB&=\frac{1}{2}(l_{\text{外}}-l_{\text{内}})=A'B'.
+\end{aligned}\]
+\[
+\text{又}\quad AB\cdot A'B=R\ctg\alpha\cdot R'\ctg\left(\frac{\pi}{2}-\alpha\right)=RR'.
+\]
+
+\zxswfigpair{figures/part03_p063_317.png}{图 3.17}{figures/part03_p063_318.png}{图 3.18}
+
+[例 8]\quad $P$ 在 $\triangle ABC$ 的外接圆上，$P$、$A$ 在 $BC$ 异侧，$P$ 距离 $BC$、$CA$、$AB$ 为 $h_1$，$h_2$，$h_3$（图 3.18），求证
+\[
+\frac{a}{h_1}=\frac{b}{h_2}+\frac{c}{h_3}.
+\]
+\[\begin{aligned}
+\textbf{证明}\quad\text{右}&=\frac{AF-CF}{h_2}+\frac{AE+BE}{h_3}\\
+&=\frac{AF}{h_2}-\frac{CF}{h_2}+\frac{AE}{h_3}+\frac{BE}{h_3}\\
+&=\ctg\alpha-\ctg(\alpha+B)+\ctg\beta+\ctg(\alpha+B)\\
+&=\ctg\alpha+\ctg\beta=\text{左}.
+\end{aligned}\]
+
+这一题中用到“$E$、$F$ 有一在三角形边上，有一在边的延长线上”。这是因为，否则将导致 $\angle B$ 与 $\angle C$ 同为锐角或同为钝角，与 $\angle B+\angle C=\pi$ 矛盾。
+
+\zxswsub{练习题八}
+
+1. 设 $\triangle ABC$ 中 $C=\dfrac{\pi}{2}$，高 $CD=h$、$HD=p$、$DB=q$，求证
+
+(1) $h^2=pq$，\qquad (2) $b^2=pc$，\qquad (3) $ab=ch$。
+
+2. 设 $\triangle ABC$ 中 $D$ 在 $BC$ 上，$BD=ma$，$DC=na$，求证
+\[
+\ctg\angle ADC=n\ctg B-m\ctg C.
+\]
+
+3. 若 $\triangle ABC$ 中 $H$ 是垂心，$AH=a$，求证 $A=\dfrac{\pi}{4}$。
+
+4. 若 $\triangle ABC$ 中 $C=\dfrac{\pi}{2}$，$CD$ 是高，$AE$ 是角平分线，$AE$ 交 $CD$ 于 $F$，$FG\parallel AB$ 且 $FG$ 交 $BC$ 于 $G$，求证 $CE=BG$。
+
+5. 在 $\triangle ABC$ 中 $P$ 在 $BC$ 上，$PM\perp BC$ 于 $P$，交 $AB$ 于 $M$，交 $AC$ 于 $N$，$AC=AB$，求证 $PM+PN=2h_a$。
+
+6. 已知线段 $AB$ 上有 $C$ 点，$AB$ 外有一点 $A'$ 使 $A'C\perp AC$，线段 $A'B$ 上有一点 $C'$，$AC'$ 交 $A'C$ 于 $B'$。若 $A'C=mAC$，$BC=mB'C$，求证 $\angle AC'B=\dfrac{\pi}{2}$。
+
+7. 有两个互为外切的圆半径分别为 $R$、$r$（$R>r$），外公切线夹角为 $\theta$，求证 $\sin\theta=\dfrac{4(R-r)\sqrt{Rr}}{(R+r)^2}$。
+
+8. $MN$ 为 $\odot O$ 的直径，点 $D$ 在 $\odot O$ 外，$DN$ 交 $\odot O$ 于 $P$，$DA\perp MN$ 于 $A$ 且交 $\odot O$ 于 $C$，交 $PM$ 于 $B$，求证 $AC^2=AB\cdot AD$。
+
+9. 在正方形 $ABCD$ 中，$E$ 是 $DC$ 中点，$F$ 是 $EC$ 中点，求证
+\[
+\angle BAF=2\angle DAE.
+\]
+
+10. 在矩形 $ABCD$ 中，$E$ 为 $DC$ 上一点，$AF\perp BE$ 于 $F$，求证
+\[
+AF\cdot BE=AB\cdot BC.
+\]
+
+11. $\triangle ABC$ 中高为 $AD$、$BE$、$CF$，垂心为 $H$，求证
+\[
+AH\cdot AD+BH\cdot BE+CH\cdot CF=\frac{1}{2}(a^2+b^2+c^2).
+\]
+
+12. 两同心圆半径之比 $P$，大圆直径 $AD$ 顺次交小圆于 $B$、$C$，点 $P$ 在小圆上，求证 $\tg APB\cdot\tg CPD=\left(\dfrac{p-1}{p+1}\right)^2$。
+
+13. 半径为 $r$ 的圆内切于半径为 $a$、弦为 $2b$ 的扇形，求证
+\[
+\frac{1}{r}=\frac{1}{a}+\frac{1}{b}.
+\]
+
+14. $\triangle ABC$ 中 $I$ 是内心，$ID\perp BC$ 于 $D$，$BE\perp AI$ 于 $E$，$CF\perp AI$ 于 $F$，求证 $BD\cdot DC=BE\cdot CF$。
+
+15. 以 $\odot O$ 的半径 $OA$ 为直径作 $\odot O'$，$B$ 为 $AO$ 上一点且 $BD\perp AO$，交 $\odot O$，$\odot O'$ 于 $D$、$C$，求证 $AD^2=2AC^2$。
+
+16. 半径为 $R_1$、$R_2$ 的 $\odot O_1$、$\odot O_2$ 外切于 $C$，$AB$ 切 $\odot O_1$、$\odot O_2$ 于 $A$、$B$，$CD\perp AB$ 于 $D$，$CD=d$。求证
+\[
+\frac{1}{R_1}+\frac{1}{R_2}=\frac{2}{d}.
+\]
+
+17. 在 $\triangle ABC$ 中 $\angle B=\angle C=36^\circ$，高 $AD=h$，$A$ 的内角三等分线及外角四等分线长为 $P_1$ 及 $P_2$，求证
+\[
+\frac{1}{p_1^2}+\frac{1}{p_2^2}=\frac{1}{h^2}.
+\]
+
+18. (1) $AB$、$AC$，$CD$ 分别是 $\odot O$ 的直径、弦、切线，且 $AD\perp CD$，求证 $AC^2=AB\cdot AD$。
+
+(2) 在 $\triangle ABC$ 中 $AB=AC$，高 $AD$、$BE$ 交于 $H$，求证 $DE^2=DH\cdot DA$。
+
+19. $M$ 在正方形 $ABCD$ 的 $BC$ 边上，$AK$ 平分 $\angle DAM$ 交 $DC$ 于 $K$，求证
+\[
+AM=DK+BM.
+\]
+
+20. $\triangle ABC$ 中 $C=\dfrac{\pi}{2}$，$CD$ 是高，$D$ 在 $BC$、$AC$ 上的射影为 $E$、$F$。求证
+
+(1) $CD^3=AB\cdot AF\cdot BE$；
+
+(2) $AF\cdot FC\cos^2B=BE\cdot EC\cos^2A$。
+
+\zxswsub{3. 借助面积证题}
+
+$\triangle=\dfrac{1}{2}ah_a=\dfrac{1}{2}ab\sin C$ 是最基本的三角形面积公式，利用面积作为媒介，能简单地处理许多几何问题。
+
+[例 1]\quad 求证平行线分线段成比例定理：若 $AB$、$AC$ 交于 $A$，$B'$、$C'$ 各在 $AB$、$AC$ 上，则
+\[
+B'C'\parallel BC\iff\frac{AB'}{B'B}=\frac{AC'}{C'C}.
+\]
+
+\textbf{证明}\quad 如图 3.19，可有三种位置关系。
+
+\zxswfig{0.72}{figures/loc_p0066_137_401.png}{图 3.19}
+
+$B'C'\parallel BC\iff B$、$C$ 至 $B'C'$ 等距
+\[\begin{aligned}
+&\iff S_{\triangle BB'C'}=S_{\triangle CB'C'}\\
+&\iff\frac{S_{\triangle AB'C'}}{S_{\triangle BB'C'}}=\frac{S_{\triangle AB'C'}}{S_{\triangle CB'C'}}\iff\frac{AB'}{B'B}=\frac{AC'}{C'C}.
+\end{aligned}\]
+
+注意，平行线分线段成比例定理是三角学的基础。因为锐角 $A$ 的三角函数是由直角三角形两边的比来定义的，这个比与具有锐角 $A$ 的直角三角形大小为什么无关？这就要靠这个定理来回答这个问题。现在由 $\triangle=\dfrac{1}{2}ah_a$ 来证明这个定理，实际上意味着可以把 $\triangle=\dfrac{1}{2}ah_a$ 作为三角函数定义的基础。
+
+[例 2]\quad 求证正弦定理
+\[
+\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R.
+\]
+\[\begin{aligned}
+\textbf{证明}\quad\text{由于}\quad&\frac{1}{2}ac\sin B=\frac{1}{2}bc\sin A=\triangle,\\
+&\frac{1}{2}ba\sin C=\frac{1}{2}ca\sin B=\triangle,\\
+\text{所以}\quad&\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=k.
+\end{aligned}\]
+为了确定 $k$，可令 $C<\dfrac{\pi}{2}$，作 $\triangle ABC$ 外接圆的直径 $AC'$（图 3.20），则
+\[
+k=\frac{AB}{\sin C}=\frac{AB}{\sin C'}=\frac{AC'}{\sin\dfrac{\pi}{2}}=AC'=2R.
+\]
+
+\zxswfigpair{figures/part03_p067_320.png}{图 3.20}{figures/part03_p067_321.png}{图 3.21}
+
+[例 3]\quad 求证，若 $M$ 在 $\triangle ABC$ 的角平分线 $AD$ 上，$CE\parallel MB$ 交 $AB$ 于 $E$，$BF\parallel MC$ 交 $AC$ 于 $F$，则 $BE=CF$。
+
+\textbf{证明}\quad 由于 $M$ 到 $AB$、$AC$ 距离都是 $MA\sin\dfrac{A}{2}$（图 3.21），所以
+\[\begin{aligned}
+\frac{1}{2}BE\cdot MA\sin\frac{A}{2}&=\triangle MBE=\triangle MBC=\triangle MCF\\
+&=\frac{1}{2}CF\cdot MA\sin\frac{A}{2}.
+\end{aligned}\]
+\[
+\therefore\quad BE=CF.
+\]
+
+[例 4]\quad 如果点 $O$ 在 $\triangle ABC$ 内，$AO$、$BO$、$CO$ 分别交 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$（图 3.22），证明
+\[
+\frac{OD}{AD}+\frac{OE}{BE}+\frac{OF}{CF}=1.
+\]
+\[\begin{aligned}
+\textbf{证明}\quad\frac{OD}{AD}&=\frac{S_{\triangle ODC}}{S_{\triangle ADC}}=\frac{S_{\triangle ODB}}{S_{\triangle ADB}}\\
+&=\frac{S_{\triangle ODC}+S_{\triangle ODB}}{S_{\triangle ADC}+S_{\triangle ADB}}=\frac{S_{\triangle OBC}}{S_{\triangle ABC}}.\\
+\therefore\quad\text{左}&=\frac{1}{\triangle}(S_{\triangle OBC}+S_{\triangle OCA}+S_{\triangle OAB})=\frac{\triangle}{\triangle}=1.
+\end{aligned}\]
+
+\zxswfigpair{figures/part03_p068_322.png}{图 3.22}{figures/part03_p068_323.png}{图 3.23}
+
+[例 5]\quad 四边形 $ABCD$ 内接于一个圆（图 3.23），$AB=a$，$CD=b$，$BC=x$，$DA=y$，$A+B\ne\pi$。求证
+\[
+x=\frac{a\sin A-b\sin B}{\sin(A+B)},\quad y=\frac{a\sin B-b\sin A}{\sin(A+B)}.
+\]
+
+\textbf{证明一}\quad 把 $ABCD$ 的面积用两种方式写出来，
+\[
+\frac{1}{2}ay\sin A+\frac{1}{2}bx\sin A=\frac{1}{2}ax\sin B+\frac{1}{2}by\sin B,
+\]
+得
+\[
+(a\sin B-b\sin A)x-(a\sin A-b\sin B)y=0, \tag{①}
+\]
+又把 $BD^2$、$AC^2$ 各用余弦定理写出两种形式，且利用
+\[
+BD^2+AC^2=BD^2+AC^2,
+\]
+有
+\[\begin{aligned}
+&a^2+y^2-2ay\cos A+a^2+x^2-2ax\cos B\\
+&=b^2+y^2-2yb\cos D+b^2+x^2-2bx\cos C.
+\end{aligned}\]
+得
+\[
+(a\cos B+b\cos A)x+(a\cos A+b\cos B)y=a^2-b^2, \tag{②}
+\]
+解 ①、② 就得证了。
+
+\textbf{证明二}\quad 因为 $A+B\ne\pi$，所以 $AD\not\parallel BC$，设 $AD$、$BC$ 交于 $E$（图 3.24），则 $\angle E=\pi-\angle A-\angle B$。
+\[\begin{aligned}
+x&=BE-EC=\frac{a}{\sin E}\cdot\sin A-\frac{b}{\sin E}\cdot\sin(\pi-D)\\
+&=\frac{a\sin A-b\sin B}{\sin E}\\
+&=\frac{a\sin A-b\sin B}{\sin(A+B)}.
+\end{aligned}\]
+
+\zxswfig{0.36}{figures/part03_p069_324.png}{图 3.24}
+
+同理可证
+\[
+y=\frac{a\sin B-b\sin A}{\sin(A+B)}.
+\]
+
+若 $AD$、$BC$ 交于 $DA$、$CB$ 的延线上，$\angle E=\angle A+\angle B-\pi$，证明的方法类似。
+
+第二种证明方法比较自然，它是由题目的结论提示找出的，但没有用到面积关系。
+
+例 5 是“已知圆内接四边形 $ABCD$ 的二邻角 $A$、$B$（$A\ne B$），二对边 $a$、$b$（$a\ne b$），求另二对边”这个问题的一种情形：$y=DA$ 与 $A$ 相邻，这不妨记为情形 (1)。这个问题的另三种情形是：
+
+(2) 若已知的是对边 $BC=a$，$DA=b$，则 $CD=y'$ 与 $\pi-A$ 相邻，
+\[\begin{aligned}
+AB&=\frac{a\sin(\pi-A)-b\sin B}{\sin(\pi-A+B)}=\frac{a\sin A-b\sin B}{\sin(A-B)}=x',\\
+DC&=\frac{a\sin B-b\sin(\pi-A)}{\sin(\pi-A+B)}=\frac{a\sin B-b\sin A}{\sin(A-B)}=y'.
+\end{aligned}\]
+
+(3) 若已知的是对边 $CD=a$，$AB=b$，则在 (1) 中 $a$、$b$ 易位得 $DA=-x$，$BC=-y$。
+
+(4) 若已知的是对边 $DA=a$，$BC=b$，则在 (2) 中 $a$、$b$ 易位得 $DC=-x'$，$AB=-y'$。
+
+[例 6]\quad 梯形 $ABCD$ 中 $AD\parallel BC$（图 3.25），$AC$ 交 $BD$ 于 $E$，设 $\triangle EBC=p^2$，$\triangle EDA=q^2$，求证，$ABCD$ 的面积 $=(p+q)^2$。
+
+\zxswfig{0.36}{figures/part03_p070_325.png}{图 3.25}
+
+\[\begin{aligned}
+\textbf{证明}\quad\because\quad&AD\parallel BC,\\
+\therefore\quad&S_{\triangle AEB}=S_{\triangle ABD}-S_{\triangle AED}\\
+&=S_{\triangle ACD}-S_{\triangle AED}=S_{\triangle DEC}.\\
+\therefore\quad&S_{\triangle AEB}^2=S_{\triangle AEB}\cdot S_{\triangle DEC}\\
+&=\frac{1}{2}AE\cdot EB\sin\angle AEB\cdot\frac{1}{2}DE\cdot EC\sin\angle DEC\\
+&=\frac{1}{2}EB\cdot EC\sin\angle BEC\cdot\frac{1}{2}EA\cdot ED\sin\angle AED\\
+&=S_{\triangle BEC}\cdot S_{\triangle AED}=p^2q^2.\\
+\therefore\quad&S_{\triangle AEB}=S_{\triangle DEC}=pq,\\
+\therefore\quad&ABCD\text{ 的面积}=pq+p^2+pq+q^2=(p+q)^2.
+\end{aligned}\]
+
+[例 7]\quad 四边形 $ABCD$ 中，$A'$、$B'$ 是 $AB$ 三等分点；$C'$、$D'$ 是 $CD$ 三等分点（图 3.26），证明
+\[
+A'B'C'D'\text{ 的面积}=\frac{1}{3}\times ABCD\text{ 的面积}.
+\]
+
+\zxswfig{0.30}{figures/part03_p071_326.png}{图 3.26}
+
+\textbf{证明}\quad 当 $AB\parallel CD$ 时，由于三个梯形面积相等，显然得证。当 $BA$ 交 $CD$ 于 $P$ 时，令 $PA=x$，$PD=y$，$AB=3a$，$CD=3b$，则
+\[\begin{aligned}
+&AA'D'D\text{ 的面积}\\
+&=\frac{1}{2}(x+a)(y+b)\sin P-\frac{1}{2}xy\sin P\\
+&=\frac{1}{2}(bx+ay+ab)\sin P,\\
+&A'B'C'D'\text{ 的面积}\\
+&=\frac{1}{2}(x+2a)(y+2b)\sin P-\frac{1}{2}(x+a)(y+b)\sin P\\
+&=\frac{1}{2}(bx+ay+3ab)\sin P,\\
+&B'BCC'\text{ 的面积}\\
+&=\frac{1}{2}(x+3a)(y+3b)\sin P-\frac{1}{2}(x+2a)(y+2b)\sin P\\
+&=\frac{1}{2}(bx+ay+5ab)\sin P,\\
+\therefore\quad&AA'D'D\text{ 与 }B'BCC'\text{ 面积之和}\\
+&=\frac{1}{2}(2bx+2ay+6ab)\sin P=2\times A'B'C'D'\text{ 面积}\\
+&\therefore\quad ABCD\text{ 的面积}=3\times A'B'C'D'\text{ 面积}.
+\end{aligned}\]
+
+许多情形下，找辅助线不如直接设出辅助量“死算”。在平面几何的证明中也有用到计算法的，用了三角，可计算的天地更宽了。
+
+[例 8]\quad 已知 $\triangle ABC$ 中 $D$、$E$ 在 $BC$ 上，$F$、$H$ 在 $CA$、$AB$ 上且 $DEFH$ 是正方形（如图 3.27），则
+\[
+DE=\frac{ah_a}{a+h_a}.
+\]
+
+\textbf{证明}\quad 分两种情况考察 $\triangle ABC$ 的面积。若如图 (1)，
+\[\begin{aligned}
+x^2+\frac{1}{2}(a-x)x+\frac{1}{2}(h_a-x)x&=\frac{1}{2}ah_a,\\
+\therefore\quad(a+h_a)x&=ah_a.
+\end{aligned}\]
+
+\zxswfig{0.56}{figures/loc_p0072_210_343.png}{图 3.27}
+
+若如图 (2)
+\[\begin{aligned}
+x^2-\frac{1}{2}(x-BE)+\frac{1}{2}(h_a-x)x+\frac{1}{2}(a-BE)x&=\frac{1}{2}ah_a,\\
+\therefore\quad(a+h_a)x&=ah_a.
+\end{aligned}\]
+总之，都有 $\ x=\dfrac{ah_a}{a+h_a}$。
+
+当 $D$、$E$ 在其他边上时，$DE$ 长度改变但分子 $ah_a=2\triangle$ 却是常量。因此要用三角形的废料割出最大的正方形时，底边应落在使分母 $a+h_a$ 最小的 $a$ 边上。
+
+[例 9]\quad $\triangle ABC$ 中 $D$、$E$、$F$ 分别在 $BC$、$CA$、$AB$ 边上，
+\[
+\frac{BD}{DC}=p,\quad\frac{CE}{EA}=q,\quad\frac{AF}{FB}=r,
+\]
+求证
+\[
+\frac{S_{\triangle DEF}}{S_{\triangle ABC}}=\frac{pqr+1}{(p+1)(q+1)(r+1)}.
+\]
+\[\begin{aligned}
+\textbf{证明}\quad\text{设如图 }3.28,\quad&\frac{S_{\triangle AEF}}{S_{\triangle ABC}}\\
+&=\frac{\dfrac{1}{2}rz\cdot y\sin A}{\dfrac{1}{2}(r+1)z\cdot(q+1)y\sin A}\\
+&=\frac{r}{(r+1)(q+1)}\\
+\therefore\quad\frac{S_{\triangle DEF}}{S_{\triangle ABC}}&=\frac{S_{\triangle ABC}-S_{\triangle AEF}-S_{\triangle BDF}-S_{\triangle CDE}}{S_{\triangle ABC}}\\
+&=1-\frac{r}{(r+1)(q+1)}-\frac{p}{(p+1)(r+1)}\\
+&\quad-\frac{q}{(q+1)(p+1)}\\
+&=\frac{pqr+1}{(p+1)(q+1)(r+1)}.
+\end{aligned}\]
+
+\zxswfig{0.32}{figures/part03_p073_328.png}{图 3.28}
+
+在本题中设 $p=q=r=1$ 得各边中点组成的三角形面积为原三角形面积的 $\dfrac{1}{4}$。
+
+设 $p=\dfrac{c}{b}$，$q=\dfrac{a}{c}$，$r=\dfrac{b}{a}$，可得角分线与对边交点组成的三角形面积，为
+\[
+\frac{2abc}{(a+b)(b+c)(c+a)}\triangle ABC.
+\]
+
+设 $p=\dfrac{a+c-b}{a+b-c}$，$q=\dfrac{b+a-c}{b+c-a}$，$r=\dfrac{c+b-a}{c+a-b}$，得内切圆切点组成的三角形面积为
+\[
+\frac{(-a+b+c)(a-b+c)(a+b-c)}{4abc}S_{\triangle ABC}=\frac{r}{2R}S_{\triangle ABC}.
+\]
+
+设 $p=\dfrac{\ctg B}{\ctg C}$，$q=\dfrac{\ctg C}{\ctg A}$，$r=\dfrac{\ctg A}{\ctg B}$，可得垂足三角形面积为
+\[\begin{aligned}
+&\frac{2\ctg A\ctg B\ctg C}{(\ctg A+\ctg B)(\ctg B+\ctg C)(\ctg C+\ctg A)}\\
+&=\frac{2\tg A\tg B\tg C}{(\tg A+\tg B)(\tg B+\tg C)(\tg C+\tg A)}S_{\triangle ABC}\\
+&=2\cos A\cos B\cos C\,S_{\triangle ABC}.
+\end{aligned}\]
+
+因为 $\triangle ABC$ 是其傍心三角形 $O_1O_2O_3$ 的垂足三角形，所以
+\[\begin{aligned}
+\triangle ABC&=2\cos O_1\cos O_2\cos O_3\,S_{\triangle O_1O_2O_3}\\
+&=2\cos\frac{A+B}{2}\cos\frac{B+C}{2}\cos\frac{C+A}{2}\,S_{\triangle O_1O_2O_3}\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\,S_{\triangle O_1O_2O_3}\\
+&=\frac{r}{2R}S_{\triangle O_1O_2O_3}\quad(\text{练习题四，}9)
+\end{aligned}\]
+所以 $S_{\triangle O_1O_2O_3}=\dfrac{2R}{r}S_{\triangle ABC}$。
+
+[例 10]\quad 求证若三棱锥 $O-A'B'C'$ 的侧棱长 $a$、$b$、$c$ 并互相垂直，底面 $A'B'C'$ 上的高 $h$，则
+\[
+\frac{1}{h^2}=\frac{1}{a^2}+\frac{1}{b^2}+\frac{1}{c^2}.
+\]
+
+\zxswfig{0.31}{figures/loc_p0074_554_582.png}{}
+
+\textbf{证明}\quad 记底 $\triangle A'B'C'$ 的面积为 $\triangle$，记 $\angle A'C'B'$ 为 $C'$。则
+\[\begin{aligned}
+4\triangle^2&=(a'b'\sin C')^2\\
+&=a'^2b'^2(1-\cos^2C')\\
+&=a'^2b'^2\left[1-\left(\frac{a'^2+b'^2-c'^2}{2a'b'}\right)^2\right]\\
+&=a'^2b'^2-\frac{1}{4}(a'^2+b'^2-c'^2)^2\\
+&=\frac{1}{4}(2a'^2b'^2+2b'^2c'^2+2c'^2a'^2-a'^4-b'^4-c'^4)\\
+&=\frac{1}{4}[2(b^2+c^2)(c^2+a^2)+2(c^2+a^2)(a^2+b^2)\\
+&\quad+2(a^2+b^2)(b^2+c^2)-(b^2+c^2)^2\\
+&\quad-(c^2+a^2)^2-(a^2+b^2)^2]\\
+&=a^2b^2+b^2c^2+c^2a^2.
+\end{aligned}\]
+\[\begin{aligned}
+\because\quad\frac{1}{3}\triangle h&=\frac{1}{3}\cdot\frac{1}{2}abc=V_{A'B'C'}.\\
+\therefore\quad\frac{1}{h^2}&=\left(\frac{2\triangle}{abc}\right)^2=\frac{4\triangle^2}{a^2b^2c^2}\\
+&=\frac{a^2b^2+b^2c^2+c^2a^2}{a^2b^2c^2}=\frac{1}{a^2}+\frac{1}{b^2}+\frac{1}{c^2}.
+\end{aligned}\]
+
+本题表明，空间中直角坐标系里，原点到一平面距离的倒数平方，等于平面的三个截距的倒数平方和。这在坐标平面上也是对的，即原点到直线距离的倒数平方，等于直线的两个截距的倒数平方和，或者说，直角 $\triangle$ 斜边上的高的倒数平方等于两直角边的倒数平方和。读者可以自证。
+
+\zxswfig{0.30}{figures/part03_p075_330.png}{图 3.30}
+
+[例 11]\quad 在 $\triangle ABC$ 中求证
+
+(1) $AD$ 是角平分线 $\iff\dfrac{BD}{DC}=\dfrac{BA}{AC}$；
+
+(2) $t_a=\dfrac{2bc}{b+c}\cos\dfrac{A}{2}$。
+
+\textbf{证明}
+\[
+(1)\quad\because\quad\frac{\dfrac{1}{2}ABt_a\sin\alpha}{\dfrac{1}{2}ACt_a\sin\beta}=\frac{\dfrac{1}{2}BD\cdot t_a\sin\angle ADB}{\dfrac{1}{2}DC\cdot t_a\sin\angle ADC}=\frac{BD}{DC},
+\]
+\[
+\therefore\quad\alpha=\beta\iff\frac{AB}{AC}=\frac{BD}{DC}.
+\]
+
+(2) 由 $S_{\triangle ABC}=S_{\triangle ABD}+S_{\triangle ADC}$ 得
+\[\begin{aligned}
+\frac{1}{2}bt_a\sin\frac{A}{2}+\frac{1}{2}ct_a\sin\frac{A}{2}&=\frac{1}{2}bc\sin A,\\
+\therefore\quad\frac{1}{2}(b+c)t_a\sin\frac{A}{2}&=\frac{1}{2}bc\cdot2\sin\frac{A}{2}\cos\frac{A}{2},
+\end{aligned}\]
+约去 $\sin\dfrac{A}{2}$ 即得证。
+
+结论 (2) 叫角分线长度公式。它还可变为
+\[
+t_a=\frac{c\sin B}{\cos\dfrac{B-C}{2}}.
+\]
+利用半角定理，(2) 又可变为
+\[
+t_a=\frac{2}{b+c}\sqrt{s(s-a)bc}.
+\]
+用同样的方法还可推导外角平分线 $t'_a$ 的长度公式是：
+\[
+t'_a=\frac{2bc}{|b-c|}\sin\frac{A}{2}.
+\]
+事实上，可令 $b>c$，则平分线交 $BC$ 的 $B$ 侧，由面积得
+\[\begin{aligned}
+\frac{1}{2}bt'_a\sin\left(\frac{\pi}{2}+\frac{A}{2}\right)-\frac{1}{2}ct'_a\sin\left(\frac{\pi}{2}-\frac{A}{2}\right)&=\frac{1}{2}bc\sin A,\\
+\therefore\quad\frac{1}{2}(b-c)t'_a\cos\frac{A}{2}&=\frac{1}{2}bc\cdot2\sin\frac{A}{2}\cos\frac{A}{2},
+\end{aligned}\]
+约去 $\cos\dfrac{A}{2}$ 即得证。
+
+\zxswsub{练习题九}
+
+1. $\triangle ABC$ 中，若 $BP\perp AD$ 于 $P$，$CQ\perp AE$ 于 $Q$，$AD$、$AE$ 各是内、外角平分线，求证 $\triangle=AP\cdot AQ$。
+
+2. $\triangle ABC$ 外接圆切线 $AD$ 交直线 $BC$ 于 $D$，求证 $\dfrac{CD}{BD}=\dfrac{CA^2}{BA^2}$。
+
+3. 设点 $P$ 在 $\triangle ABC$ 内，$DP\parallel BC$ 交 $AB$、$AC$ 于 $D$、$E$；$FP\parallel CA$ 交 $BC$、$BA$ 于 $F$、$G$；$KP\parallel AB$ 交 $CA$、$CB$ 于 $K$、$H$。$P$ 距 $BC$、$CA$、$AB$ 为 $x_a$、$x_b$、$x_c$。求证
+
+(1) $\dfrac{x_a}{h_a}+\dfrac{x_b}{h_b}+\dfrac{x_c}{h_c}=1$；
+
+(2) $\dfrac{DE}{BC}+\dfrac{FG}{CA}+\dfrac{KH}{AB}=2$；
+
+(3) $\dfrac{HF}{BC}+\dfrac{EK}{CA}+\dfrac{GD}{AB}=1$；
+
+(4) $\sqrt{\triangle PDG}+\sqrt{\triangle PHF}+\sqrt{\triangle PEK}=\sqrt{\triangle ABC}$。
+
+\zxswfig{0.32}{figures/loc_p0077_548_195.png}{（第 3 题）}
+
+4. 四边形 $ABCD$ 内接于以 $AB$ 为直径的 $\odot O$，$AD\parallel OC$，$AOCD$ 面积 $=2\cdot S_{\triangle DBC}$，求证 $AB=2BC$。
+
+5. 已知四边形 $ABCD$ 中 $AB=a$，$BC=b$，$CD=c$，$DA=d$，面积为 $S$，半周长为 $P$，求证
+\[\begin{aligned}
+(1)\quad16S^2&=4(b^2c^2+a^2d^2)-8abcd\cos(A+C)\\
+&\quad-(b^2+c^2-a^2-d^2)^2;
+\end{aligned}\]
+\[
+(2)\quad S=\sqrt{(P-a)(P-b)(P-c)(P-d)-abcd\cos^2\frac{A+C}{2}}.
+\]
+
+6. 在四边形 $ABCD$ 中，$AD\parallel MN\parallel BC$，$MN$ 交 $AB$、$BD$、$DC$、$CA$ 于 $M$、$P$、$N$、$Q$，求证
+
+(1) $AB=DC\iff B=C$ 或 $B+C=\pi$；
+
+(2) $MP=NQ$。
+
+7. 四边形 $ABCD$ 外切于一个圆。求证
+\[
+AB\sin\frac{A}{2}\sin\frac{B}{2}=CD\sin\frac{C}{2}\sin\frac{D}{2}.
+\]
+
+8. 四边形 $ABCD$ 内接于一个圆。求证
+\[
+\frac{AC}{BD}=\frac{DA\cdot AB+BC\cdot CD}{AB\cdot BC+CD\cdot DA}.
+\]
+% <<<PART_END>>>

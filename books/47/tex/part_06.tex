@@ -1,0 +1,734 @@
+% <<<PART_START>>> book=46 part=part_06 pdf=130-155
+
+9. 试证匹多不等式等价于
+\[
+\begin{aligned}
+Q={}&\ctg A(\ctg B_{1}+\ctg C_{1})+\ctg B(\ctg C_{1}+\ctg A_{1})\\
+&+\ctg C(\ctg A_{1}+\ctg B_{1})\geqslant 2.
+\end{aligned}
+\]
+
+10. 求证：对 $\triangle ABC$ 和实数 $x$、$y$、$z$，有
+\[
+16(xy+yz+zx)\Delta^{2}\leqslant(xa^{2}+yb^{2}+zc^{2})^{2}.
+\]
+
+11. 在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad a^{2}+b^{2}+c^{2}\leqslant 9R^{2};\\
+&(2)\quad abc\leqslant R^{2}(a+b+c);\\
+&(3)\quad R\geqslant\frac{\sqrt{3}\,abc}{a^{2}+b^{2}+c^{2}}.
+\end{aligned}
+\]
+
+12. 求证：若控制不等式 $(\alpha,\beta,\gamma)\prec(a,b,c)$ 成立，则 $\left(\dfrac{\alpha}{2},\dfrac{\beta}{2},\dfrac{\gamma}{2}\right)\prec\left(\dfrac{a}{2},\dfrac{b}{2},\dfrac{c}{2}\right)$ 成立；反之亦然。
+
+13. $\cos x$ 在 $\left[0,\dfrac{\pi}{2}\right]$ 上为凹函数，试证：$\sin^{2}x$ 与 $\cos^{2}x$ 在区间 $\left[0,\dfrac{\pi}{4}\right]$ 上分别为凸函数和凹函数。
+
+14. 在钝角 $\triangle ABC$ 中，求证：
+\[
+0<\sin A+\sin B+\sin C\leqslant 1+\sqrt{2}.
+\]
+
+\zxswsec{六、三角形关系式的应用}
+
+我们研究三角形边角关系，获得了大量优美的等式和不等式，它们在进一步考查三角形其他元素间的关系、研究三角形定型和极值问题中，有着广泛的应用。
+
+\zxswsub{1. 面积关系及其应用}
+
+三角形面积，是表征三角形整体性质的一个数量指标。它有如下几条重要性质：
+
+$1^{\circ}$．$\Delta\geqslant 0$，当且仅当三顶点共线时，$\Delta=0$；
+
+$2^{\circ}$．全等三角形面积相等；
+
+$3^{\circ}$．三角形面积等于它各部分面积的和。
+
+三角形众多的面积公式中，最基本的是底高公式 $\Delta=\dfrac{1}{2}ah_{a}$（圭田求积公式，我国刘徽早在公元三世纪已导出这一公式）。它是推导其他面积公式和对三角形进行等积变形的基础。两边夹角公式 $\Delta=\dfrac{1}{2}ab\sin C$，不仅表明 $\sin C\geqslant 0$，蕴涵了正弦定理，而且预示了直角三角形的一个极值性质。两角夹边公式 $\Delta=a^{2}\sin B\sin C/\sin(B+C)$，则预示了等腰三角形的极大性质。而海仑（Heron，约 100 年）公式 $\Delta=\sqrt{pp_{a}p_{b}p_{c}}$ 和秦九韶在 1247 年给出的三斜求积公式 $\Delta=\sqrt{\dfrac{1}{4}\left[a^{2}b^{2}-\left(\dfrac{a^{2}+b^{2}-c^{2}}{4}\right)^{2}\right]}$，都暗含三角形等周问题的解。数以百计而形态各异的三角形面积公式，不仅从各个侧面揭示了三角形的结构特征，而且形成了一条巨大的仍在迅速延伸中的三角形恒等式链，成为探索三角形和其他几何图形奥妙的金桥和锐利武器。
+
+【例1】求证（其中 $r_{a}$、$r_{b}$、$r_{c}$ 为旁切圆半径）：
+\[
+\begin{aligned}
+&\text{(i)}\quad \Delta=pr; &&\text{(ii)}\quad \Delta=p_{a}r_{a};\\
+&\text{(iii)}\quad \Delta=\sqrt{rr_{a}r_{b}r_{c}}; &&\text{(iv)}\quad \Delta=\frac{r_{a}r_{b}r_{c}}{\sqrt{r_{a}r_{b}+r_{b}r_{c}+r_{c}r_{a}}};\\
+&\text{(v)}\quad \Delta=pp_{a}\tg\frac{A}{2}; &&\text{(vi)}\quad \Delta=p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.
+\end{aligned}
+\]
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.45}{figures/loc_p0132_405_626.png}{图 6-1}
+\end{minipage}\par
+
+这些公式的推证，将反映构思和变形之巧，我们略述如下，供大家参考。
+
+应用性质 $3^{\circ}$ 和底高公式（图 6-1）：
+\[
+\begin{aligned}
+\Delta&=S_{\triangle OBC}+S_{\triangle OCA}+S_{\triangle OAB}\\
+&=\frac{1}{2}r(a+b+c)=pr,
+\end{aligned}
+\]
+由 $r_{a}/p=r/p_{a}$，得 $p_{a}r_{a}=pr$，可见
+\[
+\begin{aligned}
+\Delta^{4}&=pr\cdot p_{a}r_{a}\cdot p_{b}r_{b}\cdot p_{c}r_{c}\\
+&=pp_{a}p_{b}p_{c}\cdot rr_{a}r_{b}r_{c}=\Delta^{2}rr_{a}r_{b}r_{c},
+\end{aligned}
+\]
+\[
+\therefore\quad \Delta^{2}=rr_{a}r_{b}r_{c}.
+\]
+因此（i）—（iii）不假。又由 $p=p_{a}+p_{b}+p_{c}$，知
+\[
+\frac{1}{r}=\frac{1}{r_{a}}+\frac{1}{r_{b}}+\frac{1}{r_{c}},
+\]
+\[
+r=\frac{r_{a}r_{b}r_{c}}{r_{a}r_{b}+r_{b}r_{c}+r_{c}r_{a}},
+\]
+\[
+\therefore\quad \Delta^{2}=rr_{a}r_{b}r_{c}=\frac{r_{a}^{2}r_{b}^{2}r_{c}^{2}}{r_{a}r_{b}+r_{b}r_{c}+r_{c}r_{a}}.
+\]
+于是得（iv）。由于 $p_{a}\tg\dfrac{A}{2}=r$（见图 6-1），可见 $\Delta=pr=pp_{a}\tg\dfrac{A}{2}$，顺水推舟，即得（vi）：
+\[
+\begin{aligned}
+\Delta&=\frac{\Delta^{2}}{\Delta}=\frac{rr_{a}r_{b}r_{c}}{\Delta}=p^{2}\cdot\frac{r_{a}}{p}\cdot\frac{r_{b}}{p}\cdot\frac{r_{c}}{p}\\
+&=p^{2}\tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}.
+\end{aligned}
+\]
+
+还有许多优美的面积公式，如
+\[
+\begin{aligned}
+&\text{(vii)}\quad \Delta=\frac{abc}{4R},\\
+&\text{(viii)}\quad \Delta=2R^{2}\sin A\sin B\sin C,\\
+&\text{(ix)}\quad \Delta=\frac{2abc}{a+b+c}\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\\
+&\text{(x)}\quad \Delta=\left(\frac{a^{2}}{\sin A}+\frac{b^{2}}{\sin B}+\frac{c^{2}}{\sin C}\right)\sin\frac{A}{2}\cdot\sin\frac{B}{2}\sin\frac{C}{2},\\
+&\text{(xi)}\quad \Delta=\frac{1}{12}\left[(a^{2}+b^{2})\sin 2C+(b^{2}+c^{2})\sin 2A+(c^{2}+a^{2})\sin 2B\right],\\
+&\text{(xii)}\quad \Delta=\frac{2p^{2}\sin A\sin B\sin C}{(\sin A+\sin B+\sin C)^{2}},\\
+&\text{(xiii)}\quad \Delta=\sqrt{\frac{a^{4}+b^{4}+c^{4}}{8(\ctg^{2}A+\ctg^{2}B+\ctg^{2}C+1)}},\\
+&\text{(xiv)}\quad \Delta=\frac{p^{2}}{\ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}},\\
+&\text{(xv)}\quad \Delta=\frac{a^{2}}{2(\ctg B+\ctg C)},\\
+&\text{(xvi)}\quad \Delta=\frac{a^{2}(\cos(B-C)+\cos A)}{4\sin A},\\
+&\text{(xvii)}\quad \Delta=\frac{1}{4}(a^{2}\sin 2B+b^{2}\sin 2A).
+\end{aligned}
+\]
+
+还有两个用中线和高求面积的公式：
+\[
+\begin{aligned}
+\text{(xviii)}\quad \Delta={}&\frac{1}{3}\sqrt{(m_{a}+m_{b}+m_{c})(m_{b}+m_{c}-m_{a})}\\
+&\times\sqrt{(m_{a}+m_{c}-m_{b})(m_{a}+m_{b}-m_{c})},
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\text{(xix)}\quad \Delta={}&\frac{1}{\sqrt{\left(\dfrac{1}{h_{a}}+\dfrac{1}{h_{b}}+\dfrac{1}{h_{c}}\right)\left(\dfrac{1}{h_{b}}+\dfrac{1}{h_{c}}-\dfrac{1}{h_{a}}\right)}}\\
+&\times\frac{1}{\sqrt{\left(\dfrac{1}{h_{c}}+\dfrac{1}{h_{a}}-\dfrac{1}{h_{b}}\right)\left(\dfrac{1}{h_{a}}+\dfrac{1}{h_{b}}-\dfrac{1}{h_{c}}\right)}}.
+\end{aligned}
+\]
+推导这些公式，自然是很好的练习。
+
+应用底高求积公式，我们可以推导几条非常有用的定理。
+
+\textbf{定理1（共边定理）}\quad $\triangle ABC$ 与 $\triangle ABD$ 的面积比，等于线段 $CD$ 被直线 $AB$ 所分成的两部分的比。
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.85}{figures/loc_p0135_185_241.png}{图 6-2}
+\end{minipage}\par
+
+图 6-2 画出了可能出现的四种基本情形，易见
+\[
+\frac{S_{\triangle ABC}}{S_{\triangle ABD}}=\frac{\dfrac{1}{2}ch_{c}}{\dfrac{1}{2}ch_{d}}=\frac{h_{c}}{h_{d}}=\frac{CE}{DE}.
+\]
+它的逆命题也是真的：如线段 $CD$ 或其延长线上一点 $E$，使 $S_{\triangle ABC}/S_{\triangle ABD}=CE/DE$，且 $CD$ 不平行于 $AB$，则 $E$ 在直线 $AB$ 上。
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.32}{figures/part06_p135_fig63.png}{图 6-3}
+\end{minipage}\par
+
+【例2】任意四边形两条对角线中点和两组对边延长线交点连线的中点，这三点共线（牛顿线）。
+
+题目中说的三个中点，记为 $P$、$Q$、$R$（图 6-3），那末可写出一系列面积等式：
+\[
+\begin{aligned}
+S_{\triangle GQC}&=\frac{1}{2}S_{\triangle GBC},\\
+S_{\triangle QCP}&=\frac{1}{2}S_{\triangle AQC},\\
+S_{\triangle GCP}&=\frac{1}{2}S_{\triangle GCA}.
+\end{aligned}
+\]
+共边定理逆命题启示我们，只要证 $S_{\triangle GQP}=S_{\triangle HQP}$，即知 $P$、$Q$、$R$ 三点共线，而由计算可知，它们都等于 $\dfrac{1}{4}S_{ABCD}$。
+
+五十年代，我国对四边形（记为 $ABCD$）的牛顿线（也叫做完全四边形 $ABCDGH$ 的中点线）进行了颇多研究，到 80 年代，胡森和汪东明在数学家吴文俊先生的指导下，应用微型机发现并证明了：由五条两两相交但三三不共点的线段构成的完全五边形中，所包含的五个完全四边形的牛顿线共点。对此，已给出了“手工的”解析证明。
+
+对于三角形内任一点到三边的距离问题，我们已经证明了著名的艾尔多斯-莫迪尔不等式，而事实上，“三角形内一点”这课题，是非常丰富的，本章我们将给出与它有关的定理（定理 2）和一组重要不等式（例 10）。以后，当我们研究“垂足三角形”时，还会接触到它。
+
+用面积公式和正弦定理，杨世明于六十年代得到：
+
+\textbf{定理2}\quad 三角形内（或边上）任意一点到各边的距离与其对角正弦乘积的和为定值，这定值等于三角形面积同其外接圆半径的比。
+
+由图 6-4 可以写出，
+\[
+\frac{1}{2}ad_{a}+\frac{1}{2}bd_{b}+\frac{1}{2}cd_{c}=\Delta,
+\]
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.3}{figures/part06_p137_fig64.png}{图 6-4}
+\end{minipage}\par
+
+再用正弦定理：
+\[
+a=2R\sin A,\quad b=2R\sin B,\quad c=2R\sin C,
+\]
+即知
+\[
+d_{a}\sin A+d_{b}\sin B+d_{c}\sin C=\frac{\Delta}{R}.\tag{1}
+\]
+
+这个看似简单的定理，包含着一系列重要命题，如著名的维维安尼定理（见第七章）和等腰三角形、等腰梯形定值定理等，都可作为定理 2 的特例。定理 2 的一个特例的逆命题，我们将在后面研究三角形定型问题时予以介绍。
+
+作为本节的结束，我们介绍用三角形面积表示五边形面积的一个鲜为人知的漂亮命题。
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.32}{figures/loc_p0137_621_579.png}{图 6-5}
+\end{minipage}\par
+
+【例3】（茂比乌斯）在五边形 $ABCDE$ 中，三角形 $ABC$、$BCD$、$CDE$、$DEA$、$EAB$ 的面积分别为 $a$、$b$、$c$、$d$、$e$，则五边形面积 $S$ 满足（图 6-5）：
+\[
+\begin{aligned}
+S^{2}-(a+b+c+d+e)S&\\
++(ab+bc+cd+de+ea)&=0.
+\end{aligned}\tag{2}
+\]
+我们看看（2）意味着什么。首先，把（2）变形为
+\[
+(S-b-d)(S-c-a)-(S-a-d)e-ad=0.
+\]
+我们看出，这就是
+\[
+S_{\triangle ABD}\cdot S_{\triangle ACE}-S_{\triangle ACD}\cdot S_{\triangle ABE}-S_{\triangle ABC}\cdot S_{\triangle ADE}=0.\tag{3}
+\]
+设 $AB=l$，$AC=m$，$AD=n$，$AE=p$，$\angle BAC=\alpha$，$\angle CAD=\beta$，$\angle DAE=\gamma$，应用两边夹角求积公式，（3）就等价地化为
+\[
+\begin{aligned}
+&\frac{1}{2}ln\sin(\alpha+\beta)\cdot\frac{1}{2}mp\sin(\beta+\gamma)\\
+&-\frac{1}{2}mn\sin\beta\cdot\frac{1}{2}lp\sin(\alpha+\beta+\gamma)\\
+&-\frac{1}{2}lm\sin\alpha\cdot\frac{1}{2}np\sin\gamma=0,
+\end{aligned}
+\]
+或即
+\[
+\begin{aligned}
+\sin(\alpha+\beta)\sin(\beta+\gamma)&-\sin\beta\sin(\alpha+\beta+\gamma)\\
+&-\sin\alpha\sin\gamma=0.
+\end{aligned}\tag{4}
+\]
+能证明（4）成立吗？这是不难的。
+
+\zxswsub{2. 三角形其他元素间的关系}
+
+三角形的边角关系和面积关系，是发现和推证其他元素间关系的工具和思维动因。
+
+【例4】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&\text{(i)}\quad r_{a}+r_{b}+r_{c}=4R+r.\\
+&\text{(ii)}\quad (r_{a}-r)(r_{b}-r)(r_{c}-r)=4Rr^{2}.
+\end{aligned}
+\]
+应用图形来证明（i）是相当困难的，但通过与边角关系或面积公式挂钩，就可简单明确地推得，例如，
+\[
+\begin{aligned}
+&r_{a}+r_{b}+r_{c}-r=\frac{\Delta}{p_{a}}+\frac{\Delta}{p_{b}}+\frac{\Delta}{p_{c}}-\frac{\Delta}{p}\\
+&=\frac{\Delta}{pp_{a}p_{b}p_{c}}(p_{b}p_{c}p+p_{c}p_{a}p+p_{a}p_{b}p-p_{a}p_{b}p_{c})\\
+&=\frac{\Delta}{\Delta^{2}}\{p[3p^{2}-2(a+b+c)p+(ab+bc+ca)]\\
+&\qquad-[p^{3}-(a+b+c)p^{2}+(ab+bc+ca)p-abc]\}\\
+&=\frac{1}{\Delta}\{2p^{3}-(a+b+c)p^{2}+abc\}\\
+&=\frac{abc}{\Delta}=4R.
+\end{aligned}
+\]
+如果与角挂钩，可证明如下：
+\[
+\begin{aligned}
+r_{a}&+r_{b}+r_{c}-r=4R\left(\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\right.\\
+&+\cos\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2}+\cos\frac{A}{2}\cos\frac{B}{2}\sin\frac{C}{2}\\
+&\left.-\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\right)=4R\sin\frac{A+B+C}{2}\\
+&=4R.
+\end{aligned}
+\]
+注意到公式 $r_{a}-r=4R\sin^{2}\dfrac{A}{2}$，…，应用（i），则（ii）是很明显的。
+
+【例5】设 $h_{a}$、$h_{b}$、$h_{c}$ 分别为 $\triangle ABC$ 的由 $A$、$B$、$C$ 引出的高，求证：
+\[
+\begin{aligned}
+&(h_{a}\sin A+h_{b}\sin B+h_{c}\sin C)^{2}\\
+&=18\Delta\sin A\sin B\sin C.
+\end{aligned}\tag{5}
+\]
+左边括号中的式子，使我们想到定理 2。让点 $P$ 分别重合于 $A$、$B$、$C$，（1）给出
+\[
+h_{a}\sin A=h_{b}\sin B=h_{c}\sin C=\frac{\Delta}{R},
+\]
+（5）变为
+\[
+\left(\frac{3\Delta}{R}\right)^{2}=18\Delta\sin A\sin B\sin C,
+\]
+即为显然的面积公式 $\Delta=2R^{2}\sin A\sin B\sin C$。
+
+我们来推导几个关于高、中线和角平分线的不等式，思考的原则仍是“向边角关系转化”。
+
+【例6】试证：$\triangle ABC$ 的角平分线满足
+\[
+\begin{aligned}
+&\text{(i)}\quad t_{a}^{2}+t_{b}^{2}+t_{c}^{2}\leqslant\frac{27}{4}R^{2};\\
+&\text{(ii)}\quad t_{a}+t_{b}+t_{c}\leqslant\frac{9}{2}R;\\
+&\text{(iii)}\quad t_{a}t_{b}t_{c}\leqslant\frac{27}{8}R^{3}.
+\end{aligned}
+\]
+观察角平分线公式：
+\[
+t_{a}=\frac{2bc}{b+c}\cos\frac{A}{2}=\frac{2bc}{b+c}\sqrt{\frac{pp_{a}}{bc}}=\frac{2\sqrt{bc}}{b+c}\sqrt{pp_{a}},
+\]
+联想到基本不等式 $x+y\geqslant 2\sqrt{xy}$（其中 $x\geqslant 0$，$y\geqslant 0$），立刻作出估值：
+\[
+t_{a}\leqslant\sqrt{pp_{a}},\quad t_{b}\leqslant\sqrt{pp_{b}},\quad t_{c}\leqslant\sqrt{pp_{c}}.\tag{6}
+\]
+于是，
+\[
+\begin{aligned}
+t_{a}^{2}+t_{b}^{2}+t_{c}^{2}&\leqslant p(p_{a}+p_{b}+p_{c})=\frac{(a+b+c)^{2}}{4}\\
+&\leqslant\frac{1}{4}(3\sqrt{3}\,R)^{2}=\frac{27}{4}R^{2}.
+\end{aligned}
+\]
+由于
+\[
+t_{a}t_{b}+t_{b}t_{c}+t_{c}t_{a}\leqslant t_{a}^{2}+t_{b}^{2}+t_{c}^{2}\leqslant\frac{27}{4}R^{2},
+\]
+知 $(t_{a}+t_{b}+t_{c})^{2}\leqslant\dfrac{81}{4}R^{2}$。于是（i）、（ii）被一举推出。
+
+再继续用估值式（6），只得到 $t_{a}t_{b}t_{c}\leqslant p\Delta$，但由于 $\Delta\leqslant\dfrac{p^{2}}{3\sqrt{3}}$（见第五章最后），再用 $a+b+c\leqslant 3\sqrt{3}\,R$，即可证明（iii）。
+
+【例7】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&\text{(i)}\quad h_{a}h_{b}h_{c}\leqslant t_{a}t_{b}t_{c}\leqslant m_{a}m_{b}m_{c};\\
+&\text{(ii)}\quad t_{a}+t_{b}+t_{c}\leqslant r_{a}+r_{b}+r_{c}.
+\end{aligned}
+\]
+由于 $h_{a}\leqslant t_{a}$、$h_{b}\leqslant t_{b}$、$h_{c}\leqslant t_{c}$，（i）左边不必证，例 6 中已证 $t_{a}t_{b}t_{c}\leqslant p\Delta$，我们来估算 $m_{a}m_{b}m_{c}$。想到余弦定理：
+\[
+\begin{aligned}
+m_{a}^{2}m_{b}^{2}m_{c}^{2}={}&\frac{1}{4}(b^{2}+c^{2}+2bc\cos A)\,\frac{1}{4}(c^{2}+a^{2}+2ca\cos B)\\
+&\times\frac{1}{4}(a^{2}+b^{2}+2ab\cos C)\\
+\geqslant{}&\frac{1}{64}\cdot 2bc(1+\cos A)\cdot 2ca(1+\cos B)\\
+&\times 2ab(1+\cos C)\\
+={}&\frac{1}{8}a^{2}b^{2}c^{2}\cdot 2\cos^{2}\frac{A}{2}\cdot 2\cos^{2}\frac{B}{2}\cdot 2\cos^{2}\frac{C}{2}\\
+={}&a^{2}b^{2}c^{2}\cos^{2}\frac{A}{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}=p^{2}\Delta^{2}.
+\end{aligned}
+\]
+最后一步用到了面积公式（ix）。因此，（i）右边不等式是对的。
+
+至于（ii），还要用到例 6 中用过的估值式（6）：
+
+\[
+\begin{aligned}
+t_{a}+t_{b}+t_{c}&\leqslant\frac{\Delta}{\sqrt{p_{a}p_{b}}}+\frac{\Delta}{\sqrt{p_{b}p_{c}}}+\frac{\Delta}{\sqrt{p_{c}p_{a}}}\\
+&=\sqrt{r_{a}r_{b}}+\sqrt{r_{b}r_{c}}+\sqrt{r_{c}r_{a}}\leqslant r_{a}+r_{b}+r_{c}.
+\end{aligned}
+\]
+
+【例8】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&a(m_{b}+m_{c}-m_{a})+b(m_{a}+m_{c}-m_{b})\\
+&+c(m_{a}+m_{b}-m_{c})\geqslant 6\Delta,
+\end{aligned}\tag{7}
+\]
+等号对且仅对正三角形成立。
+
+这是三边中线和三边的轮换对称不等式，可以改写成 $m_{a}p_{a}+m_{b}p_{b}+m_{c}p_{c}\geqslant 3\Delta$。右边含有面积 $\Delta$，我们看看中线和面积的关系（图 6-6）：
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.3}{figures/loc_p0142_540_339.png}{图 6-6}
+\end{minipage}\par
+
+\[
+\Delta=\frac{1}{2}am_{a}\sin\theta,
+\]
+那么
+\[
+m_{a}=\frac{2\Delta}{a\sin\theta}\geqslant\frac{2\Delta}{a},
+\]
+因此
+\[
+\begin{aligned}
+&m_{a}p_{a}+m_{b}p_{b}+m_{c}p_{c}\geqslant\Delta\left(\frac{2p_{a}}{a}+\frac{2p_{b}}{b}+\frac{2p_{c}}{c}\right)\\
+&=\Delta\left(\frac{b}{a}+\frac{c}{a}-1+\frac{a}{b}+\frac{c}{b}-1+\frac{a}{c}+\frac{b}{c}-1\right)\\
+&\geqslant 3\Delta.
+\end{aligned}
+\]
+证明的实质在于 $AA'\geqslant\dfrac{2\Delta}{a}$，与 $A'$ 是否中点无关。那末，上述推理实际上证明了如下较广的命题：设 $A'$、$B'$、$C'$ 分别为 $\triangle ABC$ 的边 $BC$、$CA$、$AB$ 上的点，记 $AA'=l_{a}$，$BB'=l_{b}$，$CC'=l_{c}$，那么
+\[
+l_{a}p_{a}+l_{b}p_{b}+l_{c}p_{c}\geqslant 3\Delta.\tag{8}
+\]
+由于 $a+b+c\geqslant 6\sqrt{3}\,r$、$\Delta=pr\geqslant 3\sqrt{3}\,r^{2}$，（8）可以写成更精确的形式：
+\[
+a(l_{b}+l_{c}-l_{a})+b(l_{c}+l_{a}-l_{b})+c(l_{a}+l_{b}-l_{c})\geqslant 18\sqrt{3}\,r^{2}.
+\]
+当 $l_{a}$、$l_{b}$、$l_{c}$ 为三边上的高时，等号成立。
+
+有趣的是，河南的陈守义运用计算机对 500 多个三角形作了计算，猜想如下不等式成立：
+\[
+h_{a}+m_{b}+t_{c}\leqslant\sqrt{3}\,p\tag{9}
+\]
+后来他自己和杭州的席竹华提出了证明，只是都不够简明。
+
+把匹多不等式用于中线，会有什么结果？
+
+【例9】在 $\triangle ABC$ 和 $\triangle A'B'C'$ 中，求证
+\[
+\begin{aligned}
+H(m,m')={}&m_{a}^{2}(m_{b'}^{2}+m_{c'}^{2}-m_{a'}^{2})+m_{b}^{2}(m_{c'}^{2}+m_{a'}^{2}-m_{b'}^{2})\\
+&+m_{c}^{2}(m_{a'}^{2}+m_{b'}^{2}-m_{c'}^{2})\geqslant 9\Delta\Delta'.
+\end{aligned}
+\]
+由于中线构成的三角形为原三角形面积的 $\dfrac{3}{4}$，不等式的成立是显然的。还可由它导出一系列关于中线的不等式。
+
+下面给出的这个定理，可用以推导很多重要的不等式。
+
+\textbf{定理3}\quad $P$ 为 $\angle BAC$ 内一点，$B_{1}$、$C_{1}$ 分别为射线 $AB$、$AC$ 上的点，$AB_{1}=c_{1}$，$AC_{1}=b_{1}$，$B_{1}C_{1}=a_{1}$，$AP=x$，$P$ 到 $AB_{1}$ 和 $AC_{1}$ 的距离分别为 $w$ 和 $v$，那么
+\[
+a_{1}x\geqslant b_{1}v+c_{1}w.\tag{10}
+\]
+如图 6-7，作 $B_{1}Q\underset{=}{\parallel}C_{1}T\underset{=}{\parallel}AP$，则易见
+\[
+S_{\square B_{1}C_{1}TQ}=S_{\square B_{1}APQ}+S_{\square C_{1}APT},
+\]
+从而（10）成立。
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.32}{figures/loc_p0144_489_189.png}{图 6-7}
+\end{minipage}\par
+
+【例10】$\triangle ABC$ 内一点到边 $BC$、$CA$、$AB$ 和顶点 $A$、$B$、$C$ 的距离，分别为 $r_{1}$、$r_{2}$、$r_{3}$ 和 $R_{1}$、$R_{2}$、$R_{3}$，试证明：
+\[
+\begin{aligned}
+&\text{(i)}\quad aR_{1}+bR_{2}+cR_{3}\geqslant 4\Delta;\\
+&\text{(ii)}\quad R_{1}+R_{2}+R_{3}\geqslant 2(r_{1}+r_{2}+r_{3});\\
+&\text{(iii)}\quad R_{1}r_{1}+R_{2}r_{2}+R_{3}r_{3}\geqslant 2(r_{2}r_{3}+r_{3}r_{1}+r_{1}r_{2});\\
+&\text{(iv)}\quad R_{1}R_{2}R_{3}\geqslant\frac{R}{2r}(r_{1}+r_{2})(r_{2}+r_{3})(r_{3}+r_{1});\\
+&\text{(v)}\quad R_{1}R_{2}R_{3}\geqslant\frac{4R}{r}\,r_{1}r_{2}r_{3}.
+\end{aligned}
+\]
+在图 6-7 中，让 $B_{1}$ 和 $C_{1}$ 分别重合于 $B$、$C$，并改变相应符号，即知 $aR_{1}\geqslant br_{2}+cr_{3}$。类似写出另两个不等式，并相加，即得（i）：
+\[
+aR_{1}+bR_{2}+cR_{3}\geqslant 2(ar_{1}+br_{2}+cr_{3})=4\Delta.
+\]
+在（10）中，取 $c_{1}=AC=b$、$b_{1}=BC=a$，则 $a_{1}=c$。注意符号改变，知 $R_{1}\geqslant\dfrac{a}{c}r_{2}+\dfrac{b}{c}r_{1}$。写出另二式，三式相加，得
+\[
+\begin{aligned}
+R_{1}+R_{2}+R_{3}\geqslant{}&\left(\frac{c}{b}+\frac{b}{c}\right)r_{1}+\left(\frac{a}{c}+\frac{c}{a}\right)r_{2}\\
+&+\left(\frac{b}{a}+\frac{a}{b}\right)r_{3}\geqslant 2(r_{1}+r_{2}+r_{3}).
+\end{aligned}
+\]
+在 $aR_{1}\geqslant br_{2}+cr_{3}$ 两边乘以 $\dfrac{r_{1}}{a}$，得
+\[
+R_{1}r_{1}\geqslant\frac{b}{a}\,r_{1}r_{2}+\frac{c}{a}\,r_{1}r_{3}.
+\]
+写出另外两式，相加，即得（iii）。在（10）中，取 $b_{1}=c_{1}=l$，由于 $a_{1}=2l\sin\dfrac{A}{2}$，那么
+\[
+R_{1}\geqslant\frac{l(w+v)}{2l\sin\dfrac{A}{2}}=\frac{r_{2}+r_{3}}{2\sin\dfrac{A}{2}}
+\]
+（因 $v=r_{2}$，$w=r_{3}$）。
+写出另外两式，相乘，注意 $r=4R\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$，即得（iv）。进而，得（v）。
+
+值得一提的是，我们又一次证明了艾尔多斯-莫迪尔不等式。
+
+\zxswsub{3. 三角形定型问题}
+
+根据一定的条件，确定三角形的形状，就是三角形定型问题。条件可以由三角形元素满足某些关系式给出，也可以对三角形提出具体的要求（如极大、极小性质，等）而所确定的形状，一般是某种特殊的三角形。
+
+【例11】试证：$\triangle ABC$ 的 $\angle C$ 为锐角、直角或钝角的充要条件是 $p_{c}^{2}+(p_{a}+p_{b})p_{c}-p_{a}p_{b}$ 分别大于、等于或小于零。
+
+如果想到余弦定理 $\cos C=(a^{2}+b^{2}-c^{2})/2ab$，就会猜想我们要讨论的表达式可能与 $a^{2}+b^{2}-c^{2}$ 有关，事实上，由于 $a=p_{b}+p_{c}$、$b=p_{c}+p_{a}$、$c=p_{a}+p_{b}$，有
+\[
+\begin{aligned}
+a^{2}+b^{2}-c^{2}&=(p_{b}+p_{c})^{2}+(p_{c}+p_{a})^{2}-(p_{a}+p_{b})^{2}\\
+&=2[p_{c}^{2}+(p_{a}+p_{b})p_{c}-p_{a}p_{b}].
+\end{aligned}
+\]
+结论就很明显了。
+
+【例12】如果下列条件之一成立，则 $\triangle ABC$ 为直角三角形：
+\[
+\begin{aligned}
+&\text{(i)}\quad r_{a}-r=r_{b}+r_{c};\\
+&\text{(ii)}\quad a\cos A+b\cos B=c\cos C.
+\end{aligned}
+\]
+求证一个三角形为直角三角形，有这样几条思路：
+
+① 勾股逆定理：$a^{2}+b^{2}=c^{2}\Longrightarrow\angle C$ 为直角（化边法）；
+
+② $\cos C=0$ 或 $\sin C=1$，则 $\angle C$ 为直角（化角法）。
+
+对例 12 来说，两条思路都可以试试。
+
+（i）由于 $r_{a}$ 处于“独特”地位，猜想 $\angle A$ 为直角。
+
+化为边：
+\[
+\frac{\Delta}{p_{a}}-\frac{\Delta}{p}=\frac{\Delta}{p_{c}}+\frac{\Delta}{p_{b}},\quad 2pp_{a}-bc=0,
+\]
+即 $a^{2}=b^{2}+c^{2}$。
+
+化为角：
+\[
+\begin{aligned}
+&4R\sin\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}-4R\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\\
+&=4R\cos\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2}+4R\cos\frac{A}{2}\cos\frac{B}{2}\sin\frac{C}{2}\\
+&\qquad\Longrightarrow\ \cos^{2}\frac{A}{2}-\sin^{2}\frac{A}{2}=0,
+\end{aligned}
+\]
+即 $\cos A=0$，知 $\angle A=90^{\circ}$。
+
+（ii）由于 $\cos C$ 处于独特地位，大约 $C$ 是直角。事实上，如化为边，用余弦定理可化为 $(a^{2}-b^{2})^{2}=c^{4}$。如化为角，可得 $2c\cos A\cos B=0$，均可知 $A$ 或 $B$ 为直角。说明我们开头的猜想不对，但仔细想想：$\cos A$ 和 $\cos B$ 对 $\cos C$ 来说，也处于“独特”地位。
+
+【例13】若 $\triangle ABC$ 满足下列条件之一，则必为等腰三角形：
+\[
+\begin{aligned}
+&\text{(i)}\quad a\tg A-b\tg B=(a-b)\tg\frac{A+B}{2};\\
+&\text{(ii)}\quad a\cos A+b\cos B=c.
+\end{aligned}
+\]
+一个三角形是等腰的，只须有两边相等，或两角相等，于是只要证，比如 $\cos(A-B)=1$ 或 $\sin\dfrac{A-B}{n}=0$（$n\in N$）。对例 13 的（i），已知可化为：
+\[
+\begin{aligned}
+&a\left(\tg A-\tg\frac{A+B}{2}\right)-b\left(\tg B-\tg\frac{A+B}{2}\right)=0\\
+&\Rightarrow\sin\frac{A-B}{2}\left(\frac{a}{\cos A}+\frac{b}{\cos B}\right)=0\\
+&\Rightarrow\sin\frac{A-B}{2}=0\Rightarrow A=B.
+\end{aligned}
+\]
+对于（ii），可转化成边：$(b-c)^{2}[a^{2}-(b+c)^{2}]=0$，只有 $b=c$。
+
+把“等腰”与“直角”条件用“或”“且”连系起来，就产生一些别致的题目。
+
+【例14】（i）如果 $\begin{cases}\sin^{2}A=\sin^{2}B+\sin^{2}C,\\ \sin A=2\sin B\sin C,\end{cases}$ 则 $\triangle ABC$ 为等腰直角三角形；
+
+（ii）若 $c\cos C=b\cos B$，则 $\triangle ABC$ 为等腰或直角三角形。
+
+由（i），同时得出 $A=90^{\circ}$ 和 $B=C$；由（ii），则得出 $B=C$ 或 $B+C=90^{\circ}$。如果化成边，则（i）和（ii）可分别写成
+\[
+|a^{2}-b^{2}-c^{2}|+|b^{2}-c^{2}|=0
+\]
+和
+\[
+(a^{2}-b^{2}-c^{2})(b^{2}-c^{2})=0.
+\]
+
+【例15】在 $\triangle ABC$ 中，
+
+（i）若三边满足 $c^{4}-2(a^{2}+b^{2})c^{2}+a^{4}+a^{2}b^{2}+b^{4}=0$，$\angle C$ 如何？
+
+（ii）若 $\dfrac{a}{b+c}+\dfrac{c}{a+b}=1$，且 $\log_{4}\sin A+\log_{4}\sin C=-\dfrac{1}{2}$，求 $A:B:C$。
+
+（i）中等式可化为 $(c^{2}-a^{2}-b^{2}-ab)(c^{2}-a^{2}-b^{2}+ab)=0$，从而 $C=60^{\circ}$ 或 $120^{\circ}$；（ii）中前一式说明 $B=60^{\circ}$，后一式化为 $\sin A\sin(120^{\circ}-A)=\dfrac{1}{2}$，$A=30^{\circ}$，故 $A:B:C=1:2:3$。
+
+前边我们研究了定型问题的几种情况，下边着重考查一下正三角形的定型问题，它不同于判定，大体有三种情形：一是从关系式出发定型，二是由极值条件出发定型（就是等周问题），三是从某种其他条件出发定型。
+
+【例16】如果 $\ctg A+\ctg B+\ctg C=\sqrt{3}$，试确定 $\triangle ABC$ 的形状。
+
+由于不等式 $\ctg A+\ctg B+\ctg C\geqslant\sqrt{3}$ 中，等号当且仅当 $\triangle ABC$ 为正三角形时成立，问题就算解决。但如果追根溯源，则可由方程组
+\[
+\left\{
+\begin{aligned}
+&\ctg A+\ctg B+\ctg C=\sqrt{3},\\
+&\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1
+\end{aligned}
+\right.
+\]
+（其中第二式为恒等式）得到
+\[
+\begin{aligned}
+&(\ctg A-\ctg B)^{2}+(\ctg B-\ctg C)^{2}\\
+&\qquad+(\ctg C-\ctg A)^{2}=0.
+\end{aligned}
+\]
+在 $0^{\circ}<A,B,C<180^{\circ}$ 的条件下，即知 $A=B=C$。
+
+类似地，恒等式
+\[
+\begin{aligned}
+&\frac{1}{2}(a+b+c)[(a-b)^{2}+(b-c)^{2}+(c-a)^{2}]\\
+&=a^{3}+b^{3}+c^{3}-3abc\\
+&=8R^{3}(\sin^{3}A+\sin^{3}B+\sin^{3}C-3\sin A\sin B\sin C)
+\end{aligned}
+\]
+不仅道出了不等式 $\dfrac{1}{3}(a^{3}+b^{3}+c^{3})\geqslant abc$ 中等号成立的条件，而且直接给出：$\triangle ABC$ 为正三角形的充要条件是
+\[
+a^{3}+b^{3}+c^{3}-3abc=0,
+\]
+或
+\[
+\sin^{3}A+\sin^{3}B+\sin^{3}C=3\sin A\sin B\sin C.
+\]
+
+【例17】（三角形等周定理）在周长一定的三角形中，正三角形面积最大。
+
+这仅仅是“周长一定的平面图形中，什么图形的面积最大”这一问题的一个中间答案，然而，命题是太漂亮了，致使人们对它的浓厚兴趣至今不衰，而且探求出数十种证法。比如，应用海仑公式的证法如下：
+\[
+\sqrt[3]{p_{a}p_{b}p_{c}}\leqslant\frac{p_{a}+p_{b}+p_{c}}{3}=\frac{p}{3},
+\]
+\[
+\Delta=\sqrt{p}\cdot\sqrt{p_{a}p_{b}p_{c}}\leqslant\sqrt{p}\cdot\left(\frac{p}{3}\right)^{\frac{3}{2}}=\frac{\sqrt{3}}{36}(2p)^{2}.
+\]
+周长 $2p$ 一定，$\Delta$ 在 $\triangle ABC$ 为正三角形（即 $p_{a}=p_{b}=p_{c}$，$a=b=c$）时，达到自己的最大值 $\sqrt{3}(2p)^{2}/36$；反之，如果面积 $\Delta$ 一定，$2p$ 在 $\triangle ABC$ 为正三角形时，达到自己的最小值 $6\sqrt{\Delta}/\sqrt[4]{3}$。
+
+在第三章（例 17），我们曾用边平均三角形序列证明过这命题。下边，我们用大家熟悉的二次方程作工具，来处理这一问题。先看一个预备命题。
+
+【例18】试证：周长一定，而且一边固定的三角形中，等腰三角形面积最大。
+
+设 $2p$ 固定，$BC=a$ 为定长，则 $b+c=2p-a$。设 $b=\left(p-\dfrac{a}{2}\right)-x$，则 $c=\left(p-\dfrac{a}{2}\right)+x$（这里 $x\geqslant 0$）。于是
+\[
+\Delta^{2}=pp_{a}p_{b}p_{c}=-pp_{a}x^{2}+pp_{a}\cdot\frac{a^{2}}{4}.
+\]
+因 $-pp_{a}<0$，函数在顶点 $x=0$ 处取最大值，这时 $b=c=p-\dfrac{a}{2}$。
+
+现在来证等周定理。
+
+今用反证法。设 $2p$ 一定的三角形中，有边不全相等的 $\triangle ABC$（如 $AB\neq AC$）面积最大。我们固定 $BC$，取 $A'B=A'C=\dfrac{1}{2}(AB+AC)$，并构成 $\triangle A'BC$，其周长也是 $2p$；但由例 18，知 $S_{\triangle A'BC}>S_{\triangle ABC}$，与假设矛盾。
+
+如下两组三角形不等式（其中等号对且只对正三角形成立）都对应着各自的几何极值问题，构成一大批“正三角形之最”：
+
+\begin{center}\textbf{第一组}\end{center}
+
+① $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}\leqslant\dfrac{1}{8}$，
+
+② $\cos A\cos B\cos C\leqslant\dfrac{1}{8}$，
+
+③ $\sin\dfrac{A}{2}+\sin\dfrac{B}{2}+\sin\dfrac{C}{2}\leqslant\dfrac{3}{2}$，
+
+④ $\cos A+\cos B+\cos C\leqslant\dfrac{3}{2}$，
+
+⑤ $\sin A\sin B\sin C\leqslant\dfrac{3\sqrt{3}}{8}$，
+
+⑥ $\cos\dfrac{A}{2}\cos\dfrac{B}{2}\cos\dfrac{C}{2}\leqslant\dfrac{3\sqrt{3}}{8}$，
+
+⑦ $\sin A+\sin B+\sin C\leqslant\dfrac{3\sqrt{3}}{2}$，
+
+⑧ $\cos\dfrac{A}{2}+\cos\dfrac{B}{2}+\cos\dfrac{C}{2}\leqslant\dfrac{3\sqrt{3}}{2}$，
+
+⑨ $\sin^{2}\dfrac{A}{2}+\sin^{2}\dfrac{B}{2}+\sin^{2}\dfrac{C}{2}\geqslant\dfrac{3}{4}$，
+
+⑩ $\cos^{2}A+\cos^{2}B+\cos^{2}C\geqslant\dfrac{3}{4}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246A} $\tg^{2}\dfrac{A}{2}+\tg^{2}\dfrac{B}{2}+\tg^{2}\dfrac{C}{2}\geqslant 1$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246B} $\ctg^{2}A+\ctg^{2}B+\ctg^{2}C\geqslant 1$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246C} $\tg\dfrac{A}{2}+\tg\dfrac{B}{2}+\tg\dfrac{C}{2}\geqslant\sqrt{3}$
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246D} $\ctg A+\ctg B+\ctg C\geqslant\sqrt{3}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246E} $\tg\dfrac{A}{2}\tg\dfrac{B}{2}\tg\dfrac{C}{2}\leqslant\dfrac{\sqrt{3}}{9}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"246F} $\ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}\geqslant 3\sqrt{3}$.
+
+\begin{center}\textbf{第二组}\end{center}
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"2470} $r\leqslant\dfrac{\sqrt{3}}{9}p$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"2471} $r^{2}\leqslant\dfrac{\sqrt{3}}{9}\Delta$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"2472} $r^{3}\leqslant\dfrac{\sqrt{3}}{72}abc$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"2473} $h_{a}h_{b}h_{c}\leqslant\dfrac{\sqrt{3}}{9}p^{3}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3251} $\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\geqslant\dfrac{\sqrt{3}}{R}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3252} $\dfrac{1}{h_{a}}+\dfrac{1}{h_{b}}+\dfrac{1}{h_{c}}\geqslant\dfrac{2}{R}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3253} $r_{a}+r_{b}+r_{c}\leqslant\dfrac{9}{2}R$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3254} $r_{a}r_{b}r_{c}\leqslant\dfrac{\sqrt{3}}{9}p^{3}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3255} $r_{a}r_{b}r_{c}\leqslant\dfrac{27}{8}R^{3}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3256} $r_{a}r_{b}r_{c}\geqslant 27r^{3}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3257} $m_{a}^{2}+m_{b}^{2}+m_{c}^{2}\geqslant 3\sqrt{3}\,\Delta$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3258} $t_{a}+t_{b}+t_{c}\geqslant 12\sqrt[3]{p\Delta}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"3259} $t_{a}t_{b}t_{c}\geqslant 64p\Delta$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325A} $R\geqslant 2r$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325B} $p\leqslant\dfrac{3\sqrt{3}}{2}R$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325C} $a^{2}+b^{2}+c^{2}\geqslant 4\sqrt{3}\,\Delta$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325D} $a^{2}+b^{2}+c^{2}\leqslant 9R^{2}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325E} $\Delta\leqslant\dfrac{3\sqrt{3}}{4}R^{2}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325F} $\Delta\leqslant\dfrac{\sqrt{3}}{9}p^{2}$，
+
+{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"32B1} $\Delta\leqslant\dfrac{\sqrt{3}}{4}(abc)^{\frac{2}{3}}$.
+
+例如{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325C}，表明：面积一定的三角形中，三边上正方形面积和最小的是正三角形。还可举几个例子。
+
+【例19】求半径为 $R$ 的圆的最大内接三角形。
+
+把“最大”理解为“面积最大”，应用第一组中不等式⑤（或第二组的{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325E}），有
+\[
+\begin{aligned}
+\Delta&=2R^{2}\sin A\sin B\sin C\\
+&\leqslant 2R^{2}\cdot\frac{3\sqrt{3}}{8}=\frac{3\sqrt{3}}{4}R^{2}.
+\end{aligned}
+\]
+如果理解为“周长最大”，则⑦或{\CJKfontspec{Source Han Serif CN}\zxswsymfont\char"325B}均给出 $2p\leqslant 3\sqrt{3}\,R$，结论都是“正三角形”。
+
+【例20】设 $x$、$y$、$z$ 为定数，对 $\triangle ABC$ 来说，求函数
+\[
+\begin{aligned}
+f(A,B,C)={}&x^{2}+y^{2}+z^{2}-2xy\cos C\\
+&-2yz\cos A-2zx\cos B
+\end{aligned}
+\]
+的最小值，并说明这时 $\triangle ABC$ 的形状。
+
+由我们已证过的不等式（第五章定理 2），知 $f(A,B,C)\geqslant 0$，且当 $\dfrac{x}{\sin A}=\dfrac{y}{\sin B}=\dfrac{z}{\sin C}$ 时，等号成立（$f$ 取到自己的最小值）。显然，这时要求 $x$、$y$、$z$ 为正数，分别长为 $x$、$y$、$z$ 的线段能构成三角形 $A_{1}B_{1}C_{1}$，且 $\triangle ABC\backsim\triangle A_{1}B_{1}C_{1}$。
+
+【例21】（维维安尼定理的逆命题）如果三角形内任一点到三边距离之和为定值，则 $\triangle ABC$ 为正三角形。
+
+若改成“如果 $\triangle ABC$ 上任……”就好证了，因这时包含边上的点，只要让“任一点”分别重于 $A$、$B$、$C$，即知 $\triangle ABC$ 三高相等。这启发我们“套”一个略小的三角形的办法：设 $P$ 到 $\triangle ABC$ 各边最小距离为 $m$，在 $\triangle ABC$ 内作 $\triangle A_{1}B_{1}C_{1}$，使 $A_{1}B_{1}\parallel AB$，$B_{1}C_{1}\parallel BC$，$C_{1}A_{1}\parallel CA$，且距离 $d<m$（图 6-8）；如设 $P$ 到 $\triangle ABC$ 三边距离之和为 $H$，则 $\triangle A_{1}B_{1}C_{1}$ 内部或边上一点到 $\triangle A_{1}B_{1}C_{1}$ 三边距离之和为 $H-3d>0$，仿上知 $\triangle A_{1}B_{1}C_{1}$ 为正三角形，$\triangle ABC\backsim\triangle A_{1}B_{1}C_{1}$，故 $\triangle ABC$ 为正三角形。
+
+\par\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.32}{figures/loc_p0155_645_201.png}{图 6-8}
+\end{minipage}\par
+
+另一考虑法如下：设 $P$ 到 $\triangle ABC$ 各边距离分别为 $d_{a}$、$d_{b}$、$d_{c}$，则
+\[
+\left\{
+\begin{aligned}
+&d_{a}+d_{b}+d_{c}=H,\\
+&d_{a}\sin A+d_{b}\sin B+d_{c}\sin C=\frac{\Delta}{R}.
+\end{aligned}
+\right.
+\]
+（上行为本例条件，下行由定理 2 得到。）
+
+$\triangle ABC$ 内另取一点 $P'$，到三边距离分别为 $d'_{a}=d_{a}+t$、$d'_{b}=d_{b}-t$（其中 $0<t<d_{b}$），$d'_{c}=d_{c}$，则
+\[
+d'_{a}+d'_{b}+d'_{c}=H,
+\]
+且
+\[
+d'_{a}\sin A+d'_{b}\sin B+d'_{c}\sin C=\frac{\Delta}{R},
+\]
+从而 $t(\sin A-\sin B)=0$，$\sin A=\sin B$。同样，证 $\sin B=\sin C$。于是 $a=b=c$。
+
+这个证法的思路是意味深长的。
+
+% <<<PART_END>>>

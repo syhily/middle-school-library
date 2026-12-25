@@ -1,0 +1,344 @@
+% <<<PART_START>>> book=02 part=part_05 pdf=106-120
+\zxswsec{十五、向前还能走多远？}
+
+我们看到，利用面积关系，不仅能解多种多样的题目；而且能在它的基础上，发展一般的理论，如面积坐标的理论。
+
+如果走出平面几何的圈子，继续向前，还能走多远呢？
+
+容易想到，在立体几何中，利用长度、角度与面积、体积的关系，同样可以提供有力的解题方法。确实，已经有人利用体积的计算建立了“立体角正弦”的定义，并证明了空间的正弦定理。同样，也可以建立体积坐标，高维的重心坐标，并使它成为有力的解题工具。
+
+在平面上，也还有事情可做。如果不限于研究直线形的面积，而进一步研究曲线所包围的面积，那就开始进入高等数学的领域。古希腊数学家计算曲线所围的面积的方法，和积分法是相通的。我们在前面已提到，微积分中的一个基本的极限式 $\frac{\sin x}{x}\to 1\ (x\to 0)$，就建立于面积包含关系之上，级数论中重要的“阿贝尔恒等式”（练习题一第 3 题），也可用面积关系来直观的表示。
+
+还有，我们可以利用面积来建立某些函数的定义。例如，可以把“$\sin x$”定义为“边长为 1，夹角为 $x$ 的菱形的面积”（图 64），这样，从定义出发很容易导出 $\sin x$ 的一系列基本性质。还可以在直角坐标系中画出 $y=\frac{1}{x}$ 的曲线（图 65），然后，把直线 $x=1$ 和 $x=t$ 之间，$x$ 轴之上，曲线之下的面积定义为 $\ln t$\footnote{以 $e$ 为底的对数，称自然对数，用记号“$\ln$”表示。}，这样，也很容易导出函数 $\ln t$ 的基本性质
+
+\zxswfigpair{figures/p0107_226_109.png}{图 64}{figures/p0107_574_103.png}{图 65}
+
+\[\ln t_{1}\cdot t_{2}=\ln t_{1}+\ln t_{2}.\]
+
+这种定义方法，直观具体，比从 $e^{t}$ 的反函数定义，在理论上更简捷。在国内外的较新的微积分教材中，已开始采用了。
+
+这样，两大类初等函数，都可以联系着面积来定义了。这种定义方法有它自己的特点和优点。
+
+还可以提出这样的问题：“面积究竟是什么？”这就导向理论上更为深刻的“公理的面积论”和“测度论”。这一方面，读者不妨一读《初等数学论丛》（2）中莫由的文章《什么是长度》，就会知道，从一个简单的问题出发，可以得到十分深刻的概念，十分有趣的结果。
+
+有这么一个童话：一个孩子得到了一个奇妙的线球，线球在地上向前滚去，留下一条细细的银线，他沿着这条闪光的银线向前走去，看到了无数奇花异草，发现了许多宝藏。在数学的花园里，也并不缺少这类线球，跟着它，可以向前走得很远，可以看到许多有趣的东西。这本小册子里谈的“面积”，也可以算是一个小小的引人入胜的奇妙线球吧！
+
+\zxswsec{练习题的提示或解答概要}
+
+\zxswsub{练习题一}
+
+\zxswerrata{8.}{原书题号误植为“8.”，应为“3.”。} 注意 $n=3$ 时的特例：
+
+\zxswfig{0.6}{figures/p0108_239_356.png}{（第 3 题图）}
+
+\zxswsub{练习题二}
+
+1. 将 $a=\dfrac{2\triangle}{h_{a}}$，$b=\dfrac{2\triangle}{h_{b}}$，$c=\dfrac{2\triangle}{h_{c}}$ 代入海伦公式，得
+\[\begin{aligned}
+\triangle^{2}={}&\triangle^{4}\left(\frac{1}{h_{a}}+\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)\left(-\frac{1}{h_{a}}+\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)\\
+&\left(\frac{1}{h_{a}}-\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)\left(\frac{1}{h_{a}}+\frac{1}{h_{b}}-\frac{1}{h_{c}}\right).
+\end{aligned}\]
+求出 $\triangle$，再求 $a$、$b$、$c$。
+
+3. 由 $\triangle=\frac{1}{2}ab\sin C=\frac{1}{2}bc\sin A$ 解出
+\[c=\frac{a\sin C}{\sin A}=\frac{a\sin C}{\sin(B+C)},\]
+\[\therefore\quad \triangle=\frac{1}{2}ac\sin B=\frac{1}{2}a^{2}\cdot\frac{\sin B\sin C}{\sin(B+C)}.\]
+
+\zxswsub{练习题三}
+
+2. 如图，有
+\[\triangle ACQ-\triangle BPQ=\triangle ACC^{*}-\triangle ABC^{*}-\triangle CPC^{*}+\triangle BPC^{*},\]
+再用面积公式 $\triangle ACC^{*}=\frac{1}{2}AC^{*}\cdot CC^{*}\sin C^{*}$ 等代入。
+
+\zxswfig{0.42}{figures/p0109_367_270.png}{（第 2 题图）}
+
+\zxswsub{练习题四}
+
+2. 利用例 3 的结果，在 $\triangle ABC$ 中，令 $A=2\alpha$，$B=2\beta$，$A$、$B$ 的角平分线分别为 $f_{A}$、$f_{B}$，当 $b\leqslant a$ 时，$\cos\alpha\leqslant\cos\beta$，
+\[\therefore\quad f_{A}=\frac{2bc\cos\alpha}{b+c}=\frac{2\cos\alpha}{\frac{1}{c}+\frac{1}{b}}\leqslant\frac{2\cos\beta}{\frac{1}{c}+\frac{1}{a}}=f_{B}.\]
+
+3. 注意到：$\dfrac{b}{c}=\dfrac{\triangle\mathrm{II}}{\triangle\mathrm{I}}$。
+
+4. 在例 5 的方程（1）、（2）、（3）、（4）中，（4）变为
+\[\frac{\sin(\alpha+\beta)}{c}=\frac{\sin\beta}{a}.\]
+（因 $\angle LKA=180^{\circ}-\angle KAC$）所以最后的结果成为 $\frac{2}{l}-\frac{1}{f}=0$，即 $l=2f$。
+
+5. 仿例 5 的方法，以点 $A$ 为视点。
+
+\zxswsub{练习题五}
+
+1. （1）如果 $A=A'$，$B=B'$，显然 $C=C'$，由正弦定理得
+\[\frac{a}{a'}=\frac{b}{b'}=\frac{c}{c'}=k;\]
+
+（2）如果三边成比例，则 $a=ka'$，$b=kb'$，$c=kc'$，代入余弦定理可算出 $A=A'$ 等；
+
+（3）如果 $A=A'$，而 $b=kb'$，$c=kc'$，用余弦定理算出 $a=ka'$，当 $k=1$ 时均为全等条件。
+
+\zxswerrata{8.}{原书题号误植为“8.”，应为“3.”（与图注“第 3 题图”一致）。} 如图，作 $\alpha$、$\beta$ 公共边的垂线，交 $\alpha$ 边延长线于 $C'$，对 $\triangle ADC$ 写出面积方程。
+
+\zxswfigpair{figures/p0110_159_319.png}{（第 3 题图）}{figures/p0110_502_364.png}{（第 5 题图）}
+
+5. 如图，作顶角为 $(\alpha+\beta)$ 的等腰 $\triangle ABC$，那末\footnote{原书下式第一行右端印作 $AD\cdot BD$，与第二行不符，疑为排印之误。}
+\[\begin{aligned}
+\triangle\mathrm{I}+\triangle\mathrm{II}&=AD\cdot BD\\
+&=c\sin\frac{A}{2}\cdot l\cos\angle DAE;
+\end{aligned}\]
+而 $A=\alpha+\beta$，$\angle DAE=\frac{\alpha-\beta}{2}$。另一方面，
+\[\triangle\mathrm{I}=\frac{1}{2}cl\sin\beta,\quad \triangle\mathrm{II}=\frac{1}{2}bl\sin\alpha,\]
+代入即得。
+
+6. 注意到\footnote{原书下式第二行中“$\sin^{2}A\cos^{2}A$”系 $\cos^{2}A\sin^{2}B$ 之误植。}
+\[\begin{aligned}
+\sin^{2}C&=\sin^{2}(A+B)\\
+&=\sin^{2}A\cos^{2}B+\sin^{2}A\cos^{2}A+2\sin A\sin B\cos A\cos B.
+\end{aligned}\]
+可化为
+\[\begin{aligned}
+\sin^{2}C={}&\sin^{2}A+\sin^{2}B+2\sin A\sin B(\cos A\cos B\\
+&-\sin A\sin B).
+\end{aligned}\]
+再用正弦定理及余弦和角公式即可证得。
+
+\zxswsub{练习题六}
+
+2. 用例 1 的方法，考虑比值 $\triangle AMF:\triangle AMH$。
+
+\zxswerrata{8.}{原书题号误植为“8.”，应为“3.”。} 由 $\triangle CAB=\triangle DAB$ 得 $\triangle PAD=\triangle PBC$，再注意到梯形的高为
+\[AD\sin\alpha=BC\sin\beta,\]
+对 $\triangle PAD$、$\triangle PBC$ 使用斜高公式即可证得。
+
+\zxswfig{0.34}{figures/p0111_396_384.png}{（第 3 题图）}
+
+5. 与例 4 相类似，列出面积方程
+\[S_{ABCD}-\triangle PDC=\triangle PAB+\triangle PAD+\triangle PBC.\]
+
+6. 要证明 $MN=NF$，只须证明
+\[\triangle AMC=\triangle AFC.\]
+要证明\qquad $\triangle AMC=\triangle AFC$，
+
+只须证明\qquad $AC\cdot AM\sin\alpha=AC\cdot CF\sin\angle ACF$，
+
+也就是证明\qquad $AM\sin\alpha=CF\sin(2\beta-\gamma)$。
+但 $AM=AD-DM=AD-CF\sin 2\beta=AD(1-\tg\alpha\sin 2\beta)$，$CF=DC=AD\tg\alpha$，所以归结为证明
+\[(1-\tg\alpha\sin 2\beta)\sin\alpha=\tg\alpha\sin(2\beta-\gamma).\]
+由于 $\alpha+\gamma=90^{\circ}$，$2\tg\beta=\ctg\alpha$，容易证明等式成立。
+
+7. 这一题的证法很多。用面积关系证明的一种方法是，列出 $\triangle ABC$ 面积方程
+\[\triangle ABC=2\triangle AEC+\triangle BEC,\]
+即
+\[AC^{2}\sin 2\alpha=EF\cdot BC+2hAC.\]
+这里 $h$ 为 $E$ 到 $AC$ 的距离。然后利用
+\[AC=AD\cos\alpha,\quad BC=2AC\sin\alpha=AD\sin 2\alpha,\]
+又
+\[OD=OG=OH,\]
+\[OD+\frac{OG}{\sin\alpha}=AD,\quad OE=OG\sin\alpha,\]
+利用这些关系，容易证得 $EF=h$。
+
+8. 考虑比值 $\triangle APC:\triangle BQC$。
+
+10. 证明方法同例 6。
+
+11. 这一题是例 2 的逆命题，将例 2 的证法逆推，即可证得。
+
+\zxswsub{练习题七}
+
+2. 用 $\triangle AED$、$\triangle BED$、$\triangle CED$ 的比代替线段的比。
+
+4. 注意到用比例式
+\[\frac{AP}{AD}=\frac{\triangle ABC-\triangle PBC}{\triangle ABC}\]
+等去证明。
+
+5. 用例 2 的方法证明。
+
+7. 如图，
+\[\begin{aligned}
+&\triangle ADE=\frac{1}{3}\triangle ADC,\\
+&\triangle BCH=\frac{1}{3}\triangle ABC,\\
+\therefore\quad &S_{AHCE}=\frac{2}{3}S_{ABCD}.
+\end{aligned}\]
+
+\zxswfig{0.4}{figures/p0112_579_684.png}{（第 7 题图）}
+
+又 $AG=GH$，$CF=FE$，$S_{GHFE}=\frac{1}{2}S_{AHCE}$，然后用第八节例 3 的结果，证明阴影部分面积为 $\frac{1}{3}S_{GHFE}$。
+
+8. 用以 $P$ 为顶点的各三角形面积比代替线段的比，再用面积公式代入，得证。
+
+9. 用张角关系证明。
+
+10. 由张角关系可推得 $\dfrac{1}{PA}+\dfrac{1}{PB}=\dfrac{1}{PC}+\dfrac{1}{PD}$。
+
+11. 这是例 5 的推广，证法同例 5。
+
+12. 利用 $A$ 点对 $B$、$E$、$C$ 的张角关系证明。
+
+13. 注意：$\frac{1}{2}(DC\cdot BC+AB\cdot AD)\sin\angle BAD=S_{ABCD}$ 以及 $2R\sin\angle BAD=BD$；这里 $R$ 是圆的半径。
+
+\zxswsub{练习题八}
+
+1. 利用
+\[\frac{DO}{CO}=\frac{\triangle BED}{\triangle ADE}\cdot\frac{\triangle ADE}{\triangle ABE}\cdot\frac{\triangle ABE}{\triangle BCE}.\]
+
+\zxswfig{0.34}{figures/p0113_406_566.png}{（第 1 题图）}
+
+2. 这是例 2（1）的逆命题。利用 $\triangle GAC=\triangle OAC$。可得
+\[\frac{1}{2}r\cdot AC=\frac{1}{3}\triangle ABC=\frac{r}{6}(AB+BC+CA).\]
+
+3、4. 用例 3 的方法证明。
+
+5. 这一题是练习题七第 12 题的特例。
+
+\zxswsub{练习题九}
+
+\zxswerrata{8.}{原书题号误植为“8.”，应为“3.”（与图注“第 3 题图”一致）。} 分别作出 $T$ 在圆内、圆外两种情形的图（1）、（2）。
+
+\zxswfigpair{figures/p0114_159_200.png}{（1）}{figures/p0114_473_186.png}{（2）}
+\begin{center}{\fontsize{7.5bp}{10bp}\selectfont （第 3 题图）}\end{center}
+
+连结 $AT$、$BT$ 分别交圆周于 $D$、$E$。又设圆心为 $O$。连结 $OT$ 交圆周于 $M$、$N$。由于 $A$、$P$、$T$、$S$ 共圆，
+\[\therefore\quad \angle PST=\angle TAP.\]
+又因为 $B$、$S$、$T$、$Q$ 共圆，所以
+\[\angle QST=\angle TBQ.\]
+此外，显然有
+\[\angle PAT=\angle CBD,\]
+\[\therefore\quad \angle PSQ=\angle EBD.\]
+\[\begin{aligned}
+\therefore\quad \triangle QPS&=\frac{1}{2}PS\cdot QS\cdot\sin\angle PSQ\\
+&=\frac{1}{2}PS\cdot QS\cdot\sin\angle EBD.
+\end{aligned}\]
+又因为 $AT$、$BT$ 分别是 $APTS$、$BSTQ$ 外接圆的直径，
+\[\therefore\quad PS=AT\sin A,\quad QS=BT\sin B.\]
+又因为 $\angle BDA=\angle C$，在 $\triangle BTD$ 中用正弦定理得
+\[\frac{BT}{DT}=\frac{\sin D}{\sin\angle TBD}=\frac{\sin C}{\sin\angle DBE},\]
+\[\therefore\quad \triangle QPS=\frac{1}{2}AT\cdot DT\cdot\sin A\cdot\sin B\cdot\sin C.\]
+由圆幂定理，得
+\[AT\cdot DT=MT\cdot NT=\pm(R^{2}-d^{2})=|R^{2}-d^{2}|,\]
+\[\therefore\quad \triangle QPS=\frac{1}{2}|R^{2}-d^{2}|\sin A\sin B\sin C.\]
+
+4. 证明 $S_{ABCD}=\triangle ABE+\triangle BCE+\triangle DAE$。
+
+5. 以下只讨论如图所示的这种情形，其它情形读者自己讨论。由于 $M$ 是 $AC$ 的中点，$N$ 是 $BD$ 的中点，
+\[\begin{aligned}
+\therefore\quad 2\triangle ANM&=\triangle ANC\\
+&=\triangle AND+\triangle CDN-\triangle ACD\\
+&=\frac{S}{2}-\triangle ACD,
+\end{aligned}\tag{1}\]
+这里 $S=S_{ABCD}$。
+
+\zxswfig{0.42}{figures/p0115_574_337.png}{（第 5 题图）}
+
+设 $\odot O$ 的半径为 $r$，那末
+\[\begin{aligned}
+2\triangle AOM&=\triangle AOC=\triangle AOD+\triangle OCD-\triangle ACD\\
+&=\frac{r}{2}(AD+DC)-\triangle ACD.
+\end{aligned}\tag{2}\]
+
+另一方面，
+\[\begin{aligned}
+2\triangle ANO&=2(\triangle AND-\triangle AOD-\triangle OND)\\
+&=2\triangle AND-2\triangle AOD-(\triangle OBC+\triangle OCD-\triangle BCD)\\
+&=2\triangle AND-r\cdot AD-\frac{r}{2}(BC+CD)+\triangle BCD\\
+&=\triangle ABD-\frac{r}{2}(2AD+BC+CD)+\triangle BCD\\
+&=S-\frac{r}{2}(2AD+BC+CD),
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\quad 2(\triangle ANO+\triangle AOM)&=S-\frac{r}{2}(AD+BC)-\triangle ACD\\
+&=\frac{S}{2}-\triangle ACD=2\triangle ANM.
+\end{aligned}\]
+（上面最后一步用到外切四边形性质：$AB+CD=BC+DA$）。
+
+6. 证明
+\[\triangle AFH+\triangle AHC=\triangle AFC.\]
+这里 $D$、$E$、$F$ 分别为 $a$、$b$、$c$ 三边上的垂足，而 $H$ 为 $AD$、$BE$ 的交点。利用
+\[FA:FB=\tg\angle FCA:\tg\angle FCB,\]
+$\angle FCA=\angle FBE$ 及本节例 5 的方法容易证得。
+
+\zxswfig{0.35}{figures/p0116_582_237.png}{（第 6 题图）}
+
+\zxswsub{练习题十}
+
+1. 方法同例 2。
+
+2. 方法同例 4。
+
+\zxswerrata{8.}{原书题号误植为“8.”，应为“3.”（与图注“第 3 题图”一致）。} 利用面积关系\footnote{原书下式右端多印了系数“$2$”，末项应为 $\triangle OBC$（四边形 $ABCD$ 由 $\triangle OAB$、$\triangle OBC$、$\triangle OCD$ 组成）。}
+\[S_{ABCD}=\triangle OAB+\triangle OCD+2\triangle OBC,\]
+令 $\angle DAB=\alpha$，$\cos\alpha=x$，那末 $AD=\dfrac{5}{\sin\alpha}$，$DC=AB-2AD\cos\alpha$。利用这些等式列出 $x$ 所满足的方程即可求得。
+
+\zxswfig{0.3}{figures/p0116_595_486.png}{（第 3 题图）}
+
+4. 利用练习题八第 1 题的结果，求得 $AR:RD=3:4$。于是 $AR=\frac{3}{7}AD$，因而
+\[\triangle ABR=\frac{3}{7}\triangle ABD=\frac{3}{7}\cdot\frac{2}{3}\cdot\triangle ABC,\]
+同理
+\[\triangle BCP=\triangle CAQ=\frac{2}{7}\triangle ABC.\]
+再从 $\triangle PQR=\triangle ABC-\triangle ABR-\triangle BCP-\triangle CAQ$ 即可求得。
+
+5. 这是第 4 题的推广，证法同上。
+
+6. 由
+\[\triangle APD=\frac{1}{2}AP\cdot AD\sin\angle PAD,\]
+\[\triangle APB=\frac{1}{2}AP\cdot AB\sin\angle PAB,\]
+相比，得
+\[\frac{PD}{PB}=\frac{\triangle APD}{\triangle APB}=\frac{AD\sin\angle PAD}{AB\sin\angle PAB}=2\tg\angle PAD,\]
+同理 $\frac{PD}{PB}=\frac{1}{2}\tg\angle PCD$，设 $\frac{PD}{PB}=x$，
+\[\begin{aligned}
+\therefore\quad \tg(\angle PAD+\angle PCD)&=\ctg\angle APC\\
+&=\frac{\frac{1}{2}x+2x}{1-x^{2}}=\frac{5}{3},
+\end{aligned}\]
+解得 $x=\frac{1}{2}$，即 $PD=BD=\sqrt{5}$。\footnote{原书此处有误：由 $x=\frac{PD}{PB}=\frac{1}{2}$ 及 $BD=\sqrt{AB^{2}+AD^{2}}=\sqrt{5}$，应为 $PD=\frac{1}{3}BD=\frac{\sqrt{5}}{3}$。}
+
+\zxswfigpair{figures/p0117_242_586.png}{（第 6 题图）}{figures/p0117_617_590.png}{（第 7 题图）}
+
+7. 利用
+\[\triangle\mathrm{I}=\triangle\mathrm{II}=\frac{AO}{OC}\triangle BOC=pq,\]
+得 $S_{ABCD}=(p+q)^{2}$。
+
+8. 用第 63 页导出欧拉公式的方法证明。
+
+\zxswsub{练习题十一}
+
+1. 以 $G$ 为视点，分别对 $B$、$E$、$N$ 及 $C$、$F$、$M$ 用张角关系，得
+\[\frac{\sin(\alpha+\beta)}{EG}=\frac{\sin\alpha}{BG}+\frac{\sin\beta}{NG},\]
+\[\frac{\sin(\alpha+\beta)}{FG}=\frac{\sin\alpha}{MG}+\frac{\sin\beta}{CG}.\]
+两式相比，即可证得所要的不等式。
+
+\zxswfigpair{figures/p0118_143_303.png}{（第 1 题图）}{figures/p0118_497_325.png}{（第 2 题图）}
+
+2. 设四面体四个面的面积为 $a$、$b$、$c$、$d$，各二面角分别为 $\widehat{a,b}$、$\widehat{a,c}$、$\widehat{a,d}$、$\widehat{b,c}$、$\widehat{b,d}$、$\widehat{c,d}$。由投影可知
+\[b\cos\widehat{a,b}+c\cos\widehat{a,c}+d\cos\widehat{a,d}=a,\]
+\[\therefore\quad bcd\cos\widehat{a,b}\cdot\cos\widehat{a,c}\cos\widehat{a,d}\leqslant\frac{a^{3}}{27}.\]
+再写出类似的另外三个不等式，连乘即得。
+
+3. 用某些三角形面积表示图中 $\sin\alpha$、$\sin\beta$、$\sin\gamma$，即可证得。
+
+\zxswfigpair{figures/p0118_194_741.png}{（1）}{figures/p0118_486_737.png}{（2）}
+\begin{center}{\fontsize{7.5bp}{10bp}\selectfont （第 3 题图）}\end{center}
+
+4. 注意 $PD+PE+PF$ 为 $\triangle ABC$ 的高，并利用斜高公式证明。
+
+\zxswfig{0.38}{figures/p0119_406_117.png}{（第 5 题图）}
+
+5. 作 $\triangle ABC$ 的外接圆 $\odot O$，直线 $PC$ 交 $\odot O$ 于 $Q$。作直径 $QC'$，过 $Q$ 作直线交直线 $C'B$ 于 $A'$，交直线 $C'A$ 于 $B'$，并使 $\angle A'=\angle B'=60^{\circ}$。那末 $QB\perp A'C'$，$QA\perp B'C'$，由上面第 4 题的结论知
+\[PA+PB+PQ\geqslant QA+QB.\]
+另一方面，由 $\angle A'=\angle B'=\angle AC'C$，所以 $C'C\parallel A'B'$，$CQ$ 为 $\triangle A'B'C'$ 在 $A'B'$ 边上的高。由练习题八第 3 题结论知 $QA+QB=QC$。
+\[\therefore\quad PA+PB+PQ\geqslant QC.\]
+即
+\[PA+PB\geqslant QC-QP=PC.\]
+当 $P$、$Q$ 重合时，等式成立。即点 $P$ 在 $\overset{\frown}{AB}$ 上时等式成立。
+
+6. 注意：$\triangle ABO:\triangle ADO=\triangle BCO:\triangle CDO$。
+
+8. 直接用海伦公式，或利用
+\[\triangle ABC=\frac{1}{2}ab\sin C=\frac{1}{2}bc\sin A=\frac{1}{2}ca\sin B,\]
+及平均不等式证明。
+
+9. 用类似于例 4 的方法。先列出三个等式，再连乘，转化为所要证的不等式
+
+10. 如图，当 $a_{1}+a_{2}+a_{3}\leqslant 100$ 时，对角线上的那些小正方形不可能把阴影部分填满。为证实这个结论，只要把所有的小正方形向上平移到靠上边线处，就很清楚了。
+
+\zxswfig{0.36}{figures/loc_p0120_279_088.png}{（第 10 题图）}
+
+11. 利用 $\frac{1}{2}r(a+b+c)=\triangle=\dfrac{abc}{4R}$，$a=2R\sin A$，$b=2R\sin B$，$c=2R\sin C$ 及平均不等式证明。
+
+12. 所要证的不等式等价于 $\sin^{2}A+\sin^{2}B+\sin^{2}C\leqslant\dfrac{9}{4}$。此式等价于
+\[\sin(2A-90^{\circ})+\sin(2B-90^{\circ})+\sin(2C-90^{\circ})\leqslant\frac{3}{2}.\]
+% <<<PART_END>>>

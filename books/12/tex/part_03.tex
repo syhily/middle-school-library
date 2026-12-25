@@ -1,0 +1,563 @@
+% <<<PART_START>>> book=11 part=part_03 pdf=62-86
+
+8. 已知 $\alpha$ 是锐角，$n \in N$、$n>2$，求证：
+\[\sin^{n}\alpha + \cos^{n}\alpha < 1.\]
+
+9. 已知 $a$、$b$、$c$ 是正数，求证：
+\[a^{5}+b^{5}+c^{5} \geqslant abc(a^{2}+b^{2}+c^{2}).\]
+
+10. 求证：
+\[\begin{aligned}
+&(x^{3}+y^{3}+z^{3})^{3}\\
+\geqslant\;&(x+y+z)^{2}(x^{2}+y^{2}+z^{2}-xy-yz-zx)^{2}.
+\end{aligned}\]
+其中 $x$、$y$、$z \in R$.
+
+11. 已知 $x$、$y$ 是正数，$0<\alpha<\beta$. 求证：
+\[(x^{\beta}+y^{\beta})^{\alpha} < (x^{\alpha}+y^{\alpha})^{\beta}.\]
+
+12. 已知 $A$、$B$、$C$、$D$ 都是 $(0,\pi)$ 内的角，且其中任意两角之和都小于 $\pi$. 求证：
+\[\begin{aligned}
+&\text{(1)}\quad \frac{\cos A+\cos B}{2} \leqslant \cos\frac{A+B}{2};\\
+&\text{(2)}\quad \frac{\cos A+\cos B+\cos C+\cos D}{4}\\
+&\qquad \leqslant \cos\frac{A+B+C+D}{4};\\
+&\text{(3)}\quad \frac{\cos A+\cos B+\cos C}{3} \leqslant \cos\frac{A+B+C}{3}.
+\end{aligned}\]
+
+13. 求证：在 $\triangle ABC$ 中，
+\[\begin{aligned}
+&\text{(1)}\quad \cos A+\cos B+\cos C \leqslant \frac{3}{2};\\
+&\text{(2)}\quad \cos A \cdot \cos B \cdot \cos C \leqslant \frac{1}{8}.
+\end{aligned}\]
+
+\zxswsec{四、利用函数的有关性质证明不等式}
+
+证明不等式问题，也可以从函数的观点来考察. 不等式两边一般总是由解析式构成的，如果把两边的解析式作为两个函数 $f(x)$ 和 $g(x)$，那么证明 $f(x)>g(x)\ (f(x)<g(x))$ 的问题就是要证明对变量 $x$ 的一切可取值函数 $f(x)-g(x)$ 恒为正值（负值）；如果要证的不等式的两边是同类型的解析式，就可根据函数 $f(x)$ 的增减性设法证明对变量的不同值有 $f(x_{2}) \vee f(x_{1})$\footnote{“$\vee$”表示“$>$”或“$<$”.}.
+
+\zxswsub{1\quad 利用二次函数判别式证明不等式}
+
+二次函数 $y=ax^{2}+bx+c\ (a \neq 0)$ 的判别式
+\[\Delta = b^{2}-4ac\]
+对二次函数的函数值变化情形起着决定性的作用. 当 $\Delta<0$，并且 $a>0$ 时，函数 $f(x)$ 恒为正值，即 $f(x)>0$；当 $\Delta<0$，并且 $a<0$ 时，函数 $f(x)$ 恒为负值，即 $f(x)<0$. 从这点出发，如果要证的不等式是二次式，常可用它的判别式来证明不等式. 类似地，有时也可用二次方程的判别式来证明不等式.
+
+\textbf{[例 1]}\quad 若 $x$ 是实数，求证 $\dfrac{1}{3} \leqslant \dfrac{x^{2}-x+1}{x^{2}+x+1} \leqslant 3$.
+
+\textbf{分析}\quad 设 $y=\dfrac{x^{2}-x+1}{x^{2}+x+1}$，即求证 $\dfrac{1}{3} \leqslant y \leqslant 3$. 去分母后可得一个关于 $x$ 的二次方程. 由于 $x$ 必须取实数值，所以可从方程的判别式去讨论，找出 $y$ 的取值范围.
+
+\textbf{证明}\quad 设 $y=\dfrac{x^{2}-x+1}{x^{2}+x+1}$，
+
+去分母，得
+\[x^{2}-x+1 = yx^{2}+yx+y.\]
+\[\therefore\ (y-1)x^{2}+(y+1)x+y-1 = 0.\]
+
+根据题意，要求的是 $y$ 的值域，因为对于函数值域中的每一个 $y$，都由相应的自变量 $x$（可能不止一个）通过函数的对应法则得到. 所以当 $y$ 在值域中取值时，应存在与之对应的自变量的值，因此上面这个方程应该有实数解. 因而可从方程有实根的条件，求出 $y$ 的取值必须满足的必要条件.
+
+$\because$ 关于 $x$ 的方程 $(y-1)x^{2}+(y+1)x+y-1=0$，在 $y \neq 1$ 时有实根的充要条件是 $\Delta \geqslant 0$，即
+\[\Delta = (y+1)^{2}-4(y-1)^{2} \geqslant 0,\quad (y \neq 1)\]
+化简，得
+\[-3y^{2}+10y-3 \geqslant 0,\]
+解得
+\[\frac{1}{3} \leqslant y \leqslant 3.\]
+
+而当 $y=1$ 时，有 $x=0$，显然仍满足 $\dfrac{1}{3} \leqslant y \leqslant 3$.
+
+\[\therefore\ \frac{1}{3} \leqslant y \leqslant 3,\]
+即 $\dfrac{1}{3} \leqslant \dfrac{x^{2}-x+1}{x^{2}+x+1} \leqslant 3$ 成立.
+
+关于用判别式 $\Delta \geqslant 0$ 的方法求函数值域的问题，这里再详细地分析一下所得结果的取舍问题.
+
+(1) 若 $y=\dfrac{f(x)}{g(x)}$ 是既约分式，$f(x)$ 和 $g(x)$ 都是 $x$ 的不超过二次的代数整式，且其中至少有一个二次式. 将原式化为 $y \cdot g(x)=f(x)$，这个式子可看作 $x$ 的二次方程. 这时由 $\Delta \geqslant 0$ 求得 $y$ 的取值范围必须有个条件，就是二次项系数不等于 $0$，否则就不是二次方程，也就不存在判别式了. 在这样的条件下求出的 $y$ 的取值范围就是函数 $y$ 的值域. 这是因为对这范围内的每一个值 $y_{0}$，方程 $y_{0} \cdot g(x)=f(x)$ 有实数解 $x_{0}$（可能不止一个），而且 $g(x_{0}) \neq 0$（否则若 $g(x_{0})=0$，必有 $f(x_{0})=0$，说明整式 $g(x)$、$f(x)$ 有公因式 $(x-x_{0})$，与假设 $\dfrac{f(x)}{g(x)}$ 是既约分式矛盾）. 所以这个实数解 $x_{0}$ 也就是 $y=\dfrac{f(x)}{g(x)}$ 的解，所以 $y_{0}=\dfrac{f(x_{0})}{g(x_{0})}$ 成立，说明 $y_{0}$ 必在 $y$ 的值域中. 相反，使 $\Delta<0$ 的 $y$ 值，由于没有对应的 $x$ 的实数值，必不属于 $y$ 的值域，所以由 $\Delta \geqslant 0$ 求出的 $y$ 的取值范围就是函数 $y$ 的值域.
+
+如果少了“二次项系数不等于 $0$”的条件，就有可能在求出 $y$ 的取值范围内包含有不属于函数值域的值. 下面试举一例.
+
+研究函数
+\[y = \frac{x^{2}-1}{x^{2}+1},\]
+去分母，得
+\[yx^{2}+y = x^{2}-1.\]
+\[(y-1)x^{2}+y+1 = 0.\]
+由 $x$ 必须取实数，得
+\[\Delta = 0-4(y-1)(y+1) \geqslant 0.\]
+即
+\[y^{2}-1 \leqslant 0,\]
+解得
+\[-1 \leqslant y \leqslant 1.\]
+但
+\[y = \frac{x^{2}-1}{x^{2}+1} = 1-\frac{2}{x^{2}+1} \neq 1.\]
+可见这种解法多出了 $y=1$ 这个值. 如果事先加上二次项系数不等于 $0$ 的条件，即 $y-1 \neq 0$、$y \neq 1$，就可得出正确的函数值域：$-1 \leqslant y<1$.
+
+(2) 若从 $y=\dfrac{f(x)}{g(x)}$ 所得的方程 $y \cdot g(x)=f(x)$ 是 $x$ 的双二次方程，那么这时 $\Delta \geqslant 0$ 已不是方程有实数解的充要条件（实际上 $\Delta \geqslant 0$ 是 $x^{2}$ 的二次方程有实数解的充要条件），而只是方程有实数解的必要条件，这样求出的 $y$ 的取值范围就有可能比 $y$ 的值域扩大了. 下面也举一例说明.
+
+研究函数 $y=\dfrac{4x^{4}+4x^{2}+1}{x^{2}+1}$.
+
+去分母，得
+\[yx^{2}+y = 4x^{4}+4x^{2}+1,\]
+\[4x^{4}+(4-y)x^{2}+1-y = 0.\]
+由 $\Delta \geqslant 0$，得
+\[(4-y)^{2}-16(1-y) \geqslant 0,\]
+\[y^{2}+8y \geqslant 0.\]
+解得 $y \leqslant -8$ 或 $y \geqslant 0$.
+
+显然在实数范围内 $y$ 不可能取负值，而 $y=0$ 也不可能（$y$ 的分子是 $4x^{4}+4x^{2}+1 \geqslant 1$），若将 $y=0$ 代入，解得 $x^{2}=-\dfrac{1}{2}$，这在实数范围内无解.
+
+因此上面求出的 $y \leqslant -8$ 或 $y \geqslant 0$ 不是 $y$ 的值域.
+
+用求导的方法可求出 $y=\dfrac{4x^{4}+4x^{2}+1}{x^{2}+1}$ 的极小值是 $1$，它的值域是 $y \geqslant 1$，可见上面求出的 $y$ 值范围已比函数的值域扩大了.
+
+\textbf{[例 2]}\quad 已知 $A$、$B$、$C$ 是 $\triangle ABC$ 的三个内角，$x$、$y$、$z$ 是实数.
+
+求证：$x^{2}+y^{2}+z^{2}$
+\[\geqslant 2xy\cos C + 2yz\cos A + 2zx\cos B.\]
+
+\textbf{分析}\quad 这里有三个变量 $x$、$y$、$z$，还有三个角 $A$、$B$、$C$ 也是可变的. 但从某一变量（如 $x$）来说，出现的仍旧是它的二次三项式（此时将其它变量看成它的系数），这样就可把原不等式的证明转化为证明一个二次三项式恒取正值，本题就可以利用它的判别式来进行证明.
+
+\textbf{证明}\quad
+\[\begin{aligned}
+&x^{2}+y^{2}+z^{2}-(2xy\cos C+2yz\cos A+2zx\cos B)\\
+=\;&x^{2}-2x(y\cos C+z\cos B)+y^{2}+z^{2}-2yz\cos A.
+\end{aligned}\]
+
+它的判别式是
+\[\begin{aligned}
+\Delta =\;&4(y\cos C+z\cos B)^{2}-4(y^{2}+z^{2}-2yz\cos A)\\
+=\;&4[y^{2}\cos^{2}C+2yz\cos B\cos C+z^{2}\cos^{2}B-y^{2}\\
+&-z^{2}+2yz\cos A]\\
+=\;&4[y^{2}(\cos^{2}C-1)+z^{2}(\cos^{2}B-1)\\
+&+2yz(\cos B\cos C-\cos(B+C))]\\
+=\;&4[-y^{2}\sin^{2}C-z^{2}\sin^{2}B+2yz(\cos B\cos C\\
+&-\cos B\cos C+\sin B\sin C)]\\
+=\;&-4[y^{2}\sin^{2}C-2yz\sin B\sin C+z^{2}\sin^{2}B]\\
+=\;&-4(y\sin C-z\sin B)^{2} \leqslant 0.
+\end{aligned}\]
+
+而二次三项式的二次项系数为 $1$，大于 $0$.
+
+$\therefore$ 二次三项式恒取正值或 $0$（当 $\Delta=0$ 时，它的值可能为 $0$）.
+
+即 $x^{2}-2x(y\cos C+z\cos B)+y^{2}+z^{2}-2yz\cos A \geqslant 0$.
+
+$\therefore\ x^{2}+y^{2}+z^{2}$
+\[\geqslant 2xy\cos C+2yz\cos A+2zx\cos B.\]
+
+（本题也可用凑配的方法去证明，但不如这个方法简便.）
+
+上面两例说明了判别式的两种不同用法：一种是从二次方程有实数根的充要条件 $\Delta \geqslant 0$，找出所含字母的取值范围，从而证得不等关系式成立；另一种是判断出判别式小于 $0$，从而得出二次函数恒取正（或负）值，并由此证得不等关系式成立.
+
+对于比较复杂一点的题目，有时还需要根据题目的条件，设法构造出一个适当的二次三项式，然后应用上面这种方法证明.
+
+\textbf{[例 3]}\quad 若 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$，$b_{1}$、$b_{2}$、$\cdots$、$b_{n}$ 都是实数.
+
+求证：$(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}$
+\[\leqslant (a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}).\]
+
+\textbf{分析}\quad 这个不等式两边的解析式分别为四次式，而把它变形为
+\[\begin{aligned}
+&(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\\
+-&(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}) \leqslant 0,
+\end{aligned}\]
+那么不等式的左边正好出现类似于 $b^{2}-4ac$ 的形式. 由此想到，如果使它成为某一个二次三项式的判别式，就需要设法构造出一个二次三项式，上述要求就转化为证明二次三项式当二次项系数为正值时的判别式恒小于或等于零，这只要证明二次三项式的值恒为正值或零就可以了.
+
+\textbf{证明}\quad 作变量 $x$ 为实数的二次三项式
+\[\begin{aligned}
+f(x) =\;&(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})x^{2}\\
+&+2(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})x\\
+&+(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}).
+\end{aligned}\]
+\[\begin{aligned}
+\because\ f(x) =\;&(a_{1}^{2}x^{2}+2a_{1}b_{1}x+b_{1}^{2})\\
+&+(a_{2}^{2}x^{2}+2a_{2}b_{2}x+b_{2}^{2})+\cdots\\
+&+(a_{n}^{2}x^{2}+2a_{n}b_{n}x+b_{n}^{2})\\
+=\;&(a_{1}x+b_{1})^{2}+(a_{2}x+b_{2})^{2}+\cdots\\
+&+(a_{n}x+b_{n})^{2} \geqslant 0,
+\end{aligned}\]
+即二次三项式只能取正值或 $0$，
+（当 $\dfrac{b_{1}}{a_{1}}=\dfrac{b_{2}}{a_{2}}=\cdots=\dfrac{b_{n}}{a_{n}}$ 时，有两相等实根 $x_{1,2}=-\dfrac{b_{n}}{a_{n}}$，这时等号成立.）
+
+这里 $a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2} \neq 0$，可知，$a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}>0$，
+$\therefore$ 二次三项式的判别式 $\Delta \leqslant 0$，即
+\[\begin{aligned}
+&4(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\\
+&-4(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}) \leqslant 0.
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\ &(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2}\\
+\leqslant\;&(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2}).
+\end{aligned}\]
+
+这个不等式称为柯西-布尼亚柯夫斯基不等式，利用它可以证明许多其它的不等式，我们将在最后一节中再介绍.
+
+\zxswsub{2\quad 利用函数的增减性证明不等式}
+
+\textbf{[例 1]}\quad 求证：
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n} \leqslant \frac{1}{\sqrt{3n+1}}.\]
+（当 $n=1$ 时，等号成立.）
+
+这一题是前面第三节第 1 小点例 4 中的推广和加强后的不等式.
+
+\textbf{分析}\quad 不等式可变形为
+\[\frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n}\cdot\sqrt{3n+1} \leqslant 1.\]
+设
+\[a_{n} = \frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n}\cdot\sqrt{3n+1},\]
+则 $a_{1}=\dfrac{1}{2}\cdot\sqrt{3\cdot 1+1}=1$,
+\[a_{2} = \frac{1}{2}\cdot\frac{3}{4}\cdot\sqrt{3\cdot 2+1} = \frac{3\sqrt{7}}{8} < 1 = a_{1},\]
+\[\begin{aligned}
+a_{3} &= \frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdot\sqrt{3\cdot 3+1} = \frac{15\sqrt{10}}{48} = \frac{5\sqrt{10}}{16}\\
+&\because\ a_{3}^{2} < a_{2}^{2},\quad \text{即}\quad a_{3} < a_{2}.
+\end{aligned}\]
+
+若能证明 $\{a_{n}\}$ 是递减数列，由 $a_{1}=1$，即可知
+\[a_{n} < a_{1}=1\quad (n \geqslant 2),\]
+问题就转化为对 $\{a_{n}\}$ 的增减性的讨论.
+
+\textbf{证明}\quad 设 $a_{n}=\dfrac{1}{2}\cdot\dfrac{3}{4}\cdot\dfrac{5}{6}\cdots\cdots\dfrac{2n-1}{2n}\cdot\sqrt{3n+1}$，则
+\[a_{n+1} = \frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n}\cdot\frac{2n+1}{2n+2}\cdot\sqrt{3(n+1)+1}.\]
+\[\frac{a_{n+1}}{a_{n}} = \frac{(2n+1)\cdot\sqrt{3n+4}}{(2n+2)\cdot\sqrt{3n+1}},\]
+平方，得
+\[\frac{a_{n+1}^{2}}{a_{n}^{2}} = \frac{(2n+1)^{2}\cdot(3n+4)}{(2n+2)^{2}\cdot(3n+1)} = \frac{12n^{3}+28n^{2}+19n+4}{12n^{3}+28n^{2}+20n+4}.\]
+显然
+\[\frac{a_{n+1}^{2}}{a_{n}^{2}} < 1.\]
+而 $a_{n}$、$a_{n+1}$ 都是正数项，
+\[\therefore\ \frac{a_{n+1}}{a_{n}} < 1,\quad \text{即}\quad a_{n+1} < a_{n}.\]
+$\therefore\ \{a_{n}\}$ 为递减数列.
+
+又
+\[a_{n} < a_{1}=1\quad (n \geqslant 2),\]
+即 $\dfrac{1}{2}\cdot\dfrac{3}{4}\cdot\dfrac{5}{6}\cdots\cdots\dfrac{2n-1}{2n}\cdot\sqrt{3n+1} \leqslant 1\ (n \geqslant 1)$.
+\[\therefore\ \frac{1}{2}\cdot\frac{3}{4}\cdot\frac{5}{6}\cdots\cdots\frac{2n-1}{2n} \leqslant \frac{1}{\sqrt{3n+1}}.\]
+
+本题中函数（数列）的增减性须加以证明，才能用来证明不等式. 对一些初等函数来说，它们的增减性一般已有了明确的结论，就可直接将它应用于有关不等式的证明. 下面分别对指数函数、对数函数和三角函数的增减性应用于不等式证明举些例子.
+
+\textbf{[例 2]}\quad 求证：$\dfrac{2}{5} < \log_{5}2 < \dfrac{4}{9}$.
+
+\textbf{分析}\quad 对数函数在底数为 $5$ 时是增函数，只要把 $\dfrac{2}{5}$、$\dfrac{4}{9}$ 化为以 $5$ 为底的对数，就可利用这一性质加以证明了.
+
+\[\because\ \frac{2}{5} = \log_{5}5^{\frac{2}{5}},\]
+$\therefore$ 只要证明 $5^{\frac{2}{5}}<2$ 即可.
+
+\textbf{证明}\quad $\because\ 5^{2}<2^{5}$，$\therefore\ 5^{\frac{2}{5}}<2$.
+\[\therefore\ \log_{5}5^{\frac{2}{5}} < \log_{5}2,\]
+即
+\[\frac{2}{5} < \log_{5}2.\]
+
+同理可证
+\[\log_{5}2 < \frac{4}{9}.\]
+\[\because\ 5^{4}>2^{9},\quad \therefore\ 5^{\frac{4}{9}}>2.\]
+\[\therefore\ \log_{5}5^{\frac{4}{9}} > \log_{5}2,\]
+即
+\[\frac{4}{9} > \log_{5}2,\]
+\[\therefore\ \frac{2}{5} < \log_{5}2 < \frac{4}{9}.\]
+
+\textbf{[例 3]}\quad 已知 $a$、$b$、$c$ 是正数.
+
+求证：(1) $a^{a}b^{b} \geqslant a^{b}b^{a}$；
+(2) $a^{a}b^{b}c^{c} \geqslant (abc)^{\frac{a+b+c}{3}}$.
+
+(1) \textbf{分析}\quad 两边都是指数运算，用相除比较法可转化为
+\[\frac{a^{a}b^{b}}{a^{b}b^{a}} = \frac{a^{a-b}}{b^{a-b}} = \left(\frac{a}{b}\right)^{a-b},\]
+然后对这个式子的取值问题进行讨论.
+
+\textbf{证明}\quad $\dfrac{a^{a}b^{b}}{a^{b}b^{a}} = \left(\dfrac{a}{b}\right)^{a-b}$,
+
+i) 若 $a>b>0$，则
+\[\frac{a}{b} > 1,\quad a-b > 0.\]
+$\because\ \dfrac{a}{b}>1$，$\left(\dfrac{a}{b}\right)^{x}$ 是增函数，
+\[\therefore\ \left(\frac{a}{b}\right)^{a-b} > \left(\frac{a}{b}\right)^{0} = 1.\]
+
+ii) 若 $a=b>0$，则
+\[\frac{a}{b}=1,\quad a-b=0.\]
+\[\therefore\ \left(\frac{a}{b}\right)^{a-b} = 1^{0} = 1.\]
+
+iii) 若 $0<a<b$，则
+\[0<\frac{a}{b}<1,\quad a-b<0.\]
+$\because\ 0<\dfrac{a}{b}<1$，$\left(\dfrac{a}{b}\right)^{x}$ 是减函数.
+仍有
+\[\left(\frac{a}{b}\right)^{a-b} > \left(\frac{a}{b}\right)^{0} = 1.\]
+归纳上述三种情形总是有
+\[\frac{a^{a}b^{b}}{a^{b}b^{a}} \geqslant 1,\]
+\[\therefore\ a^{a}b^{b} \geqslant a^{b}b^{a}.\]
+
+(2) \textbf{分析}\quad $a^{a}b^{b}c^{c} \geqslant (abc)^{\frac{a+b+c}{3}}$ 可转化为
+\[(a^{a}b^{b}c^{c})^{3} \geqslant (abc)^{a+b+c}.\]
+利用本题 (1) 的结果，设法配成 $a^{a}b^{b}c^{c}$ 就可得证了.
+
+\textbf{证明}\quad
+\[\because\ a^{a}b^{b} \geqslant a^{b}b^{a},\]
+\[\therefore\ a^{a}b^{b}c^{c} \geqslant a^{b}b^{a}c^{c},\]
+同理可得
+\[a^{a}c^{c}b^{b} \geqslant a^{c}c^{a}b^{b},\]
+\[b^{b}c^{c}a^{a} \geqslant b^{c}c^{b}a^{a},\]
+三式相乘，得
+\[(a^{a}b^{b}c^{c})^{3} \geqslant a^{b+c+a}b^{a+b+c}c^{c+a+b},\]
+\[\therefore\ a^{a}b^{b}c^{c} \geqslant (abc)^{\frac{a+b+c}{3}}.\]
+
+\textbf{[例 4]}\quad 已知 $m$、$n$ 是正整数.
+
+求证：$\dfrac{m+n}{2} \geqslant \sqrt[m+n]{m^{n}n^{m}}$.
+
+\textbf{分析}\quad 左边是和的形式而右边是积的方根，最好先把和转化成积才便于比较. 容易想到利用
+\[\frac{m+n}{2} \geqslant \sqrt{mn}\]
+来替代，只须证
+\[\sqrt{mn} \geqslant \sqrt[m+n]{m^{n}n^{m}}.\]
+这个不等式再变形为
+\[(mn)^{\frac{m+n}{2}} \geqslant m^{n}n^{m},\]
+就可用指数函数的性质了.
+
+\textbf{证明一}\quad
+\[\begin{aligned}
+\frac{(mn)^{\frac{m+n}{2}}}{m^{n}n^{m}}
+&= \frac{m^{\frac{m+n}{2}-n}}{n^{m-\frac{m+n}{2}}}
+= \frac{m^{\frac{m-n}{2}}}{n^{\frac{m-n}{2}}}\\
+&= \left(\frac{m}{n}\right)^{\frac{m-n}{2}}.
+\end{aligned}\]
+
+i) 若 $m>n>0$，则
+\[\frac{m}{n}>1,\quad \frac{m-n}{2}>0.\]
+由指数函数性质可得
+\[\left(\frac{m}{n}\right)^{\frac{m-n}{2}} > 1.\]
+
+ii) 若 $m=n$，则
+\[\left(\frac{m}{n}\right)^{\frac{m-n}{2}} = 1^{0} = 1.\]
+
+iii) 若 $0<m<n$，则
+\[\frac{m}{n}<1,\quad \frac{m-n}{2}<0.\]
+同样有
+\[\left(\frac{m}{n}\right)^{\frac{m-n}{2}} > 1.\]
+\[\therefore\ \frac{(mn)^{\frac{m+n}{2}}}{m^{n}n^{m}} \geqslant 1,\quad \text{即}\quad \sqrt{mn} \geqslant \sqrt[m+n]{m^{n}n^{m}}.\]
+\[\therefore\ \frac{m+n}{2} \geqslant \sqrt{mn} \geqslant \sqrt[m+n]{m^{n}n^{m}}.\]
+
+\textbf{证明二}\quad 将要证的式子 $(mn)^{\frac{m+n}{2}} \geqslant m^{n}n^{m}$ 两边平方，得
+\[m^{m+n}n^{m+n} \geqslant m^{2n}n^{2m}.\]
+再变形为
+\[m^{m}n^{n} \geqslant m^{n}n^{m},\]
+成为例 3 中 (1) 的结论，从而得证.
+
+\textbf{[例 5]}\quad 在锐角三角形中，求证：$\tg A \cdot \tg B > 1$.
+
+\textbf{分析}\quad 要证明 $\tg A \cdot \tg B > 1$. 只要证 $\tg A > \dfrac{1}{\tg B}$，即证明
+\[\tg A > \ctg B = \tg\left(\frac{\pi}{2}-B\right).\]
+这就需证明两点：$A$、$\dfrac{\pi}{2}-B$ 都是锐角，$A > \dfrac{\pi}{2}-B$. 然后就可利用正切函数是增函数这一性质了.
+
+\textbf{证明}\quad $\because\ \triangle ABC$ 是锐角三角形，
+\[\therefore\ 0<A,\ B,\ C<\frac{\pi}{2}.\]
+\[\therefore\ 0<\frac{\pi}{2}-B<\frac{\pi}{2},\quad A+B=\pi-C>\frac{\pi}{2}.\]
+由 $A+B>\dfrac{\pi}{2}$ 得 $\dfrac{\pi}{2}-B<A$.
+\[\therefore\ 0<\frac{\pi}{2}-B<A<\frac{\pi}{2}.\]
+$\because\ \tg\alpha$ 在 $\left(0,\dfrac{\pi}{2}\right)$ 中为增函数，
+\[\therefore\ \tg\left(\frac{\pi}{2}-B\right) < \tg A,\]
+即
+\[\ctg B < \tg A,\]
+\[\therefore\ \tg A \cdot \tg B > 1.\]
+
+\textbf{[例 6]}\quad 若 $0 \leqslant \theta \leqslant \dfrac{\pi}{2}$，求证：$\cos(\sin\theta) > \sin(\cos\theta)$.
+
+\textbf{分析}\quad 先把要证的不等式化为同名函数间的关系才能利用三角函数的增减性去证明. 原不等式可化为
+\[\sin\left(\frac{\pi}{2}-\sin\theta\right) > \sin(\cos\theta).\]
+于是要解决这问题的证明还需考虑两点：一是 $\dfrac{\pi}{2}-\sin\theta$ 和 $\cos\theta$ 的大小比较，二是这两个变量是否在同一个单调区间内，然后就可利用正弦函数的增减性证明.
+
+\textbf{证明}\quad $\because\ 0 \leqslant \theta \leqslant \dfrac{\pi}{2}$,
+\[\therefore\ 0 \leqslant \sin\theta \leqslant 1,\quad 0 \leqslant \cos\theta \leqslant 1 < \frac{\pi}{2},\]
+由 $0 \leqslant \sin\theta \leqslant 1$，得
+\[-1 \leqslant -\sin\theta \leqslant 0.\]
+两边加 $\dfrac{\pi}{2}$，得
+\[\frac{\pi}{2}-1 \leqslant \frac{\pi}{2}-\sin\theta \leqslant \frac{\pi}{2}.\]
+而 $\dfrac{\pi}{2}-1>0$，
+\[\therefore\ 0 < \frac{\pi}{2}-\sin\theta \leqslant \frac{\pi}{2}.\]
+又
+\[0 \leqslant \cos\theta < \frac{\pi}{2}.\]
+$\therefore\ \dfrac{\pi}{2}-\sin\theta$、$\cos\theta$ 都在 $\left[0,\dfrac{\pi}{2}\right]$ 内，在这个区间内，它们的正弦函数是增函数.
+
+另一方面，
+\[\begin{aligned}
+\sin\theta+\cos\theta &= \sqrt{2}\left(\frac{\sqrt{2}}{2}\sin\theta+\frac{\sqrt{2}}{2}\cos\theta\right)\\
+&= \sqrt{2}\sin\left(\frac{\pi}{4}+\theta\right) \leqslant \sqrt{2} < \frac{\pi}{2},
+\end{aligned}\]
+\[\therefore\ \cos\theta < \frac{\pi}{2}-\sin\theta.\]
+\[\sin(\cos\theta) < \sin\left(\frac{\pi}{2}-\sin\theta\right).\]
+即
+\[\sin(\cos\theta) < \cos(\sin\theta).\]
+\[\therefore\ \cos(\sin\theta) > \sin(\cos\theta).\]
+
+\textbf{[例 7]}\quad 若 $|x| \leqslant 1$，求证：
+\[\cos(\arcsin x) < \arcsin(\cos x).\]
+
+\textbf{分析}\quad $\because\ |x| \leqslant 1$，即 $-1 \leqslant x \leqslant 1$.
+\[\therefore\ -\frac{\pi}{2} \leqslant \arcsin x \leqslant \frac{\pi}{2},\]
+\[\therefore\ 0 \leqslant \cos(\arcsin x) \leqslant 1 < \frac{\pi}{2}.\]
+同理
+\[-1 \leqslant x \leqslant 1,\]
+\[\therefore\ 0 < \cos x \leqslant 1,\]
+\[\therefore\ 0 < \arcsin(\cos x) \leqslant \frac{\pi}{2}.\]
+由此可知，要证的不等式两边都是锐角（特殊值可能是 $0$ 和 $\dfrac{\pi}{2}$），因此可对两边取正弦，利用在 $\left[0,\dfrac{\pi}{2}\right]$ 内正弦函数是增函数去证明.
+
+\textbf{证明}\quad 对要证的不等式左边取正弦，得
+\[\begin{aligned}
+\sin[\cos(\arcsin x)] &= \sin[\sqrt{1-\sin^{2}(\arcsin x)}]\\
+&= \sin\sqrt{1-x^{2}}
+\end{aligned}\]
+（$\because\ -\dfrac{\pi}{2} \leqslant \arcsin x \leqslant \dfrac{\pi}{2}$，$\therefore$ 根号前取正号.）
+
+对要证的不等式右边取正弦，得
+\[\sin[\arcsin(\cos x)] = \cos x.\]
+要证原不等式成立，只要证
+\[\sin\sqrt{1-x^{2}} < \cos x.\]
+再把两边化为同名函数，并需使变量在同一单调区间，只要证
+\[\sin\sqrt{1-x^{2}} < \cos|x| = \sin\left(\frac{\pi}{2}-|x|\right).\]
+（这里取 $|x|$ 是为了使 $\dfrac{\pi}{2}-|x| \leqslant \dfrac{\pi}{2}$.）
+
+由 $|x| \leqslant 1$ 知，
+\[0 \leqslant \sqrt{1-x^{2}} \leqslant 1 < \frac{\pi}{2},\]
+又
+\[0 < \frac{\pi}{2}-|x| \leqslant \frac{\pi}{2},\]
+\[\therefore\ \sqrt{1-x^{2}},\ \frac{\pi}{2}-|x|\ \text{同在}\ \left[0,\frac{\pi}{2}\right]\ \text{内}.\]
+
+于是要证
+\[\sin\sqrt{1-x^{2}} < \sin\left(\frac{\pi}{2}-|x|\right),\]
+只要证 $\sqrt{1-x^{2}} < \dfrac{\pi}{2}-|x|$ 即可.
+
+两边平方，得
+\[1-x^{2} < \frac{\pi^{2}}{4}-\pi|x|+x^{2},\]
+即为
+\[2|x|^{2}-\pi\cdot|x|+\frac{\pi^{2}}{4}-1 > 0.\]
+问题又转化为要证明二次三项式恒取正值.
+
+$\because$ 判别式
+\[\Delta = \pi^{2}-4\cdot 2\cdot\left(\frac{\pi^{2}}{4}-1\right) = -\pi^{2}+8 < 0,\]
+\[\therefore\ 2|x|^{2}-\pi\cdot|x|+\frac{\pi^{2}}{4}-1 > 0\]
+对任意实数 $|x|$ 都成立.
+
+由过程的可逆性，得 $\sqrt{1-x^{2}} < \dfrac{\pi}{2}-|x|$ 成立. 再由变形过程每一步的等价性，即得
+\[\cos(\arcsin x) < \arcsin(\cos x).\]
+
+从以上这些例子的证明可以看出，在利用函数（特别是三角函数）增减性证明不等式时，主要从两方面考虑：一是两边变量本身的大小比较，二是两边变量同属于一个单调区间. 有时还需对不等式两边取某一适当的函数运算，再设法从上述两方面去证明. 下面我们再举一例.
+
+\textbf{[例 8]}\quad 若 $\sin^{2}\alpha+\sin^{2}\beta+\sin^{2}\gamma=1$，$\alpha$、$\beta$、$\gamma$ 为锐角.
+
+求证：$\dfrac{\pi}{2}<\alpha+\beta+\gamma<\dfrac{3\pi}{4}$.
+
+\textbf{分析}\quad 本题是证明角的大小关系的不等式，仍然需从三角函数的大小关系和函数的增减性两方面考虑.
+
+\textbf{证明}\quad $\because\ \sin^{2}\alpha+\sin^{2}\beta+\sin^{2}\gamma=1$,
+\[\begin{aligned}
+\therefore\ \sin^{2}\alpha &= 1-\sin^{2}\beta-\sin^{2}\gamma = \cos^{2}\beta-\sin^{2}\gamma\\
+&= \frac{1+\cos 2\beta}{2}-\frac{1-\cos 2\gamma}{2}\\
+&= \frac{1}{2}[\cos 2\beta+\cos 2\gamma]\\
+&= \cos(\beta+\gamma)\cos(\beta-\gamma).
+\end{aligned}\]
+$\because\ \alpha$ 为锐角，
+\[\therefore\ \cos(\beta+\gamma)\cos(\beta-\gamma) = \sin^{2}\alpha > 0.\]
+又 $\because\ \beta$、$\gamma$ 为锐角，
+\[\therefore\ 0 \leqslant |\beta-\gamma| < \frac{\pi}{2}.\]
+\[\therefore\ \cos(\beta-\gamma)>0,\quad \text{且}\quad \cos(\beta+\gamma)>0.\]
+\[\therefore\ 0<\beta+\gamma<\frac{\pi}{2}.\]
+
+同理可得
+\[\alpha+\beta<\frac{\pi}{2},\quad \alpha+\gamma<\frac{\pi}{2},\]
+三式相加，得
+\[2(\alpha+\beta+\gamma) < \frac{3\pi}{2},\]
+\[\therefore\ \alpha+\beta+\gamma < \frac{3\pi}{4}.\]
+
+下面再证不等式的左边部分：
+\[\because\ 0 \leqslant |\beta-\gamma| < \beta+\gamma < \frac{\pi}{2}.\]
+在 $\left(0,\dfrac{\pi}{2}\right)$ 内，$\cos x$ 是减函数，
+\[\therefore\ \cos(\beta-\gamma) > \cos(\beta+\gamma) > 0.\]
+于是
+\[\sin^{2}\alpha = \cos(\beta+\gamma)\cos(\beta-\gamma) > \cos^{2}(\beta+\gamma),\]
+\[\therefore\ \sin\alpha > \cos(\beta+\gamma) = \sin\left(\frac{\pi}{2}-\beta-\gamma\right).\]
+又 $\because\ \alpha$、$\dfrac{\pi}{2}-\beta-\gamma$ 都是锐角，
+\[\therefore\ \alpha > \frac{\pi}{2}-\beta-\gamma,\]
+即
+\[\alpha+\beta+\gamma > \frac{\pi}{2}.\]
+\[\therefore\ \frac{\pi}{2} < \alpha+\beta+\gamma < \frac{3\pi}{4}.\]
+
+以上几例的函数，它们的增减性已被证明，就作为已知，直接被用作证明不等式的依据. 如果不等式中出现的函数比较复杂，它的增减性就需要证明后方能应用. 用初等方法证明函数的增减性，一般都归结为不等式的证明问题，这就给证明带来了一定的困难. 如果利用微分学的知识，通过函数导数的正、负值来判断函数的增减性，不仅方法简单，而且将问题解决得更完善.
+
+用导数讨论函数的增减性，有下面的定理：设函数 $f(x)$ 在区间 $(a,b)$ 内可导. 如果在 $(a,b)$ 内 $f'(x)>0$，那么 $f(x)$ 在 $(a,b)$ 内是增函数；如果在 $(a,b)$ 内 $f'(x)<0$，那么 $f(x)$ 在 $(a,b)$ 内是减函数. 这个定理的证明这里从略了.
+
+\textbf{[例 9]}\quad 已知：$0<\alpha<1$，$x>0$ 且 $x \neq 1$.
+
+求证：$\alpha(x-1) > x^{\alpha}-1$.
+
+\textbf{分析}\quad 本题即证明
+\[\alpha(x-1)-(x^{\alpha}-1) > 0.\]
+若设 $f(x)=\alpha(x-1)-(x^{\alpha}-1)$，则
+\[f(1) = 0.\]
+要证的不等式就转化为证明 $f(x)>f(1)$ 在 $x>0$、$x \neq 1$ 时成立. 这可从 $0<x<1$ 和 $x>1$ 两种不同情形讨论函数增减性去解决.
+
+\textbf{证明}\quad 设 $f(x)=\alpha(x-1)-(x^{\alpha}-1)$，则
+\[f'(x) = \alpha-\alpha x^{\alpha-1} = \alpha(1-x^{\alpha-1}).\]
+i) 若 $x>1$，由于 $0<\alpha<1$，
+\[\therefore\ x^{\alpha-1} < x^{0} = 1.\]
+\[\therefore\ f'(x) = \alpha(1-x^{\alpha-1}) > 0.\]
+$\therefore$ 当 $x>1$ 时，$f(x)$ 为增函数.
+
+由此可得当 $x>1$ 时，
+\[f(x) > f(1),\]
+即 $\alpha(x-1)-(x^{\alpha}-1) > \alpha(1-1)-(1^{\alpha}-1) = 0$,
+\[\therefore\ \alpha(x-1) > x^{\alpha}-1.\]
+
+ii) 若 $0<x<1$，由于 $0<\alpha<1$，
+\[\therefore\ x^{\alpha-1} > x^{0} = 1.\]
+\[\therefore\ f'(x) = \alpha(1-x^{\alpha-1}) < 0.\]
+$\therefore$ 当 $0<x<1$ 时，$f(x)$ 为减函数.
+
+由此可得，当 $0<x<1$ 时，
+\[f(x) > f(1).\]
+
+同样得出
+\[\alpha(x-1)-(x^{\alpha}-1) > 0,\]
+即
+\[\alpha(x-1) > x^{\alpha}-1.\]
+
+综合上面两种情形可得，
+当 $0<\alpha<1$、$x>0$，且 $x \neq 1$ 时，总有
+\[\alpha(x-1) > x^{\alpha}-1.\]
+
+由上例可见，用求导数确定函数增减性从而推证不等式成立，须注意两个问题：
+
+一是将不等式变形后，使不等式两边分别成为同一个函数对应自变量不同值时的函数值（如上例中，设函数
+\[f(x) = \alpha(x-1)-(x^{\alpha}-1)\]
+后，使变形后的不等式左、右分别是 $x \neq 1$ 和 $x>0$ 时的函数值）；二是用一般证不等式的方法判断出导函数取正、负值的区间，从而得出函数的增减性区间（如上例就 $0<x<1$、$x>1$ 分别讨论 $f'(x)$ 的正、负，得出了函数的增减性区间）. 所以构造出一个适当的函数关系式是证明不等式的关键.
+
+下面再举一例：
+
+\textbf{[例 10]}\quad 求证：$e^{\pi} > \pi^{e}$.
+
+\textbf{分析}\quad 两边是不同底数的指数形式，通过取对数可化为同一函数的不等式：
+\[\pi\ln e > e\ln\pi,\quad \text{即}\quad \frac{\ln e}{e} > \frac{\ln\pi}{\pi}.\]
+从而归结为 $f(x)=\dfrac{\ln x}{x}$ 当 $x$ 取 $e$ 和 $\pi$ 时函数值的比较，这可通过讨论增减性去解决.
+
+\textbf{证明}\quad 设 $f(x)=\dfrac{\ln x}{x}$，则
+\[f'(x) = \frac{\dfrac{1}{x}\cdot x-1\cdot\ln x}{x^{2}} = \frac{1-\ln x}{x^{2}}.\]
+显然当 $x>e$ 时，$\ln x > \ln e = 1$，此时 $f'(x)<0$.
+$\therefore$ 在 $[e,+\infty)$ 上 $f(x)=\dfrac{\ln x}{x}$ 是减函数.
+
+$\because\ e<\pi$，$\therefore\ f(e)>f(\pi)$,
+即
+\[\frac{\ln e}{e} > \frac{\ln\pi}{\pi},\]
+\[\therefore\ \pi\ln e > e\ln\pi.\]
+\[\ln e^{\pi} > \ln\pi^{e},\]
+由 $\ln x$ 为增函数，得
+\[e^{\pi} > \pi^{e}.\]
+
+本题也可直接构成幂指数函数来证明，另证如下：
+\[e^{\pi} > \pi^{e},\]
+即为
+\[e^{\frac{1}{e}} > \pi^{\frac{1}{\pi}}.\]
+设 $f(x)=x^{\frac{1}{x}}$，用隐函数求导法求 $f'(x)$：
+\[\ln f(x) = \frac{1}{x}\cdot\ln x,\]
+\[\frac{1}{f(x)}\cdot f'(x) = \frac{1}{x^{2}}\cdot\ln x+\frac{1}{x}\cdot\frac{1}{x}.\footnote{原书此处第一个分母误印为 $-x^{2}$.}\]
+\[f'(x) = x^{\frac{1}{x}}\cdot\frac{1-\ln x}{x^{2}} = x^{\frac{1}{x}-2}(1-\ln x).\]
+显然当 $x>e$ 时，$x^{\frac{1}{x}-2}>0$，$1-\ln x<0$，$f'(x)<0$.
+$\therefore\ f(x)=x^{\frac{1}{x}}$ 在 $[e,+\infty)$ 上是减函数.
+\[\therefore\ e^{\frac{1}{e}} > \pi^{\frac{1}{\pi}}\quad \text{即}\quad e^{\pi} > \pi^{e}.\footnote{原书前一不等式右边指数误印为 $\frac{1}{x}$.}\]
+
+从本节所介绍的证明方法可以看出，一个成立的不等式实质上反映了构成它两边的解析式内在的数值规律. 从函数观点去考察不等式的证明，正是通过对函数值域、函数的增减性等方面的探讨去揭示这种内在的取值规律. 这样一来，证明不等式的问题就不仅是一些形式上的变形和运算了. 反过来，对这些内在规律的揭示，又使我们进一步认识了函数的一些性质，也丰富了证明不等式的内容，增加了证明不等式的方法.
+
+在上面所介绍的各种证明不等式方法的基础上，在后面几章中我们将更深入地探讨一些难度较高、综合性较强的不等式证明方法.
+
+\zxswsub{练习题四}
+
+1. 求证：
+\[\frac{1}{k+1}+\frac{1}{k+2}+\cdots+\frac{1}{k+(2k+1)} > 1\]
+\[(k \in N).\]
+
+% <<<PART_END>>>
