@@ -34,9 +34,3 @@ jobs:
           DEBIAN_FRONTEND=noninteractive apt-get install -y python3 ghostscript
       - name: Build
         run: make ${{ github.event.inputs.target || '01' }}
-      - name: Upload PDF artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: retypeset-pdfs
-          path: output/*.pdf
-          if-no-files-found: error
