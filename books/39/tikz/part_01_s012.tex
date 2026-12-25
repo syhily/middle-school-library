@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (2.3);
+\draw (-2.3,0) arc (180:360:2.3 and 0.65);
+\draw[dashed] (-2.3,0) arc (180:0:2.3 and 0.65);
+\draw[dashed,->] (0,0) -- (0,3.3) node[left] {$z$};
+\draw[dash dot,->] (0,0) -- (3.4,0) node[below] {$y$};
+\draw[->] (0,0) -- (-2.15,-1.85) node[below] {$x$};
+\draw[fill=white] (-1.28,-1.05) circle (0.065);
+\draw[dashed] (0,0) -- (1.75,2.9);
+\draw[fill=black] (0.92,1.52) circle (0.06);
+\node[left] at (0.88,1.4) {$r$};
+\draw[fill=black] (1.75,2.9) circle (0.07);
+\node[above right] at (1.75,2.9) {$m$};
+\draw[->,line width=1.1pt] (1.66,2.72) -- (1.22,2.05);
+\node[right] at (1.32,2.3) {$F$};
+\node[below left,fill=white,inner sep=1pt] at (0,0) {$O$};
+\end{tikzpicture}

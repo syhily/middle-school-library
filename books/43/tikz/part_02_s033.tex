@@ -1,0 +1,28 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\node[draw, minimum width=19mm, minimum height=7mm] (in) at (11,29) {输入设备};
+\node[draw, minimum width=19mm, minimum height=7mm] (out) at (17,17.5) {输出设备};
+\node[draw, minimum width=9mm, minimum height=15mm, align=center] (mem) at (34,26) {存\\贮\\器};
+\node[draw, minimum width=9mm, minimum height=15mm, align=center] (alu) at (47.5,26) {运\\算\\器};
+\node[draw, minimum width=52mm, minimum height=5.5mm] (ctrl) at (27,8.75) {控\quad 制\quad 器};
+\node[draw, minimum width=24mm, minimum height=4.5mm] (desk) at (27,2.25) {控\quad 制\quad 台};
+\draw[->] (20.5,29) -- (29.5,29);
+\draw[->] (38.5,28) -- (43,28);
+\draw[->] (43,23) -- (38.5,23);
+\draw[->] (29.5,19.5) -- (26.5,19.5);
+\draw[dashed,<->] (4,11.5) -- (4,25.5);
+\draw[dashed,<->] (15,11.5) -- (15,14);
+\draw[dashed,<->] (32.5,11.5) -- (32.5,18.5);
+\draw[dashed,<->] (35.5,11.5) -- (35.5,18.5);
+\draw[dashed,<->] (45.5,11.5) -- (45.5,18.5);
+\draw[dashed,<->] (49.5,11.5) -- (49.5,18.5);
+\draw[->] (23,6) -- (23,4.5);
+\draw[->] (31,4.5) -- (31,6);
+\end{tikzpicture}

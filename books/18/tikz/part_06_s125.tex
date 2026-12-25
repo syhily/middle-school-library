@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0,-2.1);
+\coordinate (B) at (-1.8,1.05);
+\coordinate (D) at (-1.8,-1.05);
+\coordinate (C) at (1.8,1.05);
+\draw[dashed] (B) -- (D) (D) -- (A);
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (B);
+\draw[->] (O) -- (D);
+\draw[->] (O) -- (C);
+\node[right] at (O) {$O$};
+\node[below right] at (A) {$A$};
+\node[above left] at (B) {$B$};
+\node[below left] at (D) {$D$};
+\node[above right] at (C) {$C$};
+\end{tikzpicture}

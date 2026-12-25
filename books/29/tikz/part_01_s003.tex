@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=0.32mm,y=0.32mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=2mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\coordinate (v1) at (50,90);
+\coordinate (v2) at (6,58);
+\coordinate (v3) at (24,8);
+\coordinate (v4) at (76,8);
+\coordinate (v5) at (94,58);
+\draw (v1)--(v2)--(v3)--(v4)--(v5)--(v1);
+\draw (v1)--(v3) (v1)--(v4) (v2)--(v4) (v2)--(v5) (v3)--(v5);
+\node[v] at (v1) [label={[lbl]above:$v_1$}] {};
+\node[v] at (v2) [label={[lbl]left:$v_2$}] {};
+\node[v] at (v3) [label={[lbl]below:$v_3$}] {};
+\node[v] at (v4) [label={[lbl]below:$v_4$}] {};
+\node[v] at (v5) [label={[lbl]right:$v_5$}] {};
+\end{tikzpicture}

@@ -1,0 +1,303 @@
+{
+  "book_id": "45",
+  "title": "SOS：编码纵横谈",
+  "old_scan_id": "44",
+  "original_scan_filename": "44、SOS：编码纵横谈 谈祥柏.pdf",
+  "local_original_pdf": "original_pdfs/45.pdf",
+  "sha256": "23541516da7c54656725d7f09f0a553ce1b9a9a6e64d2395bd9889699aae2a8a",
+  "source_pdf_pages": 167,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    3,
+    4,
+    5,
+    7,
+    25,
+    33
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 27
+    },
+    "part_02": {
+      "start_pdf_page": 28,
+      "end_pdf_page": 50
+    },
+    "part_03": {
+      "start_pdf_page": 51,
+      "end_pdf_page": 76
+    },
+    "part_04": {
+      "start_pdf_page": 77,
+      "end_pdf_page": 99
+    },
+    "part_05": {
+      "start_pdf_page": 100,
+      "end_pdf_page": 123
+    },
+    "part_06": {
+      "start_pdf_page": 124,
+      "end_pdf_page": 147
+    },
+    "part_07": {
+      "start_pdf_page": 148,
+      "end_pdf_page": 167
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0011_252_642.png": {
+      "source_pdf_page": 11,
+      "bbox_per_mille": [
+        251.9,
+        642.0,
+        667.8,
+        878.2
+      ]
+    },
+    "loc_p0015_089_585.png": {
+      "source_pdf_page": 15,
+      "bbox_per_mille": [
+        89.1,
+        585.1,
+        503.2,
+        830.8
+      ]
+    },
+    "loc_p0015_545_122.png": {
+      "source_pdf_page": 15,
+      "bbox_per_mille": [
+        544.8,
+        121.7,
+        815.4,
+        224.0
+      ]
+    },
+    "loc_p0018_335_578.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        334.9,
+        578.2,
+        788.2,
+        767.8
+      ]
+    },
+    "loc_p0023_221_196.png": {
+      "source_pdf_page": 23,
+      "bbox_per_mille": [
+        221.2,
+        196.2,
+        727.6,
+        521.1
+      ]
+    },
+    "loc_p0052_202_624.png": {
+      "source_pdf_page": 52,
+      "bbox_per_mille": [
+        201.5,
+        623.7,
+        533.6,
+        709.5
+      ]
+    },
+    "loc_p0052_465_162.png": {
+      "source_pdf_page": 52,
+      "bbox_per_mille": [
+        465.3,
+        162.4,
+        888.1,
+        284.2
+      ]
+    },
+    "loc_p0058_391_807.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        390.5,
+        806.9,
+        707.5,
+        922.1
+      ]
+    },
+    "loc_p0078_522_698.png": {
+      "source_pdf_page": 78,
+      "bbox_per_mille": [
+        522.1,
+        698.3,
+        922.8,
+        866.2
+      ]
+    },
+    "loc_p0085_176_144.png": {
+      "source_pdf_page": 85,
+      "bbox_per_mille": [
+        175.7,
+        143.6,
+        747.2,
+        278.1
+      ]
+    },
+    "loc_p0101_119_803.png": {
+      "source_pdf_page": 101,
+      "bbox_per_mille": [
+        118.7,
+        803.4,
+        824.7,
+        908.9
+      ]
+    },
+    "loc_p0101_180_257.png": {
+      "source_pdf_page": 101,
+      "bbox_per_mille": [
+        179.9,
+        257.3,
+        386.4,
+        592.9
+      ]
+    },
+    "loc_p0125_228_461.png": {
+      "source_pdf_page": 125,
+      "bbox_per_mille": [
+        228.5,
+        460.5,
+        363.6,
+        813.9
+      ]
+    },
+    "loc_p0127_246_108.png": {
+      "source_pdf_page": 127,
+      "bbox_per_mille": [
+        246.5,
+        107.7,
+        846.0,
+        235.5
+      ]
+    },
+    "loc_p0131_257_480.png": {
+      "source_pdf_page": 131,
+      "bbox_per_mille": [
+        256.6,
+        479.6,
+        739.7,
+        717.1
+      ]
+    },
+    "loc_p0147_140_488.png": {
+      "source_pdf_page": 147,
+      "bbox_per_mille": [
+        140.4,
+        487.5,
+        789.8,
+        642.1
+      ]
+    },
+    "loc_p0156_190_197.png": {
+      "source_pdf_page": 156,
+      "bbox_per_mille": [
+        189.6,
+        197.5,
+        890.3,
+        389.7
+      ]
+    },
+    "loc_p0156_299_660.png": {
+      "source_pdf_page": 156,
+      "bbox_per_mille": [
+        298.7,
+        660.0,
+        800.3,
+        763.3
+      ]
+    },
+    "loc_p0159_161_500.png": {
+      "source_pdf_page": 159,
+      "bbox_per_mille": [
+        161.2,
+        499.9,
+        368.9,
+        619.6
+      ]
+    },
+    "loc_p0160_216_134.png": {
+      "source_pdf_page": 160,
+      "bbox_per_mille": [
+        215.7,
+        134.4,
+        819.1,
+        266.2
+      ]
+    },
+    "loc_p0161_136_401.png": {
+      "source_pdf_page": 161,
+      "bbox_per_mille": [
+        135.9,
+        400.6,
+        869.2,
+        644.0
+      ]
+    },
+    "loc_p0162_593_612.png": {
+      "source_pdf_page": 162,
+      "bbox_per_mille": [
+        593.5,
+        611.6,
+        884.8,
+        813.0
+      ]
+    },
+    "part02_p031_grids.png": {
+      "source_pdf_page": null
+    },
+    "part02_p031_king.png": {
+      "source_pdf_page": null
+    },
+    "part02_p031_numgrids.png": {
+      "source_pdf_page": null
+    },
+    "part02_p031_qc.png": {
+      "source_pdf_page": null
+    },
+    "part02_p032_ex.png": {
+      "source_pdf_page": null
+    },
+    "part02_p032_probs.png": {
+      "source_pdf_page": null
+    },
+    "part02_p046_key.png": {
+      "source_pdf_page": null
+    },
+    "part03_p052_fig2.png": {
+      "source_pdf_page": null
+    },
+    "part03_p052_fig3.png": {
+      "source_pdf_page": null
+    },
+    "part03_p052_fig4.png": {
+      "source_pdf_page": null
+    },
+    "part03_p053_fig6.png": {
+      "source_pdf_page": null
+    },
+    "part03_p060_grille.png": {
+      "source_pdf_page": null
+    },
+    "part04_p093_huff1.png": {
+      "source_pdf_page": null
+    },
+    "part04_p094_huff2.png": {
+      "source_pdf_page": null
+    },
+    "part06_p124_gray1.png": {
+      "source_pdf_page": null
+    },
+    "part06_p125_gray3.png": {
+      "source_pdf_page": null
+    },
+    "part06_p145_barcode.png": {
+      "source_pdf_page": null
+    }
+  }
+}

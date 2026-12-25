@@ -1,0 +1,36 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.00pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
+\coordinate (T) at (-0.085,2.525);
+\coordinate (TR) at (3.016,2.525);
+\coordinate (C0) at (-0.075,-0.533);
+\coordinate (B) at (1.897,-0.533);
+\coordinate (Rb) at (3.016,-0.533);
+\coordinate (E) at (3.016,0.208);
+\coordinate (L) at (-3.101,0.565);
+\coordinate (H) at (-0.075,0.565);
+\coordinate (U) at (-1.843,1.382);
+\coordinate (Aapex) at (-1.161,-2.557);
+\coordinate (BL2) at (-0.075,-2.493);
+\coordinate (BR2) at (1.897,-2.493);
+\coordinate (Uv) at (-1.843,0.565);
+\draw (T) -- (TR) -- (Rb) -- (C0);
+\draw[line width=1.09pt] (T) -- (C0);
+\draw (C0) -- (BL2);
+\draw (BL2) -- (BR2);
+\draw (B) -- (BR2);
+\draw[line width=1.09pt] (L) -- (T);
+\draw (L) -- (H);
+\draw (L) -- (Aapex);
+\draw[line width=1.10pt] (Aapex) -- (E);
+\draw[line width=1.13pt] (T) -- (B);
+\draw (C0) -- (Rb);
+\draw (U) -- (Uv);
+\node[anchor=center] at (-2.152,0.916) {$\mathrm{I}$};
+\node[anchor=center] at (-0.863,1.375) {$\mathrm{II}$};
+\node[anchor=center] at (-1.247,-0.565) {$\mathrm{III}$};
+\node[anchor=center] at (-0.35,0.88) {$b$};
+\node[anchor=center] at (0.852,-0.256) {$a$};
+\node[anchor=center] at (1.076,1.161) {$c$};
+\node[anchor=center] at (1.865,1.545) {$\mathrm{III}$};
+\node[anchor=center] at (2.72,0.26) {$\mathrm{I}$};
+\node[anchor=center] at (1.247,-1.897) {$\mathrm{II}$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.72cm,y=0.72cm,every node/.style={inner sep=1pt,font=\fontsize{11.5}{13.5}\selectfont}]
+\coordinate (A) at (0,4.2);
+\coordinate (B) at (-2.2,0);
+\coordinate (C) at (2.2,0);
+\coordinate (D) at (0,0);
+\draw[thick] (B) -- (A) -- (C) -- cycle;
+\draw[thick] (A) -- (D);
+\draw[thick] (0,1.331) circle[radius=0.958cm];
+\draw[thick] (B) -- (0,1.331);
+\draw[thick] (C) -- (0,1.331);
+\draw ({-2.2+0.78*cos(0)},{0.78*sin(0)}) arc[start angle=0,end angle=31.15,radius=0.5616cm];
+\draw ({2.2-0.78},{0}) arc[start angle=180,end angle=148.85,radius=0.5616cm];
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[right] at (0.12,1.42) {$O$};
+\node[left] at (-0.05,0.62) {$r$};
+\node[above left] at (-1.25,2.22) {$l$};
+\node[above right] at (1.25,2.22) {$l$};
+\node[below] at (-1.1,0) {$R$};
+\node[below] at (1.1,0) {$R$};
+\node at (-1.18,0.27) {$\theta$};
+\node at (1.22,0.28) {$\theta$};
+\end{tikzpicture}

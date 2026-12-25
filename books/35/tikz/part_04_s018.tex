@@ -1,0 +1,23 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+% bottom plane beta
+\draw (0.2,0) -- (4.7,0.25) -- (6.1,1.65) -- (1.6,1.4) -- cycle;
+% left plane alpha
+\draw (-0.6,1.85) -- (1.05,2.85) -- (2.3,1.4) -- (0.65,0.4) -- cycle;
+% upper inclined plane gamma
+\draw (1.45,2.65) -- (2.75,4.25) -- (6.45,2.75) -- (5.05,1.2) -- cycle;
+% hidden lines dashed
+\draw[dashed] (0.65,0.4) -- (2.3,1.4) -- (1.45,2.65);
+\draw[dashed] (1.6,1.4) -- (3.0,1.48) -- (4.35,1.58);
+\draw[dashed] (2.3,1.4) -- (3.1,0.62) -- (5.05,1.2);
+% line b inside gamma
+\draw (3.55,3.05) -- (4.85,2.35);
+\node[right] at (4.85,2.3) {$b$};
+\node at (-0.1,1.78) {$\alpha$};
+\node at (5.45,0.55) {$\beta$};
+\node[right] at (5.9,2.85) {$\gamma$};
+\fill (2.05,0.95) circle (0.045);
+\node[below=3pt,fill=white,inner sep=1pt] at (2.05,0.9) {$A$};
+\node[left] at (1.25,1.35) {$c$};
+\node[below] at (2.65,0.12) {$a$};
+\node[below] at (4.25,0.55) {$d$};
+\end{tikzpicture}

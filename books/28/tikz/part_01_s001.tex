@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.7pt}, de/.style={line width=0.7pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\node[v,label=above:{$v_8$}] (v8) at (-2.1,2.3) {};
+\node[v,label=above:{$v_1$}] (v1) at (0,2.0) {};
+\node[v,label=above:{$v_{10}$}] (v10) at (3.5,2.4) {};
+\node[v,label=below right:{$v_6$}] (v6) at (2.3,1.1) {};
+\node[v,label=below:{$v_5$}] (v5) at (1.8,-0.5) {};
+\node[v,label=above left:{$v_7$}] (v7) at (-3.1,0.5) {};
+\node[v,label=right:{$v_2$}] (v2) at (-1.2,-0.2) {};
+\node[v,label=below:{$v_3$}] (v3) at (-1.9,-1.6) {};
+\node[v,label=left:{$v_9$}] (v9) at (-2.9,-1.9) {};
+\node[v,label=below:{$v_4$}] (v4) at (-0.2,-1.8) {};
+\draw[e] (v8)--(v1) (v1)--(v6) (v6)--(v5) (v1)--(v2) (v2)--(v7) (v3)--(v9) (v3)--(v4);
+\draw[line width=2.2pt] (v3)--(v2) (v1)--(v5) (v6)--(v10);
+\end{tikzpicture}

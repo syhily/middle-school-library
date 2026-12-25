@@ -1,0 +1,45 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\draw[fill=white,line width=0.8pt,rounded corners=1.5mm] (2,3) rectangle (40,41);
+\draw[fill=gray!15] (2,41) -- (4.5,43.2) -- (42.5,43.2) -- (40,41) -- cycle;
+\draw[fill=gray!15] (40,3) -- (42.5,5.2) -- (42.5,43.2) -- (40,41) -- cycle;
+\draw (42.5,43.2) -- (42.5,5.2);
+\draw[rounded corners=1mm] (4.5,5.5) rectangle (37.5,38.5);
+\draw (21,22) circle (14.5);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (26.80,32.05) {1};
+\draw (27.70,33.60) -- (28.25,34.56);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (31.05,27.80) {2};
+\draw (32.60,28.70) -- (33.56,29.25);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (32.60,22.00) {3};
+\draw (34.40,22.00) -- (35.50,22.00);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (31.05,16.20) {4};
+\draw (32.60,15.30) -- (33.56,14.75);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (26.80,11.95) {5};
+\draw (27.70,10.40) -- (28.25,9.44);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (21.00,10.40) {6};
+\draw (21.00,8.60) -- (21.00,7.50);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (15.20,11.95) {7};
+\draw (14.30,10.40) -- (13.75,9.44);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (10.95,16.20) {8};
+\draw (9.40,15.30) -- (8.44,14.75);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (9.40,22.00) {9};
+\draw (7.60,22.00) -- (6.50,22.00);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (10.95,27.80) {10};
+\draw (9.40,28.70) -- (8.44,29.25);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (15.20,32.05) {11};
+\draw (14.30,33.60) -- (13.75,34.56);
+\node[font=\fontsize{7.5bp}{9bp}\selectfont] at (21.00,33.60) {12};
+\draw (21.00,35.40) -- (21.00,36.50);
+\draw[line width=1.4pt] (21,22) -- (30.2,22);
+\draw[line width=1.0pt] (21,22) -- (21,34.6);
+\fill (21,22) circle (0.9);
+\draw[fill=white] (7,1.5) rectangle (11,3);
+\draw[fill=white] (31,1.5) rectangle (35,3);
+\end{tikzpicture}

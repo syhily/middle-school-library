@@ -1,0 +1,59 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-3.4,0)}]
+\node[v] (a) at (0,1.2) {};
+\node[v] (b) at (1.1,1.2) {};
+\node[ov] (c) at (2.2,1.2) {};
+\node[v] (d) at (0,0) {};
+\node[v] (e) at (1.1,0) {};
+\node[v] (f) at (2.2,0) {};
+\node[v] (g) at (2.95,1.95) {};
+\draw[e] (a)--(b);
+\draw[e] (b)--(c);
+\draw[e] (a)--(d);
+\draw[e] (b)--(e);
+\draw[e] (c)--(f);
+\draw[e] (d)--(e);
+\draw[e] (e)--(f);
+\draw[e] (a)--(e);
+\draw[e] (c)--(g);
+\node[sub] at (1.3,-0.7) {(a)};
+\end{scope}\begin{scope}[shift={(-0.6,0)}]
+\node[v] (a) at (0,1.2) {};
+\node[v] (b) at (1.1,1.2) {};
+\node[v] (c) at (2.2,1.2) {};
+\node[v] (d) at (0,0) {};
+\node[v] (e) at (1.1,0) {};
+\node[v] (f) at (2.2,0) {};
+\node[v] (g) at (2.95,1.95) {};
+\draw[th] (a)--(b);
+\draw[th] (b)--(c);
+\draw[th] (a)--(d);
+\draw[th] (b)--(e);
+\draw[th] (c)--(f);
+\draw[e] (d)--(e);
+\draw[e] (e)--(f);
+\draw[e] (a)--(e);
+\draw[th] (c)--(g);
+\node[sub] at (1.3,-0.7) {(b)};
+\end{scope}\begin{scope}[shift={(2.2,0)}]
+\node[v] (a) at (0,1.2) {};
+\node[v] (b) at (1.1,1.2) {};
+\node[v] (c) at (2.2,1.2) {};
+\node[v] (d) at (0,0) {};
+\node[v] (e) at (1.1,0) {};
+\node[v] (f) at (2.2,0) {};
+\node[v] (g) at (2.95,1.95) {};
+\draw[e] (a)--(b);
+\draw[th] (b)--(c);
+\draw[e] (a)--(d);
+\draw[th] (b)--(e);
+\draw[e] (c)--(f);
+\draw[th] (d)--(e);
+\draw[th] (e)--(f);
+\draw[th] (a)--(e);
+\draw[th] (c)--(g);
+\node[sub] at (1.3,-0.7) {(c)};
+\end{scope}
+\end{tikzpicture}

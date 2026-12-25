@@ -1,0 +1,33 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10.5}{12.18}\selectfont}]
+\coordinate (A) at (2.6,3.1);
+\coordinate (B) at (0,0);
+\coordinate (C) at (5.7,0);
+\coordinate (D) at (2.6,0);
+\coordinate (O) at (2.6,1.15);
+\coordinate (J) at (0.965,1.15);
+\coordinate (P) at (4.55,1.15);
+\coordinate (E) at (5.7,2.521);
+\coordinate (F) at (3.585,0);
+\coordinate (G) at (4.55,0);
+\draw (A) -- (B) -- (C);
+\draw (A) -- (C);
+\draw (A) -- (D);
+\draw (J) -- (P);
+\draw (B) -- (E);
+\draw (E) -- (P);
+\draw (E) -- (C);
+\draw[dashed] (P) -- (F);
+\draw[dashed] (P) -- (G);
+\draw[line width=0.64pt] (2.6,0.2) -- (2.8,0.2) -- (2.8,0);
+\draw[line width=0.64pt] (4.55,0.18) -- (4.73,0.18) -- (4.73,0);
+\node[inner sep=1.2pt,anchor=south] at (2.6,3.22) {$A$};
+\node[inner sep=1.2pt,anchor=north] at (-0.1,-0.12) {$B$};
+\node[inner sep=1.2pt,anchor=north] at (5.82,-0.12) {$C$};
+\node[inner sep=1.2pt,anchor=north] at (2.55,-0.12) {$D$};
+\node[inner sep=1.2pt,anchor=north] at (3.505,-0.12) {$F$};
+\node[inner sep=1.2pt,anchor=north] at (4.61,-0.12) {$G$};
+\node[inner sep=1.2pt,anchor=south] at (5.74,2.621) {$E$};
+\node[inner sep=1.2pt] at (0.825,1.37) {$J$};
+\node[inner sep=1.2pt,anchor=south] at (2.32,1.23) {$O$};
+\node[inner sep=1.2pt] at (4.79,1.11) {$P$};
+\end{tikzpicture}

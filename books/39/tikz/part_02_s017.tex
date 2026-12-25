@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+\draw[->] (0,-3.35) -- (0,3.35);
+\draw[->] (0.38,3.02) arc (20:330:0.36 and 0.13);
+\node[above] at (0,3.4) {地球自转轴};
+\begin{scope}\clip (0.000,0.000) circle (2.500);
+\draw[thin] (0.000,0.000) ellipse (0.750 and 2.500);
+\draw[thin] (0.000,0.000) ellipse (1.550 and 2.500);
+\draw[thin] (0.000,0.000) ellipse (2.300 and 2.500);
+\draw[thin] (0.000,-2.500) -- (0.000,2.500);
+\draw[thin] (0.000,-1.550) ellipse (1.962 and 0.392);
+\draw[thin] (0.000,-0.750) ellipse (2.385 and 0.477);
+\draw[thin] (0.000,0.000) ellipse (2.500 and 0.500);
+\draw[thin] (0.000,0.750) ellipse (2.385 and 0.477);
+\draw[thin] (0.000,1.550) ellipse (1.962 and 0.392);
+\end{scope}
+\draw[thick] (0.000,0.000) circle (2.500);
+\node[anchor=west,fill=white,inner sep=1pt] at (0.18,2.58) {北极};
+\node[fill=white,inner sep=1.5pt] at (0,-2.65) {南极};
+\node[left,fill=white,inner sep=1.5pt] at (-2.55,0) {赤道};
+\node[fill=white,inner sep=1pt] at (-1.55,0.62) {经度};
+\node[fill=white,inner sep=1pt] at (0.85,0.62) {纬度};
+\end{tikzpicture}

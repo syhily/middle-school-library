@@ -1,0 +1,21 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt]
+\tikzset{every node/.style={inner sep=1.2pt,font=\fontsize{9}{10.5}\selectfont}}
+\draw[-{Stealth}] (-0.650,0.000) -- (5.350,0.000);
+\draw[-{Stealth}] (0.000,-0.650) -- (0.000,3.350);
+\node[] at (5.150,-0.320) {$v$};
+\node[] at (-0.580,3.150) {$g(v)$};
+\node[] at (-0.260,-0.300) {$O$};
+\draw (-0.140,2.225) -- (0.140,2.225);
+\node[] at (-0.460,2.225) {$\frac{1}{2}$};
+\draw[dashed] (0.000,2.225) -- (3.147,2.225);
+\draw[dashed] (3.147,0.000) -- (3.147,2.225);
+\draw[line width=1.05pt] plot[domain=0:0.707107,samples=45] (\x*4.4500,{\x*\x*4.4500});
+\draw[line width=1.05pt] plot[domain=0.707107:1,samples=50] (\x*4.4500,{\x*sqrt(1-\x*\x)*4.4500});
+\fill (0.000,0.000) circle[radius=0.065];
+\fill (3.147,2.225) circle[radius=0.065];
+\fill (4.450,0.000) circle[radius=0.065];
+\node[anchor=north] at (3.147,-0.420) {$\frac{\sqrt{2}}{2}$};
+\node[anchor=north] at (4.450,-0.240) {$1$};
+\node[font=\fontsize{10.5}{12}\selectfont] at (2.450,-1.620) {图 12-2};
+\path[use as bounding box] (-2.105,-2.756) rectangle (5.745,4.286);
+\end{tikzpicture}

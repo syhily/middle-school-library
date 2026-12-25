@@ -1,0 +1,51 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to create or update"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    container:
+      image: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Python and Ghostscript
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y python3 ghostscript
+      - name: Build all books
+        run: make -j"$(nproc)" all
+      - name: Rename PDFs with book number and Chinese title
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import shutil
+
+          out = pathlib.Path("release-pdfs")
+          out.mkdir(exist_ok=True)
+          books = json.loads(pathlib.Path("books.json").read_text(encoding="utf-8"))
+          for b in books:
+              bid, title = b["id"], b["title"]
+              src = pathlib.Path("output") / f"{bid}.pdf"
+              if not src.is_file():
+                  raise SystemExit(f"Missing built PDF: {src}")
+              shutil.copy2(src, out / f"{bid}-{title}.pdf")
+          PY
+      - name: Upload PDFs to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          generate_release_notes: true
+          files: release-pdfs/*.pdf

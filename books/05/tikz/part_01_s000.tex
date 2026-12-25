@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
+\draw[->] (-15,0) -- (18,0) node[below left=0.5mm] {$x$};
+\draw[->] (0,-10) -- (0,25) node[below left=0.5mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-7.5:14.5,samples=60,smooth] (\x,{0.12*(\x-3.5)*(\x-3.5)+3.5});
+\node[below left=0.3mm] at (0,0) {$O$};
+\end{tikzpicture}

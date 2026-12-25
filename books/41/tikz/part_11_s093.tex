@@ -1,0 +1,11 @@
+\begin{tikzpicture}[line cap=round, line join=round, >=latex, x=0.85cm, y=0.65cm, every node/.style={font=\small}]
+\draw[->,thick] (-1.5,0) -- (4.6,0) node[below right] {$x$};
+\draw[->,thick] (0,-3.3) -- (0,3.6) node[above left] {$y$};
+\draw[thick] (-0.75,-3.0) -- (-0.75,3.3) node[above,font=\scriptsize] {准线};
+\draw[thick,domain=-3.0:3.0,smooth,variable=\y] plot ({\y*\y/3},\y);
+\coordinate (F) at (0.75,0);
+\fill (F) circle (0.06);
+\node[below] at (0.75,-0.08) {$F$};
+\node[below left] at (0,0) {$O$};
+\node[right] at (2.85,2.7) {$y^2=2px$};
+\end{tikzpicture}

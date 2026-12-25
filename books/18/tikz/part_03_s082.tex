@@ -1,0 +1,39 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.4753]
+\coordinate (O) at (0,0);
+\coordinate (A) at (1.9,-2);
+\coordinate (B) at (-4.8,0.05);
+\coordinate (V110) at (-2.9,-1.95);
+\coordinate (C) at (-0.5,-2.2);
+\coordinate (V101) at (1.4,-4.2);
+\coordinate (V011) at (-5.3,-2.15);
+\coordinate (D) at (-3.4,-4.15);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (A) -- (V110);
+\draw (A) -- (V101);
+\draw (B) -- (V110);
+\draw (B) -- (V011);
+\draw (V110) -- (D);
+\draw[dashed] (C) -- (V101);
+\draw[dashed] (C) -- (V011);
+\draw (V101) -- (D);
+\draw (V011) -- (D);
+\draw[shorten >=2pt, ->] (O) -- (B);
+\draw[shorten >=2pt, ->] (O) -- (A);
+\draw[->] (O) -- ($(O)!0.42!(A)$);
+\draw[dashed, shorten >=2pt, ->] (O) -- (C);
+\draw[dashed, shorten >=3pt, ->] (O) -- (D);
+\draw[->] (0,0) -- (1.75,0.02);
+\node[anchor=south, yshift=2pt] at (1.45,0.02) {$\boldsymbol{j}$};
+\coordinate (Kend) at (0.325,1.43);
+\draw[->] (0,0) -- (Kend);
+\node[anchor=west] at (0.505,1.38) {$\boldsymbol{k}$};
+\node[anchor=west, xshift=3pt, yshift=-1pt] at ($(O)!0.42!(A)$) {$\boldsymbol{i}$};
+\node[anchor=south east] at (-0.22,0.28) {$O$};
+\node[anchor=south] at (-4.85,0.28) {$B$};
+\node[anchor=west] at (2.02,-2.05) {$A$};
+\node[anchor=east] at (-0.72,-2.42) {$C$};
+\node[anchor=north east] at (-3.45,-4.27) {$D$};
+\end{scope}
+\end{tikzpicture}

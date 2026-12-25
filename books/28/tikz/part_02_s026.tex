@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.7pt}, de/.style={line width=0.7pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-3.8,0)}]
+
+\node[v,label=left:{$a$}] (a) at (0,0.8) {};
+\node[v,label=right:{$g$}] (g) at (1.8,0.8) {};
+\draw[de] (a) to[bend left=35] node[lb,above]{$1$} (g);
+\draw[de] (a) to[bend right=35] node[lb,below]{$2$} (g);
+\node[sub] at (0.9,-0.4) {$[V_1]$};
+
+\end{scope}\begin{scope}[shift={(-1.2,0)}]
+
+\node[v,label=above:{$b$}] (b) at (0,2.0) {};
+\node[v,label=above:{$f$}] (f) at (2.2,2.0) {};
+\node[v,label=below:{$c$}] (c) at (0,0.2) {};
+\node[v,label=below:{$e$}] (e) at (2.2,0.2) {};
+\draw[de] (f)--node[lb,above]{$6$} (b);
+\draw[de] (b)--node[lb,left]{$5$} (c);
+\draw[de] (e)--node[lb,below]{$8$} (c);
+\draw[de] (e)--node[lb,right]{$7$} (f);
+\node[sub] at (1.1,-0.6) {$[V_2]$};
+
+\end{scope}\begin{scope}[shift={(2.5,0)}]
+
+\node[v,label=right:{$d$}] at (0.5,1.1) {};
+\node[sub] at (0.5,-0.6) {$[V_3]$};
+
+\end{scope}
+\end{tikzpicture}

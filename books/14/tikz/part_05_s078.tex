@@ -1,0 +1,20 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10.5}{12.18}\selectfont}]
+\coordinate (O) at (0,0);
+\coordinate (T) at (3.8,2.8);
+\coordinate (P) at (-1,1.741);
+\coordinate (Q) at (2.506,-0.632);
+\coordinate (V) at (0.753,0.555);
+\draw[rotate around={-8:(0,0)}] (0,0) ellipse (2.6 and 1.8);
+\draw (T) -- (P);
+\draw (T) -- (Q);
+\draw (P) -- (Q);
+\draw (O) -- (T);
+\fill (0,0) circle[radius=0.032];
+\fill (-1,1.741) circle[radius=0.032];
+\fill (2.506,-0.632) circle[radius=0.032];
+\node[inner sep=1.2pt,anchor=north] at (-0.06,-0.16) {$O$};
+\node[inner sep=1.2pt,anchor=south] at (-1.08,1.861) {$P$};
+\node[inner sep=1.2pt,anchor=north] at (2.666,-0.712) {$Q$};
+\node[inner sep=1.2pt,anchor=south] at (3.92,2.88) {$T$};
+\node[inner sep=1.2pt,anchor=north] at (0.753,0.355) {$V$};
+\end{tikzpicture}

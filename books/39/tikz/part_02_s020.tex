@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (2.5);
+\draw[dashed] (-2.5,0) arc (180:0:2.5 and 0.62);
+\draw (-2.5,0) arc (180:360:2.5 and 0.62);
+\draw (-1.75,-1.78) .. controls (-0.8,-0.3) and (-0.45,1.5) .. (0,2.5);
+\draw[dashed] (0,2.5) .. controls (0.4,1.5) and (0.3,-0.3) .. (0.15,-2.45);
+\draw[dashed,->] (0,-2.45) -- (0,3.4) node[above] {$z$};
+\draw[dashed,->] (0,0) -- (3.45,0) node[below] {$y$};
+\draw[->] (0,0) -- (-2.55,-2.2) node[below left] {$x$};
+\coordinate (Q) at (1.5,1.8);
+\coordinate (Q1) at (1.15,-0.35);
+\coordinate (S) at (-1.75,0.62);
+\coordinate (P) at (-1.5,-1.55);
+\draw[dashed] (Q) -- (Q1);
+\draw[dashed] (0,0) -- (Q);
+\draw[dashed] (0,0) -- (Q1);
+\draw[dashed] (0,0) -- (S);
+\draw[fill=white] (Q) circle (0.065);
+\draw[fill=white] (Q1) circle (0.06);
+\node[above right,inner sep=1pt] at (Q) {$Q$};
+\node[anchor=west,fill=white,inner sep=1pt] at (1.22,-0.35) {$Q_1$};
+\node[above left,inner sep=1pt] at (S) {$S$};
+\node[below left,inner sep=1pt] at (P) {$P$};
+\node[anchor=south west,xshift=-3pt,yshift=3pt,fill=white,inner sep=1pt] at (0,0) {$O$};
+\draw (0.62,1.02) arc (50:16:1.2);
+\node[fill=white,inner sep=1pt] at (1.08,0.98) {$\varphi$};
+\draw (-0.45,0.18) arc (162:224:0.62);
+\node[fill=white,inner sep=1pt] at (-0.95,-0.32) {$\sigma_0$};
+\node[below,fill=white,inner sep=1pt] at (0.32,-0.72) {$\sigma-\sigma_0$};
+\end{tikzpicture}

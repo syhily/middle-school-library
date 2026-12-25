@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=0.45mm,y=0.45mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=2mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (8,8)--(92,8)--(92,92)--(8,92)--cycle;
+\draw (32,32)--(68,32)--(68,68)--(32,68)--cycle;
+\draw (8,8)--(32,32) (92,8)--(68,32) (92,92)--(68,68) (8,92)--(32,68);
+\foreach \p in {(8,8),(92,8),(92,92),(8,92),(32,32),(68,32),(68,68),(32,68)} \node[v] at \p {};
+\end{tikzpicture}

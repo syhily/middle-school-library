@@ -1,0 +1,28 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{12.5}{15}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (2.3,2.4) circle (2.2);
+\draw[m] (0,0.2) -- (4.8,0.2);
+\draw[t] (2.3,0.2) -- (2.07,4.588);
+\draw[m] (2.3,0.2) -- (0.121,2.706);
+\draw[m] (2.3,0.2) -- (4.479,2.706);
+\draw[t] (2.07,4.588) -- (0.121,2.706);
+\draw[m] (2.07,4.588) -- (4.479,2.706);
+\draw[t] (0.121,2.706) -- (4.479,2.706);
+\draw[s] (1.972,0.577) arc (131:93:0.5);
+\node[anchor=center] at (1.933,1.108) {$\gamma$};
+\draw[s] (2.274,0.699) arc (93:49:0.5);
+\node[anchor=center] at (2.619,1.126) {$\beta$};
+\draw[s] (1.68,0.2) arc (180:131:0.62);
+\node[anchor=center] at (1.254,0.675) {$\delta$};
+\draw[s] (2.707,0.668) arc (49:0:0.62);
+\node[anchor=center] at (3.346,0.677) {$\alpha$};
+\node[anchor=north] at (2.3,0) {$A$};
+\node[anchor=south] at (2.11,4.788) {$C$};
+\node[anchor=east] at (-0.079,2.766) {$D$};
+\node[anchor=west] at (4.679,2.766) {$B$};
+\end{tikzpicture}

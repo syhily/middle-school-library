@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=6.5mm,y=6.5mm,line cap=round,line join=round,>=Stealth,label distance=1pt,v/.style={circle,fill=black,inner sep=1.1pt}, ov/.style={circle,draw,fill=white,inner sep=1.1pt},lb/.style={font=\scriptsize,inner sep=0.8pt,fill=white}, every label/.style={font=\scriptsize,inner sep=0.8pt},e/.style={line width=0.65pt}, de/.style={line width=0.75pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=2.6mm,width=1.9mm]}}}},th/.style={line width=1.35pt}, thde/.style={line width=1.35pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=2mm]}}}},sub/.style={font=\scriptsize,inner sep=1.5pt}]
+\node[v,label=left:{$v_7$}] (a) at (0,0.6) {};
+\node[v,label=right:{$v_8$}] (b) at (2.8,0.6) {};
+\draw[de] (a) to[bend left=28] (b);
+\draw[de] (b) to[bend left=28] (a);
+\end{tikzpicture}

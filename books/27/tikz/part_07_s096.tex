@@ -1,0 +1,22 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.2pt}]
+\draw[thick] (0,0) rectangle (3.0,3.0);
+\coordinate (A) at (0,3.0);
+\coordinate (B) at (0,0);
+\coordinate (C) at (3.0,0);
+\coordinate (D) at (3.0,3.0);
+\coordinate (E) at (0.88,1.5);
+\coordinate (F) at (2.12,1.5);
+\draw[dashed] (A) -- (C) (B) -- (D);
+\draw[thick] (A) -- (E) -- (B);
+\draw[thick] (D) -- (F) -- (C);
+\draw[thick] (E) -- (F);
+\fill (E) circle[radius=1.1pt];
+\fill (F) circle[radius=1.1pt];
+\node[above left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above right] at (D) {$D$};
+\node[anchor=east] at (0.78,1.3) {$E$};
+\node[anchor=west] at (2.22,1.3) {$F$};
+\node[anchor=north] at (1.5,1.38) {$O$};
+\end{tikzpicture}

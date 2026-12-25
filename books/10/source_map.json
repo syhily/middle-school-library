@@ -1,0 +1,164 @@
+{
+  "book_id": "10",
+  "title": "从√2谈起",
+  "old_scan_id": "09",
+  "original_scan_filename": "09、从√2谈起 张景中.pdf",
+  "local_original_pdf": "original_pdfs/10.pdf",
+  "sha256": "a90c522c18dc7297bbacc5bd805f948d32d65a77d204d5ac4ece3c5046fcf493",
+  "source_pdf_pages": 128,
+  "body_start_pdf_page": 5,
+  "toc_pdf_pages": [
+    4,
+    10,
+    11,
+    15,
+    18,
+    19,
+    20,
+    31,
+    39,
+    43
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "part_01": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 32
+    },
+    "part_02": {
+      "start_pdf_page": 33,
+      "end_pdf_page": 52
+    },
+    "part_03": {
+      "start_pdf_page": 53,
+      "end_pdf_page": 75
+    },
+    "part_04": {
+      "start_pdf_page": 76,
+      "end_pdf_page": 98
+    },
+    "part_05": {
+      "start_pdf_page": 99,
+      "end_pdf_page": 128
+    }
+  },
+  "referenced_figures_source": {
+    "p0005_163_435.png": {
+      "source_pdf_page": 5,
+      "bbox_per_mille": [
+        163,
+        435,
+        393,
+        601
+      ]
+    },
+    "p0005_524_427.png": {
+      "source_pdf_page": 5,
+      "bbox_per_mille": [
+        524,
+        427,
+        838,
+        593
+      ]
+    },
+    "p0012_130_590.png": {
+      "source_pdf_page": 12,
+      "bbox_per_mille": [
+        130,
+        590,
+        444,
+        765
+      ]
+    },
+    "p0012_531_607.png": {
+      "source_pdf_page": 12,
+      "bbox_per_mille": [
+        531,
+        607,
+        802,
+        724
+      ]
+    },
+    "p0037_677_486.png": {
+      "source_pdf_page": 37,
+      "bbox_per_mille": [
+        677,
+        486,
+        886,
+        652
+      ]
+    },
+    "p0049_647_397.png": {
+      "source_pdf_page": 49,
+      "bbox_per_mille": [
+        647,
+        397,
+        894,
+        620
+      ]
+    },
+    "p0050_075_493.png": {
+      "source_pdf_page": 50,
+      "bbox_per_mille": [
+        75,
+        493,
+        337,
+        714
+      ]
+    },
+    "p0052_495_536.png": {
+      "source_pdf_page": 52,
+      "bbox_per_mille": [
+        495,
+        536,
+        809,
+        574
+      ]
+    },
+    "p0053_727_579.png": {
+      "source_pdf_page": 53,
+      "bbox_per_mille": [
+        727,
+        579,
+        897,
+        827
+      ]
+    },
+    "p0054_079_099.png": {
+      "source_pdf_page": 54,
+      "bbox_per_mille": [
+        79,
+        99,
+        323,
+        288
+      ]
+    },
+    "p0055_600_180.png": {
+      "source_pdf_page": 55,
+      "bbox_per_mille": [
+        600,
+        180,
+        896,
+        321
+      ]
+    },
+    "p0117_253_077.png": {
+      "source_pdf_page": 117,
+      "bbox_per_mille": [
+        253,
+        77,
+        803,
+        315
+      ]
+    },
+    "part03_p070_fig12.png": {
+      "source_pdf_page": null
+    },
+    "part05_p116_fig13.png": {
+      "source_pdf_page": null
+    }
+  }
+}

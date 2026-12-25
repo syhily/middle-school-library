@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=7.5mm,y=7.5mm,line cap=round,line join=round,>=Stealth,label distance=1pt,
+ v/.style={circle,fill=black,inner sep=1.2pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.75pt}, de/.style={line width=0.75pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\node[v,label=below left:{$v_1$}] (v1) at (0,2.2) {};
+\node[v] (a) at (1.0,2.5) {}; \node[v] (b) at (2.4,3.5) {};
+\node[v,label=below left:{$v_i$}] (vi) at (4.0,2.1) {};
+\node[v] (vl) at (6.4,2.8) {}; \node[v] (vk) at (6.4,0.6) {};
+\draw[de] (v1)--(a) (a)--(b) (b)--(vi) (vi)--(vl) (vi)--(vk);
+\node[lb] at (5.35,3.02) {$f(i,l)<c(i,l)$};
+\node[lb] at (5.2,0.82) {$f(k,i)>0$};
+\node[lb,align=center,anchor=west] at (6.58,2.8) {$v_l$\\$(i,+)$};
+\node[lb,align=center,anchor=west] at (6.58,0.6) {$v_k$\\$(i,-)$};
+\end{tikzpicture}

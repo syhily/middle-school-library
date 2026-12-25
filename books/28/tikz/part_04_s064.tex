@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=7mm,y=7.5mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt},
+ lb/.style={font=\scriptsize,inner sep=0.8pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt}]
+\begin{scope}[shift={(-2.15,0)}]
+\node[v] (t) at (0,1.6) {};
+\node[v] (u) at (1.25,1.4) {};
+\node[v] (r) at (1.85,0.45) {};
+\node[v] (br) at (1.2,-1.2) {};
+\node[v] (bl) at (-1.2,-1.2) {};
+\node[v] (l) at (-1.75,0.45) {};
+\node[v] (o) at (0.05,0.05) {};
+\draw[th] (l)--(t) (t)--(u) (o)--(t) (o)--(r) (o)--(br) (o)--(bl);
+\draw[e] (u)--(r) (r)--(br) (bl)--(br) (l)--(bl);
+\node[lb] at (1.66,1.06) {$e_i$};
+\node[lb] at (0.27,0.92) {$e_j$};
+\node[lb] at (0.80,1.06) {$C$};
+\end{scope}\begin{scope}[shift={(2.15,0)}]
+\node[v] (t) at (0,1.6) {};
+\node[v] (u) at (1.25,1.4) {};
+\node[v] (r) at (1.85,0.45) {};
+\node[v] (br) at (1.2,-1.2) {};
+\node[v] (bl) at (-1.2,-1.2) {};
+\node[v] (l) at (-1.75,0.45) {};
+\node[v] (o) at (0.05,0.05) {};
+\draw[th] (l)--(t) (t)--(u) (u)--(r) (o)--(r) (o)--(br) (o)--(bl);
+\draw[e] (o)--(t) (r)--(br) (bl)--(br) (l)--(bl);
+\node[lb] at (1.66,1.06) {$e_i$};
+\node[lb] at (0.27,0.92) {$e_j$};
+\end{scope}
+\end{tikzpicture}

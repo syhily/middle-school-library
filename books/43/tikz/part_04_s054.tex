@@ -1,0 +1,37 @@
+\begin{tikzpicture}[
+  font=\fontsize{8bp}{9.8bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\node[draw, rounded corners=2.3mm, minimum width=16.00mm, minimum height=5.00mm, align=center] (start) at (35.00,101.00) {开始};
+\draw (3.00,87.00) -- (61.00,87.00) -- (67.00,96.00) -- (9.00,96.00) -- cycle;
+\node[align=center,font=\fontsize{8bp}{10bp}\selectfont] at (35.0,91.5) {键盘输入 $x_0,x_1,\cdots,x_99$\\$y_0,y_1,\cdots,y_99$};
+\node[draw, minimum width=34.00mm, minimum height=5.50mm, align=center] (init) at (35.00,79.50) {$0 \Rightarrow S_m \qquad 0 \to i$};
+\node[draw, minimum width=30.00mm, minimum height=5.50mm, align=center] (body) at (35.00,69.50) {$x_i y_i \Rightarrow S$};
+\node[draw, diamond, inner sep=0.5mm, minimum width=30.00mm, minimum height=10.00mm, align=center] (d1) at (35.00,57.50) {$S \le S_m?$};
+\node[draw, font=\fontsize{7.5bp}{9.5bp}\selectfont, minimum width=36.00mm, minimum height=7.50mm, align=center] (upd) at (35.00,43.00) {$i \Rightarrow m,\ x_i \Rightarrow x_m$\\$y_i \Rightarrow y_m,\ S \Rightarrow S_m$};
+\node[draw, minimum width=22.00mm, minimum height=5.50mm, align=center] (inc) at (35.00,32.00) {$i+1 \Rightarrow i$};
+\node[draw, diamond, inner sep=0.5mm, minimum width=30.00mm, minimum height=10.00mm, align=center] (d2) at (35.00,18.50) {$i \le 99?$};
+\draw (7.50,4.25) -- (57.50,4.25) -- (62.50,9.75) -- (12.50,9.75) -- cycle;
+\node at (35.0,7) {输出 $m,\ x_m,\ y_m,\ S_m$};
+\node[draw, rounded corners=2.3mm, minimum width=16.00mm, minimum height=4.80mm, align=center] (end) at (35.00,-0.80) {结束};
+\draw[->] (start.south) -- (35,96);
+\draw[->] (35,87) -- (init.north);
+\draw[->] (init.south) -- (body.north);
+\draw[->] (body.south) -- (d1.north);
+\draw[->] (d1.south) -- (upd.north);
+\node[anchor=west,fill=white,inner sep=0.4pt] at (36.5,50) {否};
+\draw[->] (d1.east) -- (61,57.5) -- (61,32) -- (inc.east);
+\node[anchor=south,fill=white,inner sep=0.4pt] at (55,57.6) {是};
+\draw[->] (upd.south) -- (inc.north);
+\draw[->] (inc.south) -- (d2.north);
+\draw[->] (d2.west) -- (3,18.5) -- (3,69.5) -- (body.west);
+\node[anchor=north,fill=white,inner sep=0.4pt] at (11.5,17.8) {是};
+\draw[->] (d2.south) -- (35.00,9.75);
+\node[anchor=west,fill=white,inner sep=0.4pt] at (36.5,11.5) {否};
+\draw[->] (35.00,4.25) -- (end.north);
+\end{tikzpicture}

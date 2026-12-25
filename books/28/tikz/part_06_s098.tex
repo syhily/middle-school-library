@@ -1,0 +1,18 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,
+ bx/.style={draw,line width=0.7pt,align=left,inner sep=3pt,font=\scriptsize},
+ bc/.style={bx,align=center}, arr/.style={->,line width=0.7pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white},
+ lw/.style={line width=0.7pt}]
+\node[bc,minimum width=36mm] (b1) at (0,0) {1. 求出第一个流};
+\node[bc,text width=32mm,below=4mm of b1] (b2) {2. 检查现有的流\\是不是最大流};
+\node[bc,anchor=north] (b3) at ($(b2.south)+(-14mm,-9mm)$) {3. 把现有的流改进\\成一个更好的流};
+\node[bc,minimum width=25mm,anchor=north] (b4) at ($(b2.south)+(15mm,-9mm)$) {计 算 结 束};
+\draw[arr] (b1)--(b2);
+\draw[lw] (b2.south) -- ($(b2.south)+(0,-3.5mm)$) coordinate (jm);
+\draw[arr] (jm) -| (b3.north);
+\draw[arr] (jm) -| (b4.north);
+\node[lb] at ($(jm)!0.5!(b3.north |- jm)$) {否};
+\node[lb] at ($(jm)!0.5!(b4.north |- jm)$) {是};
+\coordinate (sx) at ($(b3.west)+(-5mm,0)$);
+\draw[lw] (b3.west) -- (sx |- b3.west) -- (sx |- b2.west);
+\draw[arr] (sx |- b2.west) -- (b2.west);
+\end{tikzpicture}

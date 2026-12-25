@@ -1,0 +1,50 @@
+\begin{tikzpicture}[x=0.47mm,y=0.47mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=2mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (6,6) rectangle (94,94);
+\draw (50,6) -- (50,94);
+\draw (6,50) -- (94,50);
+
+\begin{scope}[shift={(28,94)}]
+\fill[white] (-3.4,-2.2) rectangle (3.4,2.2);
+\draw (-2.2,-2.6) .. controls (-0.6,-1) and (-0.6,1) .. (-2.2,2.6);
+\draw (2.2,-2.6) .. controls (0.6,-1) and (0.6,1) .. (2.2,2.6);
+\end{scope}
+\begin{scope}[shift={(72,94)}]
+\fill[white] (-3.4,-2.2) rectangle (3.4,2.2);
+\draw (-2.2,-2.6) .. controls (-0.6,-1) and (-0.6,1) .. (-2.2,2.6);
+\draw (2.2,-2.6) .. controls (0.6,-1) and (0.6,1) .. (2.2,2.6);
+\end{scope}
+\begin{scope}[shift={(72,6)}]
+\fill[white] (-3.4,-2.2) rectangle (3.4,2.2);
+\draw (-2.2,-2.6) .. controls (-0.6,-1) and (-0.6,1) .. (-2.2,2.6);
+\draw (2.2,-2.6) .. controls (0.6,-1) and (0.6,1) .. (2.2,2.6);
+\end{scope}
+\begin{scope}[shift={(6,28)}]
+\fill[white] (-2.2,-3.4) rectangle (2.2,3.4);
+\draw (-2.6,-2.2) .. controls (-1,-0.6) and (1,-0.6) .. (2.6,-2.2);
+\draw (-2.6,2.2) .. controls (-1,0.6) and (1,0.6) .. (2.6,2.2);
+\end{scope}
+\begin{scope}[shift={(28,50)}]
+\fill[white] (-3.4,-2.2) rectangle (3.4,2.2);
+\draw (-2.2,-2.6) .. controls (-0.6,-1) and (-0.6,1) .. (-2.2,2.6);
+\draw (2.2,-2.6) .. controls (0.6,-1) and (0.6,1) .. (2.2,2.6);
+\end{scope}
+\begin{scope}[shift={(72,50)}]
+\fill[white] (-3.4,-2.2) rectangle (3.4,2.2);
+\draw (-2.2,-2.6) .. controls (-0.6,-1) and (-0.6,1) .. (-2.2,2.6);
+\draw (2.2,-2.6) .. controls (0.6,-1) and (0.6,1) .. (2.2,2.6);
+\end{scope}
+\begin{scope}[shift={(50,72)}]
+\fill[white] (-2.2,-3.4) rectangle (2.2,3.4);
+\draw (-2.6,-2.2) .. controls (-1,-0.6) and (1,-0.6) .. (2.6,-2.2);
+\draw (-2.6,2.2) .. controls (-1,0.6) and (1,0.6) .. (2.6,2.2);
+\end{scope}
+\begin{scope}[shift={(50,28)}]
+\fill[white] (-2.2,-3.4) rectangle (2.2,3.4);
+\draw (-2.6,-2.2) .. controls (-1,-0.6) and (1,-0.6) .. (2.6,-2.2);
+\draw (-2.6,2.2) .. controls (-1,0.6) and (1,0.6) .. (2.6,2.2);
+\end{scope}
+\node[font=\fontsize{9bp}{10bp}\selectfont] at (28,72) {甲};
+\node[font=\fontsize{9bp}{10bp}\selectfont] at (72,72) {丁};
+\node[font=\fontsize{9bp}{10bp}\selectfont] at (28,28) {乙};
+\node[font=\fontsize{9bp}{10bp}\selectfont] at (72,28) {丙};
+\end{tikzpicture}

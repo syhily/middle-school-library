@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.65pt,line cap=round,line join=round,>=latex,font=\fontsize{9}{11}\selectfont]
+\begin{scope}[xshift=0mm]
+\draw[->] (-4,0) -- (26,0) node[below left=0.3mm] {$x$};
+\draw[->] (0,-4) -- (0,23) node[below left=0.3mm] {$y$};
+\node[anchor=north east] at (-0.3,-0.3) {$O$};
+\draw[line width=0.75pt] plot[domain=0:9.5,samples=40,smooth] (\x,{0.22*(\x)*(\x)});
+\draw[line width=0.75pt] plot[domain=0:11.2,samples=40,smooth] (\x,{0.14*(\x)*(\x)});
+\draw[line width=0.75pt] plot[domain=0:12.8,samples=40,smooth] (\x,{0.095*(\x)*(\x)});
+\draw[line width=0.75pt] plot[domain=0:22,samples=20] (\x,{0.85*(\x)});
+\node at (10.5,22.6) {$k>1$};
+\node[anchor=north] at (17,11.8) {$k=1$};
+\node at (9,-9) {(1)};
+\end{scope}
+\begin{scope}[xshift=31mm]
+\draw[->] (-4,0) -- (26,0) node[below left=0.3mm] {$x$};
+\draw[->] (0,-4) -- (0,23) node[below left=0.3mm] {$y$};
+\node[anchor=north east] at (-0.3,-0.3) {$O$};
+\draw[line width=0.75pt] plot[domain=0.02:19,samples=60,smooth] (\x,{3.8*sqrt(\x)});
+\draw[line width=0.75pt] plot[domain=0.02:21,samples=60,smooth] (\x,{2.75*sqrt(\x)});
+\draw[line width=0.75pt] plot[domain=0.02:23,samples=60,smooth] (\x,{1.85*sqrt(\x)});
+\node at (14,20) {$0<k<1$};
+\node at (9,-9) {(2)};
+\end{scope}
+\begin{scope}[xshift=62mm]
+\draw[->] (-4,0) -- (26,0) node[below left=0.3mm] {$x$};
+\draw[->] (0,-4) -- (0,23) node[below left=0.3mm] {$y$};
+\node[anchor=north east] at (-0.3,-0.3) {$O$};
+\draw[line width=0.75pt] plot[domain=0.85:22,samples=60,smooth] (\x,{17.5/(\x+0.25)});
+\draw[line width=0.75pt] plot[domain=0.35:19,samples=60,smooth] (\x,{10.5/(\x+0.2)});
+\node at (12.5,18) {$k<0$};
+\node at (9,-9) {(3)};
+\end{scope}
+\end{tikzpicture}

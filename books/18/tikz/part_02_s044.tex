@@ -1,0 +1,15 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (O) at (0.000,0.000); \coordinate (A) at (0.260,0.930); \coordinate (B) at (1.570,1.770); \coordinate (C) at (2.730,0.190); \coordinate (D) at (2.150,0.980);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+\fill (1.520,0.963) circle[radius=0.55mm];
+\draw[->] (O) -- (A); \draw[->] (O) -- (B); \draw[->] (O) -- (C);
+\draw[->] (-0.3,0) -- (3.25,0); \node[below=1mm] at (3.2,0) {$x$};
+\draw[->] (0,-0.3) -- (0,2.25); \node[left=1mm] at (0,2.2) {$y$};
+\node[below left=1mm] at (O) {$O$};
+\node[above left=0.8mm] at (A) {$A$};
+\node[above=1mm] at (B) {$B$};
+\node[right=1mm] at (C) {$C$};
+\node[above right=0.8mm] at (D) {$D$};
+\node[below=1.1mm] at (1.52,0.963) {$G$};
+\end{tikzpicture}

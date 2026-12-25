@@ -1,0 +1,27 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{12}{14.4}\selectfont,inner sep=0.5pt}]
+\coordinate (A) at (0.000,0.000);
+\coordinate (B) at (3.400,0.000);
+\coordinate (C) at (3.400,3.400);
+\coordinate (D) at (0.000,3.400);
+\coordinate (E) at (4.808,0.000);
+\coordinate (F) at (0.000,4.808);
+\coordinate (H) at (1.408,3.400);
+\coordinate (G) at (3.400,1.408);
+\coordinate (K) at (2.404,2.404);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (B) -- (E);
+\draw (D) -- (F);
+\draw (A) -- (C);
+\draw (F) -- (E);
+\draw[dashed] (A) -- (G);
+\draw[dashed] (C) -- (E);
+\node[lbl] at (-0.240,-0.250) {$A$};
+\node[lbl] at (3.400,-0.300) {$B$};
+\node[lbl] at (4.858,-0.300) {$E$};
+\node[lbl] at (-0.320,3.400) {$D$};
+\node[lbl] at (-0.180,5.108) {$F$};
+\node[lbl] at (3.660,3.620) {$C$};
+\node[lbl] at (1.408,3.760) {$H$};
+\node[lbl] at (3.720,1.458) {$G$};
+\node[lbl] at (1.968,2.462) {$K$};
+\end{tikzpicture}

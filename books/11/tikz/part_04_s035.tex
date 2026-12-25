@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw[->] (-0.5,0) -- (4.7,0) node[below right] {$t$};
+\draw[->] (0,-0.9) -- (0,3.0) node[left] {$Y$};
+\draw[line width=1pt] plot[domain=0:4.0,smooth,variable=\x] ({\x},{0.375*\x*(4.0-\x)});
+\draw[->] (0,0) -- (0.92,2.27) node[right] {$v_0$};
+\draw (0.6,0) arc (0:68:0.6);
+\node at (0.78,0.4) {$\varphi$};
+\draw[dashed] (2.0,0) -- (2.0,1.5);
+\node[right] at (2.03,0.78) {$h$};
+\node[below left] at (0,0) {$O$};
+\end{tikzpicture}

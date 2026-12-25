@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
+\draw[->] (-12,0) -- (26,0) node[below left=0.5mm] {$x$};
+\draw[->] (0,-14) -- (0,22) node[below left=0.5mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-2.5:22,samples=60,smooth] (\x,{-0.11*(\x-2.5)*(\x-17)});
+\fill (2.5,0) circle (0.55);
+\fill (17,0) circle (0.55);
+\node[below left=0.3mm] at (0,0) {$O$};
+\node[anchor=north west,inner sep=0.5pt] at (3.2,-0.8) {$(x_1,0)$};
+\node[anchor=south west,inner sep=0.5pt] at (17.6,0.8) {$(x_2,0)$};
+\end{tikzpicture}

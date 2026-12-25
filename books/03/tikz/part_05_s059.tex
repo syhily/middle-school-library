@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (0.3,3.4) -- (0,0);
+\draw[m] (0,0) -- (2.7,0.425);
+\draw[d] (2.7,0.425) -- (5.4,0.85);
+\draw[m] (0.3,3.4) -- (2.5,2.3);
+\draw[d] (2.5,2.3) -- (5.4,0.85);
+\draw[m] (0.3,3.4) -- (2.7,0.425);
+\draw[m] (0,0) -- (2.5,2.3);
+\draw[m] (2.5,2.3) -- (2.7,0.425);
+\draw[t,fill=white] (1.747,1.607) circle (0.055);
+\draw[t,fill=white] (5.4,0.85) circle (0.055);
+\node[anchor=south] at (0.25,3.58) {$A$};
+\node[anchor=north east] at (-0.15,-0.15) {$C$};
+\node[anchor=south] at (2.55,2.48) {$P$};
+\node[anchor=south] at (1.4,3.01) {$b$};
+\node[anchor=north] at (1.35,0.032) {$a$};
+\node[anchor=north] at (2.78,0.205) {$B$};
+\node[anchor=east] at (1.527,1.557) {$Q$};
+\node[anchor=west] at (5.6,0.9) {$C^{*}$};
+\end{tikzpicture}

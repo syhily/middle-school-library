@@ -1,0 +1,13 @@
+\begin{tikzpicture}[line cap=round, line join=round, x=0.55cm, every node/.style={font=\small}]
+\draw[thick,->] (-0.8,0) -- (23,0) node[right] {$z$};
+\foreach \x/\lab in {2/70, 5.71/\frac{500}{7}, 7/75, 17.71/\frac{600}{7}, 20/90}{
+  \draw (\x,0.12) -- (\x,-0.12);
+  \node[below] at (\x,-0.12) {$\lab$};
+}
+\draw[thick] (5.71,0.75) -- (17.71,0.75);
+\draw (5.71,0.65)--(5.71,0.85); \draw (17.71,0.65)--(17.71,0.85);
+\node[above] at (11.71,0.75) {(7)};
+\draw[thick] (7,0.38) -- (20,0.38);
+\draw (7,0.28)--(7,0.48); \draw (20,0.28)--(20,0.48);
+\node[above] at (13.5,0.38) {(8)};
+\end{tikzpicture}

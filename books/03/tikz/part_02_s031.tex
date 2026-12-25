@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{13.5}{16.2}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (2.5,3) -- (0,0);
+\draw[m] (0,0) -- (4.1,0);
+\draw[d] (2.5,3) -- (4.1,0);
+\draw[m] (2.5,3) -- (2.6,0);
+\draw[m] (1.3,1.56) -- (4.1,0);
+\draw[d] (0,0) -- (2.572,0.852);
+\node[anchor=south] at (2.58,3.16) {$A$};
+\node[anchor=north east] at (-0.14,-0.15) {$B$};
+\node[anchor=north] at (2.54,-0.2) {$C$};
+\node[anchor=north west] at (4.24,-0.14) {$D$};
+\node[anchor=east] at (1.08,1.61) {$F$};
+\node[anchor=south west] at (2.752,1.032) {$E$};
+\end{tikzpicture}

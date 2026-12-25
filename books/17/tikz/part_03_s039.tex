@@ -1,0 +1,31 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.45pt,font=\fontsize{16.5}{19.5}\selectfont]
+\coordinate (V) at (2.765,6.18);
+\coordinate (B) at (0.407,3.334);
+\coordinate (A) at (1.789,0.732);
+\coordinate (C) at (3.822,3.253);
+\coordinate (X) at (5.701,3.208);
+\coordinate (Y) at (3.077,2.328);
+\coordinate (Z) at (1.264,1.721);
+\coordinate (VBe) at (0.053,2.907);
+\coordinate (VAe) at (1.672,0.078);
+\coordinate (VXe) at (6.053,2.851);
+\coordinate (VYe) at (3.123,1.751);
+\coordinate (VZe) at (1.039,1.052);
+\draw (V) -- (VBe);
+\draw (V) -- (VAe);
+\draw[dashed] (V) -- (C);
+\draw[dashed] (B) -- (X);
+\draw (B) -- (A);
+\draw (C) -- (A);
+\draw (V) -- (VXe);
+\draw (V) -- (VYe);
+\draw (V) -- (VZe);
+\draw[dashed] (Z) -- (X);
+\node[inner sep=1.2pt] at (2.765,6.58) {$V$};
+\node[inner sep=1.2pt] at (0.007,3.434) {$B$};
+\node[inner sep=1.2pt] at (1.372,-0.172) {$A$};
+\node[inner sep=1.2pt] at (4.082,3.472) {$C$};
+\node[inner sep=1.2pt] at (5.981,3.528) {$X$};
+\node[inner sep=1.2pt] at (3.427,1.948) {$Y$};
+\node[inner sep=1.2pt] at (0.904,1.471) {$Z$};
+\end{tikzpicture}

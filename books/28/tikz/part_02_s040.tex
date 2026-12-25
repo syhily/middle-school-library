@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=4.5mm,y=5mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\node[v,label=below left:{$v_1$}] (v1) at (0,1.6) {};
+\node[v,label=above:{$v_2$}] (v2) at (2.1,4.0) {};
+\node[v,label=right:{$v_3$}] (v3) at (3.4,1.8) {};
+\node[v,label=below:{$v_4$}] (v4) at (3.0,0) {};
+\node[v,label=below:{$v_6$}] (v6) at (6.4,0) {};
+\draw[e,->] (v1)--node[lb,above left]{$8$} (v2);
+\draw[e,->] (v1)--node[lb,above]{$6$} (v3);
+\draw[line width=1.8pt] (v1)--node[lb,below left]{$2$} (v4);
+\draw[e,->] (v4) to[bend left=25] node[lb,left]{$2$} (v3);
+\draw[e,->] (v3) to[bend left=22] node[lb,right,pos=0.58]{$3$} (v4);
+\draw[e,->] (v4)--node[lb,below]{$2$} (v6);
+\draw[dashed,line width=0.85pt,->] (v3) .. controls (4.6,3.2) and (6.8,3.0) .. (6.7,1.6)
+  .. controls (6.65,0.8) and (6.55,0.4) .. (v6);
+\node[v] at (5.65,2.65) {}; \node[v] at (6.78,1.55) {};
+\node[font=\scriptsize] at (7.05,2.5) {$p$};
+\end{tikzpicture}

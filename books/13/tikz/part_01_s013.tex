@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{10.5pt}{12.5pt}\selectfont}]
+\draw[-{latex},line width=0.7pt] (-2.5,0) -- (100,0);
+\draw[-{latex},line width=0.7pt] (0,-2) -- (0,13.5);
+\draw[line width=0.85pt] (0,0) -- (8,9) -- (16,0) -- (24,0) -- (32,9) -- (40,9) -- (48,0);
+\fill (55,0) circle (0.5mm);
+\fill (59.5,0) circle (0.5mm);
+\fill (64,0) circle (0.5mm);
+\draw[line width=0.85pt] (70,0) -- (81,9) -- (92,0);
+\fill (0,0) circle (0.75mm);
+\foreach \x in {8,16,24,32,40,48,70,81,92} \draw[line width=0.5pt] (\x,-0.9) -- (\x,0.9);
+\draw[line width=0.5pt] (0,-0.9) -- (0,9.8);
+\node[anchor=north] at (0,-1.8) {$0$};
+\node[anchor=north] at (8,-1.8) {$1$};
+\node[anchor=north] at (16,-1.8) {$2$};
+\node[anchor=north] at (24,-1.8) {$3$};
+\node[anchor=north] at (32,-1.8) {$4$};
+\node[anchor=north] at (40,-1.8) {$5$};
+\node[anchor=north] at (48,-1.8) {$6$};
+\node[anchor=north] at (70,-1.8) {$n-2$};
+\node[anchor=north] at (81,-1.8) {$n-1$};
+\node[anchor=north] at (92,-1.8) {$n$};
+\node[anchor=east] at (-1.5,13) {$y$};
+\node[anchor=west] at (100,0.5) {$x$};
+\node[anchor=east] at (-1.5,9) {$1$};
+\end{tikzpicture}

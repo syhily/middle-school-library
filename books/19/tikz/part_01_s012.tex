@@ -1,0 +1,21 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{12}{14.4}\selectfont,inner sep=0.5pt}]
+\coordinate (A) at (0.000,3.640);
+\coordinate (B) at (-2.100,0.000);
+\coordinate (C) at (2.100,0.000);
+\coordinate (P) at (-0.200,-0.950);
+\coordinate (Q) at (-0.327,1.170);
+\path[pattern=north east lines,pattern color=black!55] (0.000,3.640) -- (-2.100,0.000) -- (-0.327,1.170) -- cycle;
+\path[pattern=north east lines,pattern color=black!55] (-2.100,0.000) -- (-0.200,-0.950) -- (2.100,0.000) -- cycle;
+\draw (0.000,3.640) -- (-2.100,0.000) -- (2.100,0.000) -- cycle;
+\draw (-0.200,-0.950) -- (-2.100,0.000);
+\draw (-0.200,-0.950) -- (2.100,0.000);
+\draw (-0.200,-0.950) -- (0.000,3.640);
+\draw (-0.327,1.170) -- (-2.100,0.000);
+\draw (-0.327,1.170) -- (0.000,3.640);
+\draw (-0.327,1.170) -- (-0.200,-0.950);
+\node[lbl] at (0.000,3.960) {$A$};
+\node[lbl] at (-2.380,-0.120) {$B$};
+\node[lbl] at (2.380,-0.120) {$C$};
+\node[lbl] at (-0.180,-1.290) {$P$};
+\node[lbl] at (-0.627,1.390) {$Q$};
+\end{tikzpicture}

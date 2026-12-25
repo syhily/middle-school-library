@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\fontsize{12.71}{14.71}\selectfont}]
+\begin{scope}[scale=0.86]
+\draw (-2.7,-1.42) -- (2.8,-1.42) -- (3.6,1.5) -- (-1.9,1.5) -- cycle;
+\node at (-2.15,-0.95) {$\alpha$};
+\coordinate (O) at (1.6,-0.05);
+\coordinate (A) at (0.2,0.85);
+\coordinate (B) at (0.0,-0.85);
+\coordinate (C) at (-1.4,0.05);
+\coordinate (D) at (0.840,-0.430);
+\draw (A) -- (C) -- (B);
+\draw (A) -- (D);
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (B);
+\draw (1.314,0.134) arc[start angle=147.26,end angle=206.57,radius=0.34];
+\node at (0.978,-0.016) {$\theta$};
+\draw[->] (O) -- (1.6,1.75);
+\node[right] at (1.66,1.65) {$\bm{c}$};
+\node[above] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[left] at (C) {$C$};
+\node at (0.420,-0.280) {$D$};
+\node[above right] at (0.95,0.48) {$\bm{a}$};
+\node[below] at (0.95,-0.68) {$\bm{b}$};
+\node[right] at (1.66,-0.08) {$O$};
+\end{scope}
+\end{tikzpicture}

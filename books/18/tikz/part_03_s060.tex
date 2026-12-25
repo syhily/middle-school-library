@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\fontsize{12.07}{14.07}\selectfont}]
+\begin{scope}[scale=0.86]
+\draw (0,0) circle (2.0);
+\coordinate (A) at (-2,0);
+\coordinate (C) at (2,0);
+\coordinate (O) at (0,0);
+\coordinate (B) at (1.1,1.67);
+\draw[->] (A) -- (O);
+\draw[->] (O) -- (C);
+\draw[->] (O) -- (B);
+\draw[->] (A) -- (B);
+\draw[->] (B) -- (C);
+\node[below left] at (A) {$A$};
+\node[below] at (O) {$O$};
+\node[below right] at (C) {$C$};
+\node[above] at (B) {$B$};
+\node[below] at (-1.0,0) {$\boldsymbol{a}$};
+\node[below] at (1.0,0) {$\boldsymbol{a}$};
+\node[left] at (0.5,0.95) {$\boldsymbol{b}$};
+\end{scope}
+\end{tikzpicture}

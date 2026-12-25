@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=12mm,y=12mm,line width=0.75pt,>=latex]
+  \begin{scope}
+    \clip (-2.4,0) -- (0,0) -- (0,2.4) -- cycle;
+    \foreach \t in {-2.2,-1.96,...,0.2} {
+      \draw[line width=0.55pt] (\t,0) -- (0,-\t);
+    }
+  \end{scope}
+  \draw[line width=1pt] (-2.4,0) -- (0,2.4);
+  \draw[->] (-2.9,0) -- (2.05,0);
+  \draw[->] (0,-1.05) -- (0,2.95);
+  \node[below=1pt] at (1.85,0) {$x$};
+  \node[left=1pt] at (0,2.8) {$y$};
+  \node[anchor=west,inner sep=1pt] at (0.1,2.72) {$w_3=\infty$};
+  \draw[fill=white] (0,1) circle (1.5pt);
+  \node[right=2pt] at (0,1) {$w_2=i$};
+  \draw[fill=white] (0,0) circle (1.5pt);
+  \node[below right=0.5pt] at (0,0) {$w_1=0$};
+  \draw[fill=white] (-1,0) circle (1.5pt);
+  \node[below=2pt] at (-1,0) {$w_4=-1$};
+  \node[below=2pt] at (-2.3,0) {$w_3=\infty$};
+  \node at (-0.2,-1.55) {图~84};
+\end{tikzpicture}

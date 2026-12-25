@@ -1,0 +1,31 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.5790]
+\coordinate (O) at (3.4,3.4);
+\coordinate (A) at (0.2,3.4);
+\coordinate (B) at (4.9,4.9);
+\coordinate (C) at (3.4,0.2);
+\coordinate (T) at (1.7,4.9);
+\coordinate (L) at (0.2,0.2);
+\coordinate (R) at (4.9,1.7);
+\coordinate (H) at (1.7,1.7);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (O) -- (C);
+\draw (A) -- (T);
+\draw (A) -- (L);
+\draw (B) -- (T);
+\draw (B) -- (R);
+\draw (C) -- (L);
+\draw (C) -- (R);
+\draw[dashed] (T) -- (H);
+\draw[dashed] (L) -- (H);
+\draw[dashed] (R) -- (H);
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (B);
+\draw[->] (O) -- (C);
+\node[anchor=east] at (-0.05,3.4) {$A$};
+\node[anchor=south west] at (5.05,5.05) {$B$};
+\node[anchor=north] at (3.4,-0.12) {$C$};
+\node[anchor=west] at (3.75,3.1) {$O$};
+\end{scope}
+\end{tikzpicture}

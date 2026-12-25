@@ -1,0 +1,38 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,font=\fontsize{10}{11.8}\selectfont]
+\coordinate (v1) at (-2.859,2.355);
+\coordinate (v2) at (-1.942,0.936);
+\coordinate (v3) at (0.469,0.997);
+\coordinate (v4) at (3.345,2.493);
+\coordinate (v5) at (-3.268,-2.478);
+\coordinate (v6) at (1.935,-2.462);
+\fill (v1) circle[radius=2.1pt];
+\fill (v2) circle[radius=2.1pt];
+\fill (v3) circle[radius=2.1pt];
+\fill (v4) circle[radius=2.1pt];
+\fill (v5) circle[radius=2.1pt];
+\fill (v6) circle[radius=2.1pt];
+\draw[line width=0.85pt] (v1) -- (v2);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-2.7386,1.5576) {$e_1$};
+\draw[line width=0.85pt] (v2) -- (v3);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-0.7512,0.5912) {$e_2$};
+\draw[line width=0.85pt] (v2) .. controls (-3.1510,-0.5201) .. (v5);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-3.1971,-0.5369) {$e_3$};
+\draw[line width=0.85pt] (v5) .. controls (-2.4234,-0.8542) .. (v2);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-2.0202,-0.9433) {$e_4$};
+\draw[line width=0.85pt] (v5) -- (v6);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-0.7512,-2.8150) {$e_5$};
+\draw[line width=0.85pt] (v3) -- (v6);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (0.7510,-0.8441) {$e_6$};
+\draw[line width=0.85pt] (v4) -- (v6);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (2.9369,-0.0992) {$e_7$};
+\draw[line width=0.85pt] (v3) .. controls (1.6762,2.2714) .. (v4);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (1.5053,2.5855) {$e_8$};
+\draw[line width=0.85pt] (v4) .. controls (2.1377,1.2192) .. (v3);
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (2.1612,0.9442) {$e_9$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-2.9361,2.7848) {$v_1$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-1.6958,1.3271) {$v_2$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (0.2077,1.3584) {$v_3$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (3.3596,2.8917) {$v_4$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (-3.3598,-2.8764) {$v_5$};
+\node[font=\fontsize{10}{11.8}\selectfont,inner sep=1.4pt] at (1.9493,-2.8919) {$v_6$};
+\end{tikzpicture}

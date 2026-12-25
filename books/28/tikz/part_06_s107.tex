@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=5.6mm,y=5.6mm,line cap=round,line join=round,>=Stealth,label distance=1pt,
+ v/.style={circle,fill=black,inner sep=1.2pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.75pt}, de/.style={line width=0.75pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\node[v,label=below:{$v_1$}] (v1) at (0,1.2) {};
+\node[v,label=above:{$v_2$}] (v2) at (1.6,2.5) {};
+\node[v,label=below:{$v_3$}] (v3) at (3.2,1.5) {};
+\node[v,label=above:{$v_4$}] (v4) at (4.8,2.4) {};
+\node[v,label=below:{$v_5$}] (v5) at (6.4,1.3) {};
+\node[v] (a) at (8.1,2.7) {}; \node[v] (b) at (9.4,2.7) {};
+\node[v,label=below:{$v_n$}] (vn) at (10.8,2.7) {};
+\draw[de] (v1)--(v2) (v2)--(v3) (v3)--(v4) (v4)--(v5) (v5)--(a) (b)--(vn);
+\draw[dotted,line width=1.4pt] (a)--(b);
+\node[lb] at (0.85,1.5) {$f<c$}; \node[lb] at (2.55,2.5) {$f>0$};
+\node[lb] at (4.1,1.45) {$f<c$}; \node[lb] at (5.75,2.45) {$f>0$};
+\node[lb] at (-0.25,0.35) {$(0,+)$}; \node[lb] at (1.6,3.1) {$(l,+)$};
+\end{tikzpicture}

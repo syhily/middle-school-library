@@ -1,0 +1,28 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.6500]
+\fill[white] (0.1,0) -- (7.6,0) -- (9.7,3.2) -- (2.2,3.2) -- cycle;
+\draw (0.1,0) -- (7.6,0) -- (9.7,3.2);
+\draw (0.1,0) -- (1.8,2.59);
+\draw (9.7,3.2) -- (8.2,3.2);
+\fill[white] (1.8,2.1) rectangle (8.2,4.95);
+\draw (1.8,2.1) rectangle (8.2,4.95);
+\draw[dashed] (1.8,2.59) -- (2.2,3.2);
+\draw[dashed] (2.2,3.2) -- (8.2,3.2);
+\node[anchor=center] at (2.25,4.53) {$\beta$};
+\node[anchor=center] at (0.55,0.34) {$\alpha$};
+\coordinate (P) at (3.6,2.1);
+\coordinate (Q) at (7.25,2.1);
+\coordinate (T) at (2.55,4.25);
+\coordinate (R) at (6.2,4.25);
+\draw[dashed] (T) -- (R);
+\draw (Q) -- (R);
+\draw[shorten >=2pt, ->] (P) -- (Q);
+\draw[shorten >=2pt, ->] (P) -- (T);
+\draw[shorten >=2pt, ->] (P) -- (R);
+\node[anchor=center] at (5.45,1.74) {$\boldsymbol{b}'$};
+\node[anchor=center] at (3.42,3.66) {$\boldsymbol{c}$};
+\node[anchor=center] at (4.65,3.66) {$\boldsymbol{a}$};
+\draw[->] (2.5,0.85) -- (5.8,0.85);
+\node[anchor=center] at (4.15,0.48) {$\boldsymbol{b}$};
+\end{scope}
+\end{tikzpicture}

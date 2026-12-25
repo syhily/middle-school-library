@@ -1,0 +1,20 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\draw[fill=white,line width=0.85pt] (3.5,6) -- (38.5,6) -- (32,20) -- (9,20) -- cycle;
+\draw[line width=0.45pt] (9,20) -- (9,24.8) (32,20) -- (32,24.8);
+\draw[<->] (9,23.4) -- (32,23.4);
+\node[fill=white,inner sep=0.6mm] at (20.5,23.4) {$a=82\,\mathrm{cm}$};
+\draw[line width=0.45pt] (3.5,6) -- (3.5,1.2) (38.5,6) -- (38.5,1.2);
+\draw[<->] (3.5,2.6) -- (38.5,2.6);
+\node[fill=white,inner sep=0.6mm] at (21,2.6) {$b=104\,\mathrm{cm}$};
+\draw[line width=0.45pt] (32,20) -- (44,20) (38.5,6) -- (44,6);
+\draw[<->] (42.6,20) -- (42.6,6);
+\node[rotate=90,fill=white,inner sep=0.6mm] at (42.6,13) {$h=44\,\mathrm{cm}$};
+\end{tikzpicture}

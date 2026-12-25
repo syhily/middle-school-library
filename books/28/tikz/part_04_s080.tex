@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=3.4mm,y=3.4mm,line cap=round,line join=round,>=Stealth,label distance=1pt,v/.style={circle,fill=black,inner sep=1.1pt}, ov/.style={circle,draw,fill=white,inner sep=1.1pt},lb/.style={font=\scriptsize,inner sep=0.8pt,fill=white}, every label/.style={font=\scriptsize,inner sep=0.8pt},e/.style={line width=0.65pt}, de/.style={line width=0.65pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=1.8mm]}}}},th/.style={line width=1.35pt}, thde/.style={line width=1.35pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=2mm]}}}},sub/.style={font=\scriptsize,inner sep=1.5pt}]
+% top-left [S_q]
+\draw[line width=0.6pt] (1.85,6.6) ellipse (1.85 and 1.15);
+\node[v] (qa) at (0.8,6.55) {}; \node[v] (qb) at (2.9,6.55) {};
+\draw[de] (qa) to[bend left=28] (qb); \draw[de] (qb) to[bend left=28] (qa);
+\node[lb] at (1.85,7.35) {$[S_q]$};
+
+% top-right [S_p]
+\draw[line width=0.6pt] (6.9,6.3) ellipse (1.95 and 1.95);
+\node[v] (pa) at (6.0,7.1) {}; \node[v,label=above right:{$v_j$}] (pj) at (7.8,7.1) {};
+\node[v] (pb) at (6.0,5.45) {}; \node[v] (pc) at (7.8,5.45) {};
+\draw[de] (pa)--(pb) (pb)--(pc) (pc)--(pj) (pj)--(pa);
+\node[lb] at (8.05,6.25) {$[S_p]$};
+
+% middle [S_l]
+\draw[line width=0.6pt] (5.35,2.55) ellipse (1.95 and 1.65);
+\node[v] (mt) at (4.85,3.15) {}; \node[v] (ml) at (4.85,1.65) {}; \node[v,label=below right:{$v_i$}] (vi) at (6.45,1.65) {};
+\draw[de] (ml)--(mt) (mt)--(vi) (ml)--(vi);
+\node[lb] at (5.2,1.15) {$[S_l]$};
+
+% bottom-left [S_k]
+\draw[line width=0.6pt] (1.65,0.45) ellipse (1.8 and 1.45);
+\node[v] (ka) at (0.7,0.85) {}; \node[v] (kb) at (2.5,0.85) {}; \node[v] (kc) at (1.65,-0.45) {};
+\draw[de] (ka)--(kb) (kb)--(kc) (kc)--(ka);
+\node[lb] at (1.65,-0.82) {$[S_k]$};
+
+% inter-component arcs: Sk->Sl, Sl->Sp (vertical up), Sp->Sq, Sq->Sl (long diagonal)
+\draw[de] (kb)--(ml);
+\draw[de] (vi)--(pc);
+\draw[de] (pa)--(qb);
+\draw[de] (qa) .. controls (2.9,4.6) and (4.4,2.9) .. (vi);
+\end{tikzpicture}

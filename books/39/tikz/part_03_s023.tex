@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (2.25);
+\draw[dashed] (-2.25,0) arc (180:0:2.25 and 0.52);
+\draw (-2.25,0) arc (180:360:2.25 and 0.52);
+% orbit great circle dashed/solid tilted from top-left to bottom-right
+\draw (-1.85,1.3) .. controls (-0.9,0.4) and (-0.3,-1.8) .. (0.95,-1.95);
+\draw[dashed] (-1.85,1.3) .. controls (-0.4,2.5) and (1.8,1.8) .. (0.95,-1.95);
+\draw[->] (0,-2.2) -- (0,3.05) node[right] {$z$};
+\draw[dashed,->] (0,0) -- (3.1,0) node[below] {$y$};
+\draw[->] (0,0) -- (-1.95,-1.95) node[below left] {$x$};
+\coordinate (W) at (-1.35,0.05);
+\coordinate (Q) at (0.15,-0.02);
+\draw (W) -- (Q);
+\draw[fill=white] (W) circle (0.065);
+\draw[fill=white] (Q) circle (0.065);
+\node[left] at (W) {$W$};
+\node[below,fill=white,inner sep=1pt] at (Q) {$Q$};
+\node[above left,fill=white,inner sep=1pt] at (-0.05,0.05) {$O$};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\tikzstyle{box}=[draw,rectangle,line width=0.8pt,align=center,inner sep=4pt]
+\node[box,minimum width=5.6cm,minimum height=0.85cm] (b1) at (0,8.6) {输入症状代号及病历号等};
+\node[box,minimum width=6.0cm,minimum height=1.25cm] (b2) at (0,6.6) {从电脑资料库中取出隶属\\函数并计算其值};
+\node[box,minimum width=6.0cm,minimum height=0.85cm] (b3) at (0,4.75) {根据隶属原则得到数值诊断};
+\node[box,minimum width=6.0cm,minimum height=1.25cm] (b4) at (0,2.8) {从电脑资料库中找出所属\\病型的资料};
+\draw[->] (b1) -- (b2);
+\draw[->] (b2) -- (b3);
+\draw[->] (b3) -- (b4);
+\draw[->] (b4.south) -- (0,1.35) node[midway,right] {输出};
+\draw (-3.5,1.35) -- (3.5,1.35);
+\foreach \x/\txt in {-3.5/{病历号\\姓名}, -2.33/{英文\\症状\\资料}, -1.17/{辨证\\诊断}, 0/{治疗\\法则}, 1.17/{中药\\处方}, 2.33/{针灸\\穴位\\处方}, 3.5/{医嘱}} {
+  \draw[->] (\x,1.35) -- (\x,0.95);
+  \node[draw,minimum width=0.86cm,minimum height=2.3cm,align=center,inner sep=1.5pt] at (\x,-0.25) {\small \txt};
+}
+\end{tikzpicture}

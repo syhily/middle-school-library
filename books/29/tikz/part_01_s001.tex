@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=0.33mm,y=0.33mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=2mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw plot[smooth cycle, tension=0.85] coordinates {(28,80) (68,82) (94,52) (74,8) (24,8) (5,45)};
+\draw (28,80) .. controls (34,72) and (38,69) .. (42,69) -- (56,69) .. controls (60,69) and (64,75) .. (68,82);
+\draw (28,80) .. controls (20,66) and (22,58) .. (30,52);
+\draw (30,52) .. controls (40,63) and (50,62) .. (58,56);
+\draw (30,52) .. controls (36,43) and (45,33) .. (58,38);
+\draw (58,56) .. controls (54.5,48) and (54.5,44) .. (58,38);
+\draw (58,56) .. controls (62.5,48) and (62.5,44) .. (58,38);
+\draw (58,38) .. controls (88,48) and (98,24) .. (72,22) .. controls (58,21) and (52,28) .. (58,38);
+\node[v] at (28,80) [label={[lbl]above left:$4$}] {};
+\node[v] at (68,82) [label={[lbl]above right:$8$}] {};
+\node[v] at (94,52) [label={[lbl]right:$7$}] {};
+\node[v] at (74,8) [label={[lbl]below right:$6$}] {};
+\node[v] at (24,8) [label={[lbl]below left:$5$}] {};
+\node[v] at (42,69) [label={[lbl]below:$10$}] {};
+\node[v] at (56,69) [label={[lbl]below:$9$}] {};
+\node[v] at (30,52) [label={[lbl]left:$3$}] {};
+\node[v] at (58,56) {};
+\node[lbl] at (65,56) {$2$};
+\node[v] at (58,38) [label={[lbl]below:$1$}] {};
+\end{tikzpicture}

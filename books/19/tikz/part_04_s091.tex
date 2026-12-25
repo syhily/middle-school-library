@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,font=\fontsize{7pt}{8.4pt}\selectfont]
+\coordinate (O) at (15.3,11.5);
+\coordinate (P) at (5.15,15.35); \coordinate (M) at (25.05,15.85);
+\coordinate (N) at (5.55,7.15); \coordinate (Q) at (25.45,7.65);
+\draw[line width=0.55pt] (O) ellipse (11.5 and 8.2);
+\draw[line width=0.4pt] (P)--(M)--(Q)--(N)--cycle;
+\draw[line width=0.4pt] (P)--(Q) (M)--(N);
+\draw[line width=0.35pt,{Latex[length=1.8mm]}-{Latex[length=1.8mm]}] (0.5,11.5)--(30.1,11.5);
+\draw[line width=0.35pt,-{Latex[length=1.8mm]}] (15.3,0.5)--(15.3,22.8);
+\node[above left=0.2mm,inner sep=0.4pt] at (P) {$P$};
+\node[above right=0.2mm,inner sep=0.4pt] at (M) {$M$};
+\node[below left=0.2mm,inner sep=0.4pt] at (N) {$N$};
+\node[below right=0.4mm,inner sep=0.4pt] at (Q) {$Q$};
+\node[fill=white,inner sep=0.4pt] at (16.7,9.9) {$O$};
+\end{tikzpicture}

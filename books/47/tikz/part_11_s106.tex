@@ -1,0 +1,38 @@
+\begin{tikzpicture}[line cap=round,line join=round,
+  g06a_main/.style={line width=0.85pt},
+  thin_line/.style={line width=0.612pt}
+]
+\fill[fill=black!8] (0,0)--(1.2,0)--(0,1.85)-- cycle;
+\fill[fill=black!8] (1.85,3.05)--(3.05,3.05)--(3.05,1.2)-- cycle;
+\pattern[pattern=north east lines] (0,1.85)--(0,3.05)--(1.85,3.05)-- cycle;
+\pattern[pattern=north east lines] (1.2,0)--(3.05,0)--(3.05,1.2)-- cycle;
+\draw[g06a_main] (0,0)--(3.05,0)--(3.05,3.05)--(0,3.05)-- cycle;
+\draw[line width=0.8pt] (0,1.85)--(1.85,3.05)--(3.05,1.2)--(1.2,0)-- cycle;
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt,fill=white] at (0.4,0.6167) {I};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt,fill=white] at (2.65,2.4333) {I};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt,fill=white] at (0.6167,2.65) {II};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt,fill=white] at (2.4333,0.4) {II};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (1.6165,1.6165) {III};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (0.8517,1.0883) {$c$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (-0.3,0.925) {$b$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (0.6,-0.32) {$a$};
+\pattern[pattern=dots] (6,0)--(7.2,0)--(6,1.85)-- cycle;
+\draw[g06a_main] (6,0)--(9.05,0)--(9.05,3.05)--(6,3.05)-- cycle;
+\draw[g06a_main] (4.15,-1.2)--(7.2,-1.2)--(7.2,1.85)--(4.15,1.85)-- cycle;
+\draw[line width=0.85pt] (6,1.85)--(7.85,3.05)--(9.05,1.2)--(7.2,0)-- cycle;
+\draw[line width=0.75pt] (4.15,0)--(6,-1.2);
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (5.64,0.962) {$b$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (6.66,-0.38) {$a$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (7.044,0.666) {$c$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (4.55,-2) {{（第1题图）}};
+\draw[g06a_main] (11.35,2.25)--(12.65,2.25)--(13.6,-1.3)--(11.35,-1.3)-- cycle;
+\draw[line width=0.85pt] (11.35,0)--(12.65,2.25);
+\draw[line width=0.85pt] (11.35,0)--(13.6,-1.3);
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (12,2.57) {$a$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (11.05,1.125) {$b$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (11.05,-0.65) {$a$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (12.475,-1.62) {$b$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (12.1872,0.8412) {$c$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (12.4955,-0.3106) {$c$};
+\node[font=\fontsize{10.5}{12.5}\selectfont,inner sep=1.2pt] at (12.5875,-2) {{（第2题图）}};
+\end{tikzpicture}

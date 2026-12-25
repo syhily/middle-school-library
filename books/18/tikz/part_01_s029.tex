@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\fontsize{10.46}{12.46}\selectfont}]
+\begin{scope}[scale=0.86]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0.88,1.73);
+\coordinate (M) at (1.584,3.114);
+\coordinate (N) at (2.1,0);
+\coordinate (B) at (3.0,0);
+\coordinate (C) at (3.684,3.114);
+\draw[->] (O) -- (M);
+\draw (M) -- (C);
+\draw (N) -- (C);
+\draw[->] (O) -- (C);
+\draw[->] (O) -- (B);
+\node[below left] at (O) {$O$};
+\node[above left] at (M) {$M$};
+\node[above right] at (C) {$C$};
+\node[below=1mm] at (N) {$N$};
+\node[below right=0.5mm] at (B) {$B$};
+\node[left] at (0.3,1.1) {$\boldsymbol{e}$};
+\node[left] at (A) {$A$};
+\node at (1.6,2.05) {$1.8\boldsymbol{e}$};
+\node[above=1mm] at (1.05,0) {$0.7\boldsymbol{f}$};
+\node[below=1mm] at (2.6,0) {$\boldsymbol{f}$};
+\end{scope}
+\end{tikzpicture}

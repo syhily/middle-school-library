@@ -1,0 +1,150 @@
+{
+  "book_id": "01",
+  "title": "思维的技巧",
+  "old_scan_id": "47",
+  "original_scan_filename": "47、思维的技巧 吴宣文.pdf",
+  "local_original_pdf": "original_pdfs/01.pdf",
+  "sha256": "484148e3151a77179364bb2d6ff1d33937528e527b9c4f7f9c1327ac8d89fece",
+  "source_pdf_pages": 243,
+  "body_start_pdf_page": 13,
+  "toc_pdf_pages": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 12
+    },
+    "part_01": {
+      "start_pdf_page": 13,
+      "end_pdf_page": 35
+    },
+    "part_02": {
+      "start_pdf_page": 36,
+      "end_pdf_page": 58
+    },
+    "part_03": {
+      "start_pdf_page": 59,
+      "end_pdf_page": 80
+    },
+    "part_04": {
+      "start_pdf_page": 81,
+      "end_pdf_page": 102
+    },
+    "part_05": {
+      "start_pdf_page": 103,
+      "end_pdf_page": 125
+    },
+    "part_06": {
+      "start_pdf_page": 126,
+      "end_pdf_page": 148
+    },
+    "part_07": {
+      "start_pdf_page": 149,
+      "end_pdf_page": 170
+    },
+    "part_08": {
+      "start_pdf_page": 171,
+      "end_pdf_page": 196
+    },
+    "part_09": {
+      "start_pdf_page": 197,
+      "end_pdf_page": 220
+    },
+    "part_10": {
+      "start_pdf_page": 221,
+      "end_pdf_page": 243
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0034_666_212.png": {
+      "source_pdf_page": 34,
+      "bbox_per_mille": [
+        666.3,
+        212.4,
+        878.5,
+        350.9
+      ]
+    },
+    "loc_p0035_638_423.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        638.1,
+        422.6,
+        933.0,
+        551.2
+      ]
+    },
+    "loc_p0035_650_791.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        649.7,
+        791.4,
+        928.7,
+        921.4
+      ]
+    },
+    "loc_p0036_671_468.png": {
+      "source_pdf_page": 36,
+      "bbox_per_mille": [
+        670.5,
+        467.7,
+        875.8,
+        608.4
+      ]
+    },
+    "loc_p0037_681_375.png": {
+      "source_pdf_page": 37,
+      "bbox_per_mille": [
+        681.2,
+        375.4,
+        891.3,
+        519.7
+      ]
+    },
+    "loc_p0038_122_150.png": {
+      "source_pdf_page": 38,
+      "bbox_per_mille": [
+        121.6,
+        150.3,
+        401.6,
+        274.6
+      ]
+    },
+    "loc_p0069_477_270.png": {
+      "source_pdf_page": 69,
+      "bbox_per_mille": [
+        476.9,
+        270.5,
+        877.7,
+        490.2
+      ]
+    },
+    "loc_p0081_150_494.png": {
+      "source_pdf_page": 81,
+      "bbox_per_mille": [
+        150.0,
+        493.8,
+        946.6,
+        711.4
+      ]
+    },
+    "part01_p034_shuzhong.png": {
+      "source_pdf_page": null
+    },
+    "part04_p086_diagram.png": {
+      "source_pdf_page": null
+    },
+    "part04_p098_square.png": {
+      "source_pdf_page": null
+    },
+    "part08_p178_triangle.png": {
+      "source_pdf_page": null
+    }
+  }
+}

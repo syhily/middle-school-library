@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\fontsize{12.60}{14.60}\selectfont}]
+\begin{scope}[scale=0.78]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0.7,2.5);
+\coordinate (P) at (1.4,2.36);
+\coordinate (B) at (3.2,2.0);
+\draw[->] (O) -- (-1.5,-1.3) node[below left] {$x$};
+\draw[->] (O) -- (3.8,0) node[below right] {$y$};
+\draw[->] (O) -- (0,3.5) node[above left] {$z$};
+\draw (A) -- (B);
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (P);
+\draw[->] (O) -- (B);
+\node[above left] at (A) {$A$};
+\node[above] at (P) {$P$};
+\node[above right] at (B) {$B$};
+\node[below right] at (O) {$O$};
+\end{scope}
+\end{tikzpicture}

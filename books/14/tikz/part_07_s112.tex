@@ -1,0 +1,23 @@
+\begin{tikzpicture}[x=4mm,y=4mm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{12}{13.8}\selectfont,inner sep=1.4pt}]
+\coordinate (A) at (4.8,4.4);
+\coordinate (B) at (0,0);
+\coordinate (C) at (5.6,0.05);
+\coordinate (Cp) at (2.112,1.936);
+\coordinate (Ap) at (4.032,0.036);
+\coordinate (Bp) at (5.952,-1.864);
+\coordinate (O) at (2.707,1.347);
+\coordinate (App) at (5.139,2.557);
+\draw (B) -- (A);
+\draw (B) -- (C);
+\draw (A) -- (Bp);
+\draw (Cp) -- (Bp);
+\draw (B) -- (App);
+\node[anchor=south,yshift=0.5mm] at (A) {$A$};
+\node[anchor=north east,xshift=-0.5mm,yshift=-0.5mm] at (B) {$B$};
+\node[anchor=west,xshift=0.8mm] at (C) {$C$};
+\node[anchor=south east,xshift=-0.5mm,yshift=0.5mm] at (Cp) {$C'$};
+\node[anchor=north,yshift=-0.5mm] at (Ap) {$A'$};
+\node[anchor=north west,xshift=0.5mm,yshift=-0.5mm] at (Bp) {$B'$};
+\node[anchor=west,xshift=1mm] at (App) {$A''$};
+\node[anchor=north,yshift=-1.5mm] at (O) {$O$};
+\end{tikzpicture}

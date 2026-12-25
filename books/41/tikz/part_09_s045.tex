@@ -1,0 +1,16 @@
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\coordinate (A) at (-2.2,0);
+\coordinate (B) at (2.2,0);
+\coordinate (O) at (0.532,2.135);
+\draw[thick] (0,0) circle (2.2);
+\draw[thick] (A) -- (B);
+\draw[thick] (A) -- (O) -- (B);
+\fill (0,0) circle (0.045);
+\draw (0.95,0) arc (0:37.9:0.95);
+\node at (1.18,0.22) {$\alpha$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above] at (O) {$O$};
+\node[above left] at (-0.85,1.15) {$x$};
+\node[below] at (0,0) {$2r$};
+\end{tikzpicture}

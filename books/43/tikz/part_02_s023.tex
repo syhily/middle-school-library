@@ -1,0 +1,39 @@
+\definecolor{msl43s023liq}{gray}{0.80}
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\fill[msl43s023liq] (12.10,6.2) rectangle (16.90,10.50);
+\fill[msl43s023liq] (12.10,6.2) rectangle (14.45,15.20);
+\fill[msl43s023liq] (14.55,6.2) rectangle (16.90,10.50);
+\draw[line width=0.8pt] (9.70,20) -- (9.70,3.8) -- (19.30,3.8) -- (19.30,20);
+\draw[line width=0.7pt] (12.10,20) -- (12.10,6.2) -- (16.90,6.2) -- (16.90,20);
+\draw (12.10,15.20) -- (14.45,15.20);
+\draw (14.55,10.50) -- (16.90,10.50);
+\draw (8.50,23.00) -- (20.50,23.00);
+\fill[black] (12.40,21.40) -- (12.40,24.60) -- (15.50,23.00) -- cycle;
+\draw[line width=1pt] (15.90,21.10) -- (15.90,24.90);
+\node at (11.70,25.40) {$+$};
+\node at (17.30,25.40) {$-$};
+\node at (4.00,24.5) {高电位};
+\node at (25.00,24.5) {低电位};
+\fill[msl43s023liq] (44.10,6.2) rectangle (48.90,10.50);
+\fill[msl43s023liq] (44.10,6.2) rectangle (46.45,10.50);
+\fill[msl43s023liq] (46.55,6.2) rectangle (48.90,15.20);
+\draw[line width=0.8pt] (41.70,20) -- (41.70,3.8) -- (51.30,3.8) -- (51.30,20);
+\draw[line width=0.7pt] (44.10,20) -- (44.10,6.2) -- (48.90,6.2) -- (48.90,20);
+\draw (44.10,10.50) -- (46.45,10.50);
+\draw (46.55,15.20) -- (48.90,15.20);
+\draw (40.50,23.00) -- (52.50,23.00);
+\fill[black] (44.40,21.40) -- (44.40,24.60) -- (47.50,23.00) -- cycle;
+\draw[line width=1pt] (47.90,21.10) -- (47.90,24.90);
+\node at (43.70,25.40) {$+$};
+\node at (49.30,25.40) {$-$};
+\node at (36.00,24.5) {低电位};
+\node at (57.00,24.5) {高电位};
+\end{tikzpicture}

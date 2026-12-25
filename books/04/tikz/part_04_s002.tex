@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\begin{scope}[xshift=0mm]
+\draw[->,line width=0.65pt] (-12,0) -- (14,0) node[below=0.5mm] {$x$};
+\draw[->,line width=0.65pt] (0,-8) -- (0,22) node[left=0.5mm] {$y$};
+\draw[line width=0.8pt] plot[domain=-11:11,samples=60,smooth] (\x,{0.11*(\x)*(\x)+4.5});
+\node[below left=0.5mm] at (0,0) {$O$};
+\node[right=1mm] at (0.5,5.2) {$C$};
+\node at (0,-14) {$b>0$};
+\end{scope}
+\begin{scope}[xshift=32mm]
+\draw[->,line width=0.65pt] (-12,0) -- (14,0) node[below=0.5mm] {$x$};
+\draw[->,line width=0.65pt] (0,-8) -- (0,22) node[left=0.5mm] {$y$};
+\draw[line width=0.8pt] plot[domain=-11:11,samples=60,smooth] (\x,{0.11*(\x)*(\x)+4.5});
+\node[below left=0.5mm] at (0,0) {$O$};
+\node[right=1mm] at (0.5,5.2) {$C$};
+\node at (0,-14) {$b=0$};
+\end{scope}
+\begin{scope}[xshift=64mm]
+\draw[->,line width=0.65pt] (-13,0) -- (15,0) node[below=0.5mm] {$x$};
+\draw[->,line width=0.65pt] (0,-10) -- (0,22) node[left=0.5mm] {$y$};
+\draw[line width=0.8pt] plot[domain=-10.8:10.8,samples=120,smooth] (\x,{0.004*(\x)^4 - 0.392*(\x)^2 + 4.604});
+\node[below left=0.5mm] at (0,0) {$O$};
+\node[above right=0.5mm] at (0.4,4.6) {$C$};
+\node at (0,-16) {$b<0$};
+\end{scope}
+\end{tikzpicture}

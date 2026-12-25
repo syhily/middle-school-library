@@ -1,0 +1,16 @@
+\begin{tikzpicture}[line cap=round, line join=round, x=0.9cm, every node/.style={font=\scriptsize}]
+\draw[very thick] (0,0) -- (10,0);
+\foreach \x in {0,2,4,6,8,10} \draw[thick] (\x,0.14) -- (\x,-0.14);
+\draw[dashed,thick] (6,0) -- (8,0);
+\node[above] at (1,0.12) {$100+\frac{x-100}{10}$};
+\node[above] at (3,0.12) {$200+\frac{x-a-200}{10}$};
+\node[above] at (5,0.12) {$300+\frac{x-2a-300}{10}$};
+\node[above] at (7,0.12) {$\cdots\cdots$};
+\node[above] at (9,0.12) {$100n+\frac{x-(n-1)a-100n}{10}$};
+\foreach \a/\b in {0/2, 2/4, 4/6, 8/10}{
+  \draw (\a,-0.32) -- (\a,-0.5) -- (\b,-0.5) -- (\b,-0.32);
+  \node[below] at ({(\a+\b)/2},-0.5) {$a$};
+}
+\draw (0,-1.0) -- (0,-1.2) -- (10,-1.2) -- (10,-1.0);
+\node[below] at (5,-1.2) {$x$};
+\end{tikzpicture}

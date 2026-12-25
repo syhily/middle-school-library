@@ -1,0 +1,20 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{11.5}{13.8}\selectfont,inner sep=0.5pt}]
+\coordinate (A) at (2.000,5.100);
+\coordinate (B) at (0.000,0.000);
+\coordinate (C) at (4.000,0.000);
+\coordinate (D) at (3.156,2.152);
+\coordinate (E) at (0.844,2.152);
+\coordinate (F) at (4.000,4.305);
+\draw[dashed] (4.000,0.000) -- (4.000,4.305);
+\draw[dashed] (0.844,2.152) -- (4.000,4.305);
+\draw[dashed] (3.156,2.152) -- (4.000,4.305);
+\draw (2.000,5.100) -- (0.000,0.000) -- (4.000,0.000) -- cycle;
+\draw (0.000,0.000) -- (3.156,2.152);
+\draw (4.000,0.000) -- (0.844,2.152);
+\node[lbl] at (2.000,5.420) {$A$};
+\node[lbl] at (-0.200,-0.280) {$B$};
+\node[lbl] at (3.950,-0.320) {$C$};
+\node[lbl] at (0.524,2.202) {$E$};
+\node[lbl] at (2.759,2.205) {$D$};
+\node[lbl] at (4.050,4.625) {$F$};
+\end{tikzpicture}

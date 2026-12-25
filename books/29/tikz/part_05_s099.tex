@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=0.27mm,y=0.27mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=1.7mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (6,58)--(38,88)--(62,64) (6,58)--(16,14)--(52,14);
+\foreach \p in {(6,58),(38,88),(62,64),(16,14),(52,14)} \node[v] at \p {};
+\begin{scope}[shift={(70,0)}]
+\draw (36,88)--(6,58)--(14,14)--(56,14) (14,14)--(66,56);
+\foreach \p in {(36,88),(6,58),(14,14),(56,14),(66,56)} \node[v] at \p {};
+\end{scope}
+\begin{scope}[shift={(140,0)}]
+\draw (16,14)--(10,68) (16,14)--(44,90) (16,14)--(82,56) (16,14)--(88,14);
+\foreach \p in {(16,14),(10,68),(44,90),(82,56),(88,14)} \node[v] at \p {};
+\end{scope}
+\end{tikzpicture}

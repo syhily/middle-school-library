@@ -1,0 +1,34 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.4pt,font=\fontsize{16}{19}\selectfont]
+\coordinate (A) at (3.879,0.554);
+\coordinate (B) at (0.554,3.51);
+\coordinate (C) at (5.911,3.602);
+\coordinate (O) at (3.187,2.355);
+\coordinate (X) at (2.728,3.547);
+\coordinate (Y) at (4.652,1.713);
+\coordinate (Z) at (2.306,1.952);
+\coordinate (V) at (3.279,7.204);
+\coordinate (VBe) at (0.227,3.067);
+\coordinate (VCe) at (6.227,3.17);
+\draw (V) -- (VBe);
+\draw[dashed] (V) -- (VCe);
+\draw (V) -- (A);
+\draw[dashed] (B) -- (C);
+\draw (B) -- (A);
+\draw (C) -- (A);
+\draw[dashed] (V) -- (X);
+\draw[dashed] (V) -- (Y);
+\draw[dashed] (V) -- (Z);
+\draw[dashed] (V) -- (O);
+\draw[dashed] (A) -- (X);
+\draw[dashed] (B) -- (Y);
+\draw[dashed] (C) -- (Z);
+\fill (O) circle (0.05);
+\node[inner sep=1.2pt] at (3.279,7.584) {$V$};
+\node[inner sep=1.2pt] at (0.154,3.63) {$B$};
+\node[inner sep=1.2pt] at (6.331,3.482) {$C$};
+\node[inner sep=1.2pt] at (3.929,0.154) {$A$};
+\node[inner sep=1.2pt] at (2.408,3.867) {$X$};
+\node[inner sep=1.2pt] at (5.012,1.433) {$Y$};
+\node[inner sep=1.2pt] at (1.946,1.652) {$Z$};
+\node[inner sep=1.2pt] at (3.447,2.805) {$O$};
+\end{tikzpicture}

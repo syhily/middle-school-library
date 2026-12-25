@@ -1,0 +1,38 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\begin{scope}[shift={(0,0)}]
+\begin{scope}\clip (0.000,0.600) circle (1.750);
+\draw[thin] (0.000,0.600) ellipse (0.525 and 1.750);
+\draw[thin] (0.000,0.600) ellipse (1.085 and 1.750);
+\draw[thin] (0.000,0.600) ellipse (1.610 and 1.750);
+\draw[thin] (0.000,-1.150) -- (0.000,2.350);
+\draw[thin] (0.000,-0.485) ellipse (1.373 and 0.275);
+\draw[thin] (0.000,0.075) ellipse (1.669 and 0.334);
+\draw[thin] (0.000,0.600) ellipse (1.750 and 0.350);
+\draw[thin] (0.000,1.125) ellipse (1.669 and 0.334);
+\draw[thin] (0.000,1.685) ellipse (1.373 and 0.275);
+\end{scope}
+\draw[thick] (0.000,0.600) circle (1.750);
+\draw[rotate around={-38:(0.3,-0.3)}] (0.3,-0.3) ellipse (0.95 and 2.95);
+\draw[->] (1.0,-2.35) -- (1.32,-1.85);
+\draw[fill=white] (0.95,-1.85) circle (0.08);
+\node[right,fill=white,inner sep=1.5pt] at (1.4,-2.35) {降段};
+\end{scope}
+\begin{scope}[shift={(4.8,0)}]
+\begin{scope}\clip (0.000,0.600) circle (1.750);
+\draw[thin] (0.000,0.600) ellipse (0.525 and 1.750);
+\draw[thin] (0.000,0.600) ellipse (1.085 and 1.750);
+\draw[thin] (0.000,0.600) ellipse (1.610 and 1.750);
+\draw[thin] (0.000,-1.150) -- (0.000,2.350);
+\draw[thin] (0.000,-0.485) ellipse (1.373 and 0.275);
+\draw[thin] (0.000,0.075) ellipse (1.669 and 0.334);
+\draw[thin] (0.000,0.600) ellipse (1.750 and 0.350);
+\draw[thin] (0.000,1.125) ellipse (1.669 and 0.334);
+\draw[thin] (0.000,1.685) ellipse (1.373 and 0.275);
+\end{scope}
+\draw[thick] (0.000,0.600) circle (1.750);
+\draw[rotate around={38:(-0.3,-0.3)}] (-0.3,-0.3) ellipse (0.95 and 2.95);
+\draw[->] (-0.95,-1.6) -- (-0.62,-2.1);
+\draw[fill=white] (-0.72,-1.45) circle (0.08);
+\node[left,fill=white,inner sep=1.5pt] at (-1.35,-2.35) {升段};
+\end{scope}
+\end{tikzpicture}

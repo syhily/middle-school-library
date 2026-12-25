@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth,line width=0.85pt,every node/.style={font=\fontsize{15.00}{17.00}\selectfont}]
+\begin{scope}[scale=0.78]
+\coordinate (O) at (0,0);
+\coordinate (F) at (-1.2,-0.85);
+\coordinate (B) at (3,0);
+\coordinate (Fb) at (1.8,-0.85);
+\coordinate (Z) at (0,2.2);
+\coordinate (Ft) at (-1.2,1.35);
+\coordinate (Bt) at (3,2.2);
+\coordinate (A) at (1.8,1.35);
+\draw[->] (O) -- (-2.5,-1.77);
+\draw[->] (O) -- (4.5,0);
+\draw[->] (O) -- (0,3.4);
+\draw (F) -- (Fb) -- (B) (F) -- (Ft) -- (Z) -- (Bt) -- (B) (Ft) -- (A) -- (Fb) (A) -- (Bt);
+\draw[->] (O) -- (A);
+\node at (-2.65,-2.22) {$\bm{x}$};
+\node at (4.75,-0.36) {$\bm{y}$};
+\node[anchor=east] at (-0.12,3.38) {$\bm{z}$};
+\node[left] at (-0.08,1.52) {$\bm{k}$};
+\node[below] at (1.5,0) {$\bm{j}$};
+\node[above left] at (-0.72,-0.18) {$\bm{i}$};
+\node[above left] at (A) {$A$};
+\node[above right] at (0.08,2.24) {$A_{3}$};
+\node[below] at (3.1,0) {$A_{2}$};
+\node[below] at (-1.05,-0.95) {$A_{1}$};
+\node[below right] at (0.06,-0.04) {$O$};
+\end{scope}
+\end{tikzpicture}

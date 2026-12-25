@@ -1,0 +1,39 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.7614]
+\coordinate (O) at (0,0);
+\coordinate (A1) at (-2.3,-2.3);
+\coordinate (A2) at (4.2,0);
+\coordinate (A3) at (0,2.0);
+\coordinate (V110) at (1.9,-2.3);
+\coordinate (V101) at (-2.3,-0.3);
+\coordinate (V011) at (4.2,2.0);
+\coordinate (A) at (1.9,-0.3);
+\draw[dashed] (O) -- (A1);
+\draw[dashed] (O) -- (A2);
+\draw[dashed] (O) -- (A3);
+\draw (A1) -- (V110);
+\draw (A1) -- (V101);
+\draw (A2) -- (V110);
+\draw (A2) -- (V011);
+\draw (V110) -- (A);
+\draw (A3) -- (V101);
+\draw (A3) -- (V011);
+\draw (V101) -- (A);
+\draw (V011) -- (A);
+\draw (A1) -- ($(O)!1.32!(A1)$);
+\draw (A2) -- ($(O)!1.22!(A2)$);
+\draw (A3) -- ($(O)!1.42!(A3)$);
+\draw[->] (O) -- ($(O)!0.92!(A1)$);
+\draw[->] (O) -- ($(O)!0.9!(A2)$);
+\draw[->] (O) -- ($(O)!0.9!(A3)$);
+\draw[shorten >=3pt, ->] (O) -- (A);
+\node[anchor=north west, xshift=2pt, yshift=-2pt] at ($(O)!0.55!(A1)$) {$\boldsymbol{i}$};
+\node[anchor=south, yshift=3pt] at (1.3,0) {$\boldsymbol{j}$};
+\node[anchor=west, xshift=3pt] at (0,1.15) {$\boldsymbol{k}$};
+\node[anchor=south east, xshift=-2pt, yshift=2pt] at (O) {$O$};
+\node[anchor=north west, xshift=2pt, yshift=-2pt] at (A1) {$A_1$};
+\node[anchor=north west, xshift=2pt, yshift=-2pt] at (A2) {$A_2$};
+\node[anchor=south west, xshift=3pt, yshift=2pt] at (A3) {$A_3$};
+\node[anchor=north west, xshift=3pt, yshift=-2pt] at (A) {$A$};
+\end{scope}
+\end{tikzpicture}

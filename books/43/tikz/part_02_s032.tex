@@ -1,0 +1,16 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\node[draw, minimum width=21mm, minimum height=10mm, align=center] (b1) at (12,19.5) {在算盘上运算};
+\node[draw, minimum width=27mm, minimum height=11.5mm, align=center, font=\fontsize{7bp}{8.6bp}\selectfont] (b2) at (40.5,19.75) {在纸或算盘上\\存贮(记录)初始数据、\\计算结果};
+\node[draw, minimum width=40mm, minimum height=6.5mm] (ctl) at (28.5,3.25) {人\quad 的\quad 控\quad 制};
+\draw[->] (14,6.5) -- (14,9.5) -- (11,9.5) -- (11,14.5);
+\draw[->] (27,6.5) -- (27,9.5) -- (34,9.5) -- (34,14);
+\draw[->] (46,14) -- (46,6.5);
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=5.5mm,y=5.5mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]left:{$v_2$}}] (v2) at (0,1.4) {};
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]above:{$v_1$}}] (v1) at (1.4,2.6) {};
+\node[v] (v4) at (3.0,1.5) {};
+\node[font=\fontsize{9}{10.8}\selectfont,inner sep=1pt] at (2.88,1.12) {$v_4$};
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]above right:{$v_5$}}] (v5) at (4.3,2.7) {};
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]below:{$v_3$}}] (v3) at (1.4,0) {};
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]below:{$v_6$}}] (v6) at (3.9,0.2) {};
+\node[v,label={[font=\fontsize{9}{10.8}\selectfont]below:{$v_7$}}] at (5.5,1.4) {};
+\draw[e] (v2)--(v1) (v1)--(v4) (v2)--(v4) (v2)--(v3) (v4)--(v5) (v4)--(v6);
+\end{tikzpicture}

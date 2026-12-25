@@ -1,0 +1,12 @@
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\draw[thick] (0,0) circle (2.4);
+\draw[thick] (0.209,2.391) -- (-2.283,-0.742) -- (2.283,-0.742) -- cycle;
+\draw[thin] (-2.283,-0.742) -- (2.283,0.742); \draw[thin] (0.209,2.391) -- (2.283,0.742); \draw[thin] (2.283,-0.742) -- (2.283,0.742);
+\draw[thick] (0.209,2.391) -- (0.209,0.908); \draw[thin] (2.283,-0.742) -- (0.209,0.908);
+\draw[thick] (0,0) -- (-0.000,-0.742);
+\node[above] at (0.209,2.391) {$A$}; \node[left] at (-2.283,-0.742) {$B$}; \node[right] at (2.283,-0.742) {$C$};
+\node at (2.671,0.868) {$D$};
+\node[below] at (-0.000,-0.742) {$M$};
+\node[above left,fill=white,inner sep=0.4pt] at (0.209,0.908) {$H$};
+\node[below left,fill=white,inner sep=0.4pt] at (0,0) {$O$};
+\end{tikzpicture}

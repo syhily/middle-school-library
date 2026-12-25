@@ -1,0 +1,22 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.7008]
+\fill[white] (2.0,2.3) rectangle (8.2,5.0);
+\draw (2.0,2.3) rectangle (8.2,5.0);
+\fill[white] (0.2,0) -- (7.2,0) -- (9.0,2.3) -- (1.8,2.3) -- cycle;
+\draw (1.8,2.3) -- (0.2,0) -- (7.2,0) -- (9.0,2.3);
+\draw (2.0,2.3) -- (8.2,2.3);
+\coordinate (P) at (3.4,2.3);
+\coordinate (Q) at (6.3,2.3);
+\coordinate (R) at (6.75,4.15);
+\draw[shorten >=2pt, ->] (P) -- (Q);
+\draw[shorten >=2pt, ->] (Q) -- (R);
+\draw[shorten >=2pt, ->] (P) -- (R);
+\node[anchor=center] at (4.65,1.94) {$\boldsymbol{a}'$};
+\node[anchor=west] at (6.92,3.15) {$\boldsymbol{b}$};
+\node[anchor=center] at (4.75,3.55) {$\boldsymbol{c}$};
+\draw[->] (3.6,0.75) -- (6.6,0.75);
+\node[anchor=center] at (5.1,0.38) {$\boldsymbol{a}$};
+\node[anchor=center] at (0.65,0.32) {$\alpha$};
+\node[anchor=center] at (2.48,4.6) {$\beta$};
+\end{scope}
+\end{tikzpicture}

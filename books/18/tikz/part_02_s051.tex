@@ -1,0 +1,16 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (O) at (0,0); \coordinate (A) at (1.920,0.000); \coordinate (B') at (1.0176,1.6284);
+\coordinate (C) at (2.9376,1.6284); \coordinate (B) at (1.3568,2.1712);
+\draw (B') -- (C) -- (A);
+\draw[->] (B') -- (A);
+\draw[->] (O) -- (C); \draw[->] (O) -- (A);
+\draw[->] (O) -- (B); \draw[->] (O) -- (B');
+\node[below left=1mm] at (O) {$O$};
+\node[below=1mm] at (A) {$A$};
+\node[below=1mm] at (0.96,0) {$\boldsymbol{a}$};
+\node[anchor=east] at (1.08,1.95) {$\boldsymbol{b}$};
+\node[anchor=west] at (0.68,0.88) {$k\boldsymbol{b}$};
+\node[above left=0.8mm] at (B) {$B$};
+\node[anchor=west] at (1.18,1.80) {$B'$};
+\node[above right=0.8mm] at (C) {$C$};
+\end{tikzpicture}

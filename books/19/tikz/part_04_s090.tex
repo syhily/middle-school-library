@@ -1,0 +1,28 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,font=\fontsize{8pt}{9.5pt}\selectfont]
+% Left square grid: origin (5,4), cell 4.2mm x 4.2mm
+\draw[line width=0.35pt,-{Latex[length=2mm]}] (5,1.8)--(5,25);
+\draw[line width=0.35pt,-{Latex[length=2mm]}] (2.5,4)--(30.5,4);
+\node[above left=0.2mm,inner sep=0.4pt] at (5,25) {$y$};
+\node[below right=0.2mm,inner sep=0.4pt] at (30.5,4) {$x$};
+\node[below left=0.4mm,inner sep=0.4pt] at (5,4) {$O$};
+\fill[pattern=north east lines] (5,12.4)--(13.4,19.96)--(26,16.6)--(26,10.3)--(9.2,4)--cycle;
+\draw[line width=0.22pt] (9.2,4)--(9.2,20.8) (13.4,4)--(13.4,20.8) (17.6,4)--(17.6,20.8) (21.8,4)--(21.8,20.8);
+\draw[line width=0.22pt] (5,8.2)--(26,8.2) (5,12.4)--(26,12.4) (5,16.6)--(26,16.6);
+\draw[line width=0.4pt] (5,20.8)--(26,20.8)--(26,4);
+\draw[line width=0.55pt] (5,12.4)--(13.4,19.96)--(26,16.6)--(26,10.3)--(9.2,4)--cycle;
+\node[right=1mm,inner sep=0.4pt] at (26,13.5) {$F$};
+% Hollow down arrow
+\draw[fill=white,line width=0.45pt] (33.4,24.5)--(35.6,24.5)--(35.6,21)--(37.2,21)--(34.5,17.2)--(31.8,21)--(33.4,21)--cycle;
+% Right compressed grid: origin (44,4), cell 4.2mm x 2.74mm
+\draw[line width=0.35pt,-{Latex[length=2mm]}] (44,2.5)--(44,25);
+\draw[line width=0.35pt,-{Latex[length=2mm]}] (41.5,4)--(69.5,4);
+\node[above left=0.2mm,inner sep=0.4pt] at (44,25) {$Y$};
+\node[below right=0.2mm,inner sep=0.4pt] at (69.5,4) {$X$};
+\node[below left=0.4mm,inner sep=0.4pt] at (44,4) {$O$};
+\fill[pattern=north east lines] (44,9.48)--(52.4,14.412)--(65,12.22)--(65,8.11)--(48.2,4)--cycle;
+\draw[line width=0.22pt] (48.2,4)--(48.2,14.96) (52.4,4)--(52.4,14.96) (56.6,4)--(56.6,14.96) (60.8,4)--(60.8,14.96);
+\draw[line width=0.22pt] (44,6.74)--(65,6.74) (44,9.48)--(65,9.48) (44,12.22)--(65,12.22);
+\draw[line width=0.4pt] (44,14.96)--(65,14.96)--(65,4);
+\draw[line width=0.55pt] (44,9.48)--(52.4,14.412)--(65,12.22)--(65,8.11)--(48.2,4)--cycle;
+\node[right=1mm,inner sep=0.4pt] at (65,10.5) {$G$};
+\end{tikzpicture}

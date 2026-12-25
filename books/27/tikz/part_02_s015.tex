@@ -1,0 +1,21 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt,font=\fontsize{14}{17}\selectfont}]
+\draw[thick] (-0.8,0) -- (5.1,0);
+\draw[thick] (-0.8,-2.1) -- (5.1,-2.1);
+\coordinate (A) at (0.45,0);
+\coordinate (D) at (2.45,0);
+\coordinate (B) at (3.85,0);
+\coordinate (C) at (3.85,-2.1);
+\draw[thick] (D) -- (C);
+\draw[dashed] (B) -- (C);
+\fill (A) circle[radius=1.5pt];
+\fill (C) circle[radius=1.5pt];
+\node[anchor=north] at (0.45,-0.08) {$A$(电厂)};
+\node[anchor=south] at (2.45,0.08) {$D$};
+\node[anchor=south] at (3.85,0.08) {$B$};
+\node[anchor=north] at (3.85,-2.18) {$C$(工厂)};
+\node[anchor=west] at (3.98,-1.05) {$a$};
+\node[anchor=south] at (1.45,0.1) {$x$};
+\draw[<->] (0.45,1.02) -- (3.85,1.02);
+\draw (0.45,0.62) -- (0.45,1.14) (3.85,0.62) -- (3.85,1.14);
+\node[anchor=south] at (2.15,1.02) {$b$};
+\end{tikzpicture}

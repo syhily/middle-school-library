@@ -1,0 +1,88 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\node[draw, minimum width=6.5mm, minimum height=7mm] (ns) at (7.5,19) {};
+\draw (3.0,19) -- (4.25,19);
+\node at (1.6,19) {$A$};
+\draw[fill=white] (11.45,19) circle (0.7);
+\draw (12.15,19) -- (14.8,19);
+\node at (15.8,19) {$F$};
+\draw[fill=white] (33.0,19.3) circle (4.1);
+\draw[line width=1.1pt] (31.40,16.8) -- (31.40,21.8);
+\draw (31.40,20.5) -- (34.60,23) -- (34.60,25);
+\draw (31.40,18.0) -- (33.60,16.1);
+\draw[->] (33.60,16.1) -- (34.60,15);
+\draw (34.60,15) -- (34.60,11);
+\node at (18.6,19) {$A$};
+\draw (20.4,19) -- (22.5,19);
+\draw[fill=white] (22.5,17.9) rectangle (27.5,20.1);
+\node at (25,22.1) {$R_1$};
+\draw (27.5,19) -- (31.40,19);
+\draw[fill=white] (33.40,25) rectangle (35.80,30);
+\draw (34.60,30) -- (34.60,32.1);
+\draw[fill=white] (34.60,32.9) circle (0.8);
+\node[anchor=west] at (36.10,32.9) {正电压};
+\node[anchor=west] at (36.40,28.2) {$R$};
+\draw (34.60,23.6) -- (44.0,23.6);
+\fill (34.60,23.6) circle (0.6);
+\node[anchor=west] at (44.8,23.6) {$F=\bar{A}$};
+\draw (34.60,11.00) -- (34.60,9.60);
+\draw[line width=0.9pt] (32.40,9.60) -- (36.80,9.60);
+\draw (33.20,8.70) -- (36.00,8.70);
+\draw (34.00,7.80) -- (35.20,7.80);
+\fill (29.50,19) circle (0.55);
+\draw (29.50,19) -- (29.50,15.5);
+\draw[fill=white] (28.40,11) rectangle (30.60,15.5);
+\node[anchor=east] at (27.70,13.2) {$R_2$};
+\draw (29.50,11) -- (29.50,8.5);
+\draw[fill=white] (29.50,7.7) circle (0.8);
+\node[anchor=east] at (27.90,7.7) {负电压};
+\node[draw, minimum width=11mm, minimum height=12mm] (ffs) at (65.0,18) {};
+\draw (65.0,12) -- (65.0,24);
+\node at (62.25,18) {0};
+\node at (67.75,18) {1};
+\draw (62.25,24) -- (62.25,27.2);
+\draw[fill=white] (62.25,27.8) circle (0.6);
+\draw (67.75,24) -- (67.75,27.2);
+\draw[fill=white] (67.75,27.8) circle (0.6);
+\draw (62.25,28.4) -- (59.20,30.2);
+\draw (67.75,28.4) -- (70.80,30.2);
+\node[anchor=south,font=\fontsize{7bp}{8.5bp}\selectfont] at (58.80,30.3) {置“0”};
+\node[anchor=south,font=\fontsize{7bp}{8.5bp}\selectfont] at (71.20,30.3) {置“1”};
+\node[font=\fontsize{6.8bp}{8bp}\selectfont] at (65.0,36) {(输出端)};
+\draw (62.25,12) -- (59.20,7.2);
+\draw (67.75,12) -- (70.80,7.2);
+\node[anchor=north,font=\fontsize{7bp}{8.5bp}\selectfont] at (58.80,6.9) {置“0”};
+\node[anchor=north,font=\fontsize{7bp}{8.5bp}\selectfont] at (71.20,6.9) {置“1”};
+\node[font=\fontsize{6.8bp}{8bp}\selectfont] at (65.0,0.5) {(输入端)};
+\node[draw, minimum width=8.5mm, minimum height=7.5mm] (gL) at (84.0,17) {$+$};
+\draw (84.0,20.75) -- (84.0,21.4);
+\draw[fill=white] (84.0,22.0) circle (0.6);
+\draw (84.0,22.6) -- (84.0,28.2);
+\draw[fill=white] (84.0,28.9) circle (0.7);
+\node[draw, minimum width=8.5mm, minimum height=7.5mm] (gR) at (97.0,17) {$+$};
+\draw (97.0,20.75) -- (97.0,21.4);
+\draw[fill=white] (97.0,22.0) circle (0.6);
+\draw (97.0,22.6) -- (97.0,28.2);
+\draw[fill=white] (97.0,28.9) circle (0.7);
+\draw (81.80,13.25) -- (81.80,8.5);
+\draw[fill=white] (81.80,7.8) circle (0.7);
+\draw (99.20,13.25) -- (99.20,8.5);
+\draw[fill=white] (99.20,7.8) circle (0.7);
+\draw (84.0,23.4) -- (89.6,23.4) -- (89.6,11.6) -- (94.8,11.6) -- (94.8,13.25);
+\draw (97.0,24.8) -- (91.4,24.8) -- (91.4,10.4) -- (86.2,10.4) -- (86.2,13.25);
+\fill (84.0,23.4) circle (0.55);
+\fill (97.0,24.8) circle (0.55);
+\node[font=\fontsize{7bp}{8.5bp}\selectfont] at (84.0,32.8) {置“0”};
+\node[font=\fontsize{7bp}{8.5bp}\selectfont] at (97.0,32.8) {置“1”};
+\node[font=\fontsize{6.8bp}{8bp}\selectfont] at (90.50,36.2) {(输出端)};
+\node[font=\fontsize{7bp}{8.5bp}\selectfont] at (81.80,4.6) {置“0”};
+\node[font=\fontsize{7bp}{8.5bp}\selectfont] at (99.20,4.6) {置“1”};
+\node[font=\fontsize{6.8bp}{8bp}\selectfont] at (90.50,0.5) {(输入端)};
+\end{tikzpicture}

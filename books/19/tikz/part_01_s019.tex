@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=0.78cm,y=0.78cm,line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{11.5}{13.8}\selectfont,inner sep=0.5pt}]
+\coordinate (P) at (0,0);
+\coordinate (A) at (-1,0);
+\coordinate (B) at (1,0);
+\coordinate (R) at (0,-1);
+\coordinate (Q) at (-0.5,-0.5);
+\coordinate (S) at (0.5,-0.5);
+\coordinate (D) at (-1,2);
+\coordinate (C) at (1,2);
+\coordinate (F) at (-3.5,1.5);
+\coordinate (H) at (3.5,1.5);
+\coordinate (E) at (-3,-1);
+\coordinate (G) at (3,-1);
+\coordinate (M) at (1,-1);
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (P) -- (Q) -- (R) -- (S) -- cycle;
+\draw (P) -- (R);
+\draw (D) -- (Q) -- (E) -- (F) -- cycle;
+\draw (C) -- (S) -- (G) -- (H) -- cycle;
+\draw (B) -- (M);
+\draw[dashed] (E) -- (G);
+\node[lbl, left=2pt] at (A) {$A$};
+\node[lbl, right=2pt] at (B) {$B$};
+\node[lbl, above=2pt] at (C) {$C$};
+\node[lbl, above=2pt] at (D) {$D$};
+\node[lbl, below left=1.5pt] at (E) {$E$};
+\node[lbl, left=2pt] at (F) {$F$};
+\node[lbl, right=2pt] at (G) {$G$};
+\node[lbl, above right=1.5pt] at (H) {$H$};
+\node[lbl, above=2pt] at (P) {$P$};
+\node[lbl, below=2pt] at (R) {$R$};
+\node[lbl, above left=2pt] at (Q) {$Q$};
+\node[lbl, above right=2pt] at (S) {$S$};
+\node[lbl, below=2pt] at (M) {$M$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=0.85pt,every node/.style={font=\fontsize{9.5}{11.4}\selectfont}]
+\draw (-1.085,1.880) -- (1.085,1.880) -- (2.171,0.000) -- (1.085,-1.880) -- (-1.085,-1.880) -- (-2.171,0.000) -- cycle;
+\draw (0,0) circle[radius=1.880cm];
+\draw (-0.814,0.470) circle[radius=1.628cm];
+\draw[dashed] (0.000,0.000) -- (0.000,1.880);
+\draw[dashed] (0.000,0.000) -- (-1.628,-0.940);
+\draw[dashed] (0.000,0.000) -- (1.628,-0.940);
+\draw[dashed] (-0.814,0.470) -- (0.000,1.880);
+\draw[dashed] (-0.814,0.470) -- (-1.628,-0.940);
+\draw[dashed] (-0.814,0.470) -- (-1.085,1.880);
+\coordinate (O) at (0.000,0.000);
+\coordinate (A) at (0.000,1.880);
+\coordinate (B) at (-1.628,-0.940);
+\coordinate (C) at (-1.085,1.880);
+\coordinate (D) at (-2.171,0.000);
+\coordinate (O3) at (-0.814,0.470);
+\fill (O) circle[radius=1.1pt];
+\fill (O3) circle[radius=1.0pt];
+\node[above=3pt] at (A) {$A$};
+\node[below left=2pt and 1pt] at (B) {$B$};
+\node[above left=1pt and 1pt] at (C) {$C$};
+\node[left=2pt] at (D) {$D$};
+\node[below=3pt] at (O) {$O$};
+\node[below right=1pt and 1pt] at (O3) {$O_3$};
+\node at (0.000,-1.220) {$\mathrm{II}$};
+\node at (1.280,0.420) {$\mathrm{III}$};
+\end{tikzpicture}

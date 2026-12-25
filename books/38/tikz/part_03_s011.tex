@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
+\draw[->] (0,0) -- (39.0,0);
+\draw[->] (0,0) -- (0,39.0) node[left=0.5mm] {$\mu(x)$};
+\draw[line width=0.8pt] (0,0) rectangle (32.0,32.0);
+\draw[line width=0.6pt] (0,32.0) -- (32.0,32.0);
+\draw[line width=0.7pt] (0,0) -- (32.0,32.0);
+\draw[line width=0.7pt] (0,32.0) -- (32.0,0);
+\draw plot[domain=0:32.0,samples=45] (\x,{(\x/32.0)*(\x/32.0)*32.0});
+\draw plot[domain=0:32.0,samples=45] (\x,{(1-\x/32.0)*(1-\x/32.0)*32.0});
+\node[font=\fontsize{8}{10}\selectfont,anchor=east] at (-0.8,32.0) {$1$};
+\node[font=\fontsize{8}{10}\selectfont,anchor=north] at (32.0,-0.8) {$1$};
+\node[font=\fontsize{8}{10}\selectfont,anchor=north east] at (-0.4,-0.5) {$O$};
+\node[font=\fontsize{8}{10}\selectfont,anchor=north] at (37.5,-1) {$U$};
+\node at (16.0,35.0) {未知};
+\node[anchor=west] at (33.2,16.6) {完全真};
+\node[anchor=east] at (-1.2,19.8) {完全假};
+\node at (9.3,25.6) {假};
+\node at (22.7,25.6) {真};
+\node[fill=white,inner sep=0.6pt] at (6.7,14.1) {很假};
+\node[fill=white,inner sep=0.6pt] at (25.3,14.1) {很真};
+\end{tikzpicture}

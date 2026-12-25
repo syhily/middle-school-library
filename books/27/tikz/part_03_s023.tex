@@ -1,0 +1,19 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.82cm,y=0.82cm,every node/.style={inner sep=1.5pt,font=\small}]
+\coordinate (A) at (2.4,4.2);
+\coordinate (B) at (0,1.6);
+\coordinate (C) at (2.6,-0.4);
+\coordinate (D) at (5.0,1.6);
+\draw[thick] (B) -- (A) -- (D) -- (C) -- cycle;
+\draw[thick] (A) -- (C);
+\draw[dashed] (B) -- (D);
+\coordinate (M) at (1.2,2.9);
+\coordinate (N) at (3.8,0.6);
+\fill (M) circle[radius=2pt];
+\fill (N) circle[radius=2pt];
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[right] at (D) {$D$};
+\node[left] at (M) {$M$};
+\node[below right] at (N) {$N$};
+\end{tikzpicture}

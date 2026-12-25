@@ -1,0 +1,24 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{14}{16.8}\selectfont,inner sep=0.5pt}]
+\coordinate (A) at (-1.521,3.263);
+\coordinate (B) at (0.000,0.000);
+\coordinate (C) at (2.762,-1.172);
+\coordinate (O) at (-0.404,-0.431);
+\coordinate (X) at (0.366,-2.978);
+\coordinate (Y) at (4.461,4.754);
+\coordinate (Z) at (-3.586,0.314);
+\path[pattern=horizontal lines,pattern color=black!55] (-1.521,3.263) -- (4.461,4.754) -- (2.762,-1.172) -- cycle;
+\draw (-1.521,3.263) -- (0.000,0.000) -- (2.762,-1.172) -- cycle;
+\draw (-1.521,3.263) -- (0.000,0.000) -- (-3.586,0.314) -- cycle;
+\draw (0.000,0.000) -- (2.762,-1.172) -- (0.366,-2.978) -- cycle;
+\draw (2.762,-1.172) -- (-1.521,3.263) -- (4.461,4.754) -- cycle;
+\draw (-1.521,3.263) -- (0.366,-2.978);
+\draw (2.762,-1.172) -- (-3.586,0.314);
+\draw (-0.404,-0.431) -- (4.461,4.754);
+\node[lbl] at (-1.801,3.413) {$A$};
+\node[lbl] at (-3.836,0.114) {$Z$};
+\node[lbl] at (4.721,4.894) {$Y$};
+\node[lbl] at (0.366,-3.318) {$X$};
+\node[lbl] at (3.042,-1.352) {$C$};
+\node[lbl] at (-0.554,-0.771) {$O$};
+\node[lbl] at (0.464,0.124) {$B$};
+\end{tikzpicture}

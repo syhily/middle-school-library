@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+% left panel: bell segment baseline from -2.3 to 1.5, cutoff at x=0.95
+\draw (-2.35,0) -- (1.65,0);
+\fill[pattern=north east lines] plot[domain=-2.2:0.95,samples=40] (\x,{1.05*exp(-0.5*(\x+0.35)^2/0.85)}) -- (0.95,0) -- (-2.2,0) -- cycle;
+\draw plot[domain=-2.2:1.45,samples=50] (\x,{1.05*exp(-0.5*(\x+0.35)^2/0.85)});
+\draw (0.95,0) -- (0.95,{1.05*exp(-0.5*(0.95+0.35)^2/0.85)});
+\node[above] at (0.3,1.32) {=90\%};
+\node[below] at (0.95,-0.06) {$z=1.3$};
+% right panel shifted 4.4cm
+\begin{scope}[shift={(4.4,0)}]
+\draw (-2.35,0) -- (1.65,0);
+\fill[pattern=north east lines] plot[domain=-2.2:0.95,samples=40] (\x,{1.05*exp(-0.5*(\x+0.55)^2/0.85)}) -- (0.95,0) -- (-2.2,0) -- cycle;
+\draw plot[domain=-2.2:1.45,samples=50] (\x,{1.05*exp(-0.5*(\x+0.55)^2/0.85)});
+\draw (0.95,0) -- (0.95,{1.05*exp(-0.5*(0.95+0.55)^2/0.85)});
+\node[above] at (0.3,1.32) {=69\%};
+\node[below] at (0.95,-0.06) {$0.5$};
+\end{scope}
+\end{tikzpicture}

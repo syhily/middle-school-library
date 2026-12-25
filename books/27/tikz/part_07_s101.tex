@@ -1,0 +1,17 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.5cm,y=0.5cm,every node/.style={inner sep=1.2pt,font=\fontsize{10}{11.5}\selectfont}]
+\fill[pattern=north east lines] (0,2) -- (3,4) -- (5,0) -- cycle;
+\fill[white] (0,0) circle[radius=1.857];
+\foreach \r in {1.857,2.8,3.9,5} {
+  \draw[line width=0.75pt] (0,0) circle[radius=\r];
+}
+\draw[thick] (-1.5,1.0) -- (3.3,4.2);
+\draw[thick] (2.5,5.0) -- (5.8,-1.6);
+\draw[thick] (0,2) -- (5,0);
+\draw[->] (-5.8,0) -- (7.2,0) node[below right] {$x$};
+\draw[->] (0,-5.8) -- (0,6.4) node[above left] {$y$};
+\node[anchor=west] at (3.4,4.5) {$A(3,4)$};
+\node[anchor=west] at (5.15,0.35) {$C(5,0)$};
+\node at (0.32,2.45) {$B$};
+\node at (0.62,1.22) {$H$};
+\node at (-0.35,-0.45) {$O$};
+\end{tikzpicture}

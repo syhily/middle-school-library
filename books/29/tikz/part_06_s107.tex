@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=0.31mm,y=0.31mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=1.6mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{7.5bp}{8.62bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw plot[smooth cycle, tension=0.9] coordinates {(40,92) (74,84) (78,62) (72,16) (38,4) (6,22) (4,58) (10,82)};
+\draw (40,92) -- (40,52) (6,58) -- (40,52) (40,52) -- (77,62);
+\node[v] at (40,92) {};
+\node[v] at (6,58) {};
+\node[v] at (77,62) {};
+\node[v] at (40,52) {};
+\node[lbl] at (24,74) {$1$};
+\node[lbl] at (56,74) {$2$};
+\node[lbl] at (38,28) {$3$};
+\node[lbl] at (-9,58) {$4$};
+\node[lbl] at (38,-10) {$G$};
+\begin{scope}[shift={(108,0)}]
+\draw (50,90)--(12,14)--(88,14)--cycle;
+\draw (50,90)--(50,46) (12,14)--(50,46) (88,14)--(50,46);
+\node[v] at (50,90) {};
+\node[v] at (12,14) {};
+\node[v] at (88,14) {};
+\node[v] at (50,46) {};
+\node[lbl] at (50,100) {$2$};
+\node[lbl] at (8,5) {$3$};
+\node[lbl] at (92,5) {$4$};
+\node[lbl] at (43,55) {$1$};
+\node[lbl] at (50,-10) {$G^{*}$};
+\end{scope}
+\end{tikzpicture}

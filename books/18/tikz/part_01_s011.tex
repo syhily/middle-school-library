@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
+\begin{scope}
+\draw[->] (0,1.7) -- (1.6,1.7) node[midway,above] {$\boldsymbol{a}$};
+\draw[->] (0,1.0) -- (0.85,1.0) node[midway,above] {$\boldsymbol{b}$};
+\draw[->] (0,0.10) -- (1.6,0.10);
+\draw[->] (1.6,-0.14) -- (2.45,-0.14);
+\node[above=0.8mm] at (1.22,0.10) {$\boldsymbol{a}+\boldsymbol{b}$};
+\node[below=0.8mm] at (0.8,-0.14) {$\boldsymbol{a}$};
+\node[below=0.8mm] at (2.02,-0.14) {$\boldsymbol{b}$};
+\end{scope}
+\begin{scope}[xshift=3.5cm]
+\draw[->] (0,1.7) -- (1.8,1.7) node[midway,above] {$\boldsymbol{a}$};
+\draw[->] (0.85,1.0) -- (0,1.0) node[midway,above] {$\boldsymbol{b}$};
+\draw[->] (0,0.10) -- (1.8,0.10);
+\draw[->] (1.8,-0.14) -- (0.95,-0.14);
+\node[above=0.8mm] at (0.48,0.10) {$\boldsymbol{a}+\boldsymbol{b}$};
+\node[above=0.8mm] at (1.8,0.10) {$\boldsymbol{a}$};
+\node[below=0.8mm] at (1.38,-0.14) {$\boldsymbol{b}$};
+\end{scope}
+\begin{scope}[xshift=7.0cm]
+\draw[->] (0,1.7) -- (1.0,1.7) node[midway,above] {$\boldsymbol{a}$};
+\draw[->] (1.0,1.0) -- (-0.8,1.0) node[midway,above] {$\boldsymbol{b}$};
+\draw[->] (0,0.10) -- (1.0,0.10);
+\draw[->] (1.0,-0.14) -- (-0.8,-0.14);
+\node[above=0.8mm] at (-0.4,0.10) {$\boldsymbol{a}+\boldsymbol{b}$};
+\node[above=0.8mm] at (1.0,0.10) {$\boldsymbol{a}$};
+\node[below=0.8mm] at (0.1,-0.14) {$\boldsymbol{b}$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,52 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\begin{scope}[shift={(0,0)}]
+\draw[m] (1.5,1.2) -- (0,0) -- (3,0) --cycle;
+\draw[m] (0,0) -- (1.5,-2.401) -- (3,0);
+\draw[t] (1.5,1.2) -- (-0.21,1.8) -- (0,0);
+\draw[t] (1.5,1.2) -- (3.21,1.8) -- (3,0);
+\draw[t] (1.5,1.2) -- (1.5,-2.401);
+\draw[t] (0,0) -- (3.21,1.8);
+\draw[t] (3,0) -- (-0.21,1.8);
+\node[anchor=south] at (1.5,1.34) {$A$};
+\node[anchor=east] at (-0.12,0) {$B$};
+\node[anchor=west] at (3.12,0) {$C$};
+\node[anchor=north] at (1.5,-2.54) {$D$};
+\node[anchor=south west] at (3.26,1.88) {$E$};
+\node[anchor=south east] at (-0.26,1.88) {$F$};
+\node[anchor=north west] at (1.58,-0.06) {$M$};
+\node[anchor=east] at (1.06,0.92) {$L$};
+\node[anchor=west] at (1.94,0.92) {$N$};
+\node[anchor=east] at (0.62,-1.2) {$r$};
+\node[anchor=east] at (-0.24,0.9) {$t$};
+\node[anchor=west] at (3.22,0.9) {$s$};
+\node[anchor=north] at (1.5,-2.95) {(1)};
+\end{scope}
+\begin{scope}[shift={(5.6,0)}]
+\draw[m] (1.5,0.3) -- (0,0) -- (3,0) --cycle;
+\draw[m] (0,0) -- (1.5,-2.401) -- (3,0);
+\draw[t] (1.5,0.3) -- (0.51,1.35) -- (0,0);
+\draw[t] (1.5,0.3) -- (2.49,1.35) -- (3,0);
+\draw[t] (1.5,0.3) -- (1.5,-2.401);
+\draw[t] (0,0) -- (2.49,1.35);
+\draw[t] (3,0) -- (0.51,1.35);
+\node[anchor=east] at (1.34,0.22) {$A$};
+\node[anchor=east] at (-0.12,0) {$B$};
+\node[anchor=west] at (3.12,0) {$C$};
+\node[anchor=north] at (1.5,-2.54) {$D$};
+\node[anchor=south west] at (2.55,1.44) {$E$};
+\node[anchor=south east] at (0.45,1.44) {$F$};
+\node[anchor=north west] at (1.58,-0.06) {$M$};
+\node[anchor=south] at (0.88,0.54) {$N$};
+\node[anchor=south] at (2.12,0.54) {$L$};
+\node[anchor=east] at (0.62,-1.2) {$r$};
+\node[anchor=east] at (0.14,0.675) {$t$};
+\node[anchor=west] at (2.86,0.675) {$s$};
+\node[anchor=north] at (1.5,-2.95) {(2)};
+\end{scope}
+\end{tikzpicture}

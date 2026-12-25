@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{13}{15.6}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (2.5,3.2) -- (0,0) -- (4.4,0) --cycle;
+\draw[t] (2.5,3.2) -- (2.2,0);
+\draw[m] (-0.25,2.1) -- (4.65,1.4);
+\draw[s] (2.204,2.822) arc (232.001:264.644:0.48);
+\node[anchor=center] at (2.204,2.457) {$\alpha$};
+\draw[s] (2.455,2.722) arc (264.644:300.7:0.48);
+\node[anchor=center] at (2.675,2.419) {$\beta$};
+\node[anchor=south] at (2.5,3.35) {$A$};
+\node[anchor=north east] at (-0.14,-0.15) {$B$};
+\node[anchor=north west] at (4.54,-0.15) {$C$};
+\node[anchor=north] at (2.2,-0.2) {$M$};
+\node[anchor=south east] at (1.331,2.037) {$P$};
+\node[anchor=south east] at (3.32,1.72) {$Q$};
+\node[anchor=north west] at (2.542,1.487) {$N$};
+\end{tikzpicture}

@@ -1,0 +1,74 @@
+\begin{tikzpicture}[x=6.2mm,y=5.2mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\begin{scope}[shift={(-6.8,0)}]
+\node[v,label={[label distance=1.5pt]above:$v_1$}] (a) at (0,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_2$}] (b) at (1.05,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_3$}] (c) at (2.1,1.1) {};
+\node[v,label=below:{$v_4$}] (d) at (0.1,0) {};
+\node[v,label=below:{$v_5$}] (e) at (1.15,0) {};
+\end{scope}
+\begin{scope}[shift={(-3.4,0)}]
+\node[v,label={[label distance=1.5pt]above:$v_1$}] (a) at (0,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_2$}] (b) at (1.05,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_3$}] (c) at (2.1,1.1) {};
+\node[v,label=below:{$v_4$}] (d) at (0.1,0) {};
+\node[v,label=below:{$v_5$}] (e) at (1.15,0) {};
+\draw[e] (d)--(b);
+\node[lb] at (0.22,0.48) {$2$};
+\node[lb] at (0.90,0.36) {$e_1$};
+\end{scope}
+\begin{scope}[shift={(0.0,0)}]
+\node[v,label={[label distance=1.5pt]above:$v_1$}] (a) at (0,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_2$}] (b) at (1.05,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_3$}] (c) at (2.1,1.1) {};
+\node[v,label=below:{$v_4$}] (d) at (0.1,0) {};
+\node[v,label=below:{$v_5$}] (e) at (1.15,0) {};
+\draw[e] (d)--(b);
+\draw[e] (a)--(b);
+\node[lb] at (0.22,0.48) {$2$};
+\node[lb] at (0.90,0.36) {$e_1$};
+\node[lb,above,inner sep=1pt] at (0.525,1.1) {$e_2$};
+\node[lb] at (0.50,0.86) {$3$};
+\end{scope}
+\begin{scope}[shift={(3.4,0)}]
+\node[v,label={[label distance=1.5pt]above:$v_1$}] (a) at (0,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_2$}] (b) at (1.05,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_3$}] (c) at (2.1,1.1) {};
+\node[v,label=below:{$v_4$}] (d) at (0.1,0) {};
+\node[v,label=below:{$v_5$}] (e) at (1.15,0) {};
+\draw[e] (d)--(b);
+\draw[e] (a)--(b);
+\draw[e] (e)--(c);
+\node[lb] at (0.22,0.48) {$2$};
+\node[lb] at (0.90,0.36) {$e_1$};
+\node[lb,above,inner sep=1pt] at (0.525,1.1) {$e_2$};
+\node[lb] at (0.50,0.86) {$3$};
+\node[lb] at (1.36,0.56) {$e_4$};
+\node[lb] at (1.90,0.45) {$5$};
+\end{scope}
+\begin{scope}[shift={(6.8,0)}]
+\node[v,label={[label distance=1.5pt]above:$v_1$}] (a) at (0,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_2$}] (b) at (1.05,1.1) {};
+\node[v,label={[label distance=1.5pt]above:$v_3$}] (c) at (2.1,1.1) {};
+\node[v,label=below:{$v_4$}] (d) at (0.1,0) {};
+\node[v,label=below:{$v_5$}] (e) at (1.15,0) {};
+\draw[e] (d)--(b);
+\draw[e] (a)--(b);
+\draw[e] (e)--(c);
+\draw[e] (b)--(c);
+\node[lb] at (0.22,0.48) {$2$};
+\node[lb] at (0.90,0.36) {$e_1$};
+\node[lb,above,inner sep=1pt] at (0.525,1.1) {$e_2$};
+\node[lb] at (0.50,0.86) {$3$};
+\node[lb] at (1.36,0.56) {$e_4$};
+\node[lb] at (1.90,0.45) {$5$};
+\node[lb,above,inner sep=1pt] at (1.62,1.1) {$e_5$};
+\node[lb] at (1.74,0.86) {$6$};
+\end{scope}
+\node at (-4.119999999999999,0.55) {$\Rightarrow$};
+\node at (-0.7199999999999998,0.55) {$\Rightarrow$};
+\node at (2.68,0.55) {$\Rightarrow$};
+\node at (6.08,0.55) {$\Rightarrow$};
+\end{tikzpicture}

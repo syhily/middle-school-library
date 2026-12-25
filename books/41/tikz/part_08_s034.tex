@@ -1,0 +1,33 @@
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.82, every node/.style={font=\small}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (1.44,1.92);
+\coordinate (H) at (-0.48,3.36);
+\coordinate (K) at (-1.92,1.44);
+\coordinate (F) at (5.92,2.56);
+\coordinate (G) at (3.36,4.48);
+\coordinate (D) at (0,-4);
+\coordinate (E) at (4,-4);
+\coordinate (M) at (1.44,0);
+\coordinate (N) at (1.44,-4);
+\draw[dashed,thin] (K) -- (B);
+\draw[dashed,thin] (D) -- (C);
+\draw[dashed,thick] (C) -- (N);
+\draw[thick] (A) -- (C) -- (H) -- (K) -- cycle;
+\draw[thick] (C) -- (B) -- (F) -- (G) -- cycle;
+\draw[thick] (A) -- (D) -- (E) -- (B) -- cycle;
+\draw[thick] (A) -- (C) -- (B) -- cycle;
+\node[below left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above] at (H) {$H$};
+\node[left] at (K) {$K$};
+\node[right] at (F) {$F$};
+\node[above right] at (G) {$G$};
+\node[below left] at (D) {$D$};
+\node[below right] at (E) {$E$};
+\node[below right] at (M) {$M$};
+\node[below right] at (N) {$N$};
+\node[above left] at (0.6,1.2) {$b$};
+\node[above right] at (2.8,1.05) {$a$};
+\end{tikzpicture}

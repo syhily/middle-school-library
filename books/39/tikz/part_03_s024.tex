@@ -1,0 +1,23 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+\draw (0,0) circle (2.25);
+\draw[dashed] (-2.25,0) arc (180:0:2.25 and 0.52);
+\draw (-2.25,0) arc (180:360:2.25 and 0.52);
+% inclined elliptical orbit ring (two close rotated ellipses)
+\draw[rotate around={-68:(0,0)}] (0,0) ellipse (2.85 and 1.05);
+\draw[rotate around={-68:(0,0)}] (0,0) ellipse (2.55 and 0.85);
+\draw[->] (0,-3.35) -- (0,3.35);
+\node[above] at (0,3.35) {北};
+\node[below] at (0,-3.35) {南};
+% small polar circles at north and south
+\draw (0,2.25) ellipse (0.48 and 0.16);
+\draw[dashed] (0,-2.25) ellipse (0.48 and 0.16);
+\node[left] at (-0.5,2.55) {北极区};
+\node[right,fill=white,inner sep=1.5pt] at (0.5,-2.48) {南极区};
+% perigee upper-left and apogee lower-right points on orbit
+\draw[fill=white] (-0.82,1.05) circle (0.07);
+\node[left] at (-0.92,1.12) {近地点};
+\draw[fill=white] (1.52,-0.62) circle (0.07);
+\node[right,fill=white,inner sep=1.5pt] at (1.62,-0.68) {远地点};
+\node[fill=white,inner sep=1.5pt] at (-0.45,0.42) {$0^\circ$};
+\node[fill=white,inner sep=1pt] at (0.35,-0.42) {$68.5^\circ$};
+\end{tikzpicture}

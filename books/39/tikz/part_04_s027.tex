@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+% equatorial plane parallelogram
+\draw (-3.1,0) -- (2.3,0) -- (3.5,1.85) -- (-1.9,1.85) -- cycle;
+\node[anchor=west] at (3.25,0.7) {赤道平面};
+% orbital plane diamond
+\draw (0.75,4.55) -- (2.35,2.35) -- (0.55,-1.55) -- (-1.35,0.6) -- cycle;
+\node[below] at (0.4,-1.55) {轨道平面};
+\node at (1.15,3.95) {$N$};
+% orbit ellipse in orbital plane center O=(0.3,1.55)
+\draw[rotate around={-42:(0.3,1.55)}] (0.3,1.55) ellipse (1.05 and 2.3);
+\fill (0.3,1.55) circle (0.05);
+\node[below left,fill=white,inner sep=1pt] at (0.26,1.5) {$O$};
+% axes x and y from O inside orbital plane
+\draw[->] (0.3,1.55) -- (1.75,1.15) node[below,fill=white,inner sep=1pt] {$x$};
+\draw[->] (0.3,1.55) -- (0.62,2.95) node[left] {$y$};
+% satellite point W on ellipse and gravity force F pointing toward O
+\coordinate (W) at (1.55,3.05);
+\draw[fill=white] (W) circle (0.065);
+\node[above right,fill=white,inner sep=1pt] at (W) {$W$};
+\draw[->,line width=1.1pt] (1.48,2.9) -- (0.85,2.08);
+\node[right] at (1.18,2.55) {$F$};
+% dashed back part of orbit / hidden line on equatorial plane
+\draw[dashed] (-1.85,0.25) -- (0.5,2.35);
+\end{tikzpicture}

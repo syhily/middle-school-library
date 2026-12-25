@@ -1,0 +1,29 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{13.5}{16.2}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (0,0) -- (4,0) -- (5.3,3) -- (1.3,3) --cycle;
+\draw[t] (0.672,1.55) -- (4.672,1.55);
+\draw[t] (3.478,3) -- (2.178,0);
+\draw[t] (4,0) -- (0.672,1.55);
+\draw[t] (2.178,0) -- (1.3,3);
+\draw[s] (2.47,1.55) arc (180:246.53:0.38);
+\node[anchor=center] at (2.33,1.21) {$\theta$};
+\node[anchor=south east] at (1.16,3.14) {$D$};
+\node[anchor=south] at (3.478,3.18) {$G$};
+\node[anchor=south west] at (5.46,3.12) {$C$};
+\node[anchor=east] at (0.452,1.55) {$E$};
+\node[anchor=west] at (4.872,1.6) {$F$};
+\node[anchor=north east] at (-0.12,-0.16) {$A$};
+\node[anchor=north] at (2.178,-0.2) {$H$};
+\node[anchor=north west] at (4.15,-0.14) {$B$};
+\draw[t,fill=white] (2.85,1.55) circle (0.045);
+\draw[t,fill=white] (2.484,0.706) circle (0.045);
+\draw[t,fill=white] (1.725,1.55) circle (0.045);
+\node[anchor=south west] at (3.01,1.75) {$O$};
+\node[anchor=center] at (2.88,0.86) {$P$};
+\node[anchor=south east] at (1.525,1.69) {$Q$};
+\end{tikzpicture}

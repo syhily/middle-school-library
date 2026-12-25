@@ -1,0 +1,233 @@
+{
+  "book_id": "35",
+  "title": "反证法",
+  "old_scan_id": "34",
+  "original_scan_filename": "34、反证法 孙玉清.pdf",
+  "local_original_pdf": "original_pdfs/35.pdf",
+  "sha256": "98b89ab57ab67c7da645700845a1b4892778d398cc092dcbb11ca3296bbdceb7",
+  "source_pdf_pages": 103,
+  "body_start_pdf_page": 5,
+  "toc_pdf_pages": [
+    4,
+    12,
+    19,
+    21,
+    24,
+    27,
+    30,
+    45
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "part_01": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 28
+    },
+    "part_02": {
+      "start_pdf_page": 29,
+      "end_pdf_page": 53
+    },
+    "part_03": {
+      "start_pdf_page": 54,
+      "end_pdf_page": 78
+    },
+    "part_04": {
+      "start_pdf_page": 79,
+      "end_pdf_page": 103
+    }
+  },
+  "referenced_figures_source": {
+    "p0033_073_767.png": {
+      "source_pdf_page": 33,
+      "bbox_per_mille": [
+        73,
+        767,
+        368,
+        911
+      ]
+    },
+    "p0033_634_581.png": {
+      "source_pdf_page": 33,
+      "bbox_per_mille": [
+        634,
+        581,
+        923,
+        655
+      ]
+    },
+    "p0037_750_050.png": {
+      "source_pdf_page": 37,
+      "bbox_per_mille": [
+        750,
+        50,
+        931,
+        225
+      ]
+    },
+    "p0039_076_281.png": {
+      "source_pdf_page": 39,
+      "bbox_per_mille": [
+        76,
+        281,
+        307,
+        410
+      ]
+    },
+    "p0039_713_684.png": {
+      "source_pdf_page": 39,
+      "bbox_per_mille": [
+        713,
+        684,
+        918,
+        816
+      ]
+    },
+    "p0042_076_054.png": {
+      "source_pdf_page": 42,
+      "bbox_per_mille": [
+        76,
+        54,
+        365,
+        198
+      ]
+    },
+    "p0054_076_593.png": {
+      "source_pdf_page": 54,
+      "bbox_per_mille": [
+        76,
+        593,
+        342,
+        732
+      ]
+    },
+    "p0054_692_338.png": {
+      "source_pdf_page": 54,
+      "bbox_per_mille": [
+        692,
+        338,
+        936,
+        472
+      ]
+    },
+    "p0055_634_318.png": {
+      "source_pdf_page": 55,
+      "bbox_per_mille": [
+        634,
+        318,
+        936,
+        491
+      ]
+    },
+    "p0056_094_215.png": {
+      "source_pdf_page": 56,
+      "bbox_per_mille": [
+        94,
+        215,
+        368,
+        328
+      ]
+    },
+    "p0057_663_255.png": {
+      "source_pdf_page": 57,
+      "bbox_per_mille": [
+        663,
+        255,
+        923,
+        371
+      ]
+    },
+    "p0060_097_703.png": {
+      "source_pdf_page": 60,
+      "bbox_per_mille": [
+        97,
+        703,
+        392,
+        850
+      ]
+    },
+    "p0063_750_254.png": {
+      "source_pdf_page": 63,
+      "bbox_per_mille": [
+        750,
+        254,
+        939,
+        372
+      ]
+    },
+    "p0070_205_233.png": {
+      "source_pdf_page": 70,
+      "bbox_per_mille": [
+        205,
+        233,
+        476,
+        405
+      ]
+    },
+    "p0070_523_233.png": {
+      "source_pdf_page": 70,
+      "bbox_per_mille": [
+        523,
+        233,
+        792,
+        406
+      ]
+    },
+    "p0078_071_381.png": {
+      "source_pdf_page": 78,
+      "bbox_per_mille": [
+        71,
+        381,
+        302,
+        535
+      ]
+    },
+    "p0092_686_454.png": {
+      "source_pdf_page": 92,
+      "bbox_per_mille": [
+        686,
+        454,
+        921,
+        603
+      ]
+    },
+    "p0097_615_652.png": {
+      "source_pdf_page": 97,
+      "bbox_per_mille": [
+        615,
+        652,
+        928,
+        781
+      ]
+    },
+    "p0097_689_198.png": {
+      "source_pdf_page": 97,
+      "bbox_per_mille": [
+        689,
+        198,
+        942,
+        350
+      ]
+    },
+    "p0098_689_476.png": {
+      "source_pdf_page": 98,
+      "bbox_per_mille": [
+        689,
+        476,
+        913,
+        640
+      ]
+    },
+    "p0098_710_111.png": {
+      "source_pdf_page": 98,
+      "bbox_per_mille": [
+        710,
+        111,
+        894,
+        267
+      ]
+    }
+  }
+}

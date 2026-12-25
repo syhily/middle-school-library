@@ -1,0 +1,11 @@
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.95, every node/.style={font=\small}]
+\draw[thick] (0,0) rectangle (4,4);
+\foreach \y in {0.45,0.95,1.45,1.95,2.45,2.95,3.45}{
+  \draw[thin] (0.18,\y) -- (1.82,\y);
+  \draw[thin] (2.18,\y) -- (3.82,\y);
+}
+\draw[very thick] (2,0) -- (2,4.65);
+\draw[thick] (2,0) -- (4,4);
+\node[above] at (2,4.65) {一尺};
+\node[below left] at (2,0) {葭根};
+\end{tikzpicture}

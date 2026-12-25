@@ -1,0 +1,22 @@
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{9.5}{11.5}\selectfont]
+\draw (3.2,4.9) ellipse (3.1 and 1.25);
+\coordinate (O) at (3.2,1.9);
+\coordinate (PA) at (0.3904,5.4283);
+\coordinate (PB) at (4.9781,5.9239);
+\coordinate (PC) at (6.1944,4.5765);
+\draw[shorten >=2pt, ->] (O) -- (PA);
+\draw[shorten >=2pt, ->] (O) -- (PB);
+\draw[shorten >=2pt, ->] (O) -- (PC);
+\fill (0.3904,5.4283) circle (2.1pt);
+\fill (4.9781,5.9239) circle (2.1pt);
+\fill (6.1944,4.5765) circle (2.1pt);
+\node[anchor=east, xshift=-2mm,yshift=1mm] at (2.4133,2.8879) {$A$};
+\node[anchor=east, xshift=-1mm,yshift=-1mm] at (3.7334,3.1072) {$B$};
+\node[anchor=west, xshift=1.5mm,yshift=0.5mm] at (4.1582,2.7565) {$C$};
+\fill (3.2,1.9) circle (2.4pt);
+\node[anchor=east] at (2.92,1.68) {$O$};
+\coordinate (D) at (3.2,0);
+\draw[->] (O) -- (D);
+\fill (3.2,0) circle (2.3pt);
+\node[anchor=west] at (3.48,0.55) {$D$};
+\end{tikzpicture}

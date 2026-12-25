@@ -1,0 +1,22 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.85cm,y=0.85cm,every node/.style={inner sep=1.5pt,font=\small}]
+% lake shore curve
+\draw[thick] (-1.2,0.45) .. controls (0.4,0.65) and (1.7,0.35) .. (2.2,0) .. controls (2.8,-0.45) and (3.2,-1.0) .. (3.5,-1.7);
+% long straight line crossing P
+\draw[thick] (-1.5,1.45) -- (4.3,-0.85);
+% triangle A-P and reflected dashed
+\coordinate (A) at (1.35,2.55);
+\coordinate (A1) at (-0.35,-1.15);
+\coordinate (P) at (2.2,0);
+\coordinate (B) at (4.291,0.943);
+\draw[thick] (A) -- (P);
+\draw[dashed] (A1) -- (A);
+\draw[dashed] (A1) -- (P);
+\draw[thick,->] (P) -- (B);
+\node[star,star points=6,minimum size=8.5pt,draw,inner sep=0pt,line width=0.6pt] at (A) {};
+\node[star,star points=6,minimum size=8.5pt,draw,inner sep=0pt,line width=0.6pt] at (A1) {};
+\node[right] at (1.55,2.6) {$A$};
+\node[below left] at (A1) {$A'$};
+\node[below left] at (P) {$P$};
+\node[above right] at (B) {$B$};
+\node at (2.5,-1.2) {湖};
+\end{tikzpicture}

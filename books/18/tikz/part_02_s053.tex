@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth,line width=0.7pt,x=2.6mm,y=1.65mm,every node/.style={font=\fontsize{10.5}{12}\selectfont}]
+\draw[->] (-0.6,0) -- (11.2,0) node[below right] {$x$};
+\draw[->] (0,-0.8) -- (0,15.6) node[above left] {$y$};
+\foreach \i in {1,...,10} \draw (\i,0.3) -- (\i,-0.3);
+\foreach \i in {1,...,14} \draw (0.3,\i) -- (-0.3,\i);
+\draw[line width=0.85pt] (0,13) -- (4,3) -- (9,5);
+\fill (0,13) circle[radius=0.8mm];
+\fill (4,3) circle[radius=0.8mm] (9,5) circle[radius=0.8mm];
+\node[right=1.5mm] at (0,13) {$C(0,13)$};
+\node[below right] at (4.2,2.6) {$A(4,3)$};
+\node[above right] at (9,5) {$B(9,5)$};
+\node[below left] at (0,0) {$O$};
+\end{tikzpicture}

@@ -1,0 +1,69 @@
+{
+  "book_id": "02",
+  "title": "怎样列方程解应用题",
+  "old_scan_id": "01",
+  "original_scan_filename": "01、怎样列方程解应用题 赵宪初.pdf",
+  "local_original_pdf": "original_pdfs/02.pdf",
+  "sha256": "2d4556d93b1483b7a4981273dc308ff8a3de8faa6902ce1fa182bb84ff6d2dac",
+  "source_pdf_pages": 56,
+  "body_start_pdf_page": 5,
+  "toc_pdf_pages": [
+    4,
+    39
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "part_01": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 26
+    },
+    "part_02": {
+      "start_pdf_page": 27,
+      "end_pdf_page": 56
+    }
+  },
+  "referenced_figures_source": {
+    "p0016_146_732.png": {
+      "source_pdf_page": 16,
+      "bbox_per_mille": [
+        146,
+        732,
+        858,
+        887
+      ]
+    },
+    "p0018_170_280.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        170,
+        280,
+        881,
+        505
+      ]
+    },
+    "p0019_644_053.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        644,
+        53,
+        917,
+        235
+      ]
+    },
+    "part01_fig4.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig5.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig6.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig7.png": {
+      "source_pdf_page": null
+    }
+  }
+}

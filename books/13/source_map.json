@@ -1,0 +1,232 @@
+{
+  "book_id": "13",
+  "title": "奇数和偶数",
+  "old_scan_id": "12",
+  "original_scan_filename": "12、奇数和偶数 常庚哲、苏淳.pdf",
+  "local_original_pdf": "original_pdfs/13.pdf",
+  "sha256": "09fa897708edaf5003a13c2e7a36be5255006567313c068f9073733e7f3d0a91",
+  "source_pdf_pages": 91,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    6,
+    15,
+    16,
+    18,
+    27,
+    32,
+    33,
+    34,
+    35,
+    36,
+    40,
+    43
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 30
+    },
+    "part_02": {
+      "start_pdf_page": 31,
+      "end_pdf_page": 50
+    },
+    "part_03": {
+      "start_pdf_page": 51,
+      "end_pdf_page": 72
+    },
+    "part_04": {
+      "start_pdf_page": 73,
+      "end_pdf_page": 91
+    }
+  },
+  "referenced_figures_source": {
+    "p0013_138_516.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        138,
+        516,
+        347,
+        586
+      ]
+    },
+    "p0013_195_194.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        195,
+        194,
+        385,
+        266
+      ]
+    },
+    "p0013_404_512.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        404,
+        512,
+        594,
+        590
+      ]
+    },
+    "p0013_568_189.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        568,
+        189,
+        768,
+        261
+      ]
+    },
+    "p0013_637_520.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        637,
+        520,
+        837,
+        594
+      ]
+    },
+    "p0017_fig7_all.png": {
+      "source_pdf_page": 17
+    },
+    "p0019_118_450.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        118,
+        450,
+        345,
+        536
+      ]
+    },
+    "p0019_679_745.png": {
+      "source_pdf_page": 19,
+      "bbox_per_mille": [
+        679,
+        745,
+        827,
+        849
+      ]
+    },
+    "p0021_106_422.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        106,
+        422,
+        433,
+        528
+      ]
+    },
+    "p0022_253_758.png": {
+      "source_pdf_page": 22,
+      "bbox_per_mille": [
+        253,
+        758,
+        418,
+        880
+      ]
+    },
+    "p0022_607_741.png": {
+      "source_pdf_page": 22,
+      "bbox_per_mille": [
+        607,
+        741,
+        800,
+        881
+      ]
+    },
+    "p0022_668_323.png": {
+      "source_pdf_page": 22,
+      "bbox_per_mille": [
+        668,
+        323,
+        870,
+        465
+      ]
+    },
+    "p0028_fig14.png": {
+      "source_pdf_page": 28
+    },
+    "p0051_110_685.png": {
+      "source_pdf_page": 51,
+      "bbox_per_mille": [
+        110,
+        685,
+        832,
+        776
+      ]
+    },
+    "p0082_263_406.png": {
+      "source_pdf_page": 82,
+      "bbox_per_mille": [
+        263,
+        406,
+        436,
+        498
+      ]
+    },
+    "p0082_602_392.png": {
+      "source_pdf_page": 82,
+      "bbox_per_mille": [
+        602,
+        392,
+        754,
+        501
+      ]
+    },
+    "p0083_116_528.png": {
+      "source_pdf_page": 83,
+      "bbox_per_mille": [
+        116,
+        528,
+        349,
+        698
+      ]
+    },
+    "p0086_317_327.png": {
+      "source_pdf_page": 86,
+      "bbox_per_mille": [
+        317,
+        327,
+        753,
+        517
+      ]
+    },
+    "p0086_317_699.png": {
+      "source_pdf_page": 86,
+      "bbox_per_mille": [
+        317,
+        699,
+        728,
+        883
+      ]
+    },
+    "p0086_325_110.png": {
+      "source_pdf_page": 86,
+      "bbox_per_mille": [
+        325,
+        110,
+        748,
+        193
+      ]
+    },
+    "part01_p007_fig1.png": {
+      "source_pdf_page": null
+    },
+    "part03_p054_fig16.png": {
+      "source_pdf_page": null
+    },
+    "part03_p057_fig17_rot.png": {
+      "source_pdf_page": null
+    },
+    "part03_p060_fig18.png": {
+      "source_pdf_page": null
+    },
+    "part03_p061_cards.png": {
+      "source_pdf_page": null
+    }
+  }
+}

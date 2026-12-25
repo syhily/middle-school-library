@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
+\begin{scope}
+\draw (0,0) rectangle (2.4,2.4);
+\draw (1.2,0) -- (1.2,2.4);
+\draw[->] (0,2.4) -- (0,0);
+\draw[->] (0,0.06) -- (1.2,0.06);
+\draw[->] (0,2.4) -- (1.2,0);
+\node[above] at (0,2.4) {$D$};
+\node[above] at (1.2,2.4) {$C(D)$};
+\node[above] at (2.4,2.4) {$(C)$};
+\node[below] at (0,0) {$A$};
+\node[below] at (1.2,0) {$B(A)$};
+\node[below] at (2.4,0) {$(B)$};
+\node[left] at (0,1.2) {$\boldsymbol{b}$};
+\node[above] at (0.48,0.12) {$\boldsymbol{a}$};
+\node[right] at (0.62,1.35) {$\boldsymbol{c}$};
+\node[font=\footnotesize] at (1.2,-0.85) {图 1·9};
+\end{scope}
+\begin{scope}[xshift=4.5cm]
+\draw[fill=white,rotate around={30:(0,0)}] (0,0) ellipse (0.28 and 0.13);
+\draw[->] (0,0) -- (2.8,0);
+\draw[->] (0,0) -- (1.9,1.9);
+\draw[->] (0,0) -- (-1.7,1.7);
+\node[below] at (1.5,0) {$\boldsymbol{f}_{1}$};
+\node[right] at (1.0,1.05) {$\boldsymbol{f}$};
+\node[left] at (-1.2,1.2) {$\boldsymbol{f}_{2}$};
+\node[font=\footnotesize] at (0.6,-0.85) {图 1·10};
+\end{scope}
+\end{tikzpicture}

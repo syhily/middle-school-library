@@ -1,0 +1,35 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth]
+\draw[dashed,line width=0.85pt] (3.15,6.3) -- (3.15,3.35);
+\draw[dashed,line width=0.85pt] (6.95,6.3) -- (6.95,0.35);
+\draw[dashed,<->,line width=0.85pt] (3.15,0.35) -- (6.95,0.35);
+\draw[dashed,line width=0.85pt] plot[smooth,tension=0.65] coordinates {(3.15,0.35) (2.72,1.6) (2.7,2.95) (3,4.3) (3.15,5.0604) (3.62,5.78) (4.35,6.12)};
+\draw[line width=1.25pt] (0.2,6.3) -- (8.4,6.3);
+\draw[line width=1.1pt] (2.15,6.3) -- (7.5465,-0.3894);
+\draw[decorate,decoration={brace,mirror,amplitude=7pt},line width=0.9pt] (3.35,5.9) -- (6.9,5.9);
+\node[fill=white,inner sep=1pt,font=\fontsize{11}{13}\selectfont] at (5.12,5.18) {$v$};
+\node[font=\fontsize{11}{13}\selectfont] at (5.05,0.75) {$V$};
+\begin{scope}[shift={(2.15,6.38)},rotate=0,scale=0.88]
+\draw[fill=white,line width=0.65pt] (-0.32,0) -- (0.34,0.02) -- (0.22,-0.11) -- (-0.22,-0.11) -- cycle;
+\draw[fill=white,line width=0.6pt] (-0.10,0) rectangle (0.10,0.11);
+\draw[line width=0.6pt] (-0.05,0.11) .. controls (-0.25,0.23) and (-0.40,0.18) .. (-0.58,0.28);
+\draw[line width=0.55pt] (-0.18,0.17) .. controls (-0.34,0.28) and (-0.48,0.25) .. (-0.66,0.33);
+\end{scope}
+\begin{scope}[shift={(6.95,6.38)},rotate=0,scale=0.88]
+\draw[fill=white,line width=0.65pt] (-0.32,0) -- (0.34,0.02) -- (0.22,-0.11) -- (-0.22,-0.11) -- cycle;
+\draw[fill=white,line width=0.6pt] (-0.10,0) rectangle (0.10,0.11);
+\draw[line width=0.6pt] (-0.05,0.11) .. controls (-0.25,0.23) and (-0.40,0.18) .. (-0.58,0.28);
+\draw[line width=0.55pt] (-0.18,0.17) .. controls (-0.34,0.28) and (-0.48,0.25) .. (-0.66,0.33);
+\end{scope}
+\begin{scope}[shift={(4.31,3.6225)},rotate=-51.1061,scale=0.85]
+\draw[fill=white,line width=0.65pt] (-0.32,0) -- (0.34,0.02) -- (0.22,-0.11) -- (-0.22,-0.11) -- cycle;
+\draw[fill=white,line width=0.6pt] (-0.10,0) rectangle (0.10,0.11);
+\draw[line width=0.6pt] (-0.05,0.11) .. controls (-0.25,0.23) and (-0.40,0.18) .. (-0.58,0.28);
+\draw[line width=0.55pt] (-0.18,0.17) .. controls (-0.34,0.28) and (-0.48,0.25) .. (-0.66,0.33);
+\end{scope}
+\begin{scope}[shift={(6.95,0.35)},rotate=-51.1061,scale=0.85]
+\draw[fill=white,line width=0.65pt] (-0.32,0) -- (0.34,0.02) -- (0.22,-0.11) -- (-0.22,-0.11) -- cycle;
+\draw[fill=white,line width=0.6pt] (-0.10,0) rectangle (0.10,0.11);
+\draw[line width=0.6pt] (-0.05,0.11) .. controls (-0.25,0.23) and (-0.40,0.18) .. (-0.58,0.28);
+\draw[line width=0.55pt] (-0.18,0.17) .. controls (-0.34,0.28) and (-0.48,0.25) .. (-0.66,0.33);
+\end{scope}
+\end{tikzpicture}

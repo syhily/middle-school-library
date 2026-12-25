@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=9mm,y=9mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.35pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.8pt}, de/.style={line width=0.8pt,->,shorten <=2pt,shorten >=2pt},yscale=0.86]
+\node[v,label=above:{$a$}] (a) at (1.6,3.2) {};
+\node[v,label=left:{$b$}] (b) at (0,2.2) {};
+\node[v,label=right:{$c$}] (c) at (3.2,2.2) {};
+\node[v,label=below left:{$d$}] (d) at (0,0) {};
+\node[v,label=below right:{$e$}] (e) at (3.2,0) {};
+\draw[e] (b)--(a)--(c)--(b);
+\draw[de] (b)--(d); \draw[de] (e)--(c); \draw[de] (d)--(c);
+\draw[e] (d)--(e);
+\end{tikzpicture}

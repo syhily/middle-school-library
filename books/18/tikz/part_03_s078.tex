@@ -1,0 +1,49 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.5757]
+\coordinate (O) at (0,3.4);
+\coordinate (Ap) at (5.4,3.4);
+\coordinate (A) at (2.7,3.4);
+\coordinate (Bp) at (-0.95,2.55);
+\coordinate (Cp) at (0,2.0);
+\coordinate (Tfr) at (4.45,2.55);
+\coordinate (Hbr) at (5.4,2.0);
+\coordinate (Bfl) at (-0.95,1.15);
+\coordinate (D) at (4.45,1.15);
+\draw (Bp) -- (Tfr);
+\draw (Ap) -- (Tfr);
+\draw (Bp) -- (Bfl);
+\draw (Tfr) -- (D);
+\draw (Bfl) -- (D);
+\draw (Ap) -- (Hbr);
+\draw (Hbr) -- (D);
+\draw[dashed] (Cp) -- (Hbr);
+\draw[dashed] (Cp) -- (Bfl);
+\draw[->] (O) -- (Ap);
+\draw[->] (O) -- (Bp);
+\draw[->] (O) -- (Cp);
+\coordinate (C) at (0,4.8);
+\coordinate (P) at (2.7,4.8);
+\coordinate (B) at (0.95,4.25);
+\coordinate (Q1) at (0.95,5.65);
+\coordinate (Q2) at (3.65,4.25);
+\coordinate (Q3) at (3.65,5.65);
+\draw (C) -- (Q1) -- (Q3) -- (Q2);
+\draw (Q3) -- (P);
+\draw (P) -- (C);
+\draw (P) -- (A);
+\draw (Q2) -- (A);
+\draw[dashed] (B) -- (Q1);
+\draw[dashed] (B) -- (Q2);
+\draw[->] (O) -- (C);
+\draw[->] (O) -- (B);
+\draw[dashed, ->] (O) -- (D);
+\node[anchor=east, xshift=-2pt] at (O) {$O$};
+\node[anchor=east, xshift=-2pt] at (C) {$C$};
+\node[anchor=north west, xshift=2pt, yshift=-2pt] at (B) {$B$};
+\node[anchor=east, xshift=-2pt] at (Bp) {$B'$};
+\node[anchor=north, yshift=-2pt] at (A) {$A$};
+\node[anchor=south west, xshift=2pt, yshift=2pt] at (Ap) {$A'$};
+\node[anchor=north west, xshift=2pt, yshift=-2pt] at (Cp) {$C'$};
+\node[anchor=north, xshift=2pt, yshift=-2pt] at (D) {$D$};
+\end{scope}
+\end{tikzpicture}

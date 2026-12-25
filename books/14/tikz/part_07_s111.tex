@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=4.5mm,y=4.5mm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{12}{13.8}\selectfont,inner sep=1.4pt}]
+\coordinate (A) at (3,3.1);
+\coordinate (B) at (1.9,2.1);
+\coordinate (C) at (3.8,1.1);
+\coordinate (X) at (-0.41,0);
+\coordinate (Z) at (4.24,0);
+\coordinate (Y) at (5.89,0);
+\coordinate (D) at (2.74,0);
+\draw (X) -- (A);
+\draw (A) -- (Z);
+\draw (B) -- (Y);
+\draw[dashed] (B) -- (D);
+\draw (-1.36,0) -- (6.54,0);
+\node[anchor=south] at (A) {$A$};
+\node[anchor=south east,xshift=-0.5mm,yshift=0.5mm] at (B) {$B$};
+\node[anchor=west,xshift=1mm,yshift=0.5mm] at (C) {$C$};
+\node[anchor=north,yshift=-0.5mm] at (X) {$X$};
+\node[anchor=north,yshift=-0.5mm] at (D) {$D$};
+\node[anchor=north,yshift=-0.5mm] at (Z) {$Z$};
+\node[anchor=north,yshift=-0.5mm] at (Y) {$Y$};
+\node[anchor=south west,xshift=-0.5mm,yshift=0.5mm] at (-1.36,0) {$l$};
+\end{tikzpicture}

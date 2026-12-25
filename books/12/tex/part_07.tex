@@ -1,0 +1,393 @@
+% <<<PART_START>>> book=11 part=part_07 pdf=158-173
+\zxswsub{练习题三}
+
+1. 由 $a^{7}-b^{7}=(a-b)(a^{6}+a^{5}b+\cdots+b^{6})$，将 $a$、$b$ 互相放缩，有 $b^{6}\leqslant a^{6}$、$b^{6}\leqslant a^{5}b$、$\cdots$、$b^{6}=b^{6}$。相加，即得左边的不等式。右边的证法相类似。
+
+2. 利用(1)的结论证(2).
+
+3. 将各分母缩小为 $n$ 或放大为 $2n$，即可证得.
+
+4. 令
+\[ x=\frac{3\cdot 7\cdot 11\cdots\cdots(4n-1)}{5\cdot 9\cdot 13\cdots\cdots(4n+1)},\qquad y=\frac{5\cdot 9\cdot 13\cdots\cdots(4n+1)}{7\cdot 11\cdot 15\cdots\cdots(4n+3)}, \]
+则 $x<y$。由 $x^{2}<xy=\frac{3}{4n+3}$，即得 $x<\sqrt{\frac{3}{4n+3}}$.
+
+5. 由 $a+b=1\Rightarrow ab\leqslant\frac{1}{4}$，$\frac{1}{ab}\geqslant 4$。
+\[\begin{aligned}
+\text{原式}&=a^{2}+b^{2}+\frac{1}{a^{2}}+\frac{1}{b^{2}}+4\\
+&=(a+b)^{2}-2ab+4+\frac{1-2ab}{a^{2}b^{2}}\\
+&=4-2ab+\frac{1-2ab+a^{2}b^{2}}{a^{2}b^{2}}\\
+&=4-2ab+\left(\frac{1}{ab}-1\right)^{2}\\
+&\geqslant 4-2\times\frac{1}{4}+(4-1)^{2}=\frac{25}{2}.
+\end{aligned}\]
+
+6. $\sin A+\sin B+\sin C=4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}$，
+\[\begin{aligned}
+&\sin 2A+\sin 2B+\sin 2C=4\sin A\sin B\sin C\\
+&\qquad=32\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}.
+\end{aligned}\]
+$\therefore\quad$原不等式 $\Leftrightarrow 8\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant 1$.
+
+（参见第三节中的例题.）
+
+7. \[\begin{aligned}
+&\left(\frac{1}{\sin^{4}\alpha}-1\right)\left(\frac{1}{\cos^{4}\alpha}-1\right)\\
+&\quad=\frac{1-\sin^{4}\alpha-\cos^{4}\alpha+\sin^{4}\alpha\cos^{4}\alpha}{\sin^{4}\alpha\cos^{4}\alpha}\\
+&\quad=\frac{1-\left[(\sin^{2}\alpha+\cos^{2}\alpha)^{2}-2\sin^{2}\alpha\cos^{2}\alpha\right]}{\sin^{4}\alpha\cos^{4}\alpha}+1\\
+&\quad=\frac{2}{\sin^{2}\alpha\cos^{2}\alpha}+1=\frac{8}{\sin^{2}2\alpha}+1\geqslant 9.
+\end{aligned}\]
+
+8. 令 $\sin\alpha=\frac{a}{c}$、$\cos\alpha=\frac{b}{c}$，其中 $a$、$b$、$c$ 为含锐角 $\alpha$ 的直角三角形的三边，且设 $a\geqslant b$.
+
+则原式 $\Leftrightarrow a^{n}+b^{n}<c^{n}$，
+\[\begin{aligned}
+a^{n}+b^{n}&=a^{n}+b^{n-2}\cdot b^{2}\leqslant a^{n}+a^{n-2}\cdot b^{2}=a^{n-2}(a^{2}+b^{2})\\
+&=a^{n-2}\cdot c^{2}<c^{n-2}\cdot c^{2}=c^{n}.
+\end{aligned}\]
+
+9. 先证 $\frac{a^{5}+b^{5}+c^{5}}{3}\geqslant\frac{a^{3}+b^{3}+c^{3}}{3}\cdot\frac{a^{2}+b^{2}+c^{2}}{3}$.
+\[\begin{aligned}
+&(a^{3}+b^{3}+c^{3})(a^{2}+b^{2}+c^{2})\\
+&\quad=a^{5}+b^{5}+c^{5}+a^{3}b^{2}+a^{2}b^{3}+a^{3}c^{2}+a^{2}c^{3}+b^{3}c^{2}+b^{2}c^{3}.
+\end{aligned}\]
+由比较法易证得
+\[ a^{5}+b^{5}\geqslant a^{3}b^{2}+a^{2}b^{3}, \]
+\[ a^{5}+c^{5}\geqslant a^{3}c^{2}+a^{2}c^{3},\qquad b^{5}+c^{5}\geqslant b^{3}c^{2}+b^{2}c^{3}. \]
+\[\begin{aligned}
+&\therefore\quad 3(a^{5}+b^{5}+c^{5})\\
+&\quad\geqslant a^{5}+b^{5}+c^{5}+a^{3}b^{2}+a^{2}b^{3}+a^{3}c^{2}+a^{2}c^{3}+b^{3}c^{2}+b^{2}c^{3}.
+\end{aligned}\]
+\[ \therefore\quad \frac{a^{5}+b^{5}+c^{5}}{3}\geqslant\frac{a^{3}+b^{3}+c^{3}}{3}\cdot\frac{a^{2}+b^{2}+c^{2}}{3}. \]
+
+（事实上，可更一般地证得 $\frac{a_{1}^{k+l}+a_{2}^{k+l}+\cdots+a_{n}^{k+l}}{n}\geqslant\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\cdot\frac{a_{1}^{l}+a_{2}^{l}+\cdots+a_{n}^{l}}{n}$.）
+
+于是得到：
+\[\begin{aligned}
+a^{5}+b^{5}+c^{5}&\geqslant\frac{a^{3}+b^{3}+c^{3}}{3}(a^{2}+b^{2}+c^{2})\\
+&\geqslant abc(a^{2}+b^{2}+c^{2}).
+\end{aligned}\]
+
+10. 为简便，令
+\[ u=x+y+z,\qquad v=xy+yz+zx, \]
+则 $x^{2}+y^{2}+z^{2}=u^{2}-2v$.
+
+原不等式 $\Leftrightarrow (u^{2}-2v)^{3}\geqslant\zxswerrata{u^{2}(u^{2}-2v-v)^{2}}{原书如此，应为 $u^{2}(u^{2}-3v)^{2}$}$.
+
+用比较法：
+\[\begin{aligned}
+&(u^{2}-2v)^{3}-u^{2}(u^{2}-3v)^{2}\\
+&\quad=u^{6}-6u^{4}v+12u^{2}v^{2}-8v^{3}-u^{2}(u^{4}-6u^{2}v+9v^{2})\\
+&\quad=3u^{2}v^{2}-8v^{3}=(3u^{2}-8v)v^{2}.
+\end{aligned}\]
+而
+\[\begin{aligned}
+3u^{2}-8v&=3(u^{2}-2v)-2v\\
+&=3(x^{2}+y^{2}+z^{2})-2(xy+yz+zx)\geqslant 0,
+\end{aligned}\]
+\[ \therefore\quad (u^{2}-2v)^{3}-u^{2}(u^{2}-3v)^{2}\geqslant 0, \]
+证得原式成立.
+
+11. 不妨设 $x\geqslant y$，令 $z^{\alpha}=x^{\alpha}+y^{\alpha}$，则 $x<z$.
+
+原不等式 $\Leftrightarrow (x^{\beta}+y^{\beta})^{\alpha}<z^{\alpha\beta}$，即 $x^{\beta}+y^{\beta}<z^{\beta}$.
+\[\begin{aligned}
+x^{\beta}+y^{\beta}&=x^{\beta}+y^{\beta-\alpha}\cdot y^{\alpha}\leqslant x^{\beta}+x^{\beta-\alpha}\cdot y^{\alpha}=x^{\beta-\alpha}(x^{\alpha}+y^{\alpha})\\
+&=x^{\beta-\alpha}z^{\alpha}<z^{\beta-\alpha}z^{\alpha}=z^{\beta}.
+\end{aligned}\]
+（这种方法与第8题类似）
+
+12. 证法类似于前面的例题，这里从略.
+
+13. 利用12题的结论.
+
+(1) \[\begin{aligned}
+\frac{\cos A+\cos B+\cos C}{3}&\leqslant\cos\frac{A+B+C}{3}\\
+&=\cos\frac{\pi}{3}=\frac{1}{2},
+\end{aligned}\]
+\[ \therefore\quad \cos A+\cos B+\cos C\leqslant\frac{3}{2}; \]
+
+(2) $\sqrt[3]{\cos A\cos B\cos C}\leqslant\dfrac{\cos A+\cos B+\cos C}{3}\leqslant\dfrac{1}{2}$，
+\[ \therefore\quad \cos A\cos B\cos C\leqslant\frac{1}{8}. \]
+
+\zxswsub{练习题四}
+
+1. 令 $f(k)=\frac{1}{k+1}+\frac{1}{k+2}+\cdots+\frac{1}{k+(2k+1)}$，
+\[\begin{aligned}
+f(k+1)-f(k)&=\left(\frac{1}{k+2}+\frac{1}{k+3}+\cdots+\frac{1}{3k+4}\right)\\
+&\quad-\left(\frac{1}{k+1}+\frac{1}{k+2}+\cdots+\frac{1}{3k+1}\right)\\
+&=\frac{1}{3k+2}+\frac{1}{3k+3}+\frac{1}{3k+4}-\frac{1}{k+1}.
+\end{aligned}\]
+而
+\[\begin{aligned}
+(3k+2)(3k+4)&=9k^{2}+18k+8<9k^{2}+18k+9\\
+&=(3k+3)^{2},
+\end{aligned}\]
+\[\begin{aligned}
+&\therefore\quad f(k+1)-f(k)\\
+&\quad=\frac{6k+6}{(3k+2)(3k+4)}+\frac{1}{3k+3}-\frac{1}{k+1}\\
+&\quad>\frac{6k+6}{(3k+3)^{2}}+\frac{1}{3k+3}-\frac{3}{3k+3}\\
+&\quad=\frac{2}{3k+3}+\frac{1}{3k+3}-\frac{3}{3k+3}=0.
+\end{aligned}\]
+\[ \therefore\quad f(k+1)>f(k)>f(k-1)>\cdots>f(1). \]
+而
+\[ f(1)=\frac{1}{2}+\frac{1}{3}+\frac{1}{4}=\frac{13}{12}>1, \]
+$\therefore\quad k\in N$ 时，恒有 $f(k)>1$.
+
+2. 令
+\[\begin{aligned}
+y&=\ctg A+\ctg B+\ctg C\\
+&=\ctg A+\ctg B-\ctg(A+B)\\
+&=\ctg A+\ctg B-\frac{\ctg A\ctg B-1}{\ctg A+\ctg B}.
+\end{aligned}\]
+\[ \ctg^{2}A+(\ctg B-y)\ctg A+\ctg^{2}B-y\ctg B+1=0. \]
+由 $\Delta\geqslant 0$，得
+\[ -3\ctg^{2}B+2y\ctg B+(y^{2}-4)\geqslant 0. \]
+此式中 $\ctg B$ 仍为实数，$\therefore\Delta'\geqslant 0$。（否则左边式子恒取负值）
+
+由此得
+\[\begin{aligned}
+&4y^{2}+12(y^{2}-4)\geqslant 0,\ y^{2}\geqslant 3.\\
+&\therefore\quad y\geqslant\sqrt{3}\quad\text{或}\quad y\leqslant-\sqrt{3}.
+\end{aligned}\]
+$\triangle ABC$ 中至少有两个锐角，设为 $A$、$B$，则
+\[\begin{aligned}
+y&=\ctg A+\ctg B-\frac{\ctg A\ctg B-1}{\ctg A+\ctg B}\\
+&=\frac{\ctg^{2}A+\ctg^{2}B+\ctg A\ctg B+1}{\ctg A+\ctg B}>0.
+\end{aligned}\]
+\[ \therefore\quad y\geqslant\sqrt{3}, \]
+即 $\ctg A+\ctg B+\ctg C\geqslant\sqrt{3}$.
+
+3. 不等式左边：
+\[ a_{1}=a_{1}, \]
+由
+\[\begin{aligned}
+a_{1}^{\frac{1}{k_{1}}}&<a_{2}^{\frac{1}{k_{2}}}\Rightarrow a_{1}^{\frac{k_{2}}{k_{1}}}<a_{2},\\
+a_{1}^{\frac{1}{k_{1}}}&<a_{3}^{\frac{1}{k_{3}}}\Rightarrow a_{1}^{\frac{k_{3}}{k_{1}}}<a_{3},\\
+&\cdots\cdots\\
+a_{1}^{\frac{1}{k_{1}}}&<a_{n}^{\frac{1}{k_{n}}}\Rightarrow a_{1}^{\frac{k_{n}}{k_{1}}}<a_{n}.
+\end{aligned}\]
+相乘，得
+\[\begin{aligned}
+&a_{1}^{\frac{k_{1}+k_{2}+\cdots+k_{n}}{k_{1}}}<a_{1}a_{2}\cdots a_{n},\\
+\therefore\quad &a_{1}^{\frac{1}{k_{1}}}<(a_{1}a_{2}\cdots a_{n})^{\frac{1}{k_{1}+k_{2}+\cdots+k_{n}}}.
+\end{aligned}\]
+不等式右边证法与左边相类似.
+
+4. 由 $a^{a}b^{b}\geqslant a^{b}b^{a}$，$b^{b}c^{c}\geqslant b^{c}c^{b}$，$a^{a}c^{c}\geqslant a^{c}c^{a}$，相乘即得.
+
+5. 原式 $\Leftrightarrow\left(1+\frac{1}{n}\right)^{n}<10$.
+
+6. 原式 $\Leftrightarrow\frac{a^{m}+a^{n}}{2}\geqslant a^{\frac{m+n}{2}}$，这由基本不等式证得.
+
+7. 由已知得
+\[\begin{aligned}
+\cos^{2}\alpha+\cos^{2}\beta&=1-\cos^{2}\gamma\\
+&\Rightarrow\cos(\alpha+\beta)\cos(\alpha-\beta)=-\cos^{2}\gamma<0\\
+&\Rightarrow\cos(\alpha+\beta)<0\Rightarrow\alpha+\beta>\frac{\pi}{2}.
+\end{aligned}\]
+同理
+\[ \beta+\gamma>\frac{\pi}{2},\ \alpha+\gamma>\frac{\pi}{2}, \]
+由此得
+\[ \alpha+\beta+\gamma>\frac{3\pi}{4}. \]
+又由于
+\[ 2\alpha<\pi\Rightarrow\alpha-\beta<\pi-(\alpha+\beta), \]
+\[\begin{aligned}
+\therefore\quad &\cos(\alpha-\beta)>-\cos(\alpha+\beta)\\
+&\Rightarrow\cos^{2}(\alpha+\beta)=[-\cos(\alpha+\beta)]^{2}\\
+&\quad<-\cos(\alpha+\beta)\cos(\alpha-\beta)=\cos^{2}\gamma\\
+&\Rightarrow\cos^{2}[\pi-(\alpha+\beta)]<\cos^{2}\gamma\\
+&\Rightarrow\cos[\pi-(\alpha+\beta)]\\
+&\quad<\cos\gamma.
+\end{aligned}\]
+$\therefore\quad\pi-(\alpha+\beta)>\gamma$（$\pi-(\alpha+\beta)$、$\gamma$ 均为锐角），
+
+即
+\[ \alpha+\beta+\gamma<\pi. \]
+
+\zxswsub{练习题五}
+
+第1题至第3题略.
+
+4. 证明：i）设 $n=1$ 时，由 $a_{2}\leqslant a_{1}-a_{1}^{2}$ 和 $a_{2}>0$，得 $0<a_{1}-a_{1}^{2}$，解得 $0<a_{1}<1$，$\therefore a_{1}<\frac{1}{1}$ 成立.
+
+同时，由函数 $y=x-x^{2}$ 的极值为 $y_{\max}=\frac{1}{4}$，可知 $a_{2}<\frac{1}{2}$ 也成立.
+
+ii）设 $n=k(k\geqslant 2)$ 时，$a_{k}<\frac{1}{k}$ 成立，则 $n=k+1$ 时，
+\[ a_{k+1}\leqslant a_{k}-a_{k}^{2}. \]
+由 $y=x-x^{2}$ 在 $x\leqslant\frac{1}{2}$ 时为增函数可得 $a_{k}<\frac{1}{k}$ 时 $(k\geqslant 2)$，
+\[ a_{k}-a_{k}^{2}<\frac{1}{k}-\frac{1}{k^{2}}. \]
+\[ \therefore\quad a_{k+1}<\frac{1}{k}-\frac{1}{k^{2}}=\frac{k-1}{k^{2}}. \]
+由 $k^{2}-1<k^{2}$，得
+\[ \frac{k-1}{k^{2}}<\frac{1}{k+1}, \]
+\[ \therefore\quad a_{k+1}<\frac{1}{k+1} \]
+成立. 本题得证.
+
+注：也可这样证：由 $a_{k+1}\leqslant a_{k}-a_{k}^{2}$，解得
+\[ \frac{1-\sqrt{1-4a_{k+1}}}{2}\leqslant a_{k}\leqslant\frac{1+\sqrt{1-4a_{k+1}}}{2}. \]
+由归纳假设
+\[ a_{k}<\frac{1}{k}, \]
+\[ \therefore\quad \frac{1-\sqrt{1-4a_{k+1}}}{2}<\frac{1}{k}. \]
+解这个不等式，得
+\[ a_{k+1}<\frac{1}{k}-\frac{1}{k^{2}}=\frac{k-1}{k^{2}}<\frac{1}{k+1}. \]
+还可通过解不等式，证 $a_{k}-a_{k}^{2}<\frac{1}{k+1}$，得出所需的结果.
+
+5. (1) 设 $n=k$ 时不等式成立，欲证 $n=k+1$ 时不等式成立.
+
+利用下面关系即可得出.
+\[\begin{aligned}
+x_{k+1}-2&=\frac{x_{k}^{2}}{2(x_{k}-1)}-2=\frac{(x_{k}-2)^{2}}{2(x_{k}-1)}\\
+&<\frac{(x_{k}-2)^{2}}{2(x_{k}-2)}=\frac{1}{2}(x_{k}-2).
+\end{aligned}\]
+
+(2) 由
+\[\begin{gathered}
+x_{n+1}-2<\frac{1}{2}(x_{n}-2),\\
+x_{n}-2<\frac{1}{2}(x_{n-1}-2),\\
+\cdots\cdots\\
+x_{2}-2<\frac{1}{2}(x_{1}-2),
+\end{gathered}\]
+相乘(易证 $x_{n}>2$，$\therefore$ 不等式两边均正)，得
+\[ x_{n+1}-2<\frac{1}{2^{n}}(x_{1}-2)=\frac{1}{2^{n}}(a-2). \]
+
+已知 $n\geqslant\dfrac{\lg\frac{a}{3}}{\lg\frac{4}{3}}$，即
+\[ \lg\frac{a}{3}\leqslant\lg\left(\frac{4}{3}\right)^{n},\quad a\leqslant 3\cdot\left(\frac{4}{3}\right)^{n}. \]
+要证 $x_{n+1}<3$，即证
+\[ x_{n+1}-2<1. \]
+只要证 $\frac{1}{2^{n}}\left[3\cdot\left(\frac{4}{3}\right)^{n}-2\right]\leqslant 1$，即可.
+
+此式即为
+\[ 3\cdot\left(\frac{2}{3}\right)^{n}\leqslant 1+\frac{1}{2^{n-1}}. \]
+对 $n$ 用数学归纳法即可证得.
+
+\zxswsub{练习题六}
+
+1. 由 $x^{2}+y^{2}+z^{2}=(x+y+z)^{2}-2(xy+yz+zx)\geqslant(x+y+z)^{2}-2(x^{2}+y^{2}+z^{2})$，解得 $x^{2}+y^{2}+z^{2}\geqslant\frac{1}{3}$.
+
+2. 可将不等式转化为
+\[ (a_{1}+a_{2}+a_{3})\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\frac{1}{a_{3}}\right)\geqslant 9 \]
+的类型.
+
+3. 令 $x=b+c-a$，$y=c+a-b$，$z=a+b-c$，则
+\[ x+y+z=a+b+c. \]
+所以原不等式变形为 $\zxswerrata{(x+y+c)^{3}}{原书如此，应为 $(x+y+z)^{3}$}\geqslant 27xyz$.
+
+4. (1) $2(a+b+c)=(a+b)+(b+c)+(c+a)$，原不等式即为
+\[\begin{gathered}
+\left[(a+b)+(b+c)+(c+a)\right]\left(\frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a}\right)\\
+\geqslant 9.
+\end{gathered}\]
+
+(2) 仿上题即可证得.
+
+5. 原不等式即为 $\sqrt[n]{1\cdot 2\cdots\cdots n}<\frac{n+1}{2}$. 用基本不等式即可证得.
+
+6. 仿上题证明.
+
+7. \[\begin{aligned}
+\frac{s}{a_{i}}-1&=\frac{a_{1}+a_{2}+\cdots+a_{n}-a_{i}}{a_{i}}\\
+&=\frac{a_{1}+\cdots+a_{i-1}+a_{i+1}+\cdots+a_{n}}{a_{i}}\\
+&\geqslant\frac{(n-1)\cdot\sqrt[n-1]{a_{1}\cdot\cdots\cdot a_{i-1}a_{i+1}\cdot\cdots\cdot a_{n}}}{a_{i}}\\
+&\qquad(i=1,2,\cdots,n).
+\end{aligned}\]
+$n$ 式相乘即得.
+
+8. 对左边应用基本不等式即得
+\[\begin{aligned}
+&\frac{\frac{a_{1}}{b_{1}}+\frac{a_{2}}{b_{2}}+\cdots+\frac{a_{n}}{b_{n}}}{n}\geqslant\sqrt[n]{\frac{a_{1}}{b_{1}}\cdot\frac{a_{2}}{b_{2}}\cdots\cdots\frac{a_{n}}{b_{n}}}=1,\\
+&\qquad\qquad(a_{1}\cdot a_{2}\cdot\cdots\cdots a_{n}=b_{1}\cdot b_{2}\cdot\cdots\cdots b_{n})\\
+&\therefore\quad\frac{a_{1}}{b_{1}}+\frac{a_{2}}{b_{2}}+\cdots+\frac{a_{n}}{b_{n}}\geqslant n.
+\end{aligned}\]
+
+\zxswsub{练习题七}
+
+1. 在加权平均不等式
+\[ \frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\geqslant\left(a_{1}^{p_{1}}\cdot a_{2}^{p_{2}}\cdots\cdots a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}} \]
+中，取 $p_{1}=a_{1}=a$，$p_{2}=a_{2}=b$，$p_{3}=a_{3}=c$ 代入，即得
+\[\begin{aligned}
+\frac{a^{2}+b^{2}+c^{2}}{a+b+c}&\geqslant(a^{a}b^{b}c^{c})^{\frac{1}{a+b+c}},\\
+\therefore\quad\left(\frac{a^{2}+b^{2}+c^{2}}{a+b+c}\right)^{a+b+c}&\geqslant a^{a}b^{b}c^{c}.
+\end{aligned}\]
+
+2. 在幂平均不等式
+\[ \left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m}}\geqslant\left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}\quad(m>k) \]
+中，取 $m=2$、$k=1$，即得
+\[ \sqrt{\frac{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}{n}}\geqslant\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}. \]
+即 $n(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})\geqslant(a_{1}+a_{2}+\cdots+a_{n})^{2}$.
+
+原不等式左半部分显然成立.
+
+3. 在加权平均不等式中，取 $p_{1}=p$、$p_{2}=q$、$p_{3}=r$，$a_{1}=a^{q-r}$、$a_{2}=a^{r-p}$、$a_{3}=a^{p-q}$ 代入，即得
+\[\begin{aligned}
+&\frac{p\cdot a^{q-r}+q\cdot a^{r-p}+r\cdot a^{p-q}}{p+q+r}\\
+&\quad>\left[(a^{q-r})^{p}\cdot(a^{r-p})^{q}\cdot(a^{p-q})^{r}\right]^{\frac{1}{p+q+r}}\\
+&\quad=a^{\frac{pq-pr+qr-pq+pr-qr}{p+q+r}}=a^{0}=1.
+\end{aligned}\]
+\[ \therefore\quad p\cdot a^{q-r}+q\cdot a^{r-p}+r\cdot a^{p-q}>p+q+r. \]
+4. 在加权幂平均不等式
+\[ \left(\frac{p_{1}x_{1}^{m}+\cdots+p_{n}x_{n}^{m}}{p_{1}+\cdots+p_{n}}\right)^{\frac{1}{m}}\geqslant\left(\frac{p_{1}x_{1}^{k}+\cdots+p_{n}x_{n}^{k}}{p_{1}+\cdots+p_{n}}\right)^{\frac{1}{k}}\quad(m>k) \]
+中，取 $m=2$、$k=1$，$p_{1}=a_{1}b_{1}$、$p_{2}=a_{2}b_{2}$、$\cdots$、$p_{n}=a_{n}b_{n}$，$x_{1}=\frac{1}{b_{1}}$、$x_{2}=\frac{1}{b_{2}}$、$\cdots$、$x_{n}=\frac{1}{b_{n}}$ 代入，即得
+\[\begin{aligned}
+&\left(\frac{a_{1}b_{1}\cdot\frac{1}{b_{1}^{2}}+a_{2}b_{2}\cdot\frac{1}{b_{2}^{2}}+\cdots+a_{n}b_{n}\cdot\frac{1}{b_{n}^{2}}}{a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}}\right)^{\frac{1}{2}}\\
+&\quad\geqslant\frac{a_{1}b_{1}\cdot\frac{1}{b_{1}}+a_{2}b_{2}\cdot\frac{1}{b_{2}}+\cdots+a_{n}b_{n}\cdot\frac{1}{b_{n}}}{a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}},
+\end{aligned}\]
+即
+\[ \frac{\frac{a_{1}}{b_{1}}+\frac{a_{2}}{b_{2}}+\cdots+\frac{a_{n}}{b_{n}}}{a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}}\geqslant\left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n}}\right)^{2}. \]
+\[\begin{aligned}
+\therefore\quad &(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})\left(\frac{a_{1}}{b_{1}}+\frac{a_{2}}{b_{2}}+\cdots+\frac{a_{n}}{b_{n}}\right)\\
+&\geqslant(a_{1}+a_{2}+\cdots+a_{n})^{2}.
+\end{aligned}\]
+
+5. 仿照第七节中证加权平均数的方法，对 $p_{i}(i=1,2,\cdots,n)$ 分别是正整数、有理数、无理数的情形，利用幂平均不等式变形，即可证得.（将 $p_{i}a_{i}^{m}$ 在 $p_{i}\in N$ 时，看成是 $p_{i}$ 个 $a_{i}^{m}$ 相加，$p_{i}$ 是有理数时，令 $p_{i}=\frac{t_{i}}{s_{i}}$，去分母后转化为前一种情形，而 $p_{i}$ 是无理数时用极限去解决.）
+
+\zxswsub{练习题八}
+
+1. 先证 $y=a^{x}$ 为下凸函数：
+\[ \frac{a^{x_{1}}+a^{x_{2}}}{2}>a^{\frac{x_{1}+x_{2}}{2}}\Leftrightarrow a^{\frac{x_{1}-x_{2}}{2}}+a^{\frac{x_{2}-x_{1}}{2}}>2, \]
+即
+\[ a^{\frac{x_{1}-x_{2}}{2}}+\frac{1}{a^{\frac{x_{1}-x_{2}}{2}}}>2. \]
+由 $y=a^{x}$ 为下凸函数即得
+\[ \frac{a^{x_{1}}+a^{x_{2}}+a^{x_{3}}}{3}>a^{\frac{x_{1}+x_{2}+x_{3}}{3}}, \]
+变形即得要证的不等式(本题也可用 $A\geqslant G$ 证明)
+
+2. 先证在 $\left(0,\frac{\pi}{2}\right)$ 中，$y=\tg x$ 为上凹函数：
+\[ \frac{\tg x_{1}+\tg x_{2}}{2}>\tg\frac{x_{1}+x_{2}}{2}, \]
+此式由三角变形易证.
+
+由 $y=\tg x$ 在 $\left(0,\frac{\pi}{2}\right)$ 为上凹函数即得
+\[ \tg A+\tg B+\tg C\geqslant 3\tg\frac{A+B+C}{3}=3\sqrt{3}. \]
+(当 $A=B=C$ 时，等号成立.)
+
+3. 利用 $\lg x$ 为上凸函数及 $y=\cos x$ 在 $\left(0,\frac{\pi}{2}\right)$ 为上凸函数，得
+\[\begin{aligned}
+\frac{\lg\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}{3}&=\frac{\lg\cos\frac{A}{2}+\lg\cos\frac{B}{2}+\lg\cos\frac{C}{2}}{3}\\
+&\leqslant\lg\frac{\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}}{3}\\
+&<\lg\cos\frac{\frac{A}{2}+\frac{B}{2}+\frac{C}{2}}{3}\\
+&=\lg\left(\frac{\sqrt{3}}{2}\right).
+\end{aligned}\]
+
+4. 由 $\lg x$ 的上凸性质，得
+\[\begin{aligned}
+\frac{\lg a_{1}\cdot a_{2}\cdots\cdots a_{n}}{n}&=\frac{\lg a_{1}+\lg a_{2}+\cdots+\lg a_{n}}{n}\\
+&<\lg\frac{a_{1}+a_{2}+\cdots+a_{n}}{n},
+\end{aligned}\]
+即
+\[ (a_{1}\cdot a_{2}\cdots\cdots a_{n})^{\frac{1}{n}}\leqslant\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}. \]
+
+5. 用数学归纳法证. 设 $n=2$ 时为已知.
+
+设 $n=k$ 时不等式成立.
+
+则 $n=k+1$ 时，
+\[\begin{aligned}
+\text{左边}&=f\left(\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n+1}x_{n+1}}{p_{1}+\cdots+p_{n+1}}\right)\\
+&=f\Biggl[\frac{p_{1}+\cdots+p_{n}}{p_{1}+\cdots+p_{n+1}}\biggl(\frac{p_{1}}{p_{1}+\cdots+p_{n}}x_{1}\\
+&\qquad+\frac{p_{2}}{p_{1}+\cdots+p_{n}}x_{2}+\cdots+\frac{p_{n}}{p_{1}+\cdots+p_{n}}x_{n}\biggr)\\
+&\qquad+\frac{p_{n+1}}{p_{1}+\cdots+p_{n+1}}x_{n+1}\Biggr]\\
+&\geqslant\frac{1}{p_{1}+\cdots+p_{n+1}}\Biggl[(p_{1}+\cdots+p_{n})f\biggl(\frac{p_{1}}{p_{1}+\cdots+p_{n}}x_{1}\\
+&\qquad+\cdots+\frac{p_{n}}{p_{1}+\cdots+p_{n}}x_{n}\biggr)+p_{n+1}f(x_{n+1})\Biggr]\\
+&\geqslant\frac{1}{p_{1}+\cdots+p_{n+1}}\Biggl\{(p_{1}+\cdots+p_{n})\Biggl[\frac{p_{1}}{p_{1}+\cdots+p_{n}}f(x_{1})\\
+&\qquad+\cdots+\frac{p_{n}}{p_{1}+\cdots+p_{n}}f(x_{n})\Biggr]+p_{n+1}f(x_{n+1})\Biggr\}\\
+&=\frac{p_{1}f(x_{1})+p_{2}f(x_{2})+\cdots+p_{n}f(x_{n})+p_{n+1}f(x_{n+1})}{p_{1}+p_{2}+\cdots+p_{n+1}}\\
+&=\text{右边}.
+\end{aligned}\]
+
+% <<<PART_END>>>

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\draw (2,3.5) rectangle (94,11.5);
+\draw (9,3.5) -- (9,11.5);
+\draw (16,3.5) -- (16,11.5);
+\draw (23,3.5) -- (23,11.5);
+\draw (30,3.5) -- (30,11.5);
+\draw (80,3.5) -- (80,11.5);
+\draw (87,3.5) -- (87,11.5);
+\node at (5.5,13.8) {0};
+\node at (12.5,13.8) {1};
+\node at (19.5,13.8) {2};
+\node at (26.5,13.8) {3};
+\node at (83.5,13.8) {14};
+\node at (90.5,13.8) {15};
+\draw[dotted,line width=0.8pt] (31.5,9.8) -- (78.5,9.8);
+\draw[dotted,line width=0.8pt] (31.5,5.2) -- (78.5,5.2);
+\node at (55,13.8) {\fontsize{8bp}{9bp}\selectfont ........................};
+\node at (10,1.4) {高位};
+\node at (88,1.4) {低位};
+\end{tikzpicture}

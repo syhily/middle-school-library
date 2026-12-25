@@ -1,0 +1,27 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=0.95pt,font=\fontsize{15}{18}\selectfont]
+\coordinate (O) at (2.25,2.25);
+\coordinate (Oz) at (2.25,5.25);
+\coordinate (Ozy) at (6,5.25);
+\coordinate (Oy) at (6,2.25);
+\coordinate (Ox) at (0,0.562);
+\coordinate (Oxz) at (0,3.562);
+\coordinate (Oxy) at (3.75,0.562);
+\draw (O) -- (Oz);
+\draw (Oz) -- (Ozy);
+\draw (Ozy) -- (Oy);
+\draw (Ox) -- (Oxz);
+\draw (Oxz) -- (Oz);
+\draw (Ox) -- (Oxy);
+\draw (Oxy) -- (Oy);
+\draw (O) -- (Ox);
+\draw (O) -- (Oy);
+\coordinate (ie) at (1.08,1.372);
+\coordinate (je) at (3.675,2.25);
+\coordinate (ke) at (2.25,3.39);
+\draw[-Stealth,line width=1.05pt] (O) -- (ie);
+\draw[-Stealth,line width=1.05pt] (O) -- (je);
+\draw[-Stealth,line width=1.05pt] (O) -- (ke);
+\node[inner sep=1.2pt] at (1.06,1.80) {$\boldsymbol{i}$};
+\node[inner sep=1.2pt] at (3.45,1.84) {$\boldsymbol{j}$};
+\node[inner sep=1.2pt] at (2.65,3.17) {$\boldsymbol{k}$};
+\end{tikzpicture}

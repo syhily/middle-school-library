@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\fontsize{10.16}{12.16}\selectfont}]
+\begin{scope}[scale=0.95]
+\coordinate (A) at (0,0);
+\coordinate (C) at (4.6,0);
+\coordinate (D) at (2.05,0);
+\coordinate (B) at (2.05,2.286);
+\draw[->, shorten >=2pt] (A) -- (B);
+\draw[->, shorten >=2pt] (B) -- (C);
+\draw[->, shorten >=3.5pt] (A) -- (D);
+\draw[->, shorten >=2pt] (D) -- (C);
+\draw[->, shorten >=4.5pt] (B) -- (D);
+\node[below left] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[right] at (2.1,1.25) {$\boldsymbol{h}$};
+\node[below] at (1.0,0) {$\boldsymbol{p}$};
+\node[below] at (3.35,0) {$\boldsymbol{q}$};
+\end{scope}
+\end{tikzpicture}

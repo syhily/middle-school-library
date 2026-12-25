@@ -1,0 +1,24 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=0.95pt,x=0.85cm,y=0.85cm,font=\fontsize{12}{14}\selectfont]
+\coordinate (V) at (0,0);
+\coordinate (B) at (5.032,5.032);
+\coordinate (A) at (6,0.097);
+\coordinate (C) at (3.581,-1.452);
+\coordinate (Z) at (2.077,-0.842);
+\coordinate (Y) at (4.428,4.428);
+\coordinate (X) at (4.98,0.08);
+\draw (V) -- (B);
+\draw (V) -- (C);
+\draw[dashed] (V) -- (A);
+\draw (B) -- (A);
+\draw (C) -- (A);
+\draw (X) -- (Y);
+\draw (Y) -- (Z);
+\draw[dashed] (X) -- (Z);
+\node[inner sep=1.2pt] at (-0.38,-0.05) {$V$};
+\node[inner sep=1.2pt] at (5.032,5.432) {$B$};
+\node[inner sep=1.2pt] at (6.38,0.097) {$A$};
+\node[inner sep=1.2pt] at (3.581,-1.852) {$C$};
+\node[inner sep=1.2pt] at (4.078,4.778) {$Y$};
+\node[inner sep=1.2pt] at (1.827,-1.222) {$Z$};
+\node[inner sep=1.2pt] at (5.12,-0.28) {$X$};
+\end{tikzpicture}

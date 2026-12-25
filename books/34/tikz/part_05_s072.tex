@@ -1,0 +1,40 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,every node/.style={inner sep=1.1pt,font=\fontsize{9.5}{11.5}\selectfont}]
+\begin{scope}[shift={(-29,32)}]
+  \draw[line width=1.15pt] (0,0) circle[radius=20];
+  \draw[line width=1.15pt] plot coordinates {(-3.47,19.7) (-18.13,-8.45) (17.32,-10) (-3.47,19.7)};
+  \draw[line width=0.8pt] (-3.47,19.7) -- (-4.73,-9.04);
+  \draw[line width=0.6pt] plot coordinates {(-4.63,-6.84) (-2.43,-6.94) (-2.53,-9.13)};
+  \fill (0,0) circle[radius=0.55];
+  \node at (3.5,0.5) {$S$};
+  \node at (-4.97,22.9) {$A$};
+  \node at (-21.63,-8.45) {$B$};
+  \node at (20.32,-12) {$C$};
+  \node[fill=white,inner sep=0.9pt,font=\fontsize{8.5}{10.5}\selectfont] at (-6.73,-13.24) {$D$};
+  \node at (0,-26.5) {$(a)$};
+\end{scope}
+\begin{scope}[shift={(29,32)}]
+  \draw[line width=1.15pt] (0,0) circle[radius=20];
+  \draw[line width=1.15pt] plot coordinates {(-11.47,16.38) (-19.32,-5.18) (11.47,-16.38) (-11.47,16.38)};
+  \draw[line width=0.6pt] plot coordinates {(-18.57,-3.11) (-16.5,-3.86) (-17.25,-5.93)};
+  \fill (0,0) circle[radius=0.55];
+  \node at (3.5,0) {$S$};
+  \node at (-13.47,19.58) {$A$};
+  \node at (-22.82,-5.18) {$B$};
+  \node at (13.47,-19.58) {$C$};
+  \node at (0,-26.5) {$(b)$};
+\end{scope}
+\begin{scope}[shift={(0,-24)}]
+  \draw[line width=1.15pt] (0,0) circle[radius=20];
+  \draw[line width=1.15pt] (-27.37,-0.25) -- (16.99,-15.09);
+  \draw[line width=1.15pt] (-18.13,8.45) -- (-21.68,-2.16);
+  \draw[line width=1.15pt] (-18.13,8.45) -- (-19.81,-2.78);
+  \draw[line width=1.15pt] (-18.13,8.45) -- (14.14,-14.14);
+  \draw[line width=0.6pt] plot coordinates {(-20.98,-0.07) (-18.89,-0.77) (-19.59,-2.86)};
+  \fill (0,0) circle[radius=0.6];
+  \node at (3.8,0.5) {$S'$};
+  \node at (-23.13,9.95) {$A$};
+  \node[fill=white,inner sep=0.9pt,font=\fontsize{8.5}{10.5}\selectfont] at (-15.31,-1.28) {$B$};
+  \node[fill=white,inner sep=0.9pt] at (-23.18,-6.36) {$D$};
+  \node at (0,-27) {$(c)$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=0.95pt,font=\fontsize{10.5}{12}\selectfont]
+\coordinate (O) at (3.444,5.596);
+\coordinate (A) at (3.209,4.505);
+\coordinate (B) at (2.719,4.176);
+\coordinate (C) at (4.162,3.358);
+\coordinate (Ap) at (2.238,0);
+\coordinate (Bp) at (1.248,1.291);
+\coordinate (Cp) at (4.563,2.109);
+\coordinate (X) at (5.818,2.419);
+\coordinate (Y) at (4.926,2.439);
+\coordinate (Z) at (0.29,2.541);
+\coordinate (Xl) at (0.054,2.546);
+\coordinate (Xr) at (6.054,2.414);
+\path[pattern=north west lines,pattern color=black!60] (3.209,4.505) -- (2.719,4.176) -- (4.162,3.358) -- cycle;
+\path[pattern=north west lines,pattern color=black!60] (2.238,0) -- (1.248,1.291) -- (4.563,2.109) -- cycle;
+\draw (Z) -- (A);
+\draw (B) -- (X);
+\draw (A) -- (Y);
+\draw (Z) -- (Ap);
+\draw (Bp) -- (X);
+\draw (Y) -- (Ap);
+\draw (O) -- (Ap);
+\draw (O) -- (Bp);
+\draw (O) -- (Cp);
+\draw[{Stealth}-{Stealth},line width=0.9pt] (Xl) -- (Xr);
+\node[inner sep=1.2pt] at (3.444,5.976) {$O$};
+\node[inner sep=1.2pt] at (2.719,4.916) {$A$};
+\node[inner sep=1.2pt] at (2.279,4.336) {$B$};
+\node[inner sep=1.2pt] at (4.512,3.558) {$C$};
+\node[inner sep=1.2pt] at (2.238,-0.4) {$A'$};
+\node[inner sep=1.2pt] at (0.868,1.041) {$B'$};
+\node[inner sep=1.2pt] at (4.50,1.78) {$C'$};
+\node[inner sep=1.2pt] at (-0.186,2.546) {$Z$};
+\node[inner sep=1.2pt] at (6.294,2.414) {$X$};
+\node[inner sep=1.2pt,fill=white] at (5.05,2.62) {$Y$};
+\end{tikzpicture}

@@ -1,0 +1,519 @@
+% <<<PART_START>>> book=09 part=part_04 pdf=76-98
+\zxswsec{八、无穷小之谜}
+
+（怎样理解极限和无穷小）
+
+无论是在中国、外国，自古以来都有过一些涉及无穷小和极限过程的怪论。
+
+在中国，有“一尺之棰，日取其半，万世不竭”的说法。
+
+在西方，有“勇士追不上乌龟”的奇谈。
+
+但是，无穷小与极限过程，也帮了人们的大忙。
+
+曲线包围的面积，是靠了把它分割成无穷多的三角形或矩形才计算出来的。其中最有名的例子是圆面积的计算和抛物线弓形面积的计算。
+
+许多无理数，象 $\sqrt{2}$、$\pi$，它们的计算只能用有理数一步一步逼近，也就是通过极限过程才能掌握它。
+
+牛顿和莱布尼兹创立微积分，用崭新的数学方法解决了一大批物理上和几何上的问题。这中间，无穷小量是立了汗马功劳的。
+
+但是，直到牛顿死后二百多年，数学家才揭去了蒙着无穷小量真面目的面纱，弄明白了极限过程的来龙去脉。
+
+一说起极限，说起无穷小，有的同学就会产生一种不可捉摸的感觉。好象是田野上的远处的地平线，可望而不可及。不象证平面几何题，解一次代数方程那样，有根有据，放心大胆，这并不奇怪，微积分建立初期，许多数学家，也是这样。
+
+现在，关于无穷小和极限，完全可以讲得清清楚楚，毫不含糊。
+
+让我们来试一试。
+
+你已经知道什么叫无穷数列了吧？无穷数列就是排好了顺序的一串数：$a_{1}, a_{2}, a_{3}, \cdots, a_{n}, a_{n+1}, \cdots$，对应于每个自然数 $n$，有一个实数 $a_{n}$。$a_{n}$ 叫做数列的第 $n$ 项。
+
+如果有一个正数 $A$，它比每个 $|a_{n}|$ 都大，就说数列 $\{a_{n}\}$ 有界，否则，就说它无界。
+
+例如，数列
+\begin{gather*}
+1, 0, 1, 0, 1, 0, 1, \cdots \\
+\sin 1, \sin 2, \sin 3, \sin 4, \cdots, \sin n, \cdots
+\end{gather*}
+都是有界的。而
+\begin{gather*}
+1, 2, 3, \cdots, n, n+1, \cdots \\
+\sqrt{1}, 0, \sqrt{2}, 0, \sqrt{3}, 0, \cdots, \sqrt{n}, 0, \cdots \\
+-1, 1, -2, 2, -3, 3, \cdots, -n, n, \cdots
+\end{gather*}
+都是无界的。
+
+如果数列中的数，一个比一个大或至少相等，就说它是递增的。也就是说，满足 $a_{1}\leqslant a_{2}\leqslant a_{3}\leqslant\cdots\leqslant a_{n}\leqslant a_{n+1}\leqslant\cdots$ 的数列，叫做递增的。例如，$a_{n}=n$，或 $a_{n}=1-\dfrac{1}{n}$，都是递增的。
+
+有界与无界，是不是递增，这些概念都是不含糊的。如果你觉得确实不含糊，我们可要定义什么是无穷小列了：
+
+\noindent\textbf{〔定义 1〕}\quad 设 $\{\alpha_{n}\}$ 是无穷数列\footnote{用 $\{\alpha_{n}\}$ 表示整个数列，$\alpha_{n}$ 表示它的第 $n$ 项。}。如果有一个递增而无界的正数列 $L_{n}$，使 $|\alpha_{n}|\leqslant\dfrac{1}{L_{n}}$，就称 $\{\alpha_{n}\}$ 是无穷小列。
+
+这个定义是毫不含糊的。用它可以直接验证一些数列是不是无穷小列。
+
+\noindent\textbf{〔例 1〕}\quad 数列 $\{\alpha_{n}\}$：$1, -\dfrac{1}{2}, \dfrac{1}{3}, -\dfrac{1}{4}, \cdots, \dfrac{(-1)^{n+1}}{n}, \cdots$ 是无穷小列。
+
+\textbf{解}\quad 因为可取 $L_{n}=n$，$\{L_{n}\}$ 是递增无界的。而
+\[\left|\frac{(-1)^{n+1}}{n}\right|\leqslant\frac{1}{L_{n}}=\frac{1}{n}.\]
+
+\noindent\textbf{〔例 2〕}\quad 数列 $\{q^{n}\}$，当 $|q|<1$ 时是无穷小列。
+
+\textbf{解}\quad 因为 $|q|<1$，所以 $\dfrac{1}{|q|}>1$，$\dfrac{1}{|q|}-1=a>0$。取 $L_{n}=na$，则 $\{L_{n}\}$ 是递增无界的。而\footnote{这里用到了 $(1+a)^{n}\geqslant 1+na$，可用二项式展开公式证明。也可以对 $n$ 用数学归纳法来直接证明。}
+\[|q^{n}|=\frac{1}{(1+a)^{n}}\leqslant\frac{1}{1+na}<\frac{1}{na}=\frac{1}{L_{n}}.\]
+
+\noindent\textbf{〔例 3〕}\quad 数列 $\{\alpha_{n}\}$：$1, 0, \dfrac{1}{2}, 0, \dfrac{1}{4}, 0, \dfrac{1}{8}, 0, \cdots, \dfrac{1}{2^{n}}, 0, \cdots$ 是无穷小列。
+
+\textbf{解}\quad 取 $\{L_{n}\}$：
+\[1, 1, 2, 2, 4, 4, 8, 8, \cdots, 2^{n}, 2^{n}, \cdots\]
+$\{L_{n}\}$ 显然是递增无界的。易验证 $|\alpha_{n}|\leqslant\dfrac{1}{L_{n}}$。
+
+\noindent\textbf{〔例 4〕}\quad 取 $\alpha_{n}=\sqrt[n]{100}-1$，证明 $\{\alpha_{n}\}$ 是无穷小列。
+
+\textbf{证明}\quad 由于 $\sqrt[n]{100}>1$，所以
+\begin{gather*}
+1<(1+\alpha_{n})=\sqrt[n]{100}, \\
+1<(1+\alpha_{n})^{n}=100, \\
+1<1+n\alpha_{n}\leqslant(1+\alpha_{n})^{n}=100,
+\end{gather*}
+\[\therefore\quad |\alpha_{n}|\leqslant\frac{99}{n}.\]
+
+于是，只要取 $L_{n}=\dfrac{n}{99}$，$\{L_{n}\}$ 是递增无界的。
+
+应用这个定义，还可以方便地证明关于无穷小列运算的一系列性质。
+
+无穷小列的性质：
+
+(1) 若 $\{\alpha_{n}\}$ 是无穷小列，改变 $\{\alpha_{n}\}$ 中的某有限项之后，它仍是无穷小列。
+
+(2) 若 $\{\alpha_{n}\}$、$\{\beta_{n}\}$ 都是无穷小列，$\{\alpha_{n}+\beta_{n}\}$、$\{\alpha_{n}-\beta_{n}\}$ 也是无穷小列。
+
+(3) 若 $\{\alpha_{n}\}$ 是无穷小列，$\{A_{n}\}$ 是有界数列，则 $\{\alpha_{n}A_{n}\}$ 也是无穷小列。
+
+(4) 若 $\{\alpha_{n}\}$ 是无穷小列，$|\beta_{n}|\leqslant|\alpha_{n}|$，则 $\{\beta_{n}\}$ 也是无穷小列。
+
+(5) 若 $\{\alpha_{n}\}$ 是无穷小列，从 $\{\alpha_{n}\}$ 中取出无穷多的一部分，按原来次序排成的数列（这叫做 $\{\alpha_{n}\}$ 的子列）也是无穷小列。
+
+(6) 把 $\{\alpha_{n}\}$ 的次序打乱重排得到数列 $\{\beta_{n}\}$。若 $\{\alpha_{n}\}$ 是无穷小列，则 $\{\beta_{n}\}$ 也是无穷小列。
+
+(7) 若 $\{\alpha_{n}\}$ 的各项相等，$\{\alpha_{n}\}$ 是无穷小列，则必有
+\[\alpha_{1}=\alpha_{2}=\cdots=\alpha_{n}=\cdots=0.\]
+
+(8) 无穷小列是有界列。
+
+这些性质证起来都不难，作为练习题，请读者自己证明。
+
+有了无穷小列的概念，数列极限的概念就容易建立了。
+
+\noindent\textbf{〔定义 2〕}\quad $a$ 是一个实数，$\alpha_{n}$ 是无穷小列，若 $a_{n}=a+\alpha_{n}$，则 $\{a_{n}\}$ 叫做以 $a$ 为极限的数列。记作 $\lim\limits_{n\to+\infty}a_{n}=a$。
+
+这样看，有极限的数列不是别的，不过是常数列再加上个无穷小列而已！也就是说，如果 $\{a_{n}-a\}$ 是无穷小列，那么 $\{a_{n}\}$ 的极限就是 $a$。
+
+利用这个定义，能够求一些简单的极限。
+
+\noindent\textbf{〔例 5〕}\quad 求数列 $\left\{\dfrac{n}{n+1}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{n}{n+1}=\dfrac{n+1-1}{n+1}=1+\left(-\dfrac{1}{n+1}\right)$，
+
+因为 $-\dfrac{1}{n+1}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{n}{n+1}=1.\]
+
+\noindent\textbf{〔例 6〕}\quad 求数列 $\left\{\dfrac{2n^{2}+5n+4}{n^{2}+1}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{2n^{2}+5n+4}{n^{2}+1}=2+\dfrac{5n+2}{n^{2}+1}$，
+
+因为 $\left|\dfrac{5n+2}{n^{2}+1}\right|\leqslant\left|\dfrac{5n+2n}{n^{2}}\right|=\dfrac{7}{n}$，而 $\dfrac{7}{n}$ 是无穷小列，那么 $\left\{\dfrac{5n+2}{n^{2}+1}\right\}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{2n^{2}+5n+4}{n^{2}+1}=2.\]
+
+\noindent\textbf{〔例 7〕}\quad 求数列 $\left\{\dfrac{2^{n}+n^{2}}{2^{n}}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{2^{n}+n^{2}}{2^{n}}=1+\dfrac{n^{2}}{2^{n}}$。
+
+我们来分析一下，$\left\{\dfrac{n^{2}}{2^{n}}\right\}$ 是不是无穷小列？根据二项式定理\footnote{这个不等式是这样证的：当 $n=1,2,3$ 时，右端不大于 $1$，当然对。当 $n\geqslant 4$ 时，$(n-1)(n-2)\geqslant\dfrac{n^{2}}{4}$，故 $\dfrac{n(n-1)(n-2)}{6}\geqslant\dfrac{n^{3}}{24}>\dfrac{n^{3}}{27}$。}
+\begin{align*}
+2^{n}&=(1+1)^{n}=1+n+\frac{n(n-1)}{2}+\frac{n(n-1)(n-2)}{6}+\cdots \\
+&\geqslant\frac{n^{3}}{27}.
+\end{align*}
+
+这样就有
+\[\left|\frac{n^{2}}{2^{n}}\right|\leqslant\frac{n^{2}}{\left(\dfrac{n^{3}}{27}\right)}=\frac{27}{n},\]
+于是 $\left\{\dfrac{n^{2}}{2^{n}}\right\}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{2^{n}+n^{2}}{2^{n}}=1.\]
+
+\noindent\textbf{〔例 8〕}\quad 求证 $\lim\limits_{n\to+\infty}\sqrt[n]{n}=1$。
+
+\textbf{分析}\quad 按定义，只要证明 $\{\sqrt[n]{n}-1\}$ 是无穷小列就可以了，我们用类似于例 4 的方法来证明。
+
+\textbf{证明}\quad 记 $\sqrt[n]{n}-1=\alpha_{n}$，则
+\begin{gather*}
+1\leqslant 1+\alpha_{n}=\sqrt[n]{n}, \\
+\therefore\quad 1\leqslant(1+\alpha_{n})^{n}=n.
+\end{gather*}
+
+用二项式定理展开得
+\[1\leqslant 1+n\alpha_{n}+\frac{n(n-1)}{2}\alpha_{n}^{2}\leqslant(1+\alpha_{n})^{n}=n.\]
+
+当 $n=1$ 时，$\alpha_{n}=0$；$n\geqslant 2$ 时，$(n-1)\geqslant\dfrac{n}{2}$，于是
+\[\frac{n^{2}}{4}\alpha_{n}^{2}\leqslant n,\]
+\[\therefore\quad |\alpha_{n}|\leqslant\frac{2}{\sqrt{n}}.\]
+
+因为 $\dfrac{1}{2}\sqrt{n}$ 是递增无界的，所以 $\{\alpha_{n}\}$ 是无穷小列。证毕。
+
+这样求极限，毕竟还有点麻烦，再建立一些关于数列极限的运算规律就方便得多了，利用无穷小列的性质和数列极限的定义，可以毫不费事地推出下列规律。
+
+关于数列极限的运算规律：
+
+(1) 若 $\{a_{n}\}$ 以 $a$ 为极限，改变 $\{a_{n}\}$ 中的某有限项之后，它仍以 $a$ 为极限。
+
+(2) 若 $\{a_{n}\}$、$\{b_{n}\}$ 分别以 $a$、$b$ 为极限，则 $\{a_{n}\pm b_{n}\}$ 以 $a\pm b$ 为极限，$\{a_{n}\cdot b_{n}\}$ 以 $a\cdot b$ 为极限。
+\begin{align*}
+\lim_{n\to+\infty}(a_{n}\pm b_{n})&=\lim_{n\to+\infty}a_{n}\pm\lim_{n\to+\infty}b_{n}=a\pm b; \\
+\lim_{n\to+\infty}(a_{n}b_{n})&=\left(\lim_{n\to+\infty}a_{n}\right)\left(\lim_{n\to+\infty}b_{n}\right)=a\cdot b.
+\end{align*}
+
+(3) 若 $\{a_{n}\}$ 以 $a$ 为极限，$a\neq 0$，则 $\left\{\dfrac{1}{a_{n}}\right\}$ 以 $\dfrac{1}{a}$ 为极限。
+
+(4) 若 $\{a_{n}\}$、$\{b_{n}\}$ 都以 $a$ 为极限，$a_{n}\leqslant c_{n}\leqslant b_{n}$ 对一切 $n$ 成立，则 $\{c_{n}\}$ 也以 $a$ 为极限。
+
+(5) 若 $\{a_{n}\}$ 以 $a$ 为极限，则 $\{a_{n}\}$ 的无穷子列也以 $a$ 为极限。
+
+(6) 若 $\{a_{n}\}$ 以 $a$ 为极限，打乱重排后得到 $\{b_{n}\}$，则 $b_{n}$ 也以 $a$ 为极限。
+
+(7) 若 $\{a_{n}\}$ 以 $a$ 为极限，又以 $b$ 为极限，则 $a=b$。
+
+(8) 有极限的数列是有界列。
+
+这些性质的证明，留作练习题。
+
+利用以上的性质，求极限就方便多了。
+
+\noindent\textbf{〔例 9〕}\quad 求数列 $\{\sqrt[n]{n^{2}}\}$ 的极限。
+
+\textbf{解}\quad 在例 8 中我们求出了 $\{\sqrt[n]{n}\}$ 极限为 $1$；是不是可以用类似方法求 $\{\sqrt[n]{n^{2}}\}$ 的极限呢？当然也可以。只要利用二项式定理展开到第四项就可以了。但用不着那样麻烦。利用极限运算性质 (2)，就可得到
+\[\lim_{n\to+\infty}\sqrt[n]{n^{2}}=\left(\lim_{n\to+\infty}\sqrt[n]{n}\right)\left(\lim_{n\to+\infty}\sqrt[n]{n}\right)=1\times 1=1.\]
+
+用类似的方法，可以证明 $\lim\limits_{n\to+\infty}\sqrt[n]{n^{k}}=1$。这里 $k$ 是任意的实数。
+
+\noindent\textbf{〔例 10〕}\quad 求证
+\[\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}=1.\]
+
+\textbf{证明}\quad 因为
+\[1\leqslant\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}\leqslant\sqrt[n]{n}.\]
+
+把 $1$ 看成常数列 $1, 1, 1, \cdots$；利用极限运算性质 (4)，可知
+\begin{gather*}
+1=\lim_{n\to+\infty}1\leqslant\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}} \\
+\leqslant\lim_{n\to+\infty}\sqrt[n]{n}=1.
+\end{gather*}
+
+求极限，还有不少巧妙的方法。利用数列各项之间的递推关系，先证明极限满足一个方程，再把它解出来，这是常用的重要方法之一。
+
+\noindent\textbf{〔例 11〕}\quad 求数列 $\{a_{n}\}$ 的极限。
+\begin{gather*}
+a_{1}=\sqrt{2},\quad a_{2}=\sqrt{2+\sqrt{2}},\quad a_{3}=\sqrt{2+\sqrt{2+\sqrt{2}}}, \\
+a_{n+1}=\sqrt{2+a_{n}},\quad \cdots
+\end{gather*}
+
+\textbf{解}\quad 因为 $a_{n}$ 和 $a_{n+1}$ 之间有关系
+\[a_{n+1}^{2}=2+a_{n},\]如果 $\{a_{n}\}$ 有极限 $a$，根据极限的运算性质 (2)，可得
+\[\left(\lim_{n\to+\infty}a_{n+1}\right)^{2}=2+\lim_{n\to+\infty}a_{n}.\]
+
+但 $\{a_{n+1}\}$ 和 $\{a_{n}\}$ 极限是一样的，都是 $a$，所以
+\[a^{2}=a+2.\]
+
+解出 $a=2$ 或 $-1$，$a=-1$ 不合理，所以如果 $\{a_{n}\}$ 有极限，必定以 $2$ 为极限。
+
+\noindent\textbf{〔例 12〕}\quad 设
+\begin{gather*}
+a_{1}=1,\quad a_{2}=1+\frac{1}{2},\quad a_{3}=1+\frac{1}{2+\dfrac{1}{2}},\quad \cdots \\
+a_{n+1}=1+\frac{1}{1+a_{n}},\quad \cdots
+\end{gather*}
+求 $\{a_{n}\}$ 的极限。
+
+\textbf{解}\quad 类似上题的方法可知，如果 $\{a_{n}\}$ 有极限 $a$，那么
+\[a=1+\frac{1}{1+a},\]
+解出正根 $a=\sqrt{2}$。所以如果 $\{a_{n}\}$ 有极限，必定以 $\sqrt{2}$ 为极限。
+
+这两个题，都要先假定 $\{a_{n}\}$ 的极限存在等于 $a$，否则就不能应用极限的运算性质。那么，这两个极限是不是存在呢？确实是存在的。利用一个重要的基本定理，即
+
+递增（减）有界数列必有极限。
+
+可以证明上述两个极限的存在。而这个基本定理，可以利用实数的构造性定义来证明（定义实数是有理数的分割，或是无穷小数，等），也可以利用实数公理证明，也可以干脆把它作为一条实数公理，用它代换上一节所说的最后一条“完备公理”。
+
+有的同学觉得，没有必要先证明上述两例极限的存在，如果把它们的极限求出来，不就说明极限存在吗？请看下例。
+
+\noindent\textbf{〔例 13〕}\quad 设
+\begin{gather*}
+a_{1}=1,\ a_{2}=1+2=3,\ a_{3}=1+2\times 3=7, \\
+a_{4}=1+2\times 7=15,\ \cdots,\ a_{n+1}=1+2a_{n},
+\end{gather*}
+求 $\{a_{n}\}$ 的极限。
+
+\textbf{解}\quad 设 $\{a_{n}\}$ 的极限为 $a$，利用
+\[a_{n+1}=1+2a_{n},\]
+两端取极限，得 $a=1+2a$，所以 $a=-1$。
+
+这当然错了！错的原因，是毫无根据地假定了极限的存在。
+
+\zxswsub{练习题八}
+
+1. 从本节的定义出发，证明无穷小列的那些基本性质。
+
+2. 利用无穷小列的性质，推出数列极限的运算规律。
+
+3. 你能够利用实数公理来证明“递增有界数列必有极限”这个命题吗？
+
+4. 求证，数列
+\begin{gather*}
+\frac{1}{1},\ \frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \cdots,\ \frac{P_{n-1}}{P_{n}},\ \frac{P_{n}}{P_{n+1}},\ \cdots \\
+(P_{n+1}=P_{n}+P_{n-1})
+\end{gather*}
+的极限是方程 $x^{2}+x=1$ 的正根，即 $0.618\cdots$。
+
+5. 证明例 11 中 $\{a_{n}\}$ 的极限存在。
+
+6. 求证：若 $\{a_{n}\}$、$\{b_{n}\}$ 都以 $a$ 为极限，把两列数排成一列之后，新数列的极限仍是 $a$。
+
+7. 证明例 12 中 $\{a_{n}\}$ 的极限存在。
+
+8. 求证：数列 $\{\alpha_{n}\}$ 是无穷小列的充分必要条件是：任意给一个正数 $\varepsilon$，在 $\{\alpha_{n}\}$ 中只有有限项的绝对值大于 $\varepsilon$。也就是说，只有有限个号码 $n_{1}, n_{2}, \cdots, n_{k}$，使
+\[|\alpha_{n_{i}}|>\varepsilon\quad (i=1, 2, \cdots, k).\]
+
+\zxswsec{九、$\pi$ 和 $e$}
+
+（这是两个在数学中极为重要的无理数。$\pi$ 几乎有 $\sqrt{2}$ 那么古老，$e$ 却很年轻。它们两个是近亲，又都是 $\sqrt{2}$ 的远亲。）
+
+木工师傅有两句从古流传下来的口诀，叫做“周三径一，方五斜七”。意思是说，直径为 $1$ 的圆，周长大约是 $3$，边长为 $5$ 的正方形，对角线之长约为 $7$。
+
+这是人们对圆周率 $\pi$ 和 $\sqrt{2}$ 这两个无理数的粗略估计，这两个无理数，一个来自“圆”，一个来自“方”，但却远远不能相提并论。
+
+$\pi$ 比 $\sqrt{2}$ 的用处要多得多。不但有关圆的计算少不了它，有关角度和弧长的测量和计算也常常与 $\pi$ 有关。自有人类文化以来，各国的工程师、工匠都要用到它，都想知道它的准确值。为了求出 $\pi$ 的越来越好的近似值，一代一代的数学家献出了智慧和劳动。
+
+$\pi$ 比 $\sqrt{2}$ 难算得多。两千多年前，已经能把 $\sqrt{2}$ 算得相当精确。\footnote{公元前 100 年的海伦（Heron），已经掌握了我们在第三节中介绍的方法。用这个方法可轻易地求出 $\sqrt{2}$ 的十几位小数。}但把 $\pi$ 从两位小数 $3.14$ 推进到 $3.1416$，就用了 $500$ 多年，（$\dfrac{22}{7}\approx 3.14$ 是公元前三世纪阿基米德的成就。$3.1416$ 是三国时期我国数学家刘徽的贡献。）从 $3.1416$ 到祖冲之的估计
+\[3.1415926<\pi<3.1415927,\]
+中间又过了两百多年。这个过程算是够快的呢！在欧洲，又过了一千多年，才有人赶上祖冲之！
+
+前面提到过，祖冲之建议用 $\dfrac{355}{113}$ 来近似地代替 $\pi$，这更了不起。因为，当分母不超过 $16000$ 时，没有比它更好的近似分数了。
+
+$\sqrt{2}$ 一被发现，人们就知道它是无理数。可 $\pi$ 的脾气，却真难以捉摸。直到 1761 年，人类和它打了三千多年的交道，才知道 $\pi$ 是无理数，要知道，公元前 1650 年，埃及人已经用 $\left(\dfrac{16}{9}\right)^{2}\approx 3.16$ 来作为 $\pi$ 的近似值了。
+
+$\pi$ 和 $\sqrt{2}$ 也有很多相似的地方。
+
+$\sqrt{2}$ 是正方形对角线长与边长之比，不管是大正方形，小正方形，这个比是一样的，都是 $\sqrt{2}$，这容易证明。
+
+$\pi$ 是圆的周长与直径之比。不管大圆小圆，这个比是一样的，都是 $\pi$。（证明这一点，可就得用极限概念了。）
+
+$\sqrt{2}$ 不能用分数准确地表示，$\pi$ 也是如此。（只是长期以来，人们不知道罢了。）
+
+对 $\pi$ 的理解，还多了一层困难。对角线是直的。人们毫不怀疑对角线应当有确定的长度。尽管古代有不承认 $\sqrt{2}$ 是数的数学家，但人人都认为正方形应该有确定长度的对角线。
+
+可是，圆周可不是由直线段凑成的。什么叫做圆周长，这本身就是一个问题！
+
+古代的工匠和建筑师，他们不觉得这是个问题。生产实践中用到圆周长，他们一开始大概是用绳子来测量吧。经验多了，就发现了规律：不管圆大圆小，周长与直径之比是相等的。道理何在呢？
+
+从希腊的阿基米德到中国的刘徽，不约而同地用圆的内接（和外切）正多边形的周长来逼近圆的周长。阿基米德用到正 $96$ 边形，刘徽用到圆内接正 $192$ 边形，以至正 $3072$ 边形。他们没有给圆周长下定义，但从他们的做法上，可以看出来，他们认为，圆周长就是圆的内接（外切）正 $n$ 边形周长（当 $n\to+\infty$ 时）的极限。这个看法是从实践中得来，经过实践检验的。现代数学，讲究严格，就把它正式作为圆周长的定义，\footnote{一般曲线长度定义也类似——定义为折线长的极限。}定义是不是对，是不是好，不能证明，只能靠实践检验。这个定义，是经过几千年实践检验了的。
+
+按照这个定义，容易证明这两条：
+
+(1) 对于给定直径的圆，外切正 $n$ 边形和内接正 $n$ 边形的周长，当 $n\to+\infty$ 时，有相同的极限。
+
+(2) 这个极限和圆的直径之比，是一个和直径大小无关的常数。
+
+设内接正 $n$ 边形周长为 $s_{n}$，外切正 $n$ 边形周长为 $l_{n}$，怎样证明 $\lim\limits_{n\to+\infty}s_{n}$ 和 $\lim\limits_{n\to+\infty}l_{n}$ 存在而且相等呢？这又需要我们前面说过的实数基本性质：
+
+“递增有界数列必有极限”。
+
+为了证明 $s_{n}$ 递增有界（$l_{n}$ 递减有界），还要用到一些几何知识，例如“三角形两边之和大于第三边”。为了证明两个极限相等，以及 (2)，还要用到一些极限运算规律。
+
+总之，要把 $\pi$ 的来历说清楚，没有实数理论，没有极限概念是不行的。
+
+要把 $\pi$ 的值算得更准，也还是要靠数学和科学技术的发展。靠计算正 $n$ 边形周长，是很花时间的。祖冲之的成就 $\pi\approx\dfrac{355}{113}$，要算到 $24576$ 边的正多边形才行！不知当时他到底是怎么算出来的！
+
+后来，数学家发现 $\pi$ 可以用无穷乘积或无穷级数表示，也就是用数列的极限表示。例如，韦达公式
+\begin{gather*}
+\pi=2\cdot\frac{2}{\sqrt{2}}\cdot\frac{2}{\sqrt{2+\sqrt{2}}}\cdot\frac{2}{\sqrt{2+\sqrt{2+\sqrt{2}}}}\cdots \\
+\cdot\frac{2}{\sqrt{2+\sqrt{2+\cdots+\sqrt{2}}}}\cdots
+\end{gather*}
+
+瓦里斯公式
+\[\frac{\pi}{2}=\frac{2}{1}\cdot\frac{2}{3}\cdot\frac{4}{3}\cdot\frac{4}{5}\cdot\frac{6}{5}\cdot\frac{6}{7}\cdot\frac{8}{7}\cdot\frac{8}{9}\cdots\]
+
+莱布尼兹公式\footnote{原书此式第三项误植为 $\dfrac{7}{5}$，应为 $\dfrac{1}{5}$，此处照原书排印。}
+\[\frac{\pi}{4}=1-\frac{1}{3}+\frac{7}{5}-\frac{1}{7}+\frac{1}{9}-\cdots+\frac{(-1)^{n-1}}{2n-1}+\cdots\]
+
+等。但这些公式计算起来也并不快。更切于实用的办法，是利用反正切函数来表示 $\pi$。例如马青公式
+\[\pi=16\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{5}-4\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{239},\]
+
+斯图模公式
+\[\pi=24\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{8}+8\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{57}+4\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{239}\]
+
+等。公式里的反正切函数，可以用级数来计算，
+\begin{gather*}
+\mathop{\mathrm{arc\ tg}}\nolimits x=x-\frac{x^{3}}{3}+\frac{x^{5}}{5}-\frac{x^{7}}{7}+\cdots \\
++\ (-1)^{n-1}\frac{x^{2n-1}}{2n-1}+\cdots\quad (-1<x\leqslant 1)
+\end{gather*}
+
+利用这些公式和计算机，可将 $\pi$ 的近似值算到小数点后成百成千位。
+
+祖冲之的纪录，首先被中亚细亚的阿尔·卡希打破，他在 1427 年算到小数点后 16 位。后来，德国的鲁道夫算到 35 位，1706 年，英国的马青算到 101 位，1873 年，谢克斯算到 707 位！他花了整整十五年干这件事，还让人把这 707 位小数的 $\pi$ 值刻在他的墓碑上。可惜，从 528 位之后，他就算错了。而在他之前已有人算到 500 位，这样，十五年的光阴就一笔勾销了。
+
+把 $\pi$ 的数值算得这么精确，实际意义并不大。现代科技领域使用的 $\pi$ 值，有十几位已经足够。如果你用鲁道夫的 35 位小数的 $\pi$ 值计算一个能把太阳系包围起来的圆的周长，误差还不到质子直径的百万分之一。重要的成果，是 1882 年德国的林德曼证明了 $\pi$ 不是任何一个整系数代数方程的根，即 $\pi$ 是超越数。这就证明：用圆规、直尺画一个和直径为 1 的圆面积相等的正方形是办不到的，解决了两千多年前提出来的三大几何作图难题之一。
+
+现在有了电子计算机，计算 $\pi$ 值容易多了。1949 年超过两千位，1958 年超过一万位，1973 年超过百万位，这是两位法国女数学家的成绩。1983 年，两位日本科研人员已把 $\pi$ 算到了八百万位以上。
+
+回顾历史，人类对 $\pi$ 的认识过程，反映了数学和计算技术发展情形的一个侧面。
+
+$\pi$ 是 $\sqrt{2}$ 的远亲。尽管两个都是无理数，但 $\sqrt{2}$ 是二次方程 $x^{2}-2=0$ 的根，而 $\pi$ 却不是任何整系数代数方程的根，这个差别是很大的。
+
+$\pi$ 有一个近亲，就是自然对数的底 $e$，$e=2.71828\cdots$ 也是无理数。说 $e$ 和 $\pi$ 是近亲，有两层意思：
+
+第一、$e$ 也是超越数；
+
+第二、$e$ 和 $\pi$ 之间有着奇妙的联系
+\[e^{\pi i}=-1.\quad (i^{2}=-1)\]
+
+这个等式的证明其实不太难。在学过复数之后，再有一些微积分知识就能证明了。
+
+现在，我们从另一个地方谈起。由于 $e$ 这个数和许多自然现象、社会现象有联系，可以从许多不同的话题扯上去。
+
+你一定洗过衣服，就从洗衣服谈起吧。
+
+要洗一件衣服，先要用少许水和洗涤剂，把衣服充分浸泡、揉搓，使污物充分溶解或悬浮于水中，再把衣服拧一下。由于水不能拧得干干净净，衣服上仍带有含污物的水。设衣服上残存污物 $m_{0}$（克）（包括洗涤剂），残存水量为 $w$（斤）。我们还有一桶清水，共 $A$（斤）。
+
+怎样合理地运用这 $A$ 斤清水，尽可能把衣服洗干净呢？
+
+设我们把这 $A$ 斤水分成 $n$ 次使用，每次用量分别为 $a_{1}, a_{2}, a_{3}, \cdots, a_{n}$（斤），经过 $n$ 次洗涤，衣服上还剩多少污物？
+
+第一次，把带有 $m_{0}$ 克污物和 $w$ 斤水的衣服放到 $a_{1}$ 斤水中，经过充分搓洗，这 $m_{0}$ 克污物溶于 $(w+a_{1})$ 斤的水中。
+
+当把污水倒掉，把衣服拧干时，衣服上还残留多少污物呢？由于 $m_{0}$ 克污物均匀分布于 $(w+a_{1})$ 斤水中，所以
+\[\frac{\text{衣服上尚存污物量 }m_{1}}{\text{原来残存污物量 }m_{0}}=\frac{\text{拧“干”后残存水量 }w}{w+a_{1}},\]
+就是
+\[m_{1}=m_{0}\cdot\frac{w}{w+a_{1}}=\frac{m_{0}}{\left(1+\dfrac{a_{1}}{w}\right)}.\]
+
+类似的分析可知，第二次洗涤后衣服上残存的污物量为
+\[m_{2}=\frac{m_{1}}{\left(1+\dfrac{a_{2}}{w}\right)}=\frac{m_{0}}{\left(1+\dfrac{a_{1}}{w}\right)\left(1+\dfrac{a_{2}}{w}\right)},\]
+
+而 $n$ 次洗涤后衣服上残存污物量为
+\[m_{n}=\frac{m_{0}}{\left(1+\dfrac{a_{1}}{w}\right)\left(1+\dfrac{a_{2}}{w}\right)\cdots\left(1+\dfrac{a_{n}}{w}\right)}. \tag{1}\]
+
+通过分析，得到了公式 (1)。这叫做把实际问题转化为数学问题，也可叫做建立“数学模型”。
+
+现在，要讨论的数学问题是
+
+(1) 对固定的 $n$，如何选取 $a_{1}, a_{2}, \cdots, a_{n}$，才能使 $m_{n}$ 最小？
+
+(2) 当 $n$ 增大时，$m_{n}$ 的最小值是变大还是减少？（或按别的什么规律变化？）
+
+从公式 (1) 可以看出，想要 $m_{n}$ 最小，便要乘积
+\[\left(1+\frac{a_{1}}{w}\right)\left(1+\frac{a_{2}}{w}\right)\cdots\left(1+\frac{a_{n}}{w}\right)\]
+最大。条件是 $a_{1}+a_{2}+\cdots+a_{n}=A$。由于
+\[\left(1+\frac{a_{1}}{w}\right)+\left(1+\frac{a_{2}}{w}\right)+\cdots+\left(1+\frac{a_{n}}{w}\right)=n+\frac{A}{w},\]
+当 $n$ 固定时，$n+\dfrac{A}{w}$ 也固定，于是，问题转化为，已知 $n$ 个正数 $1+\dfrac{a_{1}}{w}$，$1+\dfrac{a_{2}}{w}$，…，$1+\dfrac{a_{n}}{w}$ 之和为定数 $S=n+\dfrac{A}{w}$，这 $n$ 个数的乘积在什么时候最大？
+
+我们利用一个“平均不等式”，就是说：任意 $n$ 个正数 $c_{1}$、$c_{2}$、…、$c_{n}$ 的几何平均不超过它们的算术平均，即
+\[\sqrt[n]{c_{1}c_{2}\cdots c_{n}}\leqslant\frac{1}{n}(c_{1}+c_{2}+\cdots+c_{n}),\]
+
+这样必然有
+\begin{gather*}
+\left(1+\frac{a_{1}}{w}\right)\left(1+\frac{a_{2}}{w}\right)\cdots\left(1+\frac{a_{n}}{w}\right) \\
+\leqslant\left(\frac{n+\dfrac{A}{w}}{n}\right)^{n}=\left(1+\frac{A}{nw}\right)^{n}.
+\end{gather*}
+
+也就是说，每次用水量相等时，可以使残存的污物量最少。这就解决了刚才提出的第一个数学问题。
+
+现在来看，把同样多的水分成 $n+1$ 次洗，效果是不是更好一些呢？对 $n+1$ 个正数 $c_{1}$，$c_{2}$，…，$c_{n+1}$ 用平均不等式，这里 $c_{1}=c_{2}=\cdots=c_{n}=\left(1+\dfrac{A}{nw}\right)$，$c_{n+1}=1$，得
+\[\begin{aligned}
+\left(1+\frac{A}{nw}\right)^{n}\times 1&<\left[\frac{n\left(1+\dfrac{A}{nw}\right)+1}{n+1}\right]^{n+1} \\
+&=\left[1+\frac{A}{(n+1)w}\right]^{n+1}.
+\end{aligned} \tag{2}\]
+
+可见，把水分成 $n+1$ 次洗，要比分成 $n$ 次洗好，也就是说，数列 $\left\{S_{n}=\left(1+\dfrac{A}{nw}\right)^{n}\right\}$ 是递增的。
+
+那么，在水量一定的情形下，是不是只要洗的次数足够多，就可以使残留的污物要怎样少就怎样少呢？也就是说，数列 $\left(1+\dfrac{A}{nw}\right)^{n}$ 会不会无限增大呢？
+
+不会的。这仍然可以利用平均不等式来证明。根据刚才的推导方法，任意 $n+2$ 个正数 $c_{1}$，$c_{2}$，…，$c_{n+2}$ 满足
+\[c_{1}c_{2}\cdots c_{n+2}\leqslant\left(\frac{c_{1}+c_{2}+\cdots+c_{n+2}}{n+2}\right)^{n+2},\]
+
+取 $c_{1}=c_{2}=\cdots=\dfrac{2n+2}{n}$，$c_{n+1}=c_{n+2}=1$ 代入，即得
+\[\left(\frac{2n+2}{n}\right)^{n}\leqslant\left(\frac{n\times\dfrac{2n+2}{n}+2}{n+2}\right)^{n+2}=2^{n+2},\]
+
+即 $2^{n}\left(1+\dfrac{1}{n}\right)^{n}\leqslant 2^{n+2}$，从而得
+\[\left(1+\frac{1}{n}\right)^{n}\leqslant 4. \tag{3}\]
+
+设当 $n$ 很大时 $\dfrac{1}{k+1}\leqslant\dfrac{A}{nw}\leqslant\dfrac{1}{k}$，便有 $n\leqslant(k+1)\dfrac{A}{w}$，
+\[\left(1+\frac{A}{nw}\right)^{n}\leqslant\left(1+\frac{1}{k}\right)^{n}\leqslant\left[\left(1+\frac{1}{k}\right)^{k+1}\right]^{\frac{A}{w}}\leqslant 8^{\frac{A}{w}}. \tag{4}\]
+
+由此可见，数列 $\left\{\left(1+\dfrac{A}{nw}\right)^{n}\right\}$ 是有界的。这说明当水量 $A$ 一定，衣服拧干后含水量 $w$ 一定时，不管把水分成多少次洗，总要剩下一定数量的污物在衣服上。从 (3) 可以看出，如果 $w=A$，想使剩下的污物少于原来的 $\dfrac{1}{4}$，是不可能的。
+
+数列 $\left\{\left(1+\dfrac{A}{nw}\right)^{n}\right\}$ 递增而有界，故必有极限。当 $A=w$ 时，极限
+\[\lim_{n\to+\infty}\left(1+\frac{1}{n}\right)^{n}=2.71828\cdots \tag{5}\]
+
+这个极限便是 $e$。
+
+由于当 $\dfrac{1}{k+1}\leqslant\dfrac{A}{nw}\leqslant\dfrac{1}{k}$ 时，有不等式
+\begin{gather*}
+\left[\left(1+\frac{1}{k+1}\right)^{k+1}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k+1}\right)^{-\frac{A}{w}}\leqslant\left(1+\frac{A}{nw}\right)^{n} \\
+\leqslant\left[\left(1+\frac{1}{k}\right)^{k}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k}\right)^{\frac{A}{w}},
+\end{gather*}
+
+两边的极限都是 $e^{\frac{A}{w}}$，所以
+\[\lim_{n\to+\infty}\left(1+\frac{A}{nw}\right)^{n}=e^{\frac{A}{w}}. \tag{6}\]
+
+刚才我们从日常洗衣服谈起，最后找出了 $e$。另外，在计算利息，研究生物种群的增减，估计放射性元素蜕变量，以及其它大量自然、社会现象的数学模型分析中，都往往会碰到这个 $e$。
+
+$e$ 虽然是用极限式 (5) 来定义的，但如果想用 (5) 式来计算 $e$，却是很费事的，即使你耐心地计算到 $\left(1+\dfrac{1}{100}\right)^{100}$，也只能得出 $2.7051$，和 $2.71828\cdots$ 在第二位小数上就不同了。幸好，$e$ 还有一个级数表示法
+\[e=1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{n!}+\cdots \tag{7}\]
+
+用这个级数计算 $e$ 要快得多。这里 $n!=1\times 2\times 3\times\cdots\times n$。你不妨试一试，把
+\[2+\frac{1}{2}+\frac{1}{6}+\frac{1}{24}+\frac{1}{120}+\frac{1}{720}\]
+
+算出来，便得到 $e\approx 2.718$，精确到万分之二了。
+
+$e$ 不但计算起来比 $\pi$ 容易，要证明 $e$ 是无理数也比证明 $\pi$ 是无理数容易得多。从\zxswerrata{(8)}{原书此处及下文“由 (8) 式得”中的式号“(8)”均为原书误植，应为“(7)”（指上文 $e$ 的级数表示式）。}式出发，用一点关于级数或极限的知识便能证明 $e$ 是无理数。因为，从不等式\footnote{也可以用
+\[\begin{aligned}
+&\frac{1}{n+1}+\frac{1}{(n+1)(n+2)}+\cdots+\frac{1}{(n+1)(n+2)\cdots(n+m)} \\
+&\quad \leqslant\frac{1}{n+1}+\frac{1}{(n+1)(n+2)}+\frac{1}{(n+2)(n+3)}+\frac{1}{(n+3)(n+4)} \\
+&\quad\quad +\cdots+\frac{1}{(n+m-1)(n+m)} \\
+&\quad =\frac{1}{n+1}+\left(\frac{1}{n+1}-\frac{1}{n+2}\right)+\left(\frac{1}{n+2}-\frac{1}{n+3}\right) \\
+&\quad\quad +\cdots+\left(\frac{1}{n+m-1}-\frac{1}{n+m}\right)\leqslant\frac{2}{n+1}.
+\end{aligned}\]}
+\[\begin{aligned}
+&\frac{1}{(n+1)!}+\frac{1}{(n+2)!}+\cdots+\frac{1}{(n+m)!} \\
+&\quad =\frac{1}{n!}\left(\frac{1}{n+1}+\frac{1}{(n+1)(n+2)}+\cdots\right. \\
+&\quad\quad \left.+\frac{1}{(n+1)(n+2)\cdots(n+m)}\right) \\
+&\quad \leqslant\frac{1}{n!}\left(\frac{1}{n+1}+\frac{1}{(n+1)^{2}}+\cdots+\frac{1}{(n+1)^{m}}\right) \\
+&\quad \leqslant\frac{1}{n!}\cdot\left(\frac{1}{n}\right).
+\end{aligned}\]
+
+让 $m\to+\infty$ 时取极限，由 (8) 式得
+\[e=2+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{n!}+\frac{1}{n!}\cdot\left(\frac{\theta}{n}\right).\quad (0<\theta\leqslant 1)\]
+
+如果 $e=\dfrac{m}{n}$，上式两端乘以 $n!$，左边是整数，右边最后一项不是整数，这是一个矛盾，所以 $e$ 不是有理数。
+
+以 $e$ 为底的对数叫自然对数，记作 $\ln x$。它的反函数是指数函数 $e^{x}$。这两个函数在高等数学中特别重要，在不同的科技领域中都要用到。如果 $x$ 取复数值，又可以用 $e^{x}$ 表示三角函数。可以说，初等函数几乎都和 $e^{x}$、$\ln x$ 有关系。
+
+用微积分知识可以证明
+\[e^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\cdots+\frac{x^{n}}{n!}+\cdots\]
+
+如果把 $x$ 换成 $\theta i$，这里 $i^{2}=-1$，便得到
+\begin{gather*}
+e^{i\theta}=\left(1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\frac{\theta^{8}}{8!}-\cdots\right) \\
++\ i\left(\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots\right)
+\end{gather*}
+
+而 $\cos\theta$ 和 $\sin\theta$ 的无穷级数恰巧表示为
+\begin{gather*}
+\cos\theta=1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\cdots \\
+\sin\theta=\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots
+\end{gather*}
+
+因而有著名的尤拉公式
+\[e^{i\theta}=\cos\theta+i\sin\theta.\]
+
+当 $\theta=\pi$ 时，便得到上面提到的奇妙等式
+\[e^{i\pi}=-1.\]
+
+可见，要进了高等数学的大门，才能弄清古老的 $\pi$ 和年轻的 $e$ 之间的亲密关系。
+
+至于 $\pi$ 和 $e$ 的超越性的证明，则需要更多的高等数学知识，这里就不介绍了。
+
+% <<<PART_END>>>

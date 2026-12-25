@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (3.9);
+\node[fill=white,inner sep=2pt] at (-1.25,3.62) {地球轨道};
+\draw (0,0) -- (2.72,2.78);
+\draw[dash dot] (0,0.1) -- (4.7,0.1);
+\draw (3.85,0.1) circle (0.72);
+\draw[->] (4.57,0.35) arc (-20:55:0.82);
+\draw[fill=white] (3.85,0.1) circle (0.02);
+\draw (3.85,0.1) circle (0.72);
+\node[below left,fill=white,inner sep=1pt] at (3.2,-0.05) {$P$};
+\node[right,fill=white,inner sep=1pt] at (4.05,0.1) {$O$};
+\node[below] at (3.95,-0.65) {地球};
+\coordinate (O1) at (2.72,2.78);
+\draw (O1) circle (0.72);
+\draw[->] (2.2,3.42) arc (115:55:0.85);
+\draw (0,0) -- (2.08,2.52);
+\draw (O1) -- (2.08,2.52);
+\fill (2.08,2.52) circle (0.045);
+\node[anchor=east,fill=white,inner sep=1pt] at (2.0,2.48) {$P_0$};
+\draw[fill=white] (1.32,1.35) circle (0.045);
+\node[below left,fill=white,inner sep=1pt] at (1.32,1.35) {$P_1$};
+\node[right,fill=white,inner sep=1pt] at (3.3,2.85) {$O_1$};
+\node[right,fill=white,inner sep=1pt] at (3.55,2.25) {自转方向};
+% sun redrawn on top
+\fill[white] (0,0) circle (0.58);
+\draw (0,0) circle (0.58);
+\foreach \a in {0,45,90,135,180,225,270,315} {
+  \draw (\a:0.72) -- (\a:1.12);
+}
+\node at (0,0) {$S$};
+\node[below] at (0,-0.6) {太阳};
+\end{tikzpicture}

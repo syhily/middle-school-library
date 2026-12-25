@@ -1,0 +1,29 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{13.5}{15}\selectfont}]
+\coordinate (A) at (-1.157,3.454);
+\coordinate (B) at (-0.228,-0.302);
+\coordinate (C) at (-2.873,-2.808);
+\coordinate (P) at (0.382,1.663);
+\coordinate (Q) at (-0.926,-0.133);
+\coordinate (R) at (-0.797,-2.132);
+\coordinate (S) at (2.672,-1.003);
+\draw[rotate around={-6.185:(0.839,-0.762)}] (0.839,-0.762) ellipse (1.849 and 2.562);
+\draw (A) -- (S);
+\draw (A) -- (R);
+\draw (C) -- (P);
+\draw (C) -- (S);
+\draw (P) -- (R);
+\draw (Q) -- (S);
+\fill (-1.157,3.454) circle[radius=0.028];
+\fill (-2.873,-2.808) circle[radius=0.028];
+\fill (0.382,1.663) circle[radius=0.028];
+\fill (-0.926,-0.133) circle[radius=0.028];
+\fill (-0.797,-2.132) circle[radius=0.028];
+\fill (2.672,-1.003) circle[radius=0.028];
+\node[inner sep=1.2pt,anchor=south] at (-1.277,3.554) {$A$};
+\node[inner sep=1.2pt,anchor=south] at (0.562,1.743) {$P$};
+\node[inner sep=1.2pt,anchor=east] at (-1.066,-0.073) {$Q$};
+\node[inner sep=1.2pt,anchor=north] at (-0.937,-2.252) {$R$};
+\node[inner sep=1.2pt,anchor=west] at (2.812,-1.053) {$S$};
+\node[inner sep=1.2pt,anchor=north] at (-3.053,-2.908) {$C$};
+\node[inner sep=1pt,anchor=center] at (0.118,-0.102) {$B$};
+\end{tikzpicture}

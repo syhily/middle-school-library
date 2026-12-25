@@ -1,0 +1,77 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-4.8,0)}]
+\node[v,label=above left:$v_1$] (v1) at (-1.2,2.8) {};
+\node[v,label=above:$v_2$] (v2) at (0.3,2.4) {};
+\node[v,label=above:$v_3$] (v3) at (1.8,2.5) {};
+\node[v,label=left:$v_4$] (v4) at (-2,1.0) {};
+\node[v,label=below left:$v_5$] (v5) at (0.2,1.0) {};
+\node[v,label=right:$v_6$] (v6) at (1.9,1.1) {};
+\node[v,label=below left:$v_7$] (v7) at (-1.1,-0.5) {};
+\node[v,label=below:$v_8$] (v8) at (0.4,-0.5) {};
+\node[v,label=below right:$v_9$] (v9) at (1.9,-0.5) {};
+\draw[th] (v1)--node[lb,above]{$e_1$} (v2);
+\draw[th] (v2)--node[lb,above]{$e_2$} (v3);
+\draw[th] (v1)--node[lb,left]{$e_3$} (v4);
+\draw[th] (v2)--node[lb,left]{$e_4$} (v5);
+\draw[e] (v3)--node[lb,right]{$e_5$} (v6);
+\draw[e] (v4)--node[lb,below]{$e_6$} (v5);
+\draw[th] (v5)--node[lb,above]{$e_7$} (v6);
+\draw[th] (v4)--node[lb,left]{$e_8$} (v7);
+\draw[th] (v5)--node[lb,right]{$e_9$} (v8);
+\draw[e] (v6)--node[lb,right]{$e_10$} (v9);
+\draw[e] (v7)--node[lb,below]{$e_11$} (v8);
+\draw[th] (v8)--node[lb,below]{$e_12$} (v9);
+\node[sub] at (0, -1.75) {(a) $T$};
+\end{scope}\begin{scope}[shift={(0.0,0)}]
+\node[v,label=above left:$v_1$] (v1) at (-1.2,2.8) {};
+\node[v,label=above:$v_2$] (v2) at (0.3,2.4) {};
+\node[v,label=above:$v_3$] (v3) at (1.8,2.5) {};
+\node[v,label=left:$v_4$] (v4) at (-2,1.0) {};
+\node[v,label=below left:$v_5$] (v5) at (0.2,1.0) {};
+\node[v,label=right:$v_6$] (v6) at (1.9,1.1) {};
+\node[v,label=below left:$v_7$] (v7) at (-1.1,-0.5) {};
+\node[v,label=below:$v_8$] (v8) at (0.4,-0.5) {};
+\node[v,label=below right:$v_9$] (v9) at (1.9,-0.5) {};
+\draw[line width=0.6pt] (2.75,2.02) .. controls (1.85,1.95) and (0.95,1.72) .. (-0.35,1.32) .. controls (-0.95,1.05) and (-0.98,0.3) .. (-0.88,-1.2);
+\draw[line width=0.6pt] (2.75,1.72) .. controls (1.9,1.65) and (1.1,1.45) .. (-0.05,1.08) .. controls (-0.62,0.8) and (-0.62,0.25) .. (-0.55,-1.2);
+\draw[th] (v1)--node[lb,above]{$e_1$} (v2);
+\draw[th] (v2)--node[lb,above]{$e_2$} (v3);
+\draw[th] (v1)--node[lb,left]{$e_3$} (v4);
+\draw[e] (v2)--node[lb,left]{$e_4$} (v5);
+\draw[e] (v3)--node[lb,right]{$e_5$} (v6);
+\draw[e] (v4)--node[lb,below]{$e_6$} (v5);
+\draw[th] (v5)--node[lb,above]{$e_7$} (v6);
+\draw[th] (v4)--node[lb,left]{$e_8$} (v7);
+\draw[th] (v5)--node[lb,right]{$e_9$} (v8);
+\draw[e] (v6)--node[lb,right]{$e_10$} (v9);
+\draw[e] (v7)--node[lb,below]{$e_11$} (v8);
+\draw[th] (v8)--node[lb,below]{$e_12$} (v9);
+\node[lb] at (1.25,1.76) {河};
+\node[sub] at (0, -1.75) {(b) $T'$};
+\end{scope}\begin{scope}[shift={(4.8,0)}]
+\node[v,label=above left:$v_1$] (v1) at (-1.2,2.8) {};
+\node[v,label=above:$v_2$] (v2) at (0.3,2.4) {};
+\node[v,label=above:$v_3$] (v3) at (1.8,2.5) {};
+\node[v,label=left:$v_4$] (v4) at (-2,1.0) {};
+\node[v,label=below left:$v_5$] (v5) at (0.2,1.0) {};
+\node[v,label=right:$v_6$] (v6) at (1.9,1.1) {};
+\node[v,label=below left:$v_7$] (v7) at (-1.1,-0.5) {};
+\node[v,label=below:$v_8$] (v8) at (0.4,-0.5) {};
+\node[v,label=below right:$v_9$] (v9) at (1.9,-0.5) {};
+\draw[th] (v1)--node[lb,above]{$e_1$} (v2);
+\draw[th] (v2)--node[lb,above]{$e_2$} (v3);
+\draw[th] (v1)--node[lb,left]{$e_3$} (v4);
+\draw[e] (v2)--node[lb,left]{$e_4$} (v5);
+\draw[e] (v3)--node[lb,right]{$e_5$} (v6);
+\draw[th] (v4)--node[lb,below]{$e_6$} (v5);
+\draw[th] (v5)--node[lb,above]{$e_7$} (v6);
+\draw[th] (v4)--node[lb,left]{$e_8$} (v7);
+\draw[th] (v5)--node[lb,right]{$e_9$} (v8);
+\draw[e] (v6)--node[lb,right]{$e_10$} (v9);
+\draw[e] (v7)--node[lb,below]{$e_11$} (v8);
+\draw[th] (v8)--node[lb,below]{$e_12$} (v9);
+\node[sub] at (0, -1.75) {(c) $T_1$};
+\end{scope}
+\end{tikzpicture}

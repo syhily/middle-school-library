@@ -1,0 +1,36 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.8131]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-4.2,0);
+\coordinate (F) at (-2.7,1.4);
+\coordinate (B) at (1.5,1.4);
+\coordinate (C) at (-0.45,-2.6);
+\coordinate (E) at (-4.65,-2.6);
+\coordinate (G) at (-3.15,-1.2);
+\coordinate (D) at (1.05,-1.2);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (O) -- (C);
+\draw (A) -- (F);
+\draw (A) -- (E);
+\draw[dashed] (F) -- (G);
+\draw (B) -- (F);
+\draw (B) -- (D);
+\draw (C) -- (E);
+\draw (C) -- (D);
+\draw[dashed] (E) -- (G);
+\draw[dashed] (D) -- (G);
+\draw[shorten >=2pt, ->] (O) -- (A);
+\draw[shorten >=2pt, ->] (O) -- (B);
+\draw[shorten >=2pt, ->] (O) -- (C);
+\draw[dashed, shorten >=4pt, ->] (O) -- (G);
+\node[anchor=south east, xshift=-2pt, yshift=2pt] at (O) {$O$};
+\node[anchor=east] at (-4.34,0) {$A$};
+\node[anchor=south] at (-2.7,1.56) {$F$};
+\node[anchor=south west] at (1.62,1.5) {$B$};
+\node[anchor=north] at (-0.5,-2.72) {$C$};
+\node[anchor=north east] at (-4.8,-2.68) {$E$};
+\node[anchor=west] at (1.2,-1.2) {$D$};
+\node[anchor=north, xshift=3pt, yshift=-2pt] at (G) {$G$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.62cm,y=0.62cm,every node/.style={inner sep=1.5pt,font=\fontsize{10}{11.5}\selectfont}]
+\coordinate (L) at (0,0);
+\coordinate (F) at (4.4,0);
+\coordinate (A) at (0.5895,2.2);
+\coordinate (B) at (1.8187,1.05);
+\draw[thick] (-0.4,0) -- (5.25,0);
+\draw[thick] (A) -- (F);
+\draw[thick] (L) -- (B);
+\draw[dashed] (B) -- (3.8105,2.2);
+\draw[dashed] (A) -- (B);
+\draw (0.55,0) arc[start angle=0,end angle=30,radius=0.55];
+\draw (3.8,0) arc[start angle=180,end angle=150,radius=0.6];
+\node at (1.65,0.25) {$30^\circ$};
+\node at (3.35,0.25) {$30^\circ$};
+\node at (2.25,2.85) {$R=B$};
+\node[above left] at (A) {$A$};
+\node[left] at (B) {$B$};
+\end{tikzpicture}

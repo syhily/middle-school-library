@@ -1,0 +1,24 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.7398]
+\coordinate (O) at (0,0);
+\coordinate (A) at (4.4,0);
+\coordinate (B) at (1.4,2.5);
+\coordinate (C) at (4,2.5);
+\coordinate (D) at (1.05,1.875);
+\coordinate (E) at (4.1,1.875);
+\draw (O) -- (A) -- (C) -- (B) -- cycle;
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (B);
+\draw[->] (B) -- ($(B)!0.88!(C)$);
+\draw[->] (D) -- (E);
+\node[anchor=center] at (-0.25,-0.28) {$O$};
+\node[anchor=center] at (4.4,-0.32) {$A$};
+\node[anchor=center] at (1.15,2.82) {$B$};
+\node[anchor=center] at (4.15,2.82) {$C$};
+\node[anchor=center] at (0.4,1.25) {$\boldsymbol{b}$};
+\node[anchor=center] at (2.7,2.86) {$k\boldsymbol{a}$};
+\node[anchor=center] at (2.2,-0.44) {$h\boldsymbol{a}$};
+\node[anchor=center] at (1.39,1.575) {$D$};
+\node[anchor=center] at (3.9,1.555) {$E$};
+\end{scope}
+\end{tikzpicture}

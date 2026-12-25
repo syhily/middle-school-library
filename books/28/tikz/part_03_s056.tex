@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=7.5mm,y=7.5mm,line cap=round,line join=round,
+ v/.style={circle,fill=black,inner sep=1.4pt},
+ e/.style={line width=0.9pt},
+ lb/.style={font=\fontsize{10}{11.8}\selectfont,inner sep=1pt},
+ hd/.style={font=\fontsize{10.5}{12.4}\selectfont,inner sep=1pt}]
+\begin{scope}[shift={(-4.8,0)}]
+\node[v] (P) at (0,0) {};
+\node[v] (Q) at (-0.725,-1.2375) {};
+\node[v] (L1) at (-2.55,0.7125) {};
+\node[v] (L2) at (-2.6125,-1.8625) {};
+\node[v] (M) at (-0.8,1.05) {};
+\node[v] (R) at (1.4875,1.4) {};
+\node[v] (vi) at (0.875,-1.5875) {};
+\draw[e] (L1)--(Q) (L2)--(Q) (Q)--(P) (M)--(P) (R)--(P);
+\draw[e] (P)--node[lb,pos=0.48,right=2pt]{$e_j$} (vi);
+\node[lb] at (0.95,-2.12) {$v_i$};
+\node[hd] at (-2.95,2.0) {$T$:};
+\end{scope}
+\begin{scope}[shift={(0.2,0)}]
+\node[v] (P) at (0,0) {};
+\node[v] (Q) at (-0.725,-1.2375) {};
+\node[v] (L1) at (-2.55,0.7125) {};
+\node[v] (L2) at (-2.6125,-1.8625) {};
+\node[v] (M) at (-0.8,1.05) {};
+\node[v] (R) at (1.4875,1.4) {};
+\draw[e] (L1)--(Q) (L2)--(Q) (Q)--(P) (M)--(P) (R)--(P);
+\node[hd] at (-2.95,2.0) {$T_1$:};
+\end{scope}
+\draw[e] (5.0,0.05) -- (5.32,1.55);
+\node[v] at (5.0,0.05) {};
+\node[v] at (5.32,1.55) {};
+\node[hd] at (4.7,2.05) {$T^{\prime}$:};
+\node[font=\fontsize{12.5}{14}\selectfont] at (-2.86,0.05) {$\Rightarrow$};
+\node[font=\fontsize{12.5}{14}\selectfont] at (3.35,0.65) {$\Rightarrow\cdots\Rightarrow$};
+\end{tikzpicture}

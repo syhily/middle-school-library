@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+% ground arc with hatch below
+\draw (0,0) .. controls (2.5,1.15) and (5.5,1.25) .. (8.8,0);
+\fill[pattern=north east lines] (0,0) .. controls (2.5,1.15) and (5.5,1.25) .. (8.8,0) -- cycle;
+% stage 1 solid launch curve up left
+\draw[line width=1pt] (0.45,0.28) .. controls (0.05,1.7) and (0.35,3.1) .. (1.35,3.95);
+% curve continuing to peak (stage 2) solid
+\draw[line width=1pt] (1.35,3.95) .. controls (2.3,5.0) and (3.9,5.35) .. (5.1,5.15);
+% stage 3 dashed nearly horizontal then orbit entry dashed curve falling to right
+\draw[dashed] (5.1,5.15) .. controls (6.3,5.05) and (7.3,4.95) .. (7.95,4.9);
+\draw[dashed] (5.1,5.15) .. controls (6.9,4.6) and (8.3,2.7) .. (8.45,0.15);
+% small rocket stage tick marks on curves
+\draw (0.32,1.35) -- (0.62,1.5);
+\draw (1.15,3.65) -- (1.48,3.78);
+\node[anchor=west,fill=white,inner sep=1.5pt] at (0.45,0.42) {第一级火箭};
+\node[anchor=west,fill=white,inner sep=1.5pt] at (0.85,2.85) {第二级火箭};
+\node[above] at (4.15,5.22) {第三级火箭};
+\node[align=center,anchor=west,fill=white,inner sep=1.5pt] at (7.15,4.65) {人造卫星\\进入轨道};
+\end{tikzpicture}

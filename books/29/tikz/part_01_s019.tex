@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=0.44mm,y=0.44mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=1.8mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (50,90)--(5,10)--(95,10)--cycle;
+\draw (50,90)--(50,44) (5,10)--(50,44) (95,10)--(50,44);
+\node[v] at (50,90) [label={[lbl]above:$v_1$}] {};
+\node[v] at (5,10) [label={[lbl]below left:$v_2$}] {};
+\node[v] at (95,10) [label={[lbl]below right:$v_3$}] {};
+\node[v] at (50,44) {};
+\node[lbl] at (50,35.5) {$v_4$};
+\node[slbl,fill=white] at (19,38) {$e_5$};
+\node[slbl,fill=white] at (79,42) {$e_4$};
+\node[slbl,fill=white] at (50,10) {$e_6$};
+\node[slbl] at (55.5,69) {$e_1$};
+\node[slbl] at (31,27) {$e_2$};
+\node[slbl] at (69,27) {$e_3$};
+\node[lbl] at (50,19) {I};
+\node[lbl] at (68,47) {II};
+\node[lbl] at (41,59) {III};
+\node[lbl] at (96,88) {IV};
+\end{tikzpicture}

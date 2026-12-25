@@ -1,0 +1,23 @@
+\begin{tikzpicture}[line cap=round, line join=round, x=0.68cm, y=0.68cm, every node/.style={font=\small}]
+\draw[thick,domain=-2.8:3.5,smooth,variable=\y] plot ({\y*\y/2.4},\y);
+\draw[->,thick] (-0.5,4.1) -- (4.5,4.1) node[right] {$t$};
+\draw[->,thick] (-3.4,0) -- (8.8,0) node[below right] {$x$};
+\draw[thin] (-3.500,0.400) -- (8.500,0.400) node[right] {$l_1$};
+\draw[thin] (2.127,-3.000) -- (2.127,4.400) node[above] {$l_2$};
+\draw[thin] (5.083,-3.000) -- (0.751,4.400) node[below left] {$l_3$};
+\draw[thin] (3.750,3.000) -- (2.017,-2.200);
+\draw[thin] (3.750,3.000) -- (0.504,1.100);
+\draw[dashed,thin] (3.750,3.000) -- (3.750,0);
+\draw[thin] (3.750,3.000) -- (4.950,0);
+\fill (3.750,3.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (4.100,3.200) {$A$};
+\fill (2.017,-2.200) circle (0.05); \node[fill=white,inner sep=0.3pt] at (2.367,-2.300) {$B$};
+\fill (0.504,1.100) circle (0.05); \node[fill=white,inner sep=0.3pt] at (0.154,1.250) {$C$};
+\fill (2.883,0.400) circle (0.05); \node[fill=white,inner sep=0.3pt] at (2.583,0.120) {$D$};
+\fill (2.127,2.050) circle (0.05); \node[fill=white,inner sep=0.3pt] at (2.447,2.250) {$Q$};
+\fill (2.127,0.400) circle (0.05); \node[fill=white,inner sep=0.3pt] at (2.127,0.700) {$R$};
+\fill (3.327,0.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (3.55,0.78) {$M$};
+\fill (0.000,0.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (-0.220,0.300) {$O$};
+\fill (0.600,0.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (0.700,-0.320) {$F$};
+\fill (3.750,0.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (3.750,-0.320) {$P$};
+\fill (4.950,0.000) circle (0.05); \node[fill=white,inner sep=0.3pt] at (5.050,-0.320) {$N$};
+\end{tikzpicture}

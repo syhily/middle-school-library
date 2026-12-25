@@ -1,0 +1,11 @@
+\begin{tikzpicture}[line cap=round,line join=round]
+\begin{scope}
+\clip (-2.05,-7.228) rectangle (7.12,2.032);
+\foreach \k/\xs in {-1/{-1,1,3,5,7}, 0/{0,2,4,6,8}, 1/{-1,1,3,5}, 2/{0,2,4,6}, 3/{-1,1,3,5}, 4/{-2,0,2,4,6,8}} {
+  \foreach \x in \xs {
+    \pgfmathsetmacro{\yy}{-\k*1.7320508}
+    \draw[fill=white, line width=1.3pt] (\x,\yy) circle[radius=1];
+  }
+}
+\end{scope}
+\end{tikzpicture}

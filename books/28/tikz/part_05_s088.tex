@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=5.8mm,y=5.8mm,line cap=round,line join=round,>=Stealth,label distance=1pt,
+ v/.style={circle,fill=black,inner sep=1.2pt}, lb/.style={font=\scriptsize,inner sep=0.8pt,fill=white},
+ e/.style={line width=0.7pt}, de/.style={line width=0.7pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=1.8mm]}}}}]
+\begin{scope}[shift={(-2.4,0)}]
+\node[v,label=left:{$v_2$}] (v2) at (0,2.2) {};
+\node[v,label=above right:{$v_1$}] (v1) at (2.8,3.7) {};
+\node[v,label=below:{$v_3$}] (v3) at (0,0) {};
+\draw[de] (v1)--node[lb,above left]{$9$} node[lb,below right]{$a_1$} (v2);
+\draw[de] (v2) to[bend left=28] node[lb,left]{$3$} (v3);
+\draw[de] (v2) to[bend right=28] node[lb,right]{$7$} (v3);
+\node[lb,left] at (-0.25,0.85) {$a_4$};
+\node[lb,right] at (0.3,0.85) {$a_5$};
+\end{scope}
+\begin{scope}[shift={(3.4,0)}]
+\node[v,label=below left:{$u_1$}] (u1) at (0,0) {};
+\node[v,label=above right:{$v_1$}] (v1) at (2.8,3.7) {};
+\draw[de] (u1)--node[lb,above left]{$9-7=2$} node[lb,below right]{$a_1$} (v1);
+\end{scope}
+\end{tikzpicture}

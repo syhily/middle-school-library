@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (2.5);
+\draw[dashed] (-2.5,0) arc (180:0:2.5 and 0.58);
+\draw (-2.5,0) arc (180:360:2.5 and 0.58);
+\draw (0,1.45) ellipse (2.04 and 0.42);
+\draw[dashed,rotate around={-16:(0,0)}] (0,2.5) arc (90:270:1.05 and 2.5);
+\draw[rotate around={-16:(0,0)}] (0,-2.5) arc (-90:-270:1.05 and 2.5);
+\draw[dashed,->] (0,-2.45) -- (0,3.35) node[above] {$z$};
+\draw[dashed,->] (0,0) -- (3.45,0) node[below] {$y$};
+\draw[->] (0,0) -- (-2.25,-1.95) node[below left] {$x$};
+\coordinate (Q) at (1.05,2.18);
+\coordinate (Q1) at (1.32,0.36);
+\draw[dashed] (Q) -- (Q1);
+\draw[dashed] (0,0) -- (Q1);
+\draw (0,0) -- (Q);
+\draw[fill=white] (Q) circle (0.065);
+\draw[fill=white] (Q1) circle (0.06);
+\node[right] at (Q) {$Q$};
+\node[right,fill=white,inner sep=1pt] at (Q1) {$Q_1$};
+\node[left,inner sep=1pt] at (-0.05,-0.12) {$O$};
+\node[left] at (-1.95,1.32) {纬圈};
+\node[left] at (-2.35,-0.28) {赤道};
+\node[anchor=west,fill=white,inner sep=1pt] at (0.12,2.62) {北极};
+\node[below] at (0,-2.62) {南极};
+\draw (0.78,1.55) arc (68:38:1.6);
+\node[fill=white,inner sep=1pt] at (1.12,1.32) {$\varphi$};
+\draw (0.48,-0.1) arc (-13:-46:0.58);
+\node[below,fill=white,inner sep=1pt] at (0.5,-0.38) {$\sigma$};
+\node[rotate=-76,fill=white,inner sep=1pt] at (1.38,-1.62) {子午线};
+\end{tikzpicture}

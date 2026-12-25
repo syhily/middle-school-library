@@ -1,0 +1,55 @@
+{
+  "book_id": "30",
+  "title": "矩阵对策初步",
+  "old_scan_id": "29",
+  "original_scan_filename": "29、矩阵对策初步 张盛开.pdf",
+  "local_original_pdf": "original_pdfs/30.pdf",
+  "sha256": "a0d713f4f7563ca84079cd206e4f0fe0c5ec7fbac4feb4e1e8acacf1703eff06",
+  "source_pdf_pages": 55,
+  "body_start_pdf_page": 3,
+  "toc_pdf_pages": [
+    2,
+    7,
+    21,
+    23,
+    27,
+    32,
+    42,
+    43,
+    44
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 2
+    },
+    "part_01": {
+      "start_pdf_page": 3,
+      "end_pdf_page": 28
+    },
+    "part_02": {
+      "start_pdf_page": 29,
+      "end_pdf_page": 55
+    }
+  },
+  "referenced_figures_source": {
+    "p0047_406_327.png": {
+      "source_pdf_page": 47,
+      "bbox_per_mille": [
+        406,
+        327,
+        652,
+        494
+      ]
+    },
+    "p0049_319_125.png": {
+      "source_pdf_page": 49,
+      "bbox_per_mille": [
+        319,
+        125,
+        571,
+        305
+      ]
+    }
+  }
+}

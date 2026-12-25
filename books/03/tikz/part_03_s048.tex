@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{12.5}{15.0}\selectfont},
+  every node/.style={lbl}]
+\draw[s,pattern=north east lines, pattern color=black!75] (0,1.48) -- (0,2.96) -- (1.24,2.96) -- (2.72,1.48) --cycle;
+\draw[s,pattern=north east lines, pattern color=black!75] (2.72,1.48) -- (4.2,1.48) -- (4.2,0) --cycle;
+\fill[black!20] (1.24,2.96) -- (1.24,4.2) -- (2.72,4.2) -- (2.72,1.48) --cycle;
+\fill[black!20] (2.72,1.48) -- (4.2,0) -- (2.72,0) --cycle;
+\draw[m] (0,0) -- (4.2,0) -- (4.2,4.2) -- (0,4.2) --cycle;
+\draw[t] (0,1.48) -- (4.2,1.48);
+\draw[t] (0,2.96) -- (1.24,2.96);
+\draw[t] (1.24,2.96) -- (1.24,4.2);
+\draw[t] (2.72,0) -- (2.72,4.2);
+\draw[t] (1.24,2.96) -- (4.2,0);
+\node[anchor=center] at (0.62,3.58) {$\ast$};
+\node[anchor=center] at (1.36,0.74) {$xy$};
+\node[anchor=center] at (3.46,2.84) {$xy$};
+\node[anchor=south] at (1.98,4.35) {$x$};
+\node[anchor=north] at (1.36,-0.15) {$y$};
+\node[anchor=north] at (3.46,-0.15) {$x$};
+\node[anchor=east] at (-0.15,2.22) {$x$};
+\node[anchor=west] at (4.35,2.84) {$y$};
+\node[anchor=west] at (4.35,0.74) {$x$};
+\end{tikzpicture}

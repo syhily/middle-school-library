@@ -1,0 +1,47 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, ov/.style={circle,draw,fill=white,inner sep=1.2pt},
+ lb/.style={font=\fontsize{8.5}{10}\selectfont,inner sep=1pt,fill=white}, every label/.style={font=\fontsize{8.5}{10}\selectfont,inner sep=1pt}, e/.style={line width=0.65pt}, th/.style={line width=1.55pt},
+ sub/.style={font=\fontsize{9}{10.8}\selectfont,inner sep=2pt}]\begin{scope}[shift={(-4.6,0)}]
+\node[v,label=above left:$v_1$] (v1) at (0,1.6) {};
+\node[v,label=above:$v_2$] (v2) at (1.4,1.6) {};
+\node[v,label=above right:$v_3$] (v3) at (2.8,1.6) {};
+\node[v,label=below left:$v_4$] (v4) at (0,0) {};
+\node[v,label=below:$v_5$] (v5) at (1.4,0) {};
+\draw[e] (v1)--node[lb,above]{$3$} (v2);
+\draw[e] (v2)--node[lb,above]{$6$} (v3);
+\draw[e] (v1)--node[lb,left]{$5$} (v4);
+\draw[e] (v4)--node[lb,below]{$8$} (v5);
+\draw[e] (v2)--node[lb,right]{$6$} (v5);
+\draw[e] (v4)--node[lb,above left]{$2$} (v2);
+\draw[e] (v5)--node[lb,below right]{$5$} (v3);
+\node[sub] at (1.4,-0.9) {(a) $G$};
+\end{scope}\begin{scope}[shift={(-0.2,0)}]
+\node[v,label=above left:$v_1$] (v1) at (0,1.6) {};
+\node[v,label=above:$v_2$] (v2) at (1.4,1.6) {};
+\node[v,label=above right:$v_3$] (v3) at (2.8,1.6) {};
+\node[v,label=below left:$v_4$] (v4) at (0,0) {};
+\node[v,label=below:$v_5$] (v5) at (1.4,0) {};
+\draw[th] (v1)--node[lb,above]{$3$} (v2);
+\draw[th] (v2)--node[lb,above]{$6$} (v3);
+\draw[th] (v1)--node[lb,left]{$5$} (v4);
+\draw[th] (v4)--node[lb,below]{$8$} (v5);
+\draw[e] (v2)--node[lb,right]{$6$} (v5);
+\draw[e] (v4)--node[lb,above left]{$2$} (v2);
+\draw[e] (v5)--node[lb,below right]{$5$} (v3);
+\node[sub] at (1.4,-0.9) {(b) $T_1$};
+\end{scope}\begin{scope}[shift={(4.2,0)}]
+\node[v,label=above left:$v_1$] (v1) at (0,1.6) {};
+\node[v,label=above:$v_2$] (v2) at (1.4,1.6) {};
+\node[v,label=above right:$v_3$] (v3) at (2.8,1.6) {};
+\node[v,label=below left:$v_4$] (v4) at (0,0) {};
+\node[v,label=below:$v_5$] (v5) at (1.4,0) {};
+\draw[th] (v1)--node[lb,above]{$3$} (v2);
+\draw[th] (v2)--node[lb,above]{$6$} (v3);
+\draw[e] (v1)--node[lb,left]{$5$} (v4);
+\draw[e] (v4)--node[lb,below]{$8$} (v5);
+\draw[th] (v2)--node[lb,right]{$6$} (v5);
+\draw[th] (v4)--node[lb,above left]{$2$} (v2);
+\draw[e] (v5)--node[lb,below right]{$5$} (v3);
+\node[sub] at (1.4,-0.9) {(c) $T_2$};
+\end{scope}
+\end{tikzpicture}

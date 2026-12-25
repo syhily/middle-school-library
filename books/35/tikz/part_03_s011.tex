@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+\coordinate (M) at (0,0.9);
+\coordinate (O1) at (1.55,2.35);
+\coordinate (O2) at (-1.85,2.65);
+\coordinate (O3) at (-1.85,0.45);
+\coordinate (O4) at (-0.85,-1.45);
+\coordinate (O5) at (1.65,-1.05);
+\coordinate (O6) at (2.55,0.72);
+\draw (M) -- (O1) (M) -- (O2) (M) -- (O3) (M) -- (O4) (M) -- (O5) (M) -- (O6);
+\draw[dashed] (O2) -- (O3);
+\node[above] at (M) {$M$};
+\node[above right] at (O1) {$O_1$};
+\node[above left] at (O2) {$O_2$};
+\node[below left] at (O3) {$O_3$};
+\node[below left] at (O4) {$O_4$};
+\node[below right] at (O5) {$O_5$};
+\node[right] at (O6) {$O_6$};
+\end{tikzpicture}

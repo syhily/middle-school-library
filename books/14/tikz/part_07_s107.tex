@@ -1,0 +1,29 @@
+\begin{tikzpicture}[x=6mm,y=6mm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10.5}{12.2}\selectfont,inner sep=1.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3.228,1.8);
+\coordinate (C) at (6.43,4.4);
+\coordinate (Ap) at (2.024,4.4);
+\coordinate (Bp) at (2.4,0);
+\coordinate (Cp) at (5.234,1.8);
+\coordinate (D) at (-2.421535,-5.264207);
+\coordinate (O) at (3.503578,1.204899);
+\draw (-0.9,4.4) -- (7.4,4.4);
+\draw (-0.9,1.8) -- (7.4,1.8);
+\draw (-0.9,0) -- (7.4,0);
+\draw (D) -- (2.53,5.5);
+\draw (1.779,-1.35) -- (4.93,5.5);
+\draw (4.038,-0.8) -- (6.936,5.5);
+\draw (Ap) -- (O);
+\draw (C) -- (Bp);
+\draw[dashed] (D) -- (Bp);
+\draw (A) -- (Cp);
+\fill (O) circle[radius=0.045];
+\node[anchor=south east] at (Ap) {$A'$};
+\node[anchor=south west,xshift=1.2mm,yshift=0.8mm] at (C) {$C$};
+\node[anchor=east,xshift=-2.5mm,yshift=2.5mm] at (B) {$B$};
+\node[anchor=west,xshift=3mm,yshift=3mm] at (Cp) {$C'$};
+\node[anchor=east,xshift=-1mm,yshift=-2.5mm] at (A) {$A$};
+\node[anchor=west,xshift=1mm,yshift=-2.5mm] at (Bp) {$B'$};
+\node[anchor=west,xshift=2mm,yshift=-1.5mm] at (O) {$O$};
+\node[anchor=north,yshift=-1mm] at (D) {$D$};
+\end{tikzpicture}

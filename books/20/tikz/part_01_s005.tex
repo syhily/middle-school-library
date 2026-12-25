@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,>= {Stealth[scale=1.3]},line width=1.8pt]
+\draw (26,40) -- (46,56) -- (76,40);
+\draw (26,40) -- (45,25) -- (76,40);
+\draw (46,56) -- (45,25);
+\draw (4,56) .. controls (20,63) and (35,62) .. (46,56);
+\draw (4,56) .. controls (13,52) and (20,46) .. (26,40);
+\draw (4,56) .. controls (24,86) and (80,82) .. (76,40);
+\draw (76,40) .. controls (75,0) and (20,-2) .. (26,40);
+\fill (4,56) circle[radius=2.0];
+\fill (46,56) circle[radius=1.9];
+\fill (26,40) circle[radius=1.9];
+\fill (45,25) circle[radius=1.9];
+\fill (76,40) circle[radius=1.9];
+\node[anchor=south,yshift=1.5mm,font=\fontsize{22.5pt}{27pt}\selectfont] at (46,56) {$W$};
+\node[anchor=north east,xshift=-0.6mm,yshift=-0.4mm,font=\fontsize{22.5pt}{27pt}\selectfont] at (26,40) {$M$};
+\node[anchor=north,yshift=-1.5mm,font=\fontsize{22.5pt}{27pt}\selectfont] at (45,25) {$P$};
+\node[anchor=west,xshift=2mm,font=\fontsize{22.5pt}{27pt}\selectfont] at (76,40) {$Y$};
+\end{tikzpicture}

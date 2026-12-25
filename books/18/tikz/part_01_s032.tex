@@ -1,0 +1,13 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (O) at (0,0);
+\coordinate (A) at (0.720,0.000); \coordinate (B) at (-0.360,0.624); \coordinate (C) at (3.263,1.521);
+\coordinate (D) at (4.141,0.000); \coordinate (E) at (-0.878,1.521);
+\draw[dashed] (A) -- (D) (B) -- (E) (E) -- (C) (C) -- (D);
+\draw[->] (O) -- (A); \draw[->] (O) -- (B); \draw[->] (O) -- (C);
+\node[below left=1.2mm] at (O) {$O$};
+\node[below=1.2mm] at (A) {$A$};
+\node[left=1.2mm] at (B) {$B$};
+\node[above left=1.2mm] at (E) {$E$};
+\node[above right=1.2mm] at (C) {$C$};
+\node[below right=1.2mm] at (D) {$D$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+\coordinate (A) at (1.55,4.1);
+\coordinate (B) at (0,0);
+\coordinate (C) at (3.0,0);
+\coordinate (F) at (0.62,2.05);
+\coordinate (E) at (2.38,1.78);
+\coordinate (G) at (3.75,3.15);
+\draw (A) -- (B) -- (C) -- (A);
+\draw (B) -- (E);
+\draw (C) -- (F);
+\draw[dashed] (F) -- (G);
+\draw[dashed] (G) -- (C);
+\draw[dashed] (E) -- (G);
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (F) {$F$};
+\node[right=3pt,inner sep=1pt] at (E) {$E$};
+\node[above right] at (G) {$G$};
+\end{tikzpicture}

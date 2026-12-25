@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+% horizontal-ish plane (equatorial plane)
+\draw (-2.5,0) -- (2.6,0) -- (3.4,1.65) -- (-1.7,1.65) -- cycle;
+\node[anchor=west] at (3.35,0.8) {赤道平面};
+% vertical tilted orbital plane N (diamond)
+\draw (0.55,4.5) -- (2.35,2.35) -- (0.45,-1.55) -- (-1.35,0.6) -- cycle;
+\node[below] at (0.1,-1.55) {轨道平面};
+\node at (1.35,3.85) {$N$};
+% orbit ellipse inside plane N: center O=(0.5,1.6)
+\draw[rotate around={-48:(0.5,1.6)}] (0.5,1.6) ellipse (0.85 and 2.05);
+\fill (0.5,1.6) circle (0.05);
+\node[below left,inner sep=1pt] at (0.48,1.55) {$O$};
+\fill (1.42,2.1) circle (0.045);
+\node[right] at (1.46,2.12) {$Q$};
+\draw[->] (0.5,1.6) -- (1.38,2.05);
+\fill (1.58,1.78) circle (0.045);
+\node[right] at (1.62,1.75) {$P$};
+\draw[->] (0.5,1.6) -- (1.35,2.32);
+\node[right] at (1.35,2.55) {$v$};
+\draw[dashed] (-1.3,0.75) -- (2.5,2.55);
+% inset box bottom right for cannonball plane N1
+\begin{scope}[shift={(4.1,-2.35)}]
+\draw (0,0) rectangle (4.1,2.3);
+\node at (3.55,1.95) {$N_1$};
+\draw (0,0) .. controls (0.8,1.9) and (2.2,2.3) .. (3.65,0);
+\draw[->] (0.15,0.25) -- (0.42,0.85);
+\draw[->] (0.95,1.28) -- (0.95,0.72);
+\draw[->] (2.0,1.55) -- (2.0,0.95);
+\draw[->] (3.0,1.25) -- (3.0,0.7);
+\node[above left,inner sep=1pt] at (0.45,0.95) {$Q_1$};
+\node[below left] at (0,0) {$P_1$};
+\end{scope}
+\end{tikzpicture}

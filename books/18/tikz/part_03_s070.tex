@@ -1,0 +1,21 @@
+\begin{tikzpicture}[line width=0.85pt, line cap=round, line join=round, >={Stealth[length=2.3mm,width=1.8mm]}, font=\fontsize{10.5}{12.90}\selectfont]
+\begin{scope}[scale=0.7346]
+\coordinate (FL) at (0,0);
+\coordinate (FR) at (7,0);
+\coordinate (BR) at (8.4,1.25);
+\coordinate (BL) at (1.4,1.25);
+\draw (FL) -- (FR) -- (BR) -- (BL) -- cycle;
+\node[anchor=center] at (6.7,0.32) {$\alpha$};
+\coordinate (A) at (1.4,0.5);
+\coordinate (B) at (3.4,1.95);
+\coordinate (C) at (5.7,2);
+\coordinate (D) at (6.7,3.6);
+\draw[shorten >=2pt, ->] (A) -- (B);
+\draw[shorten >=2pt, ->] (B) -- (C);
+\draw[shorten >=2pt, ->] (C) -- (D);
+\node[anchor=east] at (1.2,0.25) {$A$};
+\node[anchor=south] at (3.4,2.25) {$B$};
+\node[anchor=north] at (5.7,1.65) {$C$};
+\node[anchor=west] at (6.95,3.7) {$D$};
+\end{scope}
+\end{tikzpicture}

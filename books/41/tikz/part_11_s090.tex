@@ -1,0 +1,48 @@
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\begin{scope}[shift={(0,4.2)}]
+\draw[very thick] (0.000,0.000) -- (1.400,0.000);
+\draw[very thick] (0.000,0.000) -- (-0.675,1.169);
+\draw[very thick] (0.000,0.000) -- (-0.675,-1.169);
+\draw[very thick] (1.400,0.000) -- (2.075,1.169);
+\draw[very thick] (1.400,0.000) -- (2.075,-1.169);
+\fill (-0.675,1.169) circle (0.055); \node at (-0.975,1.289) {$A_1$};
+\fill (-0.675,-1.169) circle (0.055); \node at (-0.975,-1.289) {$A_2$};
+\fill (2.075,1.169) circle (0.055); \node at (2.375,1.289) {$A_3$};
+\fill (2.075,-1.169) circle (0.055); \node at (2.375,-1.289) {$A_4$};
+\node[below,fill=white,inner sep=0.5pt] at (0.05,-0.04) {$O_1$}; \node[below,fill=white,inner sep=0.5pt] at (1.35,-0.04) {$O_2$};
+\node at (0.7,-1.65) {(1)};
+\end{scope}
+\begin{scope}[shift={(5.2,4.2)}]
+\draw[very thick] (-0.000,0.000) -- (-0.000,1.400);
+\draw[very thick] (-0.000,0.000) -- (-1.169,-0.675);
+\draw[very thick] (-0.000,0.000) -- (1.169,-0.675);
+\draw[very thick] (-0.000,1.400) -- (-1.169,2.075);
+\draw[very thick] (-0.000,1.400) -- (1.169,2.075);
+\fill (-1.169,-0.675) circle (0.055); \node at (-1.481,-0.845) {$A_1$};
+\fill (1.169,-0.675) circle (0.055); \node at (1.481,-0.845) {$A_2$};
+\fill (-1.169,2.075) circle (0.055); \node at (-1.346,2.371) {$A_3$};
+\fill (1.169,2.075) circle (0.055); \node at (1.346,2.371) {$A_4$};
+\node[left,fill=white,inner sep=0.5pt] at (-0.05,0.0) {$O_1$}; \node[right,fill=white,inner sep=0.5pt] at (0.05,1.4) {$O_2$};
+\node at (0,-1.65) {(2)};
+\end{scope}
+\begin{scope}[shift={(0,0)}]
+\draw[very thick] (0.000,0.350) -- (-1.256,1.075);
+\draw[very thick] (0.000,0.350) -- (1.256,1.075);
+\draw[very thick] (0.000,0.350) -- (-0.000,-1.000);
+\draw[very thick] (-0.000,-1.000) -- (-1.150,-1.100);
+\fill (-1.256,1.075) circle (0.055); \node at (-1.576,1.175) {$A_1$};
+\fill (1.256,1.075) circle (0.055); \node at (1.576,1.175) {$A_2$};
+\fill (-0.000,-1.000) circle (0.055); \node at (0.320,-1.000) {$A_3$};
+\fill (-1.150,-1.100) circle (0.055); \node at (-1.450,-1.250) {$A_4$};
+\node[above right] at (0.06,0.35) {$O$};
+\node at (0,-1.65) {(3)};
+\end{scope}
+\begin{scope}[shift={(5.2,0)}]
+\draw[very thick] (-1.55,0.55) -- (-0.5,0.1) -- (0.55,0.35) -- (1.55,-0.1);
+\fill (-1.550,0.550) circle (0.055); \node at (-1.750,0.830) {$A_1$};
+\fill (-0.500,0.100) circle (0.055); \node at (-0.500,-0.200) {$A_2$};
+\fill (0.550,0.350) circle (0.055); \node at (0.550,0.630) {$A_3$};
+\fill (1.550,-0.100) circle (0.055); \node at (1.750,-0.380) {$A_4$};
+\node at (0,-1.65) {(4)};
+\end{scope}
+\end{tikzpicture}

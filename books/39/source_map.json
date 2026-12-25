@@ -1,0 +1,266 @@
+{
+  "book_id": "39",
+  "title": "人造卫星轨道的分析和计算",
+  "old_scan_id": "38",
+  "original_scan_filename": "38、人造卫星轨道的分析和计算 余文鮆.pdf",
+  "local_original_pdf": "original_pdfs/39.pdf",
+  "sha256": "27f6beb15193e60835ff6263aa1df3c8faaca82cb9a0564ad48bb5f728f818ee",
+  "source_pdf_pages": 80,
+  "body_start_pdf_page": 5,
+  "toc_pdf_pages": [
+    4,
+    43
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "part_01": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 24
+    },
+    "part_02": {
+      "start_pdf_page": 25,
+      "end_pdf_page": 44
+    },
+    "part_03": {
+      "start_pdf_page": 45,
+      "end_pdf_page": 62
+    },
+    "part_04": {
+      "start_pdf_page": 63,
+      "end_pdf_page": 80
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0005_554_363.png": {
+      "source_pdf_page": 5,
+      "bbox_per_mille": [
+        553.6,
+        362.9,
+        901.1,
+        655.4
+      ]
+    },
+    "loc_p0006_115_310.png": {
+      "source_pdf_page": 6,
+      "bbox_per_mille": [
+        114.7,
+        309.8,
+        808.9,
+        535.4
+      ]
+    },
+    "loc_p0006_182_096.png": {
+      "source_pdf_page": 6,
+      "bbox_per_mille": [
+        181.9,
+        96.2,
+        748.2,
+        268.4
+      ]
+    },
+    "loc_p0007_576_171.png": {
+      "source_pdf_page": 7,
+      "bbox_per_mille": [
+        576.2,
+        170.9,
+        893.3,
+        494.3
+      ]
+    },
+    "loc_p0009_216_084.png": {
+      "source_pdf_page": 9,
+      "bbox_per_mille": [
+        215.5,
+        83.7,
+        840.6,
+        363.7
+      ]
+    },
+    "loc_p0010_115_477.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        115.2,
+        477.3,
+        842.8,
+        777.1
+      ]
+    },
+    "loc_p0012_313_184.png": {
+      "source_pdf_page": 12,
+      "bbox_per_mille": [
+        312.9,
+        184.0,
+        613.3,
+        247.3
+      ]
+    },
+    "loc_p0015_301_275.png": {
+      "source_pdf_page": 15,
+      "bbox_per_mille": [
+        301.3,
+        274.9,
+        785.3,
+        506.0
+      ]
+    },
+    "loc_p0016_088_543.png": {
+      "source_pdf_page": 16,
+      "bbox_per_mille": [
+        88.1,
+        542.5,
+        829.7,
+        873.2
+      ]
+    },
+    "loc_p0018_210_658.png": {
+      "source_pdf_page": 18,
+      "bbox_per_mille": [
+        209.9,
+        657.7,
+        692.5,
+        884.0
+      ]
+    },
+    "loc_p0018_456_159.png": {
+      "source_pdf_page": 18
+    },
+    "loc_p0021_178_475.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        178.0,
+        475.4,
+        541.0,
+        713.5
+      ]
+    },
+    "loc_p0021_568_471.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        567.6,
+        470.9,
+        889.9,
+        707.2
+      ]
+    },
+    "loc_p0025_550_418.png": {
+      "source_pdf_page": 25,
+      "bbox_per_mille": [
+        550.5,
+        417.5,
+        872.4,
+        560.7
+      ]
+    },
+    "loc_p0028_098_505.png": {
+      "source_pdf_page": 28,
+      "bbox_per_mille": [
+        97.9,
+        505.4,
+        474.0,
+        618.2
+      ]
+    },
+    "loc_p0040_148_640.png": {
+      "source_pdf_page": 40,
+      "bbox_per_mille": [
+        148.1,
+        640.1,
+        437.3,
+        889.1
+      ]
+    },
+    "loc_p0040_474_664.png": {
+      "source_pdf_page": 40,
+      "bbox_per_mille": [
+        473.7,
+        664.3,
+        833.7,
+        870.0
+      ]
+    },
+    "loc_p0042_109_090.png": {
+      "source_pdf_page": 42,
+      "bbox_per_mille": [
+        109.0,
+        90.3,
+        435.1,
+        337.7
+      ]
+    },
+    "loc_p0043_569_540.png": {
+      "source_pdf_page": 43,
+      "bbox_per_mille": [
+        568.8,
+        540.5,
+        897.9,
+        755.6
+      ]
+    },
+    "loc_p0046_152_344.png": {
+      "source_pdf_page": 46,
+      "bbox_per_mille": [
+        152.1,
+        344.3,
+        756.8,
+        556.0
+      ]
+    },
+    "loc_p0048_101_290.png": {
+      "source_pdf_page": 48,
+      "bbox_per_mille": [
+        100.8,
+        289.9,
+        407.1,
+        500.7
+      ]
+    },
+    "loc_p0049_538_638.png": {
+      "source_pdf_page": 49,
+      "bbox_per_mille": [
+        537.6,
+        638.5,
+        899.8,
+        888.7
+      ]
+    },
+    "loc_p0052_115_361.png": {
+      "source_pdf_page": 52,
+      "bbox_per_mille": [
+        115.0,
+        361.1,
+        421.2,
+        674.0
+      ]
+    },
+    "loc_p0061_187_619.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        187.1,
+        619.1,
+        512.7,
+        866.6
+      ]
+    },
+    "loc_p0061_534_613.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        533.5,
+        613.0,
+        902.7,
+        866.4
+      ]
+    },
+    "part01_p018_fig33.png": {
+      "source_pdf_page": null
+    },
+    "part01_p023_fig4344.png": {
+      "source_pdf_page": null
+    },
+    "part04_p063_figI1.png": {
+      "source_pdf_page": null
+    }
+  }
+}

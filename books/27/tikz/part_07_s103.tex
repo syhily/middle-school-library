@@ -1,0 +1,22 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.32cm,y=0.32cm,every node/.style={inner sep=1.2pt,font=\fontsize{10.5}{12}\selectfont}]
+\fill[pattern=north east lines] plot[domain=0:2,smooth] (\x,{\x*\x}) -- (0,2) -- cycle;
+\fill[white] (-1,1) circle[radius=1];
+\draw[thick] (-1,1) circle[radius=4.2426];
+\draw[thick] (-1,1) circle[radius=1];
+\draw[thick] plot[domain=0:2,smooth] (\x,{\x*\x});
+\draw[thick] (-0.45,1.55) -- (2.15,4.15);
+\draw[thick] (-1.25,-0.5) -- (1.15,4.3);
+\draw[thick] (-0.55,-2.1) -- (2.5,4.0);
+\draw[->] (-5.7,0) -- (4.6,0) node[below right] {$x$};
+\draw[->] (0,-3.9) -- (0,5.9) node[above left] {$y$};
+\fill (-1,1) circle[radius=0.8pt];
+\node at (-1.35,1.25) {$M$};
+\node[anchor=west] at (2.1,4.18) {$A(2,4)$};
+\node[anchor=west,fill=white] at (1.2,0.9) {$C(1,1)$};
+\node[fill=white] at (0.28,1.92) {$B$};
+\node[fill=white] at (0.28,0.85) {$D$};
+\node[left] at (-0.1,2.2) {$2$};
+\node[anchor=north] at (-1.15,-0.08) {$-1$};
+\node[anchor=west] at (0.12,-1.12) {$-1$};
+\node[anchor=north] at (-0.26,-0.15) {$O$};
+\end{tikzpicture}

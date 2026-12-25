@@ -1,0 +1,23 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,
+ bx/.style={draw,line width=0.7pt,align=left,inner sep=3pt,font=\scriptsize},
+ bc/.style={bx,align=center}, arr/.style={->,line width=0.7pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white},
+ lw/.style={line width=0.7pt}]
+\node[bc,text width=35mm] (b1) at (0,0) {开始：对 $G$ 的边重新编号，使：\\$l(e_1)\le l(e_2)\le\cdots\le l(e_m)$};
+\node[bx,text width=34mm,below=2.2mm of b1] (b2) {令支撑子图的边集合 $\bar{E}=\phi$，\\令 \qquad $i=1$};
+\node[bc,minimum width=35mm,below=2.2mm of b2] (b3) {$e_i$ 加到 $\bar{E}$ 中去是否形成圈？};
+\node[bx,right=3mm of b3] (r) {令 $i=i+1$};
+\node[bc,minimum width=35mm,below=2.2mm of b3] (b4) {把 $e_i$ 加到 $\bar{E}$ 中去};
+\node[bc,minimum width=35mm,below=2.2mm of b4] (b5) {$\bar{E}$ 中的边数是否等于 $n-1$};
+\node[bc,minimum width=35mm,below=2.2mm of b5] (b6) {计算结束};
+\node[bx,left=3mm of b4] (l) {令 $i=i+1$};
+\draw[arr] (b1)--(b2); \draw[arr] (b2)--(b3);
+\draw[arr] (b3.east) -- node[lb,above]{是} (r.west);
+\draw[lw] (r.north) -- ($(r.north)+(0,3mm)$) -- ($(b3.north)+(8mm,3mm)$);
+\draw[arr] ($(b3.north)+(8mm,3mm)$) -- ($(b3.north)+(8mm,0)$);
+\draw[arr] (b3)--node[lb,right]{否} (b4);
+\draw[arr] (b4)--(b5); \draw[arr] (b5)--node[lb,right]{是} (b6);
+\draw[lw] (b5.west) -- (l.south |- b5.west); \node[lb,above] at ($(b5.west)!0.5!(l.south |- b5.west)$) {否};
+\draw[arr] (l.south |- b5.west) -- (l.south);
+\draw[lw] (l.north) -- (b3.west -| l.north);
+\draw[arr] (b3.west -| l.north) -- (b3.west);
+\end{tikzpicture}

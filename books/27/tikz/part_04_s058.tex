@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=0.55cm, y=0.55cm, line cap=round, line join=round, line width=0.85pt]
+\coordinate (Ap) at (1.850,4.325);
+\coordinate (Bp) at (-5.844,-2.600);
+\coordinate (Cp) at (6.467,-2.600);
+\coordinate (A) at (2.000,1.800);
+\coordinate (B) at (0.000,0.000);
+\coordinate (C) at (3.200,0.000);
+\coordinate (Dp) at (1.733,-2.600);
+\coordinate (Pp) at (1.787,0.600);
+\coordinate (Ep) at (3.533,1.800);
+\coordinate (P) at (1.984,0.832);
+\coordinate (Fp) at (-0.529,2.184);
+\draw[line width=0.9pt] (Ap) -- (Bp) -- (Cp) -- cycle;
+\draw[line width=0.9pt] (A) -- (B) -- (C) -- cycle;
+\draw (Ap) -- (Dp);
+\draw (Cp) -- (Fp);
+\draw (Pp) -- (Ep);
+\draw (A) -- (P);
+\draw (C) -- (P);
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=south] at (1.900,4.450) {$A'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=north east] at (-5.90,-2.65) {$B'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=north west] at (6.52,-2.65) {$C'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=north] at (1.733,-2.70) {$D'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=west] at (3.80,1.86) {$E'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=south east] at (-0.80,2.55) {$F'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=south] at (2.00,1.90) {$A$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=north east] at (-0.08,-0.12) {$B$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1.2pt, anchor=north west] at (3.28,-0.12) {$C$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1pt, fill=white] at (1.25,0.38) {$P'$};
+\node[font=\fontsize{11}{13.2}\selectfont, inner sep=1pt, fill=white] at (2.12,0.30) {$P$};
+\end{tikzpicture}

@@ -1,0 +1,147 @@
+{
+  "book_id": "31",
+  "title": "从单位根谈起",
+  "old_scan_id": "30",
+  "original_scan_filename": "30、从单位根谈起 蒋声.pdf",
+  "local_original_pdf": "original_pdfs/31.pdf",
+  "sha256": "4c9ef1eb41a5cd3c305d9f1bedcd8222e102a70528f3c8c2e6d640459daee692",
+  "source_pdf_pages": 70,
+  "body_start_pdf_page": 4,
+  "toc_pdf_pages": [
+    3,
+    6,
+    11,
+    13
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 3
+    },
+    "part_01": {
+      "start_pdf_page": 4,
+      "end_pdf_page": 25
+    },
+    "part_02": {
+      "start_pdf_page": 26,
+      "end_pdf_page": 49
+    },
+    "part_03": {
+      "start_pdf_page": 50,
+      "end_pdf_page": 70
+    }
+  },
+  "referenced_figures_source": {
+    "loc_p0036_257_695.png": {
+      "source_pdf_page": 36
+    },
+    "loc_p0068_290_622.png": {
+      "source_pdf_page": 68
+    },
+    "p0035_154_621.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        154,
+        621,
+        436,
+        794
+      ]
+    },
+    "p0035_556_623.png": {
+      "source_pdf_page": 35,
+      "bbox_per_mille": [
+        556,
+        623,
+        833,
+        796
+      ]
+    },
+    "p0037_176_217.png": {
+      "source_pdf_page": 37,
+      "bbox_per_mille": [
+        176,
+        217,
+        453,
+        375
+      ]
+    },
+    "p0037_569_217.png": {
+      "source_pdf_page": 37,
+      "bbox_per_mille": [
+        569,
+        217,
+        842,
+        375
+      ]
+    },
+    "p0038_206_583.png": {
+      "source_pdf_page": 38,
+      "bbox_per_mille": [
+        206,
+        583,
+        484,
+        767
+      ]
+    },
+    "p0038_549_541.png": {
+      "source_pdf_page": 38,
+      "bbox_per_mille": [
+        549,
+        541,
+        887,
+        785
+      ]
+    },
+    "p0041_147_589.png": {
+      "source_pdf_page": 41,
+      "bbox_per_mille": [
+        147,
+        589,
+        442,
+        806
+      ]
+    },
+    "p0042_416_598.png": {
+      "source_pdf_page": 42,
+      "bbox_per_mille": [
+        416,
+        598,
+        710,
+        792
+      ]
+    },
+    "p0045_127_098.png": {
+      "source_pdf_page": 45,
+      "bbox_per_mille": [
+        127,
+        98,
+        445,
+        243
+      ]
+    },
+    "p0047_331_483.png": {
+      "source_pdf_page": 47,
+      "bbox_per_mille": [
+        331,
+        483,
+        638,
+        692
+      ]
+    },
+    "part01_p007_fig1_v3.png": {
+      "source_pdf_page": null
+    },
+    "part02_p033_fig2.png": {
+      "source_pdf_page": null
+    },
+    "part02_p040_fig10.png": {
+      "source_pdf_page": null
+    },
+    "part03_p052_fig15.png": {
+      "source_pdf_page": null
+    },
+    "part03_p053_fig16.png": {
+      "source_pdf_page": null
+    }
+  }
+}

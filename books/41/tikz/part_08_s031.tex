@@ -1,0 +1,27 @@
+\begin{tikzpicture}[line cap=round, line join=round, >=latex, every node/.style={font=\small}]
+\draw[thick] (-1.7,3.5) -- (1.7,3.5);
+\draw[fill=white,thick] (-1.7,3.5) circle (0.07);
+\draw[fill=white,thick] (1.7,3.5) circle (0.07);
+\node[below] at (-1.7,3.42) {$0$};
+\node[below] at (1.7,3.42) {$1$};
+\coordinate (P) at (0,3.0);
+\fill (P) circle (0.06); \node[above right] at (P) {$P$};
+\draw[dashed,thin] (P) -- (-3.2,0);
+\draw[dashed,thin] (P) -- (-1.6,0);
+\draw[dashed,thin] (P) -- (0.0,0);
+\draw[dashed,thin] (P) -- (1.6,0);
+\draw[dashed,thin] (P) -- (3.2,0);
+\draw[very thick] (-1.6,1.4) -- (0,2.1) -- (1.6,1.4);
+\fill (-1.800,1.312) circle (0.055);
+\fill (-0.626,1.826) circle (0.055);
+\fill (0.626,1.826) circle (0.055);
+\fill (1.800,1.312) circle (0.055);
+\fill (0,2.1) circle (0.055);
+\draw[thick,->] (-3.9,0) -- (4.2,0);
+\draw[thick,->] (3.9,0) -- (-4.2,0);
+\fill (-3.2,0) circle (0.06);
+\fill (-1.6,0) circle (0.06);
+\fill (0.0,0) circle (0.06);
+\fill (1.6,0) circle (0.06);
+\fill (3.2,0) circle (0.06);
+\end{tikzpicture}

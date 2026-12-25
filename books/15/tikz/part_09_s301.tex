@@ -1,0 +1,12 @@
+\begin{tikzpicture}[line width=0.8pt, line join=round, line cap=round, every node/.style={font=\fontsize{9}{10.5}\selectfont}]
+\draw[line width=0.85pt] (0,0) circle (2.20cm);
+\draw[line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({-1.90*sin(\x)}, {2.20*cos(\x)});
+\draw[dash pattern=on 4.5pt off 2.6pt, line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({-1.30*sin(\x)}, {2.20*cos(\x)});
+\draw[line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({-0.68*sin(\x)}, {2.20*cos(\x)});
+\draw[dash pattern=on 4.5pt off 2.6pt, line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({0.00*sin(\x)}, {2.20*cos(\x)});
+\draw[line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({0.68*sin(\x)}, {2.20*cos(\x)});
+\draw[dash pattern=on 4.5pt off 2.6pt, line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({1.30*sin(\x)}, {2.20*cos(\x)});
+\draw[line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({1.90*sin(\x)}, {2.20*cos(\x)});
+\fill[black] (0,2.20) circle (0.06cm);
+\fill[black] (0,-2.20) circle (0.06cm);
+\end{tikzpicture}

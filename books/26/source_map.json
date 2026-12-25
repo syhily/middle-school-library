@@ -1,0 +1,115 @@
+{
+  "book_id": "26",
+  "title": "抽屉原则及其他",
+  "old_scan_id": "25",
+  "original_scan_filename": "25、抽屉原理及其他 常庚哲.pdf",
+  "local_original_pdf": "original_pdfs/26.pdf",
+  "sha256": "7a842d01e53ab5454e4573b481e2100e1cc2c2f978ef7e185bb688f44fc823c6",
+  "source_pdf_pages": 61,
+  "body_start_pdf_page": 7,
+  "toc_pdf_pages": [
+    6,
+    7,
+    14,
+    15,
+    16,
+    17,
+    24,
+    28,
+    31,
+    32,
+    38,
+    44
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 6
+    },
+    "part_01": {
+      "start_pdf_page": 7,
+      "end_pdf_page": 32
+    },
+    "part_02": {
+      "start_pdf_page": 33,
+      "end_pdf_page": 61
+    }
+  },
+  "referenced_figures_source": {
+    "p0044_109_635.png": {
+      "source_pdf_page": 44,
+      "bbox_per_mille": [
+        109,
+        635,
+        356,
+        831
+      ]
+    },
+    "p0045_610_332.png": {
+      "source_pdf_page": 45,
+      "bbox_per_mille": [
+        610,
+        332,
+        872,
+        507
+      ]
+    },
+    "p0046_109_634.png": {
+      "source_pdf_page": 46,
+      "bbox_per_mille": [
+        109,
+        634,
+        405,
+        836
+      ]
+    },
+    "p0047_623_698.png": {
+      "source_pdf_page": 47,
+      "bbox_per_mille": [
+        623,
+        698,
+        865,
+        850
+      ]
+    },
+    "p0051_326_349.png": {
+      "source_pdf_page": 51,
+      "bbox_per_mille": [
+        326,
+        349,
+        677,
+        433
+      ]
+    },
+    "p0053_673_385.png": {
+      "source_pdf_page": 53,
+      "bbox_per_mille": [
+        673,
+        385,
+        865,
+        513
+      ]
+    },
+    "part01_fig1.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig2.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig3.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig4.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig5.png": {
+      "source_pdf_page": null
+    },
+    "part01_fig6.png": {
+      "source_pdf_page": null
+    },
+    "part02_fig11.png": {
+      "source_pdf_page": null
+    }
+  }
+}

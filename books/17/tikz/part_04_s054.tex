@@ -1,0 +1,29 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.4pt,font=\fontsize{17}{20}\selectfont]
+\coordinate (A) at (2.521,5.217);
+\coordinate (B) at (0.164,1.644);
+\coordinate (C) at (2.055,0.164);
+\coordinate (D) at (6.164,1.726);
+\coordinate (N) at (1.438,3.575);
+\coordinate (G) at (3.13,2.913);
+\coordinate (H) at (1.911,0.957);
+\coordinate (T) at (2.4,1.046);
+\draw (A) -- (B);
+\draw (A) -- (D);
+\draw (A) -- (C);
+\draw (B) -- (C);
+\draw (C) -- (D);
+\draw[dashed] (B) -- (D);
+\draw (C) -- (N);
+\draw[dashed] (N) -- (D);
+\draw[dashed] (C) -- (G);
+\draw[dashed] (D) -- (H);
+\fill (T) circle (0.065);
+\node[inner sep=1.2pt] at (2.571,5.617) {$A$};
+\node[inner sep=1.2pt] at (-0.216,1.644) {$B$};
+\node[inner sep=1.2pt] at (2.055,-0.216) {$C$};
+\node[inner sep=1.2pt] at (6.544,1.726) {$D$};
+\node[inner sep=1.2pt] at (1.088,3.825) {$N$};
+\node[inner sep=1.2pt] at (1.511,1.177) {$H$};
+\node[inner sep=1.2pt] at (3.33,3.263) {$G$};
+\node[inner sep=1.2pt] at (2.72,0.766) {$T$};
+\end{tikzpicture}

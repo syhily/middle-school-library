@@ -1,0 +1,38 @@
+\begin{tikzpicture}[x=7.0615mm, y=7.0615mm, line cap=round, line join=round, >=Stealth, line width=0.55pt, every node/.style={font=\fontsize{9.0bp}{11.5bp}\selectfont, inner sep=1pt}]
+\draw[->] (-0.8,0) -- (3.3,0);
+\draw[->] (0.0,-0.6) -- (0.0,3.2);
+\node[anchor=east, font=\fontsize{8.5bp}{10bp}\selectfont] at (-0.280,3.080) {$p(u,v)$};
+\node[anchor=center] at (-0.180,-0.260) {$O$};
+\node[anchor=west] at (3.350,-0.100) {$u$};
+\draw[line width=0.75pt] plot[smooth, tension=0.75] coordinates {(0.000,2.250) (0.280,1.820) (1.050,1.380) (1.780,1.260) (2.300,1.100) (2.650,1.020)};
+\draw[dashed, line width=0.5pt] (1.050,1.380) -- (1.050,0);
+\fill (1.050,1.380) circle[radius=0.07];
+\draw[dashed, line width=0.5pt] (1.780,1.260) -- (1.780,0);
+\fill (1.780,1.260) circle[radius=0.07];
+\draw[dashed, line width=0.5pt] (2.650,1.020) -- (2.650,0);
+\fill (2.650,1.020) circle[radius=0.07];
+\fill (0.0,2.25) circle[radius=0.075];
+\node[anchor=center] at (1.050,-0.260) {$v$};
+\node[anchor=center] at (2.650,-0.260) {$1$};
+\node[anchor=center, font=\fontsize{7.6bp}{9.5bp}\selectfont] at (2.230,-0.680) {$1-v\sqrt{1-v^{2}}$};
+\node[anchor=center, font=\fontsize{8.4bp}{10bp}\selectfont] at (1.450,-1.500) {(i) $v<1-v\sqrt{1-v^{2}}$};
+\draw[->] (4.4,0) -- (8.8,0);
+\draw[->] (5.2,-0.6) -- (5.2,3.2);
+\node[anchor=east, font=\fontsize{8.5bp}{10bp}\selectfont] at (4.920,3.080) {$p(u,v)$};
+\node[anchor=center] at (5.020,-0.260) {$O$};
+\node[anchor=west] at (8.850,-0.100) {$u$};
+\draw[line width=0.75pt] plot[smooth, tension=0.75] coordinates {(5.200,1.950) (5.550,1.620) (6.350,1.250) (6.800,1.460) (7.250,1.820)};
+\draw[line width=0.75pt] (7.250,1.820) -- (8.150,1.350);
+\draw[dashed, line width=0.5pt] (6.350,1.250) -- (6.350,0);
+\fill (6.350,1.250) circle[radius=0.07];
+\draw[dashed, line width=0.5pt] (7.250,1.820) -- (7.250,0);
+\fill (7.250,1.820) circle[radius=0.07];
+\draw[dashed, line width=0.5pt] (8.150,1.350) -- (8.150,0);
+\fill (8.150,1.350) circle[radius=0.07];
+\fill (5.2,1.95) circle[radius=0.075];
+\node[anchor=center] at (7.250,-0.260) {$v$};
+\node[anchor=center] at (8.150,-0.260) {$1$};
+\node[anchor=center, font=\fontsize{7.6bp}{9.5bp}\selectfont] at (6.900,-0.680) {$1-v\sqrt{1-v^{2}}$};
+\node[anchor=center, font=\fontsize{8.4bp}{10bp}\selectfont] at (6.850,-1.500) {(ii) $v\geqslant1-v\sqrt{1-v^{2}}$};
+\node[anchor=center, font=\fontsize{8.5bp}{10bp}\selectfont] at (4.150,-2.200) {图 12-1};
+\end{tikzpicture}

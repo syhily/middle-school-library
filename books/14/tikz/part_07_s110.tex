@@ -1,0 +1,30 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10}{11.6}\selectfont}]
+\draw (0,0) circle[radius=2.25];
+\coordinate (P) at (-2.108,0.787);
+\coordinate (Q) at (2.108,0.787);
+\coordinate (M) at (0,0.787);
+\coordinate (A) at (-1.672,1.506);
+\coordinate (B) at (2.243,-0.176);
+\coordinate (C) at (0.695,2.14);
+\coordinate (D) at (-1.336,-1.811);
+\coordinate (T') at (-1.599,0.787);
+\coordinate (S') at (1.599,0.788);
+\draw (P) -- (Q);
+\draw (A) -- (B);
+\draw (C) -- (D);
+\draw (A) -- (D);
+\draw (C) -- (B);
+\fill (-1.672,1.506) circle[radius=0.038];
+\fill (2.243,-0.176) circle[radius=0.038];
+\fill (0.695,2.14) circle[radius=0.038];
+\fill (-1.336,-1.811) circle[radius=0.038];
+\node[inner sep=1.2pt,anchor=south] at (-1.792,1.626) {$A$};
+\node[inner sep=1.2pt,anchor=south] at (0.775,2.26) {$C$};
+\node[inner sep=1.2pt,anchor=north] at (-1.456,-1.931) {$D$};
+\node[inner sep=1.2pt,anchor=west] at (2.383,-0.276) {$B$};
+\node[inner sep=1.2pt,anchor=east] at (-2.248,0.787) {$P$};
+\node[inner sep=1.2pt,anchor=west] at (2.248,0.787) {$Q$};
+\node[inner sep=1.2pt,anchor=north] at (0,0.607) {$M$};
+\node[inner sep=1.2pt,anchor=north west] at (-1.439,0.607) {$T'$};
+\node[inner sep=1.2pt,anchor=north east] at (1.499,0.608) {$S'$};
+\end{tikzpicture}

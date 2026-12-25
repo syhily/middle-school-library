@@ -1,0 +1,30 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10.5}{12.18}\selectfont}]
+\draw (0,0) circle[radius=1.7];
+\draw (3.65,-1.85) -- (3.65,4);
+\coordinate (P) at (-1.7,0);
+\coordinate (Q') at (1.7,0);
+\coordinate (O) at (0,0);
+\coordinate (Q) at (3.65,0);
+\coordinate (X) at (3.65,2.75);
+\coordinate (X') at (0.989,1.382);
+\draw[dashed] (P) -- (Q);
+\draw (P) -- (X);
+\draw[dashed] (X') -- (Q');
+\draw[line width=0.64pt] (3.43,0) -- (3.43,0.22) -- (3.65,0.22);
+\draw[line width=0.64pt] (0.812,1.291) -- (0.903,1.113) -- (1.081,1.205);
+\fill (-1.7,0) circle[radius=0.04];
+\fill (1.7,0) circle[radius=0.04];
+\fill (0,0) circle[radius=0.04];
+\fill (3.65,0) circle[radius=0.04];
+\fill (3.65,2.75) circle[radius=0.04];
+\fill (0.989,1.382) circle[radius=0.04];
+\node[inner sep=1.2pt,anchor=east] at (-1.85,0) {$P$};
+\node[inner sep=1.2pt,anchor=north] at (0,-0.16) {$O$};
+\node[inner sep=1.2pt,anchor=north] at (1.84,-0.14) {$Q'$};
+\node[inner sep=1.2pt,anchor=west] at (3.79,-0.04) {$Q$};
+\node[inner sep=1.2pt,anchor=west] at (3.79,2.75) {$X$};
+\node[inner sep=1.2pt,anchor=south] at (0.869,1.522) {$X'$};
+\node[inner sep=1.2pt,anchor=center] at (0.889,0.862) {$\alpha$};
+\node[inner sep=1.2pt,anchor=center] at (3.23,0.42) {$\beta$};
+\node[inner sep=1.2pt,anchor=west] at (3.77,-1.87) {$l$};
+\end{tikzpicture}

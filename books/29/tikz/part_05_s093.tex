@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=0.28mm,y=0.28mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=1.6mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{7.5bp}{8.62bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (12,80) -- (58,80);
+\draw (58,80) -- (58,12);
+\draw (12,80) .. controls (3,58) and (3,34) .. (12,12);
+\draw (12,12) .. controls (24,24) and (46,24) .. (58,12);
+\node[slbl] at (35,84) {$4$};
+\node[slbl] at (62,46) {$2$};
+\node[slbl] at (-1,46) {$3$};
+\node[slbl] at (35,21) {$1$};
+\node[v] at (12,80) [label={[lbl]above left:$w$}] {};
+\node[v] at (58,80) [label={[lbl]above right:$r$}] {};
+\node[v] at (12,12) [label={[lbl]below left:$b$}] {};
+\node[v] at (58,12) [label={[lbl]below right:$y$}] {};
+\begin{scope}[shift={(106,0)}]
+\draw (12,80) -- (12,12);
+\draw (12,80) -- (66,12);
+\draw (12,12) -- (66,12);
+\draw (12,12) .. controls (28,24) and (50,24) .. (66,12);
+\draw (96,88) .. controls (96,112) and (124,110) .. (110,90) .. controls (105,85) and (99,85) .. (96,88);
+\node[slbl] at (7,46) {$2$};
+\node[slbl] at (41,51) {$4$};
+\node[slbl] at (39,7) {$3$};
+\node[slbl] at (39,22) {$1$};
+\node[slbl] at (124,99) {$1$};
+\node[v] at (12,80) [label={[lbl]above left:$w$}] {};
+\node[v] at (12,12) [label={[lbl]below left:$b$}] {};
+\node[v] at (66,12) [label={[lbl]below right:$y$}] {};
+\node[v] at (96,88) [label={[lbl]below left:$r$}] {};
+\end{scope}
+\end{tikzpicture}

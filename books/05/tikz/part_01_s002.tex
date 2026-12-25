@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
+\draw[->] (-14,0) -- (18,0) node[below left=0.5mm] {$x$};
+\draw[->] (0,-10) -- (0,24) node[below left=0.5mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-5:14,samples=60,smooth] (\x,{0.13*(\x-4.5)*(\x-4.5)});
+\fill (4.5,0) circle (0.55);
+\node[below left=0.3mm] at (0,0) {$O$};
+\node[anchor=north,inner sep=1pt] at (5.5,-1.5) {$\left(-\frac{b}{2a},0\right)$};
+\end{tikzpicture}

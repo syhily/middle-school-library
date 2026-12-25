@@ -1,0 +1,563 @@
+% <<<PART_START>>> book=46 part=part_04 pdf=85-102
+
+\[
+\begin{aligned}
+&\leqslant\cos\frac{A}{2}\cos\frac{B}{2}+\cos\frac{B}{2}\cos\frac{C}{2}+\cos\frac{C}{2}\cos\frac{A}{2}\\
+&\leqslant\frac{9}{4}.
+\end{aligned}
+\]
+
+等号对且仅对正 $\triangle ABC$ 成立。
+
+这些美妙珍贵的结果，是合肥工业大学苏化明在 1986 到 1987 年期间发现的。
+
+\zxswsub{3. 边间关系式}
+
+三角形边之间的关系，也有以等式形式出现的，如
+\[
+\frac{1}{ab}+\frac{1}{bc}+\frac{1}{ca}=\frac{2p}{abc}=\frac{1}{2Rr}.
+\]
+但大多以不等式的形式出现。这一类不等式，常可通过正、余弦定理，由角之间的不等式转化而来。比如，应用上节例 7 和正弦定理，立得
+
+\textbf{定理4}\quad 在 $\triangle ABC$ 中，
+\[
+a+b+c\leqslant 3\sqrt{3}R.
+\]
+等号当且仅当 $a=b=c$ 时成立。
+
+【例9】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad ab+bc+ca\geqslant 4\sqrt{3}\Delta;\\
+&(2)\quad a^{2}+b^{2}+c^{2}\geqslant 4\sqrt{3}\Delta;\\
+&(3)\quad \frac{1}{a}+\frac{1}{b}+\frac{1}{c}\geqslant\frac{\sqrt{3}}{R};\\
+&(4)\quad (a+b+c)^{2}\geqslant 12\sqrt{3}\Delta;\\
+&(5)\quad a+b+c\geqslant 6\sqrt{3}r;\\
+&(6)\quad \Delta\geqslant 3\sqrt{3}r^{2}.
+\end{aligned}
+\]
+等号当且仅当 $a=b=c$ 时成立。
+
+由 $(a+b+c)(ab+bc+ca)\geqslant 3\sqrt[3]{abc}\cdot 3\sqrt[3]{a^{2}b^{2}c^{2}}=9\times 4R\Delta$，及定理 4，立得 (1)。但 $a^{2}+b^{2}+c^{2}\geqslant ab+bc+ca$，因此 (2) 成立。(1) 两边除以 $abc$，可化成 (3)。$2(1)+(2)$ 就是 (4)。因 $2\Delta=(a+b+c)r$，由 (4) 即得 (5)。再由 (5) 可得 (6)。读者应沿着这个思路动手作一作。
+
+【例10】在 $\triangle ABC$ 和 $\triangle A_{1}B_{1}C_{1}$ 中，求证
+\[
+\begin{aligned}
+&(1)\quad a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2}\geqslant 16\Delta\Delta_{1},\\
+&(2)\quad \frac{1}{aa_{1}}+\frac{1}{bb_{1}}+\frac{1}{cc_{1}}\geqslant\frac{1}{RR_{1}}.
+\end{aligned}
+\]
+其中 $R_{1}$ 和 $\Delta_{1}$ 分别为 $\triangle A_{1}B_{1}C_{1}$ 的外接圆半径和面积，等号当且仅当两个三角形均为正三角形时成立。
+
+应用例 9(1) 证明中的技巧，有
+\[
+\begin{aligned}
+&(a^{2}a_{1}^{2}+b^{2}b_{1}^{2}+c^{2}c_{1}^{2})(a+b+c)(a_{1}+b_{1}+c_{1})\\
+&\quad\geqslant 3\sqrt[3]{(abca_{1}b_{1}c_{1})^{2}}\cdot 3\sqrt[3]{abc}\cdot 3\sqrt[3]{a_{1}b_{1}c_{1}}\\
+&\quad=3^{3}\cdot 16RR_{1}\Delta\Delta_{1}.
+\end{aligned}
+\]
+应用定理 4 即得 (1)。可类似证明
+\[
+aba_{1}b_{1}+bcb_{1}c_{1}+cac_{1}a_{1}\geqslant 16\Delta\Delta_{1}.
+\]
+于是
+\[
+\begin{aligned}
+\frac{1}{aa_{1}}+\frac{1}{bb_{1}}+\frac{1}{cc_{1}}&=\frac{aba_{1}b_{1}+bcb_{1}c_{1}+cac_{1}a_{1}}{abca_{1}b_{1}c_{1}}\\
+&\geqslant\frac{16\Delta\Delta_{1}}{4R\Delta\cdot 4R_{1}\Delta_{1}}=\frac{1}{RR_{1}}.
+\end{aligned}
+\]
+由此可见，例 10 中两个不等式，其内容和证法，可分别看作例 9(1)、(3) 的推广和延伸。能不能对例 10 进一步推广（到三个或多个三角形）？
+
+关于三角形三边间的关系，我们还有一条重要定理。
+
+\textbf{定理5}\quad 设 $a$、$b$、$c$ 为三角形三边，$F(a,b,c)$ 是三元齐次对称多项式，次数不超过 3，那么
+
+(1) 若 $F(1,1,1)$、$F(1,1,0)$、$F(2,1,1)$ 都非负，则 $F(a,b,c)\geqslant 0$；
+
+(2) 若 $F(1,1,1)>0$，而 $F(1,1,0)$、$F(2,1,1)$ 非负，则 $F(a,b,c)>0$；
+
+(3) 若 $F(1,1,1)=0$，而 $F(1,1,0)>0$、$F(2,1,1)\geqslant 0$，则 $F(a,b,c)\geqslant 0$，等号当且仅当 $a=b=c$ 时成立。
+
+证明是重庆第 23 中学高灵给出的。大体思路是：
+
+定理中说的多项式，每一项都是 3 次（或 2 次、1 次），而且是轮换对称的，它的一般形式是
+\[
+\begin{aligned}
+F(a,b,c)=K(a^{3}+b^{3}+c^{3})&+L(a^{2}b+b^{2}c\\
+&+c^{2}a+ab^{2}+bc^{2}+ca^{2})+Mabc.
+\end{aligned}
+\]
+不妨设 $a$ 为最大边，则可令 $a=x+y+z$，$b=x+y$，$c=y+z$，$x\geqslant 0$，$y>0$，$z\geqslant 0$。当且仅当 $x=z=0$ 时，$a=b=c$。代入上式，整理，得
+\[
+\begin{aligned}
+F(a,b,c)={}&[c_{1}(x+z)(x-z)^{2}+(c_{1}+c_{2})(x^{2}z+xz^{2})]\\
+&+[c_{3}(x-z)^{2}+(2c_{3}+c_{4})xz]y\\
+&+c_{5}(x+z)y^{2}+c_{6}y^{3}.
+\end{aligned}
+\]
+多项式“变量”部分都是非负的，就看系数了。而系数
+\[
+\begin{aligned}
+c_{1}&=F(1,1,0)=2K+2L,\\
+c_{2}&=3K+5L+M,\\
+c_{3}&=\frac{3}{2}c_{1}+c_{2},\\
+c_{4}&=-\frac{1}{2}c_{1}-c_{2}+4c_{6},\\
+c_{5}&=2c_{6},\\
+c_{6}&=F(1,1,1)=3K+6L+M.
+\end{aligned}
+\]
+那么，(1) 当 $F(1,1,0)\geqslant 0$、$F(1,1,1)\geqslant 0$、$F(2,1,1)\geqslant 0$ 时：
+\[
+\begin{aligned}
+c_{1}&\geqslant 0,\qquad c_{6}\geqslant 0,\\
+c_{1}+c_{2}&=\frac{1}{2}F(2,1,1)\geqslant 0,\\
+c_{3}&=\frac{1}{2}c_{1}+(c_{1}+c_{2})\geqslant 0\\
+2c_{3}+c_{4}&=\frac{5}{2}c_{1}+c_{2}+4c_{6}\geqslant 0,\\
+c_{5}&=2c_{6}\geqslant 0.
+\end{aligned}
+\]
+可见 $F(a,b,c)\geqslant 0$。
+
+(2) $F(1,1,1)>0$，则 $c_{6}>0$，由 (1) 的讨论知 $F(a,b,c)\geqslant c_{6}y^{3}>0$（因 $y>0$）。
+
+(3) 可类似地讨论。等号成立的条件请读者自行验证。
+
+定理 5 的好处在于，通过验证 $F(a,b,c)$ 几个特殊值，即可确定它的符号。
+
+【例11】在 $\triangle ABC$ 中，求证：
+\[
+(1)\quad abc\geqslant (-a+b+c)(a-b+c)(a+b-c),
+\]
+
+\[
+\begin{aligned}
+&(2)\quad a(b-c)^{2}+b(c-a)^{2}+c(a-b)^{2}+4abc\\
+&\qquad>a^{3}+b^{3}+c^{3}.
+\end{aligned}
+\]
+对 (1) 或 (2)，取 $F(a,b,c)=\text{左}-\text{右}$，则 $F(a,b,c)$ 是三次齐式，且是轮换对称的。分别用定理 5 的 (1)、(2) 加以验证即可。
+
+读者不妨用定理 5 去验证我们研究过的一些不等式，自能体会出妙趣。
+
+\zxswsub{4. 边角之间的关系}
+
+在三角形边角之间，除正、余弦定理，半角公式，一部分面积公式以外，还存在着大量的等式和不等式关系。证明的途径和技巧很多，但都要涉及本章第 1 节中的基本关系。
+
+【例12】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad a\sin(B-C)+b\sin(C-A)+c\sin(A-B)=0;\\
+&(2)\quad (a-b)^{2}\cos^{2}\frac{C}{2}+(a+b)^{2}\sin^{2}\frac{C}{2}=c^{2}.
+\end{aligned}
+\]
+对 (1)，展开后用正弦定理即可。对 (2)，则要用余弦降幂公式：
+\[
+\begin{aligned}
+\text{左}&=(a-b)^{2}\cdot\frac{1}{2}(1+\cos C)+(a+b)^{2}\cdot\frac{1}{2}(1-\cos C)\\
+&=a^{2}+b^{2}-2ab\cos C=c^{2}.
+\end{aligned}
+\]
+
+【例13】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad (a+b+c)\left(\tg\frac{A}{2}+\tg\frac{B}{2}\right)=2\ctg\frac{C}{2};\\
+&(2)\quad r=4R\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2};\\
+&(3)\quad \frac{\cos A\cos B}{ab}+\frac{\cos B\cos C}{bc}+\frac{\cos C\cos A}{ca}\\
+&\qquad\qquad=\frac{\sin^{2}A}{a^{2}}.
+\end{aligned}
+\]
+(1) 和 (2) 中都含有半角的三角函数，自可用半角公式试一试。对 (3)，似乎与正弦定理有关：
+\[
+\begin{aligned}
+\text{左}&=\frac{1}{4R^{2}}(\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A)\\
+&=\frac{1}{4R^{2}}=\frac{\sin^{2}A}{a^{2}}.
+\end{aligned}
+\]
+这里，我们用到了角间的关系式
+\[
+\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1.
+\]
+它很容易由 $\tg A+\tg B+\tg C=\tg A\tg B\tg C$ 导出（对非直角三角形）；至于直角三角形情况，可直接验证。
+
+【例14】$\triangle ABC$ 的边 $a$、$b$、$c$ 成等差数列，求证：
+\[
+\frac{\sin(A-B)}{\sin A-\sin C}=\frac{3a+c}{4c}.
+\]
+式子不对称，令人怀疑它是否真的成立。如把左边分子展开，再用正、余弦定理消去角，注意到 $a+c=2b$，即知它确实成立。这样的等式还有两个，真的是这样吗？
+
+【例15】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad \ctg A+\ctg B+\ctg C\geqslant R\left(\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\right);\\
+&(2)\quad 2R\left(\frac{1-\cos A}{a}+\frac{1-\cos B}{b}+\frac{1-\cos C}{c}\right)\geqslant\sqrt{3}.
+\end{aligned}
+\]
+要证 (1)，就要把余切用边表示，我们有
+\[
+\ctg A=\frac{\cos A}{\sin A}=\frac{\dfrac{b^{2}+c^{2}-a^{2}}{2bc}}{\dfrac{2\Delta}{bc}}=\frac{b^{2}+c^{2}-a^{2}}{4\Delta}.
+\]
+于是
+\[
+\begin{aligned}
+(1)\ \text{左}&=\frac{a^{2}+b^{2}+c^{2}}{4\Delta}\geqslant\frac{ab+bc+ca}{abc/R}\\
+&=R\left(\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\right).
+\end{aligned}
+\]
+由正弦定理可见，(2) 等价于
+\[
+\tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2}\geqslant\sqrt{3},
+\]
+再由本章定理 3、本例 (1) 及 $\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\geqslant\dfrac{\sqrt{3}}{R}$，知它是成立的。
+
+由以上各例可见，对这种“混合”关系式，用正、余弦定理，化为\zxswerrata{“钝边”或“钝角”}{原书如此，“钝”应为“纯”}关系式，是“自然”的处理方法。
+
+\zxswsub{5. 综合的成功}
+
+面对大量三角形关系式，人们想：能否用统一的方法进行推导呢？苏联人索勒丹和米德曼，致力于此项研究多年，终于获得成功。他们从几个简单的几何关系式出发，以韦达定理、对称多项式为工具，用统一方法得到 200 多个三角形关系式，有常见的，也有从未见过的。本节就来介绍这种方法的梗概。先讲几点预备知识。
+
+\textbf{韦达定理}\quad 三次方程 $ax^{3}+bx^{2}+cx+d=0$（$a\neq 0$）的三根 $x_{1}$、$x_{2}$、$x_{3}$ 与系数之间，有关系：
+\[
+\begin{cases}
+x_{1}+x_{2}+x_{3}=-\dfrac{b}{a},\\[6pt]
+x_{1}x_{2}+x_{2}x_{3}+x_{3}x_{1}=\dfrac{c}{a},\\[6pt]
+x_{1}x_{2}x_{3}=-\dfrac{d}{a}.
+\end{cases}
+\]
+只要将恒等式 $a(x-x_{1})(x-x_{2})(x-x_{3})=ax^{3}+bx^{2}+cx+d$ 左边展开，比较系数即可知。而且，它的逆命题亦真。
+
+韦达定理中涉及的三元多项式
+\[
+\begin{aligned}
+\sigma_{1}&=x_{1}+x_{2}+x_{3},\\
+\sigma_{2}&=x_{1}x_{2}+x_{2}x_{3}+x_{3}x_{1},\\
+\sigma_{3}&=x_{1}x_{2}x_{3}
+\end{aligned}
+\]
+都具有轮换对称的性质，以后称为初级对称多项式。任何三元对称多项式均可由 $\sigma_{1}$、$\sigma_{2}$、$\sigma_{3}$ 表示；反过来，凡可由它们表示的多项式（即可表示为 $\sigma_{1},\sigma_{2},\sigma_{3}$ 的多项式的），也都是对称多项式。如
+\[
+\begin{aligned}
+\sigma_{1}^{2}-2\sigma_{2}&=x_{1}^{2}+x_{2}^{2}+x_{3}^{2},\\
+\sigma_{1}^{3}-3\sigma_{1}\sigma_{2}+3\sigma_{3}&=x_{1}^{3}+x_{2}^{3}+x_{3}^{3},\\
+\sigma_{1}\sigma_{2}-\sigma_{3}&=(x_{1}+x_{2})(x_{2}+x_{3})(x_{3}+x_{1}),\\
+\frac{1}{x_{1}}+\frac{1}{x_{2}}+\frac{1}{x_{3}}&=\frac{\sigma_{2}}{\sigma_{3}},\qquad
+\frac{1}{x_{1}x_{2}}+\frac{1}{x_{2}x_{3}}+\frac{1}{x_{3}x_{1}}=\frac{\sigma_{1}}{\sigma_{3}},
+\end{aligned}
+\]
+
+\[
+\frac{1}{x_{1}^{2}}+\frac{1}{x_{2}^{2}}+\frac{1}{x_{3}^{2}}=\frac{\sigma_{2}^{2}-2\sigma_{1}\sigma_{3}}{\sigma_{3}^{2}}.
+\]
+最后三式表明，对某些非多项式的对称式，也可以通过 $\sigma_{1}$、$\sigma_{2}$、$\sigma_{3}$ 来处理。
+
+一个重要公式。画出 $\triangle ABC$ 内切圆，即可见：
+\[
+p=a+r\ctg\frac{A}{2}=2R\sin A+r\ctg\frac{A}{2}.
+\]
+索勒丹-米德曼方法依赖于如下定理。
+
+\textbf{定理6}\quad 三次方程
+\[
+x^{3}-2px^{2}+(p^{2}+r^{2}+4Rr)x-4pRr=0
+\]
+的三个根，恰为 $\triangle ABC$ 的三边 $a$、$b$、$c$。
+
+这是由于
+\[
+a+b+c=2p=\sigma_{1},
+\]
+\[
+\begin{aligned}
+p^{2}+r^{2}+4Rr&=p^{2}+\frac{p p_{a}p_{b}p_{c}}{p^{2}}+4\cdot\frac{abc}{4\Delta}\cdot\frac{\Delta}{p}\\
+&=ab+bc+ca=\sigma_{2},
+\end{aligned}
+\]
+\[
+4pRr=4p\cdot\frac{abc}{4\Delta}\cdot\frac{\Delta}{p}=abc=\sigma_{3}.
+\]
+
+\textbf{推论}\quad $\triangle ABC$ 可由 $p$、$R$、$r$ 唯一确定。
+
+【例16】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&\sin A\sin B+\sin B\sin C+\sin C\sin A\\
+&\quad=\frac{p^{2}+r^{2}+4Rr}{4R^{2}}.
+\end{aligned}
+\]
+将 $a=2R\sin A$、$b=2R\sin B$、$c=2R\sin C$ 代入表达式 $ab+bc+ca=p^{2}+r^{2}+4Rr$ 即得。这说明上述 $\sigma_{1}$、$\sigma_{2}$、$\sigma_{3}$ 表达式本身，就是三角形中的重要关系式。但方程的应用，才是索勒丹-米德曼方法的精髓。
+
+【例17】在 $\triangle ABC$ 中，求证：
+\[
+\begin{aligned}
+&(1)\quad \cos A+\cos B+\cos C=\frac{R+r}{R};\\
+&(2)\quad \frac{1}{\cos A}+\frac{1}{\cos B}+\frac{1}{\cos C}=\frac{p^{2}+r^{2}-4R^{2}}{p^{2}-(2R+r)^{2}}.
+\end{aligned}
+\]
+将等式
+\[
+\begin{aligned}
+p&=2R\sin A+r\ctg\frac{A}{2}\\
+&=2R\sqrt{(1-\cos A)(1+\cos A)}+\sqrt{\frac{1+\cos A}{1-\cos A}}
+\end{aligned}
+\]
+两边平方、整理，得
+\[
+\begin{aligned}
+&4R^{2}\cos^{3}A-4R(R+r)\cos^{2}A+(p^{2}+r^{2}-4R^{2})\cos A\\
+&\quad+(2R+r)^{2}-p^{2}=0.
+\end{aligned}
+\]
+这说明，$\cos A$（同样，$\cos B$ 和 $\cos C$）是方程
+\[
+\begin{aligned}
+&4R^{2}x^{3}-4R(R+r)x^{2}+(p^{2}+r^{2}-4R^{2})x\\
+&\quad+(2R+r)^{2}-p^{2}=0
+\end{aligned}
+\]
+的根。应用韦达定理，直接得 (1)。注意到 $\dfrac{1}{x_{1}}+\dfrac{1}{x_{2}}+\dfrac{1}{x_{3}}=\dfrac{\sigma_{2}}{\sigma_{3}}$，即得 (2)。
+
+应当指出，定理 6 和例 17 中的方程，“含有”大量三角形关系式。
+
+【例18】在 $\triangle ABC$ 中，有
+\[
+\begin{aligned}
+&(1)\quad (\ctg A+\ctg B)(\ctg B+\ctg C)(\ctg C+\ctg A)\\
+&\qquad\qquad=\frac{2R^{2}}{pr};\\
+&(2)\quad \tg A+\tg B+\tg C=\tg A\tg B\tg C.
+\end{aligned}
+\]
+由于 $\ctg\dfrac{A}{2}=\sqrt{1+\ctg^{2}A}+\ctg A$，则
+\[
+p=\frac{2R}{\sqrt{1+\ctg^{2}A}}+r\sqrt{1+\ctg^{2}A}+r\ctg A.
+\]
+将此式去掉根号，整理，就说明 $\ctg A$（同样，$\ctg B$ 和 $\ctg C$）满足方程
+\[
+2prx^{3}-(p^{2}-r^{2}-4Rr)x^{2}+2prx+(2R+r)^{2}-p^{2}=0.
+\]
+于是，
+\[
+\text{(1) 的左边}=\sigma_{1}\sigma_{2}-\sigma_{3}=\frac{2R^{2}}{pr}.
+\]
+在方程中，命 $x=\dfrac{1}{y}$，得 $y$ 的三次方程，其根为 $\tg A$、$\tg B$、$\tg C$，从而得 (2) 和其他一系列等式。
+
+在第 3 节，我们曾证得 $6\sqrt{3}r\leqslant a+b+c\leqslant 3\sqrt{3}R$，从而得
+\[
+3\sqrt{3}r\leqslant p\leqslant\frac{3\sqrt{3}}{2}R,\qquad R\geqslant 2r.
+\]
+再应用定理 6，就得到关于 $a$、$b$、$c$ 的一系列不等式，如
+\[
+\begin{aligned}
+36r^{2}&\leqslant ab+bc+ca\leqslant a^{2}+b^{2}+c^{2}\leqslant 9R^{2},\\
+24\sqrt{3}r^{3}&\leqslant abc\leqslant 3\sqrt{3}R^{3},\\
+\frac{\sqrt{3}}{R}&\leqslant\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\leqslant\frac{\sqrt{3}R}{4r}.
+\end{aligned}
+\]
+将正弦定理应用于上述不等式，又可得一系列正弦不等式，如
+\[
+\frac{9r^{2}}{R^{2}}\leqslant\sin^{2}A+\sin^{2}B+\sin^{2}C\leqslant\frac{9}{4}.
+\]
+将 $R\geqslant 2r$ 用于 $\cos A+\cos B+\cos C=\dfrac{R+r}{R}$，得
+\[
+\frac{3r}{R}\leqslant\cos A+\cos B+\cos C\leqslant\frac{3}{2}.
+\]
+将 $3\sqrt{3}r\leqslant p\leqslant\dfrac{3\sqrt{3}}{2}R$，$R\geqslant 2r$ 用于其他余弦不等式，又得
+\[
+\begin{aligned}
+\frac{7r-2R}{2R}&\leqslant\cos A\cos B+\cos B\cos C+\cos C\cos A\\
+&\leqslant\frac{3}{4},\\
+\frac{9r}{4R}-1&\leqslant\cos A\cos B\cos C\leqslant\frac{1}{8},\\
+\frac{3}{4}&\leqslant\cos^{2}A+\cos^{2}B+\cos^{2}C\leqslant\frac{3(R+r)^{2}}{R^{2}},
+\end{aligned}
+\]
+等等。
+
+\zxswsub{练习4}
+
+在 $\triangle ABC$ 中，求证下列恒等式或不等式成立：
+
+1.
+\[
+\begin{aligned}
+(1)\quad &\sin A+\sin B-\sin C=4\sin\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2};\\
+(2)\quad &\sin 2A+\sin 2B-\sin 2C=4\cos A\cos B\sin C.\\
+(3)\quad &\cos A+\cos B-\cos C+1=4\cos\frac{A}{2}\cos\frac{B}{2}\sin\frac{C}{2};\\
+(4)\quad &\cos 2A+\cos 2B-\cos 2C-1=-4\sin A\sin B\cos C.
+\end{aligned}
+\]
+对上列各式，请考虑能否加以推广。
+
+2.
+\[
+\begin{aligned}
+(1)\quad &\sin^{2}A+\sin^{2}B+\sin^{2}C=2+2\cos A\cos B\cos C;\\
+(2)\quad &\sin^{3}A+\sin^{3}B+\sin^{3}C\\
+&\quad=3\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}+\cos\frac{3A}{2}\cos\frac{3B}{2}\cos\frac{3C}{2}.\\
+(3)\quad &\cos^{2}A+\cos^{2}B+\cos^{2}C=1-2\cos A\cos B\cos C;\\
+(4)\quad &\cos^{3}A+\cos^{3}B+\cos^{3}C\\
+&\quad=1+3\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}-\sin\frac{3A}{2}\sin\frac{3B}{2}\sin\frac{3C}{2}.\\
+(5)\quad &\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}=1-2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2};\\
+(6)\quad &\sin^{2}2A+\sin^{2}2B+\sin^{2}2C=2-2\cos 2A\cos 2B\cos 2C.
+\end{aligned}
+\]
+试问有一般规律吗？
+
+3.
+\[
+\begin{aligned}
+(1)\quad &(a+b)\cos C+(b+c)\cos A+(c+a)\cos B=2p.\\
+(2)\quad &a^{2}+b^{2}+c^{2}=2(bc\cos A+ca\cos B+ab\cos C)\\
+&\quad=8R^{2}(1+\cos A\cos B\cos C).\\
+(3)\quad &a(b^{2}+c^{2})\cos A+b(c^{2}+a^{2})\cos B\\
+&\quad+c(a^{2}+b^{2})\cos C=3abc.\\
+(4)\quad &4\left(bc\cos^{2}\frac{A}{2}+ca\cos^{2}\frac{B}{2}+ab\cos^{2}\frac{C}{2}\right)=(a+b+c)^{2}.\\
+(5)\quad &a\sin\frac{A}{2}\sin\frac{B-C}{2}+b\sin\frac{B}{2}\sin\frac{C-A}{2}\\
+&\quad+c\sin\frac{C}{2}\sin\frac{A-B}{2}=0.\\
+(6)\quad &a^{2}b^{2}c^{2}(\sin 2A+\sin 2B+\sin 2C)=32\Delta^{3}.
+\end{aligned}
+\]
+
+4.
+\[
+\frac{\pi}{3}\leqslant\frac{aA+bB+cC}{a+b+c}<\frac{\pi}{2}.
+\]
+
+5.
+\[
+\begin{aligned}
+(1)\quad &\tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2}
+=\frac{1+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}}{\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}.\\
+(2)\quad &\ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}.
+\end{aligned}
+\]
+
+(3) $\ctg mA\ctg mB+\ctg mB\ctg mC+\ctg mC\ctg mA=1$（其中 $m\in\mathbf{N}$）。
+
+(4)
+\[
+\begin{aligned}
+\frac{\tg A}{\tg B}&+\frac{\tg B}{\tg C}+\frac{\tg C}{\tg A}+\frac{\tg A}{\tg C}+\frac{\tg C}{\tg B}\\
+&+\frac{\tg B}{\tg A}=\sec A\sec B\sec C-2.
+\end{aligned}
+\]
+
+6. $\ctg A+\dfrac{\sin A}{\sin B\sin C}$ 是轮换对称式。
+
+7.
+\[
+\frac{\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}}{1+\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}}>\pi.
+\]
+
+8. (1) $\sin\dfrac{A}{2}\leqslant\dfrac{a}{2\sqrt{bc}}$。
+
+(2) 用 (1) 证：$\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}\leqslant\dfrac{1}{8}$。
+
+9. (1) $\sin^{2}A+\sin^{2}B+\sin^{2}C\leqslant\dfrac{9}{4}$。
+
+(2) 用 (1) 证明：
+
+① $a^{2}+b^{2}+c^{2}\leqslant 9R^{2}$；
+
+② $ab+bc+ca\leqslant 9R^{2}$；
+
+③ $a+b+c\leqslant 3\sqrt{3}R$；
+
+④ $\sin A+\sin B+\sin C\leqslant\dfrac{3\sqrt{3}}{2}$。
+
+10. 用定理 4，证明：
+\[
+\begin{aligned}
+&(1)\quad abc\leqslant\sqrt{3}R^{3}.\\
+&(2)\quad \sin A\sin B\sin C\leqslant\frac{3\sqrt{3}}{8}.\\
+&(3)\quad \frac{1}{a}+\frac{1}{b}+\frac{1}{c}\geqslant\frac{\sqrt{3}}{R}.\\
+&(4)\quad \frac{1}{\sin A}+\frac{1}{\sin B}+\frac{1}{\sin C}\geqslant 2\sqrt{3}.
+\end{aligned}
+\]
+
+11.
+\[
+\begin{aligned}
+&(1)\quad \frac{1}{a^{2}}+\frac{1}{b^{2}}+\frac{1}{c^{2}}\geqslant\frac{1}{R^{2}}.\\
+&(2)\quad \frac{1}{\sin^{2}A}+\frac{1}{\sin^{2}B}+\frac{1}{\sin^{2}C}\geqslant 4.\\
+&(3)\quad \frac{1}{ab}+\frac{1}{bc}+\frac{1}{ca}\geqslant\frac{1}{R^{2}}.\\
+&(4)\quad \frac{1}{\sin A\sin B}+\frac{1}{\sin B\sin C}+\frac{1}{\sin C\sin A}\geqslant 4.
+\end{aligned}
+\]
+
+12. (1) $\dfrac{1}{a^{4}}+\dfrac{1}{b^{4}}+\dfrac{1}{c^{4}}\geqslant\dfrac{1}{3R^{4}}$。
+
+(2) $a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}\geqslant 16\Delta^{2}$。
+
+13. 用 $\sigma_{1}=a+b+c$、$\sigma_{2}=ab+bc+ca$ 表示：
+
+(1) $\dfrac{1}{a^{3}}+\dfrac{1}{b^{3}}+\dfrac{1}{c^{3}}$。
+
+(2) $a^{4}+b^{4}+c^{4}$。
+
+(3) $a^{3}+b^{3}+c^{3}-3abc$。
+
+(4) $p p_{a}p_{b}p_{c}$。
+
+14.
+\[
+\begin{aligned}
+&(1)\quad \cos A\cos B+\cos B\cos C+\cos C\cos A=\frac{p^{2}+r^{2}-4R^{2}}{4R}.\\
+&(2)\quad \cos A\cos B\cos C=\frac{p^{2}-(2R+r)^{2}}{4R^{2}}.\\
+&(3)\quad \cos^{2}A+\cos^{2}B+\cos^{2}C=\frac{6R^{2}+r^{2}+4Rr-p^{2}}{2R^{2}}.
+\end{aligned}
+\]
+
+15.
+\[
+\begin{aligned}
+&(1)\quad \ctg A+\ctg B+\ctg C\leqslant\frac{9}{8}\csc A\csc B\csc C.\\
+&(2)\quad (b^{2}-c^{2})\ctg A+(c^{2}-a^{2})\ctg B+(a^{2}-b^{2})\ctg C=0.\\
+&(3)\quad (\sin A+\sin B+\sin C)(\ctg A+\ctg B+\ctg C)\\
+&\qquad=\frac{1}{2}(a^{2}+b^{2}+c^{2})\left(\frac{1}{ab}+\frac{1}{bc}+\frac{1}{ca}\right).
+\end{aligned}
+\]
+
+16. 设 $\triangle ABC$ 各角正弦的积为 $s$，各角余弦的积为 $c$，则各角的正切的积是方程
+\[
+cx^{3}-sx^{2}+(1+c)x-s=0
+\]
+的根。由它可导出什么关系式？
+
+17. 在 $\triangle ABC$ 中，求证
+\[
+(1)\quad D_{1}=\begin{vmatrix}
+\sin^{2}A & \ctg A & 1\\
+\sin^{2}B & \ctg B & 1\\
+\sin^{2}C & \ctg C & 1
+\end{vmatrix}=0.
+\]
+\[
+(2)\quad D_{2}=\begin{vmatrix}
+a & \sin^{2}\dfrac{A}{2} & \cos^{2}\dfrac{A}{2}\\
+b & \sin^{2}\dfrac{B}{2} & \cos^{2}\dfrac{B}{2}\\
+c & \sin^{2}\dfrac{C}{2} & \cos^{2}\dfrac{C}{2}
+\end{vmatrix}=\frac{(a+b+c)(b-c)(c-a)(a-b)}{2abc}.
+\]
+\[
+(3)\quad D_{3}=\begin{vmatrix}
+1 & \cos A & \dfrac{a}{p_{a}}\\
+1 & \cos B & \dfrac{b}{p_{b}}\\
+1 & \cos C & \dfrac{c}{p_{c}}
+\end{vmatrix}=0.
+\]
+\[
+(4)\quad D_{4}\begin{vmatrix}
+a & a^{2} & \cos^{2}\dfrac{A}{2}\\
+b & b^{2} & \cos^{2}\dfrac{B}{2}\\
+c & c^{2} & \cos^{2}\dfrac{C}{2}
+\end{vmatrix}=0.
+\]
+
+18. 在 $\triangle ABC$ 中，求证：
+\[
+\sin A+\sin B+\sin C\geqslant\sin 2A+\sin 2B+\sin 2C.
+\]
+
+% <<<PART_END>>>

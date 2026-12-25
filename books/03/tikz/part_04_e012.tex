@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{14.5}{17.4}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (0,0) circle (2.9);
+\draw[m] (2.607,-1.271) -- (0.504,2.856) -- (-2.607,-1.271) --cycle;
+\draw[m] (-0.997,0.865) -- (0.35,-1.271) -- (1.688,0.532) --cycle;
+\draw[d] (0.35,-0.15) -- (-0.997,0.865);
+\draw[d] (0.35,-0.15) -- (0.35,-1.271);
+\draw[d] (0.35,-0.15) -- (1.688,0.532);
+\draw[s] (-0.885,0.781) -- (-0.801,0.892) -- (-0.913,0.977);
+\draw[s] (0.35,-1.131) -- (0.21,-1.131) -- (0.21,-1.271);
+\draw[s] (1.563,0.468) -- (1.627,0.343) -- (1.751,0.407);
+\fill (0,0) circle (0.04);
+\draw[t,fill=white] (0.35,-0.15) circle (0.04);
+\node[anchor=south] at (0.554,3.056) {$A_{2}$};
+\node[anchor=north east] at (-2.807,-1.391) {$A_{3}$};
+\node[anchor=north west] at (2.807,-1.371) {$A_{1}$};
+\node[anchor=east] at (-1.237,0.945) {$P_{1}$};
+\node[anchor=north] at (0.4,-1.521) {$P_{2}$};
+\node[anchor=west] at (1.928,0.582) {$P_{3}$};
+\node[anchor=south east] at (-0.22,0.1) {$O$};
+\node[anchor=north east, fill=white, inner sep=1.4pt] at (0.15,-0.35) {$P$};
+\end{tikzpicture}

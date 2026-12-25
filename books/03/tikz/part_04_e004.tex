@@ -1,0 +1,36 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{11.5}{13.8}\selectfont},
+  every node/.style={lbl}]
+\begin{scope}[shift={(0,0)}]
+\draw[m] (0,1.4) -- (1.5,0) -- (3,1.4) -- (1.5,2.9) --cycle;
+\draw[->,s] (0.640,0.802) -- (0.860,0.598);
+\draw[->,s] (2.140,0.598) -- (2.360,0.802);
+\draw[->,s] (2.356,2.044) -- (2.144,2.256);
+\draw[->,s] (0.856,2.256) -- (0.644,2.044);
+\draw[t] (1.5,2.9) -- (1.5,0);
+\draw[->,t] (1.37,0.95) -- (1.37,1.95);
+\draw[->,t] (1.63,1.95) -- (1.63,0.95);
+\node[anchor=east] at (-0.2,1.4) {$A$};
+\node[anchor=north] at (1.5,-0.2) {$B$};
+\node[anchor=west] at (3.2,1.4) {$C$};
+\node[anchor=south] at (1.5,3.08) {$D$};
+\end{scope}
+\begin{scope}[shift={(4.9,0)}]
+\draw[m] (0,0.2) -- (2.6,-0.1) -- (1.15,1.15) -- (2.6,3.1) --cycle;
+\draw[->,s] (1.151,0.067) -- (1.449,0.033);
+\draw[->,s] (1.989,0.427) -- (1.761,0.623);
+\draw[->,s] (1.785,2.005) -- (1.965,2.245);
+\draw[->,s] (1.400,1.762) -- (1.200,1.538);
+\draw[t] (2.6,3.1) -- (2.6,-0.1);
+\draw[->,t] (2.44,2.05) -- (2.44,1.05);
+\draw[->,t] (2.76,1.05) -- (2.76,2.05);
+\node[anchor=east] at (-0.18,0.2) {$A$};
+\node[anchor=north] at (2.6,-0.28) {$B$};
+\node[anchor=south] at (2.6,3.28) {$D$};
+\node[anchor=center] at (1.57,1.19) {$C$};
+\end{scope}
+\end{tikzpicture}

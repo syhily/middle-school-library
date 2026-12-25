@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
+\draw[->] (-27,0) -- (29,0) node[below left=0.5mm] {$x$};
+\draw[->] (0,-21) -- (0,24) node[below left=0.5mm] {$y$};
+\draw[line width=0.65pt] (-22,{-22*8/11}) -- (22,{22*8/11});
+\draw[line width=0.65pt] (-22,{22*8/11}) -- (22,{-22*8/11});
+\draw[line width=0.85pt,variable=\t] plot[domain=-1.5:1.5,samples=70,smooth] ({11*sqrt(1+(\t)*(\t))},{8*\t});
+\draw[line width=0.85pt,variable=\t] plot[domain=-1.5:1.5,samples=70,smooth] ({-11*sqrt(1+(\t)*(\t))},{8*\t});
+\draw[line width=0.7pt] (-24,{0.09*-24+4.5}) -- (22,{0.09*22+4.5});
+\node[anchor=north east] at (-12.46,2.92) {$Q$};
+\node[anchor=south] at (-4.8,4.8) {$Q'$};
+\node[anchor=south] at (6.26,5.74) {$P'$};
+\node[anchor=north west] at (13.82,5.32) {$P$};
+\node[anchor=north] at (-0.4,-0.9) {$O$};
+\end{tikzpicture}

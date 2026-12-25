@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.9pt,line cap=round,line join=round]
+  \draw[black!80] (-14,-14) rectangle (14,14);
+  \draw[red!48!black,dashed,line width=0.75pt] (-14,-14) -- (14,14);
+  \draw[red!48!black,dashed,line width=0.75pt] (-14,14) -- (14,-14);
+  \node[rotate=-45,fill=white,inner sep=1.3pt,text=red!48!black,font=\fontsize{8}{9.5}\selectfont\heiti] at (-6.4,6.4) {矛盾关系};
+  \node[rotate=45,fill=white,inner sep=1.3pt,text=red!48!black,font=\fontsize{8}{9.5}\selectfont\heiti] at (6.4,6.4) {矛盾关系};
+  \node[anchor=south east,inner sep=1.5pt,font=\fontsize{8.8}{10.5}\selectfont] at (-14.5,14.5) {$S$必然是$P$};
+  \node[anchor=south west,inner sep=1.5pt,font=\fontsize{8.8}{10.5}\selectfont] at (14.5,14.5) {$S$必然不是$P$};
+  \node[anchor=north east,inner sep=1.5pt,font=\fontsize{8.8}{10.5}\selectfont] at (-14.5,-14.5) {$S$可能是$P$};
+  \node[anchor=north west,inner sep=1.5pt,font=\fontsize{8.8}{10.5}\selectfont] at (14.5,-14.5) {$S$可能不是$P$};
+  \node[anchor=south,font=\fontsize{9.5}{11}\selectfont\heiti] at (0,15.4) {反对关系};
+  \node[anchor=north,font=\fontsize{9.5}{11}\selectfont\heiti] at (0,-15.4) {下反对关系};
+  \node[align=center,anchor=east,font=\fontsize{9}{10.5}\selectfont] at (-16.6,0) {从\\[-1.5pt]属\\[-1.5pt]关\\[-1.5pt]系};
+  \node[align=center,anchor=west,font=\fontsize{9}{10.5}\selectfont] at (16.6,0) {从\\[-1.5pt]属\\[-1.5pt]关\\[-1.5pt]系};
+\end{tikzpicture}

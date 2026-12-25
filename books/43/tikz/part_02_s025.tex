@@ -1,0 +1,39 @@
+\begin{tikzpicture}[
+  font=\fontsize{7.5bp}{9bp}\selectfont,
+  x=1mm,y=1mm,
+  line width=0.6pt,
+  line join=round,
+  line cap=round,
+  >={Stealth[length=1.7mm,width=1.3mm]},
+  every node/.style={inner sep=1pt}
+]
+\node at (1.8,26) {$A$};
+\node at (1.8,18) {$B$};
+\draw (4,26) -- (20,26);
+\draw (4,18) -- (13,18) -- (20,18) -- (20,26);
+\fill[black] (10.40,24.40) -- (10.40,27.60) -- (13.50,26.00) -- cycle;
+\draw[line width=1pt] (13.90,24.10) -- (13.90,27.90);
+\fill[black] (10.40,16.40) -- (10.40,19.60) -- (13.50,18.00) -- cycle;
+\draw[line width=1pt] (13.90,16.10) -- (13.90,19.90);
+\fill (20,26) circle (0.65);
+\node at (12.5,29.2) {$D_A$};
+\node at (12.5,14.8) {$D_B$};
+\draw (20,26) -- (40,26);
+\fill (30.5,26) circle (0.65);
+\draw (30.5,26) -- (30.5,22);
+\draw[fill=white] (29.2,16.5) rectangle (31.8,22);
+\draw (30.5,16.5) -- (30.5,12.5);
+\draw (30.50,12.50) -- (30.50,11.10);
+\draw[line width=0.9pt] (28.30,11.10) -- (32.70,11.10);
+\draw (29.10,10.20) -- (31.90,10.20);
+\draw (29.90,9.30) -- (31.10,9.30);
+\node[anchor=west] at (32.5,19.2) {$R$};
+\node[anchor=south] at (33.5,26.8) {$F=A \vee B$};
+\node[draw, minimum width=6.5mm, minimum height=8mm] (sym) at (14,5.5) {$+$};
+\draw (3.2,8) -- (10.75,8);
+\draw (3.2,3) -- (10.75,3);
+\node at (1.5,8) {$A$};
+\node at (1.5,3) {$B$};
+\draw (17.25,5.5) -- (23.5,5.5);
+\node at (25,5.5) {$F$};
+\end{tikzpicture}

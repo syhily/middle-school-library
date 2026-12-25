@@ -1,0 +1,28 @@
+\begin{tikzpicture}[x=8mm,y=8mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.7pt}, de/.style={line width=0.7pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-2.8,0)}]
+
+\node[v,label=below left:{$v_6$}] (v6) at (0,0) {};
+\node[v,label=above left:{$v_1$}] (v1) at (0.35,2.1) {};
+\node[v,label=above:{$v_2$}] (v2) at (2.2,2.35) {};
+\node[v,label=below right:{$v_5$}] (v5) at (2.3,0.25) {};
+\node[v,label=above right:{$v_3$}] (v3) at (3.6,3.4) {};
+\node[v,label=below:{$v_4$}] (v4) at (3.8,1.85) {};
+\draw[e] (v6)--node[lb,left]{$e_1$} (v1) (v1)--node[lb,above]{$e_2$} (v2)
+ (v1)--node[lb,above right]{$e_3$} (v5) (v6)--node[lb,below]{$e_4$} (v5)
+ (v2)--node[lb,right]{$e_5$} (v5) (v2)--node[lb,above]{$e_6$} (v4) (v2)--node[lb,above left]{$e_7$} (v3);
+\node[sub] at (1.8,-0.9) {(a) $G$};
+
+\end{scope}\begin{scope}[shift={(2.8,0)}]
+
+\node[v,label=above left:{$v_1$}] (u1) at (0,1.8) {};
+\node[v,label=above right:{$v_3$}] (u3) at (1.8,2.5) {};
+\node[v,label=below right:{$v_5$}] (u5) at (1.8,0.7) {};
+\node[v,label=below:{$v_6$}] (u6) at (0,0.1) {};
+\node[v,label=above:{$v_4$}] (u4) at (2.9,2.4) {};
+\draw[e] (u1)--node[lb,above]{$e_2$} (u3) (u1)--node[lb,above right]{$e_3$} (u5) (u1)--node[lb,left]{$e_1$} (u6);
+\node[sub] at (1.2,-0.9) {(b) $G_1$};
+
+\end{scope}
+\end{tikzpicture}

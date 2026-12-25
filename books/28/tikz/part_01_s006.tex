@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,font=\fontsize{10.5}{12.39}\selectfont]
+\coordinate (v1) at (-2.259,0.812);
+\coordinate (v2) at (0.896,1.932);
+\coordinate (v3) at (2.973,0.15);
+\coordinate (v4) at (1.413,-1.967);
+\coordinate (v5) at (-1.413,-1.967);
+\fill (v1) circle[radius=2.1pt];
+\fill (v2) circle[radius=2.1pt];
+\fill (v3) circle[radius=2.1pt];
+\fill (v4) circle[radius=2.1pt];
+\fill (v5) circle[radius=2.1pt];
+\draw[line width=0.85pt] (v1) -- (v2);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-0.6814,1.7378) {$e_1$};
+\draw[line width=0.85pt] (v2) -- (v3);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (2.1703,1.3409) {$e_2$};
+\draw[line width=0.85pt] (v3) -- (v4);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (2.5271,-1.1297) {$e_3$};
+\draw[line width=0.85pt] (v5) -- (v4);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-0.0133,-2.3205) {$e_4$};
+\draw[line width=0.85pt] (v5) -- (v1);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-2.074,-0.81) {$e_5$};
+\draw[line width=0.85pt] (v2) -- (v4);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (1.4570,0.0621) {$e_8$};
+\draw[line width=0.85pt] (v2) -- (v5);
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-0.5927,0.2386) {$e_{10}$};
+\draw[line width=0.850pt] plot[smooth, tension=0.75] coordinates {(-2.2595,0.8117) (-1.0829,2.2232) (0.7888,3.0437) (2.5714,2.9555) (3.3915,1.8703) (2.9726,0.1500)};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (3.5337,2.5765) {$e_6$};
+\draw[line width=0.850pt] plot[smooth, tension=0.75] coordinates {(-2.2595,0.8117) (-3.2043,-0.5558) (-3.2399,-2.0115) (-2.1971,-2.9555) (-0.6374,-3.0437) (0.5660,-2.6290) (1.4127,-1.9674)};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-3.5341,-1.9676) {$e_9$};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-2.5808,0.9260) {$v_1$};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (0.8956,2.2495) {$v_2$};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (3.3020,0.0621) {$v_3$};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (1.7249,-2.2758) {$v_4$};
+\node[font=\fontsize{10.5}{12.39}\selectfont,inner sep=1.4pt] at (-1.4844,-2.3645) {$v_5$};
+\end{tikzpicture}

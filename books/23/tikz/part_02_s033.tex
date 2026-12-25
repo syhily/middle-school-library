@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{10}{12.0}\selectfont}]
+\coordinate (P1) at (-0.55,1.25);
+\coordinate (P2) at (-2.30,-0.05);
+\coordinate (P3) at (-1.80,-1.20);
+\coordinate (P4) at (-0.45,-1.10122);
+\coordinate (Q1) at (1.05,1.25);
+\coordinate (Q2) at (0.10,-0.52);
+\coordinate (Q3) at (2.30,-0.90);
+\coordinate (A) at (-1.05,-0.20);
+\coordinate (B) at (1.05,-0.28);
+\draw[dashed] (P1) -- (P2) -- (P3) -- (Q3);
+\draw[dashed] (P1) -- (Q1) -- (Q3);
+\draw[dashed] (P1) -- (P4);
+\draw[dashed] (Q1) -- (Q2) -- (Q3);
+\draw[line width=1.0pt] (A) -- (B);
+\fill (Q2) circle[radius=0.9pt];
+\node[above left=1pt and 1pt] at (P1) {$P_1$};
+\node[left=3pt] at (P2) {$P_2$};
+\node[below left=1pt and 1pt] at (P3) {$P_3$};
+\node[below=3pt] at (P4) {$P_4$};
+\node[above right=1pt and 1pt] at (Q1) {$Q_1$};
+\node[below=3pt] at (Q2) {$Q_2$};
+\node[below right=1pt and 1pt] at (Q3) {$Q_3$};
+\node[left=3pt] at (A) {$A$};
+\node[above right=1pt and 1pt] at (B) {$B$};
+\end{tikzpicture}

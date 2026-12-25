@@ -1,0 +1,18 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,>=Stealth,font=\fontsize{15}{17}\selectfont]
+\draw[line width=0.95pt,domain=0.60:3.1,smooth,variable=\x] plot (\x,{2/\x});
+\draw[line width=0.95pt,domain=-3.1:-0.60,smooth,variable=\x] plot (\x,{2/\x});
+\draw[dashed,line width=0.7pt,dash pattern=on 4pt off 2.5pt,domain=0.38:2.5,smooth,variable=\x] plot (\x,{1/\x});
+\draw[dashed,line width=0.7pt,dash pattern=on 4pt off 2.5pt,domain=-2.5:-0.42,smooth,variable=\x] plot (\x,{1/\x});
+\draw[-Stealth,line width=0.8pt] (-3.4,0) -- (3.5,0);
+\draw[-Stealth,line width=0.8pt] (0,-3.5) -- (0,3.8);
+\draw[line width=0.8pt] (1,2) -- (1,1) -- (2,1);
+\fill (1,2) circle[radius=1.7pt] (1,1) circle[radius=1.7pt] (2,1) circle[radius=1.7pt];
+\draw[fill=white,line width=0.55pt] (1.85,3.35)--(2.05,3.35)--(2.05,2.75)--(2.25,2.75)--(1.95,2.4)--(1.65,2.75)--(1.85,2.75)--cycle;
+\draw[fill=white,line width=0.55pt] (2.55,2.85)--(3.05,2.85)--(3.05,3.02)--(3.42,2.77)--(3.05,2.52)--(3.05,2.69)--(2.55,2.69)--cycle;
+\node[below=0.5mm] at (3.5,0) {$x$};
+\node[left=0.5mm] at (0,3.8) {$y$};
+\node[below right=0.3mm,inner sep=0.5pt] at (0,0) {$O$};
+\node[anchor=west,inner sep=1pt] at (1.12,2.12) {$A$};
+\node[anchor=east,inner sep=1pt] at (0.88,0.95) {$B$};
+\node[anchor=south west,inner sep=1pt] at (2.06,1.08) {$C$};
+\end{tikzpicture}

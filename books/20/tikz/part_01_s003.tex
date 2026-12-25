@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,>= {Stealth[scale=1.3]},line width=1.9pt]
+\draw (10,48) -- (39,72) -- (69,48);
+\draw (10,48) -- (37,30) -- (69,48);
+\draw (39,72) -- (37,30);
+\draw (10,48) .. controls (11,4) and (68,4) .. (69,48);
+\fill (39,72) circle[radius=2.1];
+\fill (10,48) circle[radius=2.1];
+\fill (69,48) circle[radius=2.1];
+\fill (37,30) circle[radius=2.1];
+\node[anchor=south,yshift=1.5mm,font=\fontsize{22pt}{26pt}\selectfont] at (39,72) {$W$};
+\node[anchor=east,xshift=-1.5mm,font=\fontsize{22pt}{26pt}\selectfont] at (10,48) {$M$};
+\node[anchor=west,xshift=1.5mm,font=\fontsize{22pt}{26pt}\selectfont] at (69,48) {$Y$};
+\node[anchor=north,yshift=-1.5mm,font=\fontsize{22pt}{26pt}\selectfont] at (37,30) {$P$};
+\end{tikzpicture}

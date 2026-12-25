@@ -1,0 +1,67 @@
+{
+  "book_id": "04",
+  "title": "怎样用配方法解题",
+  "old_scan_id": "03",
+  "original_scan_filename": "03、怎样用配方法解题 奚定华.pdf",
+  "local_original_pdf": "original_pdfs/04.pdf",
+  "sha256": "31865d8219f52564e41a4603bd06f6eb37648744b2209727821c1e247ff11647",
+  "source_pdf_pages": 95,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    6,
+    36,
+    44
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 23
+    },
+    "part_02": {
+      "start_pdf_page": 24,
+      "end_pdf_page": 45
+    },
+    "part_03": {
+      "start_pdf_page": 46,
+      "end_pdf_page": 66
+    },
+    "part_04": {
+      "start_pdf_page": 67,
+      "end_pdf_page": 95
+    }
+  },
+  "referenced_figures_source": {
+    "p0056_174_558.png": {
+      "source_pdf_page": 56,
+      "bbox_per_mille": [
+        174,
+        558,
+        400,
+        694
+      ]
+    },
+    "p0058_687_106.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        687,
+        106,
+        922,
+        268
+      ]
+    },
+    "p0070_fig3.png": {
+      "source_pdf_page": 70
+    },
+    "p0071_fig4.png": {
+      "source_pdf_page": 71
+    },
+    "p0077_fig5.png": {
+      "source_pdf_page": 77
+    }
+  }
+}

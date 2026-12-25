@@ -1,0 +1,39 @@
+\begin{tikzpicture}[x=8mm,y=6.3mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
+ v/.style={circle,fill=black,inner sep=1.25pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.7pt}, de/.style={line width=0.7pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-3.3,0)}]
+
+\node[v,label=above left:{$v_1$}] (v1) at (0,2.4) {};
+\node[v,label=above right:{$v_2$}] (v2) at (1.8,2.4) {};
+\node[v,label=left:{$v_3$}] (v3) at (-0.2,0.8) {};
+\node[v,label=below right:{$v_4$}] (v4) at (2.0,0.8) {};
+\node[v,label=below:{$v_5$}] (v5) at (1.0,-0.4) {};
+\draw[de] (v1)--node[lb,above]{$a_1$} (v2);
+\draw[de] (v3)--node[lb,left]{$a_2$} (v1);
+\draw[de] (v4) to[bend right=14] node[lb,left]{$a_4$} (v2);
+\draw[de] (v2) to[bend right=14] node[lb,right]{$a_5$} (v4);
+\draw[de] (v3)--node[lb,above]{$a_3$} (v4);
+\draw[de] (v3)--node[lb,below left]{$a_6$} (v5);
+\draw[de] (v4)--node[lb,below right]{$a_7$} (v5);
+\node[sub] at (0.9,-1.2) {(a)};
+
+\end{scope}\begin{scope}[shift={(0.8,0)}]
+
+\node[v,label=left:{$a$}] (a) at (0,1.8) {};
+\node[v,label=right:{$b$}] (b) at (2.2,1.8) {};
+\node[v,label=below:{$c$}] (c) at (1.6,0.4) {};
+\draw[de] (a) to[bend left=35] node[lb,above]{$1$} (b);
+\draw[de] (a)--node[lb,below]{$2$} (b);
+\draw[de] (a)--node[lb,below left]{$3$} (c);
+\node[v,label=left:{$d$}] (d) at (3.6,1.6) {};
+\node[v,label=above:{$e$}] (e) at (5.2,3.0) {};
+\node[v,label=below:{$f$}] (f) at (3.8,0.3) {};
+\node[v,label=above right:{$g$}] (g) at (5.4,1.8) {};
+\node[v,label=below:{$h$}] (h) at (6.2,0.3) {};
+\draw[de] (d)--node[lb,above left]{$4$} (e);
+\draw[de] (f)--node[lb,above left]{$5$} (g);
+\draw[de] (f)--node[lb,above]{$6$} (h);
+\node[sub] at (3.4,-1.2) {(b)};
+
+\end{scope}
+\end{tikzpicture}

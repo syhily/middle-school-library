@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=0.9pt,every node/.style={font=\fontsize{14}{16.5}\selectfont,inner sep=1.5pt}]
+\path[pattern=north east lines] (-1.1,1.56) -- (0,3.464) -- (1.08,1.58) -- plot[smooth,tension=0.85] coordinates {(1.08,1.58) (0.7,1.24) (0.4,0.74) (0.1,0.72) (-0.15,1.12) (-0.62,1.5) (-1.1,1.56)} -- cycle;
+\draw[line width=1.0pt] (-2,0) -- (0,3.464) -- (2,0) -- cycle;
+\draw[line width=0.95pt] plot[smooth,tension=0.85] coordinates {(-1.1,1.56) (-0.62,1.5) (-0.15,1.12) (0.1,0.72) (0.4,0.74) (0.7,1.24) (1.08,1.58)};
+\node[inner sep=1.2pt,anchor=south] at (0,3.614) {$A$};
+\node[inner sep=1.2pt,anchor=north east] at (-2.08,-0.12) {$B$};
+\node[inner sep=1.2pt,anchor=north west] at (2.08,-0.12) {$C$};
+\node[inner sep=1.2pt,anchor=center] at (1.08,0.92) {$l$};
+\end{tikzpicture}

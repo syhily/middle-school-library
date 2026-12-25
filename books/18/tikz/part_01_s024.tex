@@ -1,0 +1,13 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (A) at (0.000,0.000); \coordinate (B) at (0.000,2.450); \coordinate (C) at (2.681,2.250); \coordinate (D) at (-2.681,0.200);
+\draw (D) -- (B);
+\draw (0.291,0.244) arc (40.00:90.00:0.380);
+\draw[->] (A) -- (B); \draw[->] (A) -- (C); \draw[->] (C) -- (B); \draw[->] (A) -- (D);
+\node[anchor=west] at (0.13,0.82) {$50^{\circ}$};
+\node[anchor=west] at (0.13,1.52) {$3.2$};
+\node at (1.98,0.95) {$4.8$};
+\node[above left=1.2mm] at (B) {$B$};
+\node[above right=1.2mm] at (C) {$C$};
+\node[below left=1.2mm] at (D) {$D$};
+\node[below right=1.2mm] at (A) {$A$};
+\end{tikzpicture}

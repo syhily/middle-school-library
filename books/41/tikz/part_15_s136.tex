@@ -1,0 +1,14 @@
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.95, every node/.style={font=\small}]
+\draw[dashed,thick] (2.7,0) arc (0:180:2.7 and 0.55);
+\draw[thick] (2.7,0) arc (0:-180:2.7 and 0.55);
+\draw[thick] (0,5.8) -- (-2.7,0); \draw[thick] (0,5.8) -- (2.7,0);
+\node[above] at (0,5.8) {$V$};
+\draw[dashed,thin] (0,5.9) -- (0,-0.4);
+\draw[thick] (0,4.05) circle (0.68);
+\draw[thick] (0,1.85) circle (1.05);
+\node[fill=white,inner sep=0.5pt] at (0,4.05) {$O_1$}; \node[fill=white,inner sep=0.5pt] at (0,1.75) {$O_2$};
+\draw[thick] (-3.4,1.15) -- (2.2,2.75) -- (3.5,4.15) -- (-2.1,2.55) -- cycle;
+\draw[very thick,rotate around={16:(0.05,2.65)}] (0.05,2.65) ellipse (1.65 and 0.42);
+\node[fill=white,inner sep=0.4pt] at (1.85,3.05) {$L$};
+\node[below right] at (2.2,2.75) {$\alpha$};
+\end{tikzpicture}

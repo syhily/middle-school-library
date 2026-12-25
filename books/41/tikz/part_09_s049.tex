@@ -1,0 +1,18 @@
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (4,2);
+\coordinate (D) at (2.211,1.1055);
+\coordinate (M) at (2.472,0);
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thin] (D) arc (206.565:270:2);
+\draw[thin] (D) arc (26.565:0:2.472);
+\fill (D) circle (0.04);
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below] at (M) {$M$};
+\node[right] at (B) {}; 
+\node[right,font=\scriptsize] at (4.05,1.0) {$\frac{a}{2}$};
+\end{tikzpicture}

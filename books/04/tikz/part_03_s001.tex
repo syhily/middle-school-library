@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line join=round,line cap=round]
+\coordinate (A) at (2,28);
+\coordinate (D) at (-26,0);
+\coordinate (C) at (22,0);
+\coordinate (B) at (13,-19);
+\coordinate (M) at (-2,0);
+\draw[dash pattern=on 3pt off 2pt] (D) -- (C);
+\draw[dash pattern=on 3pt off 2pt] (A) -- (M);
+\draw[dash pattern=on 3pt off 2pt] (M) -- (B);
+\draw (A) -- (D) -- (B) -- (C) -- cycle;
+\draw (A) -- (B);
+\node[above right=0.5mm] at (A) {$A$};
+\node[left=1mm] at (D) {$D$};
+\node[right=1mm] at (C) {$C$};
+\node[below right=0.5mm] at (B) {$B$};
+\node[above left=0.5mm] at (M) {$M$};
+\end{tikzpicture}

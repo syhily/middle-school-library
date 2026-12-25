@@ -1,0 +1,26 @@
+
+\begin{tikzpicture}[line cap=round, line join=round, scale=1.05]
+\draw[thick] (-2.8,0) -- (2.6,0) -- (4.2,1.7) -- (-1.2,1.7) -- cycle;
+\coordinate (g1) at (-1.2,0.45);
+\coordinate (g2) at (0.3,0.3);
+\coordinate (g3) at (1.5,0.65);
+\coordinate (g4) at (1.75,1.15);
+\coordinate (g5) at (0.3,1.3);
+\coordinate (g6) at (-0.95,1.1);
+\draw[thick] (g1) -- (g2) -- (g3) -- (g4) -- (g5) -- (g6) -- cycle;
+\coordinate (S) at (2.2,5.2);
+\coordinate (c1) at (-0.35,1.25);
+\coordinate (c2) at (0.75,1.2);
+\coordinate (c3) at (1.55,1.45);
+\coordinate (c4) at (2.15,2.25);
+\coordinate (c5) at (1.0,2.85);
+\coordinate (c6) at (-0.05,2.4);
+\draw[thick,fill=white] (-0.9,0.85) -- (2.0,1.1) -- (3.1,3.5) -- (0.3,3.3) -- cycle;
+\draw[thick] (c1) -- (c2) -- (c3) -- (c4) -- (c5) -- (c6) -- cycle;
+\foreach \c/\g in {c1/g1, c2/g2, c3/g3, c4/g4, c5/g5, c6/g6}{
+  \draw[thin] (S) -- (\c);
+  \draw[thin,dashed] (\c) -- (\g);
+}
+\fill (S) circle (0.05);
+\end{tikzpicture}
+

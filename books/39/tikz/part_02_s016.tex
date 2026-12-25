@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) ellipse (2.9 and 1.25);
+\coordinate (O) at (0.85,0);
+\draw (-2.9,0) -- (2.9,0);
+\draw[->] (2.9,0) -- (3.75,0) node[below] {$x$};
+\draw[fill=black] (O) circle (0.06);
+\node[below] at (0.85,-0.1) {$O$};
+\draw[fill=black] (-0.15,1.24) circle (0.06);
+\node[above] at (-0.15,1.28) {卫星};
+\draw (O) -- (-0.15,1.24);
+\node[above left] at (0.42,0.85) {$r$};
+\draw (1.35,0) arc (0:100:0.5);
+\node[above] at (1.62,0.22) {$\theta$};
+\node[left] at (-3.0,0) {远地点};
+\node[above right] at (2.85,0.05) {近地点};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\draw[t,pattern=north east lines, pattern color=black!75] (1.4,1.4) -- (2.6,1.4) -- (2.6,2.6) -- (1.4,2.6) --cycle;
+\draw[m] (0,0) -- (4,0) -- (4,4) -- (0,4) --cycle;
+\draw[m] (0,2.6) -- (2.6,2.6);
+\draw[m] (2.6,1.4) -- (2.6,4);
+\draw[m] (1.4,1.4) -- (4,1.4);
+\draw[m] (1.4,0) -- (1.4,2.6);
+\node[anchor=south] at (1.3,4.14) {$x$};
+\node[anchor=south] at (3.3,4.14) {$y$};
+\node[anchor=west] at (4.15,2.7) {$x$};
+\node[anchor=west] at (4.15,0.7) {$y$};
+\node[anchor=north] at (0.7,-0.15) {$y$};
+\node[anchor=north] at (2.7,-0.15) {$x$};
+\node[anchor=east] at (-0.15,3.3) {$y$};
+\node[anchor=east] at (-0.15,1.3) {$x$};
+\node[anchor=center] at (1.3,3.3) {$xy$};
+\node[anchor=center] at (3.3,2.7) {$xy$};
+\node[anchor=center] at (2.7,0.7) {$xy$};
+\node[anchor=center] at (0.7,1.3) {$xy$};
+\end{tikzpicture}

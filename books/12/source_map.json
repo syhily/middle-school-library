@@ -1,0 +1,97 @@
+{
+  "book_id": "12",
+  "title": "不等式的证明",
+  "old_scan_id": "11",
+  "original_scan_filename": "11、不等式的证明 吴承鄫、李绍宗.pdf",
+  "local_original_pdf": "original_pdfs/12.pdf",
+  "sha256": "70e1a03d001097a3d2f07b40ba9f9f27fab326e25dc57ce9d733aeb788b3d38f",
+  "source_pdf_pages": 173,
+  "body_start_pdf_page": 6,
+  "toc_pdf_pages": [
+    5,
+    22,
+    29,
+    34,
+    41,
+    42,
+    44
+  ],
+  "parts_source_pages": {
+    "part_00": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 5
+    },
+    "part_01": {
+      "start_pdf_page": 6,
+      "end_pdf_page": 31
+    },
+    "part_02": {
+      "start_pdf_page": 32,
+      "end_pdf_page": 61
+    },
+    "part_03": {
+      "start_pdf_page": 62,
+      "end_pdf_page": 86
+    },
+    "part_04": {
+      "start_pdf_page": 87,
+      "end_pdf_page": 109
+    },
+    "part_05": {
+      "start_pdf_page": 110,
+      "end_pdf_page": 134
+    },
+    "part_06": {
+      "start_pdf_page": 135,
+      "end_pdf_page": 157
+    },
+    "part_07": {
+      "start_pdf_page": 158,
+      "end_pdf_page": 173
+    }
+  },
+  "referenced_figures_source": {
+    "p0010_592_527.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        592,
+        527,
+        862,
+        713
+      ]
+    },
+    "p0013_154_268.png": {
+      "source_pdf_page": 13,
+      "bbox_per_mille": [
+        154,
+        268,
+        397,
+        391
+      ]
+    },
+    "p0015_335_274.png": {
+      "source_pdf_page": 15,
+      "bbox_per_mille": [
+        335,
+        274,
+        623,
+        406
+      ]
+    },
+    "p0143_119_371.png": {
+      "source_pdf_page": 143,
+      "bbox_per_mille": [
+        119,
+        371,
+        399,
+        529
+      ]
+    },
+    "part05_p0127_tu3.png": {
+      "source_pdf_page": 127
+    },
+    "part05_p0132_tu4.png": {
+      "source_pdf_page": 132
+    }
+  }
+}

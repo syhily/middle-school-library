@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (1.7);
+\fill (0,0) circle (0.06);
+\draw[->] (0,0) -- (1.12,-1.29) node[midway,above left] {$R$};
+\draw[fill=black] (-1.5,0.81) circle (0.07);
+% trajectory curve leaving surface tangentially to upper right reaching m
+\draw[line width=1.1pt] (-1.5,0.81) .. controls (-1.05,1.95) and (0.35,3.35) .. (2.1,3.62) .. controls (2.7,3.72) and (3.2,3.7) .. (3.6,3.7);
+\draw[->,line width=1pt] (-1.52,0.85) -- (-1.12,1.78) node[left] {$v_2$};
+\draw[fill=black] (2.1,3.62) circle (0.07);
+\node[above] at (2.1,3.65) {$m$};
+\draw[dashed] (0,0) -- (2.25,3.95);
+\draw[->,line width=1.1pt] (2.05,3.45) -- (1.6,2.65);
+\node[right] at (1.72,2.95) {$F$};
+\node[below] at (0,-1.75) {地球};
+\end{tikzpicture}

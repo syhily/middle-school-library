@@ -1,0 +1,19 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt}]
+\fill[pattern=north east lines] (0,0) -- (1.1667,1.3611) -- (1.75,0) -- cycle;
+\fill[pattern=north east lines] (1.75,0) -- (2.9833,1.4389) -- (3.6,0) -- cycle;
+\draw[thick] (0,0) -- (2.4,2.8) -- (3.6,0) -- cycle;
+\draw[thick] (1.1667,1.3611) -- (1.75,0) -- (2.9833,1.4389);
+\draw (0,0) -- (1.75,0) -- (3.6,0);
+\node[above] at (2.4,2.8) {$A$};
+\node[left] at (1.1667,1.3611) {$D$};
+\node[right] at (2.9833,1.4389) {$E$};
+\node[below left] at (0,0) {$B$};
+\node[below] at (1.75,0) {$P$};
+\node[below right] at (3.6,0) {$C$};
+\node at (1.8,-0.95) {（第20题图）};
+\begin{scope}[shift={(5.8,0)}]
+\draw[thick] (0,0) rectangle (2.2,3.0);
+\draw (0,1.0) -- (2.2,1.0) (0,2.0) -- (2.2,2.0);
+\node at (1.1,-0.95) {（第21题图）};
+\end{scope}
+\end{tikzpicture}

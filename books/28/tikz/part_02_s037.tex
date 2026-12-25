@@ -1,0 +1,20 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,
+ bx/.style={draw,line width=0.7pt,align=left,inner sep=3pt,font=\scriptsize},
+ bc/.style={bx,align=center}, arr/.style={->,line width=0.7pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white},
+ lw/.style={line width=0.7pt}]
+\node[bc,minimum width=42mm] (b1) at (0,0) {开始：\\令 $b(1)=0$，\\$v_1$ 为已标号点。};
+\node[bx,text width=41mm,below=2.8mm of b1] (b2) {求所有起点已标号、终点未标号的弧的集合 $B$，$B$ 是不是空集合？};
+\node[bx,text width=41mm,below=2.8mm of b2] (b3) {对于 $B$ 中的每一条弧 $(i,j)$，计算 $k(i,j)=b(i)+l(i,j)$，求出使 $k(i,j)$ 最小的弧 $(c,d)$。};
+\node[bx,text width=41mm,below=2.8mm of b3] (b4) {将弧 $(c,d)$ 加粗，令 $b(d)=k(c,d)$，$v_d$ 成为已标号点};
+\node[bc,minimum width=42mm,below=2.8mm of b4] (b5) {是否还有未标号的顶点。};
+\node[bc,right=4mm of b3] (end) {计算结束};
+\draw[arr] (b1)--(b2); \draw[arr] (b2)--node[lb,right]{否} (b3);
+\draw[arr] (b3)--(b4); \draw[arr] (b4)--(b5);
+\draw[lw] (b2.east) -- node[lb,above]{是} (b2.east -| end.north);
+\draw[arr] (b2.east -| end.north) -- (end.north);
+\draw[lw] (end.south) -- (b5.east -| end.south);
+\draw[arr] (b5.east -| end.south) -- node[lb,above]{否} (b5.east);
+\coordinate (lx) at ($(b2.west)+(-8mm,0)$);
+\draw[lw] (b5.west) -- node[lb,above]{是} (lx |- b5.west) -- (lx |- b2.west);
+\draw[arr] (lx |- b2.west) -- (b2.west);
+\end{tikzpicture}

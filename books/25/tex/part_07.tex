@@ -1,0 +1,273 @@
+% <<<PART_START>>> book=24 part=part_07 pdf=141-149
+\[ S(\overline{N})\leqslant S(N),\quad S(\overline{N})\leqslant S(N'), \]
+\[ 3S(\overline{N})\leqslant S(\overline{N})+S(N)+S(N')=\pi(\cos A+\cos B+\cos C), \]
+即
+\[ \frac{\pi}{3}>\frac{A\cos A+B\cos B+C\cos C}{\cos A+\cos B+\cos C}. \]
+
+2. 可仿例 4 的证明。
+
+3. 不妨设 $A\geqslant B>C$，
+（1）可令
+\[ \overline{N}=\begin{pmatrix} \sin A & \sin B & \sin C\\ \ctg A & \ctg B & \ctg C \end{pmatrix}, \]
+\[ N=\begin{pmatrix} \sin A & \sin B & \sin C\\ \ctg C & \ctg A & \ctg B \end{pmatrix}, \]
+\[ N'=\begin{pmatrix} \sin A & \sin B & \sin C\\ \ctg B & \ctg C & \ctg A \end{pmatrix}. \]
+$3S(\overline{N})\leqslant S(\overline{N})+S(N)+S(N')$，即（1）。
+
+（2）可令
+\[ M=\begin{pmatrix} a & b & c\\ \cos A & \cos B & \cos C \end{pmatrix}, \]
+\[ M'=\begin{pmatrix} a & b & c\\ \cos B & \cos C & \cos A \end{pmatrix}. \]
+$P(M)>P(M')$，即（2）。
+
+4. 不妨设 $a>b>c$，可令
+\[ \overline{M}=\begin{pmatrix} a & b & c\\ \cos A & \cos B & \cos C \end{pmatrix}, \]
+\[ M=\begin{pmatrix} a & b & c\\ \cos C & \cos A & \cos B \end{pmatrix}, \]
+\[ M'=\begin{pmatrix} a & b & c\\ \cos B & \cos C & \cos A \end{pmatrix}. \]
+\begin{align*}
+\therefore\quad &3S(\overline{M})<S(\overline{M})+S(M)+S(M')\\
+&\quad =2s(\cos A+\cos B+\cos C)\leqslant 3s,
+\end{align*}
+即得（1）。
+
+利用倍角公式和正弦定理，（2）可变为（1）。
+
+\zxswsub{练习题七解答}
+
+这里只给出用命题 16 作出的答案。
+
+1. 由
+\begin{align*}
+f(A,B,C_{0})&=\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C_{0}}{2}\\
+&=\frac{1}{2}\left(\cos\frac{A-B}{2}-\sin\frac{C_{0}}{2}\right)\sin\frac{C_{0}}{2}
+\end{align*}
+在 $A=B$ 时有极大值 $\dfrac{1}{2}\left(1-\sin\dfrac{C_{0}}{2}\right)\sin\dfrac{C_{0}}{2}$。
+
+2. 由
+\begin{align*}
+f(A,B,C_{0})&=\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C_{0}}{2}\\
+&=\frac{1}{2}\left(\cos\frac{A-B}{2}+\sin\frac{C_{0}}{2}\right)\cos\frac{C_{0}}{2}
+\end{align*}
+在 $A=B$ 时有极大值 $\dfrac{1}{2}\left(1+\sin\dfrac{C_{0}}{2}\right)\cos\dfrac{C_{0}}{2}$。
+
+3. 由 $f(A,B,C_{0})=\cos A+\cos B+\cos C_{0}$
+\[ =2\cos\frac{A-B}{2}\sin\frac{C_{0}}{2}+\cos C_{0}. \]
+在 $A=B$ 时有极大值 $2\sin\dfrac{C_{0}}{2}+\cos C_{0}$。
+
+\zxswsub{练习题八解答}
+
+1. 由
+\[ \tg\frac{A}{2}\tg\frac{B}{2}\tg\frac{C}{2}\leqslant\frac{\sqrt{3}}{9}, \tag{①} \]
+得
+\[ \ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}>3\sqrt{3}, \tag{②} \]
+在 90 页例 5 中令 $m=2$，得
+\[ \tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2}>\sqrt{3}, \tag{③} \]
+③$-$①得（1），②$-$①得（2），②$+$③得（3）。
+
+（4）即要证
+\[ 2\cos A\sin B\sin C+2\cos B\sin C\sin A+2\cos C\sin A\sin B \]
+\[ >\sin B\sin C+\sin C\sin A+\sin A\sin B, \]
+即要证
+\[ (-a^{2}+b^{2}+c^{2})+(a^{2}-b^{2}+c^{2})+(a^{2}+b^{2}-c^{2})\geqslant bc+ca+ab. \]
+亦即 $a^{2}+b^{2}+c^{2}\geqslant ab+bc+ca$。
+
+2. 是上一题的对偶。
+
+3.（1）左 $\geqslant\ctg nA\,\ctg nB+\ctg nB\,\ctg nC+\ctg nC\,\ctg nA=1$。
+
+（2）左 $\geqslant\tg\dfrac{nA}{2}\tg\dfrac{nB}{2}+\tg\dfrac{nB}{2}\tg\dfrac{nC}{2}+\tg\dfrac{nC}{2}\tg\dfrac{nA}{2}=1$。
+
+4.（1）左 $\geqslant 3(abc)^{2/3}\geqslant 3\cdot\dfrac{4}{\sqrt{3}}\Delta=4\sqrt{3}\Delta$。
+
+（2）$\Delta\leqslant\dfrac{\sqrt{3}}{4}\left(\dfrac{a+b+c}{3}\right)^{2}=\dfrac{s^{2}}{3\sqrt{3}}=\dfrac{\Delta^{2}}{3\sqrt{3}\,r^{2}}$。
+
+$\therefore\quad 3\sqrt{3}\,r^{2}\leqslant\Delta\leqslant\dfrac{s^{2}}{3\sqrt{3}}$。
+由 $a+b+c\leqslant 3\sqrt{3}\,R$ 得 $s\leqslant\dfrac{3}{2}\sqrt{3}\,R$，
+$\therefore\quad \dfrac{s^{2}}{3\sqrt{3}}\leqslant\dfrac{3\sqrt{3}}{4}R^{2}$。
+
+（3）左 $=\dfrac{1}{r}\left(\tg\dfrac{A}{2}+\tg\dfrac{B}{2}+\tg\dfrac{C}{2}\right)\geqslant\dfrac{\sqrt{3}}{r}$。
+
+（4）由
+\[ \Delta\leqslant\frac{3\sqrt{3}}{4}\cdot\frac{abc}{a+b+c}=\frac{3\sqrt{3}}{4}\cdot\frac{4R\cdot rs}{2s}=\frac{3\sqrt{3}}{2}Rr. \]
+
+5.
+\[ t_{a}t_{b}t_{c}=\frac{8a^{2}b^{2}c^{2}}{(a+b)(b+c)(c+a)}\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2} \]
+\[ \leqslant abc\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}abc. \]
+
+6.
+\begin{align*}
+&9r\leqslant r(a+b+c)\left(\frac{1}{a}+\frac{1}{b}+\frac{1}{c}\right)=h_{a}+h_{b}+h_{c}\leqslant t_{a}+t_{b}+t_{c}\\
+&\quad \leqslant\sqrt{3(t_{a}^{2}+t_{b}^{2}+t_{c}^{2})}\leqslant\sqrt{3}\,s
+\end{align*}
+（见第 8 题）
+\begin{align*}
+&\leqslant s\left(\tg\frac{A}{2}+\tg\frac{B}{2}+\tg\frac{C}{2}\right)=r_{a}+r_{b}+r_{c}\\
+&\quad =\frac{1}{r}\left(\Delta\tg\frac{A}{2}+\Delta\tg\frac{B}{2}+\Delta\tg\frac{C}{2}\right)\\
+&\quad \leqslant\frac{1}{4r}(a^{2}+b^{2}+c^{2})
+\end{align*}
+（见练习题三、11（2））
+
+7. $\text{左}^{2}\leqslant 3(m_{a}^{2}+m_{b}^{2}+m_{c}^{2})=\dfrac{9}{4}(a^{2}+b^{2}+c^{2})$
+$\leqslant\dfrac{9}{4}\cdot 9R^{2}=\text{右}^{2}$。（见命题 8）
+
+8. $\because\ t_{a}=\dfrac{2}{b+c}\sqrt{bcs(s-a)}\leqslant\sqrt{s(s-a)}$。
+$\therefore\quad \text{左}\leqslant s^{2}=\dfrac{1}{4}(a+b+c)^{2}\leqslant\dfrac{3}{4}(a^{2}+b^{2}+c^{2})=\text{右}$。
+
+9. 左 $=\dfrac{3\Delta}{R}\leqslant\dfrac{3}{R}\cdot\dfrac{3\sqrt{3}}{2}Rr=\dfrac{9\sqrt{3}}{2}r$。（见第 4 题）
+
+10.（1）三边为 $a$、$aq$、$aq^{2}$，
+解 $a<aq+aq^{2}$，得 $\dfrac{\sqrt{5}-1}{2}<q$，
+解 $aq^{2}<a+aq$，得 $q<\dfrac{\sqrt{5}+1}{2}$。
+
+（2）$1>\dfrac{x+1}{x-1}=\cos A\geqslant\cos\dfrac{\pi}{3}=\dfrac{1}{2}$。
+$\therefore\quad x<1$，$\therefore\quad x+1<\dfrac{1}{2}(x-1)$，$\therefore\quad x\leqslant-3$。
+
+（3）令 $2R=1$，$\sin C\geqslant 2\sin B$，
+\[ \sin B\leqslant\frac{1}{2}\sin C\leqslant\frac{1}{2}. \]
+$\because\ c\geqslant 2b>b$，$\therefore\ B$ 是锐角。
+$\therefore\quad B\leqslant\dfrac{\pi}{6},\quad 0<2B\leqslant\dfrac{\pi}{3}$。
+当 $C>\dfrac{\pi}{3}$，有 $C>2B$；
+当 $C\leqslant\dfrac{\pi}{3}$，由 $\sin 2B=2\sin B\cos B\leqslant 2\sin B\leqslant\sin C$。
+$\therefore\quad C>2B$。
+
+（4）$\because\ \dfrac{\pi}{6}<B<\dfrac{\pi}{4}$，
+$\therefore\ \sqrt{2}=2\cos\dfrac{\pi}{4}<\dfrac{c}{b}=\dfrac{\sin 2B}{\sin B}=2\cos B<2\cos\dfrac{\pi}{6}=\sqrt{3}$。
+
+（5）$\because\ \tg^{2}B=\tg A\,\tg C$，$A$、$B$、$C$ 是锐角，
+$\therefore\ \tg^{3}B=\tg A\,\tg B\,\tg C\geqslant 3\sqrt{3}$。
+$\therefore\ \sqrt{3}\leqslant\tg B$，$\therefore\ \dfrac{\pi}{3}\leqslant B<\dfrac{\pi}{2}$。
+
+\zxswsub{练习题九解答}
+
+1. 令 $f(x)=\dfrac{x}{\tg x}=\dfrac{x\cos x}{\sin x}$，则
+\[ f'(x)=\frac{\cos x\sin x-x}{\sin^{2}x}=\frac{\sin 2x-2x}{2\sin^{2}x}<0. \]
+$\therefore\ f(x)$ 在 $\left(0,\dfrac{\pi}{2}\right)$ 上是减函数，$\therefore\ \dfrac{x}{\tg x}>\dfrac{y}{\tg y}$。
+
+2. 令 $f(x)=\tg x-x-\dfrac{x^{3}}{3}$，则
+\[ f'(x)=\sec^{2}x-1-x^{2}=\tg^{2}x-x^{2}>0. \]
+$\therefore\ f(x)$ 在 $\left(0,\dfrac{\pi}{2}\right)$ 上是增函数，$\therefore\ f(x)>f(0)=0$。
+
+3. 令 $f(x)=x-\sin x\cos^{-\frac{1}{3}}x$，则
+\begin{align*}
+f'(x)&=1-\cos^{\frac{2}{3}}x-\frac{1}{3}\sin^{2}x\cos^{-\frac{4}{3}}x,\\
+f''(x)&=\frac{2}{3}\cos^{-\frac{1}{3}}x\sin x-\frac{2}{3}\sin x\cos^{-\frac{1}{3}}x-\frac{4}{9}\sin^{3}x\cos^{-\frac{7}{3}}x\\
+&=-\frac{4}{9}\sin^{3}x\cos^{-\frac{7}{3}}x<0.
+\end{align*}
+$\therefore\ f'(x)$ 是减函数，$\therefore\ f'(x)<f'(0)=0$，
+$\therefore\ f(x)$ 是减函数，$\therefore\ f(x)<f(0)=0$。
+
+4. 令 $f(x)=\tg x-\sec x$，则
+\[ f'(x)=\sec^{2}x(1-\sin x)\geqslant 0. \]
+$\therefore\ f(x)$ 在 $(-\infty,\infty)$ 上是增函数，
+$\therefore\ f(x)\leqslant f(y)$，
+即 $\tg x-\tg y\leqslant\sec x-\sec y$。
+
+5. 由正弦定理和本章例 1，
+\[ \frac{a}{kb}=\frac{\sin A}{k\sin B}=\frac{\sin kB}{k\sin B}<\frac{kB}{kB}=1. \]
+本题是练习题三第 14 题的推广。
+
+\zxswsub{练习题十解答}
+
+1. 2. 3. 4. 由练习题八、4、（2）：
+\[ 3\sqrt{3}\,r^{2}\leqslant\Delta\leqslant\frac{s^{2}}{3\sqrt{3}}\leqslant\frac{3\sqrt{3}}{4}R^{2}, \]
+仅当 $a=b=c$ 时，取“$=$”。
+
+5. 6. 7. 8. 由练习题八、6：
+\[ 9r\leqslant h_{a}+h_{b}+h_{c}\leqslant t_{a}+t_{b}+t_{c}\leqslant\sqrt{3}\,s. \]
+仅当 $a=b=c$ 时，取“$=$”。
+
+9. 由 $h_{a}\leqslant t_{a}\leqslant m_{a}$ 及练习题八、7，有
+\[ h_{a}+h_{b}+h_{c}\leqslant t_{a}+t_{b}+t_{c}\leqslant m_{a}+m_{b}+m_{c}\leqslant\frac{9}{2}R. \]
+仅当 $a=b=c$ 时，取“$=$”。
+
+10. 11. 12. 由练习题三、11，（2）：
+\[ \Delta\leqslant\frac{a^{2}}{4}\ctg\frac{A}{2}. \]
+仅当 $b=c$ 时，取“$=$”。
+
+13. 14. 15. 由
+\[ h_{a}=R[\cos A+\cos(B-C)]\leqslant 2R\cos^{2}\frac{A}{2}. \]
+
+18. 由 40 页例 2。
+
+19. 可令 $\triangle A'B'C'$ 中，$a'=m_{a}$，$b'=m_{b}$，$c'=m_{c}$，那么
+\[ \Delta'=\frac{3}{4}\Delta, \]
+由 $\Delta=\dfrac{4}{3}\Delta'\leqslant\dfrac{4}{3}\cdot\dfrac{s'^{2}}{3\sqrt{3}}$，
+当且仅当 $m_{a}=m_{b}=m_{c}$，即 $a=b=c$ 时，取“$=$”。
+
+20. 令 $BC=a$，$AC=l$，$OC=x$，$\angle DAC=\alpha$，
+\begin{align*}
+S(P)&=\frac{x^{2}}{2}\cdot\frac{\sin\alpha\sin(\alpha+P)}{\sin P}+\frac{(l-x)^{2}}{2}\frac{\sin\alpha\sin(\alpha+P)}{\sin P}\\
+&=\frac{1}{2}\sin\alpha[x^{2}+(l-x)^{2}]\frac{a}{x}=\frac{a}{2}\sin\alpha\left(2x+\frac{l^{2}}{x}-2l\right)\\
+&\geqslant\frac{a}{2}\sin\alpha(2\sqrt{2}\,l-2l)=(\sqrt{2}-1)al\sin\alpha.
+\end{align*}
+当且仅当 $2x=\dfrac{l^{2}}{x}$，即 $x=\dfrac{l}{\sqrt{2}}$ 时，$S(P)=(\sqrt{2}-1)la\sin\alpha$ 为所求的最小值。
+
+\zxswsub{练习题十一解答}
+
+1. 令内心是 $I$，则
+\[ (OP+OQ)^{2}\leqslant 2(OP^{2}+OQ^{2})=4(OI^{2}+r^{2})=4(R-r)^{2}. \]
+（见《三角恒等式及应用》p. 95）
+
+2. $\because\ CH=2R\cos C$，$BH=2R\cos B$。
+$\therefore\ C\geqslant B\Leftrightarrow\cos C\leqslant\cos B\Leftrightarrow HC\leqslant HB$。
+
+3.（1）$\dfrac{1}{h_{a}}+\dfrac{1}{h_{b}}+\dfrac{1}{h_{c}}=\dfrac{s}{\Delta}=\dfrac{1}{r}$，
+$\therefore\quad\dfrac{1}{r^{3}}\geqslant\dfrac{27}{h_{a}h_{b}h_{c}}$，
+得证。
+
+（2）$\dfrac{1}{r_{a}}+\dfrac{1}{r_{b}}+\dfrac{1}{r_{c}}=\dfrac{1}{s}\left(\ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}\right)$
+\[ =\frac{1}{s}\left(\frac{s-a}{r}+\frac{s-b}{r}+\frac{s-c}{r}\right)=\frac{1}{r}, \]
+同（1）得证。
+
+4.
+\begin{align*}
+\frac{p_{1}p_{2}p_{3}}{abc}&=\frac{h_{a}-2r}{h_{a}}\cdot\frac{h_{b}-2r}{h_{b}}\cdot\frac{h_{c}-2r}{h_{c}}\\
+&=\left(1-\frac{2r}{h_{a}}\right)\left(1-\frac{2r}{h_{b}}\right)\left(1-\frac{2r}{h_{c}}\right)\\
+&\leqslant\frac{1}{27}\left[3-2r\left(\frac{1}{h_{a}}+\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)\right]^{3}=\frac{1}{27}.
+\end{align*}
+
+5. 令 $P$ 在 $\overset{\frown}{BC}$ 上，$\angle PBC=\theta$，
+（1）$PA\cdot PB\cdot PC=2R\sin\left(\dfrac{\pi}{3}+\theta\right)\cdot 2R\sin\left(\dfrac{\pi}{3}-\theta\right)\cdot 2R\sin\theta$
+\begin{align*}
+&\quad =4R^{3}\sin\left(\frac{\pi}{3}+\theta\right)\left[\cos\left(\frac{\pi}{3}-2\theta\right)-\frac{1}{2}\right]\leqslant 2R^{3}.
+\end{align*}
+$\theta=\dfrac{\pi}{6}$ 取“$=$”。
+
+（2）$PA+PB+PC=2R(\sqrt{3}\cos\theta+\sin\theta)$
+\[ =4R\cos\left(\theta-\frac{\pi}{6}\right)\leqslant 4R. \]
+
+6. 由
+\begin{align*}
+&\frac{\triangle AA'D'+\triangle CC'B'}{ABCD\text{ 面积}}=\frac{\triangle AA'D'}{\triangle ABD}=\frac{\triangle CC'B'}{\triangle CBD}=\frac{\lambda}{(1+\lambda)^{2}}\leqslant\frac{1}{4}.
+\end{align*}
+$\therefore$
+\begin{align*}
+&\frac{\triangle AA'D'+\triangle CC'B'}{ABCD\text{ 面积}}+\frac{\triangle BA'B'+\triangle DC'D'}{ABCD\text{ 面积}}\\
+&\quad \leqslant\frac{1}{4}+\frac{1}{4}=\frac{1}{2}.
+\end{align*}
+即 $\dfrac{A'B'C'D'\text{ 面积}}{ABCD\text{ 面积}}\geqslant\dfrac{1}{2}$。
+
+7. $\dfrac{r}{R}=\cos\dfrac{\pi}{n}\geqslant\cos\dfrac{\pi}{3}=\dfrac{1}{2}$。
+
+8. 左 $\leqslant\dfrac{1}{2}(PC^{2}+QE^{2})+\dfrac{1}{2}(PD^{2}+QF^{2})=2R^{2}$。
+（见《三角恒等式及应用》p. 116，题 20）
+
+9. 令 $\angle APO_{1}=x$，
+\begin{align*}
+PA\cdot PB&=2r_{1}\cos x\cdot 2r_{2}\cos(\pi-x-\alpha)\\
+&=2r_{1}r_{2}[\cos(\pi-\alpha)+\cos(\pi-\alpha-2x)]\\
+&\leqslant 2r_{1}r_{2}(1-\cos\alpha)=4r_{1}r_{2}\sin^{2}\frac{\alpha}{2}.
+\end{align*}
+
+10. 令外心是 $O$，在 $\triangle AOG$ 中，
+\[ R^{2}=\left(\frac{2}{3}m_{a}\right)^{2}+OG^{2}-2\cdot\frac{2}{3}m_{a}\cdot OG\cdot\cos G, \]
+在 $\triangle DOG$ 中，
+\[ R^{2}-\left(\frac{a}{2}\right)^{2}=\left(\frac{1}{3}m_{a}\right)^{2}+OG^{2}+2\cdot\frac{1}{3}m_{a}\cdot OG\cdot\cos G, \]
+由这两式消去 $G$，得
+\[ OG^{2}=R^{2}-\frac{1}{9}(a^{2}+b^{2}+c^{2}). \]
+\[ \therefore\quad GA\cdot GA'=GB\cdot GB'=GC\cdot GC'=R^{2}-OG^{2} \]
+\[ =\frac{1}{9}(a^{2}+b^{2}+c^{2}). \]
+$\therefore$
+\[ \frac{AG}{A'G}+\frac{BG}{B'G}+\frac{CG}{C'G}=\frac{AG^{2}+BG^{2}+CG^{2}}{R^{2}-OG^{2}} \]
+\[ =\frac{\dfrac{4}{9}(m_{a}^{2}+m_{b}^{2}+m_{c}^{2})}{\dfrac{1}{9}(a^{2}+b^{2}+c^{2})}=3. \]
+$\therefore$
+\[ \frac{AG}{A'G}\cdot\frac{BG}{B'G}\cdot\frac{CG}{C'G}\leqslant\left[\frac{1}{3}\left(\frac{AG}{A'G}+\frac{BG}{B'G}+\frac{CG}{C'G}\right)\right]^{3}=1. \]
+% <<<PART_END>>>

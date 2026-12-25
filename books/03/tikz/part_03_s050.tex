@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (3.302,0) arc (0:50.5:3.302);
+\draw[m] (0,0) -- (2.8,3.397);
+\draw[m] (0,0) -- (2.8,0);
+\draw[m] (2.8,0) -- (3.302,0);
+\draw[m] (2.8,0) -- (2.8,3.397);
+\draw[t] (0,0) -- (2.8,1.75);
+\draw[s] (2.8,0.18) -- (2.62,0.18) -- (2.62,0);
+\draw[s] (1,0) arc (0:50.5:1);
+\node[anchor=center] at (1.06,0.92) {$x_{1}$};
+\draw[s] (0.55,0) arc (0:32:0.55);
+\node[anchor=center] at (0.788,0.226) {$x_{2}$};
+\node[anchor=north east] at (-0.14,-0.16) {$O$};
+\node[anchor=north] at (2.8,-0.2) {$A$};
+\node[anchor=north] at (3.382,-0.2) {$E$};
+\node[anchor=south] at (2.75,3.577) {$C$};
+\node[anchor=east] at (1.96,2.58) {$D$};
+\node[anchor=west] at (3,1.8) {$B$};
+\end{tikzpicture}

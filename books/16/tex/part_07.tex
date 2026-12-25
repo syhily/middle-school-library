@@ -1,0 +1,634 @@
+% <<<PART_START>>> book=15 part=part_07 pdf=140-153
+
+\[
+c_1 = \ln 4,\quad c_2 = \ln\frac{1}{16}.
+\]
+\[
+\therefore\quad a_n = e^{\ln 4 + \left(\ln\frac{1}{16}\right)\left(\frac{1}{2}\right)^n}.
+\]
+
+(5) $a_n = \cos n\theta$（提示：用数学归纳法）.
+
+(6) $a_n = a_1\cdot a_{n-1}^{\frac{1}{4}}$，用数学归纳法得 $a_n = a_1^{\frac{4}{3}\left[1-\left(\frac{1}{4}\right)^n\right]}$.
+
+(7) 提示：$\because\ a_{n+1} = \left(\sqrt{a_n} + \frac{1}{2}\right)^2$，
+\[
+\therefore\quad \sqrt{a_{n+1}} = \sqrt{a_n} + \frac{1}{2}.
+\]
+令 $b_n = \sqrt{a_n}$，得 $b_{n+1} - b_n = \frac{1}{2}$，$\because\ b_1 = \sqrt{2}$，
+\[
+\therefore\quad b_n = b_1 + (n-1)\frac{1}{2} = \sqrt{2} + (n-1)\frac{1}{2},
+\]
+\[
+a_n = \frac{1}{4}(n-1)^2 + \sqrt{2}(n-1) + 2.
+\]
+
+(8) 提示：$a_n = a + (n-1)d$，然后对方程 $b_n - b_{n-1} = a_n$ 用逐差法求得 $b_n$.
+
+(9) 简解：
+\[
+\begin{aligned}
+a_n^3 &= (a_1^3 + a_2^3 + \cdots + a_n^3) - (a_1^3 + a_2^3 + \cdots + a_{n-1}^3) \\
+&= (a_1 + a_2 + \cdots + a_n)^2 - (a_1 + a_2 + \cdots + a_{n-1})^2 \\
+&= 2a_n(a_1 + a_2 + \cdots + a_{n-1}) + a_n^2.
+\end{aligned}
+\]
+\[
+a_n^2 - a_n = 2(a_1 + a_2 + \cdots + a_{n-1}),
+\]
+\[
+a_{n-1}^2 - a_{n-1} = 2(a_1 + a_2 + \cdots + a_{n-2}),
+\]
+两式相减得
+\[
+\begin{aligned}
+&a_n^2 - a_{n-1}^2 = a_{n-1} + a_n, \\
+&(a_n + a_{n-1})(a_n - a_{n-1} - 1) = 0.
+\end{aligned}
+\]
+i) $a_n = -a_{n-1}$，$a_n = a_1(-1)^n$. $a_1 = 1$，$\therefore\ a_n = (-1)^n$.
+
+ii) $a_n - a_{n-1} = 1$，$a_n^* = An$，则 $An - A(n-1) = 1$，
+\[
+\therefore\quad A = 1,\ \bar{a}_n = a,
+\]
+$a_n = c_1 + n$. 由 $a_1 = 1,\ c_1 = 0$，
+\[
+\therefore\quad a_n = n.
+\]
+
+(10)\footnote{原书此题 $S_1 = 1$ 与 $a_1 = \frac{1}{2}$ 不一致，且推导中 $(\frac{1}{2})^{n-1}$ 前的加号应为减号，照录原书。} 当 $n = 1$，$a_1 + a_1 = 1$，$a_1 = \frac{1}{2}$；
+
+当 $n = 2$，
+\[
+a_2 + a_1 + a_2 = 2,\ 2a_2 = \frac{3}{2},\ a_2 = \frac{3}{4},\ S_1 = 1,\ S_2 = \frac{5}{4};
+\]
+当 $n \geqslant 2$，$a_n + S_n = n,\ 2S_n - S_{n-1} = n$；
+
+令 $S_n^* = An + B$，代入解得 $A = 1,\ B = -1$. $\therefore\ S_n^* = n - 1$；
+
+齐次特征方程解 $x = \frac{1}{2}$，
+\[
+S_n = \left(\frac{1}{2}\right)^n + (n-1) \quad (n \geqslant 2).
+\]
+\[
+\begin{aligned}
+a_n = S_n - S_{n-1} &= \left(\frac{1}{2}\right)^n + (n-1) + \left(\frac{1}{2}\right)^{n-1} - (n-2) \\
+&= 1 - \left(\frac{1}{2}\right)^n.
+\end{aligned}
+\]
+
+2. (1)
+\[
+\begin{aligned}
+f(x) &= \frac{x}{(1-x)(1-2x)} = \frac{-1}{1-x} + \frac{1}{1-2x} \\
+&= -\sum_{n=0}^{\infty} x^n + \sum_{n=0}^{\infty} (2x)^n = \sum_{n=0}^{\infty} (2^n - 1)x^n, \\
+\therefore\quad &a_n = 2^n - 1.
+\end{aligned}
+\]
+
+(2) $f(x) = \dfrac{1-7x}{1-5x+6x^2} = \dfrac{5}{1-2x} - \dfrac{4}{1-3x}$.
+\[
+\therefore\quad a_n = 5\cdot 2^n - 4\cdot 3^n.
+\]
+
+(3)\footnote{原书分母误印为 $1-x-9x+9x^3$，应为 $1-x-9x^2+9x^3$。}
+\[
+\begin{aligned}
+f(x) &= \frac{x+x^2}{1-x-9x+9x^3} \\
+&= \frac{-\frac{1}{4}}{1-x} + \frac{\frac{1}{3}}{1-3x} + \frac{-\frac{1}{12}}{1+3x} \\
+&= -\frac{1}{4}\sum_{n=0}^{\infty} x^n + \frac{1}{3}\sum_{n=0}^{\infty} (3x)^n - \frac{1}{12}\sum_{n=0}^{\infty} (-3x)^n \\
+&= \sum_{n=0}^{\infty} \frac{1}{12}\left[-3 + 4\cdot 3^n - (-3)^n\right]x^n. \\
+\therefore\quad a_n &= \frac{1}{12}\left[-3 + 4\cdot 3^n - (-3)^n\right].
+\end{aligned}
+\]
+
+\zxswsub{练习题四}
+
+1. (1) 简解：以 $a_n = (b_n + k)$ 代入原式得
+\[
+b_{n+1}\cdot b_n + (5+k)b_{n+1} + (k+1)b_n + k^2 + 6k + 9 = 0.
+\]
+设
+\[
+k^2 + 6k + 9 = 0,\ (k+3)^2 = 0,\ k = -3,
+\]
+\[
+\frac{5+k}{b_n} + \frac{k+1}{b_{n+1}} + 1 = 0,\ \frac{-2}{b_{n+1}} + \frac{2}{b_n} + 1 = 0.
+\]
+令 $u_n = \dfrac{1}{b_n}$，$-2u_{n+1} + 2u_n + 1 = 0$，$u_{n+1} - u_n = \dfrac{1}{2}$，
+\[
+\therefore\quad u_n = u_1 + (n-1)\frac{1}{2}.
+\]
+\[
+b_n = \frac{1}{c_1 + \frac{1}{2}(n-1)},\quad a_n = \frac{1}{c_1 + \frac{1}{2}(n-1)} - 3.
+\]
+
+(2) 简解：$\dfrac{2n}{a_n} - 1 = \dfrac{(n+1)n}{a_{n+1}\cdot a_n}$，令 $b_n = \dfrac{n}{a_n}$，
+\[
+b_{n+1}\cdot b_n - 2b_n + 1 = 0.
+\]
+令 $b_n = (u_n + k)$，
+\[
+u_{n+1}\cdot u_n + ku_{n+1} + (k-2)u_n + (k^2 - 2k + 1) = 0.
+\]
+取 $k = 1$，
+\[
+u_{n+1}\cdot u_n + u_{n+1} - u_n = 0,
+\]
+\[
+\frac{1}{u_{n+1}} - \frac{1}{u_n} = 1,
+\]
+令
+\[
+c_n = \frac{1}{u_n}.
+\]
+\[
+c_n = c_1 + (n-1),\quad u_n = \frac{1}{c_1 + (n-1)},
+\]
+\[
+b_n = \frac{1}{c_1 + (n-1)} + 1 = \frac{c_1 + n}{c_1 + (n-1)}.
+\]
+\[
+a_n = \frac{n[c_1 + (n-1)]}{c_1 + n},\quad a_1 = 2,\quad \frac{c_1}{c_1 + 1} = 2,
+\]
+\[
+\therefore\quad c_1 = -2.\quad a_n = \frac{n(n-3)}{n-2}.
+\]
+
+(3) $\because\ (1 + n + n^2)(a_{n+1} - a_n) = 1 + a_{n+1}a_n$，
+\[
+\frac{a_{n+1} - a_n}{1 + a_{n+1}a_n} = \frac{1}{1 + n + n^2} = \frac{\dfrac{1}{n} - \dfrac{1}{n+1}}{1 + \dfrac{1}{n}\cdot\dfrac{1}{n+1}},
+\]
+\[
+\therefore\quad a_n = -\frac{1}{n}.
+\]
+
+(4) $2a_3 = \frac{1}{2} + 1,\quad a_3 = \frac{3}{4}$，
+\[
+2n\cdot\frac{a_n}{n} = (n-2)\frac{a_{n-1}}{n-1} + \frac{a_{n-2}}{n-2}.
+\]
+令
+\[
+b_n = \frac{a_n}{n},
+\]
+\[
+2nb_n = (n-2)b_{n-1} + b_{n-2}.
+\]
+\[
+n(2b_n - b_{n-1}) = -(2b_{n-1} - b_{n-2}).
+\]
+令 $c_n = 2b_n - b_{n-1}$，得 $nc_n = -c_{n-1}$，递推得
+\[
+\begin{aligned}
+c_n &= -\frac{1}{n}c_{n-1} = \left(-\frac{1}{n}\right)\left(-\frac{1}{n-1}\right)c_{n-2} = \cdots \\
+&= (-1)^{n-2}\cdot\frac{2}{n!}c_3.
+\end{aligned}
+\]
+而
+\[
+c_3 = 2b_3 - b_2 = 0,
+\]
+\[
+\therefore\quad c_n = 0,\quad 2b_n - b_{n-1} = 0,
+\]
+\[
+b_n = \left(\frac{1}{2}\right)^{n-2}\cdot b_2 = \left(\frac{1}{2}\right)^{n-1},
+\]
+\[
+\therefore\quad a_n = \frac{n}{2^{n-1}}.
+\]
+
+(5) $\bar{a}_n = (n-2)!$，$\therefore\ a_n = (n-2)!\,b_n$. 代入原方程
+\[
+b_{n+2} - 3b_{n+1} + 2b_n = 0.\quad b_n = c_1\cdot 2^n + c_2.
+\]
+\[
+\therefore\quad a_n = (n-2)!\,(c_1\cdot 2^n + c_2).
+\]
+
+(6) 令 $b_n = na_n$，$b_n + b_{n-1} = 2^n$，
+\[
+(-1)^n b_n - (-1)^{n-1}b_{n-1} = (-2)^n.
+\]
+迭加得
+\[
+b_n = \frac{2}{3}\left[2^n - (-1)^n\right] + b_0,
+\]
+\[
+a_n = \frac{2}{3n}\left[2^n - (-1)^n\right] + \frac{b_0}{n}.
+\]
+
+(7) $\because\ (a_{n+1} - 2a_n)(a_{n+1} - a_n) = 0$，
+\[
+\therefore\quad a_{n+1} = 2a_n \quad \text{或} \quad a_{n+1} = a_n.
+\]
+$\therefore\ a_n = c_1\cdot 2^{n-1}$ 或 $a_n = c$（常数列）.
+
+(8) 令 $b_n = a_n^2$，$b_n - 2b_{n-1} = 1$. 且
+\[
+a_1^2 = 9,\quad b_1 = 9,\quad b_n^* = -1,\quad b_n = c_0\cdot 2^{n-1},
+\]
+\[
+\therefore\quad b_n = b_n^* + \bar{b}_n = c_0\cdot 2^{n-1} - 1.
+\]
+当 $n = 1$ 时，$c_0 - 1 = 9$，$b_1^* = 10$，$\therefore\ b_n = 10\cdot 2^{n-1} - 1$.
+\[
+a_n = \pm\sqrt{5\cdot 2^{n-1} - 1}.
+\]
+
+(9) $\because\ (a_{n+1} - 5^{n+1}a_n)(a_{n+1} - 5^n a_n) = 0$，
+\[
+\therefore\quad a_{n+1} = 5^{n+1}a_n \quad \text{或} \quad a_{n+1} = 5^n a_n.
+\]
+得 $a_n = 5^{\frac{(n-1)(n+2)}{2}}\cdot a_1$ 或 $a_n = 5^{\frac{n(n-1)}{2}}\cdot a_1$.
+
+(10) $\because\ (a_{n+1} - n^2 a_n)(a_{n+1} - na_n) = 0$，
+\[
+\therefore\quad a_{n+1} = n^2 a_n \quad \text{或} \quad a_{n+1} = na_n.
+\]
+\[
+\therefore\quad a_n = [(n-1)!]^2 a_1 \quad \text{或} \quad a_n = (n-1)!\,a_1.
+\]
+
+2. $2 + \dfrac{1}{S_{n-1}} - \dfrac{1}{S_n} = 0$，（$n \geqslant 2$）令 $x_n = \dfrac{1}{S_n}$，则
+\[
+x_n - x_{n-1} - 2 = 0.
+\]
+\[
+\therefore\quad x_n = x_1 + (n-1)2,
+\]
+又 $\because\ S_1 = a_1 = 1,\quad x_1 = 1$.
+\[
+\therefore\quad x_n = 2n - 1,\quad S_n = \frac{1}{2n-1}.
+\]
+\[
+\begin{aligned}
+a_n = S_n - S_{n-1} &= \frac{1}{2n-1} - \frac{1}{2n-3} \\
+&= \frac{-2}{(2n-1)(2n-3)}.\quad (n \geqslant 2)
+\end{aligned}
+\]
+
+3. (1) $a_{n+1} = \sqrt{5 + a_n}$.
+
+(2) $a_n$ 是正数列，为求 $a_n$ 的极限，我们先证明 $a_n$ 的极限存在.
+\[
+\because\quad a_2 - a_1 = \sqrt{5 + \sqrt{5}} - \sqrt{5}
+\]
+\[
+= \frac{\sqrt{5}}{\sqrt{5 + \sqrt{5}} + \sqrt{5}} > 0,
+\]
+设 $a_n > a_{n-1}$ 成立，则
+\[
+\begin{aligned}
+a_{n+1} - a_n &= \sqrt{5 + a_n} - \sqrt{5 + a_{n-1}} \\
+&= \frac{a_n - a_{n-1}}{\sqrt{5 + a_n} + \sqrt{5 + a_{n-1}}} > 0.
+\end{aligned}
+\]
+$\therefore\ \{a_n\}$ 为递增数列. 再证 $\{a_n\}$ 是有上界的.
+\[
+\because\quad a_1 = \sqrt{5} < 3,\quad a_2 = \sqrt{5 + \sqrt{5}} < \sqrt{5 + 3} < 3,
+\]
+不妨设 $a_n < 3$ 成立，
+\[
+a_{n+1} = \sqrt{5 + a_n} < \sqrt{5 + 3} < 3
+\]
+也成立，故 $\{a_n\}$ 是单调递增有上界的正数列. $\therefore\ a_n$ 必有极限. 设
+\[
+\lim_{n \to \infty} a_n = A,\quad \lim_{n \to \infty} a_{n+1} = \lim_{n \to \infty}\sqrt{5 + a_n},\quad A = \sqrt{5 + A}.
+\]
+\[
+A^2 - A - 5 = 0,\quad A = \frac{1 + \sqrt{21}}{2}.
+\]
+\[
+\therefore\quad \lim_{n \to \infty} a_n = \frac{1 + \sqrt{21}}{2}.
+\]
+
+4. $\because\ x_{n+1} + 1 = 3 - \dfrac{1}{x_n + 1}$，令
+\[
+u_n = x_n + 1,\quad u_{n+1} = 3 - \frac{1}{u_n}.
+\]
+\[
+u_{n+1}u_n - 3u_n + 1 = 0,
+\]
+令
+\[
+v_n = u_n + k.
+\]
+\[
+v_{n+1}\cdot v_n + k(v_{n+1} + v_n) - 3v_n + (k^2 - 3k + 1) = 0,
+\]
+令
+\[
+k^2 - 3k + 1 = 0,
+\]
+
+\[
+k = \frac{3 \pm \sqrt{5}}{2},
+\]
+\[
+\therefore\quad v_{n+1}v_n + kv_{n+1} + (k-3)v_n = 0.
+\]
+\[
+1 + \frac{k}{v_n} + \frac{k-3}{v_{n+1}} = 0.
+\]
+令
+\[
+a_n = \frac{1}{v_n},
+\]
+\[
+(3-k)a_{n+1} - ka_n = 1.
+\]
+设 $a_n^* = m$，$(3-k-k)m = 1$，
+\[
+m = \frac{1}{3-2k},\quad a_n^* = \frac{1}{3-2k}.
+\]
+而
+\[
+\bar{a}_n = c_1\left(\frac{k}{3-k}\right)^n,
+\]
+\[
+\therefore\quad a_n = c_1\left(\frac{k}{3-k}\right)^n + \frac{1}{3-2k}.
+\]
+\[
+v_n = \frac{1}{c_1\left(\dfrac{k}{3-k}\right)^n + \dfrac{1}{3-2k}},
+\]
+\[
+u_n = v_n + k = \frac{1}{c_1\left(\dfrac{k}{3-k}\right)^n + \dfrac{1}{3-2k}} + k.
+\]
+\[
+x_n = u_n - 1 = \frac{1}{c_1\left(\dfrac{k}{3-k}\right)^n + \dfrac{1}{3-2k}} + (k-1).
+\]
+$\because\ x_1 = 1$，
+
+确定
+\[
+c_1 = \frac{(1-k)(3-k)}{k(2-k)(3-2k)},
+\]
+其中
+\[
+k = \frac{3 \pm \sqrt{5}}{2}.
+\]
+
+5. 将 $a_n = n!$ 代入方程，
+\[
+\begin{aligned}
+&(n+2)! - (n+1)\left[(n+1)! + n!\right] \\
+=\ &(n+2)(n+1)! - (n+1)(n+1)! - (n+1)! \\
+=\ &0,
+\end{aligned}
+\]
+$\therefore\ n!$ 是方程的特解. 令 $a_n = n!\,b_n$. 又
+\[
+\because\quad (n+2)! = (n+1)\left[(n+1)! + n!\right],
+\]
+\[
+\begin{aligned}
+&(n+2)!\,b_{n+2} - (n+1)\left[(n+1)!\,b_{n+1} + n!\,b_n\right] = 0, \\
+&(n+1)!\,[(n+1) + 1]b_{n+2} - (n+1)(n+1)!\,b_{n+1} \\
+&\qquad\quad - (n+1)!\,b_n = 0,
+\end{aligned}
+\]
+\[
+(n+1)!\,\left[(n+2)b_{n+2} - (n+1)b_{n+1} - b_n\right] = 0,
+\]
+\[
+(n+2)(b_{n+2} - b_{n+1}) + (b_{n+1} - b_n) = 0,
+\]
+令
+\[
+c_n = b_{n+1} - b_n,
+\]
+\[
+\begin{aligned}
+c_{n+1} &= \left(-\frac{1}{n+2}\right)c_n = \left(-\frac{1}{n+2}\right)\left(-\frac{1}{n+1}\right)c_{n-1} = \cdots \\
+&= \left(-\frac{1}{n+2}\right)\left(-\frac{1}{n+1}\right)\cdots\left(-\frac{1}{3}\right)c_1 \\
+&= \frac{(-1)^{n+2}\cdot 2}{(n+2)!}\cdot c_1,
+\end{aligned}
+\]
+\[
+c_n = \frac{(-1)^{n+1}}{(n+1)!}c_0.
+\]
+\[
+b_{n+1} - b_n = \frac{(-1)^{n+1}}{(n+1)!}c_0,
+\]
+由 $\sum_{k=1}^{n}(b_{k+1} - b_k) = \sum_{k=1}^{n}\dfrac{(-1)^{k+1}}{(k+1)!}c_0$，得
+\[
+b_n = c_0\left[\frac{(-1)^2}{2!} + \frac{(-1)^3}{3!} + \cdots + \frac{(-1)^n}{n!}\right] + b_1,
+\]
+\[
+a_n = n!\left\{c_0\left[\frac{(-1)^2}{2!} + \frac{(-1)^3}{3!} + \cdots + \frac{(-1)^n}{n!}\right] + b_1\right\}.
+\]
+
+6. 与上题同，可证 $n$ 是方程的特解.
+
+设方程通解是 $a_n = nb_n$. 代入原方程得
+\[
+(n+1)(n+2)\left[(n+1)b_{n+2} - (2n+1)b_{n+1} + nb_n\right] = 0.
+\]
+\[
+(n+1)(b_{n+2} - b_{n+1}) - n(b_{n+1} - b_n) = 0.
+\]
+令 $c_n = b_{n+1} - b_n$，$(n+1)c_{n+1} - nc_n = 0$，
+\[
+c_n = \frac{n!}{(n+1)!}c_1 = \frac{1}{n+1}c_1,
+\]
+\[
+\therefore\quad c_n = \frac{1}{n}c_1.
+\]
+\[
+b_{n+1} - b_n = \frac{1}{n}c_1,
+\]
+得
+\[
+b_n = \left(1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n-1}\right)c_1 + b_1.
+\]
+\[
+\therefore\quad a_n = n\left[1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n-1}\right]c_1 + nb_1.
+\]
+
+7. $\because\ 3^{n+2} - n(n-1)3^{n+1} + 3[n(n-1) - 3]\cdot 3^n = 0$. 故证得.
+
+8. (1)
+\[
+S_n - S_{n-1} = \frac{n}{n-1}a_n - \frac{n-1}{n-2}a_{n-1}.\quad (n \geqslant 3)
+\]
+而
+\[
+S_n - S_{n-1} = a_n \quad (n \geqslant 2),
+\]
+\[
+\therefore\quad \frac{1}{n-1}a_n = \frac{n-1}{n-2}a_{n-1},
+\]
+\[
+\begin{aligned}
+\therefore\quad a_n &= \frac{(n-1)^2}{n-2}a_{n-1} = \frac{(n-1)^2}{n-2}\cdot\frac{(n-2)^2}{n-3}a_{n-2} = \cdots \\
+&= \frac{(n-1)^2}{n-1}\times\frac{(n-2)^2}{n-3}\times\frac{(n-3)^2}{n-4}\times\cdots\times\frac{2^2}{1}\times a_2 \\
+&= (n-1)\cdot(n-1)!\,a_2 = (n-1)(n-1)! \\
+&= n! - (n-1)!.
+\end{aligned}
+\]
+\[
+\therefore\quad S_n = n!.
+\]
+
+\zxswsub{练习题五}
+
+1. (1) 提示：从第二项开始，它是一个二阶等差数列，
+\[
+\therefore\quad a_n = 2 + 3(n-1)(n-2).
+\]
+
+(2) 提示：它是二阶等差数列，
+\[
+a_n = 7n - (n-1)(n-2).
+\]
+
+(3) 提示：它是四阶等差数列，
+\[
+a_n = (n-2)(n-1)n(n+1) + (n-1)n - n + 2.
+\]
+
+(4) 提示：先考虑数列：$3,\ 5,\ 9,\ 17,\ 33,\ \cdots$
+\[
+\therefore\quad a_n = (2^n + 1)^2.
+\]
+
+2. 简解：$a_n - 2a_{n-1} = 2(a_{n-1} - 2a_{n-2})$，$\because\ a_0 = 1$.
+\[
+\therefore\quad a_1 - 2a_0 = 2,\ a_1 = 4.\quad a_2 - 2a_1 = 4,\ a_2 = 12.
+\]
+\[
+a_n = (c_1n + c_2)\cdot 2^n,
+\]
+其中 $c_1, c_2$ 由 $a_1, a_2$ 确定.
+
+3. 简解：第 $n$ 秒走过的路程为 $a_n - a_{n-1}$. 第 $n+1$ 秒走过的路程为 $a_{n+1} - a_n$.
+\[
+\therefore\quad a_{n+1} - a_n = 2(a_n - a_{n-1}),
+\]
+且
+\[
+a_0 = 3,\quad a_3 = 10.
+\]
+\[
+\therefore\quad a_n = 2 + 2^n.
+\]
+
+4. (1) $a_{n+1} = 2(a_n - 2)$,
+
+(2) $a_n = 3\cdot 2^n + 4$.
+
+(3) 由 $a_n > 1000$，得 $n = 9$.
+
+5. 提示：若先走上一级，则走上剩下的 $(n-1)$ 级的方法有 $a_{n-1}$ 种，若第一次走上 $2$ 级，则走上剩下的 $(n-2)$ 级的方法有 $a_{n-2}$ 种，
+\[
+\therefore\quad a_n = a_{n-2} + a_{n-1}.
+\]
+
+6. 提示：若第一格着的是蓝色，那么余下的 $(n-1)$ 格附合题意的着色方法有 $a_{n-1}$ 种，若第一格着的是红色，那么第二格只能着蓝色，余下的 $(n-2)$ 格附合题意的着色方法有 $a_{n-2}$ 个.
+\[
+\therefore\quad a_n = a_{n-1} + a_{n-2}.
+\]
+
+7. 提示：i) 第一格着色有 $l$ 种方法，则第二格有 $l-1$ 种方法，所以两端两格的着色方法有 $b_2 = l(l-1)$ 种.
+\[
+a_n = (l-1)a_{n-1},\quad a_1 = l,\quad a_n = l(l-1)^{n-1}.
+\]
+ii) 对于 i) 中的 $a_n$，它的两端有两种可能性：第一种是两端着不同的颜色，所以应有 $b_n$ 种方法；第二种是两端着相同的颜色，那么它相当于 $(n-1)$ 格的两端着不同的颜色的情况，即有 $b_{n-1}$ 种方法.
+\[
+\therefore\quad a_n = b_n + b_{n-1}.
+\]
+iii) $b_n + b_{n-1} = l(l-1)^{n-1}$.
+\[
+b_n^* = (l-1)^n,\quad \bar{b}_n = c(-1)^n.
+\]
+\[
+b_n = c\cdot(-1)^n + (l-1)^n \quad (n \geqslant 2),
+\]
+\[
+\because\quad b_2 = l(l-1),
+\]
+\[
+\therefore\quad c = l-1.
+\]
+\[
+b_n = (l-1)(-1)^n + (l-1)^n.
+\]
+
+8. 简解：$\because\ D_n = 5D_{n-1} - 6D_{n-2}$，
+\[
+\because\quad D_1 = 5,\quad D_2 = 19.
+\]
+\[
+D_n - 5D_{n-1} + 6D_{n-2} = 0.
+\]
+\[
+x^2 - 5x + 6 = 0.\quad x_1 = 3,\quad x_2 = 2.
+\]
+\[
+\therefore\quad D_n = c_1\cdot 3^n + c_2\cdot 2^n.
+\]
+\[
+\begin{cases}
+c_1\cdot 3 + c_2\cdot 2 = 5, \\
+c_1\cdot 9 + c_2\cdot 4 = 19,
+\end{cases}
+\qquad c_1 = 3,\quad c_2 = -2.
+\]
+\[
+\therefore\quad D_n = 3^{n+1} - 2^{n+1}.
+\]
+
+9.
+\begin{zxswsmalltable}
+\begin{tabular}{|l|c|c|c|}
+\hline
+ & & 盐 & 水 \\
+\hline
+操作了第 $n$ 次 & $A\colon a_n\%$ & $3a_n$ & $300 - 3a_n$ \\
+\hline
+取出 100 克 & & $a_n$ & $100 - a_n$ \\
+\hline
+余 200 克 & & $2a_n$ & $200 - 2a_n$ \\
+\hline
+操作第 $n+1$ 次 & $A\colon a_{n+1}\%$ & $2a_n + b_n$ & $300 - (2a_n + b_n)$ \\
+\hline\hline
+操作了第 $n$ 次 & $B\colon b_n\%$ & $3b_n$ & $300 - 3b_n$ \\
+\hline
+取出 100 克 & & $b_n$ & $100 - b_n$ \\
+\hline
+余 200 克 & & $2b_n$ & $200 - 2b_n$ \\
+\hline
+操作第 $n+1$ 次 & $B\colon b_{n+1}\%$ & $2b_n + a_n$ & $300 - (2b_n + a_n)$ \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+\[
+\therefore\quad
+\left\{
+\begin{array}{l}
+a_{n+1} = \dfrac{1}{3}(2a_n + b_n), \qquad \text{①} \\[6pt]
+b_{n+1} = \dfrac{1}{3}(2b_n + a_n), \qquad \text{②}
+\end{array}
+\right.
+\]
+且 $a_1 = 12,\ a_2 = 10.\ b_1 = 6,\ b_2 = 8$.
+
+①+②
+\[
+a_{n+1} + b_{n+1} = a_n + b_n \quad (n \in N),
+\]
+\[
+a_n + b_n = a_1 + b_1 = 18 \quad \text{（常数）}.
+\]
+①代入②
+\[
+3a_{n+2} - 4a_{n+1} + a_n = 0,
+\]
+\[
+\therefore\quad a_n = \left(\frac{1}{3}\right)^{n-2} + 9.
+\]
+
+% <<<PART_END>>>

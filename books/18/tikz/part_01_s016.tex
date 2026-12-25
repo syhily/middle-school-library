@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
+\coordinate (O) at (0,0);
+\coordinate (A) at (4.4,0);
+\coordinate (C) at (3.6,1.7);
+\coordinate (B) at (0.9,1.7);
+\draw[->] (O) -- (B);
+\draw[->] (B) -- (C);
+\draw[->] (C) -- (A);
+\draw[->] (O) -- (A);
+\draw[->] (O) -- (C);
+\draw[->] (B) -- (A);
+\node[left=1.2mm] at (0.42,0.9) {$\boldsymbol{a}$};
+\node[above=1.2mm] at (2.25,1.7) {$\boldsymbol{b}$};
+\node[right=1.5mm] at (4.0,0.85) {$\boldsymbol{c}$};
+\node[below=1.2mm] at (2.2,0) {$\boldsymbol{f}$};
+\node at (1.45,0.42) {$\boldsymbol{d}$};
+\node at (3.05,1.05) {$\boldsymbol{e}$};
+\end{tikzpicture}

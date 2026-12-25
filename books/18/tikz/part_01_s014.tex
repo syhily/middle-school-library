@@ -1,0 +1,17 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (O) at (0,0); \coordinate (A) at (3.253,1.057); \coordinate (B) at (-3.755,1.517); \coordinate (C) at (-0.502,2.574);
+\draw[->] (0,-0.95) -- (0,3.2); \node[above=1.2mm] at (0,3.2) {北};
+\draw (-3.7,0) -- (3.6,0); \node[right=1.5mm] at (3.6,0) {东};
+\draw[dashed] (B) -- (C) -- (A);
+\draw[->] (O) -- (A); \draw[->] (O) -- (B); \draw[->] (O) -- (C);
+\draw (0.000,0.560) arc (90.00:158.00:0.560);
+\draw (0.533,0.173) arc (18.00:90.00:0.560);
+\node at (-0.65,0.88) {$68^{\circ}$};
+\node at (0.7,0.95) {$72^{\circ}$};
+\node at (-2.15,1.25) {$45$};
+\node at (1.95,0.78) {$38$};
+\node[above left=1.2mm] at (C) {$C$};
+\node[right=1.5mm] at (A) {$A$};
+\node[left=1.5mm] at (B) {$B$};
+\node[below left=1.2mm] at (O) {$O$};
+\end{tikzpicture}

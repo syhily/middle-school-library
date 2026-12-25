@@ -1,0 +1,84 @@
+\begin{tikzpicture}[x=7mm,y=5.5mm,line cap=round,line join=round,>=Stealth,label distance=1pt,
+ v/.style={circle,fill=black,inner sep=1.2pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
+ e/.style={line width=0.75pt}, de/.style={line width=0.75pt,->,shorten <=1.5pt,shorten >=1.5pt},
+ sub/.style={font=\scriptsize,inner sep=2pt}]
+\begin{scope}[shift={(0,0)}]
+\node[v,label=left:$v_1$] (v1) at (0,1.5) {};
+\node[v,label=above:$v_2$] (v2) at (1.4,3.0) {};
+\node[v,label=below:$v_3$] (v3) at (1.4,0) {};
+\node[v,label=above:$v_4$] (v4) at (3.8,3.0) {};
+\node[v,label=below:$v_5$] (v5) at (3.8,0) {};
+\node[v,label=right:$v_6$] (v6) at (5.2,1.5) {};
+\draw[de] (v1) -- (v2);
+\node[lb] at (0.28,2.24) {$4$};
+\node[lb] at (0.68,2.66) {$\mathbf{3}$};
+\draw[de] (v1) -- (v3);
+\node[lb] at (0.28,0.76) {$8$};
+\node[lb] at (0.68,0.34) {$\mathbf{2}$};
+\draw[de] (v2) -- (v3);
+\node[lb] at (1.10,1.86) {$4$};
+\node[lb] at (1.10,1.14) {$\mathbf{2}$};
+\draw[de] (v2) -- (v4);
+\node[lb] at (2.36,3.30) {$4$};
+\node[lb] at (2.89,3.30) {$\mathbf{0}$};
+\draw[de] (v2) -- (v5);
+\node[lb] at (2.16,2.53) {$1$};
+\node[lb] at (2.59,1.99) {$\mathbf{1}$};
+\draw[de] (v3) -- (v4);
+\node[lb] at (2.21,0.53) {$2$};
+\node[lb] at (2.64,1.07) {$\mathbf{2}$};
+\draw[de] (v3) -- (v5);
+\node[lb] at (2.36,-0.30) {$2$};
+\node[lb] at (2.89,-0.30) {$\mathbf{2}$};
+\draw[de] (v4) -- (v5);
+\node[lb] at (4.10,1.86) {$6$};
+\node[lb] at (4.10,1.14) {$\mathbf{0}$};
+\draw[de] (v4) -- (v6);
+\node[lb] at (4.55,2.63) {$7$};
+\node[lb] at (4.92,2.24) {$\mathbf{2}$};
+\draw[de] (v5) -- (v6);
+\node[lb] at (4.55,0.37) {$9$};
+\node[lb] at (4.92,0.76) {$\mathbf{3}$};
+\node[sub] at (2.6,-1.05) {(a)};
+\end{scope}
+\begin{scope}[shift={(0,-5.1)}]
+\node[v,label=left:$v_1$] (v1) at (0,1.5) {};
+\node[v,label=above:$v_2$] (v2) at (1.4,3.0) {};
+\node[v,label=below:$v_3$] (v3) at (1.4,0) {};
+\node[v,label=above:$v_4$] (v4) at (3.8,3.0) {};
+\node[v,label=below:$v_5$] (v5) at (3.8,0) {};
+\node[v,label=right:$v_6$] (v6) at (5.2,1.5) {};
+\draw[de] (v1) -- (v2);
+\node[lb] at (0.28,2.24) {$4$};
+\node[lb] at (0.68,2.66) {$\mathbf{3}$};
+\draw[de] (v1) -- (v3);
+\node[lb] at (0.28,0.76) {$8$};
+\node[lb] at (0.68,0.34) {$\mathbf{2}$};
+\draw[de] (v2) -- (v3);
+\node[lb] at (1.10,1.86) {$4$};
+\node[lb] at (1.10,1.14) {$\mathbf{2}$};
+\draw[de] (v2) -- (v4);
+\node[lb] at (2.36,3.30) {$4$};
+\node[lb] at (2.89,3.30) {$\mathbf{0}$};
+\draw[de] (v2) -- (v5);
+\node[lb] at (2.16,2.53) {$1$};
+\node[lb] at (2.59,1.99) {$\mathbf{1}$};
+\draw[de] (v3) -- (v4);
+\node[lb] at (2.21,0.53) {$2$};
+\node[lb] at (2.64,1.07) {$\mathbf{2}$};
+\draw[de] (v3) -- (v5);
+\node[lb] at (2.36,-0.30) {$2$};
+\node[lb] at (2.89,-0.30) {$\mathbf{2}$};
+\draw[de] (v4) -- (v5);
+\node[lb] at (4.10,1.86) {$6$};
+\node[lb] at (4.10,1.14) {$\mathbf{0}$};
+\draw[de] (v4) -- (v6);
+\node[lb] at (4.55,2.63) {$7$};
+\node[lb] at (4.92,2.24) {$\mathbf{2}$};
+\draw[de] (v5) -- (v6);
+\node[lb] at (4.55,0.37) {$9$};
+\node[lb] at (4.92,0.76) {$\mathbf{3}$};
+\node[sub] at (2.6,-1.05) {(b)};
+\end{scope}
+\node[sub] at (2.6,-6.95) {图 8.2};
+\end{tikzpicture}

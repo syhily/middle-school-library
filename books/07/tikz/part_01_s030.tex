@@ -1,0 +1,30 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.02pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
+\coordinate (L) at (-2.908,0.764);
+\coordinate (T) at (0.604,3.022);
+\coordinate (R) at (2.908,-0.456);
+\coordinate (BR) at (2.908,-2.805);
+\coordinate (B) at (-0.570,-2.805);
+\coordinate (BL) at (-2.908,-2.805);
+\coordinate (M) at (0.604,0.764);
+\coordinate (M1) at (0.604,-0.456);
+\draw (L) -- (BL);
+\draw (BL) -- (BR);
+\draw (R) -- (BR);
+\draw (L) -- (M);
+\draw (M) -- (M1);
+\draw (M1) -- (R);
+\draw[line width=1.09pt] (M) -- (B);
+\draw[line width=1.13pt] (L) -- (B);
+\draw[line width=1.13pt] (B) -- (R);
+\draw[dash pattern=on 5pt off 3.5pt,line width=1.02pt] (L) -- (T);
+\draw[dash pattern=on 5pt off 3.5pt,line width=1.02pt] (T) -- (R);
+\draw[dash pattern=on 5pt off 3.5pt] (T) -- (M);
+\node[anchor=center] at (-0.422,1.368) {$\mathrm{I}$};
+\node[anchor=center] at (1.254,0.718) {$\mathrm{II}$};
+\node[anchor=center] at (-2.155,-1.939) {$\mathrm{II}$};
+\node[anchor=center] at (1.482,-2.041) {$\mathrm{I}$};
+\node[anchor=center] at (-3.204,-1.083) {$b$};
+\node[anchor=center] at (-1.768,-3.022) {$a$};
+\node[anchor=center] at (3.159,-1.596) {$a$};
+\node[anchor=center] at (-1.425,-0.946) {$c$};
+\end{tikzpicture}

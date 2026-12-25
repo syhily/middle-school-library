@@ -1,0 +1,15 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (O) at (0.000,0.000); \coordinate (A) at (1.440,0.600); \coordinate (B) at (0.960,1.650); \coordinate (C) at (2.400,2.250);
+\coordinate (M) at (1.440,0.000); \coordinate (N) at (0.960,0.000); \coordinate (Q) at (2.400,0.000); \coordinate (P) at (2.400,0.600);
+\draw[dashed] (N) -- (B) (M) -- (A) (Q) -- (C) (A) -- (P);
+\draw (B) -- (C) (A) -- (C);
+\draw[->] (O) -- (A); \draw[->] (O) -- (B); \draw[->] (O) -- (C);
+\draw[->] (-0.54,0) -- (3.24,0); \node[below=1mm] at (3.18,0) {$x$};
+\draw[->] (0,-0.36) -- (0,2.76); \node[left=1mm] at (0,2.71) {$y$};
+\node[below left=1mm] at (O) {$O$};
+\node[below=1mm] at (N) {$N$}; \node[below=1mm] at (M) {$M$}; \node[below=1mm] at (Q) {$Q$};
+\node[above left=0.8mm] at (B) {$B$};
+\node[above=1mm] at (C) {$C$};
+\node at (1.63,0.38) {$A$};
+\node[right=1mm] at (P) {$P$};
+\end{tikzpicture}

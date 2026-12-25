@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.75pt,line cap=round,line join=round,
+  zxswflow/.style={font=\fontsize{9.5bp}{13.5bp}\selectfont,inner sep=0pt}]
+  \node[zxswflow,anchor=west] (b1) at (0,2.7)
+    {$K(Q)\;\longrightarrow\;A(Q_1)\;\longrightarrow\;A(Q_2)\;\longrightarrow\;A(Q_3)$};
+  \node[zxswflow,anchor=west] (b2) at (0,-2.7)
+    {$K(Q)\;\longrightarrow\;A(Q_4)\;\longrightarrow\;A(Q_5)\;\longrightarrow\;A(Q_6)$};
+  \coordinate (j) at ($(b1.east)!0.5!(b2.east)+(3.4,0)$);
+  \draw[line width=0.6pt] (b1.east) -- (j);
+  \draw[line width=0.6pt] (b2.east) -- (j);
+  \node[zxswflow,anchor=west] (jk) at ($(j)+(1.0,0)$)
+    {（合取）$\;\longrightarrow A(Q_7)\;\longrightarrow$};
+  \node[zxswflow,anchor=north] (last) at ($(b1.west)!0.5!(jk.east)+(0,-6.8)$)
+    {$A(Q_8)\;\longrightarrow\;A(Q_9)\;\longrightarrow\;A(Q_{10})\equiv A(Q)$};
+\end{tikzpicture}

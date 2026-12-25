@@ -1,0 +1,11 @@
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\draw[thick] (-0.3,0) -- (5.6,0);
+\draw[thick] (0.5,0) arc (180:0:2);
+\draw[thick,double distance=4pt] (0.5,0) -- (0.5,3.8);
+\draw[thick,double distance=3pt] (0.5,3.4) -- (5.2,2.15);
+\draw[thin] (2.5,0) -- ($(0.5,3.4)!(2.5,0)!(5.2,2.15)$);
+\node[below] at (2.5,0) {$O$};
+\node[below] at (0.5,0) {$Q$};
+\node[left] at (0.42,3.6) {$P$};
+\node[right] at (5.2,2.15) {$R$};
+\end{tikzpicture}

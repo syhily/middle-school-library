@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.85pt,line cap=round,line join=round]
+  \fill[blue!6] (-10,0) circle (15.2);
+  \fill[red!6] (10,0) circle (15.2);
+  \begin{scope}
+    \clip (-10,0) circle (15.2);
+    \foreach \b in {-30,-26,...,12}
+      \draw[black!52,line width=0.6pt] (-32,\b) -- (32,{\b+21.3});
+  \end{scope}
+  \begin{scope}
+    \clip (10,0) circle (15.2);
+    \foreach \b in {-30,-26,...,12}
+      \draw[black!52,line width=0.6pt] (-32,\b) -- (32,{\b+21.3});
+  \end{scope}
+  \draw (-10,0) circle (15.2);
+  \draw (10,0) circle (15.2);
+  \node[fill=white,inner sep=1.6pt,text=blue!40!black,font=\fontsize{11}{12.5}\selectfont] at (-14.8,0) {$A$};
+  \node[fill=white,inner sep=1.6pt,text=red!45!black,font=\fontsize{11}{12.5}\selectfont] at (14.8,0) {$B$};
+\end{tikzpicture}

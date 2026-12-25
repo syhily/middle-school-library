@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=0.25mm,y=0.25mm,line width=0.65pt,line cap=round,line join=round,v/.style={circle,draw,fill=white,inner sep=0pt,minimum size=1.7mm},vf/.style={circle,fill=black,inner sep=0pt,minimum size=1.2mm},lbl/.style={font=\fontsize{8bp}{9.20bp}\selectfont,inner sep=0.5pt},slbl/.style={font=\fontsize{7.2bp}{8.28bp}\selectfont,inner sep=0.4pt}]
+\draw (50,50)--(12,90) (50,50)--(88,90) (50,50)--(12,8) (50,50)--(50,4) (50,50)--(88,8);
+\node[v] at (50,50) {};
+\node[lbl] at (40,50) {$v$};
+\node[v] at (12,90) [label={[lbl]above left:$v_5$}] {};
+\node[v] at (88,90) [label={[lbl]above right:$v_1$}] {};
+\node[v] at (12,8) [label={[lbl]below left:$v_4$}] {};
+\node[v] at (50,4) [label={[lbl]below:$v_3$}] {};
+\node[v] at (88,8) [label={[lbl]below right:$v_2$}] {};
+\end{tikzpicture}

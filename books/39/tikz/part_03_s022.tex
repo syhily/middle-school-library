@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw (0,0) circle (2.25);
+\draw[dashed] (-2.25,0) arc (180:0:2.25 and 0.52);
+\draw (-2.25,0) arc (180:360:2.25 and 0.52);
+% solid meridian ellipse and dashed orbit great circle tilted
+\draw (-0.6,2.17) .. controls (-1.7,1.2) and (-1.5,-1.4) .. (0.2,-2.24);
+\draw[dashed] (-0.6,2.17) .. controls (1.8,1.6) and (2.2,-0.8) .. (0.2,-2.24);
+\draw[->] (0,-2.2) -- (0,3.05) node[right] {$z$};
+\draw[dashed,->] (0,0) -- (3.1,0) node[below] {$y$};
+\draw[->] (0,0) -- (-1.95,-1.95) node[below left] {$x$};
+\coordinate (P) at (-1.45,-1.72);
+\coordinate (Q) at (0.45,-1.78);
+\coordinate (W) at (-0.35,-1.82);
+\node[left,fill=white,inner sep=1pt] at (P) {$P$};
+\draw (W) -- (Q);
+\draw[fill=white] (W) circle (0.065);
+\draw[fill=white] (Q) circle (0.065);
+\node[below,fill=white,inner sep=1pt] at (W) {$W$};
+\node[right,fill=white,inner sep=1pt] at (Q) {$Q$};
+\node[left,inner sep=1pt] at (-0.05,-0.12) {$O$};
+\end{tikzpicture}

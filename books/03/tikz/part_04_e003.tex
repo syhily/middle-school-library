@@ -1,0 +1,36 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\begin{scope}[shift={(0.4,0.3)}]
+\draw[m] (0,0) -- (1.7,-0.2) -- (3.1,0.95) -- (2.55,2.35) -- (0.6,2.55) --cycle;
+\draw[->,s] (0.711,-0.084) -- (0.989,-0.116);
+\draw[->,s] (2.292,0.286) -- (2.508,0.464);
+\draw[->,s] (2.876,1.52) -- (2.774,1.78);
+\draw[->,s] (1.714,2.436) -- (1.436,2.464);
+\draw[->,s] (0.332,1.411) -- (0.268,1.139);
+\node[anchor=north east] at (-0.12,-0.18) {$A$};
+\node[anchor=north] at (1.75,-0.4) {$B$};
+\node[anchor=west] at (3.3,0.95) {$C$};
+\node[anchor=south] at (2.63,2.53) {$D$};
+\node[anchor=south east] at (0.5,2.73) {$E$};
+\node[anchor=center, font=\fontsize{15}{18.0}\selectfont] at (1.6,1.1) {$+$};
+\node[anchor=center, font=\fontsize{10.5}{12.6}\selectfont] at (1.5,-0.85) {$\overline{S}_{ABCDE}$ 为正};\end{scope}
+\begin{scope}[shift={(5.8,0.3)}]
+\draw[m] (3.2,0.2) -- (1.4,-0.2) -- (-0.5,1) -- (0.8,2.4) -- (2.9,2.2) --cycle;
+\draw[->,s] (2.437,0.03) -- (2.163,-0.03);
+\draw[->,s] (0.568,0.325) -- (0.332,0.475);
+\draw[->,s] (0.055,1.597) -- (0.245,1.803);
+\draw[->,s] (1.711,2.313) -- (1.989,2.287);
+\draw[->,s] (3.029,1.338) -- (3.071,1.062);
+\node[anchor=west] at (3.4,0.2) {$B$};
+\node[anchor=south west] at (3.02,2.38) {$C$};
+\node[anchor=south] at (0.72,2.58) {$D$};
+\node[anchor=east] at (-0.7,1) {$E$};
+\node[anchor=north] at (1.4,-0.4) {$A$};
+\node[anchor=center, font=\fontsize{16}{19.2}\selectfont] at (1.35,1.15) {$-$};
+\node[anchor=center, font=\fontsize{10.5}{12.6}\selectfont] at (1.35,-1.05) {$\overline{S}_{BAEDC}$ 为负};\end{scope}
+\end{tikzpicture}

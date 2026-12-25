@@ -1,0 +1,12 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.85pt,>={Stealth[length=2.5mm,width=1.9mm]},every node/.style={font=\fontsize{10}{12}\selectfont}]
+\coordinate (A) at (0,0); \coordinate (C) at (5.9,-0.25); \coordinate (D) at (2.9,1.7); \coordinate (B) at (3.0,-1.95);
+\draw (D) -- (C) -- (B);
+\draw[->] (A) -- (B); \draw[->] (A) -- (D); \draw[->] (A) -- (C);
+\node[left=1.2mm] at (A) {$A$};
+\node[right=1.2mm] at (C) {$C$};
+\node[above=1.2mm] at (D) {$D$};
+\node[below=1.2mm] at (B) {$B$};
+\node at (2.95,0.2) {$\boldsymbol{a}$};
+\node[left=1.2mm] at (1.28,-1.15) {$\boldsymbol{b}$};
+\node at (1.05,1.1) {$\boldsymbol{c}$};
+\end{tikzpicture}

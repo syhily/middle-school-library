@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+  m/.style={line width=0.85pt},
+  t/.style={line width=0.6pt},
+  s/.style={line width=0.5pt},
+  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  every node/.style={lbl}]
+\draw[m] (1.5,4) -- (0,0) -- (4.8,0) --cycle;
+\draw[t] (1.5,4) -- (2.4,0);
+\draw[t] (0,0) -- (3.15,2);
+\draw[t] (4.8,0) -- (0.75,2);
+\draw[d] (0.75,2) -- (1.8,2.667);
+\draw[t,fill=white] (2.1,1.333) circle (0.055);
+\node[anchor=south] at (1.5,4.15) {$A$};
+\node[anchor=north east] at (-0.12,-0.14) {$B$};
+\node[anchor=north west] at (4.92,-0.14) {$C$};
+\node[anchor=north] at (2.4,-0.16) {$D$};
+\node[anchor=east] at (0.55,2.02) {$F$};
+\node[anchor=west] at (3.35,2.04) {$E$};
+\node[anchor=south west] at (2.04,2.787) {$M$};
+\node[anchor=north east] at (2,1.033) {$P$};
+\end{tikzpicture}

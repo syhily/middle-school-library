@@ -1,0 +1,29 @@
+\begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{16.5}{18}\selectfont}]
+\coordinate (A) at (4.2,3.8);
+\coordinate (B) at (1.512,1.368);
+\coordinate (C) at (2.249,1.163);
+\coordinate (D) at (4.968,2.568);
+\coordinate (E) at (0,0);
+\coordinate (F) at (6.6,-0.05);
+\coordinate (X) at (3.225,2.481);
+\coordinate (Y) at (3.24,1.968);
+\coordinate (Z) at (3.3,-0.025);
+\draw (E) -- (A) -- (F) -- (E);
+\draw (E) -- (D);
+\draw (B) -- (F);
+\draw (A) -- (C);
+\draw (B) -- (D);
+\draw (3.219,2.682) -- (3.3,-0.025);
+\fill (3.225,2.481) circle[radius=0.032];
+\fill (3.24,1.968) circle[radius=0.032];
+\fill (3.3,-0.025) circle[radius=0.032];
+\node[inner sep=1.2pt,anchor=south] at (4.24,3.9) {$A$};
+\node[inner sep=1.2pt,anchor=east] at (1.372,1.388) {$B$};
+\node[inner sep=1.2pt,anchor=west] at (5.108,2.608) {$D$};
+\node[inner sep=1.2pt,anchor=north] at (-0.1,-0.12) {$E$};
+\node[inner sep=1.2pt,anchor=north] at (6.7,-0.17) {$F$};
+\node[inner sep=1.2pt,anchor=north] at (2.199,0.983) {$C$};
+\node[inner sep=1pt,anchor=center] at (2.803,2.835) {$X$};
+\node[inner sep=1pt,anchor=center] at (3.691,1.653) {$Y$};
+\node[inner sep=1.2pt,anchor=north] at (3.3,-0.165) {$Z$};
+\end{tikzpicture}

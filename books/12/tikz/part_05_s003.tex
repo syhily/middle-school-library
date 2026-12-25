@@ -1,0 +1,38 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.65pt,line cap=round,line join=round,>=latex]
+\begin{scope}[xshift=0mm]
+\draw[->] (-28,0) -- (28,0) node[anchor=west] at (28.4,-0.6) {$x$};
+\draw[->] (0,-6) -- (0,29) node[below left=0.3mm] {$y$};
+\draw[line width=0.85pt] plot[domain=5:23,samples=60,smooth] (\x,{-0.125000*(\x)*(\x) + (3.937500)*(\x) + (-9.125000)});
+\draw[line width=0.65pt] (6,10) -- (22,17);
+\draw[dashed,line width=0.55pt] (6,0) -- (6,10);
+\draw[dashed,line width=0.55pt] (22,0) -- (22,17);
+\draw[dashed,line width=0.55pt] (14,0) -- (14,21.500);
+\draw[dashed,line width=0.55pt] (0,21.500) -- (14,21.500);
+\draw[dashed,line width=0.55pt] (0,13.500) -- (14,13.500);
+\node[anchor=east,font=\fontsize{8.5}{10}\selectfont] at (-0.8,21.500) {$f\left(\frac{x_1+x_2}{2}\right)$};
+\node[anchor=east,font=\fontsize{8.5}{10}\selectfont] at (-0.8,13.500) {$\frac{f(x_1)+f(x_2)}{2}$};
+\node[anchor=north,font=\fontsize{8.5}{10.5}\selectfont] at (6,-0.8) {$x_1$};
+\node[anchor=north,font=\fontsize{8}{9.5}\selectfont] at (14,-0.8) {$\frac{x_1+x_2}{2}$};
+\node[anchor=north,font=\fontsize{8.5}{10.5}\selectfont] at (22.5,-0.8) {$x_2$};
+\node[anchor=north east] at (-0.4,-0.4) {$O$};
+\node at (5,-13) {(1)};
+\end{scope}
+\begin{scope}[xshift=54mm]
+\draw[->] (-28,0) -- (28,0) node[anchor=west] at (28.4,-0.6) {$x$};
+\draw[->] (0,-6) -- (0,29) node[below left=0.3mm] {$y$};
+\draw[line width=0.85pt] plot[domain=5:23,samples=60,smooth] (\x,{0.109375*(\x)*(\x) + (-3.625000)*(\x) + (38.812500)});
+\draw[line width=0.65pt] (6,21) -- (22,12);
+\draw[dashed,line width=0.55pt] (6,0) -- (6,21);
+\draw[dashed,line width=0.55pt] (22,0) -- (22,12);
+\draw[dashed,line width=0.55pt] (14,0) -- (14,16.500);
+\draw[dashed,line width=0.55pt] (0,16.500) -- (14,16.500);
+\draw[dashed,line width=0.55pt] (0,9.500) -- (14,9.500);
+\node[anchor=east,font=\fontsize{8.5}{10}\selectfont] at (-0.8,16.500) {$\frac{f(x_1)+f(x_2)}{2}$};
+\node[anchor=east,font=\fontsize{8.5}{10}\selectfont] at (-0.8,9.500) {$f\left(\frac{x_1+x_2}{2}\right)$};
+\node[anchor=north,font=\fontsize{8.5}{10.5}\selectfont] at (6,-0.8) {$x_1$};
+\node[anchor=north,font=\fontsize{8}{9.5}\selectfont] at (14,-0.8) {$\frac{x_1+x_2}{2}$};
+\node[anchor=north,font=\fontsize{8.5}{10.5}\selectfont] at (22.5,-0.8) {$x_2$};
+\node[anchor=north east] at (-0.4,-0.4) {$O$};
+\node at (5,-13) {(2)};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+\draw[rotate around={-32:(-0.9,0.5)}] (-0.9,0.5) ellipse (2.5 and 1.55);
+\coordinate (O) at (0.35,0.05);
+\draw[fill=black] (O) circle (0.06);
+\draw[fill=black] (-0.75,2.05) circle (0.06);
+\draw (O) -- (-0.75,2.05);
+\node[above right] at (-0.25,1.25) {$r$};
+\draw[->] (O) -- (2.65,0.05) node[below] {$x$};
+\draw (0.85,0.05) arc (0:53:0.5);
+\node[above] at (1.1,0.3) {$\theta$};
+\node[below] at (0.28,-0.12) {$O$};
+\end{tikzpicture}

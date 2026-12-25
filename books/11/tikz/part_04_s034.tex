@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
+\draw (0,0) circle (1.95);
+\draw (0,0) -- (1.95,0);
+\draw (0,0) -- (52:1.95);
+\draw (0.62,0) arc (0:52:0.62);
+\node at (25:0.95) {$\theta$};
+\node[below] at (0.98,0) {$r$};
+\node[left] at (-0.08,-0.05) {$O$};
+% cone
+\begin{scope}[shift={(4.3,0)}]
+\draw (-1.5,0) arc (180:360:1.5 and 0.42);
+\draw[dashed] (-1.5,0) arc (180:0:1.5 and 0.42);
+\draw (-1.5,0) -- (0,1.85) -- (1.5,0);
+\draw[dashed] (0,0) -- (1.5,0);
+\draw[dashed] (0,0) -- (0,1.85);
+\node[right] at (0.82,1.0) {$r$};
+\draw (0,1.4) arc (-90:-51:0.45);
+\node at (0.23,1.27) {$x$};
+\end{scope}
+\end{tikzpicture}

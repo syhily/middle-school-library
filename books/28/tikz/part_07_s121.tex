@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=4.0mm,y=4.0mm,line cap=round,line join=round,>=Stealth,label distance=1pt,v/.style={circle,fill=black,inner sep=1.1pt}, ov/.style={circle,draw,fill=white,inner sep=1.1pt},lb/.style={font=\scriptsize,inner sep=0.8pt,fill=white}, every label/.style={font=\scriptsize,inner sep=0.8pt},e/.style={line width=0.65pt}, de/.style={line width=0.65pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=1.8mm]}}}},th/.style={line width=1.35pt}, thde/.style={line width=1.35pt,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{Stealth[length=2mm]}}}},sub/.style={font=\scriptsize,inner sep=1.5pt}]
+\node[v,label=above:{$v_1$}] (v1) at (1.2,3.8) {};
+\node[v,label=above:{$v_2$}] (v2) at (3.0,3.8) {};
+\node[v,label=above:{$v_3$}] (v3) at (5.0,3.8) {};
+\node[v,label=above right:{$v_4$}] (v4) at (6.8,3.9) {};
+\node[v,label=left:{$v_5$}] (v5) at (0,2.0) {};
+\node[v,label=below right:{$v_6$}] (v6) at (3.2,2.1) {};
+\node[v,label=below:{$v_7$}] (v7) at (4.9,2.1) {};
+\node[v,label=below left:{$v_{10}$}] (v10) at (1.2,0.3) {};
+\node[v,label=below:{$v_9$}] (v9) at (2.8,0.5) {};
+\node[v,label=below:{$v_{11}$}] (v11) at (4.0,-1.0) {};
+\node[v,label=below right:{$v_8$}] (v8) at (6.6,0.3) {};
+\draw[e] (v1)--node[lb,above]{$e_1$} (v2) (v2)--node[lb,above]{$e_2$} (v3) (v3)--node[lb,above]{$e_3$} (v4);
+\draw[th] (v1)--node[lb,left]{$e_4$} (v5);
+\draw[e] (v2)--node[lb,left]{$e_5$} (v6);
+\draw[th] (v3)--node[lb,right]{$e_6$} (v7);
+\draw[e] (v5)--node[lb,above]{$e_7$} (v6) (v6)--node[lb,above]{$e_8$} (v7)
+ (v5)--node[lb,left]{$e_9$} (v10);
+\draw[th] (v9)--node[lb,right,pos=0.3]{$e_{10}$} (v6);
+\draw[e] (v10)--node[lb,above]{$e_{11}$} (v9) (v9)--node[lb,above right]{$e_{12}$} (v11) (v7)--node[lb,above right]{$e_{13}$} (v8);
+\end{tikzpicture}

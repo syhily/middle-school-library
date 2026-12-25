@@ -1,0 +1,29 @@
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.78cm,y=0.78cm,every node/.style={inner sep=1.2pt,font=\fontsize{11}{13}\selectfont}]
+\coordinate (A) at (2.2,4.0);
+\coordinate (B) at (0,0);
+\coordinate (C) at (5.2,0);
+\coordinate (D) at (2.6,0);
+\coordinate (F) at (1.1,2.0);
+\coordinate (E) at (3.7,2.0);
+\coordinate (G) at (2.6,1.333);
+\coordinate (P) at (3.5,1.05);
+\draw[dashed] (A) -- (D);
+\draw[dashed] (B) -- (E);
+\draw[dashed] (C) -- (F);
+\draw[thick] (B) -- (A) -- (C) -- cycle;
+\draw[thick] (A) -- (P);
+\draw[thick] (B) -- (P);
+\draw[dashed] (C) -- (P);
+\draw[dashed] (G) -- (P);
+\draw[dashed] (P) -- (D);
+\draw[fill=white] (G) circle[radius=1.4pt];
+\fill (P) circle[radius=1.3pt];
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[left] at (F) {$F$};
+\node[right] at (E) {$E$};
+\node[above left,fill=white] at (G) {$G$};
+\node[right,fill=white] at (P) {$P$};
+\end{tikzpicture}
