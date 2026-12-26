@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.85pt,line cap=round,line join=round]
+  \fill[blue!6] (-10,0) circle (15.2);
+  \fill[red!6] (10,0) circle (15.2);
+  \begin{scope}
+    \clip (-10,0) circle (15.2);
+    \clip (10,0) circle (15.2);
+    \fill[blue!14] (-12,-16) rectangle (12,16);
+    \foreach \b in {-22,-19.2,...,20}
+      \draw[black!55,line width=0.6pt] (-12,\b) -- (12,{\b+10});
+  \end{scope}
+  \draw (-10,0) circle (15.2);
+  \draw (10,0) circle (15.2);
+  \node[text=blue!40!black,font=\fontsize{11}{12.5}\selectfont] at (-15,0) {$A$};
+  \node[text=red!45!black,font=\fontsize{11}{12.5}\selectfont] at (15,0) {$B$};
+\end{tikzpicture}
