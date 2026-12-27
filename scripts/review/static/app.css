@@ -580,7 +580,7 @@ button { cursor: pointer; }
 .panel-section h3 small { font-weight: 400; color: var(--muted); }
 .panel-section .row { display: flex; gap: 8px; margin: 8px 0; }
 
-.anchor-list, .ann-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.anchor-list, .ann-list, .toc-list { list-style: none; margin: 8px 0 0; padding: 0; }
 
 .anchor-list li {
   display: flex;
@@ -593,6 +593,46 @@ button { cursor: pointer; }
 
 .anchor-list li:nth-child(odd) { background: #faf9f6; }
 .anchor-list b { font-weight: 600; }
+
+/* ---------- TOC panel ---------- */
+
+.toc-toolbar { align-items: center; justify-content: space-between; flex-wrap: wrap; }
+
+.toc-list { max-height: 52vh; overflow: auto; border-top: 1px solid #eeecE6; }
+
+.toc-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 6px 4px calc(6px + var(--indent, 0) * 14px);
+  border-bottom: 1px solid #f1efe9;
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.toc-item:hover { background: #f4f3ef; }
+.toc-item.active { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+
+.toc-chapter .toc-title { font-weight: 600; }
+.toc-front .toc-title { color: var(--muted); }
+.toc-unlinked .toc-title { color: var(--muted); }
+.toc-unlinked:hover { background: #faf9f6; }
+
+.toc-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.toc-pages {
+  flex: none;
+  display: flex;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.toc-pages .dim { opacity: .45; }
+.toc-linked .toc-pages { color: var(--accent); }
 
 .ann-list li {
   padding: 10px 0;

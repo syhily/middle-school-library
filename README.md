@@ -41,6 +41,7 @@ All file and directory names in this repository are ASCII-only.
 │   ├── 02/               # Example: book 02 (怎样列方程解应用题, catalog serial 150, old scan ID 01)
 │   │   ├── book.json     # Volume metadata (id, catalog_id, old_id, parts, typeset_pages)
 │   │   ├── source_map.json # Provenance: source PDF page ranges per part and per figure, SHA-256
+│   │   ├── toc_original.json # OCR'd table of contents of the scan (entries + page mapping), used by the review tool
 │   │   ├── tex/          # Proofread LaTeX parts (part_00.tex .. part_XX.tex)
 │   │   ├── tikz/         # Vector TikZ figure sources (<slot_id>.tex), auto-used when present
 │   │   └── figures/      # Original cropped raster figures (provenance + retained photos)
@@ -52,7 +53,7 @@ All file and directory names in this repository are ASCII-only.
 ├── scripts/
 │   ├── build_book.py     # Merges parts, applies page-break policy, compiles with xelatex, compresses PDF
 │   ├── figcache.py       # Pre-renders TikZ figure sources to cached PDFs (used by build_book.py)
-│   ├── review/           # Side-by-side review tool (`make review`): stdlib HTTP server + pdf.js web app
+│   ├── review/           # Side-by-side review tool (`make review`): stdlib HTTP server + pdf.js web app, TOC linking (tocmap.py)
 │   └── vectorize/        # Figure vectorization toolkit (PDF decompilation, raster tracing, TikZ preview)
 ├── styles/
 │   ├── zxsw.sty          # Custom book style (layout, fonts, chapter/page-break & copyright macros)
@@ -126,12 +127,13 @@ make review NO_BROWSER=1   # do not open a browser window
 
 `scripts/review/server.py` (Python standard library only) serves a small local web app that renders `original_pdfs/<id>.pdf` (left) and `output/<id>.pdf` (right) with the bundled [pdf.js](https://mozilla.github.io/pdf.js/) (Apache-2.0, vendored under `scripts/review/static/pdfjs/`). The book list shows all 48 volumes; pick one to open the comparison view:
 
-- **Linked scrolling** — whichever pane you scroll drives the other one immediately (frame by frame); the driven pane never feeds back, so scrolling feels free in both panes. Scrolling the left (original) pane moves the typeset pane to the matching position and vice versa. Page correspondence is interpolated between *alignment anchors* (toolbar `批注与对齐`): the default anchors are derived from `source_map.json` and the PDF page labels (front matter / body start / last page). Pause sync, scroll both panes to matching positions and click **添加锚点** (`A`) to refine the mapping; anchors are saved per book.
+- **TOC linking** — `books/<id>/toc_original.json` holds the table of contents of each scan (title, printed page and PDF page of every entry, produced once by offline OCR of the TOC pages and committed like `source_map.json`). `scripts/review/tocmap.py` links these entries with the typeset TOC (`build/<id>/main.toc`) by title and order every time a book is opened, so a rebuilt book picks up its new page numbers automatically. The **目录** panel (`T`) lists the entries with their original and typeset PDF pages; clicking one jumps both panes, and the entry you are currently reading is highlighted while you scroll. Entries that could not be linked (prefaces the scan's TOC does not list, sub-items the typeset TOC omits, OCR misses) are shown greyed out and jump only the side they belong to.
+- **Linked scrolling** — whichever pane you scroll drives the other one immediately (frame by frame); the driven pane never feeds back, so scrolling feels free in both panes. Scrolling the left (original) pane moves the typeset pane to the matching position and vice versa. Page correspondence is interpolated between *alignment anchors*: every linked TOC entry is an anchor (chapters and sections start on known pages in both PDFs, so drift never accumulates beyond one section), plus the first / body start / last page. If a stretch between two TOC entries is still off, pause sync, scroll both panes to matching positions and click **添加锚点** (`A`) to add a manual anchor; manual anchors are saved per book under `review/anchors/` and override TOC anchors at the same position.
 - **Rectangle annotations** — drag a rectangle over the typeset page. The dialog extracts the selected text with the pdf.js text layer, pre-fills the original PDF page from the current mapping, and lets you enter the requested change. Each annotation is drawn on the page and listed in the side panel.
 - **Prompt for an AI assistant** — every annotation (or all annotations of a book at once) can be copied as a prompt containing the original PDF page, the typeset PDF page, the LaTeX part inferred from `source_map.json`, the rectangle position, the extracted text, the path of the cropped screenshot (`review/exports/`) and the note. **导出 Markdown** writes the same text to `review/prompts/<id>.md`.
 - **Reload / rebuild / jump to source** — **重载 PDF** re-reads `output/<id>.pdf` in place, **重新构建** runs `make <id>` in the background (status and log are shown in the toolbar, the PDF is reloaded automatically when the build succeeds), and the **源码** controls open the `books/<id>/tex/part_XX.tex` file that corresponds to the page currently shown (detected editors such as VS Code, Finder reveal, or copy the absolute path).
 
-Annotations, anchors, screenshots, prompts and build logs live under `review/` (git-ignored).
+Annotations, manual anchors, screenshots, prompts and build logs live under `review/` (git-ignored).
 
 
 `books/<id>/tex/part_00.tex` is the front-matter part (TikZ cover, `\makezxswtitlepage`, imprint page, prefaces in Roman-numbered front matter, `\makezxswtoc` and `\zxswmainmatter`). Subsequent parts contain the body text.

@@ -7,6 +7,10 @@ in sync, the typeset pane accepts drag-rectangle annotations, and every
 annotation becomes a copy-ready prompt (original PDF page, typeset PDF page,
 selected text / screenshot, note) to hand to an AI assistant.
 
+Scroll alignment is driven by the table of contents: books/<id>/toc_original.json
+holds the TOC of the scan, tocmap.py links its entries with build/<id>/main.toc,
+and every linked entry is an alignment anchor.
+
 Usage:
   make review                                  # start on the default port and open a browser
   python3 scripts/review/server.py             # same, without make
@@ -15,7 +19,7 @@ Usage:
 Dependencies: Python 3.9+ (standard library only).
 Runtime data is written to review/ (git-ignored):
   review/annotations/<id>.json   annotations per book
-  review/anchors/<id>.json       scroll-alignment anchors per book
+  review/anchors/<id>.json       manual scroll-alignment anchors per book
   review/exports/<id>/*.png      cropped screenshots of annotated regions
   review/prompts/<id>.md         exported prompts
   review/build/<id>.log          output of builds started from the web UI
@@ -51,6 +55,9 @@ EDITOR_APPS = [
     ("TeXstudio", "TeXstudio"), ("Texifier", "Texifier"), ("MacVim", "MacVim"),
     ("Emacs", "Emacs"), ("BBEdit", "BBEdit"), ("Nova", "Nova"),
 ]
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import tocmap  # noqa: E402
 
 for ext, ctype in ((".mjs", "text/javascript"), (".wasm", "application/wasm"),
                    (".ttf", "font/ttf"), (".pfb", "application/octet-stream"),
@@ -96,6 +103,24 @@ def source_map_info(bid):
         return {}
     keys = ("parts_source_pages", "body_start_pdf_page", "source_pdf_pages")
     return {k: data[k] for k in keys if k in data}
+
+
+def toc_original_path(bid):
+    return ROOT / "books" / bid / "toc_original.json"
+
+
+def toc_payload(bid):
+    """Linked TOC (scanned TOC ↔ LaTeX toc) plus the state of the TOC data file."""
+    path = toc_original_path(bid)
+    book_dir = ROOT / "books" / bid
+    toc = tocmap.build_toc(book_dir)
+    stale = False
+    if path.is_file():
+        inputs = [ROOT / "original_pdfs" / f"{bid}.pdf", book_dir / "source_map.json"]
+        stale = any(p.is_file() and p.stat().st_mtime > path.stat().st_mtime for p in inputs)
+    toc["data"] = {"exists": path.is_file(), "stale": stale,
+                   "path": path.relative_to(ROOT).as_posix()}
+    return toc
 
 
 def source_parts(bid):
@@ -274,6 +299,7 @@ def books_payload():
             "pages": b.get("pages"),
             "original": pdf_path("original", bid).is_file(),
             "typeset": pdf_path("typeset", bid).is_file(),
+            "toc": toc_original_path(bid).is_file(),
             "annotations": len(read_list("annotations", bid)),
         })
     return items
@@ -288,6 +314,7 @@ def book_payload(bid):
     book["parts"] = source_parts(bid)
     book["annotations"] = read_list("annotations", bid)
     book["anchors"] = read_list("anchors", bid)
+    book["toc"] = toc_payload(bid)
     return book
 
 

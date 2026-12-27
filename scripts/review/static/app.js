@@ -28,6 +28,10 @@ const state = {
   selectMode: true,
   anchors: [],
   annotations: [],
+  toc: null,
+  tocDest: {},
+  tocActive: -1,
+  anchorCache: null,
   selection: null,
   editingId: null,
   dialogPage: null,
@@ -115,6 +119,7 @@ class DocView {
         return;
       }
       this.pdf = await pdfjsLib.getDocument({ url: info.url, ...PDF_OPTIONS }).promise;
+      this.labels = await this.pdf.getPageLabels().catch(() => null);
       const proxies = await Promise.all(
         Array.from({ length: this.pdf.numPages }, (_, i) => this.pdf.getPage(i + 1)));
       if (this.destroyed) return;
@@ -166,6 +171,7 @@ class DocView {
     for (const p of this.pages) p.task?.cancel();
     Promise.resolve(this.pdf?.loadingTask?.destroy()).catch(() => { /* already gone */ });
     this.pdf = null;
+    this.labels = null;
     this.pages = [];
     this.queue = [];
     this.active = 0;
@@ -275,6 +281,24 @@ class DocView {
     // A user-initiated jump must drive the other pane, so forget the echo marker.
     this.lastSetTop = silent ? this.scroller.scrollTop : null;
     this.scheduleFrame();
+  }
+
+  scrollToCoord(coord, { silent = false } = {}) {
+    this.scroller.scrollTop = clamp(this.scrollTopFor(coord) - PAGE_PAD / 2, 0, this.scroller.scrollHeight);
+    this.lastSetTop = silent ? this.scroller.scrollTop : null;
+    this.scheduleFrame();
+  }
+
+  /* Printed page label ("6", "II") -> PDF page number; the body restarts at "1". */
+  pageForLabel(label) {
+    const labels = this.labels;
+    if (!Array.isArray(labels) || label == null) return null;
+    if (/^\d+$/.test(label)) {
+      const i = labels.lastIndexOf("1") + parseInt(label, 10) - 1;
+      return labels[i] === label ? i + 1 : null;
+    }
+    const i = labels.indexOf(label);
+    return i >= 0 ? i + 1 : null;
   }
 
   pageAtReferenceLine() {
@@ -490,7 +514,7 @@ class DocView {
 function mapCoord(coord, from) {
   const fromKey = from === "original" ? "left" : "right";
   const toKey = from === "original" ? "right" : "left";
-  const pts = [...state.anchors].sort((a, b) => a[fromKey] - b[fromKey]);
+  const pts = [...effectiveAnchors()].sort((a, b) => a[fromKey] - b[fromKey]);
   if (!pts.length) return coord;
   const slope = (a, b) => (b[fromKey] === a[fromKey] ? 1 : (b[toKey] - a[toKey]) / (b[fromKey] - a[fromKey]));
   if (coord <= pts[0][fromKey]) return pts[0][toKey] + (coord - pts[0][fromKey]) * slope(pts[0], pts[1] ?? pts[0]);
@@ -526,28 +550,97 @@ function setSync(on) {
 
 /* ------------------------------------------------------------------ anchors */
 
-async function defaultAnchors() {
+/* Alignment anchors = built-in (first / body start / last page) + every linked
+   TOC entry + the manual anchors of review/anchors/<id>.json.  Manual anchors
+   override TOC anchors at the same typeset position. */
+function effectiveAnchors() {
+  if (state.anchorCache) return state.anchorCache;
   const L = state.views.original, R = state.views.typeset;
-  const nl = L.pages.length, nr = R.pages.length;
-  const anchors = [{ left: 1, right: 1 }];
-  const bodyLeft = state.book.source_map?.body_start_pdf_page;
-  const bodyRight = await firstBodyPage(R);
-  if (bodyLeft > 1 && bodyRight > 1 && bodyLeft <= nl && bodyRight <= nr) {
-    anchors.push({ left: bodyLeft, right: bodyRight });
-  }
-  if (nl > 1 && nr > 1) anchors.push({ left: nl, right: nr });
-  return anchors;
+  const nl = L?.pages.length || 0, nr = R?.pages.length || 0;
+  const byRight = new Map();
+  const add = (a) => {
+    if (![a.left, a.right].every(Number.isFinite)) return;
+    if (a.left < 1 || a.right < 1 || a.left > nl + 1 || a.right > nr + 1) return;
+    byRight.set(Math.round(a.right * 50), a);
+  };
+  add({ left: 1, right: 1 });
+  const bodyLeft = state.book?.source_map?.body_start_pdf_page;
+  const bodyRight = R ? firstBodyPage(R) : null;
+  if (bodyLeft > 1 && bodyRight > 1) add({ left: bodyLeft, right: bodyRight });
+  if (nl > 1 && nr > 1) add({ left: nl, right: nr });
+  for (const a of tocAnchors()) add(a);
+  for (const a of state.anchors) add(a);
+  state.anchorCache = [...byRight.values()].sort((a, b) => a.right - b.right);
+  return state.anchorCache;
 }
 
-async function firstBodyPage(view) {
+function invalidateAnchors() {
+  state.anchorCache = null;
+}
+
+function firstBodyPage(view) {
   // Front matter is Roman-numbered and the body restarts at label "1";
   // the first three pages (cover, title, imprint) still carry the default "1","2","3".
-  try {
-    const labels = await view.pdf.getPageLabels();
-    const idx = Array.isArray(labels) ? labels.lastIndexOf("1") : -1;
-    if (idx > 0) return idx + 1;
-  } catch { /* fall back to proportional mapping */ }
-  return null;
+  const page = view.pageForLabel("1");
+  return page > 1 ? page : null;
+}
+
+function tocEntries() {
+  return state.toc?.entries || [];
+}
+
+/* Typeset position of a TOC entry: the destination of its PDF bookmark
+   (page + fraction down the page) when available, else its printed page label. */
+function texPos(entry) {
+  const R = state.views.typeset;
+  if (!R?.pages.length || !entry?.tex) return null;
+  const d = state.tocDest[entry.tex.index];
+  const page = d?.page ?? R.pageForLabel(entry.tex.page_label);
+  return page ? { page, frac: d?.frac ?? 0 } : null;
+}
+
+function tocAnchors() {
+  const out = [];
+  for (const e of tocEntries()) {
+    const pos = texPos(e);
+    if (pos && e.orig?.pdf_page) out.push({ left: e.orig.pdf_page, right: pos.page + pos.frac });
+  }
+  return out;
+}
+
+function normTitle(s) {
+  return String(s ?? "").normalize("NFKC").replace(/[\W_]+/g, "").toLowerCase();
+}
+
+async function resolveTocDestinations() {
+  const R = state.views.typeset;
+  const entries = tocEntries().filter((e) => e.tex);
+  if (!R?.pdf || !entries.length) return;
+  const outline = flattenOutline(await R.pdf.getOutline().catch(() => null));
+  const dest = {};
+  for (const e of entries) {
+    // Bookmarks and main.toc come from the same \addcontentsline calls, so try the
+    // same index first and fall back to the title for PDFs built from other sources.
+    const item = outline[e.tex.index] && normTitle(outline[e.tex.index].title) === normTitle(e.title)
+      ? outline[e.tex.index] : outline.find((o) => normTitle(o.title) === normTitle(e.title));
+    if (!Array.isArray(item?.dest)) continue;
+    try {
+      const idx = await R.pdf.getPageIndex(item.dest[0]);
+      const h = R.pages[idx]?.h;
+      const top = item.dest[1]?.name === "XYZ" ? item.dest[3] : null;
+      dest[e.tex.index] = { page: idx + 1, frac: h && top != null ? clamp(1 - top / h, 0, 1) : 0 };
+    } catch { /* bookmark without a usable destination */ }
+  }
+  if (state.views.typeset !== R) return;
+  state.tocDest = dest;
+  invalidateAnchors();
+}
+
+function flattenOutline(items) {
+  const out = [];
+  const walk = (list) => (list || []).forEach((o) => { out.push(o); walk(o.items); });
+  walk(items);
+  return out;
 }
 
 function anchorLabel(coord, pageCount) {
@@ -562,7 +655,7 @@ function renderAnchors() {
   ol.innerHTML = state.anchors.map((a, i) => `
     <li><span>原书 <b>${anchorLabel(a.left, L.pages.length)}</b> ↔ 重排 <b>${anchorLabel(a.right, R.pages.length)}</b></span>
     <button type="button" class="btn icon" data-i="${i}" aria-label="删除锚点 ${i + 1}">×</button></li>`).join("")
-    || `<li class="muted">暂无锚点</li>`;
+    || `<li class="muted">没有手工锚点（目录条目已自动对齐）</li>`;
   ol.querySelectorAll("button[data-i]").forEach((btn) => btn.addEventListener("click", () => {
     state.anchors.splice(+btn.dataset.i, 1);
     saveAnchors();
@@ -571,6 +664,7 @@ function renderAnchors() {
 
 async function saveAnchors() {
   state.anchors.sort((a, b) => a.right - b.right);
+  invalidateAnchors();
   renderAnchors();
   await api(`/api/book/${state.book.id}/anchors`, { ...jsonBody(state.anchors), method: "PUT" });
 }
@@ -587,10 +681,84 @@ function addAnchor() {
 }
 
 async function resetAnchors() {
-  state.anchors = await defaultAnchors();
+  if (!state.anchors.length) return;
+  state.anchors = [];
   await saveAnchors();
   syncFrom("typeset");
-  toast("已恢复默认锚点");
+  toast("已清除手工锚点，按目录条目对齐");
+}
+
+/* ------------------------------------------------------------------ TOC */
+
+const TOC_INDENT = { front: 0, chapter: 0, sec: 1, sub: 2, orig: 1 };
+
+function renderToc() {
+  const ol = $("#toc-list");
+  if (!ol) return;
+  const toc = state.toc;
+  const entries = tocEntries();
+  const s = toc?.summary;
+  $("#toc-summary").textContent = entries.length
+    ? `已关联 ${s.matched} / ${s.tex} 条 · 章 ${s.chapters_matched} / ${s.chapters}`
+    : "";
+  const meta = toc?.orig_meta;
+  const pages = ranges(meta?.toc_pages || []);
+  $("#toc-meta").textContent = !toc?.data?.exists
+    ? `这本书还没有原书目录数据（books/${state.book.id}/toc_original.json）。`
+    : toc.data.stale
+      ? `原书目录页 ${pages} · 目录数据早于当前的原书 PDF 或 source_map.json`
+      : `原书目录页 ${pages} · OCR 于 ${formatTime(Date.parse(meta.generated_at) / 1000)}`;
+  if (!entries.length) {
+    ol.innerHTML = `<li class="muted">${toc?.data?.exists ? `重排版没有目录条目（build/${state.book.id}/main.toc 为空，请重新构建）` : ""}</li>`;
+    return;
+  }
+  ol.innerHTML = entries.map((e, i) => {
+    const pos = texPos(e);
+    const linked = !!(pos && e.orig?.pdf_page);
+    const cls = ["toc-item", `toc-${e.level}`, linked ? "linked" : "unlinked", i === state.tocActive ? "active" : ""].join(" ");
+    const orig = e.orig?.pdf_page
+      ? `<span title="原书 PDF 第 ${e.orig.pdf_page} 页${e.orig.inferred ? "（按相邻条目推算）" : ""}">原 ${e.orig.inferred ? "≈" : ""}${e.orig.pdf_page}</span>`
+      : `<span class="dim" title="原书页码未知">原 —</span>`;
+    const right = pos ? `<span title="重排版 PDF 第 ${pos.page} 页">重 ${pos.page}</span>` : `<span class="dim" title="重排版中没有对应条目">重 —</span>`;
+    return `<li class="${cls}" data-i="${i}" title="点击跳转"><span class="toc-title" style="--indent:${TOC_INDENT[e.level] ?? 1}">${esc(e.title)}</span><span class="toc-pages">${orig}${right}</span></li>`;
+  }).join("");
+  ol.querySelectorAll("li[data-i]").forEach((li) => li.addEventListener("click", () => jumpToTocEntry(+li.dataset.i)));
+}
+
+function ranges(pages) {
+  const out = [];
+  for (const p of pages) {
+    const last = out.at(-1);
+    if (last && last[1] === p - 1) last[1] = p; else out.push([p, p]);
+  }
+  return out.map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ") || "—";
+}
+
+function jumpToTocEntry(i) {
+  const e = tocEntries()[i];
+  const R = state.views.typeset, L = state.views.original;
+  if (!e) return;
+  const pos = texPos(e);
+  if (pos && R.pages.length) R.scrollToCoord(pos.page + pos.frac, { silent: !!e.orig?.pdf_page });
+  if (e.orig?.pdf_page && L.pages.length) L.scrollToPage(e.orig.pdf_page, { silent: !!pos });
+  state.tocActive = i;
+  renderToc();
+}
+
+/* Highlight the entry the typeset pane is currently in. */
+function updateTocActive() {
+  const R = state.views.typeset;
+  if (!R?.pages.length) return;
+  const coord = R.coordAt(R.scroller.scrollTop).coord;
+  let active = -1;
+  tocEntries().forEach((e, i) => {
+    const pos = texPos(e);
+    if (pos && pos.page + pos.frac <= coord + 0.02) active = i;
+  });
+  if (active === state.tocActive) return;
+  state.tocActive = active;
+  renderToc();
+  $(`#toc-list li[data-i="${active}"]`)?.scrollIntoView({ block: "nearest" });
 }
 
 /* ------------------------------------------------------------------ prompts */
@@ -916,6 +1084,7 @@ function updateIndicator(view) {
   const jump = $(`#jump-${view.side}`);
   if (jump && document.activeElement !== jump) jump.value = String(page);
   if (view.side === "original") followSourcePart();
+  else updateTocActive();
 }
 
 async function showList() {
@@ -959,6 +1128,7 @@ function renderGrid(query) {
       <div class="card-chips">
         <span class="chip ${b.original ? "ok" : "missing"}">${b.original ? "原书" : "缺原书"}</span>
         <span class="chip ${b.typeset ? "ok" : "missing"}">${b.typeset ? "重排版" : `未构建 · make ${b.id}`}</span>
+        ${b.original && b.typeset ? `<span class="chip ${b.toc ? "ok" : "missing"}">${b.toc ? "目录已 OCR" : "目录未 OCR"}</span>` : ""}
         ${b.annotations ? `<span class="chip note">批注 ${b.annotations}</span>` : ""}
       </div>
     </a>`).join("") || `<p class="muted empty">没有匹配的书目。</p>`;
@@ -1121,6 +1291,7 @@ async function reloadView(side) {
     if (state.book?.id !== id) return;
     state.book = book;
     state.annotations = book.annotations || [];
+    state.toc = book.toc || null;
     sortAnnotations();
     renderCompareMeta();
   } catch (err) {
@@ -1129,8 +1300,11 @@ async function reloadView(side) {
   await view.reload();
   if (state.book?.id !== id) return;
   if (view.pages.length) view.scrollToPage(Math.min(keep, view.pages.length), { silent: side === "original" });
+  invalidateAnchors();
+  if (side === "typeset") await resolveTocDestinations();
   renderAnnotations();
   renderSourceSelect();
+  renderToc();
   syncFrom("typeset");
   toast(side === "typeset" ? "重排版 PDF 已重新加载" : "原书 PDF 已重新加载");
 }
@@ -1235,6 +1409,7 @@ async function openBook(id, params) {
   state.book = book;
   state.annotations = book.annotations || [];
   state.anchors = book.anchors || [];
+  state.toc = book.toc || null;
   sortAnnotations();
   renderCompareShell();
   setSync(true);
@@ -1245,8 +1420,9 @@ async function openBook(id, params) {
 
   await Promise.all([state.views.original.load(), state.views.typeset.load()]);
   if (state.book !== book) return;
-  if (!state.anchors.length) state.anchors = await defaultAnchors();
+  await resolveTocDestinations();
   renderAnchors();
+  renderToc();
   const start = parseInt(params.get("p"), 10);
   const R = state.views.typeset;
   if (R.pages.length) R.scrollToPage(start >= 1 ? Math.min(start, R.pages.length) : 1);
@@ -1254,6 +1430,7 @@ async function openBook(id, params) {
   renderAnnotations();
   renderAnnList();
   followSourcePart();
+  updateTocActive();
 }
 
 function destroyViews() {
@@ -1263,15 +1440,21 @@ function destroyViews() {
   state.book = null;
   state.annotations = [];
   state.anchors = [];
+  state.toc = null;
+  state.tocDest = {};
+  state.tocActive = -1;
+  invalidateAnchors();
 }
 
 /* ------------------------------------------------------------------ panel */
 
-function openPanel() {
+function openPanel(scrollTo) {
   state.panelOpen = true;
   $("#panel").hidden = false;
+  renderToc();
   renderAnchors();
   renderAnnList();
+  if (scrollTo) $(scrollTo)?.scrollIntoView({ block: "start" });
 }
 
 function closePanel() {
@@ -1299,7 +1482,8 @@ function wire() {
   $("#zoom-out").addEventListener("click", () => zoomAll("delta", 1 / 1.2));
   $("#zoom-fit").addEventListener("click", () => zoomAll("fit"));
   $("#sync-toggle").addEventListener("click", () => setSync(!state.sync));
-  $("#open-panel").addEventListener("click", openPanel);
+  $("#open-panel").addEventListener("click", () => openPanel());
+  $("#open-toc").addEventListener("click", () => openPanel(".toc-section"));
   $("#close-panel").addEventListener("click", closePanel);
   $("#add-anchor").addEventListener("click", addAnchor);
   $("#reset-anchors").addEventListener("click", resetAnchors);
@@ -1360,6 +1544,7 @@ function wire() {
     const k = e.key.toLowerCase();
     if (k === "s") { e.preventDefault(); setSync(!state.sync); }
     else if (k === "a") { e.preventDefault(); addAnchor(); }
+    else if (k === "t") { e.preventDefault(); state.panelOpen ? closePanel() : openPanel(".toc-section"); }
     else if (k === "+" || k === "=") zoomAll("delta", 1.2);
     else if (k === "-") zoomAll("delta", 1 / 1.2);
     else if (k === "0") zoomAll("fit");

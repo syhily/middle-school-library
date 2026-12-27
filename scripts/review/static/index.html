@@ -23,6 +23,7 @@
         <button type="button" id="zoom-in" title="放大 (+)" aria-label="放大">+</button>
       </div>
       <button type="button" id="sync-toggle" aria-pressed="true" title="暂停 / 恢复两栏联动 (S)">同步：开</button>
+      <button type="button" id="open-toc" title="目录：原书目录 ↔ 重排版目录，点击条目两侧同时跳转 (T)">目录</button>
       <button type="button" id="open-panel" title="批注列表与对齐锚点">批注 <span class="count" id="ann-count">0</span></button>
     </div>
   </header>
@@ -78,15 +79,24 @@
     </form>
   </dialog>
 
-  <aside id="panel" class="panel" hidden aria-label="批注与对齐">
+  <aside id="panel" class="panel" hidden aria-label="目录、批注与对齐">
     <div class="panel-head">
-      <h2>批注与对齐</h2>
+      <h2>目录 · 批注与对齐</h2>
       <button type="button" class="btn icon" id="close-panel" aria-label="关闭面板">×</button>
     </div>
 
+    <section class="panel-section toc-section">
+      <h3>目录 <small>原书目录 ↔ 重排版目录，点击条目两侧同时跳转</small></h3>
+      <div class="row toc-toolbar">
+        <span class="muted" id="toc-summary"></span>
+      </div>
+      <p class="hint" id="toc-meta"></p>
+      <ol class="toc-list" id="toc-list"></ol>
+    </section>
+
     <section class="panel-section">
-      <h3>对齐锚点 <small>左右页码对，用于两栏联动滚动</small></h3>
-      <p class="hint">两栏页码不一一对应时，先暂停同步，把左右两栏各自滚到对应位置，再点"添加锚点"（快捷键 A）。两锚点之间按比例插值。</p>
+      <h3>手工锚点 <small>目录条目之外临时补的对齐点</small></h3>
+      <p class="hint">两栏在目录条目之间仍有偏差时，先暂停同步，把左右两栏各自滚到对应位置，再点"添加锚点"（快捷键 A）。"恢复默认"清除全部手工锚点。</p>
       <div class="row">
         <button type="button" class="btn" id="add-anchor">添加锚点</button>
         <button type="button" class="btn" id="reset-anchors">恢复默认</button>
