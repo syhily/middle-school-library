@@ -4,14 +4,14 @@
  sub/.style={font=\scriptsize,inner sep=2pt}]\begin{scope}[shift={(-3.3,0)}]
 
 \node[v,label=above left:{$v_1$}] (v1) at (0,2.4) {};
-\node[v,label=above right:{$v_2$}] (v2) at (1.8,2.4) {};
-\node[v,label=left:{$v_3$}] (v3) at (-0.2,0.8) {};
+\node[v,label=above right:{$v_3$}] (v2) at (1.8,2.4) {};
+\node[v,label=left:{$v_2$}] (v3) at (-0.2,0.8) {};
 \node[v,label=below right:{$v_4$}] (v4) at (2.0,0.8) {};
 \node[v,label=below:{$v_5$}] (v5) at (1.0,-0.4) {};
-\draw[de] (v1)--node[lb,above]{$a_1$} (v2);
-\draw[de] (v3)--node[lb,left]{$a_2$} (v1);
-\draw[de] (v4) to[bend right=14] node[lb,left]{$a_4$} (v2);
-\draw[de] (v2) to[bend right=14] node[lb,right]{$a_5$} (v4);
+\draw[de] (v2)--node[lb,above]{$a_1$} (v1);
+\draw[de] (v1)--node[lb,left]{$a_2$} (v3);
+\draw[de] (v4) to[bend right=14] node[lb,right]{$a_5$} (v2);
+\draw[de] (v2) to[bend right=14] node[lb,left]{$a_4$} (v4);
 \draw[de] (v3)--node[lb,above]{$a_3$} (v4);
 \draw[de] (v3)--node[lb,below left]{$a_6$} (v5);
 \draw[de] (v4)--node[lb,below right]{$a_7$} (v5);

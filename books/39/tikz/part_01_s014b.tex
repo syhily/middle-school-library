@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
+% small ellipse with infinitesimal sweep sector dS from focus O
+\draw (0,0) ellipse (2.35 and 1.4);
+\coordinate (O) at (1.0,-0.05);
+\fill[pattern=north east lines] (O) -- (-0.95,1.28) -- (-0.25,1.38) -- cycle;
+\draw (O) -- (-0.95,1.28);
+\draw (O) -- (-0.25,1.38);
+\draw[->] (O) -- (3.1,-0.05) node[below] {$x$};
+\node[above] at (-0.3,1.42) {\small $(r,\theta)$};
+\node[above left] at (-1.0,1.25) {\scriptsize $(r\!+\!dr,\theta\!+\!d\theta)$};
+\node[above,fill=white,inner sep=1pt] at (-0.35,0.68) {$dS$};
+\node[above,fill=white,inner sep=1pt] at (0.42,0.58) {$S$};
+\node[below left,inner sep=1pt] at (O) {$O$};
+\end{tikzpicture}

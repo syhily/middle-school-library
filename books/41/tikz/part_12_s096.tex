@@ -1,15 +1,25 @@
 \begin{tikzpicture}[line cap=round, line join=round, >=latex, x=1.05cm, y=0.58cm, every node/.style={font=\small}]
 \draw[thick,domain=-3.4:3.8,smooth,variable=\y] plot ({\y*\y/6},\y);
 \draw[->,thick] (-0.4,1.300) -- (3.782,1.300) node[below right] {$x$};
-\draw[->,thick] (0.282,-1.300) -- (0.282,4.100) node[above left] {$y$};
+\draw[->,thick] (-1.409,-2.600) -- (1.582,4.300) node[above left] {$y$};
 \draw[thin] (2.160,3.600) -- (1.215,2.700) -- (0.167,-1.000) -- (1.500,-3.000) -- cycle;
 \draw[thick] (2.160,3.600) -- (0.167,-1.000);
 \draw[thick] (1.215,2.700) -- (1.500,-3.000);
+\draw[thin] (0.4017,1.552) -- (1.272,1.552);
+\draw[thin] (0.773,0.400) -- (1.330,0.400);
+\draw[thin] (1.2773,1.300) -- (1.2704,1.3708) -- (1.2566,1.4186) -- (1.2337,1.4627);
+\draw[thin] (1.3993,1.300) -- (1.3886,1.3874) -- (1.3658,1.4463) -- (1.3333,1.4875) -- (1.2950,1.5061) -- (1.2746,1.5059);
 \node[above right] at (2.160,3.600) {$A$};
 \node[above right] at (1.215,2.700) {$A^{\prime}$};
-\node[below right] at (0.167,-1.000) {$B$};
-\node[below left] at (1.500,-3.000) {$B^{\prime}$};
-\node[above right] at (1.163,1.300) {$M$};
-\node[below left] at (0.282,1.300) {$N$};
-\node[below left,fill=white,inner sep=0.5pt] at (1.272,1.552) {$P$};
+\node[below right,fill=white,inner sep=0.5pt] at (0.167,-1.000) {$B$};
+\node[below left,fill=white,inner sep=0.5pt] at (1.500,-3.000) {$B^{\prime}$};
+\node[anchor=north east,fill=white,inner sep=0.5pt] at (1.055,1.300) {$M$};
+\node[above left,fill=white,inner sep=0.5pt] at (0.282,1.300) {$N$};
+\node[below right,fill=white,inner sep=0.5pt] at (0.282,1.300) {$O$};
+\node[above left,fill=white,inner sep=0.5pt] at (0.4017,1.552) {$Q$};
+\node[above right,fill=white,inner sep=0.5pt] at (1.272,1.552) {$P$};
+\node[below right,fill=white,inner sep=0.5pt] at (0.773,0.400) {$S$};
+\node[below right,fill=white,inner sep=0.5pt] at (1.330,0.400) {$S^{\prime}$};
+\node[fill=white,inner sep=0.3pt] at (1.200,1.130) {$\alpha$};
+\node[fill=white,inner sep=0.3pt] at (1.480,1.050) {$\alpha^{\prime}$};
 \end{tikzpicture}

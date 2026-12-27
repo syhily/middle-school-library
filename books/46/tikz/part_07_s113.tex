@@ -1,24 +1,24 @@
 \begin{tikzpicture}[x=5.1000mm,y=5.1000mm,line cap=round,line join=round,line width=0.55pt,every node/.style={inner sep=1pt,font=\scriptsize}]
 \draw (-1.4,0) -- (8.4,0);
 \draw (0.000,2.590) circle (2.59);
-\draw (0.000,2.590) circle (1.0);
+\draw (0.000,2.590) circle (0.97);
 \draw (3.789,4.426) circle (1.62);
 \draw (3.812,1.403) circle (1.403);
-\draw (0.000,2.590) -- (-0.588,3.399);
-\draw (0.000,2.590) -- (-2.590,2.590);
-\node at (-0.620,3.070) {$r_1$};
-\node at (-1.750,2.310) {$r_2$};
-\node at (0.620,3.510) {$k'_1$};
-\node[anchor=east] at (-2.710,3.040) {$k_1$};
+\draw[dashed] (3.812,1.403) circle (3.023);
+\draw[dashed] (-1.2,-1.62) -- (8.4,-1.62);
+\draw[-{Stealth}] (-0.649,3.311) -- (-1.733,4.515);
+\draw[Stealth-Stealth] (-0.97,2.590) -- (-2.59,2.590);
 \fill (3.789,4.426) circle (0.05);
 \draw[->] (3.789,4.426) -- (4.372,5.933);
-\node at (4.149,4.946) {$r_2$};
+\node[anchor=west] at (-0.75,3.80) {$r_1$};
+\node[fill=white,inner sep=0.5pt] at (-1.78,2.590) {$r_2$};
+\node at (0.300,4.050) {$k_1^*$};
+\node[anchor=east] at (-2.710,3.040) {$k_1$};
+\node[fill=white,inner sep=0.5pt] at (4.149,4.946) {$r_2$};
 \node[anchor=north] at (3.739,4.326) {$O$};
 \node[anchor=south west] at (5.052,5.495) {$k_2$};
 \node[anchor=west] at (5.335,1.853) {$c$};
-\draw[dashed] (3.789,4.426) circle (5.776);
-\draw[dashed] (-1.2,-1.35) -- (8.4,-1.35);
-\node[anchor=east] at (-1.28,-1.35) {$r^*$};
+\node[anchor=west] at (6.900,1.450) {$c^*$};
+\node[anchor=east] at (-1.28,-1.62) {$r^*$};
 \node[anchor=south] at (8.4,0.05) {$r$};
-\node[anchor=west] at (9.449,4.226) {$c^*$};
 \end{tikzpicture}

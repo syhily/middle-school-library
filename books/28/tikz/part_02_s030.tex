@@ -7,12 +7,12 @@
 \node[v,label=below left:{$d$}] (d) at (0,0) {};
 \node[v,label=below right:{$e$}] (e) at (3.2,0) {};
 \draw[de] (b) to[bend left=30] (a);
-\draw[de] (b) to[bend right=15] (a);
+\draw[de] (a) to[bend left=15] (b);
 \draw[de] (a) to[bend left=15] (c);
-\draw[de] (a) to[bend left=30] (c);
+\draw[de] (c) to[bend right=30] (a);
 \draw[de] (b) to[bend left=25] (c);
-\draw[de] (b) to[bend right=25] (c);
-\draw[de] (b)--(d); \draw[de] (e)--(c); \draw[de] (d)--(c);
+\draw[de] (c) to[bend left=25] (b);
+\draw[de] (b)--(d); \draw[de] (c)--(e); \draw[de] (c)--(d);
 \draw[de] (d) to[bend left=25] (e);
-\draw[de] (d) to[bend right=25] (e);
+\draw[de] (e) to[bend left=25] (d);
 \end{tikzpicture}

@@ -1,13 +1,23 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=0.95, every node/.style={font=\small}]
-\draw[thick] (1.830,1.321) circle (1.438);
-\draw[thick] (0,0) -- (4.5,0) node[below] {$L$};
-\draw[thick] (0,0) -- (1.329,4.090) node[above] {$S$};
-\draw[thick] (2.400,0.000) -- (0.730,2.248) -- (3.250,1.550) -- cycle;
-\draw[thin] (0,0) -- (3.250,1.550);
-\fill (1.830,1.321) circle (0.04); \node[below,fill=white,inner sep=0.4pt] at (1.830,1.321) {$O$};
-\node[below left] at (0,0) {$R$};
-\node[below] at (2.4,0) {$P$};
-\node[above left] at (0.730,2.248) {$Q$};
-\node[right] at (3.250,1.550) {$C$};
-\draw (0.8,0) arc (0:72:0.8); \node at (0.95,0.35) {$\varphi$};
+\begin{tikzpicture}[line cap=round, line join=round, x=0.75cm, y=0.75cm, every node/.style={font=\small}]
+\draw[thick] (2.3,1.2446) circle (2.6151);
+\draw[thick] (1.7,1.9872) circle (2.6151);
+\draw[thick] (0,0) -- (6.6,0) node[below right] {$L$};
+\draw[thick] (0,0) -- (2.789,5.981) node[above right] {$S$};
+\draw[thin] (2.3,4.6) -- (2.3,-1.371);
+\draw[thin,dashed] (1.7,5.343) -- (1.7,-0.628);
+\draw[thin] (4.6,0) -- (1.775,3.806) -- (2.3,4.6) -- cycle;
+\draw[thin,dashed] (3.4,0) -- (2.130,4.567) -- (1.7,5.343) -- cycle;
+\fill (0,0) circle (0.045); \node[below left] at (0,0) {$R$};
+\fill (4.6,0) circle (0.045); \node[below] at (4.6,0) {$P$};
+\fill (3.4,0) circle (0.045); \node[below] at (3.4,0) {$P^{\prime}$};
+\fill (1.775,3.806) circle (0.045); \node[above left] at (1.775,3.806) {$Q$};
+\fill (2.130,4.567) circle (0.045); \node[below right] at (2.130,4.567) {$Q^{\prime}$};
+\fill (2.3,4.6) circle (0.045); \node[above right] at (2.3,4.6) {$C$};
+\fill (1.7,5.343) circle (0.045); \node[above left] at (1.7,5.343) {$C^{\prime}$};
+\fill (2.3,3.860) circle (0.045); \node[right,fill=white,inner sep=0.4pt] at (2.3,3.860) {$B$};
+\fill (2.3,-1.371) circle (0.045); \node[below right] at (2.3,-1.371) {$A$};
+\fill (1.7,4.602) circle (0.045); \node[right,fill=white,inner sep=0.4pt] at (1.7,4.602) {$B^{\prime}$};
+\fill (1.7,-0.628) circle (0.045); \node[below left] at (1.7,-0.628) {$A^{\prime}$};
+\fill (2.3,1.2446) circle (0.045); \node[below left,fill=white,inner sep=0.4pt] at (2.3,1.2446) {$O$};
+\fill (1.7,1.9872) circle (0.045); \node[above left,fill=white,inner sep=0.4pt] at (1.7,1.9872) {$O^{\prime}$};
 \end{tikzpicture}

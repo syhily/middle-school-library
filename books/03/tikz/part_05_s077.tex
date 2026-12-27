@@ -1,27 +1,35 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+\begin{tikzpicture}[x=0.011cm,y=0.011cm,line cap=round,line join=round,
   m/.style={line width=0.85pt},
   t/.style={line width=0.6pt},
   s/.style={line width=0.5pt},
-  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
-  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  d/.style={line width=0.55pt,dash pattern=on 3.5pt off 2.5pt},
+  lbl/.style={inner sep=1pt,font=\fontsize{6.2}{7.4}\selectfont},
   every node/.style={lbl}]
-\draw[s,pattern=north east lines, pattern color=black!75] (0,2) -- (1,2) -- (1,3) -- (0,3) --cycle;
-\fill[white] (0,2.48) -- (0.52,2.48) -- (0.52,3) -- (0,3) --cycle;
-\draw[t] (0,2.48) -- (0.52,2.48) -- (0.52,3);
-\fill[white] (0.56,2.04) -- (0.96,2.04) -- (0.96,2.44) -- (0.56,2.44) --cycle;
-\draw[t] (0.56,2.04) -- (0.96,2.04) -- (0.96,2.44) -- (0.56,2.44) --cycle;
-\draw[m] (0,0) -- (3,0) -- (3,3) -- (0,3) --cycle;
-\draw[m] (1,0) -- (1,3);
-\draw[m] (0,1) -- (3,1);
-\draw[m] (2,0) -- (2,3);
-\draw[m] (0,2) -- (3,2);
-\draw[d] (0.96,2.04) -- (3,0);
-\node[anchor=center, font=\fontsize{7.2}{8.6}\selectfont] at (0.26,2.74) {$a_{1}^{2}$};
-\node[anchor=center, font=\fontsize{6.0}{7.2}\selectfont] at (0.76,2.24) {$a_{2}^{2}$};
-\node[anchor=south] at (0.5,3.14) {$100$};
-\node[anchor=east] at (-0.14,0.5) {$100$};
-\node[anchor=south] at (1.5,3.14) {$100$};
-\node[anchor=east] at (-0.14,1.5) {$100$};
-\node[anchor=south] at (2.5,3.14) {$100$};
-\node[anchor=east] at (-0.14,2.5) {$100$};
+\draw[m] (0,0) rectangle (300,400);
+\draw[t] (100,0) -- (100,400);
+\draw[t] (200,0) -- (200,400);
+\draw[t] (0,100) -- (300,100);
+\draw[t] (0,200) -- (300,200);
+\draw[t] (0,300) -- (300,300);
+\draw[d] (0,400) -- (300,0);
+\draw[m] (0,355) rectangle (45,400);
+\draw[s] (0,355) -- (45,400);
+\draw[s] (0,377.5) -- (22.5,400);
+\draw[s] (0,325) rectangle (30,355);
+\draw[s] (0,325) -- (30,355);
+\draw[s] (0,340) -- (15,355);
+\draw[m] (0,305) rectangle (20,325);
+\draw[m] (120,222) rectangle (138,240);
+\draw[m] (155,181) rectangle (167,193);
+\draw[m] (178,162) rectangle (186,170);
+\draw[m] (196,139) rectangle (201,144);
+\node[anchor=south] at (50,406) {100};
+\node[anchor=south] at (150,406) {100};
+\node[anchor=south] at (250,406) {100};
+\node[anchor=east] at (-6,350) {100};
+\node[anchor=east] at (-6,250) {100};
+\node[anchor=east] at (-6,150) {100};
+\node[anchor=east] at (-6,50) {100};
+\node[anchor=south west] at (2,382) {$a_{1}^{2}$};
+\node[anchor=south west] at (2,338) {$a_{2}^{2}$};
 \end{tikzpicture}

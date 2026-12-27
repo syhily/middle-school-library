@@ -1,14 +1,19 @@
 \begin{tikzpicture}[line cap=round, line join=round, scale=0.95, every node/.style={font=\small}]
 \draw[thick] (0,0) circle (2.4);
 \draw[thick] (0,0) circle (1.12);
-\draw[thick] (0.000,-2.400) -- (0.000,2.400);
+\draw[thick] (0.000,-2.400) -- (0.000,3.307);
 \draw[thick] (-2.035,1.272) -- (2.035,1.272);
-\draw[thick] (0.646,1.470) -- (1.452,-0.685);
-\draw[thick] (0,0) -- (2.248,0.841);
-\node[below] at (0.000,-2.400) {$B$}; \node[above] at (0.000,2.400) {$L$};
+\draw[thick] (-2.035,1.272) arc (180:0:2.035);
+\draw[thin] (-0.741,1.272) -- (0.000,3.307);
+\draw[thick] (-0.220,1.391) -- (2.400,-0.021);
+\draw[thick] (0,0) -- (1.139,2.113);
+\fill (-0.741,1.272) circle (0.04); \node[below,fill=white,inner sep=0.4pt] at (-0.741,1.272) {$M$};
+\fill (0,1.272) circle (0.04); \node[above right,fill=white,inner sep=0.4pt] at (0,1.272) {$C$};
+\fill (0.531,0.986) circle (0.04); \node[below left,fill=white,inner sep=0.4pt] at (0.531,0.986) {$K$};
+\node[below] at (0.000,-2.400) {$B$}; \node[above left] at (0.000,2.400) {$L$};
+\node[above] at (0.000,3.307) {$N$};
 \node[left] at (-2.035,1.272) {$F$}; \node[right] at (2.035,1.272) {$E$};
-\node[above,fill=white,inner sep=0.4pt] at (0.72,1.27) {$C$};
 \node[below left,fill=white,inner sep=0.4pt] at (0,0) {$O$};
-\node[above left] at (0.646,1.470) {$K$}; \node[below right] at (1.452,-0.685) {$D$};
-\node at (2.630,0.984) {$A$};
+\node[right] at (2.400,-0.021) {$D$};
+\node[right] at (1.139,2.113) {$A$};
 \end{tikzpicture}

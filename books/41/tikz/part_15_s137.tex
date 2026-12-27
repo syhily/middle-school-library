@@ -1,10 +1,15 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\begin{tikzpicture}[line cap=round, line join=round]
 \draw[thick] (0.000,0.000) -- (4.800,0.000) -- (2.000,3.800) -- cycle;
 \draw[thin] (2.000,3.800) -- (2.000,0.000); \draw[thin] (0.000,0.000) -- (3.111,2.292); \draw[thin] (4.800,0.000) -- (1.041,1.978);
 \draw[thick] (1.041,1.978) -- (3.111,2.292) -- (2.000,0.000) -- cycle;
+% arbitrary inscribed triangle UVW for perimeter comparison
+\draw[thin,dashed] (0.720,1.368) -- (3.000,0.000) -- (3.621,1.600) -- cycle;
 \node[below left] at (0.000,0.000) {$A$}; \node[below right] at (4.800,0.000) {$C$}; \node[above] at (2.000,3.800) {$B$};
 \node[below] at (2.000,0) {$R$};
 \node[left] at (1.041,1.978) {$P$};
 \node[right] at (3.111,2.292) {$Q$};
 \node[below left,fill=white,inner sep=0.4pt] at (2.000,1.474) {$O$};
+\node[left=2pt] at (0.720,1.368) {$U$};
+\node[below right] at (3.000,0.000) {$V$};
+\node[right=2pt] at (3.621,1.600) {$W$};
 \end{tikzpicture}

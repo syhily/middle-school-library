@@ -1,14 +1,44 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=0.861, every node/.style={font=\small}]
-\draw[thick] (0.000,0.000) -- (3.400,0.000) -- (0.950,2.500) -- cycle;
-\draw[thick] (3.469,3.399) -- (3.400,0.000) -- (0.950,2.500) -- cycle;
-\draw[thick] (3.469,3.399) -- (1.263,5.986) -- (0.950,2.500) -- cycle;
-\draw[thick] (3.469,3.399) -- (1.263,5.986) -- (4.755,5.744) -- cycle;
-\draw[thick] (3.805,8.244) -- (1.263,5.986) -- (4.755,5.744) -- cycle;
-\draw[thick] (3.805,8.244) -- (7.205,8.244) -- (4.755,5.744) -- cycle;
-\draw[thick,dashed] (1.190,0.000) -- (4.995,8.244);
-\draw[thick] (2.175,1.250) -- (2.175,1.250) -- (1.106,4.243) -- (3.009,5.865) -- (3.009,5.865) -- (5.980,6.994);
-\fill (1.190,0.000) circle (0.06); \node[fill=white,inner sep=0.3pt] at (0.870,0.250) {$P$};
-\fill (4.995,8.244) circle (0.06); \node[fill=white,inner sep=0.3pt] at (5.315,7.994) {$P_1$};
-\node[fill=white,inner sep=0.3pt] at (2.495,1.450) {$U$};
-\node[fill=white,inner sep=0.3pt] at (6.300,6.794) {$U_1$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\Large}]
+% Schwarz unfolding: chain of 5 rotations A-B, A-B', B'-B'', B''-B1, B1-A1
+\draw[thick] (0,0) -- (4,0);
+\draw[thick] (0,0) -- (-0.379,-3.982);
+\draw[thick] (-0.379,-3.982) -- (3.550,-4.734);
+\draw[thick] (3.550,-4.734) -- (3.171,-8.716);
+\draw[thick] (3.171,-8.716) -- (-0.829,-8.713);
+% rotated triangle copies (thin)
+\draw[thin] (2.000,2.200) -- (0,0);
+\draw[thin] (2.000,2.200) -- (4,0);
+\draw[thin] (2.002,-2.198) -- (-0.379,-3.982);
+\draw[thin] (1.173,-6.520) -- (-0.379,-3.982);
+\draw[thin] (1.173,-6.520) -- (3.550,-4.734);
+\draw[thin] (2.002,-1.820) -- (-0.379,-3.982);
+\draw[thin] (2.002,-1.820) -- (3.550,-4.734);
+\draw[thin] (0.794,-6.549) -- (3.550,-4.734);
+\draw[thin] (0.794,-6.549) -- (3.171,-8.716);
+\draw[thin] (1.237,-11.286) -- (3.171,-8.716);
+\draw[thin] (1.237,-11.286) -- (-0.829,-8.713);
+% pedal triangle PQR in the original
+\draw[thick] (2.000,0.000) -- (2.190,1.998) -- (1.810,1.991) -- cycle;
+% arbitrary inscribed triangle UVW
+\draw[thin,dashed] (2.900,0.000) -- (1.100,1.210) -- (3.100,0.990) -- cycle;
+% straightened pedal perimeter P-P1 and parallel comparison U-U1
+\draw[thin] (2.000,0.000) -- (1.172,-8.712);
+\draw[thin,dashed] (2.900,0.000) -- (-0.273,-2.887) -- (0.701,-4.190) -- (3.277,-7.622) -- (2.072,-8.713);
+\draw[thin,dash dot] (2.900,0.000) -- (2.072,-8.713);
+% points and labels
+\fill (0,0) circle (0.045); \node[above left] at (0,0) {$A$};
+\fill (4,0) circle (0.045); \node[above right] at (4,0) {$B$};
+\fill (2,2.2) circle (0.045); \node[above] at (2,2.2) {$C$};
+\fill (-0.379,-3.982) circle (0.045); \node[left] at (-0.379,-3.982) {$B'$};
+\fill (3.550,-4.734) circle (0.045); \node[right] at (3.550,-4.734) {$B''$};
+\fill (3.171,-8.716) circle (0.045); \node[right] at (3.171,-8.716) {$B_1$};
+\fill (-0.829,-8.713) circle (0.045); \node[left] at (-0.829,-8.713) {$A_1$};
+\fill (2.000,0.000) circle (0.045); \node[below] at (2.000,-0.06) {$P$};
+\fill (2.190,1.998) circle (0.045); \node[above right] at (2.190,1.998) {$Q$};
+\fill (1.810,1.991) circle (0.045); \node[above left] at (1.810,1.991) {$R$};
+\fill (1.172,-8.712) circle (0.045); \node[below] at (1.172,-8.78) {$P_1$};
+\fill (2.900,0.000) circle (0.045); \node[below right] at (2.900,0.000) {$U$};
+\fill (1.100,1.210) circle (0.045); \node[left=1pt] at (1.100,1.210) {$V$};
+\fill (3.100,0.990) circle (0.045); \node[right=1pt] at (3.100,0.990) {$W$};
+\fill (2.072,-8.713) circle (0.045); \node[below] at (2.072,-8.78) {$U_1$};
 \end{tikzpicture}

@@ -1,13 +1,20 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,every node/.style={inner sep=1pt,font=\fontsize{10.5}{12}\selectfont}]
-\draw[line width=0.8pt] (-31.39,-8.03) -- (28.47,-8.03) -- (35.04,8.03) -- (-24.82,8.03) -- cycle;
-\draw[line width=0.8pt] (-0.73,30.66) -- (-18.25,8.03);
-\draw[line width=0.8pt] (-0.73,30.66) -- (4.02,-4.02);
-\draw[line width=0.8pt] (-0.73,30.66) -- (22.63,8.03);
-\draw[line width=0.8pt] (-18.25,8.03) -- (4.02,-4.02);
-\draw[line width=0.8pt] (-18.25,8.03) -- (22.63,8.03);
-\draw[line width=0.8pt] (4.02,-4.02) -- (22.63,8.03);
-\node at (-0.73,35.4) {$A$};
-\node at (-24.45,11.31) {$B$};
-\node at (28.84,11.31) {$D$};
-\node at (4.75,-9.12) {$C$};
+\begin{tikzpicture}[x=0.52mm,y=0.52mm,line cap=round,line join=round]
+% plane: solid sides, back edge dashed between AB and AD crossings
+\draw[line width=0.8pt] (0,0) -- (60.5,0) -- (73.5,24.5);
+\draw[line width=0.8pt] (73.5,24.5) -- (54.7,24.5);
+\draw[line width=0.7pt,dashed] (54.7,24.5) -- (28.2,24.5);
+\draw[line width=0.8pt] (28.2,24.5) -- (13.0,24.5) -- (0,0);
+% tetrahedron ABCD (assumption plane of Example 19)
+\draw[line width=0.8pt] (41,41) -- (20.5,14.5);
+\draw[line width=0.8pt] (41,41) -- (46,5.5);
+\draw[line width=0.8pt] (41,41) -- (60.5,17.5);
+\draw[line width=0.8pt] (20.5,14.5) -- (46,5.5);
+\draw[line width=0.8pt] (46,5.5) -- (60.5,17.5);
+% BD broken where AC passes in front
+\draw[line width=0.8pt] (20.5,14.5) -- (42.3,16.1);
+\draw[line width=0.8pt] (46.7,16.5) -- (60.5,17.5);
+\node[above] at (41,41) {$A$};
+\node[left] at (20.5,14.5) {$B$};
+\node[right] at (60.5,17.5) {$D$};
+\node[below right] at (46,5.5) {$C$};
 \end{tikzpicture}

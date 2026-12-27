@@ -1,12 +1,15 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
-\draw[thick] (2.300,0.000) arc (0:180:2.3);
-\draw[thick] (-2.300,0.000) -- (2.300,0.000);
-\draw[thick] (-0.240,0.000) -- (-0.240,2.287);
-\draw[thick] (-0.240,2.287) -- (2.300,0.000);
-\draw[thin] (-0.060,0) -- (-0.060,0.18) -- (-0.240,0.18);
-\draw (1.550,0) arc (180:138.00:0.75);
-\node at (1.320,0.376) {$\delta$};
-\node[below left] at (-2.300,0.000) {$H$}; \node[below right] at (2.300,0.000) {$K$};
-\node[above left] at (-0.240,2.287) {$L$}; \node[below] at (-0.240,-0.02) {$M$};
-\node[below,font=\scriptsize] at (-1.270,-0.05) {$m$};
+\begin{tikzpicture}[line cap=round, line join=round]
+\draw[thick] (0,0) circle (2);
+\draw[thick] (-2,0) -- (2,0);
+\draw[thick] (-0.208,0) -- (-0.208,1.989);
+\draw[thick] (-0.208,1.989) -- (2,0);
+\draw[thin,dashed] (-0.208,1.989) -- (-2,0);
+\draw[thin] (-0.048,0) -- (-0.048,0.156) -- (-0.208,0.156);
+\draw (1.35,0) arc (180:138:0.65);
+\node at (1.30,0.28) {$\delta$};
+\node[below left] at (-2,0) {$H$};
+\node[below right] at (2,0) {$K$};
+\node[above left,inner sep=1pt] at (-0.208,1.989) {$L$};
+\node[below] at (-0.208,-0.02) {$M$};
+\node[below] at (-1.1,-0.08) {$m$};
 \end{tikzpicture}

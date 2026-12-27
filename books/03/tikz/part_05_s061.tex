@@ -3,27 +3,24 @@
   t/.style={line width=0.6pt},
   s/.style={line width=0.5pt},
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
-  lbl/.style={inner sep=1.2pt,font=\fontsize{12.0}{14.4}\selectfont},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{11}{13.2}\selectfont},
   every node/.style={lbl}]
-\draw[m] (2.0,1.7) circle (1.5);
-\draw[m] (1.94,3.20) -- (0.67,2.39) -- (3.43,2.16) --cycle;
-\draw[t] (3.40,1.16) -- (0.67,2.39);
-\draw[t] (3.40,1.16) -- (3.43,2.16);
-\draw[d] (3.40,1.16) -- (0.29,1.49);
-\draw[d] (1.94,3.20) -- (2.62,4.28);
-\draw[d] (3.43,2.16) -- (3.73,1.09);
-\draw[d] (2.04,2.34) -- (3.73,1.09);
-\draw[t,fill=white] (3.40,1.16) circle (0.05);
-\draw[t,fill=white] (2.95,1.42) circle (0.05);
-\draw[t,fill=white] (0.29,1.49) circle (0.05);
-\fill (2.0,1.7) circle (0.04);
-\node[anchor=south] at (1.94,3.32) {$B$};
-\node[anchor=north east] at (0.55,2.30) {$C$};
-\node[anchor=north west] at (3.52,2.22) {$A$};
-\node[anchor=west] at (3.52,1.10) {$Q$};
-\node[anchor=north east] at (2.88,1.36) {$P$};
-\node[anchor=south west] at (2.06,1.78) {$O$};
-\node[anchor=east] at (0.20,1.42) {$C'$};
-\node[anchor=south west] at (2.68,4.34) {$A'$};
-\node[anchor=north west] at (3.80,1.02) {$B'$};
+\draw[m] (0,0) -- (4.0,0) -- (2.0,2.9) --cycle;
+\draw[t] (2.0,2.9) -- (1.35,0);
+\draw[t] (2.0,2.9) -- (2.0,0);
+\draw[s] (2.0,0) ++(90:0.17) -- ++(0:0.17) -- ++(270:0.17);
+\draw[s] (2.0,2.9) ++(222.6:0.52) arc (222.6:257.4:0.52);
+\draw[s] (2.0,2.9) ++(270:0.52) arc (270:304.6:0.52);
+\node[anchor=south] at (2.0,3.04) {$A$};
+\node[anchor=north east] at (-0.08,-0.1) {$B$};
+\node[anchor=north west] at (4.06,-0.1) {$C$};
+\node[anchor=north] at (1.35,-0.1) {$E$};
+\node[anchor=north west] at (2.06,-0.1) {$D$};
+\node[anchor=east] at (0.66,1.42) {$c$};
+\node[anchor=west] at (3.32,1.42) {$b$};
+\node[anchor=east] at (1.88,1.42) {$l$};
+\node at (1.62,1.0) {$\mathrm{I}$};
+\node at (2.42,1.0) {$\mathrm{II}$};
+\node[anchor=center] at (1.56,2.14) {$\beta$};
+\node[anchor=west] at (2.24,2.13) {$\alpha$};
 \end{tikzpicture}

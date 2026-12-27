@@ -1,17 +1,47 @@
-\begin{tikzpicture}[line cap=round, line join=round, >=latex, every node/.style={font=\scriptsize}]
-\draw[thick] (0,0) circle (2.5);
-\draw[->,thick] (-3.8,0) -- (3.9,0) node[below right] {$x$};
-\draw[->,thick] (0,-3.1) -- (0,3.2) node[above left] {$y$};
-\draw[thick] (0.000,2.500) -- (0.625,0.000);
-\draw[thick] (0.000,2.500) -- (-1.952,0.000); \draw[thick] (0.000,2.500) -- (3.202,0.000);
-\draw[thick] (-1.952,0.000) -- (1.220,0.000); \draw[thick] (3.202,0.000) -- (-0.860,0.000);
-\draw[thick] (2.500,0) arc (0:180:0.640);
-\node at (-0.860,0.32) {$G^{\prime}$};
-\node at (0.625,0.32) {$E$};
-\node at (2.500,0.32) {$A$};
-\node at (-2.500,-0.3) {$B$};
-\node at (0.000,-0.3) {$O$};
-\node at (1.220,-0.3) {$G$};
-\node at (3.202,-0.3) {$F^{\prime}$};
-\node[left] at (0.000,2.500) {$C$}; \node[left] at (0.000,-2.500) {$D$};
+\begin{tikzpicture}[line cap=round, line join=round]
+% units: 1R = 2.5cm
+% axes
+\draw[->, thick] (-5.45,0) -- (5.0,0) node[below=1.5mm] {$x$};
+\draw[->, thick] (0,-3.3) -- (0,4.25) node[right=1mm] {$y$};
+% circle O (R = 2.5)
+\draw[very thick] (0,0) circle (2.5);
+% construction arcs (compass): centered E through C hits F',F; centered F hits G; centered F' hits G'
+\draw[thin] (-1.952,0) arc[start angle=180, end angle=0, radius=2.5769];
+\draw[thin] (0,2.5) arc[start angle=142.03, end angle=180, radius=4.0625];
+\draw[thin] (0,2.5) arc[start angle=52.03, end angle=180, radius=3.1718];
+% semicircle on AG, meets OC at H
+\draw[thick] (-0.8604,0) arc[start angle=180, end angle=0, radius=1.6802];
+% straight construction lines
+\draw[thick] (0,2.5) -- (0.625,0);
+\draw[thick] (0,2.5) -- (3.202,0);
+\draw[thick] (0,2.5) -- (-1.952,0);
+\draw[thick] (0,1.4666) -- (2.1005,0);
+% perpendicular bisector of OJ through K, L
+\draw[thin] (2.3312,-3.1) -- (2.3312,3.1);
+\draw[thick] (2.5,0) -- (2.3312,0.9031);
+\draw[thick] (2.5,0) -- (2.3312,-0.9031);
+% axis ticks at constructed points
+\draw[thick] (-5.1237,-0.09) -- (-5.1237,0.09);
+\draw[thick] (-1.952,-0.09) -- (-1.952,0.09);
+\draw[thick] (-0.8604,-0.09) -- (-0.8604,0.09);
+\draw[thick] (0.625,-0.09) -- (0.625,0.09);
+\draw[thick] (3.202,-0.09) -- (3.202,0.09);
+\draw[thick] (2.1005,-0.09) -- (2.1005,0.09);
+\draw[thick] (4.6624,-0.09) -- (4.6624,0.09);
+% labels
+\node at (-5.1237,-0.4) {$G'$};
+\node at (-2.5,-0.4) {$B$};
+\node at (-1.952,-0.4) {$F'$};
+\node at (-0.8604,-0.4) {$G$};
+\node at (0,-0.4) {$O$};
+\node at (0.625,-0.4) {$E$};
+\node at (2.1005,-0.4) {$I$};
+\node at (3.202,-0.4) {$F$};
+\node at (4.6,-0.4) {$J$};
+\node at (2.72,0.28) {$A$};
+\node at (-0.42,1.42) {$H$};
+\node at (2.03,1.1) {$K$};
+\node at (2.66,-1.02) {$L$};
+\node at (0,2.82) {$C$};
+\node at (0,-2.82) {$D$};
 \end{tikzpicture}

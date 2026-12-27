@@ -6,7 +6,7 @@
 \node[v,label=left:{$a$}] (a) at (0,0.8) {};
 \node[v,label=right:{$g$}] (g) at (1.8,0.8) {};
 \draw[de] (a) to[bend left=35] node[lb,above]{$1$} (g);
-\draw[de] (a) to[bend right=35] node[lb,below]{$2$} (g);
+\draw[de] (g) to[bend right=35] node[lb,below]{$2$} (a);
 \node[sub] at (0.9,-0.4) {$[V_1]$};
 
 \end{scope}\begin{scope}[shift={(-1.2,0)}]
@@ -17,8 +17,8 @@
 \node[v,label=below:{$e$}] (e) at (2.2,0.2) {};
 \draw[de] (f)--node[lb,above]{$6$} (b);
 \draw[de] (b)--node[lb,left]{$5$} (c);
-\draw[de] (e)--node[lb,below]{$8$} (c);
-\draw[de] (e)--node[lb,right]{$7$} (f);
+\draw[de] (c)--node[lb,below]{$8$} (e);
+\draw[de] (f)--node[lb,right]{$7$} (e);
 \node[sub] at (1.1,-0.6) {$[V_2]$};
 
 \end{scope}\begin{scope}[shift={(2.5,0)}]

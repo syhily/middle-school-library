@@ -6,7 +6,7 @@
 \draw[thick] (0.050,2.040) -- (0.800,-0.532);
 \draw[dashed,thick] (0.050,2.040) -- (0.050,0.000);
 \node[above] at (0.050,2.040) {$G$};
-\node[below,fill=white,inner sep=0.3pt] at (0.050,0.000) {$O_1$};
+\node[below,fill=white,inner sep=0.3pt] at (0.050,0.000) {$O$};
 \node[left] at (-1.650,0.304) {$B_1$};
 \node[right] at (1.100,0.266) {$D_1$};
 \node[above] at (0.800,-0.532) {$F_1$};
@@ -26,10 +26,20 @@
 \draw[thick] (0.050,3.362) -- (0.650,1.716);
 \draw[dashed,thin] (0.050,3.362) -- (0.050,2.172);
 \node[above] at (0.050,3.362) {$G$};
+\node[left] at (-2.000,2.514) {$B_1$};
+\node[below] at (1.300,2.438) {$D_1$};
+\node[below] at (0.650,1.716) {$F_1$};
 \node[left] at (-2.000,2.854) {$A_0$};
 \node[right] at (1.300,2.778) {$C_0$};
-\node[above] at (0.650,2.056) {$E_0$};
-\node[below] at (-2.300,0.380) {$A$}; \node[below] at (-0.100,0.532) {$B$}; \node[right] at (1.850,0.114) {$C$};
+\node[right] at (0.650,2.056) {$E_0$};
+\draw[thin] (-2.000,2.854) -- (-2.000,2.514);
+\draw[thin,dashed] (-2.000,2.514) -- (1.300,2.778);
+\draw[thin] (1.300,2.778) -- (1.300,2.438);
+\draw[thin] (1.300,2.438) -- (0.650,2.056);
+\draw[thin] (0.650,2.056) -- (0.650,1.716);
+\draw[thin] (0.650,1.716) -- (-2.000,2.854);
+\node[below] at (-2.300,0.380) {$A$}; \node[above] at (-0.100,0.532) {$B$}; \node[right] at (1.850,0.114) {$C$};
+\node[below right] at (2.000,-0.456) {$D$}; \node[below] at (-0.100,-0.532) {$E$}; \node[left] at (-1.850,-0.114) {$F$};
 \node at (0.4,-1.8) {图 2-84};
 \end{scope}
 \end{tikzpicture}

@@ -1,11 +1,16 @@
 \begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
 \draw[thick] (0,0) circle (2.4);
 \draw[thick] (-2.318,-0.621) -- (-0.334,-2.377);
-\draw[thick] (-0.334,-2.377) -- (2.348,-0.499);
-\draw[thick] (2.348,-0.499) -- (0.000,2.400);
-\draw[thick] (0.000,2.400) -- (-2.318,-0.621);
+\draw[thick,dashed] (-0.334,-2.377) -- (2.348,-0.499);
+\draw[thick,dashed] (2.348,-0.499) -- (0.000,2.400);
+\draw[thick,dashed] (0.000,2.400) -- (-2.318,-0.621);
 \draw[thick] (-2.318,-0.621) -- (2.348,-0.499);
 \draw[thick] (-0.334,-2.377) -- (0.000,2.400);
+% angle marks: DAE, CAB at A; ACD at C; ABD at B
+\draw (-1.904,-0.552) arc (9.5:52.5:0.42);
+\draw (-1.943,-0.953) arc (-41.5:1.5:0.5);
+\draw (2.065,-0.149) arc (129:181.5:0.45);
+\draw (-0.303,-1.928) arc (86:138.5:0.45);
 \draw[dashed,thick] (-2.318,-0.621) -- (-0.186,-0.264);
 \fill (0,0) circle (0.04); \node[right] at (0,0) {$O$};
 \node[below left] at (-2.318,-0.621) {$A$};

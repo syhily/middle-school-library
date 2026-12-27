@@ -1,14 +1,12 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=1.05, every node/.style={font=\small}]
-\draw[thick] (0,0) rectangle (2.6,3.0);
-\draw[thick] (-0.5,3.0) -- (4.2,3.0);
-\draw[thick] (-0.5,0) -- (4.2,0);
-\draw[thick] (2.6,3.0) -- (2.6,4.5);
-\draw[thick] (0,0) -- (2.6,4.5);
-\draw[thick] (2.6,3.0) -- (0.45,3.0);
-\node[above] at (2.6,4.5) {$B$};
-\node[right] at (2.65,3.75) {$C$};
-\node[above left] at (0,3.0) {$O$};
-\node[above] at (0.45,3.05) {$D$};
-\node[below left] at (0,0) {$A$};
-\node[below right] at (2.6,0) {$P$};
+\begin{tikzpicture}[line cap=round, line join=round, line width=0.9pt, every node/.style={font=\small}]
+% 井口 CB（水平），立木 CA 竖直向上，视线 A-D-P 交井口于 D，井身矩形向下至水岸 P
+\draw[thick] (0,0) rectangle (2.2,-3.4);
+\draw[thick] (2.2,0) -- (2.2,1.35);
+\draw[thick] (0,0) -- (2.2,0);
+\draw[thick] (2.2,1.35) -- (0,-3.4);
+\node[above] at (2.2,1.35) {$A$};
+\node[above right] at (2.2,0) {$C$};
+\node[above left] at (1.576,0) {$D$};
+\node[above left] at (0,0) {$B$};
+\node[below left] at (0,-3.4) {$P$};
 \end{tikzpicture}

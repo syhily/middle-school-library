@@ -6,7 +6,7 @@
 \node[bc,text width=35mm,below=3mm of b1] (b2) {令 $v_1$ 的标号为 $(0,+)$，$v_1$ 是\\已标号而未检查的顶点。};
 \node[bc,text width=34mm,below=3mm of b2] (b3) {是否有已标号而未检查的顶点？};
 \node[bc,text width=33mm,below=3mm of b3] (b4) {取一个已标号而未检查的顶点 $v_i$。};
-\node[bc,right=3mm of b3,text width=19mm] (end) {计算结束，\\现有流是最大流。};
+\node[bc,right=3mm of b3,text width=19mm] (end) {计算结束，\\现有的流是最大流。};
 \node[bx,text width=43mm,below=3mm of b4] (b5) {检查 $v_i$：①考虑所有以 $v_i$ 为起点的弧 $(i,j)$，如果 $f(i,j)<c(i,j)$ 并且 $v_j$ 未标号，则给 $v_j$ 以标号 $(i,+)$，$v_j$ 成为已标号而未检查的顶点。\\②考虑所有以 $v_i$ 为终点的弧 $(k,i)$，如果 $f(k,i)>0$ 并且 $v_k$ 未标号，则给 $v_k$ 以标号 $(i,-)$，$v_k$ 成为已标号而未检查的顶点。\\$v_i$ 成为已检查的顶点。};
 \node[bc,minimum width=24mm,below=3mm of b5] (b6) {$v_n$ 是否已标号。};
 \node[bx,text width=36mm,below=3mm of b6] (b7) {倒向追踪，求出可改进路，按定理 8.1 的办法将 $f$ 改进成一个更好的流，新的流仍记作 $f$，抹去所有标号。};
@@ -16,8 +16,8 @@
 \draw[arr] (b4)--(b5); \draw[arr] (b5)--(b6);
 \coordinate (ix) at ($(b5.west)+(-4mm,0)$);
 \coordinate (ox) at ($(b5.west)+(-9mm,0)$);
-\draw[lw] (b6.west) -- node[lb,above]{否} (ix |- b6.west) -- (ix |- b4.west);
-\draw[arr] (ix |- b4.west) -- (b4.west);
+\draw[lw] (b6.west) -- node[lb,above]{否} (ix |- b6.west) -- (ix |- b3.west);
+\draw[arr] (ix |- b3.west) -- (b3.west);
 \draw[arr] (b6)--node[lb,right]{是} (b7);
 \draw[lw] (b7.west) -- (ox |- b7.west) -- (ox |- b2.west);
 \draw[arr] (ox |- b2.west) -- (b2.west);

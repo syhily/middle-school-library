@@ -1,12 +1,15 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=0.9, every node/.style={font=\small}]
-\draw[thick] (-0.8,0.4) circle (2.1);
-\draw[thick] (-1.3,1.05) circle (1.05);
-\node at (-1.3,1.1) {$O_1$};
-\draw[thick] (2.2,0.5) circle (1.05);
-\draw[thin] (2.2,0.5) circle (0.6);
-\node at (2.2,0.4) {$O_2$};
-\draw[thick] (-0.3,-1.85) circle (0.48);
-\node at (-0.3,-1.85) {$O_3$};
-\node at (-0.5,0.1) {$O$};
-\draw[thin] (-1.3,1.05) -- (-0.2,0.0) -- (2.2,0.5);
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small, inner sep=1pt}]
+\draw[thick] (0,0) circle (2.0);
+\draw[thick] (-0.892,0.803) circle (0.800);
+\draw[thick] (2.550,0.000) circle (0.550);
+\draw[thick] (-0.608,-2.270) circle (0.350);
+\draw[dashed,thin] (-0.892,0.803) circle (0.450);
+\draw[dashed,thin] (2.550,0.000) circle (0.900);
+\draw[dashed,thin] (0,0) circle (1.650);
+\draw[thin] (-0.892,0.803) -- (2.550,0.000);
+\draw[dashed,thin] (-0.892,0.803) -- (-0.608,-2.270);
+\fill (-0.892,0.803) circle (0.035); \node[above] at (-0.892,0.923) {$O_1$};
+\fill (0,0) circle (0.035); \node[below left] at (0,-0.04) {$O$};
+\fill (2.550,0.000) circle (0.035); \node[below] at (2.550,-0.140) {$O_2$};
+\fill (-0.608,-2.270) circle (0.035); \node[below] at (-0.608,-2.430) {$O_3$};
 \end{tikzpicture}

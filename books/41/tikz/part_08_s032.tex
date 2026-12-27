@@ -1,16 +1,17 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
-\coordinate (P) at (0,4.2);
-\foreach \xu in {-1.2,-0.4,0.4,1.2}{
-  \coordinate (U\xu) at (\xu,2.2);
-  \coordinate (L\xu) at ({\xu*4.2/2.0},0);
-}
-\draw[thick] (P) -- (-1.2*2.1,-0.2);
-\draw[thick] (P) -- (1.2*2.1,-0.2);
-\draw[thick] (-1.2,2.2) -- (1.2,2.2);
-\draw[thick] (-2.52,0) -- (2.52,0);
-\draw[dashed] (-0.4,2.2) -- (-0.84,0);
-\draw[dashed] (0.4,2.2) -- (0.84,0);
-\foreach \x in {-1.2,-0.4,0.4,1.2} \fill (\x,2.2) circle (0.065);
-\foreach \x in {-2.52,-0.84,0.84,2.52} \fill (\x,0) circle (0.065);
-\fill (P) circle (0.06);
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\normalsize, inner sep=1pt}]
+\coordinate (A) at (1.85,4.38);
+\draw[thick] (A) -- (0.04,0);
+\draw[thick] (A) -- (3.83,0);
+\draw[thick] (A) -- (1.20,0);
+\draw[thick] (A) -- (2.10,0);
+\draw[thick] (0.26,0.53) -- (3.59,0.53);
+\draw[thick] (1.00,2.33) -- (2.78,2.33);
+\fill (0.26,0.53) circle (0.055);
+\fill (1.28,0.53) circle (0.055);
+\fill (2.07,0.53) circle (0.055);
+\fill (3.59,0.53) circle (0.055);
+\fill (1.00,2.33) circle (0.055);
+\fill (1.55,2.33) circle (0.055);
+\fill (1.97,2.33) circle (0.055);
+\fill (2.78,2.33) circle (0.055);
 \end{tikzpicture}

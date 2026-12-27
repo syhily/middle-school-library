@@ -4,12 +4,10 @@
 \draw[thick] (-3.4,1.4) ellipse (0.8 and 0.28);
 \draw[thick] (-4.2,0) arc (180:360:0.8 and 0.28);
 \draw[dashed] (-4.2,0) arc (180:0:0.8 and 0.28);
-\draw[thin] (-3.4,1.4) -- (-2.75,1.52);
-\node[above] at (-3.05,1.62) {$r$};
-\draw[<->,thin] (-2.3,0) -- (-2.3,1.4) node[midway,right] {$\frac{r}{2}$};
-\draw[->,thick,dashed] (-1.9,0.7) to[bend left=20] (0.2,0.7);
-\draw[thick] (0.4,0.25) rectangle (6.4,1.45);
-\draw[fill=gray!25] (0.4,0) rectangle (6.4,0.25);
-\draw[<->] (0.4,-0.25) -- (6.4,-0.25) node[midway,below] {$2\pi r$};
-\draw[<->] (6.7,0.25) -- (6.7,1.45) node[midway,right] {$\frac{r}{2}$};
+\draw[thick] (0.4,0.45) rectangle (6.4,1.45);
+\fill[pattern=north east lines] (-0.2,-0.22) rectangle (6.9,0.10);
+\draw[thick] (-0.2,-0.22) rectangle (6.9,0.10);
+\draw[<->] (0.4,0.26) -- (6.4,0.26) node[midway,below] {$2\pi r$};
+\draw[<->] (6.7,0.45) -- (6.7,1.45) node[midway,right] {$\frac{r}{2}$};
+\draw[<->] (-0.2,-0.45) -- (6.9,-0.45) node[midway,below] {$2\pi r$};
 \end{tikzpicture}

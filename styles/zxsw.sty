@@ -137,7 +137,22 @@
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1.5em}
-\AtBeginDocument{\fontsize{9.46bp}{16.32bp}\selectfont}
+% 行距与公式上下间距保留少量可伸缩量：\flushbottom 下页面缺高时（如整段公式块
+% 被整体挪到下页），不足量会均匀分摊到全页行距与展示公式间距上，而不是全部堆进
+% 公式上下，形成"解"与大段空白相间的空洞（Underfull \vbox badness 10000）。
+% 拉伸量按"满页 26 行 × 3.5bp ≈ 9mm + 公式间距"设计，正常页不受影响。
+% 页面填充策略：raggedbottom。本书含大量整段不拆的多行公式块（aligned/zxswmathblock），
+% 放不进本页剩余空间时整块移至下页，本页必然缺高；flushbottom 会把缺高全部压进
+% 页面可伸缩胶（公式上下间距、行距），形成"解"与公式间 2~3cm 的大片空洞。
+% raggedbottom 让缺高落到页底（视觉上等同章节结束的自然留白），正文行距保持不变。
+\raggedbottom
+\AtBeginDocument{\fontsize{9.46bp}{16.32bp}\selectfont
+  \baselineskip=16.32bp plus 3.5bp minus 1bp\relax
+  \abovedisplayskip=10bp plus 6bp minus 5bp\relax
+  \belowdisplayskip=6bp plus 5bp minus 3bp\relax
+  \abovedisplayshortskip=0bp plus 3bp\relax
+  \belowdisplayshortskip=3bp plus 2bp\relax
+}
 
 % ---------------- 页眉页脚 ----------------
 \newcommand{\zxswbooktitle}{中学生文库}
@@ -192,37 +207,42 @@
 \newcommand*\l@zxswsec{\zxsw@tocentry{9.45bp}}%
 \newcommand*\l@zxswfront{\zxsw@tocentry{0bp}}%
 \newcommand*\l@zxswchapter{\zxsw@tocentry{0bp}}%
+\newcommand*\l@zxswsub{\zxsw@tocentry{18.9bp}}%
 \makeatother
 \pdfstringdefDisableCommands{\def\quad{ }}
 
-\newcommand{\zxswsec}[1]{%
+% 带星号变体：\zxswsec*{...} 等不写入目录（用于练习题页等不应出现在目录中的标题）。
+% \zxswsub*{...} 则相反：普通 \zxswsub 不进目录，\zxswsub* 额外登记为目录二级条目。
+\NewDocumentCommand{\zxswsec}{s m}{%
   \par\addvspace{21bp plus 4bp}%
   \phantomsection
-  \begin{center}{\heiti\bfseries\fontsize{12bp}{16bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \begin{center}{\heiti\bfseries\fontsize{12bp}{16bp}\selectfont\color{zxswblue}#2}\end{center}%
   \addvspace{12bp plus 2bp}%
-  \ifzxswautotoc\addcontentsline{toc}{zxswsec}{#1}\fi
-  \markboth{#1}{#1}%
+  \IfBooleanTF{#1}{}{\ifzxswautotoc\addcontentsline{toc}{zxswsec}{#2}\fi}%
+  \markboth{#2}{#2}%
 }
-\newcommand{\zxswfrontsec}[1]{%
+\NewDocumentCommand{\zxswfrontsec}{s m}{%
   \par\addvspace{6bp plus 2bp}%
   \phantomsection
-  \begin{center}{\heiti\bfseries\fontsize{15bp}{22bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \begin{center}{\heiti\bfseries\fontsize{15bp}{22bp}\selectfont\color{zxswblue}#2}\end{center}%
   \addvspace{8bp plus 2bp}%
-  \ifzxswautotoc\addcontentsline{toc}{zxswfront}{#1}\fi
-  \markboth{#1}{#1}%
+  \IfBooleanTF{#1}{}{\ifzxswautotoc\addcontentsline{toc}{zxswfront}{#2}\fi}%
+  \markboth{#2}{#2}%
 }
-\newcommand{\zxswchapter}[1]{%
+\NewDocumentCommand{\zxswchapter}{s m}{%
   \par\addvspace{24bp plus 4bp}%
   \phantomsection
-  \begin{center}{\heiti\bfseries\fontsize{14bp}{20bp}\selectfont\color{zxswblue}#1}\end{center}%
+  \begin{center}{\heiti\bfseries\fontsize{14bp}{20bp}\selectfont\color{zxswblue}#2}\end{center}%
   \addvspace{12bp plus 2bp}%
-  \ifzxswautotoc\addcontentsline{toc}{zxswchapter}{#1}\fi
-  \markboth{#1}{#1}%
+  \IfBooleanTF{#1}{}{\ifzxswautotoc\addcontentsline{toc}{zxswchapter}{#2}\fi}%
+  \markboth{#2}{#2}%
 }
 \newlength{\zxswsubneed}
-\newcommand{\zxswsub}[1]{%
+% \zxswsub*{...}：标题进目录（二级缩进条目）；普通 \zxswsub 只作版内小标题
+\NewDocumentCommand{\zxswsub}{s m}{%
   \par\addvspace{10bp plus 2bp}%
-  \noindent{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont #1\par}%
+  \IfBooleanTF{#1}{\phantomsection\ifzxswautotoc\addcontentsline{toc}{zxswsub}{#2}\fi}{}%
+  \noindent{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont #2\par}%
   \nobreak\addvspace{4bp plus 1bp}%
 }
 \makeatother
@@ -344,6 +364,7 @@
 \@ifundefined{toclevel@zxswsec}{\def\toclevel@zxswsec{0}}{}%
 \@ifundefined{toclevel@zxswfront}{\def\toclevel@zxswfront{0}}{}%
 \@ifundefined{toclevel@zxswchapter}{\def\toclevel@zxswchapter{0}}{}%
+\@ifundefined{toclevel@zxswsub}{\def\toclevel@zxswsub{1}}{}%
 \newcommand{\makezxswtoc}{%
   \clearpage
   \pagestyle{zxswbody}%
@@ -366,7 +387,7 @@
 % 编号样式：黑色实心圆、白色镂空数字（正文内为上标小圈，页底圈码落在基线上）。
 % 编号规则：每页单独起编（本页第 1 条为 1），前后页按页序衔接。
 % hyperfootnotes=false：每页重编号会使脚注锚点跨页重名，而这些书不使用脚注内链，关闭之。
-\RequirePackage[perpage]{footmisc}
+\RequirePackage[perpage,bottom]{footmisc}
 \protected\def\zxswfootcircnum#1{%
   \ensuremath{\text{\kern0.05em
     \tikz[baseline=(zxswfnc.base)]\node[circle,fill=black,text=white,inner sep=0pt,
@@ -498,40 +519,37 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 注意：wrapfigure 需放在长段落（≥7-8 行文字）的最前面；若后文段落较短或紧跟多个
-% 公式行，请改用 \zxswfig 居中图。宏内先测量图块总高，折算成显式窄行数传给
-% wrapfigure，避免图题与正文重叠。wrapfig 对公式行的计数约为实际占位的 2~3 倍行数，
-% 锚点段含公式行时窄行区会提前释放、正文穿图，可用可选首参 [n] 额外预留 n 行
-% （如 \zxswwrapr[2]{0.30}{tikz/xxx}{图 x}），逐图按渲染结果微调。
+% 注意：wrapfigure 需放在长段落（≥7-8 行文字）的最前面。
+% 【系统性守卫】窄行数按 0.62 倍行距折算（预留约 1.6 倍图高的窄行区），
+% 锚点段即使整段都是公式行（每行实际高约 1.5 倍行距）也不会追上图形底部；
+% 若当前页剩余行数不足以容纳全部窄行，则用 \Needspace* 把锚点段连同图
+% 一起推到新页顶（图始终与正文同页环绕，绝不漂浮、绝不穿图）。
+% 可选首参 [n] 仍可逐图追加预留行数，正常情况下无需使用。
 \newsavebox{\zxswwrapbox}
 \newlength{\zxswwrapbs}
 \newlength{\zxswwrapsep}
 \newlength{\zxswwrapavail}
 \newcount\zxswwraplines
 \newcount\zxswwrapbsn
-% 环绕图统一守卫：默认多预留 2 行（覆盖公式行计数偏差导致的题注穿字）；
-% 若当前页剩余空间放不下图块+2 行，自动退回独立居中图（自然移到下页），
-% 保证不与正文重叠、不溢出页底。可选首参仍可逐图微调预留行数。
+\newcount\zxswwrapavailn
 \newcommand{\zxswwrapr}[4][0]{%
   \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
     \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
   \zxswwrapbs=\baselineskip
   \zxswwrapbsn=\zxswwrapbs
   \zxswwrapsep=\intextsep
-  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)/\zxswwrapbsn+#1\relax%
+  \zxswwraplines=\numexpr((\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)*100/(62*\zxswwrapbsn))+#1\relax%
   \setlength{\zxswwrapavail}{\pagegoal}%
   \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
   \addtolength{\zxswwrapavail}{-\pagetotal}%
-  \typeout{AVAILDBG: avail=\the\zxswwrapavail\space need=\the\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax\space pt total=\the\pagetotal\space goal=\the\pagegoal\space fig=#3}
-  \ifdim\zxswwrapavail<\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax
-    \par\begin{figure}[!t]\centering
-      \zxswfiggraphic{#2\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}
-    \end{figure}\ignorespaces
-  \else
-    \begin{wrapfigure}[\the\zxswwraplines]{r}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
-      \usebox\zxswwrapbox%
-    \end{wrapfigure}\ignorespaces
+  \zxswwrapavailn=\numexpr((\zxswwrapavail-\zxswwrapbsn)/\zxswwrapbsn)\relax
+  \ifnum\zxswwrapavailn<\zxswwraplines\relax
+    \typeout{WRAPBREAK: fig=#3}%
+    \par\Needspace*{\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+3\baselineskip\relax}%
   \fi
+  \begin{wrapfigure}[\the\zxswwraplines]{r}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
+    \usebox\zxswwrapbox%
+  \end{wrapfigure}\ignorespaces
 }
 \newcommand{\zxswwrapl}[4][0]{%
   \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
@@ -539,20 +557,18 @@
   \zxswwrapbs=\baselineskip
   \zxswwrapbsn=\zxswwrapbs
   \zxswwrapsep=\intextsep
-  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)/\zxswwrapbsn+#1\relax%
+  \zxswwraplines=\numexpr((\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)*100/(62*\zxswwrapbsn))+#1\relax%
   \setlength{\zxswwrapavail}{\pagegoal}%
   \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
   \addtolength{\zxswwrapavail}{-\pagetotal}%
-  \typeout{AVAILDBG: avail=\the\zxswwrapavail\space need=\the\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax\space pt total=\the\pagetotal\space goal=\the\pagegoal\space fig=#3}
-  \ifdim\zxswwrapavail<\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax
-    \par\begin{figure}[!t]\centering
-      \zxswfiggraphic{#2\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}
-    \end{figure}\ignorespaces
-  \else
-    \begin{wrapfigure}[\the\zxswwraplines]{l}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
-      \usebox\zxswwrapbox%
-    \end{wrapfigure}\ignorespaces
+  \zxswwrapavailn=\numexpr((\zxswwrapavail-\zxswwrapbsn)/\zxswwrapbsn)\relax
+  \ifnum\zxswwrapavailn<\zxswwraplines\relax
+    \typeout{WRAPBREAK: fig=#3}%
+    \par\Needspace*{\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+3\baselineskip\relax}%
   \fi
+  \begin{wrapfigure}[\the\zxswwraplines]{l}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
+    \usebox\zxswwrapbox%
+  \end{wrapfigure}\ignorespaces
 }
 \newcommand{\zxswsignature}[1]{%
   \par\vspace{12bp plus 4bp}{\raggedleft\fontsize{10.5bp}{16bp}\selectfont #1\par}\vspace{8bp}%

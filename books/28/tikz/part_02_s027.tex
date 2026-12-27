@@ -43,14 +43,14 @@
 \node[v,label=below left:{$v_{11}$}] (v11) at (2.0,0.1) {};
 \node[v,label=below:{$v_{12}$}] (v12) at (3.3,-0.2) {};
 \node[v,label=below right:{$v_{13}$}] (v13) at (4.5,-0.7) {};
-\draw[de] (v1)--node[lb,above]{$a_1$} (v2) (v2)--node[lb,above right]{$a_2$} (v3)
- (v1)--node[lb,left]{$a_3$} (v4) (v2)--node[lb,left]{$a_4$} (v5)
- (v6) to[bend right=20] node[lb,left]{$a_5$} (v3);
-\draw[de] (v3) to[bend right=20] node[lb,right]{$a_6$} (v6);
-\draw[de] (v4)--node[lb,below]{$a_7$} (v5) (v5)--node[lb,below left]{$a_8$} (v6) (v6)--node[lb,above]{$a_9$} (v9)
- (v7)--node[lb,left]{$a_{10}$} (v9) (v7)--node[lb,above]{$a_{11}$} (v8) (v8)--node[lb,right]{$a_{12}$} (v10)
- (v9)--node[lb,below]{$a_{13}$} (v10) (v10)--node[lb,right]{$a_{14}$} (v12) (v12)--node[lb,below]{$a_{15}$} (v11)
- (v11)--node[lb,left]{$a_{16}$} (v9) (v12)--node[lb,below right]{$a_{17}$} (v13);
+\draw[de] (v2)--node[lb,above]{$a_1$} (v1) (v2)--node[lb,above right]{$a_2$} (v3)
+ (v4)--node[lb,left]{$a_3$} (v1) (v2)--node[lb,left]{$a_4$} (v5)
+ (v6) to[bend left=20] node[lb,left]{$a_5$} (v3);
+\draw[de] (v3) to[bend left=20] node[lb,right]{$a_6$} (v6);
+\draw[de] (v5)--node[lb,below]{$a_7$} (v4) (v5)--node[lb,below left]{$a_8$} (v6) (v6)--node[lb,above]{$a_9$} (v9)
+ (v9)--node[lb,left]{$a_{10}$} (v7) (v7)--node[lb,above]{$a_{11}$} (v8) (v8)--node[lb,right]{$a_{12}$} (v10)
+ (v9)--node[lb,below]{$a_{13}$} (v10) (v12)--node[lb,right]{$a_{14}$} (v10) (v11)--node[lb,below]{$a_{15}$} (v12)
+ (v9)--node[lb,left]{$a_{16}$} (v11) (v12)--node[lb,below right]{$a_{17}$} (v13);
 \node[sub] at (1.4,-1.4) {(2)};
 
 \end{scope}

@@ -1,16 +1,18 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\scriptsize}]
-\draw[thin,dashed] (-1.500,3.000) -- (-3.200,0.000) -- (1.800,0.000) -- (1.500,3.000) -- cycle;
-\draw[thick] (-1.500,3.000) -- (-2.500,0.000); \draw[thick] (1.500,3.000) -- (2.500,0.000); \draw[thick] (-1.500,3.000) -- (1.500,3.000);
-\draw[thin,dashed] (3.200,0.000) -- (1.500,3.000);
-\draw[thick] (-3.7,0) -- (3.7,0);
-\draw[thick] (0,-0.85) -- (0,3.85) node[above] {$l$};
-\node[above left] at (-1.500,3.000) {$A$}; \node[above right] at (1.500,3.000) {$D$};
-\node[below] at (-3.20,-0.04) {$B$};
-\node[below] at (-3.20,-0.03) {$B$};
-\node[below] at (1.80,-0.03) {$C$};
-\node at (-3.20,-0.32) {$B$};
-\node at (-2.50,-0.32) {$B_0$};
-\node at (1.80,-0.32) {$C$};
-\node at (2.50,-0.32) {$C_0$};
-\node[above,fill=white,inner sep=0.3pt] at (3.20,0.04) {$B_1$};
+\begin{tikzpicture}[line cap=round, line join=round]
+% trapezoid ABCD, axis l, mirror B1, C0 = mid(B1,C), B0 with BB0 = B1C0 = C0C
+\draw[thick] (-0.95,1.7) -- (-1.45,0);
+\draw[thick] (0.95,1.7) -- (2.4,0);
+\draw[thick] (-0.95,1.7) -- (0.95,1.7);
+\draw[thick] (-1.925,0) -- (2.4,0);
+\draw[thin,dashed] (-0.95,1.7) -- (-1.925,0);
+\draw[thin,dashed] (0.95,1.7) -- (1.925,0);
+\draw[thin,dashed] (0.95,1.7) -- (1.45,0);
+\draw[thick] (0,-0.45) -- (0,2.15) node[above] {$l$};
+\node[above left,inner sep=1pt] at (-0.95,1.7) {$A$};
+\node[above right,inner sep=1pt] at (0.95,1.7) {$D$};
+\node[below] at (-1.45,-0.28) {$B$};
+\node[below] at (-1.925,-0.28) {$B_0$};
+\node[below] at (1.45,-0.28) {$B_1$};
+\node[below] at (1.925,-0.28) {$C_0$};
+\node[below] at (2.4,-0.28) {$C$};
 \end{tikzpicture}

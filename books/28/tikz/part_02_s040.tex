@@ -8,7 +8,7 @@
 \node[v,label=below:{$v_4$}] (v4) at (3.0,0) {};
 \node[v,label=below:{$v_6$}] (v6) at (6.4,0) {};
 \draw[e,->] (v1)--node[lb,above left]{$8$} (v2);
-\draw[e,->] (v1)--node[lb,above]{$6$} (v3);
+\draw[e,->] (v3)--node[lb,above]{$6$} (v1);
 \draw[line width=1.8pt] (v1)--node[lb,below left]{$2$} (v4);
 \draw[e,->] (v4) to[bend left=25] node[lb,left]{$2$} (v3);
 \draw[e,->] (v3) to[bend left=22] node[lb,right,pos=0.58]{$3$} (v4);

@@ -1,16 +1,25 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,every node/.style={inner sep=1pt,font=\fontsize{10.5}{12}\selectfont}]
-\draw[line width=0.8pt] (-29.92,0) -- (25.84,0) -- (36.72,16.32) -- (-19.04,16.32) -- cycle;
-\draw[line width=0.8pt] (-22.44,23.12) -- (-12.58,34) -- (13.6,9.18) -- (3.74,-1.7) -- cycle;
-\draw[line width=0.7pt] (3.74,1.02) -- (29.24,14.62);
-\draw[line width=0.8pt] (-10.54,5.78) -- (1.7,5.78);
-\draw[line width=0.75pt,dashed] (1.7,5.78) -- (1.7,37.74);
-\draw[line width=0.8pt] (1.7,37.74) -- (-4.42,22.78);
-\draw[line width=0.75pt,dashed] (-4.42,22.78) -- (-8.16,12.58);
-\draw[line width=0.8pt] (-8.16,12.58) -- (-10.54,5.78);
-\node at (1.7,41.34) {$P$};
-\node at (4.82,3.98) {$A$};
-\node at (-12.34,2.66) {$B$};
-\node at (-12.67,30.34) {$N$};
-\node at (28.8,8.78) {$M$};
-\node at (23.12,4.56) {$l$};
+% ground plane M (back edge dashed where hidden behind plane N)
+\draw[line width=0.8pt] (0,0) -- (25.6,0) -- (33.9,10.3);
+\draw[line width=0.8pt] (33.9,10.3) -- (25.7,10.3);
+\draw[line width=0.75pt,dashed] (25.7,10.3) -- (14.7,10.3);
+\draw[line width=0.8pt] (14.7,10.3) -- (8.1,10.3) -- (0,0);
+% window-glass plane N (tilted rectangle)
+\draw[line width=0.8pt] (10.2,14.4) -- (14.7,20.4) -- (28.2,8.0) -- (23.7,2.0) -- cycle;
+% PB: solid - dashed(behind N) - solid
+\draw[line width=0.8pt] (20.65,23.1) -- (18.1,17.3);
+\draw[line width=0.75pt,dashed] (18.1,17.3) -- (14.9,10.1);
+\draw[line width=0.8pt] (14.9,10.1) -- (12.2,4.0);
+% PA perpendicular to M: solid above N, dashed behind N
+\draw[line width=0.8pt] (20.65,23.1) -- (20.65,14.9);
+\draw[line width=0.75pt,dashed] (20.65,14.9) -- (20.65,4.0);
+% BA on the ground, and dashed segment from A to edge of N
+\draw[line width=0.8pt] (12.2,4.0) -- (20.65,4.0);
+\draw[line width=0.75pt,dashed] (20.65,4.0) -- (25.2,4.0);
+\node[above] at (20.65,23.1) {$P$};
+\node[below left] at (20.65,4.0) {$A$};
+\node[below] at (12.2,4.0) {$B$};
+\node at (14.7,18.2) {$N$};
+\node at (30.6,8.5) {$M$};
+\node at (27.8,5.0) {$l$};
 \end{tikzpicture}

@@ -1,10 +1,15 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
+\begin{tikzpicture}[line cap=round, line join=round]
 \draw[thick] (0,0) circle (2.2);
 \draw[thick] (0,-2.5) -- (0,2.65) node[above] {$l_1$};
 \draw[thick] (-2.55,0) -- (2.7,0) node[right] {$l_2$};
-\draw[thick] (-1.556,1.556) -- (1.556,1.556);
-\draw[thin] (-1.556,1.556) -- (1.685,-1.414); \draw[thin] (1.556,1.556) -- (-1.685,-1.414);
-\node[above left] at (-1.556,1.556) {$M_1$}; \node[above right] at (1.556,1.556) {$M_1^{\prime}$};
-\node[below right] at (1.685,-1.414) {$M_2$}; \node[below left] at (-1.685,-1.414) {$M_3$};
-\fill (0,0) circle (0.04); \node[below left,fill=white,inner sep=0.4pt] at (0,0) {$O$};
+\draw[thick] (-1.994,0.930) -- (1.994,0.930);
+\draw[thick] (-1.994,-0.930) -- (1.994,-0.930);
+\draw[thick] (-1.994,0.930) -- (1.994,-0.930);
+\draw[thick] (1.994,0.930) -- (-1.994,-0.930);
+\node[above left,inner sep=1pt] at (-1.994,0.930) {$M_1$};
+\node[above right,inner sep=1pt] at (1.994,0.930) {$M_1'$};
+\node[below right,inner sep=1pt] at (1.994,-0.930) {$M_2$};
+\node[below left,inner sep=1pt] at (-1.994,-0.930) {$M_3$};
+\fill (0,0) circle (0.04);
+\node[below left,fill=white,inner sep=0.4pt] at (0,0) {$O$};
 \end{tikzpicture}

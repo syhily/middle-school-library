@@ -1,14 +1,31 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=0.85, every node/.style={font=\small}]
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.85]
+% triangle ABC with three Malfatti circles, dashed incircle O, contact points, J, S
 \draw[thick] (0.000,0.000) -- (5.200,0.000) -- (1.450,4.250) -- cycle;
-\draw[thin] (0.000,0.000) -- (3.188,2.281);
-\draw[thin] (5.200,0.000) -- (0.694,2.034);
-\draw[thin] (1.450,4.250) -- (2.299,-0.000);
+\draw[thin,dashed] (0.000,0.000) -- (3.188,2.281);
+\draw[thin,dashed] (5.200,0.000) -- (0.694,2.034);
+\draw[thin,dashed] (1.450,4.250) -- (2.299,0.000);
 \draw[thick] (1.174,0.840) circle (0.8401);
 \draw[thick] (3.001,0.993) circle (0.9926);
 \draw[thick] (1.805,2.472) circle (0.9099);
-\node[fill=white,inner sep=0.5pt] at (1.174,0.840) {$O_1$}; \node[fill=white,inner sep=0.5pt] at (3.001,0.993) {$O_2$}; \node[fill=white,inner sep=0.5pt] at (1.805,2.472) {$O_3$};
-\node[below left] at (0,0) {$A$}; \node[below right] at (5.2,0) {$B$}; \node[above] at (1.45,4.25) {$C$};
+\draw[thin,dashed] (2.011,1.439) circle (1.4389);
+\draw[thin] (1.174,0.840) -- (3.001,0.840);
+\draw[thin] (3.001,0.840) -- (3.001,0.993);
+\node[fill=white,inner sep=0.5pt] at (1.174,0.840) {$O_1$};
+\node[fill=white,inner sep=0.5pt] at (3.001,0.993) {$O_2$};
+\node[fill=white,inner sep=0.5pt] at (1.805,2.472) {$O_3$};
+\node[fill=white,inner sep=0.4pt] at (2.011,1.439) {$O$};
+\node[below left] at (0,0) {$A$};
+\node[below right] at (5.2,0) {$B$};
+\node[above left,inner sep=1pt] at (1.45,4.25) {$C$};
 \node[fill=white,inner sep=0.5pt] at (3.565,2.337) {$a$};
 \node[fill=white,inner sep=0.5pt] at (0.422,2.228) {$b$};
 \node[fill=white,inner sep=0.5pt] at (2.600,-0.320) {$c$};
+\node[below] at (1.174,-0.05) {$D$};
+\node[below] at (3.001,-0.05) {$E$};
+\node[below] at (2.011,-0.05) {$J$};
+\node[left,inner sep=2pt] at (0.379,1.111) {$I$};
+\node[left,inner sep=2pt] at (0.943,2.766) {$H$};
+\node[above right,inner sep=0.5pt] at (2.484,3.071) {$G$};
+\node[above right,inner sep=0.5pt] at (3.741,1.646) {$F$};
+\node[fill=white,inner sep=0.3pt] at (3.10,0.72) {$S$};
 \end{tikzpicture}

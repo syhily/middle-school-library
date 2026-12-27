@@ -1,14 +1,23 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
-\draw[thick,double distance=3pt] (0,0) rectangle (4.2,4.2);
-\draw[thick,double distance=4pt] (-0.4,-0.4) -- (4.6,4.6);
-\draw[thick,double distance=4pt] (-0.4,4.6) -- (4.6,-0.4);
-\draw[thick] (1.3,0.6) -- (1.3,3.6);
-\draw[thick] (0.6,1.3) -- (3.6,1.3);
-\draw[thick] (1.3,3.6) -- (3.6,3.6) -- (3.6,1.3);
-\node[above left] at (0,4.2) {$P$};
-\node[below left] at (0,0) {$Q$};
-\node[below right] at (4.2,0) {$B$};
-\node[above left] at (1.3,3.6) {$C$};
-\node[right] at (3.6,1.3) {$D$};
-\node[below left] at (1.3,1.3) {$A$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small, inner sep=1pt}]
+\fill[pattern=north east lines] (-0.10,3.24) rectangle (4.15,3.47);
+\draw[thick] (-0.10,3.47) -- (4.15,3.47);
+\draw[thin] (-0.10,3.24) -- (4.15,3.24);
+\fill[pattern=north east lines] (3.69,0.10) rectangle (3.95,3.72);
+\draw[thick] (3.95,3.72) -- (3.95,0.10);
+\draw[thin] (3.69,0.10) -- (3.69,3.72);
+\draw[thick,double distance=3pt] (0,0.12) -- (0,4.30);
+\draw[thick,double distance=3pt] (0,0.12) -- (4.42,0.12);
+\coordinate (Q) at (0,0.12);
+\node[above left] at (0,4.30) {$P$};
+\node[below left] at (Q) {$Q$};
+\node[right] at (4.46,0.12) {$R$};
+\draw[thick,double distance=4pt] (-0.24,3.78) -- (4.03,-0.27);
+\draw[thick,double distance=4pt] (0.47,-0.21) -- (3.96,3.63);
+\coordinate (O) at (2.09,1.57);
+\fill (O) circle (0.05);
+\node[above left] at (O) {$O$};
+\node[above left] at (-0.24,3.78) {$B$};
+\node[right] at (4.02,2.98) {$A$};
+\node[below] at (0.55,-0.28) {$C$};
+\node[below right] at (4.03,-0.30) {$D$};
 \end{tikzpicture}

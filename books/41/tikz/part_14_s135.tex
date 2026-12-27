@@ -1,14 +1,41 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
-\draw[thick] (-1.355,-0.513) circle (1.3000);
+\begin{tikzpicture}[line cap=round, line join=round]
+% nine-point circle (Feuerbach): O' centre, nine points L,M,N,D,E,F,P,G,R
+\draw[thick] (-1.355,-0.5125) circle (1.3000);
 \draw[thick] (-2.168,1.435) -- (-2.492,-0.741) -- (1.951,-1.719) -- cycle;
-\draw[thin] (-2.439,0.205) -- (-2.710,-1.025); \draw[thin] (0.000,0.000) -- (-0.271,-1.230);
-\draw[thick] (-2.439,0.205) -- (-0.271,-1.230); \draw[thick] (0.000,0.000) -- (-2.710,-1.025);
-\draw[thin] (-2.439,0.205) -- (-2.640,-0.708);
-\node[above] at (-2.168,1.435) {$A$}; \node[below left] at (-2.492,-0.741) {$B$}; \node[below right] at (1.951,-1.719) {$C$};
-\node at (-0.344,-1.562) {$L$};
-\node at (-2.713,-1.041) {$D$};
-\node[fill=white,inner sep=0.4pt] at (0.374,0.142) {$O$};
-\node[fill=white,inner sep=0.4pt] at (-2.634,-1.047) {$H$};
-\node[fill=white,inner sep=0.4pt] at (-1.468,-0.213) {$O^{\prime}$};
-\node[fill=white,inner sep=0.4pt] at (-2.759,0.425) {$P$};
+% altitudes A-H (through P,D), H-E (through B), C-H (through F)
+\draw[thin] (-2.168,1.435) -- (-2.710,-1.025);
+\draw[thin] (-2.710,-1.025) -- (-1.322,0.787);
+\draw[thin] (1.951,-1.719) -- (-2.710,-1.025);
+% parallelogram PHLO: sides PH, HL, LO, OP; diagonals PL, OH
+\draw[thin] (-2.439,0.205) -- (-2.710,-1.025);
+\draw[thin] (-2.710,-1.025) -- (-0.271,-1.230);
+\draw[thin] (-0.271,-1.230) -- (0.000,0.000);
+\draw[thin] (0.000,0.000) -- (-2.439,0.205);
+\draw[thick] (-2.439,0.205) -- (-0.271,-1.230);
+\draw[thick] (0.000,0.000) -- (-2.710,-1.025);
+% nine points
+\fill (-0.271,-1.230) circle (0.045);
+\fill (-0.109,-0.142) circle (0.045);
+\fill (-2.330,0.347) circle (0.045);
+\fill (-2.640,-0.708) circle (0.045);
+\fill (-1.322,0.787) circle (0.045);
+\fill (-2.538,-1.051) circle (0.045);
+\fill (-2.439,0.205) circle (0.045);
+\fill (-2.601,-0.883) circle (0.045);
+\fill (-0.380,-1.372) circle (0.045);
+\node[above] at (-2.168,1.435) {$A$};
+\node[below left] at (-2.492,-0.741) {$B$};
+\node[below right] at (1.951,-1.719) {$C$};
+\node[right=2pt,fill=white,inner sep=0.4pt] at (0.000,0.000) {$O$};
+\node[fill=white,inner sep=0.4pt] at (-1.355,-0.5125) {$O'$};
+\node[below] at (-2.710,-1.025) {$H$};
+\node[below right=1pt] at (-0.271,-1.230) {$L$};
+\node[below right=1pt] at (-0.109,-0.142) {$M$};
+\node[above left] at (-2.330,0.347) {$N$};
+\node[above right] at (-2.640,-0.708) {$D$};
+\node[above right] at (-1.322,0.787) {$E$};
+\node[right=2pt] at (-2.538,-1.051) {$F$};
+\node[above left] at (-2.439,0.205) {$P$};
+\node[below left=1pt] at (-2.601,-0.883) {$G$};
+\node[below left] at (-0.380,-1.372) {$R$};
 \end{tikzpicture}

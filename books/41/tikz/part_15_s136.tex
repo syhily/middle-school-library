@@ -1,14 +1,24 @@
-\begin{tikzpicture}[line cap=round, line join=round, scale=0.95, every node/.style={font=\small}]
-\draw[dashed,thick] (2.7,0) arc (0:180:2.7 and 0.55);
-\draw[thick] (2.7,0) arc (0:-180:2.7 and 0.55);
-\draw[thick] (0,5.8) -- (-2.7,0); \draw[thick] (0,5.8) -- (2.7,0);
+\begin{tikzpicture}[line cap=round, line join=round, scale=0.75]
+\draw[dashed,thick] (2.0,0) arc (0:180:2.0 and 0.5);
+\draw[thick] (2.0,0) arc (0:-180:2.0 and 0.5);
+\draw[thick] (0,5.8) -- (-2.0,0); \draw[thick] (0,5.8) -- (2.0,0);
 \node[above] at (0,5.8) {$V$};
-\draw[dashed,thin] (0,5.9) -- (0,-0.4);
-\draw[thick] (0,4.05) circle (0.68);
-\draw[thick] (0,1.85) circle (1.05);
-\node[fill=white,inner sep=0.5pt] at (0,4.05) {$O_1$}; \node[fill=white,inner sep=0.5pt] at (0,1.75) {$O_2$};
+\draw[dashed,thin] (0,5.9) -- (0,-0.7);
+% contact circles of the spheres with the cone
+\draw[thin] (0,3.441) ellipse (0.769 and 0.17);
+\draw[thin] (0,1.020) ellipse (1.559 and 0.34);
+% Dandelin spheres, tangent to the slant sides and to plane alpha
+\draw[thick] (0,3.441) circle (0.769);
+\draw[thick] (0,1.020) circle (1.559);
+% cutting plane and intersection ellipse L
 \draw[thick] (-3.4,1.15) -- (2.2,2.75) -- (3.5,4.15) -- (-2.1,2.55) -- cycle;
-\draw[very thick,rotate around={16:(0.05,2.65)}] (0.05,2.65) ellipse (1.65 and 0.42);
-\node[fill=white,inner sep=0.4pt] at (1.85,3.05) {$L$};
+\draw[very thick,rotate around={16:(0.05,2.65)}] (0.05,2.65) ellipse (1.15 and 0.30);
+\node[fill=white,inner sep=0.5pt] at (0,3.441) {$O_1$};
+\node[fill=white,inner sep=0.5pt] at (0,1.020) {$O_2$};
+\node[fill=white,inner sep=0.4pt] at (1.55,3.00) {$L$};
 \node[below right] at (2.2,2.75) {$\alpha$};
+\fill (0.211,3.002) circle (0.05);
+\node[above right,inner sep=0.5pt] at (0.211,3.002) {$F_1$};
+\fill (-0.428,2.519) circle (0.05);
+\node[below left,inner sep=0.5pt] at (-0.428,2.519) {$F_2$};
 \end{tikzpicture}

@@ -1,11 +1,13 @@
-\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\small}]
-\draw[thick] (0,0) circle (1.8);
-\draw[thick] (0.943,-1.533) -- (-0.943,1.533);
-\draw[thick] (4.200,0.000) -- (-0.943,1.533);
-\draw[thick] (4.200,0.000) -- (0.943,-1.533);
-\draw[thick] (0,0) -- (1.629,0.767);
-\node[below left,fill=white,inner sep=0.4pt] at (0,0) {$O$};
-\node[below right,fill=white,inner sep=0.3pt] at (0.814,0.383) {$R$};
-\node[above left] at (-0.943,1.533) {$A$}; \node[above] at (1.629,0.767) {$B$};
-\node[below right] at (0.943,-1.533) {$C$}; \node[right] at (4.200,0.000) {$P$};
+\begin{tikzpicture}[line cap=round, line join=round]
+\draw[thick] (0,0) circle (1.4);
+\draw[thick] (-1.269,0.592) -- (1.269,-0.592);
+\draw[thick] (2.992,1.615) -- (-1.269,0.592);
+\draw[thick] (2.992,1.615) -- (1.269,-0.592);
+\draw[thick] (0,0) -- (0.862,1.103);
+\node[below left,inner sep=1pt] at (0,0) {$O$};
+\node at (0.52,0.48) {$R$};
+\node[left,inner sep=2pt] at (-1.269,0.592) {$A$};
+\node[above=1pt] at (0.862,1.103) {$B$};
+\node[below right] at (1.269,-0.592) {$C$};
+\node[above right] at (2.992,1.615) {$P$};
 \end{tikzpicture}

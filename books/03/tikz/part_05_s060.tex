@@ -1,21 +1,20 @@
 \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
   m/.style={line width=0.85pt},
-  t/.style={line width=0.6pt},
   s/.style={line width=0.5pt},
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
-  lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{11}{13.2}\selectfont},
   every node/.style={lbl}]
-\draw[m] (-0.090,1.671) -- (5.854,3.044);
-\draw[d] (5.854,3.044) -- (6.32,2.91);
-\draw[m] (2.2,2.2) -- (3.799,1.162);
-\draw[d] (3.799,1.162) -- (3.487,2.497);
-\draw[s] (3.487,2.497) ++(13:0.13) -- ++(-77:0.13) -- ++(167:0.13);
-\draw[s] (2.577,1.955) arc (-33:13:0.45);
-\draw[s] (1.664,2.076) arc (193:327:0.55);
-\node[anchor=south east] at (2.12,2.32) {$A$};
-\node[anchor=north west] at (5.055,2.617) {$B$};
-\node[anchor=west] at (5.957,4.38) {$C'$};
-\node[anchor=north west] at (3.85,1.1) {$D$};
-\node[anchor=center] at (1.87,1.384) {$\alpha$};
-\node[anchor=center] at (3.037,2.052) {$\beta$};
+\draw[m] (-1.9,-0.95) -- (0,0) -- (4.3,-0.52);
+\draw[m] (0,0) -- (1.35,-1.9);
+\draw[d] (0,0) -- (2.45,1.72);
+\draw[d] (2.45,1.72) -- (1.35,-1.9);
+\draw[s] (1.257,-1.77) -- (1.303,-1.617) -- (1.397,-1.747);
+\draw[s] (0,0) ++(207:0.55) arc (207:305.4:0.55);
+\draw[s] (0,0) ++(353:0.5) arc (353:395:0.5);
+\node[anchor=south east] at (-0.1,0.08) {$A$};
+\node[anchor=north west] at (4.2,-0.6) {$B$};
+\node[anchor=south west] at (2.5,1.78) {$C'$};
+\node[anchor=north] at (1.35,-2.0) {$D$};
+\node at (-0.2,-0.82) {$\alpha$};
+\node at (0.8,0.22) {$\beta$};
 \end{tikzpicture}
