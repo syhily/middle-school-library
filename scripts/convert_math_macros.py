@@ -38,10 +38,16 @@ NESTED = re.compile(r'\\begin\{(gathered|aligned|matrix|cases)\}')
 
 
 def split_eq(math):
-    i = math.find('=')
-    if i < 0:
-        return None
-    return math[:i], math[i:]
+    """Split at the first top-level (brace-depth-0) '='."""
+    d = 0
+    for i, ch in enumerate(math):
+        if ch == '{':
+            d += 1
+        elif ch == '}':
+            d -= 1
+        elif ch == '=' and d == 0:
+            return math[:i], math[i:]
+    return None
 
 
 def strip_tags(row):
@@ -69,7 +75,7 @@ def row_cells_tabular(row):
         if c:
             cells.append(c)
     else:
-        cells += [cell(sp[0]), cell(sp[1])]
+        cells += [c for c in (cell(sp[0]), cell(sp[1])) if c]
     if len(parts) > 1:
         c = cell(parts[1])
         if c:
@@ -78,6 +84,9 @@ def row_cells_tabular(row):
         c = cell(extra)
         if c:
             cells.append(c)
+    if len(cells) > 3:
+        cells[2] = cells[2] + ' ' + ' '.join(cells[3:])
+        cells = cells[:3]
     return ' & '.join(cells)
 
 

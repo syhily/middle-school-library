@@ -29,18 +29,15 @@
 
 如果有一个正数 $A$，它比每个 $|a_{n}|$ 都大，就说数列 $\{a_{n}\}$ 有界，否则，就说它无界。
 
-例如，数列
-\begin{gather*}
-1, 0, 1, 0, 1, 0, 1, \cdots \\
-\sin 1, \sin 2, \sin 3, \sin 4, \cdots, \sin n, \cdots
-\end{gather*}
-都是有界的。而
-\begin{gather*}
-1, 2, 3, \cdots, n, n+1, \cdots \\
-\sqrt{1}, 0, \sqrt{2}, 0, \sqrt{3}, 0, \cdots, \sqrt{n}, 0, \cdots \\
--1, 1, -2, 2, -3, 3, \cdots, -n, n, \cdots
-\end{gather*}
-都是无界的。
+例如，数列\[
+\begin{aligned}
+1, 0, 1, 0, 1, 0, 1, \cdots\\\sin 1, \sin 2, \sin 3, \sin 4, \cdots, \sin n, \cdots
+\end{aligned}
+\]都是有界的。而\[
+\begin{aligned}
+1, 2, 3, \cdots, n, n+1, \cdots\\\sqrt{1}, 0, \sqrt{2}, 0, \sqrt{3}, 0, \cdots, \sqrt{n}, 0, \cdots\\-1, 1, -2, 2, -3, 3, \cdots, -n, n, \cdots
+\end{aligned}
+\]都是无界的。
 
 如果数列中的数，一个比一个大或至少相等，就说它是递增的。也就是说，满足 $a_{1}\leqslant a_{2}\leqslant a_{3}\leqslant\cdots\leqslant a_{n}\leqslant a_{n+1}\leqslant\cdots$ 的数列，叫做递增的。例如，$a_{n}=n$，或 $a_{n}=1-\dfrac{1}{n}$，都是递增的。
 
@@ -68,13 +65,11 @@ $\{L_{n}\}$ 显然是递增无界的。易验证 $|\alpha_{n}|\leqslant\dfrac{1}
 
 \noindent\textbf{〔例 4〕}\quad 取 $\alpha_{n}=\sqrt[n]{100}-1$，证明 $\{\alpha_{n}\}$ 是无穷小列。
 
-\textbf{证明}\quad 由于 $\sqrt[n]{100}>1$，所以
-\begin{gather*}
-1<(1+\alpha_{n})=\sqrt[n]{100}, \\
-1<(1+\alpha_{n})^{n}=100, \\
-1<1+n\alpha_{n}\leqslant(1+\alpha_{n})^{n}=100,
-\end{gather*}
-\[\therefore\quad |\alpha_{n}|\leqslant\frac{99}{n}.\]
+\textbf{证明}\quad 由于 $\sqrt[n]{100}>1$，所以\[
+\begin{aligned}
+1<(1+\alpha_{n}) & =\sqrt[n]{100},\\1<(1+\alpha_{n})^{n} & =100,\\1<1+n\alpha_{n}\leqslant(1+\alpha_{n})^{n} & =100,
+\end{aligned}
+\]\[\therefore\quad |\alpha_{n}|\leqslant\frac{99}{n}.\]
 
 于是，只要取 $L_{n}=\dfrac{n}{99}$，$\{L_{n}\}$ 是递增无界的。
 
@@ -142,13 +137,11 @@ $\{L_{n}\}$ 显然是递增无界的。易验证 $|\alpha_{n}|\leqslant\dfrac{1}
 
 \textbf{分析}\quad 按定义，只要证明 $\{\sqrt[n]{n}-1\}$ 是无穷小列就可以了，我们用类似于例 4 的方法来证明。
 
-\textbf{证明}\quad 记 $\sqrt[n]{n}-1=\alpha_{n}$，则
-\begin{gather*}
-1\leqslant 1+\alpha_{n}=\sqrt[n]{n}, \\
-\therefore\quad 1\leqslant(1+\alpha_{n})^{n}=n.
-\end{gather*}
-
-用二项式定理展开得
+\textbf{证明}\quad 记 $\sqrt[n]{n}-1=\alpha_{n}$，则\[
+\begin{aligned}
+1\leqslant 1+\alpha_{n} & =\sqrt[n]{n},\\\therefore\quad 1\leqslant(1+\alpha_{n})^{n} & =n.
+\end{aligned}
+\]用二项式定理展开得
 \[1\leqslant 1+n\alpha_{n}+\frac{n(n-1)}{2}\alpha_{n}^{2}\leqslant(1+\alpha_{n})^{n}=n.\]
 
 当 $n=1$ 时，$\alpha_{n}=0$；$n\geqslant 2$ 时，$(n-1)\geqslant\dfrac{n}{2}$，于是
@@ -198,21 +191,17 @@ $\{L_{n}\}$ 显然是递增无界的。易验证 $|\alpha_{n}|\leqslant\dfrac{1}
 \textbf{证明}\quad 因为
 \[1\leqslant\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}\leqslant\sqrt[n]{n}.\]
 
-把 $1$ 看成常数列 $1, 1, 1, \cdots$；利用极限运算性质 (4)，可知
-\begin{gather*}
-1=\lim_{n\to+\infty}1\leqslant\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}} \\
-\leqslant\lim_{n\to+\infty}\sqrt[n]{n}=1.
-\end{gather*}
+把 $1$ 看成常数列 $1, 1, 1, \cdots$；利用极限运算性质 (4)，可知\[
+\begin{aligned}
+1 & =\lim_{n\to+\infty}1\leqslant\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}\\\leqslant\lim_{n\to+\infty}\sqrt[n]{n} & =1.
+\end{aligned}
+\]求极限，还有不少巧妙的方法。利用数列各项之间的递推关系，先证明极限满足一个方程，再把它解出来，这是常用的重要方法之一。
 
-求极限，还有不少巧妙的方法。利用数列各项之间的递推关系，先证明极限满足一个方程，再把它解出来，这是常用的重要方法之一。
-
-\noindent\textbf{〔例 11〕}\quad 求数列 $\{a_{n}\}$ 的极限。
-\begin{gather*}
-a_{1}=\sqrt{2},\quad a_{2}=\sqrt{2+\sqrt{2}},\quad a_{3}=\sqrt{2+\sqrt{2+\sqrt{2}}}, \\
-a_{n+1}=\sqrt{2+a_{n}},\quad \cdots
-\end{gather*}
-
-\textbf{解}\quad 因为 $a_{n}$ 和 $a_{n+1}$ 之间有关系
+\noindent\textbf{〔例 11〕}\quad 求数列 $\{a_{n}\}$ 的极限。\[
+\begin{aligned}
+a_{1} & =\sqrt{2},\quad a_{2}=\sqrt{2+\sqrt{2}},\quad a_{3}=\sqrt{2+\sqrt{2+\sqrt{2}}},\\a_{n+1} & =\sqrt{2+a_{n}},\quad \cdots
+\end{aligned}
+\]\textbf{解}\quad 因为 $a_{n}$ 和 $a_{n+1}$ 之间有关系
 \[a_{n+1}^{2}=2+a_{n},\]如果 $\{a_{n}\}$ 有极限 $a$，根据极限的运算性质 (2)，可得
 \[\left(\lim_{n\to+\infty}a_{n+1}\right)^{2}=2+\lim_{n\to+\infty}a_{n}.\]
 
@@ -221,12 +210,11 @@ a_{n+1}=\sqrt{2+a_{n}},\quad \cdots
 
 解出 $a=2$ 或 $-1$，$a=-1$ 不合理，所以如果 $\{a_{n}\}$ 有极限，必定以 $2$ 为极限。
 
-\noindent\textbf{〔例 12〕}\quad 设
-\begin{gather*}
-a_{1}=1,\quad a_{2}=1+\frac{1}{2},\quad a_{3}=1+\frac{1}{2+\dfrac{1}{2}},\quad \cdots \\
-a_{n+1}=1+\frac{1}{1+a_{n}},\quad \cdots
-\end{gather*}
-求 $\{a_{n}\}$ 的极限。
+\noindent\textbf{〔例 12〕}\quad 设\[
+\begin{aligned}
+a_{1} & =1,\quad a_{2}=1+\frac{1}{2},\quad a_{3}=1+\frac{1}{2+\dfrac{1}{2}},\quad \cdots\\a_{n+1} & =1+\frac{1}{1+a_{n}},\quad \cdots
+\end{aligned}
+\]求 $\{a_{n}\}$ 的极限。
 
 \textbf{解}\quad 类似上题的方法可知，如果 $\{a_{n}\}$ 有极限 $a$，那么
 \[a=1+\frac{1}{1+a},\]
@@ -240,12 +228,11 @@ a_{n+1}=1+\frac{1}{1+a_{n}},\quad \cdots
 
 有的同学觉得，没有必要先证明上述两例极限的存在，如果把它们的极限求出来，不就说明极限存在吗？请看下例。
 
-\noindent\textbf{〔例 13〕}\quad 设
-\begin{gather*}
-a_{1}=1,\ a_{2}=1+2=3,\ a_{3}=1+2\times 3=7, \\
-a_{4}=1+2\times 7=15,\ \cdots,\ a_{n+1}=1+2a_{n},
-\end{gather*}
-求 $\{a_{n}\}$ 的极限。
+\noindent\textbf{〔例 13〕}\quad 设\[
+\begin{aligned}
+a_{1} & =1,\ a_{2}=1+2=3,\ a_{3}=1+2\times 3=7,\\a_{4} & =1+2\times 7=15,\ \cdots,\ a_{n+1}=1+2a_{n},
+\end{aligned}
+\]求 $\{a_{n}\}$ 的极限。
 
 \textbf{解}\quad 设 $\{a_{n}\}$ 的极限为 $a$，利用
 \[a_{n+1}=1+2a_{n},\]
@@ -261,12 +248,11 @@ a_{4}=1+2\times 7=15,\ \cdots,\ a_{n+1}=1+2a_{n},
 
 3. 你能够利用实数公理来证明“递增有界数列必有极限”这个命题吗？
 
-4. 求证，数列
-\begin{gather*}
-\frac{1}{1},\ \frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \cdots,\ \frac{P_{n-1}}{P_{n}},\ \frac{P_{n}}{P_{n+1}},\ \cdots \\
-(P_{n+1}=P_{n}+P_{n-1})
-\end{gather*}
-的极限是方程 $x^{2}+x=1$ 的正根，即 $0.618\cdots$。
+4. 求证，数列\[
+\begin{aligned}
+\frac{1}{1},\ \frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \cdots,\ \frac{P_{n-1}}{P_{n}},\ \frac{P_{n}}{P_{n+1}},\ \cdots\\(P_{n+1} & =P_{n}+P_{n-1})
+\end{aligned}
+\]的极限是方程 $x^{2}+x=1$ 的正根，即 $0.618\cdots$。
 
 5. 证明例 11 中 $\{a_{n}\}$ 的极限存在。
 
@@ -327,13 +313,11 @@ $\sqrt{2}$ 不能用分数准确地表示，$\pi$ 也是如此。（只是长期
 
 要把 $\pi$ 的值算得更准，也还是要靠数学和科学技术的发展。靠计算正 $n$ 边形周长，是很花时间的。祖冲之的成就 $\pi\approx\dfrac{355}{113}$，要算到 $24576$ 边的正多边形才行！不知当时他到底是怎么算出来的！
 
-后来，数学家发现 $\pi$ 可以用无穷乘积或无穷级数表示，也就是用数列的极限表示。例如，韦达公式
-\begin{gather*}
-\pi=2\cdot\frac{2}{\sqrt{2}}\cdot\frac{2}{\sqrt{2+\sqrt{2}}}\cdot\frac{2}{\sqrt{2+\sqrt{2+\sqrt{2}}}}\cdots \\
-\cdot\frac{2}{\sqrt{2+\sqrt{2+\cdots+\sqrt{2}}}}\cdots
-\end{gather*}
-
-瓦里斯公式
+后来，数学家发现 $\pi$ 可以用无穷乘积或无穷级数表示，也就是用数列的极限表示。例如，韦达公式\[
+\begin{aligned}
+\pi & =2\cdot\frac{2}{\sqrt{2}}\cdot\frac{2}{\sqrt{2+\sqrt{2}}}\cdot\frac{2}{\sqrt{2+\sqrt{2+\sqrt{2}}}}\cdots\\\cdot\frac{2}{\sqrt{2+\sqrt{2+\cdots+\sqrt{2}}}}\cdots
+\end{aligned}
+\]瓦里斯公式
 \[\frac{\pi}{2}=\frac{2}{1}\cdot\frac{2}{3}\cdot\frac{4}{3}\cdot\frac{4}{5}\cdot\frac{6}{5}\cdot\frac{6}{7}\cdot\frac{8}{7}\cdot\frac{8}{9}\cdots\]
 
 莱布尼兹公式\footnote{原书此式第三项误植为 $\dfrac{7}{5}$，应为 $\dfrac{1}{5}$，此处照原书排印。}
@@ -345,13 +329,11 @@ $\sqrt{2}$ 不能用分数准确地表示，$\pi$ 也是如此。（只是长期
 斯图模公式
 \[\pi=24\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{8}+8\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{57}+4\mathop{\mathrm{arc\ tg}}\nolimits\frac{1}{239}\]
 
-等。公式里的反正切函数，可以用级数来计算，
-\begin{gather*}
-\mathop{\mathrm{arc\ tg}}\nolimits x=x-\frac{x^{3}}{3}+\frac{x^{5}}{5}-\frac{x^{7}}{7}+\cdots \\
-+\ (-1)^{n-1}\frac{x^{2n-1}}{2n-1}+\cdots\quad (-1<x\leqslant 1)
-\end{gather*}
-
-利用这些公式和计算机，可将 $\pi$ 的近似值算到小数点后成百成千位。
+等。公式里的反正切函数，可以用级数来计算，\[
+\begin{aligned}
+\mathop{\mathrm{arc\ tg}}\nolimits x & =x-\frac{x^{3}}{3}+\frac{x^{5}}{5}-\frac{x^{7}}{7}+\cdots\\+\ (-1)^{n-1}\frac{x^{2n-1}}{2n-1}+\cdots\quad (-1<x\leqslant 1)
+\end{aligned}
+\]利用这些公式和计算机，可将 $\pi$ 的近似值算到小数点后成百成千位。
 
 祖冲之的纪录，首先被中亚细亚的阿尔·卡希打破，他在 1427 年算到小数点后 16 位。后来，德国的鲁道夫算到 35 位，1706 年，英国的马青算到 101 位，1873 年，谢克斯算到 707 位！他花了整整十五年干这件事，还让人把这 707 位小数的 $\pi$ 值刻在他的墓碑上。可惜，从 528 位之后，他就算错了。而在他之前已有人算到 500 位，这样，十五年的光阴就一笔勾销了。
 
@@ -412,13 +394,11 @@ $\pi$ 有一个近亲，就是自然对数的底 $e$，$e=2.71828\cdots$ 也是�
 我们利用一个“平均不等式”，就是说：任意 $n$ 个正数 $c_{1}$、$c_{2}$、…、$c_{n}$ 的几何平均不超过它们的算术平均，即
 \[\sqrt[n]{c_{1}c_{2}\cdots c_{n}}\leqslant\frac{1}{n}(c_{1}+c_{2}+\cdots+c_{n}),\]
 
-这样必然有
-\begin{gather*}
-\left(1+\frac{a_{1}}{w}\right)\left(1+\frac{a_{2}}{w}\right)\cdots\left(1+\frac{a_{n}}{w}\right) \\
-\leqslant\left(\frac{n+\dfrac{A}{w}}{n}\right)^{n}=\left(1+\frac{A}{nw}\right)^{n}.
-\end{gather*}
-
-也就是说，每次用水量相等时，可以使残存的污物量最少。这就解决了刚才提出的第一个数学问题。
+这样必然有\[
+\begin{aligned}
+\left(1+\frac{a_{1}}{w}\right)\left(1+\frac{a_{2}}{w}\right)\cdots\left(1+\frac{a_{n}}{w}\right)\\\leqslant\left(\frac{n+\dfrac{A}{w}}{n}\right)^{n} & =\left(1+\frac{A}{nw}\right)^{n}.
+\end{aligned}
+\]也就是说，每次用水量相等时，可以使残存的污物量最少。这就解决了刚才提出的第一个数学问题。
 
 现在来看，把同样多的水分成 $n+1$ 次洗，效果是不是更好一些呢？对 $n+1$ 个正数 $c_{1}$，$c_{2}$，…，$c_{n+1}$ 用平均不等式，这里 $c_{1}=c_{2}=\cdots=c_{n}=\left(1+\dfrac{A}{nw}\right)$，$c_{n+1}=1$，得
 \[\begin{aligned}
@@ -449,13 +429,11 @@ $\pi$ 有一个近亲，就是自然对数的底 $e$，$e=2.71828\cdots$ 也是�
 
 这个极限便是 $e$。
 
-由于当 $\dfrac{1}{k+1}\leqslant\dfrac{A}{nw}\leqslant\dfrac{1}{k}$ 时，有不等式
-\begin{gather*}
-\left[\left(1+\frac{1}{k+1}\right)^{k+1}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k+1}\right)^{-\frac{A}{w}}\leqslant\left(1+\frac{A}{nw}\right)^{n} \\
-\leqslant\left[\left(1+\frac{1}{k}\right)^{k}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k}\right)^{\frac{A}{w}},
-\end{gather*}
-
-两边的极限都是 $e^{\frac{A}{w}}$，所以
+由于当 $\dfrac{1}{k+1}\leqslant\dfrac{A}{nw}\leqslant\dfrac{1}{k}$ 时，有不等式\[
+\begin{aligned}
+\left[\left(1+\frac{1}{k+1}\right)^{k+1}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k+1}\right)^{-\frac{A}{w}}\leqslant\left(1+\frac{A}{nw}\right)^{n}\\\leqslant\left[\left(1+\frac{1}{k}\right)^{k}\right]^{\frac{A}{w}}\cdot\left(1+\frac{1}{k}\right)^{\frac{A}{w}},
+\end{aligned}
+\]两边的极限都是 $e^{\frac{A}{w}}$，所以
 \[\lim_{n\to+\infty}\left(1+\frac{A}{nw}\right)^{n}=e^{\frac{A}{w}}. \tag{6}\]
 
 刚才我们从日常洗衣服谈起，最后找出了 $e$。另外，在计算利息，研究生物种群的增减，估计放射性元素蜕变量，以及其它大量自然、社会现象的数学模型分析中，都往往会碰到这个 $e$。
@@ -494,19 +472,15 @@ $e$ 不但计算起来比 $\pi$ 容易，要证明 $e$ 是无理数也比证明 
 用微积分知识可以证明
 \[e^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\cdots+\frac{x^{n}}{n!}+\cdots\]
 
-如果把 $x$ 换成 $\theta i$，这里 $i^{2}=-1$，便得到
-\begin{gather*}
-e^{i\theta}=\left(1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\frac{\theta^{8}}{8!}-\cdots\right) \\
-+\ i\left(\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots\right)
-\end{gather*}
-
-而 $\cos\theta$ 和 $\sin\theta$ 的无穷级数恰巧表示为
-\begin{gather*}
-\cos\theta=1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\cdots \\
-\sin\theta=\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots
-\end{gather*}
-
-因而有著名的尤拉公式
+如果把 $x$ 换成 $\theta i$，这里 $i^{2}=-1$，便得到\[
+\begin{aligned}
+e^{i\theta} & =\left(1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\frac{\theta^{8}}{8!}-\cdots\right)\\+\ i\left(\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots\right)
+\end{aligned}
+\]而 $\cos\theta$ 和 $\sin\theta$ 的无穷级数恰巧表示为\[
+\begin{aligned}
+\cos\theta & =1-\frac{\theta^{2}}{2!}+\frac{\theta^{4}}{4!}-\frac{\theta^{6}}{6!}+\cdots\\\sin\theta & =\theta-\frac{\theta^{3}}{3!}+\frac{\theta^{5}}{5!}-\frac{\theta^{7}}{7!}+\cdots
+\end{aligned}
+\]因而有著名的尤拉公式
 \[e^{i\theta}=\cos\theta+i\sin\theta.\]
 
 当 $\theta=\pi$ 时，便得到上面提到的奇妙等式

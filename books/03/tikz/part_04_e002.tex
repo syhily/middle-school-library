@@ -3,27 +3,32 @@
   t/.style={line width=0.6pt},
   s/.style={line width=0.5pt},
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
-  lbl/.style={inner sep=1.2pt,font=\fontsize{14.5}{17.4}\selectfont},
+  lbl/.style={inner sep=1.2pt,font=\fontsize{12.0}{14.4}\selectfont},
   every node/.style={lbl}]
 \draw[m] (0,0) circle (2.5);
-\draw[m] (-1.768,1.768) -- (-2.165,-1.25) -- (2.5,0) --cycle;
-\draw[t] (1.607,1.915) -- (-1.607,-1.915);
-\draw[d] (1.607,1.915) -- (-3.032,-1.977);
-\draw[d] (-1.768,1.768) -- (1.607,1.915);
-\draw[d] (1.607,1.915) -- (3.293,-1.701);
-\draw[d] (-3.032,-1.977) -- (3.293,-1.701);
-\draw[t] (-1.768,1.768) -- (-1.607,-1.915);
-\draw[t] (-2.165,-1.25) -- (-1.607,-1.915);
-\draw[t] (2.5,0) -- (-1.607,-1.915);
+\draw[m] (-1.174,2.208) -- (-2.349,-0.855) -- (2.266,-1.057) --cycle;
+\draw[t] (-1.174,2.208) -- (-0.434,-2.462);
+\draw[t] (0.434,2.462) -- (-0.434,-2.462);
+\draw[d] (-1.174,2.208) -- (0.434,2.462);
+\draw[d] (0.434,2.462) -- (-2.349,-0.855);
+\draw[d] (-2.349,-0.855) -- (-4.199,-3.058);
+\draw[d] (0.434,2.462) -- (2.266,-1.057);
+\draw[d] (2.266,-1.057) -- (2.737,-1.961);
+\draw[d] (-0.434,-2.462) -- (-4.199,-3.058);
+\draw[d] (-0.434,-2.462) -- (5.604,-1.508);
+\draw[t] (-0.545,-1.763) -- (-2.349,-0.855);
+\draw[t] (-0.545,-1.763) -- (2.266,-1.057);
+\draw[s] (-1.231,2.059) -- (-1.073,2.084) -- (-1.016,2.233);
+\draw[s] (2.266,-1.057) ++(136.5:0.30) arc (136.5:177.6:0.30);
+\draw[t,fill=white] (-0.545,-1.763) circle (0.05);
 \fill (0,0) circle (0.04);
-\draw[t,fill=white] (-1.63,-1.392) circle (0.04);
-\node[anchor=south] at (1.557,2.115) {$A^{*}$};
-\node[anchor=south east] at (-1.968,1.908) {$A$};
-\node[anchor=east] at (-2.385,-1.27) {$B$};
-\node[anchor=west] at (2.7,0.05) {$D$};
-\node[anchor=center] at (-1.38,-1.28) {$C$};
-\node[anchor=north] at (-1.64,-2.06) {$C^{*}$};
-\node[anchor=north east] at (-3.172,-2.227) {$D^{*}$};
-\node[anchor=west] at (3.513,-1.751) {$B^{*}$};
-\node[anchor=south west] at (0.18,0.16) {$O$};
+\node[anchor=south east] at (-1.30,2.32) {$A$};
+\node[anchor=south west] at (0.44,2.56) {$A^*$};
+\node[anchor=east] at (-2.46,-0.88) {$B$};
+\node[anchor=west] at (2.38,-1.02) {$D$};
+\node[anchor=east] at (-0.68,-1.80) {$C$};
+\node[anchor=north] at (-0.44,-2.58) {$C^*$};
+\node[anchor=east] at (-4.31,-3.10) {$D^*$};
+\node[anchor=west] at (2.81,-2.02) {$B^*$};
+\node[anchor=west] at (0.15,0.0) {$O$};
 \end{tikzpicture}

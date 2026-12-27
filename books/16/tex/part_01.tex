@@ -58,13 +58,7 @@ a_n=\sin^2\frac{n\pi}{2} + K(n-1)(n-2)(n-3)(n-4)(n-5)(n-6).
 
 于是，通项可写成
 \[
-a_n=\left\{
-\begin{array}{ll}
-\dfrac{n}{2}+\dfrac{1}{2}, & (n\ \text{是奇数}); \\[6pt]
-\dfrac{n}{2}, & (n\ \text{是偶数}).
-\end{array}
-\right.
-\]
+a_n=\zxswcases{$\dfrac{n}{2}+\dfrac{1}{2},$ & $(n\ \text{是奇数});$\\[6pt]$\dfrac{n}{2},$ & $(n\ \text{是偶数}).$}\]
 
 由(3)知，这个数列的通项公式也可写成
 \[
@@ -161,12 +155,7 @@ a_n^2=a_{n-1}\cdot a_{n-2}. \tag{1.4}
 
 由此得到方程组
 \[
-\left\{
-\begin{aligned}
-a_n &= b_{n-1}, \\
-b_n &= 3a_{n-1}+2b_{n-1},
-\end{aligned}
-\right. \tag{1.7}
+\zxswcases{$a_n$ & $= b_{n-1},$\\$b_n$ & $= 3a_{n-1}+2b_{n-1},$} \tag{1.7}
 \]
 且
 \[
@@ -343,12 +332,7 @@ a_n=c_1\cdot 3^n+c_2\cdot 7^n.
 \]
 其中 $c_1,\ c_2$ 这两常数可由初始条件确定。将初始条件代入，则得
 \[
-\left\{
-\begin{aligned}
-c_1\cdot 3+c_2\cdot 7 &= 3, \\
-c_1\cdot 3^2+c_2\cdot 7^2 &= 93.
-\end{aligned}
-\right.
+\zxswcases{$c_1\cdot 3+c_2\cdot 7$ & $= 3,$\\$c_1\cdot 3^2+c_2\cdot 7^2$ & $= 93.$}
 \]
 解得 $c_1=-6,\ c_2=3$。
 
@@ -364,12 +348,7 @@ a_n=(c_1+c_2 n)\cdot 3^n.
 \]
 由初始条件得
 \[
-\left\{
-\begin{aligned}
-(c_1+c_2)3 &= 3, \\
-(c_1+2c_2)\cdot 3^2 &= 0.
-\end{aligned}
-\right.
+\zxswcases{$(c_1+c_2)3$ & $= 3,$\\$(c_1+2c_2)\cdot 3^2$ & $= 0.$}
 \]
 解得 $c_1=2,\ c_2=-1$。
 
@@ -394,12 +373,7 @@ a_n=(\sqrt{2})^n\left[c_1\cos\frac{n\pi}{4}+c_2\sin\frac{n\pi}{4}\right].
 \]
 由初始条件得
 \[
-\left\{
-\begin{aligned}
-\sqrt{2}\left(c_1\cos\frac{\pi}{4}+c_2\sin\frac{\pi}{4}\right) &= 0, \\
-\sqrt{2}\left(c_1\cos\frac{2\pi}{4}+c_2\sin\frac{2\pi}{4}\right) &= 1.
-\end{aligned}
-\right.
+\zxswcases{$\sqrt{2}\left(c_1\cos\frac{\pi}{4}+c_2\sin\frac{\pi}{4}\right)$ & $= 0,$\\$\sqrt{2}\left(c_1\cos\frac{2\pi}{4}+c_2\sin\frac{2\pi}{4}\right)$ & $= 1.$}
 \]
 解得 $c_1=-\dfrac{1}{2},\ c_2=\dfrac{1}{2}$。
 
@@ -412,19 +386,14 @@ a_n=(\sqrt{2})^n\left(-\frac{1}{2}\cos\frac{n\pi}{4}+\frac{1}{2}\sin\frac{n\pi}{
 
 设有两个数列：
 \[
-\begin{gathered}
-a_1,\ a_2,\ a_3,\ \cdots,\ a_n,\ \cdots \\
-b_1,\ b_2,\ b_3,\ \cdots,\ b_n,\ \cdots
-\end{gathered}
+\begin{aligned}
+a_1,\ a_2,\ a_3,\ \cdots,\ a_n,\ \cdots\\b_1,\ b_2,\ b_3,\ \cdots,\ b_n,\ \cdots
+\end{aligned}
 \]
 它们同时满足递归方程组
 \[
-\left\{
-\begin{array}{l@{\qquad}l}
-a_{n+1}=p_1 a_n+q_1 b_n, & (1) \\
-b_{n+1}=p_2 a_n+q_2 b_n, & (2)
-\end{array}
-\right. \tag{3.1}
+\zxswcases{$a_{n+1}$ & $=p_1 a_n+q_1 b_n,$ & (1)\\
+$b_{n+1}$ & $=p_2 a_n+q_2 b_n,$ (2) (3.1)}
 \]
 其中 $p_i,\ q_i(i=1,2)$ 是实常数。这个递归方程组称为二元递归方程组。通过解这个方程组，可以求出数列 $\{a_n\}$ 和数列 $\{b_n\}$ 的通项公式。
 
@@ -456,13 +425,7 @@ b_{n+1}=a_1 p_2 p_1^{n-1}+q_2 b_n. \tag{3.2}
 
 [例 1] 若
 \[
-\left\{
-\begin{array}{l@{\qquad}l}
-a_{n+1}=-2a_n+4b_n, & (1) \\
-b_{n+1}=-5a_n+7b_n, & (2)
-\end{array}
-\right.
-\]
+\zxswcases{$a_{n+1}$ & $=-2a_n+4b_n,$ & (1)\\$b_{n+1}$ & $=-5a_n+7b_n,$ & (2)}\]
 且初始条件 $a_1=-10,\ b_1=-13$，求两个数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
 
 解 由(1)得
@@ -486,12 +449,7 @@ b_n=\frac{5}{4}c_1\cdot 3^n+c_2\cdot 2^n, \tag{6}
 \]
 由初始条件，得
 \[
-\left\{
-\begin{aligned}
-c_1\times 3+c_2\times 2 &= -10, \\
-\frac{5}{4}c_1\times 3+c_2\times 2 &= -13.
-\end{aligned}
-\right.
+\zxswcases{$c_1\times 3+c_2\times 2$ & $= -10,$\\$\frac{5}{4}c_1\times 3+c_2\times 2$ & $= -13.$}
 \]
 解得 $c_1=-4,\ c_2=1$。
 
@@ -505,13 +463,7 @@ b_n &= -5\times 3^n+2^n.
 
 [例 2] 若
 \[
-\left\{
-\begin{array}{l@{\qquad}l}
-a_{n+1}=3a_n+b_n, & (1) \\
-b_{n+1}=-a_n+b_n, & (2)
-\end{array}
-\right.
-\]
+\zxswcases{$a_{n+1}$ & $=3a_n+b_n,$ & (1)\\$b_{n+1}$ & $=-a_n+b_n,$ & (2)}\]
 且初始条件是 $a_1=14,\ b_1=-6$。求两递归数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
 
 解 由(1)
@@ -535,12 +487,7 @@ b_n=[-c_1+c_2(-n+2)]2^n. \tag{6}
 \]
 由初始条件，得
 \[
-\left\{
-\begin{aligned}
-(c_1+c_2)2 &= 14, \\
-(-c_1+c_2)2 &= -6.
-\end{aligned}
-\right.
+\zxswcases{$(c_1+c_2)2$ & $= 14,$\\$(-c_1+c_2)2$ & $= -6.$}
 \]
 解得 $c_1=5,\ c_2=2$。
 
@@ -554,13 +501,7 @@ b_n &= -(1+2n)\cdot 2^n.
 
 [例 3] 若
 \[
-\left\{
-\begin{array}{l@{\qquad}l}
-a_{n+1}=a_n-2b_n, & (1) \\
-b_{n+1}=2a_n+b_n, & (2)
-\end{array}
-\right.
-\]
+\zxswcases{$a_{n+1}$ & $=a_n-2b_n,$ & (1)\\$b_{n+1}$ & $=2a_n+b_n,$ & (2)}\]
 求两个递归数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
 
 解 由(1)
@@ -599,12 +540,7 @@ b_n=\frac{(\sqrt{5})^n}{2}\bigg[&(c_1-\sqrt{5}c_1\cos\theta-\sqrt{5}c_2\sin\thet
 
 对于方程组
 \[
-\left\{
-\begin{aligned}
-a_{n+1} &= p_1 a_n+q_1 b_n, \\
-b_{n+1} &= p_2 a_n+q_2 b_n,
-\end{aligned}
-\right. \tag{3.3}
+\zxswcases{$a_{n+1}$ & $= p_1 a_n+q_1 b_n,$\\$b_{n+1}$ & $= p_2 a_n+q_2 b_n,$} \tag{3.3}
 \]
 首先我们讨论(3.3)的特殊情况，若
 \[
@@ -632,12 +568,7 @@ a_n=\lambda b_1\left(\frac{p_1\lambda+q_1}{\lambda}\right)^{n-1}.
 
 对于 $\begin{vmatrix} p_1 & p_2 \\ q_1 & q_2 \end{vmatrix}\neq 0$，我们求形如 $a_n=Ax^n,\ b_n=Bx^n$ 形式的特解（$A, B$ 为待定常数）。将 $a_n=Ax^n,\ b_n=Bx^n$ 代入(3.3)，得
 \[
-\left\{
-\begin{aligned}
-(p_1-x)A+q_1 B &= 0, \\
-Ap_2+(q_2-x)B &= 0.
-\end{aligned}
-\right. \tag{3.4}
+\zxswcases{$(p_1-x)A+q_1 B$ & $= 0,$\\$Ap_2+(q_2-x)B$ & $= 0.$} \tag{3.4}
 \]
 要使(3.4)中 $A, B$ 有非零解的充要条件是
 \[
@@ -662,23 +593,13 @@ x^2-(p_1+q_2)x+(p_1 q_2+p_2 q_1)=0. \tag{3.6}
 \]
 于是方程组(3.3)的通解为
 \[
-\left\{
-\begin{aligned}
-a_n &= c_1 A_1 x_1^n+c_2 A_2 x_2^n, \\
-b_n &= c_1 B_1 x_1^n+c_2 B_2 x_2^n.
-\end{aligned}
-\right. \tag{3.9}
+\zxswcases{$a_n$ & $= c_1 A_1 x_1^n+c_2 A_2 x_2^n,$\\$b_n$ & $= c_1 B_1 x_1^n+c_2 B_2 x_2^n.$} \tag{3.9}
 \]
 如果给出(3.3)的初始条件 $a_1=\alpha,\ b_1=\beta$，且 $\alpha\cdot\beta\neq 0$，我们一定可以确定 $c_1,\ c_2$ 的值。
 
 事实上，由
 \[
-\left\{
-\begin{aligned}
-c_1 A_1 x_1+c_2 A_2 x_2 &= \alpha, \\
-c_1 B_1 x_1+c_2 B_2 x_2 &= \beta.
-\end{aligned}
-\right. \tag{3.10}
+\zxswcases{$c_1 A_1 x_1+c_2 A_2 x_2$ & $= \alpha,$\\$c_1 B_1 x_1+c_2 B_2 x_2$ & $= \beta.$} \tag{3.10}
 \]
 它的系数行列式
 \[
@@ -716,12 +637,7 @@ a_n=(S_1+A_1 n)x_1^n,\quad b_n=(S_2+B_1 n)x_1^n.
 \]
 代入方程组(3.3)，得
 \[
-\left\{
-\begin{aligned}
-[S_1+A_1(n+1)]x_1 &= p_1(S_1+A_1 n)+q_1(S_2+B_1 n), \\
-[S_2+B_1(n+1)]x_1 &= p_2(S_1+A_1 n)+q_2(S_2+B_1 n),
-\end{aligned}
-\right.
+\zxswcases{$[S_1+A_1(n+1)]x_1$ & $= p_1(S_1+A_1 n)+q_1(S_2+B_1 n),$\\$[S_2+B_1(n+1)]x_1$ & $= p_2(S_1+A_1 n)+q_2(S_2+B_1 n),$}
 \]
 $\because A_1,\ B_1$ 满足(3.11)和(3.12)，化简得
 \[
@@ -746,23 +662,13 @@ a_{2n}=(S_1+A_1 n)x_1^n,\quad b_{2n}=(S_2+B_1 n)x_1^n.
 \]
 $\therefore$(3.3)的通解为
 \[
-\left\{
-\begin{aligned}
-a_n &= c_1 A_1 x_1^n+c_2(S_1+A_1 n)x_1^n, \\
-b_n &= c_1 B_1 x_1^n+c_2(S_2+B_1 n)x_1^n.
-\end{aligned}
-\right. \tag{3.15}
+\zxswcases{$a_n$ & $= c_1 A_1 x_1^n+c_2(S_1+A_1 n)x_1^n,$\\$b_n$ & $= c_1 B_1 x_1^n+c_2(S_2+B_1 n)x_1^n.$} \tag{3.15}
 \]
 如果给出(3.3)的初始条件 $a_1=\alpha,\ b_1=\beta$，其中 $\alpha, \beta\neq 0$，我们一定可以从通解(3.15)中确定出符合初始条件的特解。
 
 事实上，由初始条件得
 \[
-\left\{
-\begin{aligned}
-c_1 A_1 x_1+c_2(S_1+A_1)x_1 &= \alpha, \\
-c_1 B_1 x_1+c_2(S_2+B_1)x_1 &= \beta.
-\end{aligned}
-\right. \tag{3.16}
+\zxswcases{$c_1 A_1 x_1+c_2(S_1+A_1)x_1$ & $= \alpha,$\\$c_1 B_1 x_1+c_2(S_2+B_1)x_1$ & $= \beta.$} \tag{3.16}
 \]
 它的系数行列式为
 \[

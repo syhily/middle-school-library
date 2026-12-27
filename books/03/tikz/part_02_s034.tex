@@ -5,21 +5,25 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{13.5}{16.2}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) -- (1.2,4.0249) -- (4.8,0) --cycle;
-\draw[t] (1.2,4.0249) -- (2.4,0);
-\draw[m] (0.4,1.3416) -- (3.6,1.3416);
-\draw[d] (1.8,1.3416) -- (0,0);
-\draw[d] (1.8,1.3416) -- (4.8,0);
-\draw[d] (1.8,1.3416) -- (1.8,0);
-\draw[s] (1.8,0.15) -- (1.65,0.15) -- (1.65,0);
-\fill (1.8,1.3416) circle (0.035);
+\draw[m] (0,0) -- (0.45,5.615) -- (7.2,0) --cycle;
+\draw[t] (0.45,5.615) -- (3.6,0);
+\draw[m] (0.15,1.8717) -- (4.95,1.8717);
+\draw[d] (2.028,1.870) -- (0,0);
+\draw[d] (2.028,1.870) -- (7.2,0);
+\draw[d] (2.028,1.870) -- (2.028,0);
+\draw[d] (2.028,1.870) -- (0.45,5.615);
+\draw[d] (0,0) -- (2.55,1.872);
+\draw[d] (2.55,1.872) -- (7.2,0);
+\draw[s] (2.028,0.18) -- (1.848,0.18) -- (1.848,0);
+\fill (2.028,1.870) circle (0.04);
+\draw[t,fill=white] (2.55,1.872) circle (0.045);
 \node[anchor=north east] at (-0.14,-0.16) {$A$};
-\node[anchor=south east] at (1.08,4.12) {$B$};
-\node[anchor=north west] at (4.94,-0.16) {$C$};
-\node[anchor=north] at (2.4,-0.2) {$D$};
-\node[anchor=east] at (0.22,1.3416) {$E$};
-\node[anchor=west] at (3.78,1.3416) {$F$};
-\node[anchor=south east] at (1.72,1.45) {$O$};
-\node[anchor=south west] at (2.08,1.45) {$G$};
-\node[anchor=west, fill=white, inner sep=1.4pt] at (1.98,0.65) {$r$};
+\node[anchor=south] at (0.45,5.72) {$B$};
+\node[anchor=north west] at (7.34,-0.16) {$C$};
+\node[anchor=north] at (3.6,-0.2) {$D$};
+\node[anchor=east] at (0.05,1.95) {$E$};
+\node[anchor=west] at (5.05,1.92) {$F$};
+\node[anchor=south east] at (1.98,1.96) {$O$};
+\node[anchor=south west] at (2.62,1.96) {$G$};
+\node[anchor=west, fill=white, inner sep=1.4pt] at (2.06,0.935) {$r$};
 \end{tikzpicture}

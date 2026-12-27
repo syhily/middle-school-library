@@ -1,17 +1,18 @@
 \begin{tikzpicture}[x=9mm,y=9mm,line cap=round,line join=round,>=Stealth,label distance=1.2pt,
  v/.style={circle,fill=black,inner sep=1.35pt}, lb/.style={font=\scriptsize,inner sep=1pt,fill=white}, every label/.style={font=\scriptsize,inner sep=1pt},
- e/.style={line width=0.8pt}, de/.style={line width=0.8pt,->,shorten <=2pt,shorten >=2pt}]
-\node[v,label=above left:{$v_1$}] (v1) at (0,3.0) {};
-\node[v,label=above right:{$v_2$}] (v2) at (0.9,2.2) {};
-\node[v,label=above left:{$v_3$}] (v3) at (3.0,2.2) {};
-\node[v,label=above right:{$v_4$}] (v4) at (4.6,2.9) {};
-\node[v,label=below left:{$v_5$}] (v5) at (0,0) {};
-\node[v,label=below right:{$v_6$}] (v6) at (3.6,0) {};
-\draw[e] (v1)--node[lb,left]{$e_1$} (v2) (v2)--node[lb,below]{$e_2$} (v3)
- (v2) to[bend left=25] node[lb,left]{$e_3$} (v5)
- (v2) to[bend right=20] node[lb,right]{$e_4$} (v5)
- (v5)--node[lb,below]{$e_5$} (v6) (v3)--node[lb,right]{$e_6$} (v6)
- (v3) to[bend left=30] node[lb,above]{$e_8$} (v4)
- (v3) to[bend right=10] node[lb,below right]{$e_9$} (v4)
- (v4)--node[lb,right]{$e_7$} (v6);
+ e/.style={line width=0.8pt}]
+\node[v,label=above:{$v_2$}] (v2) at (0,2.6) {};
+\node[v,label=above:{$v_3$}] (v3) at (4.2,2.6) {};
+\node[v,label=below left:{$v_1$}] (v1) at (-0.7,0) {};
+\node[v,label=below:{$v_4$}] (v4) at (2.9,-0.25) {};
+\node[v,label=below right:{$v_5$}] (v5) at (5.0,-0.35) {};
+\draw[e] (v1) to[bend left=30] node[lb,left]{$e_1$} (v2);
+\draw[e] (v1) to[bend right=18] node[lb,right]{$e_2$} (v2);
+\draw[e] (v2)--node[lb,above]{$e_3$} (v3);
+\draw[e] (v2)--node[lb,above right]{$e_4$} (v4);
+\draw[e] (v1)--node[lb,below]{$e_5$} (v4);
+\draw[e] (v4) to[bend left=25] node[lb,left]{$e_6$} (v3);
+\draw[e] (v4) to[bend right=15] node[lb,right]{$e_7$} (v3);
+\draw[e] (v3)--node[lb,above right]{$e_8$} (v5);
+\draw[e] (v4)--node[lb,below right]{$e_9$} (v5);
 \end{tikzpicture}

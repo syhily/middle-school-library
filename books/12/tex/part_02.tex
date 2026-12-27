@@ -45,13 +45,11 @@ $m_{1}$、$m_{2}$、$\cdots$、$m_{n}$、$\cdots$ 满足条件
 \[\lim_{n \to \infty} m_{n}=m.\]
 
 由 ii) 可知
-\[\begin{gathered}
-a^{m_{1}}>b^{m_{1}},\\
-a^{m_{2}}>b^{m_{2}},\\
-\cdots\cdots\\
-a^{m_{n}}>b^{m_{n}},\\
-\cdots\cdots
-\end{gathered}\]
+\[
+\begin{aligned}
+a^{m_{1}}>b^{m_{1}},\\a^{m_{2}}>b^{m_{2}},\\\cdots\cdots\\a^{m_{n}}>b^{m_{n}},\\\cdots\cdots
+\end{aligned}
+\]
 
 由指数函数连续性知
 \[\lim_{m_{n} \to m} a^{m_{n}}=a^{m},\ \lim_{m_{n} \to m} b^{m_{n}}=b^{m}.\]
@@ -279,10 +277,8 @@ $\because \cos\dfrac{A+B}{2}$、$\cos\dfrac{A-B}{2}$ 为实数，
 \[\therefore \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} \leqslant \frac{1}{8}.\]
 
 容易看出，仅当
-\[\begin{cases}
-\cos^{2}\dfrac{A-B}{2}=1,\\[4pt]
-\cos\dfrac{A+B}{2}=\dfrac{1}{2}\cos\dfrac{A-B}{2}
-\end{cases}\]
+\[\zxswcases{$\cos^{2}\dfrac{A-B}{2}$ & $=1,$\\$[4pt]
+\cos\dfrac{A+B}{2}$ & $=\dfrac{1}{2}\cos\dfrac{A-B}{2}$}\]
 时，等号才成立。
 
 这时 $A=B=60^{\circ}$，$\triangle ABC$ 为正三角形。
@@ -486,12 +482,11 @@ $a_{n+1}$ 中的第 $(k+1)$（$k=2,3,\cdots,n$）项为
 T'_{k+1} &= \frac{1}{k!}\left[\frac{n+1}{n+1}\cdot\left(1-\frac{1}{n+1}\right)\left(1-\frac{2}{n+1}\right)\cdots\right.\\
 &\quad\left.\cdot\left(1-\frac{k-1}{n+1}\right)\right]
 \end{aligned}\]
-\[\begin{gathered}
-\because 1-\frac{1}{n}<1-\frac{1}{n+1},\\
-1-\frac{2}{n}<1-\frac{2}{n+1},\\
-\cdots\cdots\\
-1-\frac{k-1}{n}<1-\frac{k-1}{n+1}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\because 1-\frac{1}{n}<1-\frac{1}{n+1},\\1-\frac{2}{n}<1-\frac{2}{n+1},\\\cdots\cdots\\1-\frac{k-1}{n}<1-\frac{k-1}{n+1}.
+\end{aligned}
+\]
 \[\therefore T_{k+1}<T'_{k+1}(k=2,\ 3,\ \cdots,\ n).\]
 
 而
@@ -563,10 +558,11 @@ $\dfrac{1}{9}$、$\dfrac{1}{10}$、$\dfrac{1}{11}$、$\cdots$、$\dfrac{1}{15}$ 
 $\cdots\cdots$
 
 这样就得到一个新的数列
-\[\begin{gathered}
-1+\underbrace{\frac{1}{2}+\frac{1}{2}}_{\text{2个}}+\underbrace{\frac{1}{4}+\frac{1}{4}+\frac{1}{4}+\frac{1}{4}}_{\text{4个}}+\underbrace{\frac{1}{8}+\frac{1}{8}+\cdots+\frac{1}{8}}_{\text{8个}}\\
-+\underbrace{\frac{1}{16}+\cdots+\frac{1}{16}}_{\text{16个}}+\cdots
-\end{gathered}\]
+\[
+\begin{aligned}
+1+\underbrace{\frac{1}{2}+\frac{1}{2}}_{\text{2个}}+\underbrace{\frac{1}{4}+\frac{1}{4}+\frac{1}{4}+\frac{1}{4}}_{\text{4个}}+\underbrace{\frac{1}{8}+\frac{1}{8}+\cdots+\frac{1}{8}}_{\text{8个}}\\+\underbrace{\frac{1}{16}+\cdots+\frac{1}{16}}_{\text{16个}}+\cdots
+\end{aligned}
+\]
 
 注意数列的末项：由于 $\dfrac{1}{2^{20}}<\dfrac{1}{10^{6}}<\dfrac{1}{2^{19}}$，将 $\dfrac{1}{10^{6}}$ 放大为 $\dfrac{1}{2^{19}}$ 后，最后一组少于 $2^{19}$ 项，可以将这一组再放大成含有 $2^{19}$ 项，以便于求和。
 

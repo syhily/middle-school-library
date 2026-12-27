@@ -3,16 +3,9 @@
 \zxswfig{0.5}{tikz/part_03_s034}{图 35}
 
 \[
-\begin{gathered}
-(71386425)\\
-(41586372)\\
-(47531682)\\
-(58413627)\\
-(52468317)\\
-(27368514)\\
-(28613574)
-\end{gathered}
-\tag{1}
+\begin{aligned}
+(71386425)\\(41586372)\\(47531682)\\(58413627)\\(52468317)\\(27368514)\\(28613574)
+\end{aligned}\qquad (1)
 \]
 
 不看图也可以由 $(72631485)$ 直接写出 (1) 中其它的解。方法是将 $(72631485)$ 中数 $8, 7, 6, 5, 4, 3, 2, 1$ 所在的位数逐一写下来便得到 $(71386425)$。再将 \zxswerrata{$(71886425)$}{应为 $(71386425)$} 中数 $8, 7, 6, 5, 4, 3, 2, 1$ 所在的位数逐一写下来便得到 $(41586372)$。同样得 $(47531682)$，将以上四解中的数倒过来读便得到 (1) 中的后四组解。
@@ -76,11 +69,9 @@ $(51842736)$\quad $(74258136)$
 
 对于 $n \times n$ 的棋盘，显然皇后的色数 $\alpha(Q_n) \geqslant n$（同一行的 $n$ 只皇后颜色各不相同），并且易知
 \[
-\begin{gathered}
-\alpha(Q_2)=4,\\
-\alpha(Q_3)=\alpha(Q_4)=5,\\
-\alpha(Q_6)=7.
-\end{gathered}
+\begin{aligned}
+\alpha(Q_2) & =4,\\\alpha(Q_3) & =\alpha(Q_4)=5,\\\alpha(Q_6) & =7.
+\end{aligned}
 \]
 于是猜测 $\alpha(Q_n) \leqslant n+1$。
 
@@ -88,14 +79,7 @@ $(51842736)$\quad $(74258136)$
 
 \textbf{[例 4]}\quad 对于 $n \times n$ 的棋盘，皇后的色数
 \[
-\alpha(Q_n)\left\{
-\begin{array}{ll}
-=n, & \text{如果 } n \text{ 不被 } 2, 3 \text{ 整除；}\\
-\leqslant n+1, & \text{如果 } n+1 \text{ 不被 } 2, 3 \text{ 整除；}\\
-\leqslant n+2, & \text{如果 } n \text{ 是奇数、被 } 3 \text{ 整除；}\\
-\leqslant n+3, & \text{其他情形。}
-\end{array}
-\right. \tag{2}
+\alpha(Q_n)\zxswcases{$=n,$ & $\text{如果 } n \text{ 不被 } 2, 3 \text{ 整除；}$\\$\leqslant n+1,$ & $\text{如果 } n+1 \text{ 不被 } 2, 3 \text{ 整除；}$\\$\leqslant n+2,$ & $\text{如果 } n \text{ 是奇数、被 } 3 \text{ 整除；}$\\$\leqslant n+3,$ & $\text{其他情形。}$ & (2)}
 \]
 
 先考虑 $n$ 不被 $2$、$3$ 整除的情形。

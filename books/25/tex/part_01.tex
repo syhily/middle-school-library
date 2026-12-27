@@ -185,14 +185,11 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 &\quad = 1 + 4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}. \tag{*}
 \end{align*}
 
-因为 $A$、$B$、$C$ 是 $\triangle ABC$ 的内角，所以 $\dfrac{A}{2}$，$\dfrac{B}{2}$，$\dfrac{C}{2}$ 是锐角，从而
-\begin{gather*}
-\sin\frac{A}{2} > 0,\quad \sin\frac{B}{2} > 0,\quad \sin\frac{C}{2} > 0. \\
-\therefore\quad \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} > 0, \\
-\therefore\quad \cos A + \cos B + \cos C > 1.
-\end{gather*}
-
-从 $(*)$ 这个式子看，$\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 可以趋于 $0$ 而达不到 $0$，所以 $\cos A + \cos B + \cos C$ 可以趋于 $1$ 而达不到 $1$。趋于 $1$ 的条件是 $A$、$B$、$C$ 中至少有一趋于 $0$。本题是说 $\cos A + \cos B + \cos C$ 有下界 $1$ 但没有最小值。那么它有没有最大值？这也就是问 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 有没有最大值。这个问题放到后面去解决。
+因为 $A$、$B$、$C$ 是 $\triangle ABC$ 的内角，所以 $\dfrac{A}{2}$，$\dfrac{B}{2}$，$\dfrac{C}{2}$ 是锐角，从而\[
+\begin{aligned}
+\sin\frac{A}{2} > 0,\quad \sin\frac{B}{2} > 0,\quad \sin\frac{C}{2} > 0.\\\therefore\quad \sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} > 0,\\\therefore\quad \cos A + \cos B + \cos C > 1.
+\end{aligned}
+\]从 $(*)$ 这个式子看，$\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 可以趋于 $0$ 而达不到 $0$，所以 $\cos A + \cos B + \cos C$ 可以趋于 $1$ 而达不到 $1$。趋于 $1$ 的条件是 $A$、$B$、$C$ 中至少有一趋于 $0$。本题是说 $\cos A + \cos B + \cos C$ 有下界 $1$ 但没有最小值。那么它有没有最大值？这也就是问 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 有没有最大值。这个问题放到后面去解决。
 
 \zxswsub{（3）三角函数的单调性}
 
@@ -260,12 +257,11 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 \[ x = k\pi+\alpha,\quad x_0 = l\pi+\alpha_0, \]
 或
 \[ x = k\pi-\alpha,\quad x_0 = l\pi-\alpha_0, \]
-其中 $\alpha$，$\alpha_0$ 是锐角。把
-\begin{gather*}
-|\sin x_0| = \sin\alpha_0,\quad |\cos x_0| = \cos\alpha_0, \\
-|\sin(x+x_0)| = \sin(\alpha+\alpha_0),
-\end{gather*}
-代入上述 $\alpha$，$\alpha_0$ 是锐角的情形，命题就得证了。
+其中 $\alpha$，$\alpha_0$ 是锐角。把\[
+\begin{aligned}
+|\sin x_0| & = \sin\alpha_0,\quad |\cos x_0| = \cos\alpha_0,\\|\sin(x+x_0)| & = \sin(\alpha+\alpha_0),
+\end{aligned}
+\]代入上述 $\alpha$，$\alpha_0$ 是锐角的情形，命题就得证了。
 
 \textbf{[例 5]}\quad 求证，当 $\alpha \in I \cup III$ 时，
 \[ \left|\sin\left(\alpha+\frac{\pi}{4}\right)\right| > \frac{\sqrt{2}}{2}. \]
@@ -304,14 +300,11 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 本例还可以给出更简洁的证法。
 
 \textbf{证明}\quad
-\[ \frac{\sin(x-y)}{\sin(x+y)} = \frac{\tg x - \tg y}{\tg x + \tg y} = \frac{3\tg y - \tg y}{3\tg y + \tg y} = \frac{1}{2}. \]
-\begin{gather*}
-\because\quad 0 < \sin(x+y) \leqslant 1, \\
-\therefore\quad \sin(x-y) \leqslant \frac{1}{2} = \sin\frac{\pi}{6}. \\
-\therefore\quad x-y \leqslant \frac{\pi}{6}.
-\end{gather*}
-
-\zxswsub{（4）三个重要的不等式}
+\[ \frac{\sin(x-y)}{\sin(x+y)} = \frac{\tg x - \tg y}{\tg x + \tg y} = \frac{3\tg y - \tg y}{3\tg y + \tg y} = \frac{1}{2}. \]\[
+\begin{aligned}
+\because\quad 0 < \sin(x+y) \leqslant 1,\\\therefore\quad \sin(x-y) \leqslant \frac{1}{2} & = \sin\frac{\pi}{6}.\\\therefore\quad x-y \leqslant \frac{\pi}{6}.
+\end{aligned}
+\]\zxswsub{（4）三个重要的不等式}
 
 \textbf{命题 4}\quad 如果
 \[ 0 \leqslant x < \frac{\pi}{2}, \]
@@ -407,27 +400,22 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 
 （2）$1 \leqslant |\sin x| + |\cos x| \leqslant \sqrt{2}$。
 
-\textbf{证明}\quad （1）$\sin x \pm \cos x = \sqrt{2}\sin\left(x \pm \dfrac{\pi}{4}\right)$
-
-\begin{gather*}
-\because\quad -1 \leqslant \sin\left(x \pm \frac{\pi}{4}\right) \leqslant 1, \\
-\therefore\quad -\sqrt{2} \leqslant \sin x \pm \cos x \leqslant \sqrt{2}.
-\end{gather*}
-
-（2）这一小题可以用讨论的办法去掉绝对值符号，从而归成上一小题的形式。但如果用平方的办法去掉绝对值符号，就可以免去繁复的讨论：
+\textbf{证明}\quad （1）$\sin x \pm \cos x = \sqrt{2}\sin\left(x \pm \dfrac{\pi}{4}\right)$\[
+\begin{aligned}
+\because\quad -1 \leqslant \sin\left(x \pm \frac{\pi}{4}\right) \leqslant 1,\\\therefore\quad -\sqrt{2} \leqslant \sin x \pm \cos x \leqslant \sqrt{2}.
+\end{aligned}
+\]（2）这一小题可以用讨论的办法去掉绝对值符号，从而归成上一小题的形式。但如果用平方的办法去掉绝对值符号，就可以免去繁复的讨论：
 
 \begin{align*}
 \because\quad (|\sin x| + |\cos x|)^2 &= 1 + 2|\sin x||\cos x| \\
 &= 1 + |\sin 2x|,
 \end{align*}
 
-而且 $0 \leqslant |\sin 2x| \leqslant 1$，
-\begin{gather*}
-\therefore\quad 1 \leqslant (|\sin x| + |\cos x|)^2 \leqslant 2, \\
-\therefore\quad 1 \leqslant |\sin x| + |\cos x| \leqslant \sqrt{2}.
-\end{gather*}
-
-本例可以推广成两个很有用的结论：
+而且 $0 \leqslant |\sin 2x| \leqslant 1$，\[
+\begin{aligned}
+\therefore\quad 1 \leqslant (|\sin x| + |\cos x|)^2 \leqslant 2,\\\therefore\quad 1 \leqslant |\sin x| + |\cos x| \leqslant \sqrt{2}.
+\end{aligned}
+\]本例可以推广成两个很有用的结论：
 
 \textbf{命题 6}\quad 如果 $x$、$a$、$b$ 是实数，那么
 
@@ -446,15 +434,9 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 因为，当 $x$、$y$ 同号时，有 $|x| + |y| = |x+y|$，当 $x$，$y$ 异号时，有 $|x| + |y| = |x-y|$，所以
 \begin{align*}
 & \frac{|a\cos x| + |b\sin x|}{\sqrt{a^2+b^2}} =
-\begin{cases}
-|\sin(x+\alpha)|, & x \in I \cup III, \\
-|\sin(x-\alpha)|, & x \in II \cup IV
-\end{cases} \\
+\zxswcases{$|\sin(x+\alpha)|,$ & $x \in I \cup III,$\\$|\sin(x-\alpha)|,$ & $x \in II \cup IV$} \\
 &\quad =
-\begin{cases}
-|\sin(x+\alpha)|, & x,\ \alpha \in I \cup III, \\
-\left|\sin\left[\left(x-\dfrac{\pi}{2}\right)+\left(\dfrac{\pi}{2}-\alpha\right)\right]\right|, & x-\dfrac{\pi}{2},\ \dfrac{\pi}{2}-\alpha \in I \cup III.
-\end{cases}
+\zxswcases{$|\sin(x+\alpha)|,$ & $x,\ \alpha \in I \cup III,$\\$\left|\sin\left[\left(x-\dfrac{\pi}{2}\right)+\left(\dfrac{\pi}{2}-\alpha\right)\right]\right|,$ & $x-\dfrac{\pi}{2},\ \dfrac{\pi}{2}-\alpha \in I \cup III.$}
 \end{align*}
 
 由命题 3，
@@ -508,13 +490,11 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 &\qquad \times \sin\left(\frac{\pi}{4}-\frac{\cos x-\sin x}{2}\right).
 \end{align*}
 
-由例 10（1）知
-\begin{gather*}
--\sqrt{2} \leqslant \cos x \pm \sin x \leqslant \sqrt{2}, \\
-\therefore\quad \frac{\pi}{4}-\frac{\sqrt{2}}{2} \leqslant \frac{\pi}{4}-\frac{\cos x \pm \sin x}{2} \leqslant \frac{\pi}{4}+\frac{\sqrt{2}}{2}.
-\end{gather*}
-
-因为 $0 < \dfrac{\pi}{4}-\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{4}+\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{2}$，正弦函数在 $\left[0,\ \dfrac{\pi}{2}\right]$ 上是增函数，所以
+由例 10（1）知\[
+\begin{aligned}
+-\sqrt{2} \leqslant \cos x \pm \sin x \leqslant \sqrt{2},\\\therefore\quad \frac{\pi}{4}-\frac{\sqrt{2}}{2} \leqslant \frac{\pi}{4}-\frac{\cos x \pm \sin x}{2} \leqslant \frac{\pi}{4}+\frac{\sqrt{2}}{2}.
+\end{aligned}
+\]因为 $0 < \dfrac{\pi}{4}-\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{4}+\dfrac{\sqrt{2}}{2} < \dfrac{\pi}{2}$，正弦函数在 $\left[0,\ \dfrac{\pi}{2}\right]$ 上是增函数，所以
 \begin{align*}
 2\sin^2\left(\frac{\pi}{4}-\frac{\sqrt{2}}{2}\right) &\leqslant \cos(\sin x) - \sin(\cos x) \\
 &\leqslant 2\sin^2\left(\frac{\pi}{4}+\frac{\sqrt{2}}{2}\right).
@@ -540,13 +520,11 @@ $y=\sin x$ 与 $y=\cos x$ 的值域都是 $[-1,\,+1]$，这就立刻给出了两
 
 （iv）如果 $\triangle ABC$ 是锐角三角形，那么至多有一个内角小于 $\dfrac{\pi}{4}$，至少有两个内角不小于 $\dfrac{\pi}{4}$。
 
-（v）$\triangle ABC$ 是锐角三角形的充要条件是，它的任意两角之和大于第三角。从而有，在 $\triangle ABC$ 中，
-\begin{gather*}
-A < \frac{\pi}{2},\quad B < \frac{\pi}{2},\quad C < \frac{\pi}{2} \Leftrightarrow A+B > C, \\
-B+C > A,\quad C+A > B.
-\end{gather*}
-
-\textbf{证明}\quad “$\Rightarrow$”：如果 $A+B \leqslant C$，那么 $\pi = A+B+C \leqslant 2C$，
+（v）$\triangle ABC$ 是锐角三角形的充要条件是，它的任意两角之和大于第三角。从而有，在 $\triangle ABC$ 中，\[
+\begin{aligned}
+A < \frac{\pi}{2},\quad B < \frac{\pi}{2},\quad C < \frac{\pi}{2} \Leftrightarrow A+B > C,\\B+C > A,\quad C+A > B.
+\end{aligned}
+\]\textbf{证明}\quad “$\Rightarrow$”：如果 $A+B \leqslant C$，那么 $\pi = A+B+C \leqslant 2C$，
 \[ C \geqslant \frac{\pi}{2}, \]
 这与已知矛盾。
 \[ \therefore\quad A+B > C. \]
@@ -588,12 +566,11 @@ B+C > A,\quad C+A > B.
 \textbf{[例 15]}\quad 求证，在锐角 $\triangle ABC$ 中，
 \[ \cos A + \cos B + \cos C < \sin A + \sin B + \sin C. \]
 
-\textbf{证明}\quad
-\begin{gather*}
-\because\quad A < \frac{\pi}{2}, \\
-\therefore\quad B+C \geqslant \frac{\pi}{2},\qquad \therefore\quad B \geqslant \frac{\pi}{2}-C.
-\end{gather*}
-由于 $\sin x$ 在 $\left(0,\ \dfrac{\pi}{2}\right)$ 上是增函数，所以有
+\textbf{证明}\quad\[
+\begin{aligned}
+\because\quad A < \frac{\pi}{2},\\\therefore\quad B+C \geqslant \frac{\pi}{2},\qquad \therefore\quad B \geqslant \frac{\pi}{2}-C.
+\end{aligned}
+\]由于 $\sin x$ 在 $\left(0,\ \dfrac{\pi}{2}\right)$ 上是增函数，所以有
 \[ \sin B > \sin\left(\frac{\pi}{2}-C\right) = \cos C, \]
 同理 $\sin C > \cos A$，$\sin A > \cos B$。
 三式相加得证。

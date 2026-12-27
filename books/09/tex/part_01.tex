@@ -67,18 +67,15 @@ S_{AHIB} &= S_{AHKJ} + S_{BJKI}\\
 这条定理的证明方法极多，其最简单的证明，寥寥数字即可完成。设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，依题设条件 $c^2 = a^2 + b^2$，由余弦定理
 \[c^2 = a^2 + b^2 - 2ab\cos C,\]
 于是
-\[\begin{gathered}
-2ab\cos C = 0,\\
-\cos C = 0 \quad (0 < C < 180^\circ)
-\end{gathered}\]
+\[
+\begin{aligned}
+2ab\cos C & = 0,\\\cos C & = 0 \quad (0 < C < 180^\circ)
+\end{aligned}
+\]
 所以 $\angle C$ 是直角。
 
 有人会怀疑，这个证明方法行吗？是否有“循环论证”的弊病。1979 年的全国高考数学试题中，有一道题是证明勾股定理。当时有不少考生对这道题的证明都犯了循环论证的错误：有的直接用余弦定理；有的用了解析几何中两点距离公式；还有的用三角恒等式 $\sin^2\alpha + \cos^2\alpha = 1$。他们都忘记了余弦定理、距离公式及上述三角恒等式的证明和推导都是来自勾股定理，也就是说，使用了下面的推导顺序：
-\[\text{勾股定理} \Rightarrow \left\{\begin{array}{l}
-\text{余弦定理}\\
-\text{距离公式}\\
-\sin^2\alpha + \cos^2\alpha = 1
-\end{array}\right. \Rightarrow \text{勾股定理}.\]
+\[\text{勾股定理} \Rightarrow \zxswcases{$\text{余弦定理}$\\$\text{距离公式}$\\$\sin^2\alpha + \cos^2\alpha$ & $= 1$}\Rightarrow \text{勾股定理}.\]
 
 这就出现了循环论证的错误。
 
@@ -161,21 +158,20 @@ b + c - a &= a + b + c - 2a = 2(p - a).
 又 $CD = CP,\ AC = BC$，
 \[\therefore \triangle ACP \cong \triangle BCD.\]
 于是 $BD = AP = 5$，再作 $BE \perp CP$。
-\[\begin{gathered}
-\because \triangle BPD \text{ 的边长为 } 3, 4, 5,\\
-\therefore \angle BPD = 90^\circ,\\
-\angle BPE = 180^\circ - 90^\circ - 60^\circ = 30^\circ,\\
-BE = \frac{1}{2}BP = 2.\\
-\therefore PE = \sqrt{BP^2 - BE^2} = \sqrt{4^2 - 2^2} = 2\sqrt{3}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\because \triangle BPD \text{ 的边长为 } 3, 4, 5,\\\therefore \angle BPD & = 90^\circ,\\\angle BPE & = 180^\circ - 90^\circ - 60^\circ = 30^\circ,\\BE & = \frac{1}{2}BP = 2.\\\therefore PE & = \sqrt{BP^2 - BE^2} = \sqrt{4^2 - 2^2} = 2\sqrt{3}.
+\end{aligned}
+\]
 
 \zxswfig{0.26}{tikz/part_01_s005}{图 6}
 
 在直角 $\triangle BEC$ 中，
-\[\begin{gathered}
-BC^2 = BE^2 + EC^2 = 2^2 + (3 + 2\sqrt{3})^2 = 25 + 12\sqrt{3},\\
-\therefore BC = \sqrt{25 + 12\sqrt{3}} \approx 6.77.
-\end{gathered}\]
+\[
+\begin{aligned}
+BC^2 & = BE^2 + EC^2 = 2^2 + (3 + 2\sqrt{3})^2 = 25 + 12\sqrt{3},\\\therefore BC & = \sqrt{25 + 12\sqrt{3}} \approx 6.77.
+\end{aligned}
+\]
 
 \textbf{[例 2]}\quad 设 $M$ 为 $\triangle ABC$ 内任一点，$MD \perp AB, ME \perp BC$，$MF \perp CA$，又 $BD = BE, CE = CF$（图 7）。求证 $AD = AF$。
 
@@ -377,11 +373,7 @@ S_{\triangle ACD'} &= S_{\triangle ACD} \cdot \cos(b, d) = b \cdot \cos(b, d),
 \[a\cos(a, d) + b\cos(b, d) + c\cos(c, d) = d.\tag{1}\]
 
 （请读者自己考虑，当 $D'$ 位于 $\triangle ABC$ 外或其边上时，上面这个关系仍然成立）。同理有下面三个等式
-\[\left\{\begin{aligned}
-b\cos(b, a) + c\cos(c, a) + d\cos(d, a) &= a,\\
-c\cos(c, b) + d\cos(d, b) + a\cos(a, b) &= b,\\
-d\cos(d, c) + a\cos(a, c) + b\cos(b, c) &= c.
-\end{aligned}\right.\]
+\[\zxswcases{$b\cos(b, a) + c\cos(c, a) + d\cos(d, a)$ & $= a,$\\$c\cos(c, b) + d\cos(d, b) + a\cos(a, b)$ & $= b,$\\$d\cos(d, c) + a\cos(a, c) + b\cos(b, c)$ & $= c.$}\]
 
 从这三个式子分别得
 \[\begin{aligned}

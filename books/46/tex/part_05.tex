@@ -67,17 +67,15 @@ $\binom{p}{j}$ 就是等式右边的这样一个整数。这个分式的分子�
 \[ 1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{h}}<2\sqrt{h}, \]
 我们要证明
 \[
-\begin{gathered}
-1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{h}}+\frac{1}{\sqrt{h+1}}\\
-<2\sqrt{h+1}.
-\end{gathered}
+\begin{aligned}
+1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{h}}+\frac{1}{\sqrt{h+1}}\\<2\sqrt{h+1}.
+\end{aligned}
 \]
 这个不等式成立吗？利用归纳法假设，可以写出
 \[
-\begin{gathered}
-\left(1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{h}}\right)+\frac{1}{\sqrt{h+1}}\\
-<2\sqrt{h}+\frac{1}{\sqrt{h+1}}.
-\end{gathered}
+\begin{aligned}
+\left(1+\frac{1}{\sqrt{2}}+\frac{1}{\sqrt{3}}+\cdots+\frac{1}{\sqrt{h}}\right)+\frac{1}{\sqrt{h+1}}\\<2\sqrt{h}+\frac{1}{\sqrt{h+1}}.
+\end{aligned}
 \]
 所以只要能证明下面的不等式成立，命题就得证了：
 \[ 2\sqrt{h}+\frac{1}{\sqrt{h+1}}<2\sqrt{h+1}. \]
@@ -115,10 +113,9 @@ $\binom{p}{j}$ 就是等式右边的这样一个整数。这个分式的分子�
 \]
 把它们的和记为 $S_n$。写成两种形式：
 \[
-\begin{gathered}
-S_n=1+3+5+\cdots+(2n-3)+(2n-1),\\
-S_n=(2n-1)+(2n-3)+(2n-5)+\cdots+3+1,
-\end{gathered}
+\begin{aligned}
+S_n & =1+3+5+\cdots+(2n-3)+(2n-1),\\S_n & =(2n-1)+(2n-3)+(2n-5)+\cdots+3+1,
+\end{aligned}
 \]
 相加即得
 \[
@@ -250,24 +247,17 @@ P(s)-P(0)&=(s^n+a_1s^{n-1}+\cdots+a_{n-1}s+a_n)-a_n\\
 
 考虑含两个未知量 $x$ 和 $y$ 的方程组
 \[
-\begin{cases}
-x+\sin^2(xy)+\cos^3y=0,\\
-y+\sin^3(x^2+y^2)+\cos^5(x+y)=0.
-\end{cases}
+\zxswcases{$x+\sin^2(xy)+\cos^3y$ & $=0,$\\$y+\sin^3(x^2+y^2)+\cos^5(x+y)$ & $=0.$}
 \]
 我们的问题是：这个方程组是否有解？为便于研究，先把方程组改写成下面的形式：
 \[
-\begin{cases}
-x=-\sin^2(xy)-\cos^3y,\\
-y=-\sin^3(x^2+y^2)-\cos^5(x+y).
-\end{cases}
+\zxswcases{$x$ & $=-\sin^2(xy)-\cos^3y,$\\$y$ & $=-\sin^3(x^2+y^2)-\cos^5(x+y).$}
 \]
 方程组有解就意味着，在笛卡儿坐标平面上存在一点 $(x,y)$，使得 $x$ 和 $y$ 这两个数经过等式右边的运算，亦即在经过
 \[
-\begin{gathered}
--\sin^2(xy)-\cos^3y,\\
--\sin^3(x^2+y^2)-\cos^5(x+y)
-\end{gathered}
+\begin{aligned}
+-\sin^2(xy)-\cos^3y,\\-\sin^3(x^2+y^2)-\cos^5(x+y)
+\end{aligned}
 \]
 的运算后，分别就等于 $x$ 和 $y$ 的值。而这两个运算又可以理解成一个变换，即把平面上的每点 $P=(x,y)$ 变换成
 \[ T(P)=\left(-\sin^2(xy)-\cos^3y,\ -\sin^3(x^2+y^2)-\cos^5(x+y)\right). \]

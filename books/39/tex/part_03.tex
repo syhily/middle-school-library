@@ -5,18 +5,22 @@
 
 不妨假设初始时（$t=0$），人造卫星位于降交点（卫星轨道与地球赤道平面交于两点，在轨道降段的交点就叫做降交点，见第 15 页），这时经度设为 $\sigma_0$，纬度为零，且设这时卫星在其轨道平面内的转角 $\theta=0$（即轨道平面内极轴通过降交点），而经过时间 $t$ 后，卫星轨道平面内矢径（地球中心到卫星的联线）的转角为 $\theta$，那末，这时人造卫星的经度 $\sigma$ 和纬度 $\varphi$ 将由下式给出：
 \[ \varphi = -\operatorname{arc\,sin}(\sin A\cdot\sin\theta), \tag{8$\cdot$1} \]
-\[ \begin{aligned} \sigma =\ &\sigma_0 - \omega t + \operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \begin{cases} 0^\circ, & -90^\circ < \theta < 90^\circ, \\ 180^\circ, & 90^\circ < \theta < 270^\circ. \end{cases} \end{aligned} \tag{8$\cdot$2} \]
+\[ \begin{aligned} \sigma =\ &\sigma_0 - \omega t + \operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \zxswcases{$0^\circ,$ & $-90^\circ < \theta < 90^\circ,$\\$180^\circ,$ & $90^\circ < \theta < 270^\circ.$} \end{aligned} \tag{8$\cdot$2} \]
 其中，$A$ 为卫星轨道平面与地球赤道平面的交角，$\omega$ 为地球自转角速度，$\sigma_0$ 为降交点的经度。公式（8·1）和（8·2）给出了卫星的经纬度依赖于轨道平面内的转角 $\theta$ 及时间 $t$ 的表达式。下面先说明公式（8·1）和（8·2）的导出，然后举例说明应用。
 
 \zxswfig{0.60}{tikz/part_03_s021}{图~8·1 轨道平面与直角坐标系}
 
 先不考虑地球自转这个因素。如图~8·1，轨道平面与地球表面的交线是一个大圆，卫星的星下点就在这个圆上运动，设它从初始时刻的 $P$ 点即降交点，经过时间 $t$ 运动到 $Q$ 点，$\angle POQ = \theta$，弧 $\overset{\frown}{PQ}$ 就是假想地球不自转时卫星的星下点的运动轨迹。设 $Q$ 点的经度为 $\sigma_1$、纬度为 $\varphi_1$，我们要设法求出 $\sigma_1$、$\varphi_1$ 的表示式。
 
-以地球中心 $O$ 为坐标原点建立直角坐标系 $O\text{-}xyz$，使 $Oz$ 轴指向北极，$Ox$ 轴通过赤道上 $P$ 点，$Oy$ 轴与 $Ox$ 轴、$Oz$ 轴相垂直。过 $Q$ 点作 $QQ_1$ 平行于 $Ox$ 轴，与 $O\text{-}yz$ 平面交于 $Q_1$，$OQ_1 = R\sin\theta$，这样进一步可求出 $OQ$ 在 $Ox$、$Oy$、$Oz$ 各个轴上的投影，因此在已知 $A$、$\theta$ 后，$Q$ 点在座标系 $O\text{-}xyz$ 中的坐标为
-\begin{gather*} x_Q = R\cos\theta, \\ y_Q = R\sin\theta\cos A, \\ z_Q = -R\sin\theta\sin A. \end{gather*}
-另一方面，根据第七节中经纬度与直角坐标之间的换算关系，可得另一种表达式：
-\begin{gather*} x_Q = R\cos\varphi_1\cos(\sigma_1 - \sigma_0), \\ y_Q = R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \\ z_Q = R\sin\varphi_1. \end{gather*}
-这两种直角坐标表达式代表同一个点，应该是一致的，因此可得：
+以地球中心 $O$ 为坐标原点建立直角坐标系 $O\text{-}xyz$，使 $Oz$ 轴指向北极，$Ox$ 轴通过赤道上 $P$ 点，$Oy$ 轴与 $Ox$ 轴、$Oz$ 轴相垂直。过 $Q$ 点作 $QQ_1$ 平行于 $Ox$ 轴，与 $O\text{-}yz$ 平面交于 $Q_1$，$OQ_1 = R\sin\theta$，这样进一步可求出 $OQ$ 在 $Ox$、$Oy$、$Oz$ 各个轴上的投影，因此在已知 $A$、$\theta$ 后，$Q$ 点在座标系 $O\text{-}xyz$ 中的坐标为\[
+\begin{aligned}
+x_Q & = R\cos\theta,\\y_Q & = R\sin\theta\cos A,\\z_Q & = -R\sin\theta\sin A.
+\end{aligned}
+\]另一方面，根据第七节中经纬度与直角坐标之间的换算关系，可得另一种表达式：\[
+\begin{aligned}
+x_Q & = R\cos\varphi_1\cos(\sigma_1 - \sigma_0),\\y_Q & = R\cos\varphi_1\sin(\sigma_1 - \sigma_0),\\z_Q & = R\sin\varphi_1.
+\end{aligned}
+\]这两种直角坐标表达式代表同一个点，应该是一致的，因此可得：
 \begin{align}
 R\cos\theta &= R\cos\varphi_1\cos(\sigma_1 - \sigma_0), \tag{8$\cdot$3} \\
 R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
@@ -29,7 +33,7 @@ R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
 将（8·4）式的两边除以（8·3）式的两边可得
 \[ \tg(\sigma_1 - \sigma_0) = \cos A\cdot\tg\theta. \]
 由此式并考虑到 $\sigma_1 - \sigma_0$ 与 $\theta$ 所在的象限是一致的（对正方向卫星适用），可得
-\[ \begin{aligned} \sigma_1 - \sigma_0 =\ &\operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \begin{cases} 0^\circ, & \text{当 } -90^\circ < \theta < 90^\circ \text{（卫星在降段）}, \\ 180^\circ, & \text{当 } 90^\circ < \theta < 270^\circ \text{（卫星在升段）}. \end{cases} \end{aligned} \tag{8$\cdot$7} \]
+\[ \begin{aligned} \sigma_1 - \sigma_0 =\ &\operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \zxswcases{$0^\circ,$ & $\text{当 } -90^\circ < \theta < 90^\circ \text{（卫星在降段）},$\\$180^\circ,$ & $\text{当 } 90^\circ < \theta < 270^\circ \text{（卫星在升段）}.$} \end{aligned} \tag{8$\cdot$7} \]
 在上式右端加上 $0$ 或 $180^\circ$ 是由于 $\operatorname{arc\,tg}$ 取主值（其范围是 $-90^\circ$ 到 $90^\circ$）。
 
 现在再补充考虑地球自转这个因素。在时间 $t$，卫星的经度记为 $\sigma$，纬度记为 $\varphi$，如图~8·2，这时卫星的星下点将不是 $Q$ 点，而是 $Q$ 点以西的 $W$ 点；该 $W$ 点的纬度和 $Q$ 点的纬度相同，但 $W$ 点的经度要比 $Q$ 点的经度减少 $\omega t$（$\omega$ 为地球自转的角速度）。所以卫星的经纬度 $\sigma$、$\varphi$ 与 $\sigma_1$、$\varphi_1$ 的关系如下：
@@ -55,15 +59,19 @@ R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
 
 \textbf{[例2]}\quad 根据 1970 年 4 月 29 日《人民日报》报道，当天 19 时 34 分，我国第一颗人造地球卫星从西北往东南方向（降段）飞经青岛上空。问经过一个周期 $\tau = 114$ 分钟后，即 21 时 28 分，卫星在何处上空？
 
-\textbf{解}\quad 从普通地图上可以查得青岛的经纬度（近似值）为：
-\begin{gather*} \varphi = 36.1^\circ, \\ \sigma = 120.4^\circ. \end{gather*}
-如图~8·3，在轨道平面内看来，卫星从地面 $Q$ 点的上空出发，运行一个周期 $\tau$ 后仍然飞至空中同一位置，然而由于地球的自转，卫星的星下点却不再回到 $Q$ 点，而是 $Q$ 点以西的 $W$ 点。该 $W$ 点的纬度与 $Q$ 点的纬度相同，而 $W$ 点经度的数值要比 $Q$ 点减少 $\omega\tau$，其中 $\omega$ 为地球的自转角速度，即 $\omega = 0.25069$ 度/分，$\tau$ 为卫星的周期即 $\tau = 114.031$ 分（第 32 页），代入计算后可得
+\textbf{解}\quad 从普通地图上可以查得青岛的经纬度（近似值）为：\[
+\begin{aligned}
+\varphi & = 36.1^\circ,\\\sigma & = 120.4^\circ.
+\end{aligned}
+\]如图~8·3，在轨道平面内看来，卫星从地面 $Q$ 点的上空出发，运行一个周期 $\tau$ 后仍然飞至空中同一位置，然而由于地球的自转，卫星的星下点却不再回到 $Q$ 点，而是 $Q$ 点以西的 $W$ 点。该 $W$ 点的纬度与 $Q$ 点的纬度相同，而 $W$ 点经度的数值要比 $Q$ 点减少 $\omega\tau$，其中 $\omega$ 为地球的自转角速度，即 $\omega = 0.25069$ 度/分，$\tau$ 为卫星的周期即 $\tau = 114.031$ 分（第 32 页），代入计算后可得
 
 \zxswfig{0.36}{tikz/part_03_s023}{图~8·3 卫星的位置}
 \[ \omega\tau = 28.5864^\circ, \]
-故在 21 时 28 分卫星的纬度 $\bar{\varphi}$ 与经度 $\bar{\sigma}$ 如下：
-\begin{gather*} \bar{\varphi} = \varphi = 36.1^\circ, \\ \bar{\sigma} = \sigma - \omega\tau = 91.8^\circ. \end{gather*}
-查地图可知，这时，卫星所处的位置在乌鲁木齐与拉萨之间某地的上空。
+故在 21 时 28 分卫星的纬度 $\bar{\varphi}$ 与经度 $\bar{\sigma}$ 如下：\[
+\begin{aligned}
+\bar{\varphi} & = \varphi = 36.1^\circ,\\\bar{\sigma} & = \sigma - \omega\tau = 91.8^\circ.
+\end{aligned}
+\]查地图可知，这时，卫星所处的位置在乌鲁木齐与拉萨之间某地的上空。
 
 \textbf{[例3]}\quad 已知我国第一颗人造地球卫星在 1970 年 4 月 29 日 19 时 43.8 分，从西北往东南方向飞过赤道某地 $P$ 点的上空（降交点），它恰为近地点（见本节末的说明），其经度约为 $\sigma_0 = 134.6^\circ$，问在轨道平面内转过角度 $\theta = 37.15^\circ$ 后，是什么时间？处于何地上空？
 
@@ -79,9 +87,11 @@ R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
 
 \textbf{解}\quad 青岛的纬度约为 $\varphi = 36.1^\circ$，经度约为 $\sigma = 120.4^\circ$，根据公式（8·1）和（8·2），本题就是要在已知 $\varphi$、$\sigma$ 的情况下反过来确定 $\theta$，$t$ 和 $\sigma_0$。
 
-先根据（8·1）式，可得
-\begin{gather*} 36.1^\circ = -\operatorname{arc\,sin}(\sin 68.5^\circ\cdot\sin\theta), \\ \therefore\ \sin\theta = -\frac{\sin 36.1^\circ}{\sin 68.5^\circ} = -0.6333, \end{gather*}
-于是可得轨道平面内从近地点到青岛上空的转角为
+先根据（8·1）式，可得\[
+\begin{aligned}
+36.1^\circ & = -\operatorname{arc\,sin}(\sin 68.5^\circ\cdot\sin\theta),\\\therefore\ \sin\theta & = -\frac{\sin 36.1^\circ}{\sin 68.5^\circ} = -0.6333,
+\end{aligned}
+\]于是可得轨道平面内从近地点到青岛上空的转角为
 \[ \theta = -39.3^\circ. \]
 在第六节的时间关于转角的表达式中以 $\theta = -39.3^\circ$ 代入，可得青岛相对于近地点的时间为
 \[ \begin{aligned} t = t(\theta) =\ &36.2972\operatorname{arc\,tg}\left(0.8821\tg\frac{\theta}{2}\right) \\ &- 2.2481\cdot\frac{\sin\theta}{1 + 0.12485\cos\theta} = -9.77\ \text{分}, \end{aligned} \]
@@ -127,11 +137,15 @@ R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
 
 \zxswsub{2。计算有关参数}
 
-根据前面几节例题的计算结果，有椭圆轨道参数：
-\begin{gather*} e = \frac{h_2 - h_1}{2R_1 + h_1 + h_2} = 0.12485, \\ p = (R_1 + h_1)(1 + e) = 7668\ \text{千米}; \end{gather*}
-椭圆轨道上转角关于时间的近似公式中的有关参数：
-\begin{gather*} b_1 = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2} = 0.0551, \\ b_2 = 2e(1 - e^2)^{3/2} = 0.2439. \end{gather*}
-卫星经纬度公式中的有关参数（根据卫星在青岛上空的已知条件算得）：
+根据前面几节例题的计算结果，有椭圆轨道参数：\[
+\begin{aligned}
+e & = \frac{h_2 - h_1}{2R_1 + h_1 + h_2} = 0.12485,\\p & = (R_1 + h_1)(1 + e) = 7668\ \text{千米};
+\end{aligned}
+\]椭圆轨道上转角关于时间的近似公式中的有关参数：\[
+\begin{aligned}
+b_1 & = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2} = 0.0551,\\b_2 & = 2e(1 - e^2)^{3/2} = 0.2439.
+\end{aligned}
+\]卫星经纬度公式中的有关参数（根据卫星在青岛上空的已知条件算得）：
 
 设 $t = 0$ 时，卫星处于降交点，现即近地点（见上一节的说明），其经度为 $\sigma_0 = 134.6^\circ$。
 
@@ -140,7 +154,7 @@ R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
 转角关于时间的近似公式：
 \[ \theta = b_1 t + b_2\sin(b_1 t). \]
 卫星经纬度公式：
-\begin{gather*} \varphi = \varphi(\theta) = -\operatorname{arc\,sin}(\sin A\cdot\sin\theta), \\ \begin{aligned} \sigma = \sigma(\theta, t) =\ &\sigma_0 - \omega t + \operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \begin{cases} 0, & -90^\circ < \theta < 90^\circ, \\ 180^\circ, & 90^\circ < \theta < 270^\circ, \\ 360^\circ, & 270^\circ < \theta < 450^\circ, \\ 540^\circ, & 450^\circ < \theta < 630^\circ, \\ 720^\circ, & 630^\circ < \theta < 720^\circ, \end{cases} \end{aligned} \end{gather*}
+\begin{gather*} \varphi = \varphi(\theta) = -\operatorname{arc\,sin}(\sin A\cdot\sin\theta), \\ \begin{aligned} \sigma = \sigma(\theta, t) =\ &\sigma_0 - \omega t + \operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \zxswcases{$0,$ & $-90^\circ < \theta < 90^\circ,$\\$180^\circ,$ & $90^\circ < \theta < 270^\circ,$\\$360^\circ,$ & $270^\circ < \theta < 450^\circ,$\\$540^\circ,$ & $450^\circ < \theta < 630^\circ,$\\$720^\circ,$ & $630^\circ < \theta < 720^\circ,$} \end{aligned} \end{gather*}
 以上公式中的 $\theta$ 为卫星在轨道平面内相对于降交点（现即近地点）的转角，$t$ 为相对于近地点（现即降交点）的时间。
 
 \zxswsub{4。计算步骤与结果}
@@ -204,13 +218,13 @@ $t_0$(时:分) & $\theta$(度) & $\varphi$(度) & $\sigma$(度) & $t_0$(时:分)
 \zxswsub{2。如何估算从降交点到近地点的转角 $\theta_0$？}
 
 假设已知人造卫星在时刻 $t_i$（$i = 1, 2, 3$）的纬度为 $\varphi_i$（$i = 1, 2, 3$），先利用纬度公式可以算得相对于降交点的转角分别为 $\theta_i$（$i = 1, 2, 3$），那末可以用下列公式来估算 $\theta_0$\footnote{原书（10·3）式两式右端分母中的指数分别误植为 $1/1$ 和 $3/2$，现据上下文及计算校订为 $1/2$。}：
-\[ \begin{cases} \cos\theta_0 = \xi/(\xi^2 + \eta^2)^{1/2}, \\ \sin\theta_0 = \eta/(\xi^2 + \eta^2)^{1/2}. \end{cases} \tag{10$\cdot$3} \]
-其中
-\begin{gather*}
-\begin{cases} \xi = (\cos\theta_1 - \cos\theta_3)\cdot\alpha + (\cos\theta_2 - \cos\theta_1)\cdot\beta, \\ \eta = (\sin\theta_1 - \sin\theta_3)\cdot\alpha + (\sin\theta_2 - \sin\theta_1)\cdot\beta, \end{cases} \tag{10$\cdot$4} \\[6pt]
-\begin{cases} \alpha = \dfrac{\theta_2 - \theta_1}{(1 - e^2)^{3/2}} - \dfrac{\mu^{1/2}}{p^{3/2}}(t_2 - t_1), \\[6pt] \beta = \dfrac{\theta_3 - \theta_1}{(1 - e^2)^{3/2}} - \dfrac{\mu^{1/2}}{p^{3/2}}(t_3 - t_1). \end{cases} \tag{10$\cdot$5}
-\end{gather*}
-一般地，对已给的三个点总可调整为 $t_1 < t_2 < t_3 < t_1 + \tau$，其中 $\tau$ 为周期. 当这三个点在轨道上的位置比较分散时，上述估算 $\theta_0$ 的公式可收到较好的效果. 这里，偏心率 $e$ 应当是小量，但不能为零，因为 $e = 0$ 时，近地点的位置随便选为哪一点均可. 另外，当有更多的已知点时，所得的 $\theta_0$ 还可适当地取平均.
+\[ \zxswcases{$\cos\theta_0$ & $= \xi/(\xi^2 + \eta^2)^{1/2},$\\$\sin\theta_0$ & $= \eta/(\xi^2 + \eta^2)^{1/2}.$} \tag{10$\cdot$3} \]
+其中\[
+\zxswcases{$\xi$ & $= (\cos\theta_1 - \cos\theta_3)\cdot\alpha + (\cos\theta_2 - \cos\theta_1)\cdot\beta,$\\$\eta$ & $= (\sin\theta_1 - \sin\theta_3)\cdot\alpha + (\sin\theta_2 - \sin\theta_1)\cdot\beta,$}\qquad (10\cdot4)
+\]
+\[
+\zxswcases{$\alpha$ & $= \dfrac{\theta_2 - \theta_1}{(1 - e^2)^{3/2}} - \dfrac{\mu^{1/2}}{p^{3/2}}(t_2 - t_1),$\\$\beta$ & $= \dfrac{\theta_3 - \theta_1}{(1 - e^2)^{3/2}} - \dfrac{\mu^{1/2}}{p^{3/2}}(t_3 - t_1).$}\qquad (10\cdot5)
+\]一般地，对已给的三个点总可调整为 $t_1 < t_2 < t_3 < t_1 + \tau$，其中 $\tau$ 为周期. 当这三个点在轨道上的位置比较分散时，上述估算 $\theta_0$ 的公式可收到较好的效果. 这里，偏心率 $e$ 应当是小量，但不能为零，因为 $e = 0$ 时，近地点的位置随便选为哪一点均可. 另外，当有更多的已知点时，所得的 $\theta_0$ 还可适当地取平均.
 
 下面对上述估算公式作一推导，并举一例. 由于上述公式只用到时间之差，所以在推导公式时不妨认为 $t_i$ 便是相对于近地点的时间，因此，由（10·1）式我们有
 \[ \begin{aligned} t_i =\ &\frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{1}{(1 - e^2)^{3/2}}(\theta_i - \theta_0) \\ &- 2\frac{p^{3/2}e}{\mu^{1/2}}\sin(\theta_i - \theta_0), \quad (i = 1, 2, 3) \end{aligned} \tag{10$\cdot$6} \]
@@ -219,7 +233,7 @@ $t_0$(时:分) & $\theta$(度) & $\varphi$(度) & $\sigma$(度) & $t_0$(时:分)
 其中 $\alpha$ 见（10·5）式，详细过程从略。类似地有
 \[ \begin{aligned} 2e(\sin\theta_3 - \sin\theta_1)\cos\theta_0 - 2e(\cos\theta_3 - \cos\theta_1) \\ \cdot\sin\theta_0 = \beta. \end{aligned} \tag{10$\cdot$8} \]
 其中 $\beta$ 的表达式见（10·5）式\footnote{原书（10·8）式第二项括号内 $\cos\theta_3$ 误植为 $\cos\theta_2$，现校订为 $\cos\theta_3$。}。由于有关数据（$t_i$，$\varphi_i$）均由观测或新闻报道中得到，（10·7）或（10·8）式均可能有比较明显的误差，所以我们宁愿从（10·7）和（10·8）两个方程一起去解出 $\cos\theta_0$ 与 $\sin\theta_0$，而不是从一个方程中去确定 $\theta_0$。由于（10·4）式中已引入 $\xi$ 与 $\eta$，我们从（10·7）与（10·8）式用线性方程组的行列式解法即可得到
-\[ \begin{cases} \cos\theta_0 = \lambda\xi, \\ \sin\theta_0 = \lambda\eta. \end{cases} \tag{10$\cdot$9} \]
+\[ \zxswcases{$\cos\theta_0$ & $= \lambda\xi,$\\$\sin\theta_0$ & $= \lambda\eta.$} \tag{10$\cdot$9} \]
 其中正因子 $\lambda$ 的形式从略。由于可能有误差，致使（10·9）式中的两个式子不一定相容，即也许不能严格地成立 $(\lambda\xi)^2 + (\lambda\eta)^2 = 1$。所以为了稳妥起见，我们把问题的提法改为如下的形式：求 $\theta_0$，使
 \[ (\cos\theta_0 - \lambda\xi)^2 + (\sin\theta_0 - \lambda\eta)^2 = \text{极小}, \tag{10$\cdot$10} \]
 上式左端恰为 $1 + (\lambda\xi)^2 + (\lambda\eta)^2 - 2\lambda(\xi\cos\theta_0 + \eta\sin\theta_0)$，因此也就是要求
@@ -245,9 +259,11 @@ $t_0$(时:分) & $\theta$(度) & $\varphi$(度) & $\sigma$(度) & $t_0$(时:分)
 \Delta\sigma_0 &= -10.00\left(\frac{R_1}{a}\right)^{7/2}\cos A\ \text{度/天}, \tag{10$\cdot$13} \\
 \Delta\theta_0 &= 5.00\left(\frac{R_1}{a}\right)^{7/2}(5\cos^2 A - 1)\text{度/天}, \tag{10$\cdot$14}
 \end{align}
-其中 $R_1 = 6378$ 公里，表示地球赤道半径；$a$ 表示卫星轨道的半长轴，$A$ 为轨道平面与赤道平面的夹角。以上公式参见紫金山天文台编《人造卫星的观测和预报》（1960 年）。对我国第一颗人造地球卫星，可算得
-\begin{gather*} \Delta\sigma_0 = -1.92\ \text{度/天}, \\ \Delta\theta_0 = -0.86\ \text{度/天}, \end{gather*}
-其中 $\Delta\sigma_0$ 取负号表示降交点是西移的，即经度减少；$\Delta\theta_0$ 取负号表示降交点至近地点在轨道平面内的转角逐渐减少。考虑椭球体的影响后，将能进行人造卫星位置几天之内的预报。可先从某时的降交点出发，加上周期的许多倍数，并利用上述摄动公式获得几天后某时刻的降交点位置及此时附近的近地点位置，其余便可与几小时预报类似地进行了。
+其中 $R_1 = 6378$ 公里，表示地球赤道半径；$a$ 表示卫星轨道的半长轴，$A$ 为轨道平面与赤道平面的夹角。以上公式参见紫金山天文台编《人造卫星的观测和预报》（1960 年）。对我国第一颗人造地球卫星，可算得\[
+\begin{aligned}
+\Delta\sigma_0 & = -1.92\ \text{度/天},\\\Delta\theta_0 & = -0.86\ \text{度/天},
+\end{aligned}
+\]其中 $\Delta\sigma_0$ 取负号表示降交点是西移的，即经度减少；$\Delta\theta_0$ 取负号表示降交点至近地点在轨道平面内的转角逐渐减少。考虑椭球体的影响后，将能进行人造卫星位置几天之内的预报。可先从某时的降交点出发，加上周期的许多倍数，并利用上述摄动公式获得几天后某时刻的降交点位置及此时附近的近地点位置，其余便可与几小时预报类似地进行了。
 
 \zxswfigpair{tikz/part_03_s025}{图~10·1 椭球体的摄动}{tikz/part_03_s026}{图~10·2 大气阻力的摄动对轨道的影响}
 

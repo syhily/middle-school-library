@@ -5,25 +5,30 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{13.5}{16.2}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) -- (4,0) -- (5.3,3) -- (1.3,3) --cycle;
-\draw[t] (0.672,1.55) -- (4.672,1.55);
-\draw[t] (3.478,3) -- (2.178,0);
-\draw[t] (4,0) -- (0.672,1.55);
-\draw[t] (2.178,0) -- (1.3,3);
-\draw[s] (2.47,1.55) arc (180:246.53:0.38);
-\node[anchor=center] at (2.33,1.21) {$\theta$};
-\node[anchor=south east] at (1.16,3.14) {$D$};
-\node[anchor=south] at (3.478,3.18) {$G$};
-\node[anchor=south west] at (5.46,3.12) {$C$};
-\node[anchor=east] at (0.452,1.55) {$E$};
-\node[anchor=west] at (4.872,1.6) {$F$};
-\node[anchor=north east] at (-0.12,-0.16) {$A$};
-\node[anchor=north] at (2.178,-0.2) {$H$};
-\node[anchor=north west] at (4.15,-0.14) {$B$};
-\draw[t,fill=white] (2.85,1.55) circle (0.045);
-\draw[t,fill=white] (2.484,0.706) circle (0.045);
-\draw[t,fill=white] (1.725,1.55) circle (0.045);
-\node[anchor=south west] at (3.01,1.75) {$O$};
-\node[anchor=center] at (2.88,0.86) {$P$};
-\node[anchor=south east] at (1.525,1.69) {$Q$};
+\draw[m] (2.5,0) -- (6.55,0) -- (4.5,3.25) -- (0.45,3.25) --cycle;
+\draw[t] (1.21,2.04) -- (5.26,2.04);
+\draw[t] (3.2,3.25) -- (5.34,0);
+\draw[t] (6.55,0) -- (1.21,2.04);
+\draw[t] (0.45,3.25) -- (5.34,0);
+\draw[d] (1.21,2.04) -- (5.34,0);
+\draw[d] (3.2,3.25) -- (2.27,2.04);
+\draw[d] (6.55,0) -- (4.0,2.04);
+\draw[d] (5.26,2.04) -- (4.93,0.62);
+\draw[d] (4.0,2.04) -- (4.93,0.62);
+\draw[s] (3.72,2.04) arc (180:303:0.3);
+\node[anchor=center] at (3.83,1.62) {$\theta$};
+\node[anchor=south east] at (0.4,3.32) {$D$};
+\node[anchor=south] at (3.2,3.32) {$G$};
+\node[anchor=south west] at (4.5,3.32) {$C$};
+\node[anchor=east] at (1.1,2.1) {$E$};
+\node[anchor=west] at (5.34,2.1) {$F$};
+\node[anchor=south east] at (2.2,2.12) {$Q$};
+\node[anchor=south west] at (4.05,2.12) {$O$};
+\node[anchor=west] at (5.0,0.62) {$P$};
+\node[anchor=north east] at (2.4,-0.16) {$A$};
+\node[anchor=north] at (5.34,-0.2) {$H$};
+\node[anchor=north west] at (6.6,-0.16) {$B$};
+\draw[t,fill=white] (2.27,2.04) circle (0.05);
+\draw[t,fill=white] (4.0,2.04) circle (0.05);
+\draw[t,fill=white] (4.93,0.62) circle (0.05);
 \end{tikzpicture}

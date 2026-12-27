@@ -234,10 +234,9 @@ R^{2}\left(1-\frac{4\Delta_{H}}{\Delta}\right)=9R^{2}\left(1-\frac{4\Delta_{G}}{
 
 \textbf{引理1}\quad 若 $\angle AOB\ne 0$，$P$ 为不在 $\angle AOB$ 的边或其反向延长线上的点。作 $PA_{1}\perp OA$ 于 $A_{1}$，$PB_{1}\perp OB$ 于 $B_{1}$，则有
 \[
-\begin{gathered}
-\angle AOP=\angle A_{1}B_{1}P,\quad \text{或}\quad \angle AOP+\angle A_{1}B_{1}P=180^{\circ}.\\
-\angle BOP=\angle B_{1}A_{1}P,\quad \text{或}\quad \angle BOP+\angle B_{1}A_{1}P=180^{\circ}.
-\end{gathered}
+\begin{aligned}
+\angle AOP & =\angle A_{1}B_{1}P,\quad \text{或}\quad \angle AOP+\angle A_{1}B_{1}P=180^{\circ}.\\\angle BOP & =\angle B_{1}A_{1}P,\quad \text{或}\quad \angle BOP+\angle B_{1}A_{1}P=180^{\circ}.
+\end{aligned}
 \]
 这从全部七种情况的图形（图 9-12）中可以看得很清楚。
 
@@ -258,10 +257,9 @@ x_{1}+y_{n-1},\ x_{2}+y_{n},\ x_{3}+y_{1},\ \cdots,\ x_{n-1}+y_{n-3},\ x_{n}+y_{
 \zxswfig{0.36}{tikz/part_09_s084}{}
 
 \[
-\begin{gathered}
-x_{1}+y_{5}=x_{2}+y_{6}=0,\\
-x_{3}+y_{1}=x_{4}+y_{2}=x_{5}+y_{3}=x_{6}+y_{4}=180^{\circ}.
-\end{gathered}
+\begin{aligned}
+x_{1}+y_{5} & =x_{2}+y_{6}=0,\\x_{3}+y_{1} & =x_{4}+y_{2}=x_{5}+y_{3}=x_{6}+y_{4}=180^{\circ}.
+\end{aligned}
 \]
 
 在一般情形下的论证，自然还有一些细节问题要处理，但孙加荣的证明启示我们：方法的革新是突破难关的重要途径。
@@ -280,13 +278,7 @@ l:\ (x-x_{0})^{2}+(y-y_{0})^{2}=(x-x_{q})^{2}+(y-y_{q})^{2},
 \]
 但同一条直线的一般方程间，对应项系数应相差一个非零常数因子 $k$：
 \[
-\left\{
-\begin{aligned}
-2(x_{q}-x_{0})&=kA,\\
-2(y_{q}-y_{0})&=kB,\\
--\left[(x_{q}^{2}-x_{0}^{2})+(y_{q}^{2}-y_{0}^{2})\right]&=kC.
-\end{aligned}
-\right.\tag{7}
+\zxswcases{$2(x_{q}-x_{0})$ & $=kA,$\\$2(y_{q}-y_{0})$ & $=kB,$\\$-\left[(x_{q}^{2}-x_{0}^{2})+(y_{q}^{2}-y_{0}^{2})\right]$ & $=kC.$}\tag{7}
 \]
 (7) 中第一式乘以 $x_{0}$，第二式乘以 $y_{0}$，同第三式相加，得
 \[
@@ -298,18 +290,8 @@ k=-\frac{4(Ax_{0}+By_{0}+C)}{A^{2}+B^{2}}=-4\sigma.
 \]
 再由 (7) 的前两式及中点坐标公式，
 \[
-\left\{
-\begin{aligned}
-x_{t}&=x_{0}-\sigma A,\\
-y_{t}&=y_{0}-\sigma B,
-\end{aligned}
-\right.\qquad
-\left\{
-\begin{aligned}
-x_{q}&=x_{0}-2\sigma A,\\
-y_{q}&=y_{0}-2\sigma B,
-\end{aligned}
-\right.\tag{8}
+\zxswcases{$x_{t}$ & $=x_{0}-\sigma A,$\\$y_{t}$ & $=y_{0}-\sigma B,$}\qquad
+\zxswcases{$x_{q}$ & $=x_{0}-2\sigma A,$\\$y_{q}$ & $=y_{0}-2\sigma B,$}\tag{8}
 \]
 其中
 \[
@@ -329,20 +311,15 @@ CA&:\quad x+5y=0.
 设垂足三角形 $\triangle DEF$ 顶点坐标为 $D(x_{1},y_{1})$、$E(x_{2},y_{2})$、$F(x_{3},y_{3})$，由 (8)，
 
 \[
-\begin{gathered}
-\begin{cases}
-x_{1}=x_{0}-\dfrac{2}{5}\left(2x_{0}+y_{0}-9\right),\\[3bp]
-y_{1}=y_{0}-\dfrac{1}{5}\left(2x_{0}+y_{0}-9\right);
-\end{cases}\\[4bp]
-\begin{cases}
-x_{2}=x_{0}-\dfrac{1}{26}\left(x_{0}+5y_{0}\right),\\[3bp]
-y_{2}=y_{0}-\dfrac{5}{26}\left(x_{0}+5y_{0}\right);
-\end{cases}\\[4bp]
-\begin{cases}
-x_{3}=x_{0}-\dfrac{1}{2}\left(x_{0}-y_{0}\right),\\[3bp]
-y_{3}=y_{0}+\dfrac{1}{2}\left(x_{0}-y_{0}\right).
-\end{cases}
-\end{gathered}
+\begin{aligned}
+\zxswcases{$x_{1}$ & $=x_{0}-\dfrac{2}{5}\left(2x_{0}+y_{0}-9\right),$\\
+$[3bp]
+y_{1}$ & $ =y_{0}-\dfrac{1}{5}\left(2x_{0}+y_{0}-9\right);$}\\[4bp]\zxswcases{$x_{2}$ & $=x_{0}-\dfrac{1}{26}\left(x_{0}+5y_{0}\right),$\\
+$[3bp]
+y_{2}$ & $ =y_{0}-\dfrac{5}{26}\left(x_{0}+5y_{0}\right);$}\\[4bp]\zxswcases{$x_{3}$ & $=x_{0}-\dfrac{1}{2}\left(x_{0}-y_{0}\right),$\\
+$[3bp]
+y_{3}$ & $ =y_{0}+\dfrac{1}{2}\left(x_{0}-y_{0}\right).$}
+\end{aligned}
 \]
 那么
 {\small
@@ -395,12 +372,7 @@ k=\frac{\left|A_{1}^{2}B_{2}B_{3}\Delta_{1}+A_{2}^{2}B_{3}B_{1}\Delta_{2}+A_{3}^
 
 先计算三个垂足 $P'(x_{1},y_{1})$、$Q'(x_{2},y_{2})$、$R'(x_{3},y_{3})$ 的坐标：
 \[
-\left\{
-\begin{aligned}
-x_{i}&=x-A_{i}\sigma_{i},\\
-y_{i}&=y-B_{i}\sigma_{i},
-\end{aligned}
-\right.
+\zxswcases{$x_{i}$ & $=x-A_{i}\sigma_{i},$\\$y_{i}$ & $=y-B_{i}\sigma_{i},$}
 \]
 其中 $\sigma_{i}=\dfrac{A_{i}x+B_{i}y+C_{i}}{A_{i}^{2}+B_{i}^{2}}$，$i=1,2,3$。
 
@@ -425,12 +397,7 @@ x-\sigma_{3}A_{3} & y-\sigma_{3}B_{3} & 1
 \]
 设 $\triangle PQR$ 顶点为 $P(x_{p},y_{p})$、$Q(x_{q},y_{q})$、$R(x_{r},y_{r})$，那么 $(x_{p},y_{p})$ 为方程组
 \[
-\left\{
-\begin{aligned}
-A_{1}x+B_{1}y+C_{1}&=0,\\
-A_{2}x+B_{2}y+C_{2}&=0
-\end{aligned}
-\right.
+\zxswcases{$A_{1}x+B_{1}y+C_{1}$ & $=0,$\\$A_{2}x+B_{2}y+C_{2}$ & $=0$}
 \]
 的解，因此 $A_{1}x_{p}+B_{1}y_{p}+C_{1}=A_{2}x_{p}+B_{2}y_{p}+C_{2}=0$，即（由公式 (8)）：
 \[
@@ -476,10 +443,9 @@ S_{M}
 \]
 其中系数
 \[
-\begin{gathered}
-A=C=A_{1}^{2}B_{2}B_{3}\Delta_{1}+A_{2}^{2}B_{3}B_{1}\Delta_{2}+A_{3}^{2}B_{1}B_{2}\Delta_{3},\\
-B=0,
-\end{gathered}
+\begin{aligned}
+A & =C=A_{1}^{2}B_{2}B_{3}\Delta_{1}+A_{2}^{2}B_{3}B_{1}\Delta_{2}+A_{3}^{2}B_{1}B_{2}\Delta_{3},\\B & =0,
+\end{aligned}
 \]
 \[
 \begin{aligned}

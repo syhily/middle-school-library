@@ -6,14 +6,16 @@
 \node[v,label=above right:{$v_1$}] (v1) at (2.8,3.7) {};
 \node[v,label=below:{$v_3$}] (v3) at (0,0) {};
 \draw[de] (v1)--node[lb,above left]{$9$} node[lb,below right]{$a_1$} (v2);
-\draw[de] (v2) to[bend left=28] node[lb,left]{$3$} (v3);
-\draw[de] (v2) to[bend right=28] node[lb,right]{$7$} (v3);
-\node[lb,left] at (-0.25,0.85) {$a_4$};
-\node[lb,right] at (0.3,0.85) {$a_5$};
+\draw[de] (v2) to[bend right=28] (v3);
+\draw[de] (v3) to[bend right=28] (v2);
+\node[lb] at (-0.62,1.3) {$3$};
+\node[lb] at (-0.62,0.92) {$a_4$};
+\node[lb] at (0.62,1.3) {$7$};
+\node[lb] at (0.62,0.92) {$a_5$};
 \end{scope}
 \begin{scope}[shift={(3.4,0)}]
 \node[v,label=below left:{$u_1$}] (u1) at (0,0) {};
 \node[v,label=above right:{$v_1$}] (v1) at (2.8,3.7) {};
-\draw[de] (u1)--node[lb,above left]{$9-7=2$} node[lb,below right]{$a_1$} (v1);
+\draw[de] (v1)--node[lb,above left]{$9-7=2$} node[lb,below right]{$a_1$} (u1);
 \end{scope}
 \end{tikzpicture}

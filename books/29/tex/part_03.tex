@@ -54,7 +54,11 @@ $f$ & 4 & 6 & 8 & 12 & 20 \\
 解\quad 对于 $K_{5}$，$n=5$，$m=C_{5}^{2}=10$。如果是平面图，根据欧拉公式
 \[f = 2 - n + m = 7.\]
 因为 $K_{5}$ 是简单图，每个面至少有三条边，所以
-\[\begin{gathered} 3f \leqslant 2m, \\ 21 \leqslant 20, \end{gathered}\]
+\[
+\begin{aligned}
+3f \leqslant 2m,\\21 \leqslant 20,
+\end{aligned}
+\]
 矛盾。
 
 例一与例二指出 $K_{3,3}$ 及 $K_{5}$ 都不是平面图，反过来，Kuratowski 证明了一个图如果不是平面图，那么将次数为2的点收缩掉以后，它一定含有一个子图与 $K_{5}$ 或 $K_{3,3}$ 同构。这里所谓的收缩，就是把一个点 $v$ 与它相邻的点 $u$ 合并为一个点 $w$，并且使所有与 $v$ 或 $u$ 相邻的点都与 $w$ 相邻。这个定理我们就不证了。
@@ -358,7 +362,11 @@ $G$ 为一个简单的环面图（即可以在环面上实现的图），证明 
 （1）如果 $G$ 中有两个不相邻的顶点 $v$ 与 $v'$，那么添上边 $(v,v')$ 后就有哈密尔顿圈，所以在原图 $G$ 中有一条从 $v$ 到 $v'$ 的哈密尔顿链。设此链上的顶点顺次为
 \[v_{1}=v,\ v_{2},\ \cdots,\ v_{n}=v'.\]
 因为 $\deg v + \deg v' \geqslant n$，在 $v_{2}$、$v_{3}$、$\cdots$、$v_{n-1}$ 中必有一个点 $v_{k}$（$2 \leqslant k \leqslant n-1$），使得 $v_{k}$ 与 $v_{1}$ 相邻，并且 $v_{k-1}$ 与 $v_{n}$ 也相邻，否则的话，有 $\delta=\deg v$ 个点 $v_{i_{1}}$、$v_{i_{2}}$、$\cdots$、$v_{i_{\delta}}$（$2 \leqslant i_{1} < i_{2} < \cdots < i_{\delta} \leqslant n-1$）与 $v$ 相邻，而 $v_{i_{1}-1}$、$v_{i_{2}-1}$、$\cdots$、$v_{i_{\delta}-1}$ 与 $v'$ 不相邻，从而
-\[\begin{gathered} \deg v' \leqslant n - 1 - \delta < n - \delta, \\ \deg v + \deg v' < n, \end{gathered}\]
+\[
+\begin{aligned}
+\deg v' \leqslant n - 1 - \delta < n - \delta,\\\deg v + \deg v' < n,
+\end{aligned}
+\]
 这与条件矛盾。于是图 $G$ 存在一条哈密尔顿圈（图6.7）：
 \[(v_{1},\ v_{2},\ \cdots,\ v_{k-1},\ v_{n},\ v_{n-1},\ \cdots,\ v_{k},\ v_{1}).\]
 这又与反证假设矛盾。
@@ -417,7 +425,7 @@ $G$ 为一个简单的环面图（即可以在环面上实现的图），证明 
 
 7\quad 证明下图无哈密尔顿圈。
 
-\zxswfig{0.42}{tikz/part_03_s070}{（第7题图）}
+\zxswfig{0.63}{tikz/part_03_s070}{（第7题图）}
 
 8\quad 下图有哈密尔顿圈，证明任一个哈密尔顿圈如果含有边 $e$，那么这个圈一定不含边 $e'$。
 

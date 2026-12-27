@@ -51,10 +51,9 @@
 \]
 在图 33.2 中，取 $OO_{1} = OP = r$，把坐标原点平移到 $O_{1}$，得到 $P$ 点的新坐标为
 \[
-\begin{gathered}
-X = l\cos\theta + r\cos2\theta + r, \\
-Y = l\sin\theta + r\sin2\theta.
-\end{gathered}
+\begin{aligned}
+X & = l\cos\theta + r\cos2\theta + r,\\Y & = l\sin\theta + r\sin2\theta.
+\end{aligned}
 \]
 取 $O_{1}$ 为极点，$O_{1}O$ 为极轴，设 $P$ 点的极坐标为 $(\rho, \theta)$，则易证
 \[
@@ -84,12 +83,7 @@ Y = l\sin\theta + r\sin2\theta.
 \]
 令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
 \[
-\left\{
-\begin{aligned}
-x &= (R + mR)\cos mt - h\cos(t + mt), \\
-y &= (R + mR)\sin mt - h\sin(t + mt).
-\end{aligned}
-\right. \qquad (m > 0)
+\zxswcases{$x$ & $= (R + mR)\cos mt - h\cos(t + mt),$\\$y$ & $= (R + mR)\sin mt - h\sin(t + mt).$} \qquad (m > 0)
 \]
 当 $h > mR$ 时曲线为长幅外摆线，$h < mR$ 时为短幅外摆线。若 $h = mR$，则上述方程化为外摆线的方程。
 
@@ -109,12 +103,7 @@ y &= (R + mR)\sin mt - h\sin(t + mt).
 \]
 所以由 $\overrightarrow{OW} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}W}$ 可以得到点 $W$ 的坐标是
 \[
-\left\{
-\begin{aligned}
-x &= (R + mR)\cos mt + h\cos(t + mt), \\
-y &= (R + mR)\sin mt + h\sin(t + mt).
-\end{aligned}
-\right. \qquad (m > 0)
+\zxswcases{$x$ & $= (R + mR)\cos mt + h\cos(t + mt),$\\$y$ & $= (R + mR)\sin mt + h\sin(t + mt).$} \qquad (m > 0)
 \]
 
 \zxswfig{0.3}{tikz/part_03_s060}{图 34.5}
@@ -144,12 +133,7 @@ y &= (R + mR)\sin mt + h\sin(t + mt).
 \]
 令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
 \[
-\left\{
-\begin{aligned}
-x &= (R - mR)\cos mt + h\cos(t - mt), \\
-y &= (R - mR)\sin mt - h\sin(t - mt).
-\end{aligned}
-\right. \qquad (0 < m < 1)
+\zxswcases{$x$ & $= (R - mR)\cos mt + h\cos(t - mt),$\\$y$ & $= (R - mR)\sin mt - h\sin(t - mt).$} \qquad (0 < m < 1)
 \]
 这里，由于 $0 < r < R$，所以 $0 < m < 1$。当 $h > mR$ 时得到长幅内摆线，$h < mR$ 时得到短幅内摆线。若 $h = mR$，则得到内摆线。所以上述方程是内摆线族曲线的统一方程。
 
@@ -161,10 +145,9 @@ y &= (R - mR)\sin mt - h\sin(t - mt).
 
 在第 35 节中，我们刚刚导出了内摆线族曲线的参数方程
 \[
-\begin{gathered}
-x = (R - mR)\cos mt + h\cos(t - mt), \\
-y = (R - mR)\sin mt - h\sin(t - mt),
-\end{gathered}
+\begin{aligned}
+x & = (R - mR)\cos mt + h\cos(t - mt),\\y & = (R - mR)\sin mt - h\sin(t - mt),
+\end{aligned}
 \]
 并且强调其中的 $m$ 值应该在 0 与 1 之间。现在我们倒过来考虑，从上面的参数方程出发，给定了常数 $R$、$h$ 和 $m$ 之后，就可用描点法画出对应的曲线。如果我们在这方程中令 $m$ 取大于 1 的数值，结果画出的曲线会具有怎样的形状呢？
 
@@ -176,60 +159,53 @@ y = (R - mR)\sin mt - h\sin(t - mt),
 \[ m = m_{1} + 1,\quad h = mR_{1} = R_{1} + m_{1}R_{1}. \]
 将这些关系式代入上面的参数方程，得到
 \[
-\begin{gathered}
-x = -h_{1}\cos(t + m_{1}t) + (R_{1} + m_{1}R_{1})\cos(-m_{1}t), \\
-y = -h_{1}\sin(t + m_{1}t) - (R_{1} + m_{1}R_{1})\sin(-m_{1}t),
-\end{gathered}
+\begin{aligned}
+x & = -h_{1}\cos(t + m_{1}t) + (R_{1} + m_{1}R_{1})\cos(-m_{1}t),\\y & = -h_{1}\sin(t + m_{1}t) - (R_{1} + m_{1}R_{1})\sin(-m_{1}t),
+\end{aligned}
 \]
 即
 \[
-\begin{gathered}
-x = (R_{1} + m_{1}R_{1})\cos m_{1}t - h_{1}\cos(t + m_{1}t), \\
-y = (R_{1} + m_{1}R_{1})\sin m_{1}t - h_{1}\sin(t + m_{1}t),
-\end{gathered}
+\begin{aligned}
+x & = (R_{1} + m_{1}R_{1})\cos m_{1}t - h_{1}\cos(t + m_{1}t),\\y & = (R_{1} + m_{1}R_{1})\sin m_{1}t - h_{1}\sin(t + m_{1}t),
+\end{aligned}
 \]
 其中 $R_{1}$、$h_{1}$ 和 $m_{1}$ 都是正数。这正是第 34 节中导出的外摆线族曲线的方程。
 
 进而，当 $h = mR$ 时，有
 \[
-\begin{gathered}
-R_{1} = \frac{h}{m} = \frac{mR}{m} = R, \\
-h_{1} = mR - R = (m - 1)R = m_{1}R_{1},
-\end{gathered}
+\begin{aligned}
+R_{1} & = \frac{h}{m} = \frac{mR}{m} = R,\\h_{1} & = mR - R = (m - 1)R = m_{1}R_{1},
+\end{aligned}
 \]
 因而这时得到外摆线。
 
 当 $h > mR$ 时，有
 \[
-\begin{gathered}
-R_{1} = \frac{h}{m} > \frac{mR}{m} = R, \\
-h_{1} = (m - 1)R = m_{1}R < m_{1}R_{1},
-\end{gathered}
+\begin{aligned}
+R_{1} & = \frac{h}{m} > \frac{mR}{m} = R,\\h_{1} & = (m - 1)R = m_{1}R < m_{1}R_{1},
+\end{aligned}
 \]
 因而这时得到短幅外摆线。
 
 当 $h < mR$ 时，有
 \[
-\begin{gathered}
-R_{1} = \frac{h}{m} < \frac{mR}{m} = R, \\
-h_{1} = (m - 1)R = m_{1}R > m_{1}R_{1},
-\end{gathered}
+\begin{aligned}
+R_{1} & = \frac{h}{m} < \frac{mR}{m} = R,\\h_{1} & = (m - 1)R = m_{1}R > m_{1}R_{1},
+\end{aligned}
 \]
 因而这时得到长幅外摆线。
 
 由此可见，内摆线族曲线和外摆线族曲线都属于一个更大的曲线族，它们的方程可以统一写成
 \[
-\begin{gathered}
-x = (R - mR)\cos mt + h\cos(t - mt), \\
-y = (R - mR)\sin mt - h\sin(t - mt),
-\end{gathered}
+\begin{aligned}
+x & = (R - mR)\cos mt + h\cos(t - mt),\\y & = (R - mR)\sin mt - h\sin(t - mt),
+\end{aligned}
 \]
 其中 $R$、$h$、$m$ 都是正数。当 $0 < m < 1$ 时得到内摆线族曲线，$m > 1$ 时得到外摆线族曲线。当 $m = 1$ 时曲线退缩为一点 $(h, 0)$。特别，内摆线和外摆线的方程可以统一写成形式
 \[
-\begin{gathered}
-x = (R - mR)\cos mt + mR\cos(t - mt), \\
-y = (R - mR)\sin mt - mR\sin(t - mt),
-\end{gathered}
+\begin{aligned}
+x & = (R - mR)\cos mt + mR\cos(t - mt),\\y & = (R - mR)\sin mt - mR\sin(t - mt),
+\end{aligned}
 \]
 当 $0 < m < 1$ 时为内摆线，$m > 1$ 时为外摆线。
 
@@ -249,11 +225,9 @@ y = (R - mR)\sin mt - mR\sin(t - mt),
 
 如图 37.2，设圆 $O$ 的半径是 $R$，圆 $C$ 的半径是 $mR$，这里 $m > 1$。又设 $\angle NCB = t$，则从圆 $C$ 的 $\overset{\frown}{NB}$ 的长度等于圆 $O$ 的 $\overset{\frown}{NA}$ 的长度，得到
 \[
-\begin{gathered}
-\angle AON = mt, \\
-\overrightarrow{OC}\text{ 的幅角 }\alpha = mt - \pi, \\
-\overrightarrow{CM}\text{ 的幅角 }\beta = mt - t.
-\end{gathered}
+\begin{aligned}
+\angle AON & = mt,\\\overrightarrow{OC}\text{ 的幅角 }\alpha & = mt - \pi,\\\overrightarrow{CM}\text{ 的幅角 }\beta & = mt - t.
+\end{aligned}
 \]
 
 \zxswfig{0.28}{tikz/part_03_s066}{图 37.2}
@@ -269,12 +243,7 @@ y = (R - mR)\sin mt - mR\sin(t - mt),
 \]
 所以
 \[
-\left\{
-\begin{aligned}
-x &= (R - mR)\cos mt + h\cos(t - mt), \\
-y &= (R - mR)\sin mt - h\sin(t - mt).
-\end{aligned}
-\right. \qquad (m > 1)
+\zxswcases{$x$ & $= (R - mR)\cos mt + h\cos(t - mt),$\\$y$ & $= (R - mR)\sin mt - h\sin(t - mt).$} \qquad (m > 1)
 \]
 从方程的形式（与 59 页的形式一致）和条件 $m > 1$，知道所求的轨迹是外摆线族曲线。特别，当 $h = mR$，即 $M$ 点在动圆圆周上时，轨迹是外摆线（只要令 $m' = m - 1$，就可从上面的参数方程得出 44 页上的外摆线参数方程）。
 
@@ -391,10 +360,9 @@ y &= \rho\sin\theta = a\sin b\theta\sin\theta = \frac{a}{2}[\cos(b - 1)\theta - 
 \[ \angle ANM = 2\angle AOM = 2\theta. \]
 设弦 $OM$ 与半径 $NA$ 的交点为 $D$，从直角三角形 $NDM$ 得到
 \[
-\begin{gathered}
-DM = NM\sin2\theta = R\sin2\theta, \\
-\therefore\quad OM = 2DM = 2R\sin2\theta,
-\end{gathered}
+\begin{aligned}
+DM & = NM\sin2\theta = R\sin2\theta,\\\therefore\quad OM & = 2DM = 2R\sin2\theta,
+\end{aligned}
 \]
 即
 \[ \rho = 2R\sin2\theta. \]
@@ -455,10 +423,9 @@ DM = NM\sin2\theta = R\sin2\theta, \\
 \]
 所以 $M$ 点的坐标为
 \[
-\begin{gathered}
-x = l\cos m\theta + h\cos(\theta - m\theta), \\
-y = l\sin m\theta - h\sin(\theta - m\theta).
-\end{gathered}
+\begin{aligned}
+x & = l\cos m\theta + h\cos(\theta - m\theta),\\y & = l\sin m\theta - h\sin(\theta - m\theta).
+\end{aligned}
 \]
 在图 43.1 中画出的是 $m > 1$ 的情形（$\angle AOD > \angle EAM$），容易验证当 $0 < m \leqslant 1$ 时仍有同样结果。
 
@@ -472,10 +439,9 @@ y = l\sin m\theta - h\sin(\theta - m\theta).
 
 若 $m < 1$，则可令 $l = R - mR$，得
 \[
-\begin{gathered}
-x = (R - mR)\cos m\theta + h\cos(\theta - m\theta), \\
-y = (R - mR)\sin m\theta - h\sin(\theta - m\theta),
-\end{gathered}
+\begin{aligned}
+x & = (R - mR)\cos m\theta + h\cos(\theta - m\theta),\\y & = (R - mR)\sin m\theta - h\sin(\theta - m\theta),
+\end{aligned}
 \]
 式中 $R$、$h$ 为正数，$0 < m < 1$，因而轨迹为内摆线或变幅内摆线，视 $h = mR$ 或 $h \neq mR$ 而定（参考第 35 节）。
 
@@ -483,10 +449,9 @@ y = (R - mR)\sin m\theta - h\sin(\theta - m\theta),
 \[ m - 1 = m_{1},\quad l = h_{1},\quad h = R + m_{1}R, \]
 这里 $R$、$h_{1}$ 和 $m_{1}$ 都是正数，并且曲线方程化成
 \[
-\begin{gathered}
-x = h_{1}\cos(\theta + m_{1}\theta) + (R + m_{1}R)\cos m_{1}\theta, \\
-y = h_{1}\sin(\theta + m_{1}\theta) + (R + m_{1}R)\sin m_{1}\theta,
-\end{gathered}
+\begin{aligned}
+x & = h_{1}\cos(\theta + m_{1}\theta) + (R + m_{1}R)\cos m_{1}\theta,\\y & = h_{1}\sin(\theta + m_{1}\theta) + (R + m_{1}R)\sin m_{1}\theta,
+\end{aligned}
 \]
 
 % <<<PART_END>>>

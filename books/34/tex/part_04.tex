@@ -110,11 +110,11 @@ a\sin\alpha+b\cos\alpha&=\sqrt{a^{2}+b^{2}}\left(\sin\alpha\cdot\frac{a}{\sqrt{a
 \end{aligned}\]
 
 令
-\[\begin{gathered}
-\frac{a}{\sqrt{a^{2}+b^{2}}}=\cos\varphi,\quad \frac{b}{\sqrt{a^{2}+b^{2}}}=\sin\varphi,\\
-\frac{a}{\sqrt{a^{2}+b^{2}}}=\sin\varphi',\quad \frac{b}{\sqrt{a^{2}+b^{2}}}=\cos\varphi',\\
-\sqrt{a^{2}+b^{2}}=A.
-\end{gathered}\]
+\[
+\begin{aligned}
+\frac{a}{\sqrt{a^{2}+b^{2}}} & =\cos\varphi,\quad \frac{b}{\sqrt{a^{2}+b^{2}}}=\sin\varphi,\\\frac{a}{\sqrt{a^{2}+b^{2}}} & =\sin\varphi',\quad \frac{b}{\sqrt{a^{2}+b^{2}}}=\cos\varphi',\\\sqrt{a^{2}+b^{2}} & =A.
+\end{aligned}
+\]
 则
 \[\begin{aligned}
 a\sin\alpha+b\cos\alpha&=A(\sin\alpha\cos\varphi+\cos\alpha\cdot\sin\varphi)\\
@@ -238,21 +238,21 @@ a=\sin A&=\sin(B+C)=\sin B\cos C+\cos B\sin C\\
 同理可证
 \[b=c\cos A+a\cos C,\quad c=a\cos B+b\cos A.\]
 射影定理也可以写成：
-\[\begin{gathered}
-\sin A=\sin B\cos C+\sin C\cos B,\\
-\sin B=\sin C\cos A+\sin A\cos C,\\
-\sin C=\sin A\cos B+\sin B\cos A.
-\end{gathered}\]
+\[
+\begin{aligned}
+\sin A & =\sin B\cos C+\sin C\cos B,\\\sin B & =\sin C\cos A+\sin A\cos C,\\\sin C & =\sin A\cos B+\sin B\cos A.
+\end{aligned}
+\]
 由此可以看出，射影定理是加法定理的特例。
 
 第二种证法。
 
 如图 3.4 所示，不妨设 $\triangle ABC$ 的外接圆是标准圆 $S$，过 $A$ 点的直径 $AD$ 在角 $A$ 的内部，则
-\[\begin{gathered}
-|AB|=\sin C,\quad |BC|=\sin A,\\
-|CA|=\sin B,\quad |BD|=\cos C,\\
-|DC|=\cos B,\quad |AD|=1.
-\end{gathered}\]
+\[
+\begin{aligned}
+|AB| & =\sin C,\quad |BC|=\sin A,\\|CA| & =\sin B,\quad |BD|=\cos C,\\|DC| & =\cos B,\quad |AD|=1.
+\end{aligned}
+\]
 由托勒密定理，有
 \[|AD|\cdot|BC|=|AB|\cdot|DC|+|AC|\cdot|BD|,\]
 即
@@ -263,11 +263,11 @@ a=\sin A&=\sin(B+C)=\sin B\cos C+\cos B\sin C\\
 故
 \[a=b\cos C+c\cos B.\]
 如图 3.5 所示，当过 $A$ 点的直径 $AD$ 在角 $A$ 的外部时，则角 $B$、$C$ 中有且仅有一个为钝角，不妨设 $B$ 为钝角，有
-\[\begin{gathered}
-|AB|=\sin C,\quad |BC|=\sin A,\\
-|CA|=\sin B,\quad |CD|=-\cos B,\\
-|BD|=\cos C,\quad |AD|=1.
-\end{gathered}\]
+\[
+\begin{aligned}
+|AB| & =\sin C,\quad |BC|=\sin A,\\|CA| & =\sin B,\quad |CD|=-\cos B,\\|BD| & =\cos C,\quad |AD|=1.
+\end{aligned}
+\]
 由托勒密定理，有
 \[|BC|\cdot|AD|=|AC|\cdot|BD|-|AB|\cdot|CD|,\]
 即
@@ -403,10 +403,11 @@ AB^{2}&=CA^{2}+CB^{2}-2CA\cdot CB\cos\angle ACB\\
 \zxswsub{一\quad 正切定理}
 
 三角形任意两边的差与它们的和的比，等于它们所对角的差的一半的正切与和的一半的正切的比，即
-\[\begin{gathered}
-\frac{a-b}{a+b}=\frac{\tg\dfrac{A-B}{2}}{\tg\dfrac{A+B}{2}},\quad \frac{a-c}{a+c}=\frac{\tg\dfrac{A-C}{2}}{\tg\dfrac{A+C}{2}},\\
-\frac{b-c}{b+c}=\frac{\tg\dfrac{B-C}{2}}{\tg\dfrac{B+C}{2}}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\frac{a-b}{a+b} & =\frac{\tg\dfrac{A-B}{2}}{\tg\dfrac{A+B}{2}},\quad \frac{a-c}{a+c}=\frac{\tg\dfrac{A-C}{2}}{\tg\dfrac{A+C}{2}},\\\frac{b-c}{b+c} & =\frac{\tg\dfrac{B-C}{2}}{\tg\dfrac{B+C}{2}}.
+\end{aligned}
+\]
 
 证明\quad 因为
 \[a-b=\sin A-\sin B=2\sin\frac{A-B}{2}\cos\frac{A+B}{2},\]
@@ -420,12 +421,11 @@ AB^{2}&=CA^{2}+CB^{2}-2CA\cdot CB\cos\angle ACB\\
 \zxswfig{0.48}{tikz/part_04_s071}{}
 
 如图 3.10 所示，不失一般性，不妨设 $a>b$，作线段 $BD=a+b$，$BE=a-b$。则
-\[\begin{gathered}
-\angle ACD=\pi-C,\\
-\angle ADC=\angle DAC=\frac{1}{2}[\pi-(\pi-C)]=\frac{C}{2},\\
-\angle CAE=\angle CEA=\frac{1}{2}(\pi-C)=\frac{\pi}{2}-\frac{C}{2},\\
-\angle EAB=A-\frac{\pi}{2}+\frac{C}{2}=\frac{1}{2}(A-B).
-\end{gathered}\]
+\[
+\begin{aligned}
+\angle ACD & =\pi-C,\\\angle ADC & =\angle DAC=\frac{1}{2}[\pi-(\pi-C)]=\frac{C}{2},\\\angle CAE & =\angle CEA=\frac{1}{2}(\pi-C)=\frac{\pi}{2}-\frac{C}{2},\\\angle EAB & =A-\frac{\pi}{2}+\frac{C}{2}=\frac{1}{2}(A-B).
+\end{aligned}
+\]
 过 $E$ 作 $EF\parallel AD$ 交 $AB$ 于 $F$，因为 $\triangle DAE$ 和 $\triangle AEF$ 都是直角三角形，且 $\triangle DAB\sim\triangle BEF$，所以
 \[\frac{a-b}{a+b}=\frac{BE}{DB}=\frac{EF}{AD}=\frac{AE\tg\dfrac{A-B}{2}}{AE\ctg\dfrac{C}{2}}=\frac{\tg\dfrac{A-B}{2}}{\tg\dfrac{A+B}{2}}.\]
 同理可证其余两个等式。
@@ -437,11 +437,11 @@ AB^{2}&=CA^{2}+CB^{2}-2CA\cdot CB\cos\angle ACB\\
 \[\frac{a-b}{c}=\frac{\sin\dfrac{A-B}{2}}{\cos\dfrac{C}{2}}.\]
 
 证明\quad 因为
-\[\begin{gathered}
-a+b=2\sin\frac{A+B}{2}\cos\frac{A-B}{2},\\
-c=\sin C=2\sin\frac{C}{2}\cos\frac{C}{2},\\
-\cos\frac{C}{2}=\sin\frac{A+B}{2}.
-\end{gathered}\]
+\[
+\begin{aligned}
+a+b & =2\sin\frac{A+B}{2}\cos\frac{A-B}{2},\\c & =\sin C=2\sin\frac{C}{2}\cos\frac{C}{2},\\\cos\frac{C}{2} & =\sin\frac{A+B}{2}.
+\end{aligned}
+\]
 所以
 \[\frac{a+b}{c}=\frac{2\sin\dfrac{A+B}{2}\cos\dfrac{A-B}{2}}{2\sin\dfrac{C}{2}\cos\dfrac{C}{2}}=\frac{\cos\dfrac{A-B}{2}}{\sin\dfrac{C}{2}}.\]
 同理可以证明另一个等式。

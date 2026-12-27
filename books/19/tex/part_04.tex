@@ -170,13 +170,11 @@ AD&=2R\sin APD, & BC&=2R\sin BPC,
 \[ \frac{AC}{\sin APC}=\frac{PC}{\sin PAC},\quad \frac{BC}{\sin BPC}=\frac{PC}{\sin PBC}; \]
 从 $\triangle PBD$ 和 $\triangle PAD$ 得
 \[ \frac{BD}{\sin BPD}=\frac{PD}{\sin PBD},\quad \frac{AD}{\sin APD}=\frac{PD}{\sin PAD}. \]
-但因 $\sin PBD=\sin PBC$，$\sin PAD=\sin PAC$（无论 $C$、$D$ 两点在 $A$ 及 $B$ 的同侧或异侧都对），所以从上列关系式得到
-\begin{gather*}
-\frac{AC}{\sin APC}\cdot\frac{\sin BPC}{BC}\cdot\frac{BD}{\sin BPD}\cdot\frac{\sin APD}{AD}=1, \\
-\text{即}\quad P[ABCD]=[ABCD].
-\end{gather*}
-
-\zxswfig{0.30}{tikz/part_04_s095}{图 9.2}
+但因 $\sin PBD=\sin PBC$，$\sin PAD=\sin PAC$（无论 $C$、$D$ 两点在 $A$ 及 $B$ 的同侧或异侧都对），所以从上列关系式得到\[
+\begin{aligned}
+\frac{AC}{\sin APC}\cdot\frac{\sin BPC}{BC}\cdot\frac{BD}{\sin BPD}\cdot\frac{\sin APD}{AD} & =1,\\\text{即}\quad P[ABCD] & =[ABCD].
+\end{aligned}
+\]\zxswfig{0.30}{tikz/part_04_s095}{图 9.2}
 
 从性质 2 立刻得到
 
@@ -194,8 +192,8 @@ AD&=2R\sin APD, & BC&=2R\sin BPC,
 
 \textbf{证明}\quad 如图 9.3，连 $SB$，$SC$，$QB$，$QC$，则得两个线束。由本节性质 1 和 2 得到
 \begin{align*}
-[BMAC]&=S[BMAC]=[BPRC], \\
-[BANC]&=Q[BANC]=[BPRC],
+[BMAC]&=S[BMAC]=[BPRC], \
+{}[BANC]&=Q[BANC]=[BPRC],
 \end{align*}
 所以 $[BMAC]=[BANC]$，即
 \[ \frac{BA\cdot MC}{MA\cdot BC}=\frac{BN\cdot AC}{AN\cdot BC}. \]
@@ -338,13 +336,11 @@ AD&=2R\sin APD, & BC&=2R\sin BPC,
 
 读者试验证：本书前面讲到的对称，旋转，平移，等等，都是平面（或空间）的一个变换。
 
-设 $S$ 和 $T$ 是集合 $F$ 的两个变换，$S$ 将 $F$ 的任意点 $a$ 变到 $b$，$T$ 将 $b$ 变到 $c$，那末连续施行变换 $S$ 和 $T$ 的结果就将 $a$ 变到 $c$，这种把 $a$ 变到 $c$ 的操作仍然是集合 $F$ 的一个变换，设为 $U$。为了把这些意思简洁明了地表示出来，我们将“变换 $U$ 是先作变换 $S$ 再作变换 $T$ 所合成的结果”这句话，约定简单地说成“变换 $U$ 是变换 $S$ 与 $T$ 的积”，并且记为 $U=ST$\footnote{先作变换 $S$ 后作变换 $T$，很多书上写成 $ST$，也有很多书上写成 $TS$，这里采用 $ST$。}。又将“变换 $S$ 把元素 $a$ 变到 $b$”这句话简单地写成 $S:a\mapsto b$。因此可将变换的合成用式子简单地定义如下：
-\begin{gather*}
-\text{若}\quad S:a\mapsto b,\quad T:b\mapsto c, \\
-\text{则}\quad ST:a\mapsto c.
-\end{gather*}
-
-对于变换的合成采用“积”的术语和乘积的记号不是偶然的，因为变换的合成具有一些类似于普通数的乘法的性质（因此，我们甚至常常就说变换的乘法，而不说变换的合成）。例如变换的乘法也满足结合律，即对于任何三个变换 $S$，$T$，$U$，总成立
+设 $S$ 和 $T$ 是集合 $F$ 的两个变换，$S$ 将 $F$ 的任意点 $a$ 变到 $b$，$T$ 将 $b$ 变到 $c$，那末连续施行变换 $S$ 和 $T$ 的结果就将 $a$ 变到 $c$，这种把 $a$ 变到 $c$ 的操作仍然是集合 $F$ 的一个变换，设为 $U$。为了把这些意思简洁明了地表示出来，我们将“变换 $U$ 是先作变换 $S$ 再作变换 $T$ 所合成的结果”这句话，约定简单地说成“变换 $U$ 是变换 $S$ 与 $T$ 的积”，并且记为 $U=ST$\footnote{先作变换 $S$ 后作变换 $T$，很多书上写成 $ST$，也有很多书上写成 $TS$，这里采用 $ST$。}。又将“变换 $S$ 把元素 $a$ 变到 $b$”这句话简单地写成 $S:a\mapsto b$。因此可将变换的合成用式子简单地定义如下：\[
+\begin{aligned}
+\text{若}\quad S:a\mapsto b,\quad T:b\mapsto c,\\\text{则}\quad ST:a\mapsto c.
+\end{aligned}
+\]对于变换的合成采用“积”的术语和乘积的记号不是偶然的，因为变换的合成具有一些类似于普通数的乘法的性质（因此，我们甚至常常就说变换的乘法，而不说变换的合成）。例如变换的乘法也满足结合律，即对于任何三个变换 $S$，$T$，$U$，总成立
 \[ (ST)U=S(TU). \]
 
 事实上，设

@@ -41,11 +41,7 @@
 它的解析表达式为
 \[
 \mu(x)=
-\begin{cases}
-0 & (x \leqslant 50);\\
-\dfrac{1}{20}(x-50) & (50<x \leqslant 70);\\
-1 & (x>70).
-\end{cases}
+\zxswcases{$0$ & $(x \leqslant 50);$\\$\dfrac{1}{20}(x-50)$ & $(50<x \leqslant 70);$\\$1$ & $(x>70).$}
 \]
 当然，这里导出的“老年”$\underset{\sim}{O}$ 的隶属函数是比较粗糙的，如果放弃线性函数的假设，再补充其他一些条件，可以导出更细致的公式。
 
@@ -294,13 +290,7 @@ U=\{(A,\ B,\ C)\mid A\geqslant B\geqslant C\geqslant 0,\ A+B+C=180\}
 
 \[
 \mu(x)=
-\begin{cases}
-0 & (x\leqslant\alpha);\\
-\dfrac{x-\alpha}{a-\alpha} & (\alpha<x<a);\\
-1 & (x=a);\\
-\dfrac{\beta-x}{\beta-a} & (a<x<\beta);\\
-0 & (x\geqslant\beta).
-\end{cases}
+\zxswcases{$0$ & $(x\leqslant\alpha);$\\$\dfrac{x-\alpha}{a-\alpha}$ & $(\alpha<x<a);$\\$1$ & $(x=a);$\\$\dfrac{\beta-x}{\beta-a}$ & $(a<x<\beta);$\\$0$ & $(x\geqslant\beta).$}
 \]
 三角形模糊数的加法、数乘、数除定义为
 \[
@@ -351,10 +341,7 @@ U=\{(A,\ B,\ C)\mid A\geqslant B\geqslant C\geqslant 0,\ A+B+C=180\}
 实数集里两数之间的“大于”关系是通常意义的二元关系，“远大于”则是模糊的，它的隶属函数可由下式给出
 \[
 \mu(x,\ y)=
-\begin{cases}
-0 & (x\leqslant y);\\
-\left[1+100(x-y)^{-2}\right]^{-1} & (x>y).
-\end{cases}
+\zxswcases{$0$ & $(x\leqslant y);$\\$\left[1+100(x-y)^{-2}\right]^{-1}$ & $(x>y).$}
 \]
 于是，当 $x\leqslant y$ 时，$\mu=0$
 \begin{align*}

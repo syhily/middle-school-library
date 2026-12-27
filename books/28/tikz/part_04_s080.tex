@@ -9,24 +9,25 @@
 \draw[line width=0.6pt] (6.9,6.3) ellipse (1.95 and 1.95);
 \node[v] (pa) at (6.0,7.1) {}; \node[v,label=above right:{$v_j$}] (pj) at (7.8,7.1) {};
 \node[v] (pb) at (6.0,5.45) {}; \node[v] (pc) at (7.8,5.45) {};
-\draw[de] (pa)--(pb) (pb)--(pc) (pc)--(pj) (pj)--(pa);
+\draw[de] (pa)--(pb) (pb)--(pc) (pj)--(pc) (pa)--(pj);
 \node[lb] at (8.05,6.25) {$[S_p]$};
 
 % middle [S_l]
 \draw[line width=0.6pt] (5.35,2.55) ellipse (1.95 and 1.65);
 \node[v] (mt) at (4.85,3.15) {}; \node[v] (ml) at (4.85,1.65) {}; \node[v,label=below right:{$v_i$}] (vi) at (6.45,1.65) {};
-\draw[de] (ml)--(mt) (mt)--(vi) (ml)--(vi);
+\draw[de] (mt)--(ml) (mt)--(vi) (ml)--(vi);
 \node[lb] at (5.2,1.15) {$[S_l]$};
 
 % bottom-left [S_k]
 \draw[line width=0.6pt] (1.65,0.45) ellipse (1.8 and 1.45);
 \node[v] (ka) at (0.7,0.85) {}; \node[v] (kb) at (2.5,0.85) {}; \node[v] (kc) at (1.65,-0.45) {};
-\draw[de] (ka)--(kb) (kb)--(kc) (kc)--(ka);
+\draw[de] (ka)--(kb) (kb)--(kc) (ka)--(kc);
 \node[lb] at (1.65,-0.82) {$[S_k]$};
 
-% inter-component arcs: Sk->Sl, Sl->Sp (vertical up), Sp->Sq, Sq->Sl (long diagonal)
-\draw[de] (kb)--(ml);
-\draw[de] (vi)--(pc);
-\draw[de] (pa)--(qb);
-\draw[de] (qa) .. controls (2.9,4.6) and (4.4,2.9) .. (vi);
+% inter-component arcs (following the backward search chain of the proof):
+% [S_l]->[S_k], [S_p]->[S_l], [S_q]->[S_p], [S_l]->[S_q]
+\draw[de] (ml)--(kb);
+\draw[de] (pc)--(vi);
+\draw[de] (qb)--(pa);
+\draw[de] (mt) .. controls (4.4,2.9) and (2.9,4.6) .. (qa);
 \end{tikzpicture}

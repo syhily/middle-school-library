@@ -13,17 +13,15 @@
 
 从数学角度来看，旋转的车刀在旋转的工件上切削出曲线轮廓，相当于旋转的笔在旋转的纸上画曲线。刀尖 $M$ 相当于笔尖，工件圆盘相当于一张白纸。要能看清旋转的“笔”在旋转的“纸”上画出什么曲线，观察者必须设想自己能够随着“纸”一起绕 $O$ 点旋转。在这样的观察者眼中，就会觉得似乎不是工件绕 $O$ 点以角速度 $\omega$ 顺时针旋转，刀盘中心 $A$ 不动，而好像是工件不动，刀盘中心 $A$ 以角速度 $\omega$ 绕 $O$ 点逆时针旋转。与此同时，刀尖 $M$ 又以角速度 $2\omega$ 绕 $A$ 点顺时针旋转。这样就归结成第 43 节中已经讨论过的情形（这里 $m=\dfrac{1}{2}$），因而刀尖 $M$ 在工件上切削出的轮廓曲线的方程是
 \[
-\begin{gathered}
-x = l\cos\frac{\theta}{2} + h\cos\left(\theta - \frac{\theta}{2}\right), \\
-y = l\sin\frac{\theta}{2} - h\sin\left(\theta - \frac{\theta}{2}\right),
-\end{gathered}
+\begin{aligned}
+x & = l\cos\frac{\theta}{2} + h\cos\left(\theta - \frac{\theta}{2}\right),\\y & = l\sin\frac{\theta}{2} - h\sin\left(\theta - \frac{\theta}{2}\right),
+\end{aligned}
 \]
 其中 $l=OA$，$h=AM$，$\dfrac{\theta}{2}=\omega t$。将上述方程化简，得到
 \[
-\begin{gathered}
-x = (l+h)\cos\frac{\theta}{2}, \\
-y = (l-h)\sin\frac{\theta}{2},
-\end{gathered}
+\begin{aligned}
+x & = (l+h)\cos\frac{\theta}{2},\\y & = (l-h)\sin\frac{\theta}{2},
+\end{aligned}
 \]
 即
 \[
@@ -37,10 +35,9 @@ y = (l-h)\sin\frac{\theta}{2},
 
 在第 44 节中已经证明了，如果让工件和刀盘在同一平面内沿相同方向转动，并且工件转速是刀盘转速的 $m$ 倍，那么装在刀盘上的任一把车刀的刀尖 $M$ 在工件平面内的轨迹，可用下面的方程表示：
 \[
-\begin{gathered}
-x = l\cos m\theta + h\cos(\theta - m\theta), \\
-y = l\sin m\theta - h\sin(\theta - m\theta),
-\end{gathered}
+\begin{aligned}
+x & = l\cos m\theta + h\cos(\theta - m\theta),\\y & = l\sin m\theta - h\sin(\theta - m\theta),
+\end{aligned}
 \]
 这里 $l$ 是工件中心与刀盘中心的距离，$h$ 是刀尖 $M$ 到刀盘中心的距离，$0<h<l$，并且 $l-h$ 比 $l+h$ 小得多。在第 44 节中选用 $m=\dfrac{1}{2}$，因而刀尖在工件平面内的轨迹是狭长的椭圆，三个椭圆才能围出一个六边形区域来。所以选用 $m=\dfrac{1}{2}$ 时必须用三把车刀才能切削出正六边形。
 
@@ -54,10 +51,9 @@ y = l\sin m\theta - h\sin(\theta - m\theta),
 
 由于采用齿轮传动，转速比是两个正整数的比，因而比值 $m$ 必为有理数。把 $m$ 表示成既约分数 $\dfrac{q}{p}$，并且把 $m=\dfrac{q}{p}$ 代入曲线方程，得到
 \[
-\begin{gathered}
-x = l\cos\frac{q\theta}{p} + h\cos\frac{(p-q)\theta}{p}, \\
-y = l\sin\frac{q\theta}{p} - h\sin\frac{(p-q)\theta}{p}.
-\end{gathered}
+\begin{aligned}
+x & = l\cos\frac{q\theta}{p} + h\cos\frac{(p-q)\theta}{p},\\y & = l\sin\frac{q\theta}{p} - h\sin\frac{(p-q)\theta}{p}.
+\end{aligned}
 \]
 因为 $q$ 与 $p$ 互质，所以 $p-q$ 也与 $p$ 互质。由此知道 $2p\pi$ 是函数 $\cos\dfrac{q\theta}{p}$、$\sin\dfrac{q\theta}{p}$、$\cos\dfrac{(p-q)\theta}{p}$ 和 $\sin\dfrac{(p-q)\theta}{p}$ 的周期，因而 $x$ 和 $y$ 也都是周期为 $2p\pi$ 的函数。只要让参数 $\theta$ 在范围 $0\leqslant\theta<2p\pi$ 内变化，就能得到整个曲线。
 
@@ -115,20 +111,18 @@ x^{2}+y^{2} & = l^{2}+h^{2}+2lh\cos\theta \\
 \]
 所以圆的渐伸线的参数方程为
 \[
-\begin{gathered}
-x = a(\cos\phi+\phi\sin\phi), \\
-y = a(\sin\phi-\phi\cos\phi).
-\end{gathered}
+\begin{aligned}
+x & = a(\cos\phi+\phi\sin\phi),\\y & = a(\sin\phi-\phi\cos\phi).
+\end{aligned}
 \]
 
 \zxswsec{48. 圆的渐伸线的切线和法线}
 
 如图 48.1，设 $P(x,\ y)$ 是圆的渐伸线上的任意点，$B$ 是基圆上的对应点，则 $PB$ 是基圆的切线，因而 $PB$ 垂直于半径 $OB$。又设 $\angle AOB=\varphi$，则由第 47 节的结果得到
 \[
-\begin{gathered}
-x = a(\cos\varphi+\varphi\sin\varphi), \\
-y = a(\sin\varphi-\varphi\cos\varphi).
-\end{gathered}
+\begin{aligned}
+x & = a(\cos\varphi+\varphi\sin\varphi),\\y & = a(\sin\varphi-\varphi\cos\varphi).
+\end{aligned}
 \]
 用撇号表示对参数 $\varphi$ 的导数，对 $\varphi$ 求导得
 \[
@@ -184,10 +178,9 @@ PT \parallel OB.
 
 为此，我们把内摆线和外摆线的参数方程写成下面的统一形式（参考第 36 节）：
 \[
-\begin{gathered}
-x = (R-mR)\cos m\theta + mR\cos(\theta-m\theta), \\
-y = (R-mR)\sin m\theta - mR\sin(\theta-m\theta),
-\end{gathered}
+\begin{aligned}
+x & = (R-mR)\cos m\theta + mR\cos(\theta-m\theta),\\y & = (R-mR)\sin m\theta - mR\sin(\theta-m\theta),
+\end{aligned}
 \]
 其中当 $0<m<1$ 时为内摆线，$m>1$ 时为外摆线。用撇号表示对参数 $\theta$ 的导数，得到
 \[
@@ -231,10 +224,9 @@ m\theta = \omega t,
 
 在第 12 节曾经介绍微分三角形，这是如图 51.1 所示的一个示意图，从图中可以明显地看出下列关系：
 \[
-\begin{gathered}
-ds^{2} = dx^{2} + dy^{2}, \\
-\tg\alpha = \frac{dy}{dx},
-\end{gathered}
+\begin{aligned}
+ds^{2} & = dx^{2} + dy^{2},\\\tg\alpha & = \frac{dy}{dx},
+\end{aligned}
 \]
 其中 $\alpha$ 是曲线的切线与 $x$ 轴的夹角。当一条曲线由直角坐标方程或参数方程给出时，利用上面两个公式可以计算曲线的弧长和讨论曲线的切线的性质。如果一条曲线由极坐标方程给出，就不能直接利用上面两个公式了。现在我们来推导极坐标系中的对应公式，并且设计一个帮助记忆公式的图形。
 
@@ -349,10 +341,9 @@ ns\delta = \pi(\rho^{2}-r^{2}).
 \]
 两边除以 2，然后平方，得到
 \[
-\begin{gathered}
-\rho^{2}\rho'^{2} = r^{2}\rho^{2} + r^{2}\rho'^{2}, \\
-\therefore\quad \rho' = \frac{r\rho}{\sqrt{\rho^{2}-r^{2}}}.
-\end{gathered}
+\begin{aligned}
+\rho^{2}\rho'^{2} & = r^{2}\rho^{2} + r^{2}\rho'^{2},\\\therefore\quad \rho' & = \frac{r\rho}{\sqrt{\rho^{2}-r^{2}}}.
+\end{aligned}
 \]
 由于 $\rho'=\dfrac{d\rho}{d\theta}$，上式可化为
 \[
@@ -369,12 +360,9 @@ $C$ 为积分常数。由于当 $\rho=r$ 时 $\theta=0$，得 $C=0$，因而曲�
 
 下面把曲线方程化成熟知的形式。为此，令
 \[
-\begin{gathered}
-\varphi = \frac{\sqrt{\rho^{2}-r^{2}}}{r},\quad \alpha = \operatorname{arc}\cos\frac{r}{\rho}, \\
-\sqrt{\rho^{2}-r^{2}} = r\varphi,\quad \cos\alpha = \frac{r}{\rho}, \\
-\sin\alpha = \sqrt{1-\left(\frac{r}{\rho}\right)^{2}} = \frac{\sqrt{\rho^{2}-r^{2}}}{\rho} = \frac{r\varphi}{\rho}, \\
-\theta = \varphi - \alpha.
-\end{gathered}
+\begin{aligned}
+\varphi & = \frac{\sqrt{\rho^{2}-r^{2}}}{r},\quad \alpha = \operatorname{arc}\cos\frac{r}{\rho},\\\sqrt{\rho^{2}-r^{2}} & = r\varphi,\quad \cos\alpha = \frac{r}{\rho},\\\sin\alpha & = \sqrt{1-\left(\frac{r}{\rho}\right)^{2}} = \frac{\sqrt{\rho^{2}-r^{2}}}{\rho} = \frac{r\varphi}{\rho},\\\theta & = \varphi - \alpha.
+\end{aligned}
 \]
 把极坐标 $(\rho,\ \theta)$ 化成直角坐标 $(x,\ y)$，得
 \[
@@ -433,17 +421,15 @@ y & = \rho\sin\theta = \rho\sin(\varphi-\alpha) \\
 
 所以伸展渐开线的参数方程为
 \[
-\begin{gathered}
-x = (a-b)\cos t + at\sin t, \\
-y = (a-b)\sin t - at\cos t.
-\end{gathered}
+\begin{aligned}
+x & = (a-b)\cos t + at\sin t,\\y & = (a-b)\sin t - at\cos t.
+\end{aligned}
 \]
 若 $b=0$，即 $M$ 在 $l$ 上时，方程化为
 \[
-\begin{gathered}
-x = a(\cos t + t\sin t), \\
-y = a(\sin t - t\cos t),
-\end{gathered}
+\begin{aligned}
+x & = a(\cos t + t\sin t),\\y & = a(\sin t - t\cos t),
+\end{aligned}
 \]
 这时曲线是圆的渐伸线，圆 $O$ 是基圆。
 

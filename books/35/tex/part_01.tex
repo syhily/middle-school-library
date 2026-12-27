@@ -34,12 +34,11 @@ $\because$ $\triangle ABC$ 是锐角三角形，
 \begin{center}
 \begin{minipage}[t]{0.45\textwidth}
 \centering \textbf{直接证法}
-\raggedright
-\begin{gather*}
-\because\ \frac{a+b}{2} - \sqrt{ab} \\
-= \frac{1}{2}(\sqrt{a} - \sqrt{b})^2,
-\end{gather*}
-又 $a$、$b$ 是正数，
+\raggedright\[
+\begin{aligned}
+\because\ \frac{a+b}{2} - \sqrt{ab}\\ & = \frac{1}{2}(\sqrt{a} - \sqrt{b})^2,
+\end{aligned}
+\]又 $a$、$b$ 是正数，
 
 $\therefore\ \sqrt{a}$、$\sqrt{b}$ 是实数。
 
@@ -74,12 +73,11 @@ $\therefore\ \dfrac{a+b}{2} \geqslant \sqrt{ab}$.
 \[a^2+b^2+c^2+d^2+ab+cd=1. \tag{①}\]
 把 $ad-bc=1$ 代入①，得
 \[a^2+b^2+c^2+d^2+ab+cd=ad-bc. \tag{②}\]
-②$\times 2$，并整理，得
-\begin{gather*}
-(a+b)^2+(b+c)^2+(c+d)^2+(d-a)^2=0, \\
-\therefore\ a+b=b+c=c+d=d-a=0.
-\end{gather*}
-由此得
+②$\times 2$，并整理，得\[
+\begin{aligned}
+(a+b)^2+(b+c)^2+(c+d)^2+(d-a)^2 & =0,\\\therefore\ a+b & =b+c=c+d=d-a=0.
+\end{aligned}
+\]由此得
 \[a=b=c=d=0,\]
 则
 \[ad-bc=0 \neq 1.\]
@@ -464,25 +462,21 @@ $A$ & $B$ & $\bar{B}$ & $A \to B$ & $(A \wedge \bar{B}) \to (C \wedge \bar{C})$ 
 
 为了解答上节最后所提出的问题，先介绍一个著名的逻辑定律——德·莫干定律。这个定律是英国逻辑学家德·莫干（1806—1876）首先给予证明的。
 
-德·莫干定律的一般形式是：
-\begin{gather*}
-\overline{A_1 \wedge A_2 \wedge A_3 \wedge \cdots \wedge A_n \wedge \cdots} = \bar{A}_1 \vee \bar{A}_2 \vee \bar{A}_3 \vee \cdots \vee \bar{A}_n \vee \cdots; \\
-\overline{A_1 \vee A_2 \vee A_3 \vee \cdots \vee A_n \vee \cdots} = \bar{A}_1 \wedge \bar{A}_2 \wedge \bar{A}_3 \wedge \cdots \wedge \bar{A}_n \wedge \cdots.
-\end{gather*}
-
-这个定律用通俗的话来说，就是：
+德·莫干定律的一般形式是：\[
+\begin{aligned}
+\overline{A_1 \wedge A_2 \wedge A_3 \wedge \cdots \wedge A_n \wedge \cdots} & = \bar{A}_1 \vee \bar{A}_2 \vee \bar{A}_3 \vee \cdots \vee \bar{A}_n \vee \cdots;\\\overline{A_1 \vee A_2 \vee A_3 \vee \cdots \vee A_n \vee \cdots} & = \bar{A}_1 \wedge \bar{A}_2 \wedge \bar{A}_3 \wedge \cdots \wedge \bar{A}_n \wedge \cdots.
+\end{aligned}
+\]这个定律用通俗的话来说，就是：
 
 联言命题的否定是组成这个联言命题的每个原始命题的否定所组成的选言命题；
 
 选言命题的否定是组成这个选言命题的每个原始命题的否定所组成的联言命题。
 
-德·莫干定律一般情况的证明，超出本书的范围，不作介绍。下面利用真值表，只证明 $n=2$ 的情况，即证明：
-\begin{gather*}
-\overline{A_1 \wedge A_2} = \bar{A}_1 \vee \bar{A}_2; \\
-\overline{A_1 \vee A_2} = \bar{A}_1 \wedge \bar{A}_2.
-\end{gather*}
-
-我们先作出如下真值表：
+德·莫干定律一般情况的证明，超出本书的范围，不作介绍。下面利用真值表，只证明 $n=2$ 的情况，即证明：\[
+\begin{aligned}
+\overline{A_1 \wedge A_2} & = \bar{A}_1 \vee \bar{A}_2;\\\overline{A_1 \vee A_2} & = \bar{A}_1 \wedge \bar{A}_2.
+\end{aligned}
+\]我们先作出如下真值表：
 
 \begin{zxswsmalltable}
 \begin{tabular}{c|c|c|c|c|c|c}

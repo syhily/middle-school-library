@@ -1,9 +1,10 @@
 \begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.7pt,font=\fontsize{8.2pt}{9.84pt}\selectfont}]
 \draw[-{latex},line width=0.7pt] (-29,0) -- (29,0);
 \draw[-{latex},line width=0.7pt] (0,-8) -- (0,30);
-\draw[line width=0.8pt] (-24.67,0) -- (12,22);
-\draw[line width=0.8pt] (0,0) -- (-8,10);
-\draw[line width=0.8pt] (0,0) -- (20,12);
+\draw[dashed,line width=0.65pt] (-24.67,0) -- (-8,10);
+\draw[line width=0.8pt] (-8,10) -- (12,22);
+\draw[dashed,line width=0.65pt] (0,0) -- (-8,10);
+\draw[dashed,line width=0.65pt] (0,0) -- (20,12);
 \draw[dashed,line width=0.65pt] (12,22) -- (20,12);
 \draw[line width=0.5pt] (4,0) arc[start angle=0,end angle=31,radius=4mm];
 \draw[line width=0.5pt] (-20.67,0) arc[start angle=0,end angle=31,radius=4mm];
@@ -13,7 +14,7 @@
 \node[anchor=east] at (-9,10) {$A(a)$};
 \node[anchor=south] at (12,22.8) {$B(b)$};
 \node[anchor=west] at (21,12) {$b-a$};
-\node at (10,5) {$b-a$};
+\node[rotate=31] at (10,5.6) {$|b-a|$};
 \node at (7,2.2) {$\theta$};
 \node at (-19,2.2) {$\theta$};
 \node[anchor=north east] at (-1,-1) {$O$};

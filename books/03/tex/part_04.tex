@@ -60,18 +60,21 @@
 
 \[\frac{EF}{a} = \frac{DF}{b} = \frac{DE}{c} = k.\quad (k > 0)\]
 
-\zxswwrapl{0.36}{tikz/part_04_e000}{图 51}由面积公式，得
+\zxswwrapl[-2]{0.36}{tikz/part_04_e000}{图 51}由面积公式，得
 \[\begin{aligned}
 \triangle DEF &= \triangle FME + \triangle FMD + \triangle DME \\
-&= \frac{1}{2}(EF \cdot MA + FD \cdot MB + DE \cdot MC) \\
+&= \frac{1}{2}(EF \cdot MA + FD \cdot MB\\
+&\qquad\quad + DE \cdot MC) \\
 &= \frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
 \end{aligned}\]
 
 另一方面有
 \[\begin{aligned}
 &\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
-&\quad = \frac{1}{2}(EF \cdot PA + FD \cdot PB + DE \cdot PC) \\
-&\quad \geqslant \triangle PEF + \triangle PDF + \triangle PDE = \triangle DEF. \\
+&\quad = \frac{1}{2}(EF \cdot PA + FD \cdot PB\\
+&\qquad\qquad + DE \cdot PC) \\
+&\quad \geqslant \triangle PEF + \triangle PDF + \triangle PDE\\
+&\qquad\qquad = \triangle DEF. \\
 \therefore\quad &\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
 &\quad \geqslant \frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
 \end{aligned}\]
@@ -116,11 +119,11 @@
 
 第三个例子，是托勒密不等式。
 
-\zxswwrapl{0.4}{tikz/part_04_e002}{图 53}\textbf{[例 3]}\quad 如图 53，设 $ABCD$ 是凸四边形，求证：
+\textbf{[例 3]}\quad 如图 53，设 $ABCD$ 是凸四边形，求证：
 \[AC \cdot BD \leqslant AB \cdot CD + AD \cdot BC,\]
 等号当且仅当 $A$、$B$、$C$、$D$ 共圆时成立。
 
-\textbf{证明}\quad 等式成立的情形，我们在第八节已证明过了，这里，我们用面积关系再给出一个证明。
+\zxswwrapl{0.62}{tikz/part_04_e002}{图 53}\textbf{证明}\quad 等式成立的情形，我们在第八节已证明过了，这里，我们用面积关系再给出一个证明。
 
 作 $\triangle ABD$ 的外接圆 $\odot O$，不妨设 $C$ 不在圆外（否则可换作 $\triangle ABC$ 的外接圆，$D$ 不在圆外）。连结 $AC$，并延长交 $\overset{\frown}{BD}$ 于 $C^{*}$。过 $C^{*}$ 作直径 $A^{*}C^{*}$，作直线 $A^{*}B$、$A^{*}D$，又过 $C^{*}$ 作直线平行于 $AA^{*}$ 分别交直线 $A^{*}B$、$A^{*}D$ 于 $D^{*}$、$B^{*}$。于是
 \[\angle BAD = \angle B^{*}A^{*}D^{*}, \quad \angle D^{*} = \angle AA^{*}B = \angle ADB,\]
@@ -337,7 +340,7 @@ s_{2} & s_{2}^{1} & s_{2}^{2} \\
 
 \zxswwrapr{0.32}{tikz/part_04_e009}{图 60}\textbf{（3）两点之间距离的公式}\quad 如图 61，设 $M = (s_{1}, s_{2}, s_{3})$，$N = (t_{1}, t_{2}, t_{3})$。分别过 $M$、$N$ 作 $A_{1}A_{3}$ 的平行线交 $A_{3}A_{2}$ 于 $M'$、$N'$，作 $A_{3}A_{2}$ 的平行线交 $A_{1}A_{3}$ 于 $M''$、$N''$，又设 $MM'$ 与 $NN''$ 交于 $P$。
 
-\zxswwrapl{0.32}{tikz/part_04_e010}{图 61}那末
+\zxswwrapl{0.42}{tikz/part_04_e010}{图 61}那末
 \[\frac{\overline{MM'}}{\overline{A_{1}A_{3}}} = \frac{\zxswbtPartIV MA_{2}A_{3}}{\zxswbtPartIV A_{1}A_{2}A_{3}} = \frac{s_{1}}{s},\]
 \[\therefore\quad \overline{MM'} = \frac{s_{1}}{s}\overline{A_{1}A_{3}},\]
 同理
@@ -389,8 +392,9 @@ N &= (\rho_{1} : \rho_{2} : \rho_{3}), \quad \left(\rho_{1} + \rho_{2} + \rho_{3
 
 在（11）式中，以 $\rho_{3} = 1 - \rho_{1} - \rho_{2}$ 及 $\mu_{3} = 1 - \mu_{1} - \mu_{2}$ 代入，可化出（10）式的第一式。这些公式的推导，留给读者自己完成。
 
-\zxswwrapl{0.32}{tikz/part_04_e011}{图 62}\textbf{（4）三角形的面积公式}\quad 设三点：
-\[L = (r_{1}, r_{2}, r_{3}), \quad M = (s_{1}, s_{2}, s_{3}), \quad N = (t_{1}, t_{2}, t_{3}).\]
+\zxswwrapl[2]{0.32}{tikz/part_04_e011}{图 62}\textbf{（4）三角形的面积公式}\quad 设三点：
+\[L = (r_{1}, r_{2}, r_{3}), \quad M = (s_{1}, s_{2}, s_{3}),\]
+\[N = (t_{1}, t_{2}, t_{3}).\]
 分别过 $L$、$M$、$N$ 作 $A_{3}A_{2}$ 的平行线交 $A_{1}A_{3}$ 于 $L'$、$M'$、$N'$（图 62），那末显然有
 \[\zxswbtPartIV LMN = \zxswbsPartIV_{LMM'L'} + \zxswbsPartIV_{MNN'M'} + \zxswbsPartIV_{NLL'N'}.\]
 

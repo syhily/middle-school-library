@@ -168,16 +168,7 @@ m_1\cdot PA_1+m_2\cdot PA_2+\cdots+m_n\cdot PA_n
 
 线性规划问题的数学表述，概括起来说，就是要求出一组未知量 $x_1$，$x_2$，$\cdots$，$x_n$，满足的约束条件是一些线性方程和一些线性不等式，即
 \[
-\left\{
-\begin{array}{l}
-a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n=b_1, \\
-a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n=b_2, \\
-\multicolumn{1}{c}{\vdots} \\
-a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n=b_m; \\
-x_1\geqslant 0,\ x_2\geqslant 0,\ \cdots,\ x_n\geqslant 0,
-\end{array}
-\right.
-\tag{I}
+\zxswcases{$a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n$ & $=b_1,$\\$a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n$ & $=b_2,$\\$\multicolumn{1}{c}{\vdots}$\\$a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n$ & $=b_m;$\\$x_1\geqslant 0,\ x_2\geqslant 0,\ \cdots,\ x_n\geqslant 0,$ & (I)}
 \]
 
 使目标函数（也是线性函数）
@@ -196,15 +187,7 @@ L=c_1x_1+c_2x_2+\cdots+c_nx_n \tag{II}
 
 \textbf{[例 1]}\quad 试在约束条件
 \[
-\left\{
-\begin{array}{l}
-y\leqslant 5, \\
-2y-x\geqslant 3, \\
-2x+y\leqslant 11, \\
-x\geqslant 0,\ y\geqslant 0
-\end{array}
-\right.
-\]
+\zxswcases{$y\leqslant 5,$\\$2y-x\geqslant 3,$\\$2x+y\leqslant 11,$\\$x\geqslant 0,\ y\geqslant 0$}\]
 下，求目标函数 $L=x+y$ 的最大值。
 
 \textbf{解}\quad 首先，在平面直角坐标系上，画出约束条件所确定的图形。
@@ -251,14 +234,7 @@ L_{\max}=L(3, 5)=8.
 
 \textbf{解}\quad 设每天生产甲种产品 $x$ 吨，乙种产品 $y$ 吨。用 $S$ 表示该厂的日产值。于是，问题就归结为在约束条件
 \[
-\left\{
-\begin{array}{l}
-7x+3y\leqslant 56, \\
-2x+5y\leqslant 45, \\
-x\geqslant 0,\ y\geqslant 0
-\end{array}
-\right.
-\]
+\zxswcases{$7x+3y\leqslant 56,$\\$2x+5y\leqslant 45,$\\$x\geqslant 0,\ y\geqslant 0$}\]
 下，求目标函数 $S=8x+11y$ 的最大值。
 
 这是一个线性规划问题。不难得出其约束条件所确定的是如图 6-3 中的凸四边形 $ABCO$。通过解方程组，可以算出四边形 $ABCO$ 的四个顶点的坐标为：$A(8, 0)$，$B(5, 7)$，$C(0, 9)$，$O(0, 0)$。将其代入到目标函数 $S=8x+11y$ 中，得到相应的函数值为：
@@ -468,10 +444,9 @@ $C$ & 6 里 & 15 里 & 40 吨 \\
 
 9. 已知两个非负递增数列
 \[
-\begin{gathered}
-\{a_n\}\colon a_1,\ a_2,\ \cdots,\ a_n; \\
-\{b_n\}\colon b_1,\ b_2,\ \cdots,\ b_n.
-\end{gathered}
+\begin{aligned}
+\{a_n\}\colon a_1,\ a_2,\ \cdots,\ a_n;\\\{b_n\}\colon b_1,\ b_2,\ \cdots,\ b_n.
+\end{aligned}
 \]
 试问：当 $\{a_n\}$ 与 $\{b_n\}$ 一对一对相乘后再相加，何时最大？何时最小？
 

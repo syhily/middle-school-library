@@ -240,17 +240,11 @@ s(n) = a_0 + a_1 + \cdots + a_l,
 \]
 即 $s(n)$ 表示 $n$ 的二进制展开时总共有几个 $1$。求证：$n!$ 中包含因子 $2$ 的最高方幂为 $n - s(n)$。
 
-\textbf{证明}\quad 容易看出，
-\begin{gather*}
-\left[\frac{n}{2}\right] = a_l 2^{l-1} + a_{l-1} 2^{l-2} + \cdots + a_1, \\
-\left[\frac{n}{2^2}\right] = a_l 2^{l-2} + a_{l-1} 2^{l-3} + \cdots + a_2, \\
-\left[\frac{n}{2^3}\right] = a_l 2^{l-3} + a_{l-1} 2^{l-4} + \cdots + a_3, \\
-\cdots\cdots \\
-\left[\frac{n}{2^l}\right] = a_l, \\
-\left[\frac{n}{2^{l+1}}\right] = \left[\frac{n}{2^{l+2}}\right] = \cdots = 0.
-\end{gather*}
-
-在本书第 29 页例 2 中已经证明：$n!$ 中所含 $2$ 的最高幂次为
+\textbf{证明}\quad 容易看出，\[
+\begin{aligned}
+\left[\frac{n}{2}\right] & = a_l 2^{l-1} + a_{l-1} 2^{l-2} + \cdots + a_1,\\\left[\frac{n}{2^2}\right] & = a_l 2^{l-2} + a_{l-1} 2^{l-3} + \cdots + a_2,\\\left[\frac{n}{2^3}\right] & = a_l 2^{l-3} + a_{l-1} 2^{l-4} + \cdots + a_3,\\\cdots\cdots\\\left[\frac{n}{2^l}\right] & = a_l,\\\left[\frac{n}{2^{l+1}}\right] & = \left[\frac{n}{2^{l+2}}\right] = \cdots = 0.
+\end{aligned}
+\]在本书第 29 页例 2 中已经证明：$n!$ 中所含 $2$ 的最高幂次为
 \[
 \left[\frac{n}{2}\right] + \left[\frac{n}{2^2}\right] + \left[\frac{n}{2^3}\right] + \cdots,
 \]

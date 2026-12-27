@@ -9,10 +9,9 @@
 
 如图 82.1，选取坐标系，使 $x$ 轴取水平方向，$y$ 轴的正半轴通过绳子的最低点 $A$，因而绳子在 $A$ 点的切线平行于 $x$ 轴。设 $M(x, y)$ 是绳子上的任意一点，绳子在 $M$ 处的切线 $MT$ 对 $x$ 轴的倾斜角是 $\alpha$。为了叙述方便，不妨设 $M$ 在 $A$ 的右侧。设曲线弧 $\overset{\frown}{AM}$ 的长度是 $s$，单位长度绳子的重量是 $\gamma$，那么从 $A$ 到 $M$ 这段绳子的重量是 $\gamma s$，它使这段绳子受到一个竖直向下的力 $\overrightarrow{\gamma} s$。$A$ 到 $M$ 这段绳子还受到另外两个力的作用：一个是在 $A$ 点沿水平切线指向左方的拉力 $\overrightarrow{AO}$，另一个是在 $M$ 点沿倾斜切线指向右上方的拉力 $\overrightarrow{MT}$。拉力 $\overrightarrow{MT}$ 分解成水平向右的分力 $\overrightarrow{MD}$ 和竖直向上的分力 $\overrightarrow{ME}$。因为绳子处于平衡状态，所以水平分力 $\overrightarrow{MD}$ 与 $A$ 点处的水平拉力 $\overrightarrow{AO}$ 大小相等、方向相反，竖直分力 $\overrightarrow{ME}$ 与重力 $\overrightarrow{\gamma} s$ 大小相等、方向相反，这样就得到
 \[
-\begin{gathered}
-|\overrightarrow{MT}|\cos\alpha = |\overrightarrow{AO}|, \\
-|\overrightarrow{MT}|\sin\alpha = |\overrightarrow{\gamma} s|.
-\end{gathered}
+\begin{aligned}
+|\overrightarrow{MT}|\cos\alpha & = |\overrightarrow{AO}|,\\|\overrightarrow{MT}|\sin\alpha & = |\overrightarrow{\gamma} s|.
+\end{aligned}
 \]
 用第二式除以第一式，得到
 \[
@@ -55,10 +54,9 @@ x = a\ln(p + \sqrt{1 + p^2}) + C_1,
 \frac{x}{a} = \ln(p + \sqrt{1 + p^2}).
 \]
 \[
-\begin{gathered}
-\therefore\ e^{\frac{x}{a}} = p + \sqrt{1 + p^2}, \\
-e^{\frac{x}{a}} - p = \sqrt{1 + p^2}.
-\end{gathered}
+\begin{aligned}
+\therefore\ e^{\frac{x}{a}} & = p + \sqrt{1 + p^2},\\e^{\frac{x}{a}} - p & = \sqrt{1 + p^2}.
+\end{aligned}
 \]
 两边平方后，整理，得到
 \[
@@ -123,29 +121,21 @@ $n$ 次函数的图象，叫做 $n$ 次抛物线。
 
 由 $n$ 次函数连续求导，顺次得到
 \[
-\begin{gathered}
-y' = a_1 + 2a_2 x + 3a_3 x^2 + \cdots + na_n x^{n-1}, \\
-y'' = 2a_2 + 6a_3 x + \cdots + n(n-1)a_n x^{n-2}, \\
-y''' = 6a_3 + \cdots + n(n-1)(n-2)a_n x^{n-3}, \\
-\cdots\cdots\cdots\cdots \\
-y^{(n)} = n(n-1)(n-2)\cdots 3\cdot 2\cdot 1\cdot a_n.
-\end{gathered}
+\begin{aligned}
+y' & = a_1 + 2a_2 x + 3a_3 x^2 + \cdots + na_n x^{n-1},\\y'' & = 2a_2 + 6a_3 x + \cdots + n(n-1)a_n x^{n-2},\\y''' & = 6a_3 + \cdots + n(n-1)(n-2)a_n x^{n-3},\\\cdots\cdots\cdots\cdots\\y^{(n)} & = n(n-1)(n-2)\cdots 3\cdot 2\cdot 1\cdot a_n.
+\end{aligned}
 \]
 当 $x = 0$ 时得到
 \[
-\begin{gathered}
-y(0) = a_0,\quad y'(0) = a_1,\quad y''(0) = 2a_2 = 2!\,a_2, \\
-y'''(0) = 6a_3 = 3!\,a_3,\quad \cdots, \\
-y^{(n)}(0) = n!\,a_n.
-\end{gathered}
+\begin{aligned}
+y(0) & = a_0,\quad y'(0) = a_1,\quad y''(0) = 2a_2 = 2!\,a_2,\\y'''(0) & = 6a_3 = 3!\,a_3,\quad \cdots,\\y^{(n)}(0) & = n!\,a_n.
+\end{aligned}
 \]
 因而各个系数可用 $x = 0$ 时的函数值和各阶导数值表示如下：
 \[
-\begin{gathered}
-a_0 = y(0),\quad a_1 = y'(0),\quad a_2 = \frac{y''(0)}{2!}, \\
-a_3 = \frac{y'''(0)}{3!},\quad \cdots\cdots, \\
-a_n = \frac{y^{(n)}(0)}{n!}.
-\end{gathered}
+\begin{aligned}
+a_0 & = y(0),\quad a_1 = y'(0),\quad a_2 = \frac{y''(0)}{2!},\\a_3 & = \frac{y'''(0)}{3!},\quad \cdots\cdots,\\a_n & = \frac{y^{(n)}(0)}{n!}.
+\end{aligned}
 \]
 一般地，任意给定一条曲线，把它的方程写成形式
 \[
@@ -153,10 +143,9 @@ y = f(x),
 \]
 求出当 $x = 0$ 时的函数值 $f(0)$ 和各阶导数值 $f'(0)$、$f''(0)$、$\cdots$、$f^{(n)}(0)$，然后按上面的公式求出系数 $a_0$、$a_1$、$a_2$、$\cdots$、$a_n$，这样就得到一个 $n$ 次多项式
 \[
-\begin{gathered}
-y = f(0) + \frac{f'(0)}{1!}x + \frac{f''(0)}{2!}x^2 + \frac{f'''(0)}{3!}x^3 + \cdots \\
-+ \frac{f^{(n)}(0)}{n!}x^n,
-\end{gathered}
+\begin{aligned}
+y & = f(0) + \frac{f'(0)}{1!}x + \frac{f''(0)}{2!}x^2 + \frac{f'''(0)}{3!}x^3 + \cdots\\+ \frac{f^{(n)}(0)}{n!}x^n,
+\end{aligned}
 \]
 如果随着 $n$ 的增大，$\dfrac{f^{(n)}(0)}{n!}x^n \to 0$，那么就可以用这个 $n$ 次多项式近似地代替已知函数 $y = f(x)$。反映在图形上，就是用 $x = 0$ 附近的一段 $n$ 次抛物线的弧近似代替已知曲线弧。$n$ 越大，近似的程度就越好。
 
@@ -255,10 +244,9 @@ r = \frac{ds}{d\alpha},\quad \kappa = \frac{1}{r} = \frac{d\alpha}{ds}.
 \]
 另一方面，利用第 12 节的微分三角形可得
 \[
-\begin{gathered}
-\frac{dx}{ds} = \cos\alpha,\quad \frac{dy}{ds} = \sin\alpha, \\
-\therefore\ dx = \cos\frac{as^2}{2}\,ds,\quad dy = \sin\frac{as^2}{2}\,ds.
-\end{gathered}
+\begin{aligned}
+\frac{dx}{ds} & = \cos\alpha,\quad \frac{dy}{ds} = \sin\alpha,\\\therefore\ dx & = \cos\frac{as^2}{2}\,ds,\quad dy = \sin\frac{as^2}{2}\,ds.
+\end{aligned}
 \]
 积分，并且取 $s = 0$ 时 $x = y = 0$，得到
 \[
@@ -272,10 +260,9 @@ x = \int_0^s \cos\frac{as^2}{2}\,ds,\quad y = \int_0^s \sin\frac{as^2}{2}\,ds.
 \]
 因而近似地得到
 \[
-\begin{gathered}
-x = \int_0^s\left(1 - \frac{a^2}{8}s^4\right)ds = s - \frac{a^2}{40}s^5, \\
-y = \int_0^s \frac{a}{2}s^2\,ds = \frac{a}{6}s^3.
-\end{gathered}
+\begin{aligned}
+x & = \int_0^s\left(1 - \frac{a^2}{8}s^4\right)ds = s - \frac{a^2}{40}s^5,\\y & = \int_0^s \frac{a}{2}s^2\,ds = \frac{a}{6}s^3.
+\end{aligned}
 \]
 我国目前的铁路曲线表中，过渡曲线所用的参数方程正是具有形式
 \[
@@ -349,10 +336,9 @@ x = \frac{\sqrt{2}\,abX}{X^2 + Y^2},\quad y = \frac{\sqrt{2}\,abY}{X^2 + Y^2}.
 
 如果选取直角坐标系，使位似中心 $O$ 为原点，那么位似变换把点 $A(x, y)$ 变到 $B(x_1, y_1)$，这里
 \[
-\begin{gathered}
-x_1 = kx,\quad y_1 = ky; \\
-x = \frac{x_1}{k},\quad y = \frac{y_1}{k}.
-\end{gathered}
+\begin{aligned}
+x_1 & = kx,\quad y_1 = ky;\\x & = \frac{x_1}{k},\quad y = \frac{y_1}{k}.
+\end{aligned}
 \]
 因此，如果曲线 $C$ 由直角坐标方程给出，要得到它的位似形的方程，只要在 $C$ 的方程中把 $x$、$y$ 分别换成 $\dfrac{x_1}{k}$ 和 $\dfrac{y_1}{k}$ 就行了。
 
@@ -518,12 +504,9 @@ C = \rho_1 e^{-m\theta_1},
 \]
 就得到
 \[
-\begin{gathered}
-\rho_1 = Ce^{m\theta_1}, \\
-\rho_2 = \rho_1 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_2}, \\
-\rho_3 = \rho_2 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_3}, \\
-\cdots\cdots\cdots\cdots
-\end{gathered}
+\begin{aligned}
+\rho_1 & = Ce^{m\theta_1},\\\rho_2 & = \rho_1 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_2},\\\rho_3 & = \rho_2 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_3},\\\cdots\cdots\cdots\cdots
+\end{aligned}
 \]
 因而这一连串的点 $M_1$、$M_2$、$M_3$、$\cdots$ 的坐标都满足方程
 \[

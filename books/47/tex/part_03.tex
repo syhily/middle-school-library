@@ -212,11 +212,9 @@ a_{n}=\frac{1}{3}\left[(a+b+c)+\frac{(-1)^{n-1}}{2^{n}}(b+c)+\frac{(-1)^{n}}{2^{
 \]
 这就把关于 $\triangle ABC$ 求最小值的问题，归结为关于中位 $\triangle A_{1}B_{1}C_{1}$ 求最小值问题。考虑 $\triangle A_{1}B_{1}C_{1}$ 的中位 $\triangle A_{2}B_{2}C_{2}$，…，$\triangle A_{n-1}B_{n-1}C_{n-1}$ 的中位 $\triangle A_{n}B_{n}C_{n}$，易得
 \[
-\begin{gathered}
-\varphi_{1}(P)=\varphi_{2}(P)+\frac{1}{4}(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}),\\
-\dots\dots\dots\dots\dots\dots,\\
-\varphi_{n-1}(P)=\varphi_{n}(P)+\frac{1}{4}(a_{n}^{2}+b_{n}^{2}+c_{n}^{2})
-\end{gathered}
+\begin{aligned}
+\varphi_{1}(P) & =\varphi_{2}(P)+\frac{1}{4}(a_{1}^{2}+b_{1}^{2}+c_{1}^{2}),\\\dots\dots\dots\dots\dots\dots,\\\varphi_{n-1}(P) & =\varphi_{n}(P)+\frac{1}{4}(a_{n}^{2}+b_{n}^{2}+c_{n}^{2})
+\end{aligned}
 \]
 其中 $\varphi_{k}(P)=PA_{k}^{2}+PB_{k}^{2}+PC_{k}^{2}$，$k=1,2,\dots,n$。由于 $a_{k}=a/2^{k}$，$b_{k}=b/2^{k}$，$c_{k}=c/2^{k}$，把后面式子反复代入 $\varphi_{0}(P)$ 的表达式：
 \[
@@ -249,16 +247,7 @@ h_{a}=\frac{2\Delta}{a},\qquad h_{b}=\frac{2\Delta}{b},\qquad h_{c}=\frac{2\Delt
 \]
 于是
 \[
-\left\{\begin{array}{l}
-h_{a}+h_{b}>h_{c},\\
-h_{b}+h_{c}>h_{a},\\
-h_{c}+h_{a}>h_{b}
-\end{array}\right.\Longleftrightarrow\left\{\begin{array}{l}
-\dfrac{1}{a}+\dfrac{1}{b}>\dfrac{1}{c},\\[4pt]
-\dfrac{1}{b}+\dfrac{1}{c}>\dfrac{1}{a},\\[4pt]
-\dfrac{1}{c}+\dfrac{1}{a}>\dfrac{1}{b}.
-\end{array}\right.
-\]
+\zxswcases{$h_{a}+h_{b}>h_{c},$\\$h_{b}+h_{c}>h_{a},$\\$h_{c}+h_{a}>h_{b}$}\Longleftrightarrow\zxswcases{$\dfrac{1}{a}+\dfrac{1}{b}>\dfrac{1}{c},$\\[4pt]$\dfrac{1}{b}+\dfrac{1}{c}>\dfrac{1}{a},$\\[4pt]$\dfrac{1}{c}+\dfrac{1}{a}>\dfrac{1}{b}.$}\]
 例如，只要 $a>\sqrt{2}$，则边长分别为 $a$、$a+1$、$a+2$ 的三角形，其高就能构成三角形。下面以 $\Delta_{i}$（$i=1,2,\dots$）表示三角形 $\triangle_{i}$ 的面积。
 
 【例19】试证：
@@ -279,10 +268,9 @@ a_{1}a_{2}&=b_{1}b_{2}=c_{1}c_{2}=2\Delta_{1},
 
 类似地，可以证明：
 \[
-\begin{gathered}
-\triangle_{0}\backsim\triangle_{2}\backsim\triangle_{4}\backsim\dots\dots,\\
-\triangle_{1}\backsim\triangle_{3}\backsim\triangle_{5}\backsim\dots\dots.
-\end{gathered}
+\begin{aligned}
+\triangle_{0}\backsim\triangle_{2}\backsim\triangle_{4}\backsim\dots\dots,\\\triangle_{1}\backsim\triangle_{3}\backsim\triangle_{5}\backsim\dots\dots.
+\end{aligned}
 \]
 
 \zxswsub{练习3}
@@ -386,10 +374,9 @@ f(x,y,z)\equiv f(z,x,y)\equiv f(y,z,x)
 
 【例2】求证：$\triangle ABC$ 的三边 $a$、$b$、$c$ 满足
 \[
-\begin{gathered}
-a(b^{2}+c^{2})+b(c^{2}+a^{2})+c(a^{2}+b^{2})\\
->a^{3}+b^{3}+c^{3}+2abc.
-\end{gathered}
+\begin{aligned}
+a(b^{2}+c^{2})+b(c^{2}+a^{2})+c(a^{2}+b^{2})\\>a^{3}+b^{3}+c^{3}+2abc.
+\end{aligned}
 \]
 可以用比较法试一试：
 \[
@@ -482,12 +469,9 @@ b^{2}+c^{2}-2bc\cos A&=4R^{2}(\sin^{2}B+\sin^{2}C\\
 
 先看看正弦三和化积公式：
 \[
-\begin{gathered}
-\sin A+\sin B+\sin C=4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\\
-\sin 2A+\sin 2B+\sin 2C=4\sin A\sin B\sin C,\\
-\sin 3A+\sin 3B+\sin 3C=-4\cos\frac{3A}{2}\cos\frac{3B}{2}\cos\frac{3C}{2},\\
-\sin 4A+\sin 4B+\sin 4C=-4\sin 2A\sin 2B\sin 2C.
-\end{gathered}
+\begin{aligned}
+\sin A+\sin B+\sin C & =4\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2},\\\sin 2A+\sin 2B+\sin 2C & =4\sin A\sin B\sin C,\\\sin 3A+\sin 3B+\sin 3C & =-4\cos\frac{3A}{2}\cos\frac{3B}{2}\cos\frac{3C}{2},\\\sin 4A+\sin 4B+\sin 4C & =-4\sin 2A\sin 2B\sin 2C.
+\end{aligned}
 \]
 从中可以看出某些规律：
 
@@ -503,14 +487,13 @@ b^{2}+c^{2}-2bc\cos A&=4R^{2}(\sin^{2}B+\sin^{2}C\\
 
 \textbf{定理1}\quad 在 $\triangle ABC$ 中，有（$k\in\mathbf{N}$）：
 \[
-\begin{gathered}
-\sin kA+\sin kB+\sin kC\\
-=
+\begin{aligned}
+\sin kA+\sin kB+\sin kC & =
 \begin{cases}
 4\sin\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2}, & \text{当 }k=4n\pm1\text{ 时；}\\[8pt]
 -4\cos\frac{k\pi}{2}\sin\frac{kA}{2}\sin\frac{kB}{2}\sin\frac{kC}{2}, & \text{当 }k=4n-1\pm1\text{ 时。}
 \end{cases}
-\end{gathered}
+\end{aligned}
 \]
 采用通常的三角式变形方法，当 $k=4n\pm 1$ 时：
 \[
@@ -528,43 +511,28 @@ b^{2}+c^{2}-2bc\cos A&=4R^{2}(\sin^{2}B+\sin^{2}C\\
 
 再看余弦的三和化积：
 \[
-\begin{gathered}
-\cos A+\cos B+\cos C=1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},\\
-\cos 2A+\cos 2B+\cos 2C=-1-4\cos A\cos B\cos C,\\
-\cos 3A+\cos 3B+\cos 3C=1-4\sin\frac{3A}{2}\sin\frac{3B}{2}\sin\frac{3C}{2},\\
-\cos 4A+\cos 4B+\cos 4C=-1+4\cos 2A\cos 2B\cos 2C.
-\end{gathered}
+\begin{aligned}
+\cos A+\cos B+\cos C & =1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2},\\\cos 2A+\cos 2B+\cos 2C & =-1-4\cos A\cos B\cos C,\\\cos 3A+\cos 3B+\cos 3C & =1-4\sin\frac{3A}{2}\sin\frac{3B}{2}\sin\frac{3C}{2},\\\cos 4A+\cos 4B+\cos 4C & =-1+4\cos 2A\cos 2B\cos 2C.
+\end{aligned}
 \]
 由此不难发现和证明如下命题：
 
 \textbf{定理2}\quad 在 $\triangle ABC$ 中，对 $k\in\mathbf{N}$，有
 \[
-\begin{gathered}
-\cos kA+\cos kB+\cos kC\\
-=
-\begin{cases}
-1+4\sin\frac{k\pi}{2}\sin\frac{kA}{2}\sin\frac{kB}{2}\sin\frac{kC}{2}, & \text{当 }k=4n\pm1\text{ 时；}\\[8pt]
--1-4\cos\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2}, & \text{当 }k=4n-1\pm1\text{ 时。}
-\end{cases}
-\end{gathered}
+\begin{aligned}
+\cos kA+\cos kB+\cos kC\\ & =
+\zxswcases{$1+4\sin\frac{k\pi}{2}\sin\frac{kA}{2}\sin\frac{kB}{2}\sin\frac{kC}{2},$ & $\text{当 }k=4n\pm1\text{ 时；}$\\
+$[8pt]
+-1-4\cos\frac{k\pi}{2}\cos\frac{kA}{2}\cos\frac{kB}{2}\cos\frac{kC}{2},$ & $\text{当 }k =4n-1\pm1\text{ 时。}$}
+\end{aligned}
 \]
 
 通过对恒等式由左到右的观察对比，我们发现了定理 1 和 2；现在我们来“横向”看一看：由一组公式到另一组公式，角变化同正、余（弦、切）函数记号的变化有什么关系。如果不很明显，我们再看两组公式（凡有 $\tg x$ 出现，即认为 $x$ 非直角）：
 \[
-\left\{
-\begin{aligned}
-&\tg A+\tg B+\tg C=\tg A\tg B\tg C,\\
-&\tg\frac{A}{2}\tg\frac{B}{2}+\tg\frac{B}{2}\tg\frac{C}{2}+\tg\frac{C}{2}\tg\frac{A}{2}=1;
-\end{aligned}
-\right.
+\zxswcases{$\tg A+\tg B+\tg C=\tg A\tg B\tg C,$\\$\tg\frac{A}{2}\tg\frac{B}{2}+\tg\frac{B}{2}\tg\frac{C}{2}+\tg\frac{C}{2}\tg\frac{A}{2}=1;$}
 \]
 \[
-\left\{
-\begin{aligned}
-&\ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2},\\
-&\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1.
-\end{aligned}
-\right.
+\zxswcases{$\ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}=\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2},$\\$\ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1.$}
 \]
 应用组间对比，北京市第四中学的潘子奇、张静终于发现了“角化半（倍）、正变余”的规律，证明了如下的定理 3。
 

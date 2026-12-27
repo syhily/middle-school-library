@@ -63,12 +63,7 @@
 
 如果分别以 $x_{1}(t)$，$x_{2}(t)$，$x_{3}(t)$ 表示时刻 $t$ 时种群 $N$ 中的易感染者数目，传染者数目和由于治疗而恢复健康并取得免疫能力者的数目，并加上一些其他假定，就得到了如下的模型
 \[
-\begin{cases}
-\dot{x}_{1}(t)=-\beta_{0}x_{1}(t)x_{2}(t),\\
-\dot{x}_{2}(t)=A(t)-R(t),\\
-\dot{x}_{3}(t)=R(t),\\
-\dot{x}_{4}(t)=K(t)\beta_{0}x_{1}(t)x_{2}(t),
-\end{cases}
+\zxswcases{$\dot{x}_{1}(t)$ & $=-\beta_{0}x_{1}(t)x_{2}(t),$\\$\dot{x}_{2}(t)$ & $=A(t)-R(t),$\\$\dot{x}_{3}(t)$ & $=R(t),$\\$\dot{x}_{4}(t)$ & $=K(t)\beta_{0}x_{1}(t)x_{2}(t),$}
 \]
 其中，$K(t)$ 表示种群 $N$ 中一部分由于恢复健康而变为免疫者的比率，$\dot{x}_{4}(t)$ 表示易感染者的比率，参数 $\beta_{0}$ 为有效的接触率，$A(t)$ 是感染者所出现的比率，$R(t)$ 是不再感染者的比率。在这个模型中，可以考虑潜伏期和感染期，还可对它们作随机因素来考虑，并假定它们具有一定的概率分布密度函数。但是，这个控制模型在数学上是不易求解的，模型的提出者们虽然采用数值方法求出了某些解，但是他们所用的技巧和算法至今都还没有得到严密的数学证明。他们不但留给了研究者们一些迫切需要解决的理论问题，而且也希望研究者们能提出解答这个最优控制值问题的令人满意的数值解法。
 
@@ -99,10 +94,9 @@
 
 设 $\underline{x}_{0}^{j}=(x_{1}^{j}, x_{2}^{j}, \cdots, x_{n}^{j})$ 为病症 $\underline{A}_{j}$ 的典型病例。(为方便起见，这里及以下，我们都假定症状向量的各分量都是规范化了的，即取值在 $[0,1]$ 区间。)对每一个症状 $x_{i}$，给定一个权系数 $a_{i}^{j}$，它表示第 $i$ 个症状对诊断为病症 $\underline{A}_{j}$ 的作用大小。比如“恶心”是肝炎的主要症状，而“头痛”就不然。$a_{i}^{j}$ 也可取负值，比如“消化好”在一定程度上说明他不是肝炎。通常可认为 $|a_{i}^{j}|\leqslant 1$，于是可算得 $R_{j}=\sum_{i=1}^{n}a_{i}^{j}x_{i}^{j}$。对任一 $\underline{x}$，算得 $R_{j}(\underline{x})=\sum_{i=1}^{n}a_{i}^{j}x_{i}$，从而得隶属函数 $\mu_{j}(\underline{x})=\dfrac{R_{j}(\underline{x})}{R_{j}}$，$j=1,2,\cdots,m$，显然，$\mu_{j}(\underline{x})\leqslant 1$，$\mu_{j}(\underline{x}_{0}^{j})=1$。有了 $\underline{A}_{1}, \underline{A}_{2}, \cdots, \underline{A}_{m}$ 的隶属函数 $\mu_{1}(\underline{x}), \cdots, \mu_{m}(\underline{x})$，就可以把 $\Omega$ 进行分划：
 \[
-\begin{gathered}
-A_{j}=\{\underline{x}: \mu_{j}(\underline{x})=\max(\mu_{1}(\underline{x}),\ \mu_{2}(\underline{x}), \cdots, \mu_{m}(\underline{x}))\},\\
-j=1,2,\cdots,m.
-\end{gathered}
+\begin{aligned}
+A_{j} & =\{\underline{x}: \mu_{j}(\underline{x})=\max(\mu_{1}(\underline{x}),\ \mu_{2}(\underline{x}), \cdots, \mu_{m}(\underline{x}))\},\\j & =1,2,\cdots,m.
+\end{aligned}
 \]
 当 $\underline{x}\in A_{j}$ 时，就诊断为 $\underline{A}_{j}$。如果 $\underline{x}$ 属于若干个 $A_{j}$，或者 $\max\{\mu_{1}(\underline{x}), $ $ \mu_{2}(\underline{x}), \cdots, \mu_{m}(\underline{x})\}$ 很小，则需要进一步检查。
 

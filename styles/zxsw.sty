@@ -222,11 +222,8 @@
 \newlength{\zxswsubneed}
 \newcommand{\zxswsub}[1]{%
   \par\addvspace{10bp plus 2bp}%
-  \setlength{\zxswsubneed}{\pagegoal}%
-  \addtolength{\zxswsubneed}{-\pagetotal}%
-  \ifdim\zxswsubneed<3\baselineskip \vfil\break\fi
   \noindent{\heiti\bfseries\fontsize{10.5bp}{15bp}\selectfont #1\par}%
-  \addvspace{4bp plus 1bp}%
+  \nobreak\addvspace{4bp plus 1bp}%
 }
 \makeatother
 
@@ -503,30 +500,59 @@
 }
 % 注意：wrapfigure 需放在长段落（≥7-8 行文字）的最前面；若后文段落较短或紧跟多个
 % 公式行，请改用 \zxswfig 居中图。宏内先测量图块总高，折算成显式窄行数传给
-% wrapfigure，避免图旁公式导致的预留行数误判（图题与正文重叠）。
+% wrapfigure，避免图题与正文重叠。wrapfig 对公式行的计数约为实际占位的 2~3 倍行数，
+% 锚点段含公式行时窄行区会提前释放、正文穿图，可用可选首参 [n] 额外预留 n 行
+% （如 \zxswwrapr[2]{0.30}{tikz/xxx}{图 x}），逐图按渲染结果微调。
 \newsavebox{\zxswwrapbox}
 \newlength{\zxswwrapbs}
+\newlength{\zxswwrapsep}
+\newlength{\zxswwrapavail}
 \newcount\zxswwraplines
 \newcount\zxswwrapbsn
-\newcommand{\zxswwrapr}[3]{%
-  \sbox\zxswwrapbox{\parbox[t]{#1\linewidth}{\centering
-    \zxswfiggraphic{\linewidth}{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}}}%
+% 环绕图统一守卫：默认多预留 2 行（覆盖公式行计数偏差导致的题注穿字）；
+% 若当前页剩余空间放不下图块+2 行，自动退回独立居中图（自然移到下页），
+% 保证不与正文重叠、不溢出页底。可选首参仍可逐图微调预留行数。
+\newcommand{\zxswwrapr}[4][0]{%
+  \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
+    \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
   \zxswwrapbs=\baselineskip
   \zxswwrapbsn=\zxswwrapbs
-  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn-655)/\zxswwrapbsn\relax
-  \begin{wrapfigure}[\the\zxswwraplines]{r}[0pt]{\dimexpr#1\linewidth+10bp\relax}\centering
-    \usebox\zxswwrapbox%
-  \end{wrapfigure}\ignorespaces
+  \zxswwrapsep=\intextsep
+  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)/\zxswwrapbsn+#1\relax%
+  \setlength{\zxswwrapavail}{\pagegoal}%
+  \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
+  \addtolength{\zxswwrapavail}{-\pagetotal}%
+  \typeout{AVAILDBG: avail=\the\zxswwrapavail\space need=\the\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax\space pt total=\the\pagetotal\space goal=\the\pagegoal\space fig=#3}
+  \ifdim\zxswwrapavail<\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax
+    \par\begin{figure}[!t]\centering
+      \zxswfiggraphic{#2\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}
+    \end{figure}\ignorespaces
+  \else
+    \begin{wrapfigure}[\the\zxswwraplines]{r}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
+      \usebox\zxswwrapbox%
+    \end{wrapfigure}\ignorespaces
+  \fi
 }
-\newcommand{\zxswwrapl}[3]{%
-  \sbox\zxswwrapbox{\parbox[t]{#1\linewidth}{\centering
-    \zxswfiggraphic{\linewidth}{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}}}%
+\newcommand{\zxswwrapl}[4][0]{%
+  \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
+    \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
   \zxswwrapbs=\baselineskip
   \zxswwrapbsn=\zxswwrapbs
-  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn-655)/\zxswwrapbsn\relax
-  \begin{wrapfigure}[\the\zxswwraplines]{l}[0pt]{\dimexpr#1\linewidth+10bp\relax}\centering
-    \usebox\zxswwrapbox%
-  \end{wrapfigure}\ignorespaces
+  \zxswwrapsep=\intextsep
+  \zxswwraplines=\numexpr(\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)/\zxswwrapbsn+#1\relax%
+  \setlength{\zxswwrapavail}{\pagegoal}%
+  \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
+  \addtolength{\zxswwrapavail}{-\pagetotal}%
+  \typeout{AVAILDBG: avail=\the\zxswwrapavail\space need=\the\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax\space pt total=\the\pagetotal\space goal=\the\pagegoal\space fig=#3}
+  \ifdim\zxswwrapavail<\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+2\baselineskip\relax
+    \par\begin{figure}[!t]\centering
+      \zxswfiggraphic{#2\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}
+    \end{figure}\ignorespaces
+  \else
+    \begin{wrapfigure}[\the\zxswwraplines]{l}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
+      \usebox\zxswwrapbox%
+    \end{wrapfigure}\ignorespaces
+  \fi
 }
 \newcommand{\zxswsignature}[1]{%
   \par\vspace{12bp plus 4bp}{\raggedleft\fontsize{10.5bp}{16bp}\selectfont #1\par}\vspace{8bp}%

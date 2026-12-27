@@ -2,11 +2,11 @@
 类似地，可以讨论点 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 外部其他区域的情形，以及 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 的某条边上或与某个顶点重合的情形，在所有情形下都得到
 \[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}.\]
 同理可证
-\[\begin{gathered}
-S_{2}=S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\\
-S_{3}=S_{1}\cos\theta_{31}+S_{2}\cos\theta_{32}+S_{4}\cos\theta_{34},\\
-S_{4}=S_{1}\cos\theta_{41}+S_{2}\cos\theta_{42}+S_{3}\cos\theta_{43}.
-\end{gathered}\]
+\[
+\begin{aligned}
+S_{2} & =S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\\S_{3} & =S_{1}\cos\theta_{31}+S_{2}\cos\theta_{32}+S_{4}\cos\theta_{34},\\S_{4} & =S_{1}\cos\theta_{41}+S_{2}\cos\theta_{42}+S_{3}\cos\theta_{43}.
+\end{aligned}
+\]
 \zxswfig{0.3}{tikz/part_04_s047}{图 4.5}
 
 显然，例 3 的结论，是三角形的射影定理的一种推广.
@@ -22,11 +22,11 @@ S_{4}=S_{1}\cos\theta_{41}+S_{2}\cos\theta_{42}+S_{3}\cos\theta_{43}.
 即
 \[S_{2}+S_{3}+S_{4}>S_{1}.\]
 同理
-\[\begin{gathered}
-S_{1}+S_{3}+S_{4}>S_{2},\\
-S_{1}+S_{2}+S_{4}>S_{3},\\
-S_{1}+S_{2}+S_{3}>S_{4}.
-\end{gathered}\]
+\[
+\begin{aligned}
+S_{1}+S_{3}+S_{4}>S_{2},\\S_{1}+S_{2}+S_{4}>S_{3},\\S_{1}+S_{2}+S_{3}>S_{4}.
+\end{aligned}
+\]
 
 例 4 的结论，类似于三角形中任意两边之和大于第三边.
 
@@ -176,18 +176,19 @@ V&=\frac{1}{3}\cdot S_{\triangle BCD}\cdot AH=\frac{1}{3}S_{1}\cdot AE\sin\gamma
 现在在平面 $ABM$ 内应用梅涅劳斯定理（第三节例 9）. 设 $AE$ 与 $BF$ 相交于 $O$，对于 $\triangle AEM$ 和截线 $BOF$ 应用梅涅劳斯定理，得
 \[\frac{AO}{OE}\cdot\frac{EB}{BM}\cdot\frac{MF}{FA}=1,\]
 式中 $\dfrac{EB}{BM}=\dfrac{2}{3}$，$\dfrac{MF}{FA}=\dfrac{1}{2}$，
-\[\begin{gathered}
-\frac{AO}{OE}\cdot\frac{2}{3}\cdot\frac{1}{2}=1,\\
-\therefore\quad AO:OE=3:1.
-\end{gathered}\tag{1}\]
+\[
+\begin{aligned}
+\frac{AO}{OE}\cdot\frac{2}{3}\cdot\frac{1}{2} & =1,\\\therefore\quad AO:OE & =3:1.
+\end{aligned}\qquad (1)
+\]
 同理 $AE$ 与 $CG$ 交于点 $O'$，使得
 \[AO':O'E=3:1,\]
 因而 $O'$ 与 $O$ 重合，即 $CG$ 过点 $O$. 同理 $DH$ 也通过点 $O$. 并且，仿照 (1) 式可得
-\[\begin{gathered}
-BO:OF=3:1,\\
-CO:OG=3:1,\\
-DO:OH=3:1.
-\end{gathered}\]
+\[
+\begin{aligned}
+BO:OF & =3:1,\\CO:OG & =3:1,\\DO:OH & =3:1.
+\end{aligned}
+\]
 \zxswfig{0.28}{tikz/part_04_s051}{图 4.9}
 
 例 10 中的 $O$ 点是三角形的重心在立体几何中的推广，称为四面体 $ABCD$ 的重心. 如果四面体 $ABCD$ 是用六根均匀铁丝 $AB$、$BC$、$CA$、$AD$、$BD$、$CD$ 焊接而成的模型，并且在顶点 $A$、$B$、$C$、$D$ 各焊上一个重量相等的金属球，那么这个四面体金属模型的物理重心恰好与几何上的重心 $O$ 重合.
@@ -257,20 +258,22 @@ DO:OH=3:1.
 [例14] 设在四面体 $ABCD$ 中，$BC=a$，$CA=b$，$AB=c$，$DA=x$，$DB=y$，$DC=z$，则其体积 $V$ 可按下式计算：
 \[V=\frac{1}{12}\sqrt{LMN+(2xyz)^{2}-(xL)^{2}-(yM)^{2}-(zN)^{2}},\]
 其中
-\[\begin{gathered}
-L=y^{2}+z^{2}-a^{2},\quad M=z^{2}+x^{2}-b^{2},\\
-N=x^{2}+y^{2}-c^{2}.
-\end{gathered}\]
+\[
+\begin{aligned}
+L & =y^{2}+z^{2}-a^{2},\quad M=z^{2}+x^{2}-b^{2},\\N & =x^{2}+y^{2}-c^{2}.
+\end{aligned}
+\]
 
 证明　如图 4.14，设二面角 $A-CD-B=\theta$，
 \[S_{\triangle DBC}=S_{1},\quad S_{\triangle DCA}=S_{2},\]
 则由例 13 得
 \[V=\frac{2}{3z}S_{1}S_{2}\sin\theta.\tag{1}\]
 又记
-\[\begin{gathered}
-\angle BDC=\alpha,\quad \angle CDA=\beta,\\
-\angle ADB=\gamma,
-\end{gathered}\]
+\[
+\begin{aligned}
+\angle BDC & =\alpha,\quad \angle CDA=\beta,\\\angle ADB & =\gamma,
+\end{aligned}
+\]
 则
 \[S_{1}=\frac{1}{2}yz\sin\alpha,\quad S_{2}=\frac{1}{2}zx\sin\beta,\]
 代入 (1) 式，得
@@ -350,10 +353,11 @@ Q&=(abc)^{2}+(ayz)^{2}+(bzx)^{2}+(cxy)^{2},
 \zxswfig{0.26}{tikz/part_04_s058}{图 5.3}
 
 根据向量加法法则，回顾图 5.2，可以看出，图中
-\[\begin{gathered}
-\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC},\\
-\overrightarrow{DB}+\overrightarrow{BC}=\overrightarrow{DC}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\overrightarrow{AB}+\overrightarrow{BC} & =\overrightarrow{AC},\\\overrightarrow{DB}+\overrightarrow{BC} & =\overrightarrow{DC}.
+\end{aligned}
+\]
 
 一般地，任意给定三点 $M$、$N$、$P$，用不着看图，就能写出向量加法的等式：
 \[\overrightarrow{MN}+\overrightarrow{NP}=\overrightarrow{MP}.\]
@@ -384,10 +388,11 @@ Q&=(abc)^{2}+(ayz)^{2}+(bzx)^{2}+(cxy)^{2},
 \[p\vec{a}+q\vec{a}=(p+q)\vec{a}.\]
 
 向量的加法运算满足交换律和结合律：
-\[\begin{gathered}
-\vec{a}+\vec{b}=\vec{b}+\vec{a},\\
-(\vec{a}+\vec{b})+\vec{c}=\vec{a}+(\vec{b}+\vec{c}).
-\end{gathered}\]
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\vec{b}+\vec{a},\\(\vec{a}+\vec{b})+\vec{c} & =\vec{a}+(\vec{b}+\vec{c}).
+\end{aligned}
+\]
 这两个运算律的几何意义如图 5.6 和 5.7 所示.
 \zxswfigpair{tikz/part_04_s061}{图 5.6}{tikz/part_04_s062}{图 5.7}
 
@@ -412,22 +417,21 @@ Q&=(abc)^{2}+(ayz)^{2}+(bzx)^{2}+(cxy)^{2},
 如果另有一个向量 $\vec{b}=\{b_{1},b_{2}\}$，那么为了使 $\vec{a}=\vec{b}$，必须且只需 $a_{1}=b_{1}$，且 $a_{2}=b_{2}$.
 
 此外还有
-\[\begin{gathered}
-p\vec{a}=\{pa_{1},pa_{2}\},\\
-\vec{a}+\vec{b}=\{a_{1}+b_{1},a_{2}+b_{2}\},\\
-\vec{a}-\vec{b}=\{a_{1}-b_{1},a_{2}-b_{2}\},\\
-|\vec{a}|=\sqrt{a_{1}^{2}+a_{2}^{2}}.
-\end{gathered}\]
+\[
+\begin{aligned}
+p\vec{a} & =\{pa_{1},pa_{2}\},\\\vec{a}+\vec{b} & =\{a_{1}+b_{1},a_{2}+b_{2}\},\\\vec{a}-\vec{b} & =\{a_{1}-b_{1},a_{2}-b_{2}\},\\|\vec{a}| & =\sqrt{a_{1}^{2}+a_{2}^{2}}.
+\end{aligned}
+\]
 
 对于任意两个向量 $\vec{a}$ 和 $\vec{b}$，规定一种乘法运算，叫做 $\vec{a}$ 与 $\vec{b}$ 的内积，记为 $\vec{a}\cdot\vec{b}$，其结果是一个实数，由下式确定：
 \[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}.\]
 
 内积有下列性质：
-\[\begin{gathered}
-\vec{b}\cdot\vec{a}=\vec{a}\cdot\vec{b},\\
-\vec{a}\cdot(p\vec{b}+q\vec{c})=p\vec{a}\cdot\vec{b}+q\vec{a}\cdot\vec{c},\\
-\vec{a}\cdot\vec{a}=|\vec{a}|^{2}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\vec{b}\cdot\vec{a} & =\vec{a}\cdot\vec{b},\\\vec{a}\cdot(p\vec{b}+q\vec{c}) & =p\vec{a}\cdot\vec{b}+q\vec{a}\cdot\vec{c},\\\vec{a}\cdot\vec{a} & =|\vec{a}|^{2}.
+\end{aligned}
+\]
 
 通常把 $\vec{a}\cdot\vec{a}$ 简单地写成 $\vec{a}^{2}$.
 
@@ -437,13 +441,11 @@ p\vec{a}=\{pa_{1},pa_{2}\},\\
 解　由图示尺寸得
 \[\vec{a}=\{3,4\},\quad \vec{b}=\{5,1\},\]
 因而
-\[\begin{gathered}
-\vec{a}+\vec{b}=\{3+5,4+1\}=\{8,5\},\\
-\vec{a}\cdot\vec{b}=3\cdot 5+4\cdot 1=19,\\
-\vec{a}^{2}=\vec{a}\cdot\vec{a}=3^{2}+4^{2}=25,\\
-|\vec{a}|=\sqrt{3^{2}+4^{2}}=5,\\
-|\vec{b}|=\sqrt{5^{2}+1}=\sqrt{26}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\{3+5,4+1\}=\{8,5\},\\\vec{a}\cdot\vec{b} & =3\cdot 5+4\cdot 1=19,\\\vec{a}^{2} & =\vec{a}\cdot\vec{a}=3^{2}+4^{2}=25,\\|\vec{a}| & =\sqrt{3^{2}+4^{2}}=5,\\|\vec{b}| & =\sqrt{5^{2}+1}=\sqrt{26}.
+\end{aligned}
+\]
 
 [例2] 证明等式
 \[(\vec{a}+\vec{b})^{2}+(\vec{a}-\vec{b})^{2}=2(\vec{a}^{2}+\vec{b}^{2}),\]
@@ -540,17 +542,19 @@ $z$ 的符号依 $\overrightarrow{NM}$ 的方向而定：当 $\overrightarrow{NM
 其中 $a_{1}$、$a_{2}$、$a_{3}$ 是实数，叫做向量 $\vec{a}$ 的分量. 上式也可简单地写成
 \[\vec{a}=\{a_{1},a_{2},a_{3}\}.\]
 这时
-\[\begin{gathered}
-|\vec{a}|=\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}},\\
-p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
-\end{gathered}\]
+\[
+\begin{aligned}
+|\vec{a}| & =\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}},\\p\vec{a} & =\{pa_{1},pa_{2},pa_{3}\},
+\end{aligned}
+\]
 其中 $p$ 是任意实数. 设另有一个向量
 \[\vec{b}=\{b_{1},b_{2},b_{3}\},\]
 那么
-\[\begin{gathered}
-\vec{a}+\vec{b}=\{a_{1}+b_{1},a_{2}+b_{2},a_{3}+b_{3}\},\\
-\vec{a}-\vec{b}=\{a_{1}-b_{1},a_{2}-b_{2},a_{3}-b_{3}\}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\{a_{1}+b_{1},a_{2}+b_{2},a_{3}+b_{3}\},\\\vec{a}-\vec{b} & =\{a_{1}-b_{1},a_{2}-b_{2},a_{3}-b_{3}\}.
+\end{aligned}
+\]
 
 向量 $\vec{a}$ 与 $\vec{b}$ 的内积 $\vec{a}\cdot\vec{b}$ 由下式定义：
 \[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}.\]
@@ -564,11 +568,11 @@ p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
 [例5] 平行六面体的对角线的平方和与各棱的平方和之间有什么关系？
 
 解　如图 5.13，设在平行六面体 $ABCD-EFGH$ 中，
-\[\begin{gathered}
-\overrightarrow{AB}=\vec{a},\\
-\overrightarrow{AD}=\vec{b},\\
-\overrightarrow{AE}=\vec{c},
-\end{gathered}\]
+\[
+\begin{aligned}
+\overrightarrow{AB} & =\vec{a},\\\overrightarrow{AD} & =\vec{b},\\\overrightarrow{AE} & =\vec{c},
+\end{aligned}
+\]
 \zxswfig{0.34}{tikz/part_04_s068}{图 5.13}
 
 那么平行六面体的对角线可表示为：
@@ -599,16 +603,17 @@ p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
 什么时候等号成立？
 
 解　如图 5.14，设
-\[\begin{gathered}
-\overrightarrow{DA}=\vec{a},\\
-\overrightarrow{DB}=\vec{b},\\
-\overrightarrow{DC}=\vec{c},
-\end{gathered}\]
+\[
+\begin{aligned}
+\overrightarrow{DA} & =\vec{a},\\\overrightarrow{DB} & =\vec{b},\\\overrightarrow{DC} & =\vec{c},
+\end{aligned}
+\]
 则
-\[\begin{gathered}
-\overrightarrow{AB}=\vec{b}-\vec{a},\\
-\overrightarrow{BC}=\vec{c}-\vec{b},\quad \overrightarrow{CA}=\vec{a}-\vec{c}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\overrightarrow{AB} & =\vec{b}-\vec{a},\\\overrightarrow{BC} & =\vec{c}-\vec{b},\quad \overrightarrow{CA}=\vec{a}-\vec{c}.
+\end{aligned}
+\]
 \zxswfig{0.32}{tikz/part_04_s069}{图 5.14}
 
 因而
@@ -644,10 +649,11 @@ p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
 \[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\tag{1}\]
 
 在空间中，利用向量沿坐标轴方向的分解，可设
-\[\begin{gathered}
-\vec{a}=\{a_{1},a_{2},a_{3}\},\\
-\vec{b}=\{b_{1},b_{2},b_{3}\}.
-\end{gathered}\]
+\[
+\begin{aligned}
+\vec{a} & =\{a_{1},a_{2},a_{3}\},\\\vec{b} & =\{b_{1},b_{2},b_{3}\}.
+\end{aligned}
+\]
 把向量运算用分量 $a_{1}$、$a_{2}$、$a_{3}$ 和 $b_{1}$、$b_{2}$、$b_{3}$ 表达出来，(1) 式成为
 \[\cos\theta=\frac{a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}}{\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}\sqrt{b_{1}^{2}+b_{2}^{2}+b_{3}^{2}}}.\tag{2}\]
 从 (2) 式立刻看出相应的不等式，并且能猜出其中等号成立的条件. 这些将在下面的例 7 中讨论.
@@ -673,11 +679,11 @@ p\vec{a}=\{pa_{1},pa_{2},pa_{3}\},
 所以
 \[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}.\]
 为了使上式中的等号成立，必须且只需下列三式同时成立：
-\[\begin{gathered}
-a_{2}b_{1}-a_{1}b_{2}=0,\\
-a_{3}b_{1}-a_{1}b_{3}=0,\\
-a_{2}b_{3}-a_{3}b_{2}=0.
-\end{gathered}\]
+\[
+\begin{aligned}
+a_{2}b_{1}-a_{1}b_{2} & =0,\\a_{3}b_{1}-a_{1}b_{3} & =0,\\a_{2}b_{3}-a_{3}b_{2} & =0.
+\end{aligned}
+\]
 这三个等式可以合并写成
 \[\frac{a_{1}}{b_{1}}=\frac{a_{2}}{b_{2}}=\frac{a_{3}}{b_{3}},\]
 所以当且仅当 $(a_{1},a_{2},a_{3})$ 和 $(b_{1},b_{2},b_{3})$ 中的各数对应成比例时，不等式中的等号成立.
@@ -689,10 +695,11 @@ a_{2}b_{3}-a_{3}b_{2}=0.
 由此猜想一般形式下的不等式，得到下面的例 8.
 
 [例8] 设 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 和 $b_{1}$、$b_{2}$、$\cdots$、$b_{n}$ 是 $2n$ 个任意实数（$n>1$），那么
-\[\begin{gathered}
-(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\\
-\geqslant(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2};
-\end{gathered}\]
+\[
+\begin{aligned}
+(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\\\geqslant(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2};
+\end{aligned}
+\]
 当且仅当有序数组 $(a_{1},a_{2},\cdots,a_{n})$ 和 $(b_{1},b_{2},\cdots,b_{n})$ 中的各数对应成比例时，上式中的等号成立.
 
 % <<<PART_END>>>

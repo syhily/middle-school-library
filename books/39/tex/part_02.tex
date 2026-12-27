@@ -4,7 +4,7 @@
 在本节中，我们要从卫星的能量守恒和面积速度守恒这两个定律出发，来导出人造卫星的椭圆轨道方程。
 
 前面已经指出，人造卫星始终是在通过地球中心的一个轨道平面内运动，这个平面在空间是固定的，即不随地球一起旋转。现在在这个轨道平面内建立极坐标系。以地球中心 $O$ 为坐标原点，以轨道平面上的任一方向 $Ox$ 为极轴（图5·1）。假设人造卫星在极坐标下的运动规律为
-\[ \begin{cases} r = r(t), \\ \theta = \theta(t), \end{cases} \]
+\[ \zxswcases{$r$ & $= r(t),$\\$\theta$ & $= \theta(t),$} \]
 其中 $t$ 表示时间。这是一个以 $t$ 为参数的极坐标方程。我们现在的目的，就是要先列出参数方程，再化成 $r$ 关于 $\theta$ 的方程，从而确定 $r$ 与 $\theta$ 的关系。
 
 \zxswfig{0.32}{tikz/part_02_s015}{图 5·1 轨道平面上的极坐标系}
@@ -106,7 +106,7 @@ $\theta = 0$ 时，$t = 0$，则将（6·6）式积分一次就有
 称为跃度，即函数 $\varphi(\theta)$ 在 $\theta = \pi$ 点的跃度为 $-\pi$。对于 $\theta = -\pi$，$\pm 3\pi$，$\pm 5\pi$，…也可得到同样的结论。
 
 现在可以求 $t(\theta)$ 在 $(\pi, 3\pi)$ 中的表达式了。我们已知（6·8）式的右端第一项中的 $\varphi(\theta)$ 在 $\theta = \pi$ 处具有跃度为 $-\pi$ 的间断性跳跃，而它的第二项是关于一切 $\theta$ 连续的。因为时间 $t$ 关于转角 $\theta$ 应当是连续的，所以为了保持 $t(\theta)$ 在 $\theta = \pi$ 时连续，可以对 $(\pi, 3\pi)$ 中的 $\varphi(\theta)$ 增加一个 $\pi$ 值，以抵消跃度 $-\pi$，对于 $t(\theta)$ 就有
-\[ t(\theta) = \left\{ \begin{aligned} &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right], \\ &\qquad (-\pi < \theta < \pi). \\[8pt] &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right] \\ &\qquad + \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}},\quad (\pi < \theta < 3\pi). \end{aligned} \right. \]
+\[ t(\theta) = \zxswcases{$\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right],$\\$\qquad (-\pi < \theta < \pi).$\\[8pt]$\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right]$\\$\qquad + \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}},\quad (\pi < \theta < 3\pi).$} \]
 如此继续，可得在 $(3\pi, 5\pi)$，$(5\pi, 7\pi)$ 等区间中的表达式。最后，我们就得到一般区间成立的、时间关于转角的连续性表达式为
 
 当 $(2i - 1)\pi < \theta < (2i + 1)\pi$ 时，
@@ -242,9 +242,13 @@ $Oy$ 轴在赤道平面上，并和 $Ox$ 轴相垂直。
 \zxswfig{0.33}{tikz/part_02_s020}{图 7·4 通过赤道 $P$ 点的直角坐标系 $O\text{-}xyz$}
 
 设地球表面上 $Q$ 点的纬度为 $\phi$，经度为 $\sigma$，$Q$ 点与地球中心 $O$ 的距离可取地球平均半径 $R = 6371$ 千米；现在要确定 $Q$ 在直角坐标系 $O\text{-}xyz$ 中的坐标 $(x_Q, y_Q, z_Q)$。为此过 $Q$ 作 $QQ_1$ 垂直于赤道平面，交赤道平面于 $Q_1$ 点，可知：
-\[ \begin{gathered} \angle Q_1 O Q = \phi, \\ \angle S O Q_1 = \sigma, \\ \angle P O Q_1 = \angle S O Q_1 - \angle SOP = \sigma - \sigma_0, \\ OQ_1 = OQ\cos\phi = R\cos\phi. \end{gathered} \]
+\[
+\begin{aligned}
+\angle Q_1 O Q & = \phi,\\\angle S O Q_1 & = \sigma,\\\angle P O Q_1 & = \angle S O Q_1 - \angle SOP = \sigma - \sigma_0,\\OQ_1 & = OQ\cos\phi = R\cos\phi.
+\end{aligned}
+\]
 $OQ_1$ 就是 $OQ$ 在 $O\text{-}xy$ 平面（赤道平面）上的投影，进一步可求出 $OQ$ 在 $Ox$，$Oy$，$Oz$ 各个轴上的投影，因此 $Q$ 点在坐标系 $O\text{-}xyz$ 中的坐标为
-\[ \begin{cases} x_Q = R\cos\phi\cos(\sigma - \sigma_0), \\ y_Q = R\cos\phi\sin(\sigma - \sigma_0), \\ z_Q = R\sin\phi. \end{cases} \tag{7$\cdot$3} \]
+\[ \zxswcases{$x_Q$ & $= R\cos\phi\cos(\sigma - \sigma_0),$\\$y_Q$ & $= R\cos\phi\sin(\sigma - \sigma_0),$\\$z_Q$ & $= R\sin\phi.$} \tag{7$\cdot$3} \]
 
 在这一节的最后，还要说明一下，实际的地球不是一个正球体，而是在赤道部分有少许隆起的椭球体，目前通用的有关数据是：
 

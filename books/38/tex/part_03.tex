@@ -145,43 +145,27 @@ T(\text{“这四人不是胖就是高”})&=T\bigl(\bigwedge_x(\underset{\sim}{
 
 [例 1]\quad 若“老年”的隶属函数为
 \[
-\mu_{\text{老}}(x)=\begin{cases}
-0 & (x\leqslant 50),\\
-\frac{1}{20}(x-50) & (50<x\leqslant 70),\\
-1 & (x>70),
-\end{cases}
+\mu_{\text{老}}(x)=\zxswcases{$0$ & $(x\leqslant 50),$\\$\frac{1}{20}(x-50)$ & $(50<x\leqslant 70),$\\$1$ & $(x>70),$}
 \]
 则“很老”的隶属函数是
 \[
 \begin{aligned}
 \mu_{\text{很老}}(x)&=[\mu_{\text{老}}(x)]^2\\
-&=\begin{cases}
-0 & (x\leqslant 50),\\
-\frac{1}{400}(x-50)^2 & (50<x\leqslant 70),\\
-1 & (x>70).
-\end{cases}
+&=\zxswcases{$0$ & $(x\leqslant 50),$\\$\frac{1}{400}(x-50)^2$ & $(50<x\leqslant 70),$\\$1$ & $(x>70).$}
 \end{aligned}
 \]
 “不很老”的隶属函数为
 \[
 \begin{aligned}
 \mu_{\text{不很老}}(x)&=1-\mu_{\text{很老}}(x)\\
-&=\begin{cases}
-1 & (x\leqslant 50),\\
-1-\frac{1}{400}(x-50)^2 & (50<x\leqslant 70),\\
-0 & (x>70).
-\end{cases}
+&=\zxswcases{$1$ & $(x\leqslant 50),$\\$1-\frac{1}{400}(x-50)^2$ & $(50<x\leqslant 70),$\\$0$ & $(x>70).$}
 \end{aligned}
 \]
 注意，它和“很不老”是有区别的，后者的隶属函数是
 \[
 \begin{aligned}
 \mu_{\text{很不老}}(x)&=[\mu_{\text{不老}}(x)]^2\\
-&=\begin{cases}
-1 & (x\leqslant 50),\\
-\left[1-\frac{1}{20}(x-50)\right]^2 & (50<x\leqslant 70),\\
-0 & (x>70).
-\end{cases}
+&=\zxswcases{$1$ & $(x\leqslant 50),$\\$\left[1-\frac{1}{20}(x-50)\right]^2$ & $(50<x\leqslant 70),$\\$0$ & $(x>70).$}
 \end{aligned}
 \]
 这样，利用少量原词的隶属函数，再根据事先约定的某些句法规则，就能描述许多内容更加丰富的复合词的词意，这有它的重要的理论意义和实用价值。
@@ -206,25 +190,15 @@ T(\text{“这四人不是胖就是高”})&=T\bigl(\bigwedge_x(\underset{\sim}{
 \]
 二值逻辑中的“真”的隶属函数只在 $1$ 上取值 $1$，其他都取值 $0$，所以，应把它理解成“完全真”，即
 \[
-\mu_{\text{完全真}}(x)=\begin{cases}
-1 & (x=1);\\
-0 & (x\neq 1).
-\end{cases}
+\mu_{\text{完全真}}(x)=\zxswcases{$1$ & $(x=1);$\\$0$ & $(x\neq 1).$}
 \]
 同样，二值逻辑中的“假”，现在应理解成“完全假”，即
 \[
-\mu_{\text{完全假}}(x)=\begin{cases}
-0 & (x\neq 0);\\
-1 & (x=0).
-\end{cases}
+\mu_{\text{完全假}}(x)=\zxswcases{$0$ & $(x\neq 0);$\\$1$ & $(x=0).$}
 \]
 当然，上述对原词“真”、“假”词义的理解，也还有可以探讨的地方。(1) 式的规定，实际上是把“假”看成“真”的否定，即“不真”$=$“假”，这种定义并不太符合实际，例如，“不好”未必就“坏”，“不美”未必就“丑”，所以，把“假”看成“不真”，是过于简单。怎么解决这个问题？“真”的隶属函数一种更接近实际的定义可以是
 \[
-\mu_{\text{真}}(x)=\begin{cases}
-0 & (0\leqslant x\leqslant a);\\
-2\left(\frac{x-a}{1-a}\right)^2 & \left(a\leqslant x\leqslant\frac{a+1}{2}\right);\\
-1-2\left(\frac{x-a}{1-a}\right)^2 & \left(\frac{a+1}{2}\leqslant x\leqslant 1\right).
-\end{cases}
+\mu_{\text{真}}(x)=\zxswcases{$0$ & $(0\leqslant x\leqslant a);$\\$2\left(\frac{x-a}{1-a}\right)^2$ & $\left(a\leqslant x\leqslant\frac{a+1}{2}\right);$\\$1-2\left(\frac{x-a}{1-a}\right)^2$ & $\left(\frac{a+1}{2}\leqslant x\leqslant 1\right).$}
 \]
 这里 $a$ 是常数，且 $0<a<1$。
 

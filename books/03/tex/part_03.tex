@@ -4,7 +4,7 @@
 在平面几何中，关于三点共线的证明题常被认为是较难入手的，而运用面积关系证明这类问题，有一个明确的方向：只要证明以这三点为顶点所组成的三角形面积为 $0$ 就可以了。但这三点所组成三角形的面积有时不便于直接计算，不妨适当地选取另一点，用下面间接的方法达到目的。
 
 \textbf{[证题术 6]}\quad 要证 $P$ 点在线段 $BC$ 上，可在线段 $BC$ 外适当选取另一点 $A$，证明
-\[\triangle ABC = \triangle ABP + \triangle ACP;\]
+\[\triangle ABC = \triangle ABP + \triangle ACP\]
 或直接应用“张角关系”证明。
 
 下面，便是直接应用张角关系证明三点共线的一例。
@@ -71,15 +71,16 @@
 
 \textbf{[例 3]}\quad $P$ 是 $\triangle ABC$ 外接圆上任意一点；自点 $P$ 向 $\triangle ABC$ 的三边作垂线，垂足分别为 $Q$、$R$、$S$。求证：$Q$、$R$、$S$ 共线。（图 34）
 
-\zxswwrapl{0.36}{tikz/part_03_s038}{图 34}\textbf{分析}\quad 要证明 $Q$、$R$、$S$ 共线，只要证明
+\textbf{分析}\quad 要证明 $Q$、$R$、$S$ 共线，只要证明
 \[\triangle PRS = \triangle PRQ + \triangle PSQ\]
 就可以了。
 
-\textbf{证明}
+\zxswwrapl{0.32}{tikz/part_03_s038}{图 34}\textbf{证明}
 \[\triangle PRS = \frac{1}{2}PR \cdot PS\sin\angle RPS,\tag{1}\]
 \[\begin{aligned}
 &\triangle PRQ + \triangle PSQ\\
-={}& \frac{1}{2}[PR \cdot PQ\sin\angle RPQ + PS \cdot PQ\sin\angle SPQ].
+={}& \frac{1}{2}[PR \cdot PQ\sin\angle RPQ\\
+&\quad + PS \cdot PQ\sin\angle SPQ].
 \end{aligned}\tag{2}\]
 令 $\angle RPQ = \alpha$、$\angle SPQ = \beta$，那末 $\angle RPS = \alpha + \beta$，令圆的半径为 $r$，$\angle PCQ = \angle 1$、$\angle PBQ = \angle 2$。由于点 $P$ 在圆周上，所以 $\angle 1 + \angle 2 = A$。又因为 $\angle PQC$、$\angle PRC$、$\angle PSB$、$\angle PQB$ 均为直角，所以
 \[\alpha = \angle ACB,\quad \beta = \angle ABC,\quad \alpha + \beta = 180^{\circ} - A.\]
@@ -100,11 +101,13 @@ $Q$、$R$、$S$ 三点共线。$\square$
 \zxswwrapr{0.34}{tikz/part_03_s039}{图 35}\textbf{证明}\quad 设 $\triangle ABD = s$，$\dfrac{AF}{BF} = \lambda$，$\dfrac{BD}{CD} = \mu$，那末 $\dfrac{AE}{CE} = \lambda\mu$。于是由比例定理，得
 \[\triangle BDF = \frac{1}{1+\lambda}s,\quad \triangle BED = \frac{1}{1+\lambda\mu}s,\]
 \[\begin{aligned}
-\triangle BEF &= \frac{1}{1+\lambda}\triangle ABE = \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu}\triangle ABC\\
+\triangle BEF &= \frac{1}{1+\lambda}\triangle ABE\\
+&= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu}\triangle ABC\\
 &= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu} \cdot \frac{\mu-1}{\mu}s,
 \end{aligned}\]
 \[\begin{aligned}
-\therefore\quad \triangle BEF + \triangle BED &= \left(\frac{\lambda}{1+\lambda} \cdot \frac{\mu-1}{1+\lambda\mu} + \frac{1}{1+\lambda\mu}\right)s\\
+\therefore\quad &\triangle BEF + \triangle BED\\
+&= \left(\frac{\lambda}{1+\lambda} \cdot \frac{\mu-1}{1+\lambda\mu} + \frac{1}{1+\lambda\mu}\right)s\\
 &= \frac{s}{1+\lambda} = \triangle BDF.
 \end{aligned}\]
 $\therefore$ $D$、$E$、$F$ 三点共线。$\square$
@@ -122,9 +125,9 @@ $\therefore$ $D$、$E$、$F$ 三点共线。$\square$
 \[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1,\]
 求证：$AD$、$BE$、$CF$ 交于一点。（图 36）
 
-\zxswwrapr{0.34}{tikz/part_03_s040}{图 36}\textbf{分析}\quad 要证明 $AD$、$BE$、$CF$ 交于一点，设 $AD$、$BE$ 交于 $O$，只要证明 $C$、$O$、$F$ 三点共线就可以了。
+\textbf{分析}\quad 要证明 $AD$、$BE$、$CF$ 交于一点，设 $AD$、$BE$ 交于 $O$，只要证明 $C$、$O$、$F$ 三点共线就可以了。
 
-\textbf{证明}\quad 令 $\triangle ABC$ 面积为 $s$，并设
+\zxswwrapr{0.34}{tikz/part_03_s040}{图 36}\textbf{证明}\quad 令 $\triangle ABC$ 面积为 $s$，并设
 \[AF : BF = \lambda : 1,\quad BD : CD = \mu : 1,\]
 那末
 \[CE : AE = 1 : \lambda\mu.\]
@@ -207,11 +210,12 @@ ii) 图 37（2）的情形，有
 
 \textbf{[例 1]}\quad 菱形 $BFDE$ 的三顶点 $D$、$E$、$F$ 分别在 $\triangle ABC$ 的 $AC$、$AB$、$BC$ 边上。已知 $AB = c$、$BC = a$。求菱形的周长。（图 38）
 
-\zxswwrapr{0.32}{tikz/part_03_s042}{图 38}\textbf{解}\quad 设菱形边长为 $x$，列出面积方程
+\zxswwrapr[2]{0.32}{tikz/part_03_s042}{图 38}\textbf{解}\quad 设菱形边长为 $x$，列出面积方程
 \[\triangle ABC = \triangle AED + \triangle DFC + S_{BFDE},\]
 由于 $\angle AED = \angle DFC = \angle B$，所以
 \[\begin{aligned}
-\frac{1}{2}ac\sin B &= \frac{1}{2}x(c-x)\sin B + \frac{1}{2}x(a-x)\sin B + x^2\sin B,\\
+\frac{1}{2}ac\sin B &= \frac{1}{2}x(c-x)\sin B\\
+&\quad + \frac{1}{2}x(a-x)\sin B + x^2\sin B,\\
 ac &= x(c-x) + x(a-x) + 2x^2\\
 &= (a+c)x,\\
 \therefore\quad x &= \frac{ac}{a+c}.
@@ -238,7 +242,9 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 \textbf{[例 3]}\quad 已知 $D$、$E$ 是 $AB$ 的三分点，即 $AD = DE = EB$；以 $DE$ 为直径作半圆，在半圆上任取一点 $C$。求证：
 \[\tg\angle ACD \cdot \tg\angle BCE = \frac{1}{4}.\]（图 40）
 
-\zxswwrapr{0.38}{tikz/part_03_s044}{图 40}\textbf{证明}\quad 令 $\angle ACD = \alpha$，$\angle BCE = \beta$，由于
+\zxswfig{0.55}{tikz/part_03_s044}{图 40}
+
+\textbf{证明}\quad 令 $\angle ACD = \alpha$，$\angle BCE = \beta$，由于
 \[\triangle CAD = \frac{1}{2}AC \cdot DC\sin\alpha,\]
 \[\triangle CAE = \frac{1}{2}AC \cdot CE\sin(\alpha+90^{\circ}),\]
 又 $AE = 2AD$，所以 $\triangle CAE = 2\triangle CAD$，
@@ -340,9 +346,9 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 最基本的代数不等式是 $x^2 \geqslant 0$，等号当且仅当 $x = 0$ 时成立，其几何意义可理解为“边长不为 $0$ 的正方形其面积恒为正。”从这个不等式向前再走一步，便得到平均不等式的一种形式：
 \[x^2 + y^2 \geqslant 2xy.\]
 
-众所熟知，这个不等式可以用面积关系说明，如图 43 所示，阴影部分面积恰为 $2xy$，所以 $x^2 + y^2$ 比 $2xy$ 多出了正方形 $*$ 之面积。
+\zxswwrapl{0.3}{tikz/part_03_s048}{图 43}众所熟知，这个不等式可以用面积关系说明，如图 43 所示，阴影部分面积恰为 $2xy$，所以 $x^2 + y^2$ 比 $2xy$ 多出了正方形 $*$ 之面积。
 
-\zxswwrapl{0.3}{tikz/part_03_s048}{图 43}另一方面，最基本的几何不等式是：“在任意三角形中，大边对大角，大角对大边。”这个事实也容易从面积关系导出。事实上，由三角形面积公式得
+另一方面，最基本的几何不等式是：“在任意三角形中，大边对大角，大角对大边。”这个事实也容易从面积关系导出。事实上，由三角形面积公式得
 \[\frac{1}{2}ab\sin C = \frac{1}{2}ac\sin B,\]
 约去 $\dfrac{a}{2}$，得 $b\sin C = c\sin B$。当 $b > c$ 时 $\sin B > \sin C$，反之亦成立。
 
@@ -386,7 +392,8 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 \zxswwrapr{0.3}{tikz/part_03_s050}{图 45}\textbf{证明}\quad 作直角三角形 $OAC$ 使 $A = 90^{\circ}$，$\angle COA = x_1$，在 $AC$ 上取 $B$ 点，使 $\angle BOA = x_2$。过 $B$ 作以 $O$ 为圆心的圆弧交 $OC$ 于 $D$、交 $OA$ 的延长线于 $E$（图 45），于是
 \[\begin{aligned}
 \frac{\tg x_1}{\tg x_2} &= \frac{\triangle OAC}{\triangle OAB} = 1 + \frac{\triangle OBC}{\triangle OAB}\\
-&> 1 + \frac{\text{扇形 } OBD \text{ 面积}}{\text{扇形 } OEB \text{ 面积}} = 1 + \frac{x_1 - x_2}{x_2} = \frac{x_1}{x_2}. \qquad \square
+&> 1 + \frac{\text{扇形 } OBD \text{ 面积}}{\text{扇形 } OEB \text{ 面积}} = 1 + \frac{x_1 - x_2}{x_2}\\
+&= \frac{x_1}{x_2}. \qquad \square
 \end{aligned}\]
 
 \textbf{[例 3]}\quad 在 $\triangle ABC$ 内任取一点 $P$。连结 $AP$、$BP$、$CP$ 分别交对边于 $A'$、$B'$、$C'$。那末在比值 $\dfrac{AP}{PA'}$、$\dfrac{BP}{PB'}$、$\dfrac{CP}{PC'}$ 中，必有不大于 $2$ 者，也必有不小于 $2$ 者。（图 46）

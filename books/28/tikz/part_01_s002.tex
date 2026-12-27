@@ -11,10 +11,10 @@
 \node[v,label=below:{$v_6$}] (v6) at (1.0,-1.25) {};
 \node[v,label=below right:{$v_4$}] (v4) at (2.1,-0.8) {};
 \node[v,label=right:{$v_5$}] (v5) at (3.3,-0.8) {};
-\draw[de] (v2) to[bend right=30] node[lb,above]{$a_7$} (v1);
+\draw[de] (v1) to[bend left=30] node[lb,above]{$a_7$} (v2);
 \draw[de] (v1) to[bend right=30] node[lb,below]{$a_6$} (v2);
-\draw[de] (v2) to[bend right=25] node[lb,above]{$a_4$} (v3);
-\draw[de] (v2) to[bend left=25] node[lb,below]{$a_5$} (v3);
+\draw[de] (v3) to[bend right=25] node[lb,above]{$a_4$} (v2);
+\draw[de] (v2) to[bend right=25] node[lb,below]{$a_5$} (v3);
 \draw[de] (v7)--node[lb,left]{$a_8$} (v1);
 \draw[de] (v2)--node[lb,right,pos=0.55]{$a_1$} (v4);
 \draw[de] (v7)--node[lb,above]{$a_9$} (v6);
@@ -26,14 +26,14 @@
 
 \node[v,label=left:{$v_2$}] (u2) at (0,0.8) {};
 \node[v,label=above:{$v_1$}] (u1) at (1.5,1.1) {};
-\node[v,label=below:{$v_6$}] (u6) at (1.5,-0.6) {};
+\node[v,label=below:{$v_3$}] (u3b) at (1.5,-0.6) {};
 \node[v,label=below:{$v_4$}] (u4) at (2.7,0.0) {};
-\node[v,label=above left:{$v_3$}] (u3) at (3.5,1.4) {};
-\node[v,label=below right:{$v_5$}] (u5) at (4.5,0.5) {};
-\draw[e] (u2)--node[lb,above]{$e_1$} (u1) (u2)--node[lb,below left]{$e_3$} (u6);
-\draw[e] (u6) to[bend right=25] node[lb,left]{$e_4$} (u1);
-\draw[e] (u6) to[bend left=25] node[lb,right]{$e_2$} (u1);
-\draw[e] (u3)--node[lb,above]{$e_5$} (u5);
+\node[v,label=above left:{$v_5$}] (u5b) at (3.5,1.4) {};
+\node[v,label=below right:{$v_6$}] (u6b) at (4.5,0.5) {};
+\draw[e] (u2)--node[lb,above]{$e_1$} (u1) (u2)--node[lb,below left]{$e_5$} (u3b);
+\draw[e] (u3b) to[bend left=25] node[lb,left]{$e_4$} (u1);
+\draw[e] (u3b) to[bend right=25] node[lb,right]{$e_3$} (u1);
+\draw[e] (u5b)--node[lb,above]{$e_2$} (u6b);
 \node[sub] at (2.1,-2.05) {(b) 图 $G$};
 
 \end{scope}

@@ -115,42 +115,37 @@ A \cup B = \{x \mid x \in A \text{ 或 } x \in B\}.
 
 S1) 等幂律
 \[
-\begin{gathered}
-A \cup A = A \\
-A \cap A = A
-\end{gathered}
+\begin{aligned}
+A \cup A & = A\\A \cap A & = A
+\end{aligned}
 \]
 
 S2) 交换律
 \[
-\begin{gathered}
-A \cup B = B \cup A \\
-A \cap B = B \cap A
-\end{gathered}
+\begin{aligned}
+A \cup B & = B \cup A\\A \cap B & = B \cap A
+\end{aligned}
 \]
 
 S3) 结合律
 \[
-\begin{gathered}
-(A \cup B) \cup C = A \cup (B \cup C) \\
-(A \cap B) \cap C = A \cap (B \cap C)
-\end{gathered}
+\begin{aligned}
+(A \cup B) \cup C & = A \cup (B \cup C)\\(A \cap B) \cap C & = A \cap (B \cap C)
+\end{aligned}
 \]
 
 S4) 分配律
 \[
-\begin{gathered}
-A \cap (B \cup C) = (A \cap B) \cup (A \cap C) \\
-A \cup (B \cap C) = (A \cup B) \cap (A \cup C)
-\end{gathered}
+\begin{aligned}
+A \cap (B \cup C) & = (A \cap B) \cup (A \cap C)\\A \cup (B \cap C) & = (A \cup B) \cap (A \cup C)
+\end{aligned}
 \]
 
 S5) 德·摩根律
 \[
-\begin{gathered}
-(\overline{A \cup B}) = \overline{A} \cap \overline{B} \\
-(\overline{A \cap B}) = \overline{A} \cup \overline{B}
-\end{gathered}
+\begin{aligned}
+(\overline{A \cup B}) & = \overline{A} \cap \overline{B}\\(\overline{A \cap B}) & = \overline{A} \cup \overline{B}
+\end{aligned}
 \]
 
 S6) 双重否定律
@@ -160,20 +155,16 @@ S6) 双重否定律
 
 S7) 两极律
 \[
-\begin{gathered}
-U \cup A = U \\
-\varnothing \cup A = A \\
-U \cap A = A \\
-\varnothing \cap A = \varnothing
-\end{gathered}
+\begin{aligned}
+U \cup A & = U\\\varnothing \cup A & = A\\U \cap A & = A\\\varnothing \cap A & = \varnothing
+\end{aligned}
 \]
 
 S8) 补余律
 \[
-\begin{gathered}
-A \cup \overline{A} = U \\
-A \cap \overline{A} = \varnothing
-\end{gathered}
+\begin{aligned}
+A \cup \overline{A} & = U\\A \cap \overline{A} & = \varnothing
+\end{aligned}
 \]
 
 严格证明这些性质，要用前面介绍的“绕圈子”的办法。不过，我们宁可利用一些具体例子来说明，这将更直观而易于接受。
@@ -251,10 +242,9 @@ g(a_{1}) = g(a_{2}) = g(a_{3}) = b_{2},\quad g(a_{4}) = b_{1}.
 
 \textbf{定义 8}\quad 若 $A=\{a_{1}, a_{2}, a_{3}, a_{4}\}$，$B=\{b_{1}, b_{2}\}$，则全体有序对的集合
 \[
-\begin{gathered}
-\{(a_{1}, b_{1}),\ (a_{2}, b_{1}),\ (a_{3}, b_{1}),\ (a_{4}, b_{1}), \\
-(a_{1}, b_{2}),\ (a_{2}, b_{2}),\ (a_{3}, b_{2}),\ (a_{4}, b_{2})\}
-\end{gathered}
+\begin{aligned}
+\{(a_{1}, b_{1}),\ (a_{2}, b_{1}),\ (a_{3}, b_{1}),\ (a_{4}, b_{1}),\\(a_{1}, b_{2}),\ (a_{2}, b_{2}),\ (a_{3}, b_{2}),\ (a_{4}, b_{2})\}
+\end{aligned}
 \]
 称为 $A$、$B$ 的直积，记作 $A \times B$。
 
@@ -266,11 +256,9 @@ g(a_{1}) = g(a_{2}) = g(a_{3}) = b_{2},\quad g(a_{4}) = b_{1}.
 
 [例 4]\quad 设 $A=B=\{1, 2, 3\}$，则 $A \times B$ 可写成 $A \times A$。它由下列 9 个元素组成
 \[
-\begin{gathered}
-(1, 1),\ (1, 2),\ (1, 3) \\
-(2, 1),\ (2, 2),\ (2, 3) \\
-(3, 1),\ (3, 2),\ (3, 3)
-\end{gathered}
+\begin{aligned}
+(1, 1),\ (1, 2),\ (1, 3)\\(2, 1),\ (2, 2),\ (2, 3)\\(3, 1),\ (3, 2),\ (3, 3)
+\end{aligned}
 \]
 
 \zxswfig{0.38}{tikz/part_01_s002}{}
@@ -310,10 +298,9 @@ A \times B = \{ & (a_{1}, b_{1}),\ (a_{2}, b_{1}),\ (a_{3}, b_{1}),\ (a_{4}, b_{
 
 [例 6]\quad 接例 4。
 \[
-\begin{gathered}
-A = B = \{1, 2, 3\} \\
-A \times B = \{(a, b) \mid a = 1, 2, 3,\ b = 1, 2, 3\}
-\end{gathered}
+\begin{aligned}
+A & = B = \{1, 2, 3\}\\A \times B & = \{(a, b) \mid a = 1, 2, 3,\ b = 1, 2, 3\}
+\end{aligned}
 \]
 若定义 $aRb$ 为 $a$ 大于 $b$，即 $R$ 为“大于”关系，这个关系由 $A \times B$ 的子集
 \[
@@ -468,42 +455,37 @@ P \land \neg P = 0.
 
 L1) 等幂律
 \[
-\begin{gathered}
-P \lor P = P \\
-P \land P = P
-\end{gathered}
+\begin{aligned}
+P \lor P & = P\\P \land P & = P
+\end{aligned}
 \]
 
 L2) 交换律
 \[
-\begin{gathered}
-P \lor Q = Q \lor P \\
-P \land Q = Q \land P
-\end{gathered}
+\begin{aligned}
+P \lor Q & = Q \lor P\\P \land Q & = Q \land P
+\end{aligned}
 \]
 
 L3) 结合律
 \[
-\begin{gathered}
-(P \lor Q) \lor R = P \lor (Q \lor R) \\
-(P \land Q) \land R = P \land (Q \land R)
-\end{gathered}
+\begin{aligned}
+(P \lor Q) \lor R & = P \lor (Q \lor R)\\(P \land Q) \land R & = P \land (Q \land R)
+\end{aligned}
 \]
 
 L4) 分配律
 \[
-\begin{gathered}
-P \land (Q \lor R) = (P \land Q) \lor (P \land R) \\
-P \lor (Q \land R) = (P \lor Q) \land (P \lor R)
-\end{gathered}
+\begin{aligned}
+P \land (Q \lor R) & = (P \land Q) \lor (P \land R)\\P \lor (Q \land R) & = (P \lor Q) \land (P \lor R)
+\end{aligned}
 \]
 
 L5) 德·摩根律
 \[
-\begin{gathered}
-\neg(P \lor Q) = \neg P \land \neg Q \\
-\neg(P \land Q) = \neg P \lor \neg Q
-\end{gathered}
+\begin{aligned}
+\neg(P \lor Q) & = \neg P \land \neg Q\\\neg(P \land Q) & = \neg P \lor \neg Q
+\end{aligned}
 \]
 
 L6) 双重否定律
@@ -513,20 +495,16 @@ L6) 双重否定律
 
 L7) 0--1 律
 \[
-\begin{gathered}
-1 \lor P = 1 \\
-0 \lor P = P \\
-1 \land P = P \\
-0 \land P = 0
-\end{gathered}
+\begin{aligned}
+1 \lor P & = 1\\0 \lor P & = P\\1 \land P & = P\\0 \land P & = 0
+\end{aligned}
 \]
 
 L8) 补余律
 \[
-\begin{gathered}
-P \lor \neg P = 1 \\
-P \land \neg P = 0
-\end{gathered}
+\begin{aligned}
+P \lor \neg P & = 1\\P \land \neg P & = 0
+\end{aligned}
 \]
 
 为证明上述性质，只需把等式两端的真值表算出加以比较，例如，我们证明德·摩根律的第一个式子。
@@ -625,13 +603,9 @@ $a \notin A$ & $P(a) = 0$
 
 进一步，对集合 $A$、$B$，设它们的特性谓词分别是 $P(x)$、$Q(x)$，即
 \[
-\begin{gathered}
-A = \{x \mid P(x)\} \\
-B = \{x \mid Q(x)\} \\
-\overline{A} = \{x \mid \neg P(x)\} \\
-A \cap B = \{x \mid P(x) \land Q(x)\} \\
-A \cup B = \{x \mid P(x) \lor Q(x)\}
-\end{gathered}
+\begin{aligned}
+A & = \{x \mid P(x)\}\\B & = \{x \mid Q(x)\}\\\overline{A} & = \{x \mid \neg P(x)\}\\A \cap B & = \{x \mid P(x) \land Q(x)\}\\A \cup B & = \{x \mid P(x) \lor Q(x)\}
+\end{aligned}
 \]
 则有
 
@@ -733,10 +707,7 @@ $P \to R$：若天阴则出门要带伞
 
 我们曾经强调，在集合论中考察集合的着眼点是论域中的元素对该集合的从属关系，而对元素本身的具体性质并不关心。因此，只要对论域的每个元素，都能判断哪个属于该集合哪个不属于，集合就被认为是确定了。我们不妨用数“1”表示“属于”，用数“0”表示“不属于”，则确定一个集合 $A$，就相当于给出论域 $U$ 到 $\{0, 1\}$ 的一个映射
 \[
-f_{A}(x) = \begin{cases}
-1, & x \in A; \\
-0, & x \notin A.
-\end{cases}
+f_{A}(x) = \zxswcases{$1,$ & $x \in A;$\\$0,$ & $x \notin A.$}
 \]
 映射 $f_{A}$ 称为集合 $A$ 的特征函数。可以看出，集合 $A$ 的特征函数 $f_{A}$，就是命题“$x \in A$”的真值函数。同样，若给出 $U$ 到 $\{0, 1\}$ 的任一映射
 \[
@@ -773,10 +744,7 @@ A = \{x \mid |x| \le 1\}
 \]
 的特征函数是
 \[
-f(x) = \begin{cases}
-1 & (|x| \le 1); \\
-0 & (|x| > 1).
-\end{cases}
+f(x) = \zxswcases{$1$ & $(|x| \le 1);$\\$0$ & $(|x| > 1).$}
 \]
 这个函数的图形如图 3 所示。
 
@@ -784,10 +752,7 @@ f(x) = \begin{cases}
 
 又如，论域仍为实数集。实数集到 $\{0, 1\}$ 的映射
 \[
-f(x) = \begin{cases}
-1 & (x \in Q), \\
-0 & (x \notin Q)
-\end{cases}
+f(x) = \zxswcases{$1$ & $(x \in Q),$\\$0$ & $(x \notin Q)$}
 \]
 \begin{center}
 （$Q$ 为有理数集）
@@ -804,12 +769,9 @@ a \land b = \min(a, b) \quad \text{也就是两数中较小的一个。}
 
 于是，若分别以 $f_{A}, f_{B}, f_{\overline{A}}, f_{A \cup B}, f_{A \cap B}$ 表示集合 $A, B, \overline{A}, A \cup B, A \cap B$ 的特征函数，则有
 \[
-\begin{gathered}
-\text{C1) } A \subseteq B \text{ 当且仅当 } f_{A} \le f_{B} \\
-\text{C2) } f_{\overline{A}} = 1 - f_{A} \\
-\text{C3) } f_{A \cup B} = f_{A} \lor f_{B} \\
-\text{C4) } f_{A \cap B} = f_{A} \land f_{B}
-\end{gathered}
+\begin{aligned}
+\text{C1) } A \subseteq B \text{ 当且仅当 } f_{A} \le f_{B}\\\text{C2) } f_{\overline{A}} & = 1 - f_{A}\\\text{C3) } f_{A \cup B} & = f_{A} \lor f_{B}\\\text{C4) } f_{A \cap B} & = f_{A} \land f_{B}
+\end{aligned}
 \]
 
 这些性质的验证是不困难的，例如，证明 C1) 的必要性部分：

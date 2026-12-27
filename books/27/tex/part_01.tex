@@ -42,12 +42,11 @@ f(x) \leqslant f(x_0),
 
 这里，函数 $f(x)$ 在其定义域 $[a, b]$ 上的最小（大）值，是在整个区间上函数值中的最小（大）者，因而又把最小（大）值称作全局极值，或绝对极值（有时也简称为极值）。
 
-如果 $f(x)$ 是定义在闭区间 $[a, b]$ 上的连续函数，可以证明，$f(x)$ 在区间 $[a, b]$ 上的最小（大）值可能是某一局部极值，也可能是在端点的函数值。从而有
-\begin{gather*}
-f_{\min} = \min\left[f(a), f(b), f(x_1), \cdots, f(x_n)\right], \\
-f_{\max} = \max\left[f(a), f(b), f(x_1), \cdots, f(x_n)\right],
-\end{gather*}
-其中 $x_1, x_2, \cdots, x_n$ 是 $f(x)$ 在 $[a, b]$ 上的所有极值点。
+如果 $f(x)$ 是定义在闭区间 $[a, b]$ 上的连续函数，可以证明，$f(x)$ 在区间 $[a, b]$ 上的最小（大）值可能是某一局部极值，也可能是在端点的函数值。从而有\[
+\begin{aligned}
+f_{\min} & = \min\left[f(a), f(b), f(x_1), \cdots, f(x_n)\right],\\f_{\max} & = \max\left[f(a), f(b), f(x_1), \cdots, f(x_n)\right],
+\end{aligned}
+\]其中 $x_1, x_2, \cdots, x_n$ 是 $f(x)$ 在 $[a, b]$ 上的所有极值点。
 
 上述关于一元函数极值的概念，可以类似地推广到多元函数 $f(x_1, x_2, \cdots, x_n)$ 的情形：对于定义在区域 $D$ 上的函数 $f(x_1, x_2, \cdots, x_n)$，设 $X_0 \in D$，如存在 $X_0$ 的一个 $\delta>0$ 的邻域 $O(X_0, \delta)$，当对一切 $X \in O(X_0, \delta)$ 均有
 \[
@@ -63,14 +62,7 @@ f(X) \geqslant f(X_0) \quad (f(X) \leqslant f(X_0))
 
 进一步，还讨论在 $x_1, x_2, \cdots, x_n$ 满足条件
 \[
-\left\{
-\begin{array}{l}
-\varphi_1(x_1, x_2, \cdots, x_n) = 0, \\
-\varphi_2(x_1, x_2, \cdots, x_n) = 0, \\
-\qquad \vdots \\
-\varphi_m(x_1, x_2, \cdots, x_n) = 0
-\end{array}
-\right. \tag{1}
+\zxswcases{$\varphi_1(x_1, x_2, \cdots, x_n)$ & $= 0,$\\$\varphi_2(x_1, x_2, \cdots, x_n)$ & $= 0,$\\$\qquad \vdots$\\$\varphi_m(x_1, x_2, \cdots, x_n)$ & $= 0$ & (1)}
 \]
 下，求出变量 $x_i$（这里 $i=1, 2, \cdots, n$）的一组值，使函数
 \[

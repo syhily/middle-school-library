@@ -5,7 +5,9 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{14.0}{16.8}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) -- (4.8,0) -- (1.3,3.4) --cycle;
+\draw[m] (0,0) -- (4.8,0);
+\draw[d] (4.8,0) -- (1.3,3.4);
+\draw[m] (1.3,3.4) -- (0,0);
 \draw[m] (1.4,1.7) -- (2.5,2.7) -- (3.8,1.8) --cycle;
 \draw[d] (1.4,1.7) -- (0.75,0);
 \draw[d] (2.5,2.7) -- (1.468,0);

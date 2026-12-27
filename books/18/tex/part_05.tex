@@ -1,14 +1,10 @@
 % <<<PART_START>>> book=17 part=part_05 pdf=89-113
 \[
-\begin{cases}
-a_{1}=\dfrac{3}{5},\\[4bp]
-a_{2}=-\dfrac{4}{5},
-\end{cases}
+\zxswcases{$a_{1}$ & $=\dfrac{3}{5},$\\$[4bp]
+a_{2}$ & $=-\dfrac{4}{5},$}
 \qquad
-\begin{cases}
-a_{1}=-\dfrac{3}{5},\\[4bp]
-a_{2}=\dfrac{4}{5}.
-\end{cases}
+\zxswcases{$a_{1}$ & $=-\dfrac{3}{5},$\\$[4bp]
+a_{2}$ & $=\dfrac{4}{5}.$}
 \]
 因此所求的向量 $\overrightarrow{OA}$ 的坐标表示为 $\left(\dfrac{3}{5},\ -\dfrac{4}{5},\ 0\right)$ 或 $\left(-\dfrac{3}{5},\ \dfrac{4}{5},\ 0\right)$。
 
@@ -102,13 +98,11 @@ a_{2}=\dfrac{4}{5}.
 
 但平面 $\alpha$ 内垂直于 $\boldsymbol{c}$ 的向量不一定垂直于 $\boldsymbol{a}$，所以 $(\boldsymbol{a}\times\boldsymbol{b})\times\boldsymbol{c}$ 和 $\boldsymbol{a}\times(\boldsymbol{b}\times\boldsymbol{c})$ 方向不一定相同，因此不一定相等。
 
-（iii）向量的叉乘适合关于加法的分配律，即
-\begin{gather*}
-(\boldsymbol{a}+\boldsymbol{b})\times\boldsymbol{c}=\boldsymbol{a}\times\boldsymbol{c}+\boldsymbol{b}\times\boldsymbol{c},\\
-\boldsymbol{a}\times(\boldsymbol{b}+\boldsymbol{c})=\boldsymbol{a}\times\boldsymbol{b}+\boldsymbol{a}\times\boldsymbol{c}.
-\end{gather*}
-
-这个性质可以像下面这样来证明。
+（iii）向量的叉乘适合关于加法的分配律，即\[
+\begin{aligned}
+(\boldsymbol{a}+\boldsymbol{b})\times\boldsymbol{c} & =\boldsymbol{a}\times\boldsymbol{c}+\boldsymbol{b}\times\boldsymbol{c},\\\boldsymbol{a}\times(\boldsymbol{b}+\boldsymbol{c}) & =\boldsymbol{a}\times\boldsymbol{b}+\boldsymbol{a}\times\boldsymbol{c}.
+\end{aligned}
+\]这个性质可以像下面这样来证明。
 
 首先我们注意到，一个向量 $\boldsymbol{d}$ 叉乘一个向量 $\boldsymbol{e}$ 所得的向量积，可以用向量 $\boldsymbol{d}$ 垂直于向量 $\boldsymbol{e}$ 的分量 $\boldsymbol{d}^{\prime}$ 叉乘 $\boldsymbol{e}$ 所得的向量积来代替。如图 2·35，设 $D'D\parallel OE$ 而 $OD'\perp OE$，那么有
 \[\boldsymbol{d}\times\boldsymbol{e}=\boldsymbol{d}^{\prime}\times\boldsymbol{e},\]
@@ -190,15 +184,11 @@ a_{2}=\dfrac{4}{5}.
 
 容易看到，对于三个坐标轴上的单位向量 $\boldsymbol{i}$、$\boldsymbol{j}$、$\boldsymbol{k}$（图 2·39），它们相互间的向量积如下：
 
-\zxswfig{0.24}{tikz/part_05_s113}{图 2·39}
-
-\begin{gather*}
-\boldsymbol{i}\times\boldsymbol{i}=\boldsymbol{0},\ \boldsymbol{j}\times\boldsymbol{j}=\boldsymbol{0},\ \boldsymbol{k}\times\boldsymbol{k}=\boldsymbol{0},\\
-\boldsymbol{j}\times\boldsymbol{k}=\boldsymbol{i},\ \boldsymbol{k}\times\boldsymbol{i}=\boldsymbol{j},\ \boldsymbol{i}\times\boldsymbol{j}=\boldsymbol{k},\\
-\boldsymbol{k}\times\boldsymbol{j}=-\boldsymbol{i},\ \boldsymbol{i}\times\boldsymbol{k}=-\boldsymbol{j},\ \boldsymbol{j}\times\boldsymbol{i}=-\boldsymbol{k}.
-\end{gather*}
-
-（请读者自己加以验证，注意使用右手系！）
+\zxswfig{0.24}{tikz/part_05_s113}{图 2·39}\[
+\begin{aligned}
+\boldsymbol{i}\times\boldsymbol{i} & =\boldsymbol{0},\ \boldsymbol{j}\times\boldsymbol{j}=\boldsymbol{0},\ \boldsymbol{k}\times\boldsymbol{k}=\boldsymbol{0},\\\boldsymbol{j}\times\boldsymbol{k} & =\boldsymbol{i},\ \boldsymbol{k}\times\boldsymbol{i}=\boldsymbol{j},\ \boldsymbol{i}\times\boldsymbol{j}=\boldsymbol{k},\\\boldsymbol{k}\times\boldsymbol{j} & =-\boldsymbol{i},\ \boldsymbol{i}\times\boldsymbol{k}=-\boldsymbol{j},\ \boldsymbol{j}\times\boldsymbol{i}=-\boldsymbol{k}.
+\end{aligned}
+\]（请读者自己加以验证，注意使用右手系！）
 
 于是，设有两个向量 $\boldsymbol{a}=a_{1}\boldsymbol{i}+a_{2}\boldsymbol{j}+a_{3}\boldsymbol{k}$，$\boldsymbol{b}=b_{1}\boldsymbol{i}+b_{2}\boldsymbol{j}+b_{3}\boldsymbol{k}$，那么它们的向量积是
 \[\begin{aligned}
@@ -425,10 +415,7 @@ $MN$ 的长度为 $\sqrt{|\overrightarrow{MN}|^{2}}$，即 $\sqrt{\overrightarro
 这就是所求的直线的方程。
 
 一条直线的方程，可以有多种形式。一条直线如果是两个平面 $a_{1}x+b_{1}y+c_{1}z=d_{1}$ 和 $a_{2}x+b_{2}y+c_{2}z=d_{2}$ 的交线，这条直线的方程就可写成
-\[\begin{cases}
-a_{1}x+b_{1}y+c_{1}z=d_{1},\\
-a_{2}x+b_{2}y+c_{2}z=d_{2}.
-\end{cases}\]
+\[\zxswcases{$a_{1}x+b_{1}y+c_{1}z$ & $=d_{1},$\\$a_{2}x+b_{2}y+c_{2}z$ & $=d_{2}.$}\]
 
 又从例 9 可知，一条直线如果经过点 $A(a, b, c)$ 而平行于向量 $\overrightarrow{OQ}$：$(l, m, n)$，那么这条直线的方程就可写成
 \[\frac{x-a}{l}=\frac{y-b}{m}=\frac{z-c}{n},\]

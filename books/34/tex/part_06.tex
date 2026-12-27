@@ -174,11 +174,11 @@ p-d&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3-\sin\angle 4)\\
 所以
 \[\sin[\arcsin(-x)]=\sin(-\arcsin x).\]
 根据反正弦的定义，有
-\[\begin{gathered}
--\frac{\pi}{2}\leqslant\arcsin(-x)\leqslant\frac{\pi}{2},\\
--\frac{\pi}{2}\leqslant\arcsin x\leqslant\frac{\pi}{2},\\
--\frac{\pi}{2}\leqslant-\arcsin x\leqslant\frac{\pi}{2}.
-\end{gathered}\]
+\[
+\begin{aligned}
+-\frac{\pi}{2}\leqslant\arcsin(-x)\leqslant\frac{\pi}{2},\\-\frac{\pi}{2}\leqslant\arcsin x\leqslant\frac{\pi}{2},\\-\frac{\pi}{2}\leqslant-\arcsin x\leqslant\frac{\pi}{2}.
+\end{aligned}
+\]
 但在区间 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 内，正弦等于 $-x$ 的值只有一个。故
 \[\arcsin(-x)=-\arcsin x.\]
 
@@ -218,13 +218,25 @@ p-d&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3-\sin\angle 4)\\
 根据定义，有
 
 (1) $\cos(\arccos x)=x$，
-\[\begin{gathered}0\leqslant\arccos x\leqslant\pi,\quad |x|\leqslant1.\end{gathered}\]
+\[
+\begin{aligned}
+0\leqslant\arccos x\leqslant\pi,\quad |x|\leqslant1.
+\end{aligned}
+\]
 
 (2) $\tg(\arctg x)=x$，
-\[\begin{gathered}-\frac{\pi}{2}<\arctg x<\frac{\pi}{2},\\-\infty<x<+\infty.\end{gathered}\]
+\[
+\begin{aligned}
+-\frac{\pi}{2}<\arctg x<\frac{\pi}{2},\\-\infty<x<+\infty.
+\end{aligned}
+\]
 
 (3) $\ctg(\arcctg x)=x$，
-\[\begin{gathered}0<\arcctg x<\pi,\\-\infty<x<+\infty.\end{gathered}\]
+\[
+\begin{aligned}
+0<\arcctg x<\pi,\\-\infty<x<+\infty.
+\end{aligned}
+\]
 
 例 1\quad 求下列反余弦的值：
 
@@ -444,10 +456,8 @@ p-d&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3-\sin\angle 4)\\
 \end{aligned}\]
 
 例 4\quad 求证
-\[\arctg x=\begin{cases}
-\arcctg\dfrac{1}{x}, & \text{当 }x>0\text{ 时；}\\[6pt]
-\arcctg\dfrac{1}{x}-\pi, & \text{当 }x<0\text{ 时。}
-\end{cases}\]
+\[\arctg x=\zxswcases{$\arcctg\dfrac{1}{x},$ & $\text{当 }x>0\text{ 时；}$\\$[6pt]
+\arcctg\dfrac{1}{x}-\pi,$ & $\text{当 }x<0\text{ 时。}$}\]
 
 证明\quad 设 $\arctg x=\alpha$，则 $\tg\alpha=x$。
 
@@ -461,10 +471,8 @@ p-d&=\frac{1}{2}(\sin\angle 1+\sin\angle 2+\sin\angle 3-\sin\angle 4)\\
 &=-\left(\pi-\arcctg\frac{1}{x}\right)=\arcctg\frac{1}{x}-\pi,
 \end{aligned}\]
 故
-\[\arctg x=\begin{cases}
-\arcctg\dfrac{1}{x}, & \text{当 }x>0\text{ 时；}\\[6pt]
-\arcctg\dfrac{1}{x}-\pi, & \text{当 }x<0\text{ 时。}
-\end{cases}\]
+\[\arctg x=\zxswcases{$\arcctg\dfrac{1}{x},$ & $\text{当 }x>0\text{ 时；}$\\$[6pt]
+\arcctg\dfrac{1}{x}-\pi,$ & $\text{当 }x<0\text{ 时。}$}\]
 
 例 5\quad 求 $\cos\left(\arctg 2+\arctg\dfrac{1}{2}\right)$ 的值。
 

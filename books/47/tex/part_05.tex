@@ -47,10 +47,9 @@ P_{3}P_{1}^{2} &= r_{3}^{2}(\sin^{2}A+\cos^{2}A)+r_{1}^{2}(\sin^{2}C+\cos^{2}C) 
 \]
 同样，写出：
 \[
-\begin{gathered}
-P_{1}P_{2} \geqslant r_{1}\sin B+r_{2}\sin A, \\
-P_{2}P_{3} \geqslant r_{2}\sin C+r_{3}\sin B.
-\end{gathered}
+\begin{aligned}
+P_{1}P_{2} \geqslant r_{1}\sin B+r_{2}\sin A,\\P_{2}P_{3} \geqslant r_{2}\sin C+r_{3}\sin B.
+\end{aligned}
 \]
 因此，
 \[
@@ -65,11 +64,9 @@ R_{1}+R_{2}+R_{3} &= \frac{P_{2}P_{3}}{\sin A}+\frac{P_{3}P_{1}}{\sin B}+\frac{P
 \]
 证明中用到的两组不等式，其中等号成立的条件分别是：
 \[
-\begin{gathered}
-r_{3}\cos A-r_{1}\cos C = r_{1}\cos B-r_{2}\cos A \\
-= r_{2}\cos C-r_{3}\cos B = 0, \\
-\sin^{2}B = \sin^{2}C = \sin^{2}A.
-\end{gathered}
+\begin{aligned}
+r_{3}\cos A-r_{1}\cos C & = r_{1}\cos B-r_{2}\cos A\\ & = r_{2}\cos C-r_{3}\cos B = 0,\\\sin^{2}B & = \sin^{2}C = \sin^{2}A.
+\end{aligned}
 \]
 因为 $A$、$B$、$C$ 为三角形的内角，故由后一组等式知 $A=B=C$，于是，前一组等式给出 $r_{1}=r_{2}=r_{3}$。这就证明了
 
@@ -190,10 +187,9 @@ H ={}& a_{1}^{2}(b^{2}+c^{2}-a^{2})+b_{1}^{2}(c^{2}+a^{2}-b^{2}) \\
 
 如图 5-2，以 $C$ 和 $C_{1}$ 重合的点为原点，大写字母同时表示点和对应的复数，那末
 \[
-\begin{gathered}
-a=|B|,\quad b=|A|,\quad c=|A-B|, \\
-a_{1}=|B_{1}|,\quad b_{1}=|A_{1}|,\quad c_{1}=|A_{1}-B_{1}|.
-\end{gathered}
+\begin{aligned}
+a & =|B|,\quad b=|A|,\quad c=|A-B|,\\a_{1} & =|B_{1}|,\quad b_{1}=|A_{1}|,\quad c_{1}=|A_{1}-B_{1}|.
+\end{aligned}
 \]
 \[
 \begin{aligned}
@@ -215,10 +211,9 @@ H ={}& 2\left(|A|^{2}|A_{1}|^{2}+|B|^{2}|B_{1}|^{2}\right) \\
 \Delta=\frac{\bar{A}B-A\bar{B}}{4i}, \qquad \Delta_{1}=\frac{\bar{A}_{1}B_{1}-A_{1}\bar{B}_{1}}{4i}.
 \]
 \[
-\begin{gathered}
-16\Delta\Delta_{1}=-(\bar{A}B-A\bar{B})(\bar{A}_{1}B_{1}-A_{1}\bar{B}_{1}). \\
-\therefore \quad H-16\Delta\Delta_{1}=2(AB_{1}-A_{1}B)\overline{(AB_{1}-A_{1}B)} \geqslant 0.
-\end{gathered}
+\begin{aligned}
+16\Delta\Delta_{1} & =-(\bar{A}B-A\bar{B})(\bar{A}_{1}B_{1}-A_{1}\bar{B}_{1}).\\\therefore \quad H-16\Delta\Delta_{1} & =2(AB_{1}-A_{1}B)\overline{(AB_{1}-A_{1}B)} \geqslant 0.
+\end{aligned}
 \]
 等号当且仅当 $AB_{1}=A_{1}B$，即 $a:a_{1}=b:b_{1}$（同理证 $b:b_{1}=c:c_{1}$），也就是 $\triangle ABC\backsim\triangle A_{1}B_{1}C_{1}$ 时成立。
 
@@ -313,10 +308,9 @@ H \geqslant{}& 16\Delta\Delta_{1}+\frac{2}{3}\left[(ab_{1}-a_{1}b)^{2}+(bc_{1}-b
 
 在几何和代数中，如下等式和不等式是司空见惯的：
 \[
-\begin{gathered}
-a^{2}+b^{2}+c^{2}=2bc\cos A+2ca\cos B+2ab\cos C, \\
-x^{2}+y^{2}+z^{2}\geqslant xy+yz+zx.
-\end{gathered}
+\begin{aligned}
+a^{2}+b^{2}+c^{2} & =2bc\cos A+2ca\cos B+2ab\cos C,\\x^{2}+y^{2}+z^{2}\geqslant xy+yz+zx.
+\end{aligned}
 \]
 我们不禁这样想：把前一式中 $\triangle ABC$ 的三边 $a$、$b$、$c$，换成三个任意实数 $x$、$y$、$z$，等号会怎样变化？或者，如果把后一式右边各项分别乘以 $2\cos C$、$2\cos A$、$2\cos B$，不等号仍然保持吗？这种联想促使数学家们构造了一道数学竞赛试题，并应用拉格朗日配方法给出了证明。
 
@@ -344,10 +338,7 @@ x^{2}+y^{2}+z^{2} \geqslant 2xy\cos C+2yz\cos A+2zx\cos B \tag{11}
 \]
 等号当且仅当
 \[
-\begin{cases}
-y\sin C-z\sin B=0, \\
-x-y\cos C-z\cos B=0,
-\end{cases} \tag{12}
+\zxswcases{$y\sin C-z\sin B$ & $=0,$\\$x-y\cos C-z\cos B$ & $=0,$} \tag{12}
 \]
 即 $x:y:z=\sin A:\sin B:\sin C$ 时成立。
 
@@ -394,10 +385,9 @@ x\sin A+y\sin B+z\sin C \leqslant \frac{\sqrt{3}}{2}\left(\frac{yz}{x}+\frac{zx}
 \]
 由于
 \[
-\begin{gathered}
-\sin A+\sin B+\sin C \leqslant \frac{\sqrt{3}}{2}, \\
-\frac{\sqrt{3}}{3}\sin A+\frac{\sqrt{3}}{3}\sin B+\frac{\sqrt{3}}{3}\sin C \leqslant \frac{3}{2},
-\end{gathered}
+\begin{aligned}
+\sin A+\sin B+\sin C \leqslant \frac{\sqrt{3}}{2},\\\frac{\sqrt{3}}{3}\sin A+\frac{\sqrt{3}}{3}\sin B+\frac{\sqrt{3}}{3}\sin C \leqslant \frac{3}{2},
+\end{aligned}
 \]
 而
 \[
@@ -405,10 +395,9 @@ x\sin A+y\sin B+z\sin C \leqslant \frac{\sqrt{3}}{2}\left(\frac{yz}{x}+\frac{zx}
 \]
 因此，存在 $\triangle A_{1}B_{1}C_{1}$ 使
 \[
-\begin{gathered}
-\cos A_{1}=\frac{\sqrt{3}}{3}\sin A, \quad \cos B_{1}=\frac{\sqrt{3}}{3}\sin B, \\
-\cos C_{1}=\frac{\sqrt{3}}{3}\sin C.
-\end{gathered}
+\begin{aligned}
+\cos A_{1} & =\frac{\sqrt{3}}{3}\sin A, \quad \cos B_{1}=\frac{\sqrt{3}}{3}\sin B,\\\cos C_{1} & =\frac{\sqrt{3}}{3}\sin C.
+\end{aligned}
 \]
 那么，欲证的不等式等价于（11）。
 
@@ -588,10 +577,9 @@ ii）$\tg^{2}A+\tg^{2}B+\tg^{2}C\geqslant 9$。
 \zxswfig{0.32}{tikz/part_05_s028}{图 5-4}
 
 \[
-\begin{gathered}
-f(\alpha x_{1}+(1-\alpha)x_{2}) \\
-\leqslant \alpha f(x_{1})+(1-\alpha)f(x_{2}) \quad (0<\alpha<1)
-\end{gathered} \tag{17}
+\begin{aligned}
+f(\alpha x_{1}+(1-\alpha)x_{2})\\\leqslant \alpha f(x_{1})+(1-\alpha)f(x_{2}) \quad (0<\alpha<1)
+\end{aligned}\qquad (17)
 \]
 就说 $y=f(x)$ 是 $(a,b)$ 上的（下）凸函数。如果（17）中的不等号改为“$\geqslant$”、“$<$”、“$>$”，则依次称为凹函数，严格凸函数和严格凹函数。如函数 $y=ax^{2}+bx+c$，$x\in(-\infty,+\infty)$，当 $a>0$ 时为严格凸函数，当 $a<0$ 时为严格凹函数；$y=\sin x$ 在 $(0,\pi)$ 为凹函数，在 $\left[\pi,\dfrac{3\pi}{2}\right]$ 上为凸函数，等等。
 
@@ -645,10 +633,9 @@ f(x_{1})+f(x_{2})+f(x_{3}) \leqslant f(y_{1})+f(y_{2})+f(y_{3}).
 
 【例7】在 $\triangle ABC$ 中，求证：
 \[
-\begin{gathered}
-\text{（i）}\ 0<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}. \\
-\text{（ii）}\ 2<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}.
-\end{gathered}
+\begin{aligned}
+\text{（i）}\ 0<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}.\\\text{（ii）}\ 2<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}.
+\end{aligned}
 \]
 由于 $y=\sin x$ 在 $[0,\pi]$ 上严格凹，及控制不等式①，有
 \[
@@ -666,24 +653,17 @@ f(x_{1})+f(x_{2})+f(x_{3}) \leqslant f(y_{1})+f(y_{2})+f(y_{3}).
 
 还可写出“一批”，如在锐角 $\triangle ABC$ 中，
 \[
-\begin{gathered}
-2<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2}, \\
-1<\cos A+\cos B+\cos C\leqslant\frac{3}{2}, \\
-\sqrt{2}<\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant\frac{3}{2}, \\
-\sqrt{2}+1<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2}, \\
-2<\sqrt{\sin A}+\sqrt{\sin B}+\sqrt{\sin C}\leqslant 3\sqrt[4]{\frac{3}{4}}, \\
-\frac{3}{4}\leqslant\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}<1, \\
-2<\cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}\leqslant\frac{9}{4}.
-\end{gathered}
+\begin{aligned}
+2<\sin A+\sin B+\sin C\leqslant\frac{3\sqrt{3}}{2},\\1<\cos A+\cos B+\cos C\leqslant\frac{3}{2},\\\sqrt{2}<\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}\leqslant\frac{3}{2},\\\sqrt{2}+1<\cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{2},\\2<\sqrt{\sin A}+\sqrt{\sin B}+\sqrt{\sin C}\leqslant 3\sqrt[4]{\frac{3}{4}},\\\frac{3}{4}\leqslant\sin^{2}\frac{A}{2}+\sin^{2}\frac{B}{2}+\sin^{2}\frac{C}{2}<1,\\2<\cos^{2}\frac{A}{2}+\cos^{2}\frac{B}{2}+\cos^{2}\frac{C}{2}\leqslant\frac{9}{4}.
+\end{aligned}
 \]
 最后三个，可分别用 $\sqrt{\sin x}$ 在 $[0,\pi]$ 上的凹性，$\sin^{2}x$ 在 $\left[0,\dfrac{\pi}{4}\right]$ 上的凸性，和 $\cos^{2}x$ 在 $\left[0,\dfrac{\pi}{4}\right]$ 上的凹性来证明。
 
 如果 $f(x)>0$，且 $\ln f(x)$ 是 $(a,b)$ 上的凸函数，$(x_{1},x_{2},x_{3})\prec(y_{1},y_{2},y_{3})$，则
 \[
-\begin{gathered}
-\ln f(x_{1})+\ln f(x_{2})+\ln f(x_{3}) \\
-\leqslant \ln f(y_{1})+\ln f(y_{2})+\ln f(y_{3}),
-\end{gathered}
+\begin{aligned}
+\ln f(x_{1})+\ln f(x_{2})+\ln f(x_{3})\\\leqslant \ln f(y_{1})+\ln f(y_{2})+\ln f(y_{3}),
+\end{aligned}
 \]
 即
 \[
@@ -711,12 +691,9 @@ f(x_{1})f(x_{2})f(x_{3}) \leqslant f(y_{1})f(y_{2})f(y_{3}).
 \]
 
 \[
-\begin{gathered}
-0<\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant\frac{1}{8}. \quad \text{（锐）} \\
-0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（任意）} \\
-0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{1}{4}(\sqrt{2}+1). \quad \text{（钝）} \\
-\frac{1}{2}<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（锐）}
-\end{gathered}
+\begin{aligned}
+0<\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\leqslant\frac{1}{8}. \quad \text{（锐）}\\0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（任意）}\\0<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{1}{4}(\sqrt{2}+1). \quad \text{（钝）}\\\frac{1}{2}<\cos\frac{A}{2}\cos\frac{B}{2}\cos\frac{C}{2}\leqslant\frac{3\sqrt{3}}{8}. \quad \text{（锐）}
+\end{aligned}
 \]
 
 【例9】试证：关于 $\triangle ABC$ 三边，有
@@ -727,10 +704,9 @@ f(x_{1})f(x_{2})f(x_{3}) \leqslant f(y_{1})f(y_{2})f(y_{3}).
 
 仅考虑（ii）。不妨设 $a\geqslant b\geqslant c$。对钝角三角形来说，
 \[
-\begin{gathered}
-a^{2}\geqslant b^{2}+c^{2}\geqslant 2bc, \qquad 2a^{2}\geqslant(b+c)^{2}, \\
-\sqrt{2}a\geqslant b+c, \qquad (\sqrt{2}+1)a\geqslant 2p.
-\end{gathered}
+\begin{aligned}
+a^{2}\geqslant b^{2}+c^{2}\geqslant 2bc, \qquad 2a^{2}\geqslant(b+c)^{2},\\\sqrt{2}a\geqslant b+c, \qquad (\sqrt{2}+1)a\geqslant 2p.
+\end{aligned}
 \]
 因此，$(\sqrt{2}-1)2p\leqslant a$ 且
 \[
@@ -747,14 +723,9 @@ a^{2}\geqslant b^{2}+c^{2}\geqslant 2bc, \qquad 2a^{2}\geqslant(b+c)^{2}, \\
 
 应用这些控制不等式，和 $x^{2}$ 为凸函数，$\ln(2p-x)$、$\ln(p-x)$ 在相应区间上的凹性，可“生产”一批关于三角形边的不等式：
 \[
-\begin{gathered}
-\frac{1}{3}<\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（任意）} \\
-6-4\sqrt{2}\leqslant\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（钝）} \\
-\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}<\frac{8}{27}. \quad \text{（任意）} \\
-\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}\leqslant\frac{2-\sqrt{2}}{2}. \quad \text{（钝）} \\
-\Delta\leqslant\frac{p^{2}}{3\sqrt{3}}. \quad \text{（任意）} \\
-\Delta\leqslant(3-2\sqrt{2})p^{2}. \quad \text{（钝）}
-\end{gathered}
+\begin{aligned}
+\frac{1}{3}<\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（任意）}\\6-4\sqrt{2}\leqslant\frac{a^{2}+b^{2}+c^{2}}{(a+b+c)^{2}}<\frac{1}{2}. \quad \text{（钝）}\\\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}<\frac{8}{27}. \quad \text{（任意）}\\\frac{1}{4}<\frac{(a+b)(b+c)(c+a)}{(a+b+c)^{3}}\leqslant\frac{2-\sqrt{2}}{2}. \quad \text{（钝）}\\\Delta\leqslant\frac{p^{2}}{3\sqrt{3}}. \quad \text{（任意）}\\\Delta\leqslant(3-2\sqrt{2})p^{2}. \quad \text{（钝）}
+\end{aligned}
 \]
 
 \zxswsub{练习5}

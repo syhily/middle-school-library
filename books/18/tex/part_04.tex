@@ -69,7 +69,7 @@ $x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴�
 一个向量与 $x$ 轴、$y$ 轴、$z$ 轴的正方向所成的角叫做这个向量的方向角。如在图 2·19 中，向量 $\overrightarrow{OA}$ 的方向角是 $\angle xOA$、$\angle yOA$、$\angle zOA$。一个向量的方向角大于或等于 $0^{\circ}$ 而小于或等于 $180^{\circ}$。
 
 在图 2·19 中，由于 $OA_{1}\perp$ 平面 $AA_{1}$，所以 $OA_{1}\perp AA_{1}$，就是说，$\triangle AA_{1}O$ 是直角三角形，其中 $\angle AA_{1}O$ 是直角。因此 $\cos xOA=\cos A_{1}OA=\dfrac{|\overrightarrow{OA}_{1}|}{|\overrightarrow{OA}|}$。由此可知，已知空间向量的坐标表示是 $(a_{1}, a_{2}, a_{3})$，它的方向角是 $\alpha$、$\beta$、$\gamma$，那么有
-\[\begin{cases}\cos\alpha=\dfrac{a_{1}}{|\overrightarrow{OA}|},\\[6pt]\cos\beta=\dfrac{a_{2}}{|\overrightarrow{OA}|},\\[6pt]\cos\gamma=\dfrac{a_{3}}{|\overrightarrow{OA}|},\end{cases}\tag{②}\]
+\[\zxswcases{$\cos\alpha$ & $=\dfrac{a_{1}}{|\overrightarrow{OA}|},$\\$[6pt]\cos\beta$ & $=\dfrac{a_{2}}{|\overrightarrow{OA}|},$\\$[6pt]\cos\gamma$ & $=\dfrac{a_{3}}{|\overrightarrow{OA}|},$}\tag{②}\]
 其中 $|\overrightarrow{OA}|=\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}$。这就是已知空间向量的坐标表示求它的方向角的余弦的公式。
 
 一个向量的方向角的余弦，我们叫做这个向量的方向余弦。
@@ -118,12 +118,20 @@ $x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴�
 解　向量 $\overrightarrow{AB}$ 的坐标表示是 $(-5-3, 0-(-4), 8-2)$，即 $(-8, 4, 6)$。它的长度是
 \[|\overrightarrow{AB}|=\sqrt{(-8)^{2}+4^{2}+6^{2}}=2\sqrt{29};\]
 它的方向余弦是
-\[\begin{gathered}\cos\alpha=\frac{-8}{2\sqrt{29}}=\frac{-4}{\sqrt{29}},\\\cos\beta=\frac{4}{2\sqrt{29}}=\frac{2}{\sqrt{29}},\\\cos\gamma=\frac{6}{2\sqrt{29}}=\frac{3}{\sqrt{29}},\end{gathered}\]
+\[
+\begin{aligned}
+\cos\alpha & =\frac{-8}{2\sqrt{29}}=\frac{-4}{\sqrt{29}},\\\cos\beta & =\frac{4}{2\sqrt{29}}=\frac{2}{\sqrt{29}},\\\cos\gamma & =\frac{6}{2\sqrt{29}}=\frac{3}{\sqrt{29}},
+\end{aligned}
+\]
 它的方向角是
 \[\alpha=137^{\circ}58'8'',\quad \beta=68^{\circ}11'55'',\quad \gamma=56^{\circ}8'44''.\]
 
 例 3　已知作用于一点 $O$ 的四个力（单位为牛顿）分别是
-\[\begin{gathered}\boldsymbol{f}_{1}=(3, 8, -4),\quad \boldsymbol{f}_{2}=(-2, 0, 7),\\\boldsymbol{f}_{3}=(-5, -4, 9),\quad \boldsymbol{f}_{4}=(10, -6, 8).\end{gathered}\]
+\[
+\begin{aligned}
+\boldsymbol{f}_{1} & =(3, 8, -4),\quad \boldsymbol{f}_{2}=(-2, 0, 7),\\\boldsymbol{f}_{3} & =(-5, -4, 9),\quad \boldsymbol{f}_{4}=(10, -6, 8).
+\end{aligned}
+\]
 求它们的合力 $\boldsymbol{f}$ 的大小。
 
 解
@@ -147,7 +155,7 @@ $x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴�
 解
 \[l\boldsymbol{a}+m\boldsymbol{b}+n\boldsymbol{c}=(3l-m+2n,\ -2l+m+n,\ l-2m-3n).\]
 把 $\boldsymbol{p}$ 写成 $l\boldsymbol{a}+m\boldsymbol{b}+n\boldsymbol{c}$ 的形式，就有
-\[\begin{cases}3l-m+2n=11,\\-2l+m+n=-6,\\l-2m-3n=5.\end{cases}\]
+\[\zxswcases{$3l-m+2n$ & $=11,$\\$-2l+m+n$ & $=-6,$\\$l-2m-3n$ & $=5.$}\]
 由此解得 $l=2$，$m=-3$，$n=1$。
 
 因此，$\boldsymbol{p}$ 可以写成
@@ -266,7 +274,11 @@ $x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴�
 解
 \[(3\boldsymbol{a}-2\boldsymbol{b})\cdot(\boldsymbol{a}+4\boldsymbol{b})=3\boldsymbol{a}\cdot\boldsymbol{a}+10\boldsymbol{a}\cdot\boldsymbol{b}-8\boldsymbol{b}\cdot\boldsymbol{b}. \tag{①}\]
 只要分别求得 $\boldsymbol{a}\cdot\boldsymbol{a}$、$\boldsymbol{a}\cdot\boldsymbol{b}$、$\boldsymbol{b}\cdot\boldsymbol{b}$ 的值，就可求得上式右边的值。
-\[\begin{gathered}\boldsymbol{a}\cdot\boldsymbol{a}=5^{2}+(-3)^{2}+(-4)^{2}=50,\\\boldsymbol{a}\cdot\boldsymbol{b}=5\times6+(-3)\times3+(-4)\times(-7)=49,\\\boldsymbol{b}\cdot\boldsymbol{b}=6^{2}+3^{2}+(-7)^{2}=94.\end{gathered}\]
+\[
+\begin{aligned}
+\boldsymbol{a}\cdot\boldsymbol{a} & =5^{2}+(-3)^{2}+(-4)^{2}=50,\\\boldsymbol{a}\cdot\boldsymbol{b} & =5\times6+(-3)\times3+(-4)\times(-7)=49,\\\boldsymbol{b}\cdot\boldsymbol{b} & =6^{2}+3^{2}+(-7)^{2}=94.
+\end{aligned}
+\]
 代入①式，得
 \[\begin{aligned}(3\boldsymbol{a}-2\boldsymbol{b})\cdot(\boldsymbol{a}+4\boldsymbol{b})&=3\times50+10\times49-8\times94\\&=-112.\end{aligned}\]
 或者也可先求得 $3\boldsymbol{a}-2\boldsymbol{b}$ 和 $\boldsymbol{a}+4\boldsymbol{b}$ 的坐标表示分别是 $(3, -15, 2)$ 和 $(29, 9, -32)$，然后求它们的数量积，得
@@ -279,7 +291,11 @@ $x$ 轴和 $y$ 轴所确定的平面叫做 $x$-$y$ 平面，$x$ 轴和 $z$ 轴�
 由此得
 \[\cos\theta=\frac{\boldsymbol{e}\cdot\boldsymbol{f}}{|\boldsymbol{e}||\boldsymbol{f}|}. \tag{①}\]
 因
-\[\begin{gathered}\boldsymbol{e}\cdot\boldsymbol{f}=4\times(-7)+(-5)\times1+3\times0=-33,\\|\boldsymbol{e}|=\sqrt{4^{2}+(-5)^{2}+3^{2}}=5\sqrt{2},\\|\boldsymbol{f}|=\sqrt{(-7)^{2}+1^{2}+0^{2}}=5\sqrt{2},\end{gathered}\]
+\[
+\begin{aligned}
+\boldsymbol{e}\cdot\boldsymbol{f} & =4\times(-7)+(-5)\times1+3\times0=-33,\\|\boldsymbol{e}| & =\sqrt{4^{2}+(-5)^{2}+3^{2}}=5\sqrt{2},\\|\boldsymbol{f}| & =\sqrt{(-7)^{2}+1^{2}+0^{2}}=5\sqrt{2},
+\end{aligned}
+\]
 所以代入①式，得
 \[\cos\theta=\frac{-33}{5\sqrt{2}\times5\sqrt{2}}=\frac{-33}{50}.\]
 由此可得

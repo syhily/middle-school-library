@@ -102,7 +102,7 @@
 
 \[ w = z + z_{0}. \]
 这就是平移变换的复数表示。再把 $w = u + iv$，$z = x + iy$，$z_{0} = x_{0} + iy_{0}$ 代入上式，并比较等式两边的实部和虚部，即得
-\[ \begin{cases} u = x + x_{0}, \\ v = y + y_{0}. \end{cases} \tag{1} \]
+\[ \zxswcases{$u$ & $= x + x_{0},$\\$v$ & $= y + y_{0}.$} \tag{1} \]
 这就是平移变换的象点和原象点坐标之间的关系。
 
 \zxswsub{3. 旋转变换}
@@ -127,7 +127,7 @@ u + iv &= (\cos\alpha + i\sin\alpha)(x + iy) \\
 \end{aligned} \tag{2}\]
 
 或
-\[ \begin{cases} u = x\cos\alpha - y\sin\alpha, \\ v = x\sin\alpha + y\cos\alpha. \end{cases} \]
+\[ \zxswcases{$u$ & $= x\cos\alpha - y\sin\alpha,$\\$v$ & $= x\sin\alpha + y\cos\alpha.$} \]
 这就是旋转变换的象点和原象点坐标之间的关系。
 
 \zxswsub{4. 相似变换}
@@ -137,7 +137,7 @@ u + iv &= (\cos\alpha + i\sin\alpha)(x + iy) \\
 或
 \[ w = kz. \]
 这就是相似变换的复数表达式。如果令 $w = u + iv$，$z = x + iy$，由此又可得
-\[ \begin{cases} u = kx, \\ v = ky. \end{cases} \]
+\[ \zxswcases{$u$ & $= kx,$\\$v$ & $= ky.$} \]
 
 \zxswfig{0.25}{tikz/part_04_s083}{图 78}
 
@@ -178,9 +178,9 @@ u + iv &= (\cos\alpha + i\sin\alpha)(x + iy) \\
 设 $w = u + iv$，$z = x + iy$，因为 $|z|^{2} = x^{2} + y^{2}$，于是由 (6) 式得
 \[ u + iv = \frac{R^{2}}{x^{2} + y^{2}}(x + iy), \]
 或
-\[ \begin{cases} u = \dfrac{R^{2}x}{x^{2} + y^{2}}, \\[6pt] v = \dfrac{R^{2}y}{x^{2} + y^{2}}. \end{cases} \]
+\[ \zxswcases{$u$ & $= \dfrac{R^{2}x}{x^{2} + y^{2}},$\\$[6pt] v$ & $= \dfrac{R^{2}y}{x^{2} + y^{2}}.$} \]
 同理，可得
-\[ \begin{cases} x = \dfrac{R^{2}u}{u^{2} + v^{2}}, \\[6pt] y = \dfrac{R^{2}v}{u^{2} + v^{2}}. \end{cases} \tag{7} \]
+\[ \zxswcases{$x$ & $= \dfrac{R^{2}u}{u^{2} + v^{2}},$\\$[6pt] y$ & $= \dfrac{R^{2}v}{u^{2} + v^{2}}.$} \tag{7} \]
 
 利用 (7) 式，可用计算的方法证明反演变换的性质，例如，设 $l$ 是一条不经过原点 $O$（即反演中心）的直线，如果它的方程式是
 \[ y = kx + b. \]
@@ -236,11 +236,9 @@ w &= \frac{1}{\bar{z}_{1}}. && \text{（关于单位圆周的反演变换）}
 \[ b_{1} = \frac{b}{a},\ c_{1} = \frac{c}{a},\ d_{1} = \frac{d}{a}. \]
 
 由此可知，如果已知复平面上的三个点 $z_{1}$、$z_{2}$、$z_{3}$ 和它们经分式线性变换后的象点 $w_{1}$、$w_{2}$、$w_{3}$，就可以通过解方程组
-\[ \begin{cases}
-w_{1} = \dfrac{z_{1} + b_{1}}{c_{1}z_{1} + d_{1}}, \\[6pt]
-w_{2} = \dfrac{z_{2} + b_{1}}{c_{1}z_{3}\footnotemark + d_{1}}, \\[6pt]
-w_{3} = \dfrac{z_{3} + b_{1}}{c_{1}z_{3} + d_{1}},
-\end{cases} \]
+\[ \zxswcases{$w_{1}$ & $= \dfrac{z_{1} + b_{1}}{c_{1}z_{1} + d_{1}},$\\$[6pt]
+w_{2}$ & $= \dfrac{z_{2} + b_{1}}{c_{1}z_{3}\footnotemark + d_{1}},$\\$[6pt]
+w_{3}$ & $= \dfrac{z_{3} + b_{1}}{c_{1}z_{3} + d_{1}},$} \]
 \footnotetext{校订注：应为 $z_{2}$}
 确定出参数 $b_{1}$、$c_{1}$、$d_{1}$。但是这种做法不太方便。我们学习分式线性变换的另一个重要性质，能够很方便地解决这个问题。
 
@@ -340,7 +338,7 @@ w &= \frac{-(z+1)(2+2i)}{-(6+4i)+(4-4i)z} = \frac{-(z+1)2i(1-i)}{4(1-i)z-(1-i)(1
 同样，由于 $y$ 轴上的三点 $z_{1} = -i$，$z_{4} = 0$，$z_{3} = i$，经变换 (9) 后分别变为 $w_{1} = 0$，$w_{4} = -1$，$w_{3} = \infty$。因而变换 (9) 把 $y$ 轴变为由 $0$，$-1$ 及 $\infty$ 这三点确定的（广义）圆周，即 $x$ 轴。再根据我们多次运用过的法则可知，$y$ 轴右方半个平面变成 $x$ 轴上方半个平面。
 
 综合上述讨论，变换 (9) 将右半单位圆的内部区域变成左半平面和上半平面的公共部分，即第二象限。第二象限的点是满足不等式组
-\[ \begin{cases} \operatorname{Re} z < 0, \\ \operatorname{Im} z > 0 \end{cases} \]
+\[ \zxswcases{$\operatorname{Re} z < 0,$\\$\operatorname{Im} z > 0$} \]
 的复数的全体。这里 $\operatorname{Im} z$ 表示复数 $z$ 的虚部。
 
 现在可能有读者要问，通过分式线性变换把一个平面区域变成另一个平面区域，有什么实际意义。对这个问题我们只能作一简单的回答：利用分式线性变换及其他平面变换，可以把一个复杂的平面区域 $D$ 化为比较简单的平面区域 $D_{1}$，把分布在区域 $D$ 上问题，如流体力学、弹性力学及电磁场理论中的问题，转换到区域 $D_{1}$ 上来研究，从而使问题变得比较容易求解。不过要在这本小册子里讲这些问题显然是不可能的。
