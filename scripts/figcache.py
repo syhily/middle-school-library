@@ -35,19 +35,19 @@ FIG_REF_RE = re.compile(r"\{tikz/([A-Za-z0-9_./-]+)\}")
 
 # The picture is typeset in an \hbox exactly like \resizebox does in the book, its
 # size is reported on the terminal, then the box alone is shipped on a page of
-# its own size (origin at the box's top-left corner).
+# its own size (XeTeX: the page bottom-left corner is the box reference point).
 WRAPPER = (
     "\\documentclass[twoside,openany,fontset=none,UTF8]{ctexart}\n"
     "\\usepackage{zxsw}\n"
     "\\begin{document}\n"
     "\\setbox0=\\hbox{\\ignorespaces\\input{@ref@}\\unskip}%\n"
-    "\\typeout{ZXSWBOX \\number\\wd0 \\number\\ht0 \\number\\dp0}%\n"
-    "\\pdfhorigin=0pt \\pdfvorigin=\\ht0 \\pdfpagewidth=\\wd0 \\pdfpageheight=\\dimexpr\\ht0+\\dp0\\relax\n"
+    "\\typeout{ZXSWBOX \\number\\wd0/\\number\\ht0/\\number\\dp0}%\n"
+    "\\hoffset=-1in \\voffset=-1in \\pdfpagewidth=\\wd0 \\pdfpageheight=\\dimexpr\\ht0+\\dp0\\relax\n"
     "\\shipout\\box0\n"
     "\\end{document}\n"
 )
 
-BOX_RE = re.compile(r"^ZXSWBOX (\d+) (\d+) (\d+)\s*$", re.M)
+BOX_RE = re.compile(r"^ZXSWBOX (\d+)/(\d+)/(\d+)\s*$", re.M)
 
 FONT_SUFFIXES = (".ttf", ".otf", ".ttc")
 
@@ -109,6 +109,9 @@ def _render_figure(bbuild: Path, ref: str, key: str, timeout: int, t0: float):
         err = m.group(0).strip() if m else f"xelatex exited with status {proc.returncode}, box size missing={box is None}"
         shutil.rmtree(tmp, ignore_errors=True)
         return ref, None, err, time.time() - t0
+    if box.group(3) != "0":  # a baseline-shifted picture would be clipped on its own page
+        shutil.rmtree(tmp, ignore_errors=True)
+        return ref, None, f"picture has depth {box.group(3)}sp", time.time() - t0
     wd, ht, dp = box.groups()
     dst_rel = Path("figcache") / f"{_cache_name(ref)}.{key}.pdf"
     os.replace(pdf, bbuild / dst_rel)
