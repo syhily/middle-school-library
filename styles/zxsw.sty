@@ -519,11 +519,15 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 注意：wrapfigure 需放在长段落（≥7-8 行文字）的最前面。
-% 【系统性守卫】窄行数按 0.62 倍行距折算（预留约 1.6 倍图高的窄行区），
-% 锚点段即使整段都是公式行（每行实际高约 1.5 倍行距）也不会追上图形底部；
-% 若当前页剩余行数不足以容纳全部窄行，则用 \Needspace* 把锚点段连同图
-% 一起推到新页顶（图始终与正文同页环绕，绝不漂浮、绝不穿图）。
+% 注意：wrapfigure 需放在长段落（≥5 行文字）的最前面。
+% 【环绕行数的两种算法】
+%  (1) 精确算法（丛书默认，\zxswsafemathon 在 \AtBeginDocument 中全局开启）：公式行已被
+%      改造成普通行（见下节），每行高度 ≥ 行距，窄行数 = ceil((图高 + 1 或 2 × intextsep + 8bp) / 行距)，
+%      图在页顶时 wrapfig 不下沉 intextsep，只加一份；图在页中时加两份。
+%  (2) 旧算法（单本书在 part_00.tex 顶部调用 \zxswwraplegacy 退回）：窄行数按 0.62 倍行距折算
+%      （预留约 1.6 倍图高的窄行区），公式行仍沿用安全化形态，仅环绕估算与 \clubpenalty 退回旧值。
+% 两种算法共用同一守卫：当前页剩余高度放不下“图高 + 3 行”时，先 \pagebreak
+% 把锚点段连同图推到新页顶（图始终与正文同页环绕，不漂浮、不穿图）。
 % 可选首参 [n] 仍可逐图追加预留行数，正常情况下无需使用。
 \newsavebox{\zxswwrapbox}
 \newlength{\zxswwrapbs}
@@ -532,44 +536,126 @@
 \newcount\zxswwraplines
 \newcount\zxswwrapbsn
 \newcount\zxswwrapavailn
-\newcommand{\zxswwrapr}[4][0]{%
+\newdimen\zxswwrapdim
+\newif\ifzxswwrapprecise
+\newif\ifzxswwraptop
+\newif\ifzxswwrapbreak
+% #1 追加行数，#2 宽度比例，#3 图文件，#4 题注，#5 边（l/r）
+\newcommand{\zxswwrapcommon}[5]{%
   \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
     \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
+  \par
   \zxswwrapbs=\baselineskip
   \zxswwrapbsn=\zxswwrapbs
   \zxswwrapsep=\intextsep
-  \zxswwraplines=\numexpr((\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)*100/(62*\zxswwrapbsn))+#1\relax%
   \setlength{\zxswwrapavail}{\pagegoal}%
   \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
   \addtolength{\zxswwrapavail}{-\pagetotal}%
-  \zxswwrapavailn=\numexpr((\zxswwrapavail-\zxswwrapbsn)/\zxswwrapbsn)\relax
-  \ifnum\zxswwrapavailn<\zxswwraplines\relax
-    \typeout{WRAPBREAK: fig=#3}%
-    \par\Needspace*{\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+3\baselineskip\relax}%
+  \zxswwraptopfalse
+  \ifdim\pagetotal=0pt \zxswwraptoptrue \fi
+  \zxswwrapdim=\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+3\baselineskip\relax
+  \ifzxswwrapprecise
+    \zxswwrapbreakfalse \ifdim\zxswwrapavail<\zxswwrapdim \zxswwrapbreaktrue \fi
+  \else
+    \zxswwraplines=\numexpr((\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)*100/(62*\zxswwrapbsn))+#1\relax
+    \zxswwrapavailn=\numexpr((\zxswwrapavail-\zxswwrapbsn)/\zxswwrapbsn)\relax
+    \zxswwrapbreakfalse \ifnum\zxswwrapavailn<\zxswwraplines \zxswwrapbreaktrue \fi
   \fi
-  \begin{wrapfigure}[\the\zxswwraplines]{r}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
+  \ifzxswwrapbreak
+    \typeout{WRAPBREAK: fig=#3}%
+    \Needspace*{\zxswwrapdim}%
+    \zxswwraptoptrue
+  \fi
+  \ifzxswwrapprecise
+    \zxswwrapdim=\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapsep+8bp\relax
+    \ifzxswwraptop \else \advance\zxswwrapdim\zxswwrapsep \fi
+    \advance\zxswwrapdim\dimexpr\zxswwrapbs-1sp\relax
+    \divide\zxswwrapdim by \zxswwrapbs
+    \zxswwraplines=\numexpr\zxswwrapdim+#1-1\relax
+  \fi
+  \begin{wrapfigure}[\the\zxswwraplines]{#5}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
     \usebox\zxswwrapbox%
   \end{wrapfigure}\ignorespaces
 }
-\newcommand{\zxswwrapl}[4][0]{%
-  \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
-    \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
-  \zxswwrapbs=\baselineskip
-  \zxswwrapbsn=\zxswwrapbs
-  \zxswwrapsep=\intextsep
-  \zxswwraplines=\numexpr((\ht\zxswwrapbox+\dp\zxswwrapbox+\zxswwrapbsn+2*\zxswwrapsep-655)*100/(62*\zxswwrapbsn))+#1\relax%
-  \setlength{\zxswwrapavail}{\pagegoal}%
-  \ifdim\pagegoal=\maxdimen \setlength{\zxswwrapavail}{\vsize}\fi
-  \addtolength{\zxswwrapavail}{-\pagetotal}%
-  \zxswwrapavailn=\numexpr((\zxswwrapavail-\zxswwrapbsn)/\zxswwrapbsn)\relax
-  \ifnum\zxswwrapavailn<\zxswwraplines\relax
-    \typeout{WRAPBREAK: fig=#3}%
-    \par\Needspace*{\dimexpr\ht\zxswwrapbox+\dp\zxswwrapbox+3\baselineskip\relax}%
+\newcommand{\zxswwrapr}[4][0]{\zxswwrapcommon{#1}{#2}{#3}{#4}{r}}
+\newcommand{\zxswwrapl}[4][0]{\zxswwrapcommon{#1}{#2}{#3}{#4}{l}}
+
+% ---------------- 公式行安全化：\zxswsafemathon ----------------
+% 把 \[ \] 改造成“居中的普通行”，使环绕图旁的行数与高度一致（精确环绕的前提）。
+%  * 公式整体装进 \hbox（不可在内部折行，过宽时按真实公式报 Overfull），前后各用
+%    \hspace*{\fill} 居中（自动适应当前行宽）；行首、行尾各放一个
+%    宽度为 \hsize 的胶：使“正文 + 公式”同行必然超宽而不可行，而换行处的胶会被
+%    TeX 丢弃，公式因此独占一行且与任何行宽无关；
+%  * 公式前一行末尾加 \hfil：与真实公式一致，该行左对齐、不被两端对齐拉宽；
+%  * 上下各加少量 kern 模拟 \abovedisplayskip / \belowdisplayskip；环绕段内公式按实际
+%    高度折成整数行（见下），使环绕区与图高严格一致；
+%  * 段末公式（后面紧跟 \par）直接以 \par 结束，避免多出一个空行；
+%  * 连续两个公式时，后一个不再加上方 kern；
+%  * 分页保护：公式前一行用 \vadjust{\penalty10000} 封住行间胶，配合
+%    \clubpenalty=10000 消除首行后的 club 节点，“引出行 + 公式”不会被拆开；
+%    公式之后保留 \penalty0，允许在公式后分页（与真实公式相同）。
+\newif\ifzxswdispconsec
+\newif\ifzxswdispexact
+\newif\ifzxswdispeopar
+\newbox\zxswdispbox
+\newdimen\zxswdispabove
+\newdimen\zxswdispbelow
+\newdimen\zxswdispcost
+\newcount\zxswdispph
+\newcount\zxswdispi
+\def\zxswdispnext{}
+\def\zxswdisptagtext{}
+\let\zxswamsmathtag\tag
+% \tag{X} 在公式体内出现：记下编号，由 \zxswdispend 贴到行右端
+\def\zxswdisptag#1{\gdef\zxswdisptagtext{(#1)}\ignorespaces}
+% 环绕段内（wrapfig 把 \parshape 换成了 \WF@fudgeparshape）：公式按实际高度折成
+% 整数 k 行——公式后补 k-1 个零高度幻影行（各计 1 行、不占高度），不足一行的
+% 高度差补到公式下方 kern，使环绕区高度与图高严格一致。
+\newcommand{\zxswdispstart}{%
+  \ifx\parshape\csname WF@fudgeparshape\endcsname \zxswdispexacttrue \zxswdispabove=8bp
+  \else \zxswdispexactfalse \zxswdispabove=5bp \fi
+  \ifhmode\unskip
+    \ifzxswdispconsec\else\vadjust{\kern\zxswdispabove\penalty10000}\nobreak\hfil\fi
+    \discretionary{}{}{}\hskip\hsize
+  \else\noindent\fi
+  \zxswdispconsecfalse
+  \gdef\zxswdisptagtext{}%
+  \hspace*{\fill}\setbox\zxswdispbox\hbox\bgroup\let\tag\zxswdisptag$\displaystyle}
+\newcommand{\zxswdispend}{$\egroup\box\zxswdispbox
+  \hspace*{\fill}\llap{\zxswdisptagtext}%
+  \zxswdispph=0
+  \ifzxswdispexact
+    \zxswdispcost=\dimexpr\baselineskip-2.3bp-\ht\zxswdispbox\relax
+    \ifdim\zxswdispcost<1pt \zxswdispcost=1pt \fi
+    \advance\zxswdispcost\dimexpr\zxswdispabove+2.3bp+\ht\zxswdispbox\relax
+    \zxswdispbelow=\dimexpr\zxswdispcost+3bp+\baselineskip+\baselineskip-1sp\relax
+    \divide\zxswdispbelow by \baselineskip           % k (pt 整数)
+    \zxswdispph=\numexpr\zxswdispbelow-1\relax
+    \advance\zxswdispbelow-1pt                        % k-1
+    \zxswdispbelow=\dimexpr\numexpr\zxswdispbelow\relax\baselineskip-\zxswdispcost\relax
+  \else
+    \zxswdispbelow=3bp
   \fi
-  \begin{wrapfigure}[\the\zxswwraplines]{l}[0pt]{\dimexpr#2\linewidth+10bp\relax}\centering
-    \usebox\zxswwrapbox%
-  \end{wrapfigure}\ignorespaces
+  \vadjust{\kern\zxswdispbelow\penalty0}\let\tag\zxswamsmathtag
+  \ignorespaces\futurelet\zxswdispnext\zxswdispfinish}
+\def\zxswdispfinish{%
+  \ifx\zxswdispnext\par \zxswdispeopartrue \else \zxswdispeoparfalse \hskip\hsize \fi
+  \ifnum\zxswdispph>0
+    \zxswdispi=\zxswdispph
+    \loop
+      \hbox{\strut}\vadjust{\kern-\baselineskip\penalty10000}%
+      \advance\zxswdispi-1
+      \ifnum\zxswdispi>0 \hskip\hsize \else \ifzxswdispeopar\else\hskip\hsize\fi\fi
+    \ifnum\zxswdispi>0\repeat
+  \fi
+  \ifx\zxswdispnext\zxswdispstart\zxswdispconsectrue\fi}
+\newcommand{\zxswsafemathon}{%
+  \zxswwrapprecisetrue
+  \renewcommand{\[}{\zxswdispstart}%
+  \renewcommand{\]}{\zxswdispend}%
+  \clubpenalty=10000\relax
 }
+
 \newcommand{\zxswsignature}[1]{%
   \par\vspace{12bp plus 4bp}{\raggedleft\fontsize{10.5bp}{16bp}\selectfont #1\par}\vspace{8bp}%
 }
@@ -577,5 +663,10 @@
 \newenvironment{zxswsmalltable}{\par\addvspace{6bp}\centering\fontsize{9bp}{15bp}\selectfont\setlength{\tabcolsep}{3.5pt}}{\par\addvspace{6bp}}
 \newcommand{\zxswemph}[1]{\CJKunderdot{#1}}
 \newcommand{\zxswuline}[1]{\CJKunderline{#1}}
+
+% ---------------- 丛书默认：精确环绕算法 + 公式行安全化 ----------------
+% \zxswwraplegacy：单本书需要退回旧算法时，在该书 part_00.tex 顶部调用
+\AtBeginDocument{\zxswsafemathon}
+\newcommand{\zxswwraplegacy}{\zxswwrapprecisefalse\clubpenalty=150\relax}
 
 \endinput
