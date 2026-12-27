@@ -5,29 +5,27 @@
   d/.style={line width=0.55pt,dash pattern=on 3.5pt off 2.5pt},
   lbl/.style={inner sep=1pt,font=\fontsize{6.2}{7.4}\selectfont},
   every node/.style={lbl}]
+\fill[pattern=north east lines,pattern color=black!75] (0,200) rectangle (100,300);
 \draw[m] (0,0) rectangle (300,300);
 \draw[t] (100,0) -- (100,300);
 \draw[t] (200,0) -- (200,300);
 \draw[t] (0,100) -- (300,100);
 \draw[t] (0,200) -- (300,200);
 \draw[d] (0,300) -- (300,0);
-% 嵌套正方形 a1^2 > a2^2 > a3 > ...，沿左边向下依次叠放，均与左上角贴边
-\draw[m] (0,240) rectangle (60,300);
-\draw[s] (0,270) -- (30,240);
-\draw[s] (30,300) -- (60,270);
-\draw[m] (0,204) rectangle (36,240);
-\draw[s] (0,222) -- (18,204);
-\draw[m] (0,182) rectangle (22,204);
-\draw[m] (150,134) rectangle (166,150);
-\draw[m] (190,100) rectangle (200,110);
-\draw[m] (220,74) rectangle (226,80);
-\draw[m] (245,51) rectangle (249,55);
+% 沿对角线从左上角起相邻排列、逐个变小的正方形，左上角均在 (x, 300-x)
+\draw[m,fill=white] (0,250) rectangle (50,300);
+\draw[m,fill=white] (50,214) rectangle (86,250);
+\draw[m,fill=white] (86,192) rectangle (108,214);
+\draw[m,fill=white] (108,178) rectangle (122,192);
+\draw[m,fill=white] (122,169) rectangle (131,178);
+\draw[m,fill=white] (131,163) rectangle (137,169);
+\draw[m,fill=white] (137,159) rectangle (141,163);
 \node[anchor=south] at (50,306) {100};
 \node[anchor=south] at (150,306) {100};
 \node[anchor=south] at (250,306) {100};
 \node[anchor=east] at (-6,250) {100};
 \node[anchor=east] at (-6,150) {100};
 \node[anchor=east] at (-6,50) {100};
-\node[anchor=south west,inner sep=0.5pt,fill=white,font=\fontsize{9.5}{11.4}\selectfont] at (10,276) {$a_{1}^{2}$};
-\node[anchor=south west,inner sep=0.5pt,fill=white,font=\fontsize{9.5}{11.4}\selectfont] at (2,208) {$a_{2}^{2}$};
+\node[anchor=center,font=\fontsize{9.5}{11.4}\selectfont] at (25,275) {$a_{1}^{2}$};
+\node[anchor=center,font=\fontsize{9.5}{11.4}\selectfont] at (68,232) {$a_{2}^{2}$};
 \end{tikzpicture}

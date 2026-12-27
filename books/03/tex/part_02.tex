@@ -124,8 +124,8 @@
 \textbf{证明}
 \[\begin{aligned}
 \because\quad &\frac{PD \cdot PC\sin\angle DPC}{PB \cdot PC\sin\angle BPC} = \frac{\triangle DPC}{\triangle BPC}\\
-&\quad = \frac{\triangle DPC}{S_{ABCD}} \cdot \frac{S_{ABCD}}{\triangle BPC}\\
-&= \frac{\triangle DPC}{2\triangle DFC} \cdot \frac{2\triangle BEC}{\triangle BPC} = \frac{DP}{DF} \cdot \frac{BE}{BP} = \frac{DP}{BP},
+={}&\frac{\triangle DPC}{S_{ABCD}} \cdot \frac{S_{ABCD}}{\triangle BPC}\\
+={}&\frac{\triangle DPC}{2\triangle DFC} \cdot \frac{2\triangle BEC}{\triangle BPC} = \frac{DP}{DF} \cdot \frac{BE}{BP} = \frac{DP}{BP},
 \end{aligned}\]
 \[\therefore\quad \sin\angle DPC = \sin\angle BPC.\]
 又
@@ -185,14 +185,15 @@ $\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC
 
 3. 梯形 $ABCD$ 的对角线 $AC$、$BD$ 相交于 $P$。过 $P$ 作梯形下底 $AB$ 的平行线交两腰于 $M$、$N$。求证：$MP = NP$。
 
-\zxswfig{0.45}{tikz/part_02_s021}{（第 4 题图）}
 4. 在直角 $\triangle ABC$ 的两腰 $AC$、$BC$ 上分别作正方形 $ACDE$ 和 $CBFG$，连结 $AF$、$BE$ 分别交 $BC$、$AC$ 于 $Q$、$P$。求证：$PC = QC$。
+
+\zxswfig{0.45}{tikz/part_02_s021}{（第 4 题图）}
 
 5. 在正方形 $ABCD$ 内取一点 $P$，使 $\angle PAB = \angle PBA = 15^{\circ}$。求证：$PD = AB$。
 
 6. 如图，已知等腰 $\triangle ABC$，底边 $BC$ 上的高为 $AD$，以 $AD$ 为直径作圆。过 $B$、$C$ 分别作圆的切线切于 $E$、$F$。$EF$ 交 $AD$ 于 $M$，交 $AC$ 于 $N$。求证：$MN = NF$。
 
-\zxswfigstack{0.4}{tikz/part_02_s022}{（第 6 题图）}{0.57}{tikz/part_02_s023}{（第 7 题图）}
+\zxswfigpair{tikz/part_02_s022}{（第 6 题图）}{tikz/part_02_s023}{（第 7 题图）}
 
 7. 如图，等腰 $\triangle ABC$ 内接于圆。又 $\odot O$ 与 $\triangle ABC$ 两腰切于 $G$、$H$，同时又内切于 $\triangle ABC$ 的外接圆于 $D$。连结 $G$、$H$ 交 $\angle A$ 的平分线于 $E$。求证：$E$ 是 $\triangle ABC$ 的内心。
 
@@ -215,15 +216,14 @@ $\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC
 \textbf{[例 1]}\quad 在 $\triangle ABC$ 内任取一点 $P$，直线 $AP$、$BP$、$CP$ 分别交 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$。求证：$\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1$。（图 21）
 
 \zxswfig{0.4}{tikz/part_02_s024}{图 21}\textbf{证明}\quad 由比例定理，得
-\[\frac{AF}{BF} = \frac{\triangle APC}{\triangle BPC},\]
-\[\frac{BD}{CD} = \frac{\triangle APB}{\triangle APC},\qquad \frac{CE}{AE} = \frac{\triangle BPC}{\triangle APB}.\]
+\[\frac{AF}{BF} = \frac{\triangle APC}{\triangle BPC},\qquad \frac{BD}{CD} = \frac{\triangle APB}{\triangle APC},\qquad \frac{CE}{AE} = \frac{\triangle BPC}{\triangle APB}.\]
 \[\therefore\quad \frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = \frac{\triangle APC}{\triangle BPC} \cdot \frac{\triangle APB}{\triangle APC} \cdot \frac{\triangle BPC}{\triangle APB} = 1. \qquad \square\]
 
 在例 1 中，如果点 $P$ 在 $\triangle ABC$ 的外部，结论仍成立。证明过程与上述相同。请读者自己推证。
 
 \textbf{[例 2]}\quad $\odot O_1$、$\odot O_2$ 外切于点 $C$。外公切线 $AB$ 切 $\odot O_1$、$\odot O_2$ 于 $A$、$B$；设两圆的直径分别为 $d_1$、$d_2$，求证：$AB$ 为 $d_1$、$d_2$ 的比例中项。（图 22）
 
-\zxswfig{0.61}{tikz/part_02_s025}{图 22}\textbf{证明}\quad 过 $C$ 点作公切线交 $AB$ 于 $D$，那末
+\zxswfig{0.42}{tikz/part_02_s025}{图 22}\textbf{证明}\quad 过 $C$ 点作公切线交 $AB$ 于 $D$，那末
 
 \[AD = BD = CD = \frac{AB}{2},\]
 且 $O_2D$ 平分 $\angle BDC$，
@@ -248,7 +248,7 @@ $\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC
 \[\frac{GC}{GB} = \frac{ED}{EA} = \mu,\]
 而 $P$ 点为 $FH$、$EG$ 的交点。求证：$PG:PE = \lambda$，$PH:PF = \mu$。（图 23）
 
-\zxswfig{0.42}{tikz/part_02_s026}{图 23}
+\zxswfig{0.38}{tikz/part_02_s026}{图 23}
 \textbf{分析}\quad 要求比值 $\frac{PG}{PE}$，可把它化为面积的比
 \[\frac{\triangle FGH}{\triangle FEH} = \frac{PG}{PE}\]
 来求得。
@@ -278,12 +278,12 @@ $\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC
 \textbf{[例 4]}\quad 如图 24 所示，$CD$ 是直角 $\triangle ABC$ 斜边 $AB$ 上的高，求证：
 \[\frac{1}{CB^2} + \frac{1}{AC^2} = \frac{1}{CD^2}.\]
 
-\zxswblockl{0.36}{tikz/part_02_s027}{图 24}{\textbf{证明}\quad 由张角关系}\noindent
+\zxswblockl{0.36}{tikz/part_02_s027}{图 24}{\textbf{证明}\quad 由张角关系
 \[\begin{aligned}
 \frac{\sin 90^{\circ}}{CD} &= \frac{\sin\angle ACD}{CB} + \frac{\sin\angle BCD}{CA}\\
 &= \frac{\sin B}{CB} + \frac{\sin A}{AC}\\
 &= \frac{1}{CB} \cdot \frac{CD}{CB} + \frac{1}{AC} \cdot \frac{CD}{AC}
-\end{aligned}\]
+\end{aligned}\]}\noindent
 
 两端除以 $CD$，得
 \[\frac{1}{CB^2} + \frac{1}{AC^2} = \frac{1}{CD^2}. \qquad \square\]
@@ -314,7 +314,7 @@ $\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC
 利用面积公式，(1) 式的右边得
 \[\begin{aligned}
 &\triangle ABD + \triangle BCD\\
-&\quad = \frac{1}{2}(AB \cdot AD + BC^2)\sin\angle BCD,
+={}&\frac{1}{2}(AB \cdot AD + BC^2)\sin\angle BCD,
 \end{aligned}\]
 
 令圆的直径为 $d$，(1) 式的左边得
@@ -409,7 +409,7 @@ $\because\quad$ 左边 $=$ 右边，
 \[\frac{\triangle GAC}{\triangle ABC} = \frac{GD}{BD} = \frac{1}{3},\]
 \[\therefore\quad \triangle GAC = \frac{1}{3}\triangle ABC.\]
 
-\zxswfig{0.58}{tikz/part_02_s034}{图 30}
+\zxswfig{0.42}{tikz/part_02_s034}{图 30}
 令 $\triangle ABC$ 内切圆的半径为 $r$，那末\noindent
 \[\triangle ABC = \frac{1}{2}(a + b + c)r = \frac{3}{2}br = 3\triangle OAC.\]
 \[\therefore\quad \triangle GAC = \triangle OAC,\]
@@ -429,7 +429,7 @@ $\because\quad$ 左边 $=$ 右边，
 由面积公式，得}\noindent
 \[\begin{aligned}
 &\frac{1}{2}PA \cdot BC\sin\angle AQC\\
-&\quad = \frac{1}{2}PA \cdot PB\sin\angle BPA + \frac{1}{2}PA \cdot PC\sin\angle CPA,
+={}&\frac{1}{2}PA \cdot PB\sin\angle BPA + \frac{1}{2}PA \cdot PC\sin\angle CPA,
 \end{aligned}\]\[\therefore\quad BC\sin(\angle APC + \angle BCP) = (PB + PC)\sin 60^{\circ}.\]\[\because\quad \angle APC = 60^{\circ} = \angle ACB,\]\[\therefore\quad BC\sin\angle ACP = (PB + PC)\sin\angle APC.\]
 $\because\quad BC = AC$，由正弦定理，得
 \[\therefore\quad PB + PC = BC \cdot \frac{\sin\angle ACP}{\sin\angle APC} = AP. \qquad \square\]

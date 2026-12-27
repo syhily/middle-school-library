@@ -51,6 +51,7 @@ All file and directory names in this repository are ASCII-only.
 ├── pipeline/             # Archived OCR / figure-cropping scripts and swarm proofreading guides
 ├── scripts/
 │   ├── build_book.py     # Merges parts, applies page-break policy, compiles with xelatex, compresses PDF
+│   ├── figcache.py       # Pre-renders TikZ figure sources to cached PDFs (used by build_book.py)
 │   ├── review/           # Side-by-side review tool (`make review`): stdlib HTTP server + pdf.js web app
 │   └── vectorize/        # Figure vectorization toolkit (PDF decompilation, raster tracing, TikZ preview)
 ├── styles/
@@ -71,8 +72,8 @@ Scanned source PDFs and OCR intermediate dumps are **not** tracked in Git: `/ori
 
 ## Requirements
 
-- **Python 3.9+** — standard library only (`build_book.py` has no third-party Python dependencies).
-- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and standard packages (`ctex` / `xeCJK` with `fontset=none`, `tex-gyre` (`texgyretermes*`), `lm` (Latin Modern), `newtxmath`, `tikz`, `etoolbox`, `needspace`, `titlesec`, etc.). **No system Chinese font package is required**: MiSans and OPPO Serif SC are bundled in `fonts/` (see [Fonts](#fonts-open--free-for-commercial-use)) and loaded by relative path.
+- **Python 3.9+** — standard library only (`build_book.py` and `figcache.py` have no third-party Python dependencies).
+- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and standard packages (`ctex` / `xeCJK` with `fontset=none`, `tex-gyre` (`texgyretermes*`), `lm` (Latin Modern), `newtxmath`, `tikz`, `preview`, `etoolbox`, `needspace`, `titlesec`, etc.). **No system Chinese font package is required**: MiSans and OPPO Serif SC are bundled in `fonts/` (see [Fonts](#fonts-open--free-for-commercial-use)) and loaded by relative path.
 - **Ghostscript (`gs`)** — optional, used to compress grayscale figure images in output PDFs. Disable with `COMPRESS=0` if unavailable.
 
 ## Building
@@ -90,24 +91,29 @@ make 7           # 1..9 are aliases for 01..09
 ```bash
 make             # default target is `all` (builds all 48 books sequentially)
 make all         # same as above
-make -j4 all     # parallel build with 4 concurrent jobs (isolated build/<id>/ directories)
+make -j8 JOBS=4 all   # run 8 books concurrently, each pre-rendering figures with 4 workers (isolated build/<id>/ directories)
 ```
 
-Each book runs `xelatex` three times (default `PASSES=3`) in an isolated `build/<id>/` directory. Final PDFs are written to `output/01.pdf` … `output/48.pdf` with ASCII names.
+Each book is built in an isolated `build/<id>/` directory: the TikZ figures are pre-rendered once into `build/<id>/figcache/`, then `xelatex` runs until `.aux`/`.toc`/`.out` stop changing (two passes for a settled book, at most `PASSES=3`) and Ghostscript compresses the result. Final PDFs are written to `output/01.pdf` … `output/48.pdf` with ASCII names.
+
+**TikZ figure cache.** Every `books/<id>/tikz/*.tex` figure is compiled as a standalone page with the book's class and `zxsw.sty` preamble, in parallel (`JOBS`, default = CPU count) and keyed by a hash of the figure source, `styles/zxsw.sty` and the bundled font files, so only figures that actually changed are rendered again; later passes and builds include the cached PDFs instead of re-running TikZ (`\zxswfigcachemap` in `styles/zxsw.sty`). Figures that fail to render standalone fall back to in-document rendering automatically. Set `FIGCACHE=0` to always typeset figures inline (the previous behaviour); `make clean` also drops the cache.
 
 ### Other targets and options
 
 ```bash
 make list        # print all 48 book IDs, titles and typeset page counts
 make help        # usage summary
-make clean       # remove build/ and output/
+make clean       # remove build/ and output/ (including the figure cache)
 
-make 01 PASSES=2 COMPRESS=0     # custom pass count, skip Ghostscript compression
+make 01 PASSES=3 COMPRESS=0     # cap xelatex at 3 passes, skip Ghostscript compression
+make 15 JOBS=8                  # pre-render figures with 8 parallel xelatex processes
+make 03 FIGCACHE=0              # typeset TikZ figures in-document on every pass (no cache)
 PYTHON=python3.11 make 02       # choose a specific Python interpreter
 
 # Direct script invocation (zero-pads integers 1..48 to two digits):
 python3 scripts/build_book.py 01
 python3 scripts/build_book.py 1    # equivalent to 01
+python3 scripts/build_book.py 01 --no-figcache --passes 3 --jobs 8
 ```
 
 ### Reviewing against the original scans (`make review`)
@@ -136,8 +142,8 @@ Annotations, anchors, screenshots, prompts and build logs live under `review/` (
 2. Sanitizes each part (strips stray document-level commands, namespaces user macros to avoid cross-part collisions).
 3. Normalizes heading levels and joins sentences/formulas split across adjacent parts.
 4. Inserts page breaks so that chapters (`\zxswchapter`), front-matter prefaces (`\zxswfrontsec`) and top-level sections (`\zxswsec` in single-level books, or Chinese-numeral main sections in part-based books) start on a fresh page. Sub-sections inside chapters and continuous short-item series (such as the 101 numbered items in book `32`, which run continuously in the source book) keep flowing text; a first section immediately following a short chapter introduction stays on the chapter's opening page to avoid nearly empty title-only pages.
-5. Generates a wrapper `main.tex`, links `figures/` and copies `zxsw.sty` into `build/<id>/`.
-6. Runs `xelatex` and checks `main.log` for errors, missing characters and large overfull boxes.
+5. Generates a wrapper `main.tex`, links `figures/`, `fonts/` and `tikz/`, copies `zxsw.sty` into `build/<id>/`, and pre-renders the book's TikZ figures into `build/<id>/figcache/` (`scripts/figcache.py`, only those whose source, `zxsw.sty` or fonts changed; see [Building](#building)).
+6. Runs `xelatex` until `.aux`/`.toc`/`.out` are stable (two passes once the book is settled, at most `PASSES`) and checks `main.log` for errors, missing characters and large overfull boxes.
 7. Compresses with Ghostscript (unless disabled) into `output/<id>.pdf`.
 
 ### Footnote style (series-wide)
@@ -157,7 +163,7 @@ Nearly all illustrations across the series have been vectorized into standalone 
 - **Book `01`** (`01.epub` reference): redrawn as semantic TikZ from the higher-resolution images extracted from the EPUB.
 - **All other books**: converted from the scanned figure crops and visually reviewed against the originals — combining contour vectorization (with glyph-preserving `--no-ocr` re-tracing where label OCR hurt quality) and exact parametric / hand-written TikZ for geometry, function plots, chess/board diagrams, flowcharts, circuits and Rubik's cube grids.
 
-Integration is transparent at compile time: `\zxswfiggraphic{width}{path}` (used by `\zxswfig`, `\zxswfigpair`, `\zxswfigtriple` and the wrapfigure macros in `styles/zxsw.sty`) inputs `<path>.tex` when it exists and otherwise falls back to `\includegraphics`. Because TikZ figures are pure vector graphics and text labels, PDF file sizes drop and figures stay sharp at any zoom; compiling a book therefore runs native TikZ code and takes longer than plain `\includegraphics`. Only a small number of continuum-tone photographs and severely illegible source diagrams intentionally remain raster PNGs (e.g. in books `39`, `40`, `41`, `42`, `43`).
+Integration is transparent at compile time: `\zxswfiggraphic{width}{path}` (used by `\zxswfig`, `\zxswfigpair`, `\zxswfigtriple` and the wrapfigure macros in `styles/zxsw.sty`) inputs `<path>.tex` when it exists and otherwise falls back to `\includegraphics`. Because TikZ figures are pure vector graphics and text labels, PDF file sizes drop and figures stay sharp at any zoom; the build pre-renders each figure once to a cached PDF (see [Building](#building)) so xelatex does not have to run the TikZ code on every pass. Only a small number of continuum-tone photographs and severely illegible source diagrams intentionally remain raster PNGs (e.g. in books `39`, `40`, `41`, `42`, `43`).
 
 The conversion scripts and their usage are documented in `scripts/vectorize/README.md`. Rebuilding the PDFs themselves does **not** require Python packages beyond the standard library, nor OpenCV/potrace/tesseract — those are only needed to re-run vectorization.
 

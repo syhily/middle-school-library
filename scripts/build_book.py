@@ -2,13 +2,14 @@
 """Merge per-book LaTeX parts and compile a complete book PDF with XeLaTeX.
 
 Usage:
-  python3 scripts/build_book.py 01 [--passes 3] [--no-compress]
+  python3 scripts/build_book.py 01 [--passes 3] [--no-compress] [--jobs N] [--no-figcache]
 
 Dependencies: Python 3.9+ (standard library only) and TeX Live with xelatex.
 Optional: Ghostscript (`gs`) for compressing embedded grayscale images.
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -17,6 +18,8 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+
+from figcache import collect_figure_refs, ensure_figure_cache, write_figure_map
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -454,7 +457,54 @@ def compress_pdf(src: Path, dst: Path, timeout: int = 300) -> bool:
     return False
 
 
-def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True) -> dict:
+def aux_signature(bbuild: Path) -> str:
+    """Hash of every auxiliary file xelatex may read back on the next pass."""
+    h = hashlib.sha1()
+    for ext in ("aux", "toc", "out", "lof", "lot", "ind", "bbl"):
+        p = bbuild / f"main.{ext}"
+        h.update(ext.encode())
+        h.update(p.read_bytes() if p.exists() else b"")
+    return h.hexdigest()
+
+
+RERUN_RE = re.compile(
+    r"Rerun to get|Label\(s\) may have changed|Rerun LaTeX|old paper used|undefined references")
+
+
+def run_latex_passes(bbuild: Path, passes: int, timeout: int):
+    """Run xelatex until the auxiliary files stop changing (at least two passes, at most `passes`).
+
+    Returns (last_log, passes_run, converged, error_context) where error_context is
+    None unless a pass failed.
+    """
+    cmd = ["xelatex", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
+    last_log = ""
+    prev_sig = None
+    converged = False
+    passes_run = 0
+    for _ in range(max(2, passes)):
+        proc = subprocess.run(cmd, cwd=str(bbuild), capture_output=True, text=True, timeout=timeout)
+        log_path = bbuild / "main.log"
+        last_log = log_path.read_text(encoding="utf-8", errors="replace") if log_path.exists() else proc.stdout
+        passes_run += 1
+        if proc.returncode != 0 or "\n!" in last_log:
+            lns = last_log.splitlines()
+            ctx = ""
+            for idx, ln in enumerate(lns):
+                if ln.startswith("!"):
+                    ctx = "\n".join(lns[max(0, idx - 2):idx + 10])
+                    break
+            return last_log, passes_run, False, ctx
+        sig = aux_signature(bbuild)
+        if prev_sig is not None and sig == prev_sig and not RERUN_RE.search(last_log):
+            converged = True
+            break
+        prev_sig = sig
+    return last_log, passes_run, converged, None
+
+
+def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
+          jobs: int = 1, figcache: bool = True) -> dict:
     t0 = time.time()
     bid = str(bid).zfill(2)
     bdir = ROOT / "books" / bid
@@ -536,6 +586,13 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
     if (bdir / "tikz").is_dir():
         os.symlink(os.path.relpath(bdir / "tikz", bbuild), tikz_link)
 
+    figmap, fig_failures, fig_rendered, fig_sec = {}, [], 0, 0.0
+    if figcache:
+        figmap, fig_failures, fig_rendered, fig_sec = ensure_figure_cache(
+            bdir, bbuild, collect_figure_refs(merged_text), jobs, timeout,
+            log=lambda msg: print(msg, flush=True))
+    write_figure_map(bbuild, figmap)
+
     title = meta.get("title", f"Book {bid}")
     author = meta.get("author", "")
     title_tex = title.replace("√", r"$\surd$") if "$" not in title else title
@@ -544,6 +601,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
     main_tex = (
         "\\documentclass[twoside,openany,fontset=none,UTF8]{ctexart}\n"
         "\\usepackage{zxsw}\n"
+        "\\input{zxswfigmap}\n"
         "\\graphicspath{{./}}\n"
         f"\\renewcommand{{\\zxswbooktitle}}{{{title_tex}}}\n"
         f"\\hypersetup{{pdftitle={{ {title} }}, pdfauthor={{ {author} }}}}\n"
@@ -553,20 +611,9 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
     )
     (bbuild / "main.tex").write_text(main_tex, encoding="utf-8")
 
-    cmd = ["xelatex", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
-    last_log = ""
-    for pno in range(passes):
-        proc = subprocess.run(cmd, cwd=str(bbuild), capture_output=True, text=True, timeout=timeout)
-        log_path = bbuild / "main.log"
-        last_log = log_path.read_text(encoding="utf-8", errors="replace") if log_path.exists() else proc.stdout
-        if proc.returncode != 0 or "\n!" in last_log:
-            lns = last_log.splitlines()
-            ctx = ""
-            for idx, ln in enumerate(lns):
-                if ln.startswith("!"):
-                    ctx = "\n".join(lns[max(0, idx - 2):idx + 10])
-                    break
-            return {"book": bid, "status": "FAIL", "pass": pno + 1, "errors": ctx, "warnings": all_warns}
+    last_log, passes_run, converged, error_ctx = run_latex_passes(bbuild, passes, timeout)
+    if error_ctx is not None:
+        return {"book": bid, "status": "FAIL", "pass": passes_run, "errors": error_ctx, "warnings": all_warns}
 
     out_dir = ROOT / "output"
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -607,6 +654,12 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True)
         "big_overfull_25pt_count": len(big_over),
         "parts": len(parts_data),
         "page_breaks_inserted": page_breaks,
+        "passes_run": passes_run,
+        "converged": converged,
+        "figures_cached": len(figmap),
+        "figures_rendered": fig_rendered,
+        "figures_render_sec": round(fig_sec, 1),
+        "figures_failed": fig_failures,
         "elapsed_sec": round(time.time() - t0, 1),
     }
     (bbuild / "build_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -617,15 +670,20 @@ def main():
     ap = argparse.ArgumentParser(description="Build one re-typeset book of the series.")
     ap.add_argument("book_id", help="Two-digit book number, e.g. 01 (integers 1-48 also accepted, zero-padded to 2 digits)")
     ap.add_argument("--timeout", type=int, default=1200, help="Per-pass xelatex timeout in seconds")
-    ap.add_argument("--passes", type=int, default=3, help="Number of xelatex passes (default: 3)")
+    ap.add_argument("--passes", type=int, default=3, help="Maximum number of xelatex passes (default: 3); stops earlier once .aux/.toc/.out are stable")
     ap.add_argument("--no-compress", action="store_true", help="Skip Ghostscript PDF compression")
+    ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="Parallel xelatex processes for pre-rendering TikZ figures (default: CPU count)")
+    ap.add_argument("--no-figcache", action="store_true", help="Do not pre-render TikZ figures to cached PDFs; typeset them in-document on every pass")
     args = ap.parse_args()
     bid = args.book_id.zfill(2)
-    r = build(bid, timeout=args.timeout, passes=args.passes, compress=not args.no_compress)
+    r = build(bid, timeout=args.timeout, passes=args.passes, compress=not args.no_compress,
+              jobs=max(1, args.jobs), figcache=not args.no_figcache)
     if r.get("status") == "OK":
+        figs = f", figs {r['figures_cached']} cached ({r['figures_rendered']} rendered)"
         print(f"[OK] book {bid} ({r['title']}): {r['pages']} pages -> {r['output_pdf']} "
               f"({r['size_mb']} MB, missing_chars={r['missing_chars_count']}, "
-              f"overfull>25pt={r['big_overfull_25pt_count']}, {r['elapsed_sec']}s)", flush=True)
+              f"overfull>25pt={r['big_overfull_25pt_count']}, {r['passes_run']} passes{'' if r['converged'] else ' (not converged)'}"
+              f"{figs}, {r['elapsed_sec']}s)", flush=True)
         sys.exit(0)
     print(json.dumps(r, ensure_ascii=False, indent=2), file=sys.stderr)
     sys.exit(1)

@@ -1,23 +1,28 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
-  m/.style={line width=0.85pt},
-  t/.style={line width=0.6pt},
-  s/.style={line width=0.5pt},
-  d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
-  lbl/.style={inner sep=1.2pt,font=\fontsize{12.5}{15}\selectfont},
-  every node/.style={lbl}]
-\draw[m] (0.6,0.4) -- (1.8,1.6) -- (0.6,2.8) -- (-0.6,1.6) --cycle;
-\draw[m] (1.8,1.6) -- (3,0.4) -- (4.2,1.6) -- (3,2.8) --cycle;
-\draw[t] (0.6,0.4) -- (3,0.4);
-\draw[m] (0.6,0.4) -- (4.2,1.6);
-\draw[m] (3,0.4) -- (-0.6,1.6);
-\draw[s] (1.687,1.487) -- (1.8,1.374) -- (1.913,1.487);
-\node[anchor=south east] at (0.42,2.92) {$D$};
-\node[anchor=east] at (-0.8,1.65) {$E$};
-\node[anchor=south west] at (3.1,3) {$G$};
-\node[anchor=west] at (4.4,1.65) {$F$};
-\node[anchor=south east] at (1.62,1.8) {$C$};
-\node[anchor=north east] at (0.48,0.2) {$A$};
-\node[anchor=north west] at (3.1,0.2) {$B$};
-\node[anchor=north east] at (1,0.85) {$P$};
-\node[anchor=west] at (2.62,1.05) {$Q$};
+\begin{tikzpicture}[x=1cm, y=1cm, every node/.style={inner sep=2pt}]
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (2.795, 0);
+  \coordinate (C) at (0.559, 1.118);
+  \coordinate (D) at (-0.559, 1.677);
+  \coordinate (E) at (-1.118, 0.559);
+  \coordinate (F) at (3.913, 2.236);
+  \coordinate (G) at (1.677, 3.354);
+  \coordinate (P) at (0.186, 0.373);
+  \coordinate (Q) at (1.304, 0.745);
+
+  \draw (A) -- (C) -- (D) -- (E) -- cycle;
+  \draw (C) -- (B) -- (F) -- (G) -- cycle;
+  \draw (A) -- (B);
+  \draw (A) -- (F);
+  \draw (B) -- (E);
+  \draw (0.475, 0.950) -- (0.643, 0.866) -- (0.727, 1.034);
+
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+  \node[above] at (G) {$G$};
+  \node[right] at (F) {$F$};
+  \node[anchor=south] at (0.40, 1.33) {$C$};
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[above left] at (P) {$P$};
+  \node[anchor=south] at (1.28, 0.92) {$Q$};
 \end{tikzpicture}

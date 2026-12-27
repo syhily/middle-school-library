@@ -553,10 +553,33 @@
 
 % ---------------- 插图排版宏 ----------------
 % #1 = 目标宽度（长度表达式），#2 = 图片路径（不含扩展名的 tikz/xxx 或直接图片路径）
-% 若存在 #2.tex（TikZ 矢量图文件），则直接排入 TikZ 并按目标宽度缩放；否则回退为 \includegraphics。
+% 若存在 #2.tex（TikZ 矢量图文件）：优先使用 build_book.py 预渲染的缓存 PDF（由 build/<id>/zxswfigmap.tex 中的
+% \zxswfigcachemap 登记 PDF 与渲染时量得的图片盒子尺寸，见图缓存 scripts/figcache.py）；没有缓存时直接排入 TikZ。
+% 若不存在 #2.tex 则回退为 \includegraphics。
+% 两条路径的盒子尺寸逐 sp 一致，现有分页不变：
+%   * \input 会在文件末尾 \end{tikzpicture} 之后留下一个字间空格（文件末尾换行），\resizebox 把它计入自然宽度，
+%     图实际按 #1*w/(w+字间空格) 缩放（约小 1%）。缓存分支补上同一个空格。
+%   * 缓存 PDF 的页框只有 0.01bp 精度，不能作为盒子尺寸；\zxswfigcached 把盒子宽高深覆写为渲染时记录的精确值。
+%   * 图文件均为单张 tikzpicture 且不设 baseline，深度为 0。
+\newsavebox{\zxswfigbox}
+\newcommand{\zxswfigcachemap}[5]{%
+  \expandafter\gdef\csname zxsw@figmap@#1\endcsname{#2}%
+  \expandafter\gdef\csname zxsw@figsize@#1\endcsname{{#3}{#4}{#5}}}
+\makeatletter
+\newcommand{\zxswfigcached@size}[3]{%
+  \wd\zxswfigbox=#1sp\relax \ht\zxswfigbox=#2sp\relax \dp\zxswfigbox=#3sp\relax}
+\newcommand{\zxswfigcached}[3]{%
+  \setbox\zxswfigbox=\hbox{\includegraphics{#1}}%
+  \zxswfigcached@size#2%
+  \resizebox{#3}{!}{\box\zxswfigbox\hspace{\fontdimen2\font}}}
+\makeatother
 \newcommand{\zxswfiggraphic}[2]{%
-  \IfFileExists{#2.tex}{\resizebox{#1}{!}{\input{#2.tex}}}{\includegraphics[width=#1]{#2}}%
-}
+  \ifcsname zxsw@figmap@#2\endcsname
+    \expandafter\zxswfigcached\expandafter{\csname zxsw@figmap@#2\endcsname}%
+      \expandafter{\csname zxsw@figsize@#2\endcsname}{#1}%
+  \else
+    \IfFileExists{#2.tex}{\resizebox{#1}{!}{\input{#2.tex}}}{\includegraphics[width=#1]{#2}}%
+  \fi}
 \newcommand{\zxswfig}[3]{%
   \par\addvspace{6bp plus 2bp}%
   \begin{center}
@@ -718,8 +741,13 @@
 \def\zxswdispnext{}
 \def\zxswdisptagtext{}
 \let\zxswamsmathtag\tag
-% \tag{X} 在公式体内出现：记下编号，由 \zxswdispend 贴到行右端
-\def\zxswdisptag#1{\gdef\zxswdisptagtext{(#1)}\ignorespaces}
+% \tag{X} 在公式体内出现：记下编号，由 \zxswdispend 贴到行右端（自动加括号）；
+% \tag*{X} 与 amsmath 同义：X 原样贴到行右端，不加括号
+\makeatletter
+\def\zxswdisptag{\@ifstar{\zxswdisptagstar}{\zxswdisptagnostar}}
+\makeatother
+\def\zxswdisptagnostar#1{\gdef\zxswdisptagtext{(#1)}\ignorespaces}
+\def\zxswdisptagstar#1{\gdef\zxswdisptagtext{#1}\ignorespaces}
 % 环绕段内（wrapfig 把 \parshape 换成了 \WF@fudgeparshape）：公式按自然高度折成整数
 % k 行——公式行用零宽支撑盒精确占满 k 行的高度，其后补 k-1 个零高度幻影行（各计 1 行、
 % 高度用 kern 精确抵消），使环绕区高度与图高严格一致。
