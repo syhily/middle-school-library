@@ -1,0 +1,98 @@
+{
+ "book_id": "20",
+ "title": "一些不像“几何”的几何学",
+ "generated_at": "2026-12-28T07:16:50+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "写 在 前 面",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、从“八卦阵”说起",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、从“八卦阵”说起",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、“一笔画”问题",
+   "tex_level": "sec",
+   "tex_page_label": "7",
+   "orig_title": "二、“一笔画”问题• ⋯",
+   "orig_pdf_page": 14,
+   "orig_page_label": "9",
+   "source": "toc",
+   "verified": "visual",
+   "note": "heading not found by OCR on the linked page or between its neighbours; heading confirmed by visual inspection"
+  },
+  {
+   "tex_title": "三、由“图”引起的……",
+   "tex_level": "sec",
+   "tex_page_label": "16",
+   "orig_title": "三、由“图”引起的⋯⋯⋯⋯",
+   "orig_pdf_page": 25,
+   "orig_page_label": "20",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、什么是几何学",
+   "tex_level": "sec",
+   "tex_page_label": "25",
+   "orig_title": "四、什么是几何学 ⋯",
+   "orig_pdf_page": 36,
+   "orig_page_label": "31",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、投影几何和对偶原则",
+   "tex_level": "sec",
+   "tex_page_label": "31",
+   "orig_title": "五、投影几何和对偶原则",
+   "orig_pdf_page": 43,
+   "orig_page_label": "38",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、非欧几何学",
+   "tex_level": "sec",
+   "tex_page_label": "39",
+   "orig_title": "六、非欧几何学⋯",
+   "orig_pdf_page": 52,
+   "orig_page_label": "47",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、拓扑学",
+   "tex_level": "sec",
+   "tex_page_label": "47",
+   "orig_title": "七、拓扑学⋯ ⋯⋯⋯",
+   "orig_pdf_page": 62,
+   "orig_page_label": "57",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

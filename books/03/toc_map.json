@@ -1,0 +1,197 @@
+{
+ "book_id": "03",
+ "title": "面积关系帮你解题",
+ "generated_at": "2026-12-28T07:14:50+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内 容 提 要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 5,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "一、一个古老而年轻的方法",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、一个古老而年轻的方法",
+   "orig_pdf_page": 7,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、同一个面积的多种表示",
+   "tex_level": "sec",
+   "tex_page_label": "6",
+   "orig_title": "二、同一个面积的多种表示",
+   "orig_pdf_page": 12,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、一个公式表示多种面积",
+   "tex_level": "sec",
+   "tex_page_label": "11",
+   "orig_title": "三，一个公式表示多种面积",
+   "orig_pdf_page": 17,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、面积公式小试锋芒",
+   "tex_level": "sec",
+   "tex_page_label": "15",
+   "orig_title": "四、面积公式小试锋芒",
+   "orig_pdf_page": 21,
+   "orig_page_label": "15",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、它可以导出许多基本定理",
+   "tex_level": "sec",
+   "tex_page_label": "21",
+   "orig_title": "五、它可以导出许多基本定理⋯",
+   "orig_pdf_page": 26,
+   "orig_page_label": "20",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、初步小结",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "六、初步小结",
+   "orig_pdf_page": 32,
+   "orig_page_label": "26",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、证明长度或角度相等",
+   "tex_level": "sec",
+   "tex_page_label": "30",
+   "orig_title": "七、证明长度或角度相等",
+   "orig_pdf_page": 36,
+   "orig_page_label": "30",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、证明比例式或复杂的比例式",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "八、证明比例式或复杂的比例式⋯",
+   "orig_pdf_page": 43,
+   "orig_page_label": "37",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、证明和差倍分关系",
+   "tex_level": "sec",
+   "tex_page_label": "47",
+   "orig_title": "九、证明和差倍分关系",
+   "orig_pdf_page": 51,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、证明三点共线与三线共点",
+   "tex_level": "sec",
+   "tex_page_label": "52",
+   "orig_title": "十、证明三点共线与三线共点⋯",
+   "orig_pdf_page": 55,
+   "orig_page_label": "49",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十一、利用面积关系作几何计算",
+   "tex_level": "sec",
+   "tex_page_label": "63",
+   "orig_title": "十一、利用面积关系作几何计算",
+   "orig_pdf_page": 65,
+   "orig_page_label": "59",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十二、面积关系与几何不等式",
+   "tex_level": "sec",
+   "tex_page_label": "71",
+   "orig_title": "十二、面积关系与几何不等式⋯",
+   "orig_pdf_page": 72,
+   "orig_page_label": "66",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十三、几个著名定理的面积证法",
+   "tex_level": "sec",
+   "tex_page_label": "82",
+   "orig_title": "十三、几个著名定理的面积证法",
+   "orig_pdf_page": 82,
+   "orig_page_label": "76",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十四、带号面积和面积坐标",
+   "tex_level": "sec",
+   "tex_page_label": "89",
+   "orig_title": "十四、带号面积和面积坐标 ⋯",
+   "orig_pdf_page": 88,
+   "orig_page_label": "82",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十五、向前还能走多远？",
+   "tex_level": "sec",
+   "tex_page_label": "110",
+   "orig_title": "十五、向前还能走多远？",
+   "orig_pdf_page": 106,
+   "orig_page_label": "100",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题的提示或解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "112",
+   "orig_title": "练习题的提示或解答概要⋯ 八",
+   "orig_pdf_page": 108,
+   "orig_page_label": "102",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

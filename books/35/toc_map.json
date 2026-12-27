@@ -1,0 +1,157 @@
+{
+ "book_id": "35",
+ "title": "反证法",
+ "generated_at": "2026-12-28T07:17:41+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "序",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 2,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "一、什么是反证法",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、什么是反证法",
+   "orig_pdf_page": 5,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、怎样否定结论",
+   "tex_level": "sec",
+   "tex_page_label": "15",
+   "orig_title": "二、怎样否定结论⋯",
+   "orig_pdf_page": 19,
+   "orig_page_label": "15",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、怎样推出矛盾",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "三、怎样推出矛盾",
+   "orig_pdf_page": 32,
+   "orig_page_label": "28",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、反证法的应用",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "四、反证法的应用",
+   "orig_pdf_page": 43,
+   "orig_page_label": "39",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题答案或提示",
+   "tex_level": "sec",
+   "tex_page_label": "82",
+   "orig_title": "练习题答案或提示",
+   "orig_pdf_page": 85,
+   "orig_page_label": "81",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "1. 反证法是一种重要的证明方法",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "2.反证法的逗辑基础知识（一）",
+   "pdf_page": 8,
+   "page_label": "4"
+  },
+  {
+   "title": "3.反证法的逻辑基础和识（二）",
+   "pdf_page": 10,
+   "page_label": "6"
+  },
+  {
+   "title": "4. 反证法的定义",
+   "pdf_page": 16,
+   "page_label": "12"
+  },
+  {
+   "title": "1.简单结论的否定",
+   "pdf_page": 19,
+   "page_label": "15"
+  },
+  {
+   "title": "2. 反证法的還辑基础知识（三）",
+   "pdf_page": 23,
+   "page_label": "19"
+  },
+  {
+   "title": "3. 复杂结论的否定",
+   "pdf_page": 25,
+   "page_label": "21"
+  },
+  {
+   "title": "1.怎样才算推出矛盾",
+   "pdf_page": 32,
+   "page_label": "28"
+  },
+  {
+   "title": "2. 穷举法",
+   "pdf_page": 36,
+   "page_label": "32"
+  },
+  {
+   "title": "3.反证法中的一題多解⋯",
+   "pdf_page": 38,
+   "page_label": "34"
+  },
+  {
+   "title": "1. 代数问題",
+   "pdf_page": 43,
+   "page_label": "39"
+  },
+  {
+   "title": "2.几何问题",
+   "pdf_page": 53,
+   "page_label": "49"
+  },
+  {
+   "title": "3. 三角问题",
+   "pdf_page": 63,
+   "page_label": "59"
+  },
+  {
+   "title": "4.其他问题",
+   "pdf_page": 69,
+   "page_label": "65"
+  },
+  {
+   "title": "5.哪些问题的证明适宜用反证法",
+   "pdf_page": 74,
+   "page_label": "70"
+  },
+  {
+   "title": "6. 使用反证法的几点注意",
+   "pdf_page": 76,
+   "page_label": "72"
+  }
+ ],
+ "noise": []
+}

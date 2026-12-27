@@ -1,0 +1,131 @@
+{
+ "book_id": "26",
+ "title": "抽屉原则及其他",
+ "generated_at": "2026-12-28T07:17:10+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 5,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、第一堂算术课",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、第一堂算术课",
+   "orig_pdf_page": 7,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、抽屉原则",
+   "tex_level": "sec",
+   "tex_page_label": "3",
+   "orig_title": "二、抽屉原则",
+   "orig_pdf_page": 8,
+   "orig_page_label": "2",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "三、一些例子",
+   "tex_level": "sec",
+   "tex_page_label": "5",
+   "orig_title": "三、一些例子",
+   "orig_pdf_page": 10,
+   "orig_page_label": "4",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "四、剩余类",
+   "tex_level": "sec",
+   "tex_page_label": "15",
+   "orig_title": "四、‘剩余类⋯",
+   "orig_pdf_page": 20,
+   "orig_page_label": "14",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、有理数和无理数",
+   "tex_level": "sec",
+   "tex_page_label": "23",
+   "orig_title": "五、有理数和无理数",
+   "orig_pdf_page": 26,
+   "orig_page_label": "20",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "六、不定方程",
+   "tex_level": "sec",
+   "tex_page_label": "30",
+   "orig_title": "六、不定方⋯⋯",
+   "orig_pdf_page": 33,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "七、佩尔方程",
+   "tex_level": "sec",
+   "tex_page_label": "33",
+   "orig_title": "七、佩尔方程⋯⋯",
+   "orig_pdf_page": 36,
+   "orig_page_label": "30",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "八、面积的重迭原则",
+   "tex_level": "sec",
+   "tex_page_label": "42",
+   "orig_title": "八、面积的重选原则 •$",
+   "orig_pdf_page": 44,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练 习 题",
+   "tex_level": "sec",
+   "tex_page_label": "49",
+   "orig_title": "练习题⋯",
+   "orig_pdf_page": 51,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "53",
+   "orig_title": "绦习题解符概要… ⋯",
+   "orig_pdf_page": 54,
+   "orig_page_label": "48",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

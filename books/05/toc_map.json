@@ -1,0 +1,208 @@
+{
+ "book_id": "05",
+ "title": "根与系数的关系及其应用",
+ "generated_at": "2026-12-28T07:15:08+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "序",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "一、二次方程根的判别式的应用",
+   "tex_level": "chapter",
+   "tex_page_label": "1",
+   "orig_title": "一、二次方程根的判别式的应用⋯",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 二次方程根的判别式",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "1. 二次方程根的判别式",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "2. 二次三项式的值的讨论",
+   "tex_level": "sec",
+   "tex_page_label": "9",
+   "orig_title": "2. 二次三项式的值的讨论",
+   "orig_pdf_page": 14,
+   "orig_page_label": "9",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "3. 解不等式和不等式的证明",
+   "tex_level": "sec",
+   "tex_page_label": "18",
+   "orig_title": "3.解不等式和不等式的证明",
+   "orig_pdf_page": 21,
+   "orig_page_label": "16",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4. 直线与二次曲线的位置关系",
+   "tex_level": "sec",
+   "tex_page_label": "30",
+   "orig_title": "4.直线与二次曲线的位置关系",
+   "orig_pdf_page": 32,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "5. 求函数的极值",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "5.求函数的极位⋯",
+   "orig_pdf_page": 40,
+   "orig_page_label": "35",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "练习题一",
+   "tex_level": "sec",
+   "tex_page_label": "47",
+   "orig_title": null,
+   "orig_pdf_page": 48,
+   "orig_page_label": "43",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "二、韦达定理的应用",
+   "tex_level": "chapter",
+   "tex_page_label": "50",
+   "orig_title": "二、韦达定理的应用⋯",
+   "orig_pdf_page": 50,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 韦达定理",
+   "tex_level": "sec",
+   "tex_page_label": "50",
+   "orig_title": "1.韦达定理",
+   "orig_pdf_page": 50,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "2. 一元二次方程根的讨论",
+   "tex_level": "sec",
+   "tex_page_label": "56",
+   "orig_title": "2. 一元二次方程根的讨论",
+   "orig_pdf_page": 56,
+   "orig_page_label": "51",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "3. 求根的对称函数",
+   "tex_level": "sec",
+   "tex_page_label": "67",
+   "orig_title": "3. 求根的对称函数⋯",
+   "orig_pdf_page": 67,
+   "orig_page_label": "62",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4. 解对称方程组",
+   "tex_level": "sec",
+   "tex_page_label": "75",
+   "orig_title": "4.解对称方程组⋯",
+   "orig_pdf_page": 74,
+   "orig_page_label": "69",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "5. 圆锥曲线的切线的讨论",
+   "tex_level": "sec",
+   "tex_page_label": "84",
+   "orig_title": "5.圆锥曲线的扔线的讨论",
+   "orig_pdf_page": 82,
+   "orig_page_label": "77",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "6. 圆锥曲线的截线",
+   "tex_level": "sec",
+   "tex_page_label": "95",
+   "orig_title": "6.圆锥曲织的截线⋯",
+   "orig_pdf_page": 93,
+   "orig_page_label": "88",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "7. n 次方程的根与系数的关系",
+   "tex_level": "sec",
+   "tex_page_label": "107",
+   "orig_title": "7. n次方程的根与系数的关系⋯",
+   "orig_pdf_page": 104,
+   "orig_page_label": "99",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题二",
+   "tex_level": "sec",
+   "tex_page_label": "116",
+   "orig_title": null,
+   "orig_pdf_page": 112,
+   "orig_page_label": "107",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "练习题答案和解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "120",
+   "orig_title": "练习题答案和解答概要⋯• ⋯",
+   "orig_pdf_page": 116,
+   "orig_page_label": "111",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

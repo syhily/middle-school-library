@@ -1,0 +1,522 @@
+{
+ "book_id": "01",
+ "title": "思维的技巧",
+ "generated_at": "2026-12-28T07:15:11+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 5,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "绪 言",
+   "tex_level": "chapter",
+   "tex_page_label": "1",
+   "orig_title": "绪 言",
+   "orig_pdf_page": 13,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第一部分 概念",
+   "tex_level": "chapter",
+   "tex_page_label": "6",
+   "orig_title": "第一部分 概念⋯⋯⋯•⋯",
+   "orig_pdf_page": 18,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "一 正方形是矩形吗？——什么是概念",
+   "tex_level": "sec",
+   "tex_page_label": "6",
+   "orig_title": "一 正方形是矩形吗？ —一什么是概念",
+   "orig_pdf_page": 18,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二 老师错怪了她——概念和语词",
+   "tex_level": "sec",
+   "tex_page_label": "10",
+   "orig_title": "二 老师错怪了地 —概念和语词",
+   "orig_pdf_page": 23,
+   "orig_page_label": "11",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三 黑板是非金属元素吗？——概念和语境兼谈概念的种类",
+   "tex_level": "sec",
+   "tex_page_label": "14",
+   "orig_title": "二 黑板是非金属元素吗？ —概念和语竞兼谈概念 的种类",
+   "orig_pdf_page": 28,
+   "orig_page_label": "16",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四 出席会议的人数为啥这样少？——集合和概念外延间的关系",
+   "tex_level": "sec",
+   "tex_page_label": "18",
+   "orig_title": "四 出席会议的人数为啥这样少 •+++ ⋯ —集合和概念外延同的 关系 五“水果”和“苹果”哪个包",
+   "orig_pdf_page": 33,
+   "orig_page_label": "21",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五 “水果”和“苹果”哪个包含哪个？——概念的限制和概括",
+   "tex_level": "sec",
+   "tex_page_label": "25",
+   "orig_title": "含哪个？⋯⋯ 一概念的限制和概括",
+   "orig_pdf_page": 41,
+   "orig_page_label": "29",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六 定义背不出怎么办？——定义的结构和规则",
+   "tex_level": "sec",
+   "tex_page_label": "28",
+   "orig_title": "六定义背不出怎么办？…⋯ —定义的結构和规则",
+   "orig_pdf_page": 46,
+   "orig_page_label": "34",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七 图书管理员的困境——划分的结构和规则",
+   "tex_level": "sec",
+   "tex_page_label": "33",
+   "orig_title": "七 图书管理员的困境⋯⋯⋯ —一划分的结构和规则",
+   "orig_pdf_page": 52,
+   "orig_page_label": "40",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第二部分 判断",
+   "tex_level": "chapter",
+   "tex_page_label": "38",
+   "orig_title": "第二部分 判断⋯⋯…⋯⋯",
+   "orig_pdf_page": 58,
+   "orig_page_label": "46",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八 “哈哈！Hehe!he, hehehehe!”——判断和判断的种类",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "八 “哈哈1Eehe」 heheheheher —一判断和判断的种类",
+   "orig_pdf_page": 58,
+   "orig_page_label": "46",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "九 各执一端者的逻辑失误在哪里？——性质判断、性质判断之间的关系",
+   "tex_level": "sec",
+   "tex_page_label": "42",
+   "orig_title": "九 各执一端者的逻拜失误在哪里？ ——性质判断、性质判断 之闻的关系",
+   "orig_pdf_page": 63,
+   "orig_page_label": "51",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十 “长胡子的是我爸爸”——性质判断换位及词项周延性",
+   "tex_level": "sec",
+   "tex_page_label": "48",
+   "orig_title": "十“长胡子的是我爸爸 —一性质判断换位及词项 周延性",
+   "orig_pdf_page": 70,
+   "orig_page_label": "58",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第三部分 演绎推理（上）",
+   "tex_level": "chapter",
+   "tex_page_label": "51",
+   "orig_title": "第三部分 演绎推理（上）",
+   "orig_pdf_page": 74,
+   "orig_page_label": "62",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十一 “搞绿化不能否认没有意义”——直接推理",
+   "tex_level": "sec",
+   "tex_page_label": "51",
+   "orig_title": "十一 “搞绎化不能否认没有意义”……⋯⋯⋯⋯ 一直接推理",
+   "orig_pdf_page": 74,
+   "orig_page_label": "62",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "十二 “学生使用最多的推理”——三段论的结构和公理",
+   "tex_level": "sec",
+   "tex_page_label": "55",
+   "orig_title": "十二“学生使用最多的推理”⋯ -—三段论的结构和公理",
+   "orig_pdf_page": 79,
+   "orig_page_label": "67",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十三 “我又不是团员……”——三段论的规则和格",
+   "tex_level": "sec",
+   "tex_page_label": "60",
+   "orig_title": "十三 “我又不是团员⋯…”•⋯ ——三段论的规则和榕",
+   "orig_pdf_page": 84,
+   "orig_page_label": "72",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十四 A>B,B>CA>C——关系推理",
+   "tex_level": "sec",
+   "tex_page_label": "66",
+   "orig_title": "十四 A>B.B>0.4~0 ~关系推理",
+   "orig_pdf_page": 91,
+   "orig_page_label": "79",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十五 “可能不下雨”和“不可能下雨”一样吗？——模态推理",
+   "tex_level": "sec",
+   "tex_page_label": "70",
+   "orig_title": "十五 “可能不下而”和“不可能下雨”一样吗？",
+   "orig_pdf_page": 96,
+   "orig_page_label": "84",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第四部分 演绎推理（下）",
+   "tex_level": "chapter",
+   "tex_page_label": "74",
+   "orig_title": "第四部分 演绎推理（下）",
+   "orig_pdf_page": 100,
+   "orig_page_label": "88",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十六 电灯为什么突然熄灭？——联言推理和选言推理（上）",
+   "tex_level": "sec",
+   "tex_page_label": "74",
+   "orig_title": "十六 电灯为什么突然熄灭？ —联言推理和选推理",
+   "orig_pdf_page": 100,
+   "orig_page_label": "88",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "十七 紧急查找河豚鱼的下落——联言推理和选言推理（下）",
+   "tex_level": "sec",
+   "tex_page_label": "79",
+   "orig_title": "紧急查找河豚鱼的下落⋯ —-联言推理和选言推理",
+   "orig_pdf_page": 106,
+   "orig_page_label": "94",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十八 避免了一场医疗事故——假言推理（上）",
+   "tex_level": "sec",
+   "tex_page_label": "84",
+   "orig_title": "十八： 避免了一场医疗事故⋯⋯ 言推理（ ）",
+   "orig_pdf_page": 111,
+   "orig_page_label": "99",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十九 聪明人猜对了！——假言推理（下）",
+   "tex_level": "sec",
+   "tex_page_label": "89",
+   "orig_title": "十九 聪明人猜对了！ 假言推理（下）",
+   "orig_pdf_page": 117,
+   "orig_page_label": "105",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十 “进退维谷”——二难推理",
+   "tex_level": "sec",
+   "tex_page_label": "96",
+   "orig_title": "二十 “进退维谷 —二难推理",
+   "orig_pdf_page": 124,
+   "orig_page_label": "112",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第五部分 归纳推理和类比推理",
+   "tex_level": "chapter",
+   "tex_page_label": "101",
+   "orig_title": "第五部分 归纳推理和类比推理",
+   "orig_pdf_page": 130,
+   "orig_page_label": "118",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十一 哥德巴赫猜想是怎样提出的？——归纳推理",
+   "tex_level": "sec",
+   "tex_page_label": "101",
+   "orig_title": "二十 哥德巴赫猜懋是怎样提出的？⋯ ⋯ —归纳推理",
+   "orig_pdf_page": 130,
+   "orig_page_label": "118",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二十二 “在此之后，即由此之故”吗？——探求因果联系的逻辑方法",
+   "tex_level": "sec",
+   "tex_page_label": "110",
+   "orig_title": "二十 “在此之后，即由此之故”吗？ …⋯ —探求因果联系的逻辑",
+   "orig_pdf_page": 140,
+   "orig_page_label": "128",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十三 科学在思维着——类比和假说",
+   "tex_level": "sec",
+   "tex_page_label": "114",
+   "orig_title": "二 三 科学在愍維着 —类比和假说",
+   "orig_pdf_page": 145,
+   "orig_page_label": "133",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第六部分 形式逻辑基本规律",
+   "tex_level": "chapter",
+   "tex_page_label": "120",
+   "orig_title": "第六部分 形式逻辑基本规律",
+   "orig_pdf_page": 153,
+   "orig_page_label": "141",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十四 不要“跑题”——同一律",
+   "tex_level": "sec",
+   "tex_page_label": "120",
+   "orig_title": "不要“跑题”⋯ —同一律",
+   "orig_pdf_page": 153,
+   "orig_page_label": "141",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二十五 “以子之矛攻子之盾，何如？”——矛盾律",
+   "tex_level": "sec",
+   "tex_page_label": "124",
+   "orig_title": "二十五 “以子之骨攻子之盾，何如？ —矛 律",
+   "orig_pdf_page": 159,
+   "orig_page_label": "147",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十六 “莫须有”——排中律",
+   "tex_level": "sec",
+   "tex_page_label": "132",
+   "orig_title": "二十六 “莫须有”⋯ —排中律",
+   "orig_pdf_page": 169,
+   "orig_page_label": "157",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二十七 拿出证明来！——充足理由律",
+   "tex_level": "sec",
+   "tex_page_label": "135",
+   "orig_title": "二十七 拿出证明来！⋯ 一一充足理由律",
+   "orig_pdf_page": 173,
+   "orig_page_label": "161",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第七部分 论证",
+   "tex_level": "chapter",
+   "tex_page_label": "140",
+   "orig_title": "第七部分 论证 ⋯",
+   "orig_pdf_page": 180,
+   "orig_page_label": "168",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 175: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "二十八 怎样分析议论文——论证的结构和方式",
+   "tex_level": "sec",
+   "tex_page_label": "140",
+   "orig_title": "二十八 怎样分析议论文 -—论证的结构和方式",
+   "orig_pdf_page": 180,
+   "orig_page_label": "168",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二十九 王顾左右而言他——几种特殊的论证方法",
+   "tex_level": "sec",
+   "tex_page_label": "147",
+   "orig_title": "二十 王顾左右而言他…⋯⋯ ——几种特殊的论证方法",
+   "orig_pdf_page": 188,
+   "orig_page_label": "176",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三十 这篇作文毛病在哪里？——论证的规则",
+   "tex_level": "sec",
+   "tex_page_label": "154",
+   "orig_title": "三十 这篇作文毛病在哪里？ 一一论证的规则",
+   "orig_pdf_page": 197,
+   "orig_page_label": "185",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第八部分 问题",
+   "tex_level": "chapter",
+   "tex_page_label": "159",
+   "orig_title": "第八部分 问题",
+   "orig_pdf_page": 203,
+   "orig_page_label": "191",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三十一 话中有话——隐含判断",
+   "tex_level": "sec",
+   "tex_page_label": "159",
+   "orig_title": "三十 话中有话…⋯⋯⋯⋯ 一— 含判断",
+   "orig_pdf_page": 203,
+   "orig_page_label": "191",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "三十二 问答之中有逻辑吗？——问题的逻辑特征",
+   "tex_level": "sec",
+   "tex_page_label": "165",
+   "orig_title": "问答之中有逻辑吗？ —问题的逻辑特征",
+   "orig_pdf_page": 210,
+   "orig_page_label": "198",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三十三 谁杀死了被约翰杀死的人？——问题的合理性",
+   "tex_level": "sec",
+   "tex_page_label": "172",
+   "orig_title": "三十三 谁杀死了被约翰杀死的人？ 一一同题的合理性",
+   "orig_pdf_page": 218,
+   "orig_page_label": "206",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三十四 “考不出水平”的教训——审题的逻辑要求",
+   "tex_level": "sec",
+   "tex_page_label": "178",
+   "orig_title": "三十始 “考不出水平”的救训 —-审题的逻辑要求",
+   "orig_pdf_page": 227,
+   "orig_page_label": "215",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三十五 解答题目有窍门吗？——答题的逻辑思路",
+   "tex_level": "sec",
+   "tex_page_label": "185",
+   "orig_title": "三十五 解答题耳有窍门吗？ ——答题的逻辑思路",
+   "orig_pdf_page": 235,
+   "orig_page_label": "223",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "一 枚态推理",
+   "pdf_page": null,
+   "page_label": null
+  }
+ ],
+ "noise": [
+  {
+   "title": "（上）",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "（下）",
+   "pdf_page": null,
+   "page_label": null
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "book_id": "27",
+ "title": "初等极值问题",
+ "generated_at": "2026-12-28T07:17:07+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "一、什么是“极值问题”",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、什么是“极值问题”⋯",
+   "orig_pdf_page": 6,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、无约束的代数极值问题",
+   "tex_level": "sec",
+   "tex_page_label": "6",
+   "orig_title": "二、无约束的代数极值问题",
+   "orig_pdf_page": 11,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、三角函数的极值问题",
+   "tex_level": "sec",
+   "tex_page_label": "40",
+   "orig_title": "三，三角函数的极值问题⋯",
+   "orig_pdf_page": 45,
+   "orig_page_label": "40",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、几何极值问题",
+   "tex_level": "sec",
+   "tex_page_label": "61",
+   "orig_title": "四、几何极值问题⋯",
+   "orig_pdf_page": 66,
+   "orig_page_label": "61",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、简单的条件极值问题",
+   "tex_level": "sec",
+   "tex_page_label": "104",
+   "orig_title": "五、简单的条件极值问题",
+   "orig_pdf_page": 104,
+   "orig_page_label": "99",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、近代极值问题简介",
+   "tex_level": "sec",
+   "tex_page_label": "133",
+   "orig_title": "六、近代极值问题简介",
+   "orig_pdf_page": 131,
+   "orig_page_label": "126",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题答案与提示",
+   "tex_level": "sec",
+   "tex_page_label": "147",
+   "orig_title": "练习题答案与提示",
+   "orig_pdf_page": 145,
+   "orig_page_label": "140",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "1. 适用于二次函数的方法⋯",
+   "pdf_page": 11,
+   "page_label": "6"
+  },
+  {
+   "title": "2. 判别式法",
+   "pdf_page": 17,
+   "page_label": "12"
+  },
+  {
+   "title": "3.不等式与凸函数",
+   "pdf_page": 25,
+   "page_label": "20"
+  },
+  {
+   "title": "4.初等微分的方法",
+   "pdf_page": 35,
+   "page_label": "30"
+  },
+  {
+   "title": "1.利用正、余弦函数的有界性",
+   "pdf_page": 45,
+   "page_label": "40"
+  },
+  {
+   "title": "2.代效方法",
+   "pdf_page": 51,
+   "page_label": "46"
+  },
+  {
+   "title": "3. 三角形中的一类问题⋯",
+   "pdf_page": 54,
+   "page_label": "49"
+  },
+  {
+   "title": "4.三角代换方法的应用",
+   "pdf_page": 60,
+   "page_label": "55"
+  },
+  {
+   "title": "1.最短线",
+   "pdf_page": 66,
+   "page_label": "61"
+  },
+  {
+   "title": "2. 等周问题…⋯",
+   "pdf_page": 77,
+   "page_label": "72"
+  },
+  {
+   "title": "3.等高线法与局部固定法",
+   "pdf_page": 80,
+   "page_label": "75"
+  },
+  {
+   "title": "4．代数方法与三角方法 ⋯",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "5. 三角形中的极值点 ⋯ •」",
+   "pdf_page": 91,
+   "page_label": "86"
+  },
+  {
+   "title": "1. 消元汰",
+   "pdf_page": 104,
+   "page_label": "99"
+  },
+  {
+   "title": "2. 幂平均不慾式",
+   "pdf_page": 109,
+   "page_label": "104"
+  },
+  {
+   "title": "3.拉格朗日乘数法",
+   "pdf_page": 118,
+   "page_label": "113"
+  },
+  {
+   "title": "4.物理方法",
+   "pdf_page": 123,
+   "page_label": "118"
+  },
+  {
+   "title": "1.线性规划与运筹学",
+   "pdf_page": 131,
+   "page_label": "126"
+  },
+  {
+   "title": "2.最速降线问题与变分学",
+   "pdf_page": 139,
+   "page_label": "134"
+  }
+ ],
+ "noise": [
+  {
+   "title": "练习⋯",
+   "pdf_page": 41,
+   "page_label": "36"
+  },
+  {
+   "title": "练习二",
+   "pdf_page": 63,
+   "page_label": "58"
+  },
+  {
+   "title": "练习二",
+   "pdf_page": 99,
+   "page_label": "94"
+  },
+  {
+   "title": "练习四",
+   "pdf_page": 128,
+   "page_label": "123"
+  },
+  {
+   "title": "练习五",
+   "pdf_page": 142,
+   "page_label": "137"
+  }
+ ]
+}

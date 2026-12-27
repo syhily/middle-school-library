@@ -699,15 +699,16 @@ function renderToc() {
   const entries = tocEntries();
   const s = toc?.summary;
   $("#toc-summary").textContent = entries.length
-    ? `已关联 ${s.matched} / ${s.tex} 条 · 章 ${s.chapters_matched} / ${s.chapters}`
+    ? `已关联 ${s.matched} / ${s.tex} 条 · 章 ${s.chapters_matched} / ${s.chapters}` + (s.verified != null ? ` · 页级校验 ${s.verified}` : "")
     : "";
   const meta = toc?.orig_meta;
   const pages = ranges(meta?.toc_pages || []);
-  $("#toc-meta").textContent = !toc?.data?.exists
+  const mapped = toc?.map_meta?.generated_at ? formatTime(Date.parse(toc.map_meta.generated_at) / 1000) : null;
+  $("#toc-meta").textContent = !toc?.data?.exists && !mapped
     ? `这本书还没有原书目录数据（books/${state.book.id}/toc_original.json）。`
-    : toc.data.stale
+    : toc?.data?.stale
       ? `原书目录页 ${pages} · 目录数据早于当前的原书 PDF 或 source_map.json`
-      : `原书目录页 ${pages} · OCR 于 ${formatTime(Date.parse(meta.generated_at) / 1000)}`;
+      : `目录映射 ${mapped ?? "自动匹配"} · 原书目录页 ${pages}`;
   if (!entries.length) {
     ol.innerHTML = `<li class="muted">${toc?.data?.exists ? `重排版没有目录条目（build/${state.book.id}/main.toc 为空，请重新构建）` : ""}</li>`;
     return;
@@ -716,9 +717,13 @@ function renderToc() {
     const pos = texPos(e);
     const linked = !!(pos && e.orig?.pdf_page);
     const cls = ["toc-item", `toc-${e.level}`, linked ? "linked" : "unlinked", i === state.tocActive ? "active" : ""].join(" ");
+    const src = e.orig?.source;
+    const mark = linked && e.orig.verified == null && src !== "auto" ? "?" : "";
+    const how = { toc: "原书目录页码，已在原书页面核对标题", page_ocr: "在原书页面识别标题定位", inferred: "按相邻条目推算页码", auto: "按标题自动匹配", part: "按分段起始页" }[src];
+    const tip = [how, e.orig?.note].filter(Boolean).join(" · ");
     const orig = e.orig?.pdf_page
-      ? `<span title="原书 PDF 第 ${e.orig.pdf_page} 页${e.orig.inferred ? "（按相邻条目推算）" : ""}">原 ${e.orig.inferred ? "≈" : ""}${e.orig.pdf_page}</span>`
-      : `<span class="dim" title="原书页码未知">原 —</span>`;
+      ? `<span title="原书 PDF 第 ${e.orig.pdf_page} 页${tip ? " · " + esc(tip) : ""}">原 ${mark}${e.orig.pdf_page}</span>`
+      : `<span class="dim" title="原书页码未知${e.note ? " · " + esc(e.note) : ""}">原 —</span>`;
     const right = pos ? `<span title="重排版 PDF 第 ${pos.page} 页">重 ${pos.page}</span>` : `<span class="dim" title="重排版中没有对应条目">重 —</span>`;
     return `<li class="${cls}" data-i="${i}" title="点击跳转"><span class="toc-title" style="--indent:${TOC_INDENT[e.level] ?? 1}">${esc(e.title)}</span><span class="toc-pages">${orig}${right}</span></li>`;
   }).join("");

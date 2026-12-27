@@ -8,8 +8,9 @@ annotation becomes a copy-ready prompt (original PDF page, typeset PDF page,
 selected text / screenshot, note) to hand to an AI assistant.
 
 Scroll alignment is driven by the table of contents: books/<id>/toc_original.json
-holds the TOC of the scan, tocmap.py links its entries with build/<id>/main.toc,
-and every linked entry is an alignment anchor.
+holds the TOC of the scan, books/<id>/toc_map.json the verified link between its
+entries and build/<id>/main.toc (see tocmap.py), and every linked entry is an
+alignment anchor.
 
 Usage:
   make review                                  # start on the default port and open a browser
@@ -110,16 +111,17 @@ def toc_original_path(bid):
 
 
 def toc_payload(bid):
-    """Linked TOC (scanned TOC ↔ LaTeX toc) plus the state of the TOC data file."""
-    path = toc_original_path(bid)
+    """Linked TOC (scanned TOC ↔ LaTeX toc) plus the state of the TOC data files."""
     book_dir = ROOT / "books" / bid
     toc = tocmap.build_toc(book_dir)
-    stale = False
-    if path.is_file():
-        inputs = [ROOT / "original_pdfs" / f"{bid}.pdf", book_dir / "source_map.json"]
-        stale = any(p.is_file() and p.stat().st_mtime > path.stat().st_mtime for p in inputs)
-    toc["data"] = {"exists": path.is_file(), "stale": stale,
-                   "path": path.relative_to(ROOT).as_posix()}
+    inputs = [ROOT / "original_pdfs" / f"{bid}.pdf", book_dir / "source_map.json"]
+    data = {}
+    for key, name in (("original", "toc_original.json"), ("map", "toc_map.json")):
+        path = book_dir / name
+        stale = path.is_file() and any(p.is_file() and p.stat().st_mtime > path.stat().st_mtime for p in inputs)
+        data[key] = {"exists": path.is_file(), "stale": stale, "path": path.relative_to(ROOT).as_posix()}
+    toc["data"] = data["original"]
+    toc["map"] = data["map"]
     return toc
 
 

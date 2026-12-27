@@ -37,6 +37,7 @@ All file and directory names are ASCII-only.
 │   ├── book.json          # Volume metadata (id, catalog_id, old_id, parts, typeset_pages)
 │   ├── source_map.json    # Source PDF page ranges per part and per figure
 │   ├── toc_original.json  # OCR'd table of contents of the scan (used by the review tool)
+│   ├── toc_map.json        # Verified link between the scan's TOC and the typeset TOC (original page per typeset entry)
 │   ├── tex/               # Proofread LaTeX parts; part_00.tex is the front matter
 │   ├── tikz/              # Vector TikZ figure sources (<slot_id>.tex)
 │   └── figures/           # Original cropped raster figures
@@ -86,7 +87,7 @@ make review                         # side-by-side viewer at http://127.0.0.1:87
 make review PORT=9000 NO_BROWSER=1  # another port (busy ports are skipped); do not open a browser
 ```
 
-`scripts/tools/review/server.py` (Python standard library only, bundled [pdf.js](https://mozilla.github.io/pdf.js/)) shows the original scan next to the typeset PDF with linked scrolling, anchored on the entries of the scan's table of contents (**目录** panel; extra anchors via **添加锚点**). You can draw rectangle annotations on the typeset page and copy them as prompts for an AI assistant (**导出 Markdown** writes them to `review/prompts/<id>.md`), reload the PDF, rebuild the book in the background, or open the `part_XX.tex` behind the current page. `books/<id>/toc_original.json` holds the OCR'd table of contents of each scan and is committed like `source_map.json`; annotations, anchors, exports and build logs live under `review/` (git-ignored).
+`scripts/tools/review/server.py` (Python standard library only, bundled [pdf.js](https://mozilla.github.io/pdf.js/)) shows the original scan next to the typeset PDF with linked scrolling, anchored on the entries of the scan's table of contents (**目录** panel; extra anchors via **添加锚点**). You can draw rectangle annotations on the typeset page and copy them as prompts for an AI assistant (**导出 Markdown** writes them to `review/prompts/<id>.md`), reload the PDF, rebuild the book in the background, or open the `part_XX.tex` behind the current page. `books/<id>/toc_original.json` holds the OCR'd table of contents of each scan and `books/<id>/toc_map.json` the verified link to the typeset TOC (for every typeset entry the page of the scan where its heading starts, with how that page was found and checked: every page was OCR'd for the heading, the rest confirmed visually); both are committed like `source_map.json`, and the typeset entries are looked up in the map by title, so a rebuilt book gets its new page numbers automatically; annotations, anchors, exports and build logs live under `review/` (git-ignored).
 
 ## Vector TikZ figures
 

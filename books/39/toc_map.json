@@ -1,0 +1,181 @@
+{
+ "book_id": "39",
+ "title": "人造卫星轨道的分析和计算",
+ "generated_at": "2026-12-28T07:18:40+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "一、飞出地球去",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、飞出地球去",
+   "orig_pdf_page": 5,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、谈谈万有引力定律",
+   "tex_level": "sec",
+   "tex_page_label": "6",
+   "orig_title": "二、谈谈万有引力定律⋯",
+   "orig_pdf_page": 10,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、人造卫星运行情况简述",
+   "tex_level": "sec",
+   "tex_page_label": "12",
+   "orig_title": "三、人造卫星运行情況简述⋯",
+   "orig_pdf_page": 16,
+   "orig_page_label": "12",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、能量守恒和面积速度守恒",
+   "tex_level": "sec",
+   "tex_page_label": "15",
+   "orig_title": "四、能量守恒和面积速度守恒⋯",
+   "orig_pdf_page": 20,
+   "orig_page_label": "16",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、人造卫星的椭圆轨道方程",
+   "tex_level": "sec",
+   "tex_page_label": "19",
+   "orig_title": "五、人造卫星的椭圆轨道方程⋯",
+   "orig_pdf_page": 25,
+   "orig_page_label": "21",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、卫星在轨道上转角与时间的关系",
+   "tex_level": "sec",
+   "tex_page_label": "24",
+   "orig_title": "六、卫星在轨道上转角与时间的关系",
+   "orig_pdf_page": 31,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、地球的自转与经纬度",
+   "tex_level": "sec",
+   "tex_page_label": "32",
+   "orig_title": "七、地球的自转与经纬度",
+   "orig_pdf_page": 40,
+   "orig_page_label": "36",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、人造卫星的经纬度",
+   "tex_level": "sec",
+   "tex_page_label": "37",
+   "orig_title": "八、人造卫星的经纬度⋯",
+   "orig_pdf_page": 45,
+   "orig_page_label": "41",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、短时间的卫星位置预报",
+   "tex_level": "sec",
+   "tex_page_label": "46",
+   "orig_title": "九、短时间的卫星位置预报⋯",
+   "orig_pdf_page": 53,
+   "orig_page_label": "49",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、有关人造卫星位置与轨道的若干其他问题",
+   "tex_level": "sec",
+   "tex_page_label": "50",
+   "orig_title": "十、有关人造卫星位置与轨道的若干其他问题 附录I 从运动微分方程导出两个 赵",
+   "orig_pdf_page": 57,
+   "orig_page_label": "53",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "附录 I 从运动微分方程导出两个守恒定律",
+   "tex_level": "sec",
+   "tex_page_label": "56",
+   "orig_title": null,
+   "orig_pdf_page": 63,
+   "orig_page_label": "59",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "附录 II 两个不定积分的计算",
+   "tex_level": "sec",
+   "tex_page_label": "61",
+   "orig_title": "附录II 两个不定积分的计算⋯",
+   "orig_pdf_page": 68,
+   "orig_page_label": "64",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "附录 III 有关人造卫星的若干资料",
+   "tex_level": "sec",
+   "tex_page_label": "63",
+   "orig_title": "附录III 有关人造卫星的若干资料",
+   "orig_pdf_page": 70,
+   "orig_page_label": "66",
+   "source": "manual",
+   "verified": "visual",
+   "note": "corrected from page 69 by visual inspection of the scan"
+  },
+  {
+   "tex_title": "练习题",
+   "tex_level": "sec",
+   "tex_page_label": "70",
+   "orig_title": "练习题",
+   "orig_pdf_page": 77,
+   "orig_page_label": "73",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "守恒定律",
+   "pdf_page": 63,
+   "page_label": "59"
+  }
+ ],
+ "noise": []
+}

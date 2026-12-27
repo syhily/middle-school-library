@@ -1,0 +1,164 @@
+{
+ "book_id": "09",
+ "title": "从勾股定理谈起",
+ "generated_at": "2026-12-28T07:21:25+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内 容 提 要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "引 言",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": null,
+   "orig_pdf_page": 5,
+   "orig_page_label": "1",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "一、勾股定理及其历史",
+   "tex_level": "sec",
+   "tex_page_label": "2",
+   "orig_title": "一、勾股定理及其历史",
+   "orig_pdf_page": 6,
+   "orig_page_label": "2",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、勾股定理的推广",
+   "tex_level": "sec",
+   "tex_page_label": "17",
+   "orig_title": "二、勾股定理的推广⋯",
+   "orig_pdf_page": 17,
+   "orig_page_label": "13",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题一",
+   "tex_level": "sec",
+   "tex_page_label": "25",
+   "orig_title": null,
+   "orig_pdf_page": 24,
+   "orig_page_label": "20",
+   "source": "manual",
+   "verified": "visual",
+   "note": "原书第18页“练习”栏（第一章习题）"
+  },
+  {
+   "tex_title": "三、勾股数",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "三、勾股数： ⋯",
+   "orig_pdf_page": 26,
+   "orig_page_label": "22",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、单位圆周上的有理点",
+   "tex_level": "sec",
+   "tex_page_label": "33",
+   "orig_title": "四，单位圆周上的有理点⋯⋯ ⋯",
+   "orig_pdf_page": 32,
+   "orig_page_label": "28",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、海伦三角形",
+   "tex_level": "sec",
+   "tex_page_label": "37",
+   "orig_title": "五、海伦三角形",
+   "orig_pdf_page": 37,
+   "orig_page_label": "33",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、勾股数问题的推广",
+   "tex_level": "sec",
+   "tex_page_label": "46",
+   "orig_title": "六、勾股数问题的推广",
+   "orig_pdf_page": 45,
+   "orig_page_label": "41",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、平面图形的拼剪问题",
+   "tex_level": "sec",
+   "tex_page_label": "55",
+   "orig_title": "七、平面图形的拼剪问题",
+   "orig_pdf_page": 53,
+   "orig_page_label": "49",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、希尔伯特第三问题介绍",
+   "tex_level": "sec",
+   "tex_page_label": "67",
+   "orig_title": "八、希尔伯特第三问题介绍",
+   "orig_pdf_page": 65,
+   "orig_page_label": "61",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "结束语",
+   "tex_level": "sec",
+   "tex_page_label": "76",
+   "orig_title": "结束语⋯",
+   "orig_pdf_page": 74,
+   "orig_page_label": "70",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "附录",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "附录⋯ ⋯",
+   "orig_pdf_page": 75,
+   "orig_page_label": "71",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "79",
+   "orig_title": "练习题解答概要 ⋯",
+   "orig_pdf_page": 77,
+   "orig_page_label": "73",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

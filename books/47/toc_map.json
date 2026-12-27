@@ -1,0 +1,399 @@
+{
+ "book_id": "47",
+ "title": "三角形趣谈",
+ "generated_at": "2026-12-28T07:19:21+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、整边三角形与三角数组",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、整边三角形与三角数组⋯",
+   "orig_pdf_page": 9,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、三角形计数问题",
+   "tex_level": "sec",
+   "tex_page_label": "16",
+   "orig_title": "二、三角形计数问题⋯ ⋯",
+   "orig_pdf_page": 27,
+   "orig_page_label": "19",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、三角形组合问题",
+   "tex_level": "sec",
+   "tex_page_label": "33",
+   "orig_title": "三、三角形组合问题⋯",
+   "orig_pdf_page": 46,
+   "orig_page_label": "38",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、三角形边角的一般关系",
+   "tex_level": "sec",
+   "tex_page_label": "55",
+   "orig_title": "四、三角形边角的一般关系⋯…⋯",
+   "orig_pdf_page": 71,
+   "orig_page_label": "63",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、著名三角形不等式",
+   "tex_level": "sec",
+   "tex_page_label": "84",
+   "orig_title": "五、著名三角形不等式",
+   "orig_pdf_page": 103,
+   "orig_page_label": "95",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、三角形关系式的应用",
+   "tex_level": "sec",
+   "tex_page_label": "111",
+   "orig_title": "六、三角形关系式的应用⋯… ⋯",
+   "orig_pdf_page": 131,
+   "orig_page_label": "123",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、三角形和圆",
+   "tex_level": "sec",
+   "tex_page_label": "139",
+   "orig_title": "七、三角形和圆 ⋯",
+   "orig_pdf_page": 161,
+   "orig_page_label": "153",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、三角形的共线点与共点线",
+   "tex_level": "sec",
+   "tex_page_label": "160",
+   "orig_title": "八、三角形的共线点与共点线",
+   "orig_pdf_page": 185,
+   "orig_page_label": "177",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、西摩松线",
+   "tex_level": "sec",
+   "tex_page_label": "176",
+   "orig_title": "九、西摩松线",
+   "orig_pdf_page": 204,
+   "orig_page_label": "196",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、几种特殊三角形",
+   "tex_level": "sec",
+   "tex_page_label": "198",
+   "orig_title": "十、几种特妹三角形 ⋯",
+   "orig_pdf_page": 227,
+   "orig_page_label": "219",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "219",
+   "orig_title": "练习题解答概要",
+   "orig_pdf_page": 250,
+   "orig_page_label": "242",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "1.整边三角形的性质 ⋯⋯",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "2. 整边勾股形与勾股数组",
+   "pdf_page": 11,
+   "page_label": "3"
+  },
+  {
+   "title": "3.海仑三角形与海仑数组 ⋯",
+   "pdf_page": 17,
+   "page_label": "9"
+  },
+  {
+   "title": "4.另外两种特殊的整边三角形",
+   "pdf_page": 22,
+   "page_label": "14"
+  },
+  {
+   "title": "1.整边三角形的计数 ⋯",
+   "pdf_page": 27,
+   "page_label": "19"
+  },
+  {
+   "title": "2. 三角形网络中的计数公式",
+   "pdf_page": 34,
+   "page_label": "26"
+  },
+  {
+   "title": "3. 三角形计数名题",
+   "pdf_page": 39,
+   "page_label": "31"
+  },
+  {
+   "title": "1.剖分及其应用",
+   "pdf_page": 46,
+   "page_label": "38"
+  },
+  {
+   "title": "2. 覆盖与填充⋯",
+   "pdf_page": 51,
+   "page_label": "43"
+  },
+  {
+   "title": "3.着色问题及其他",
+   "pdf_page": 57,
+   "page_label": "49"
+  },
+  {
+   "title": "4.三角形序列⋯",
+   "pdf_page": 63,
+   "page_label": "55"
+  },
+  {
+   "title": "1.基本关系",
+   "pdf_page": 71,
+   "page_label": "63"
+  },
+  {
+   "title": "2.角间关系式",
+   "pdf_page": 76,
+   "page_label": "68"
+  },
+  {
+   "title": "3.边间关系式",
+   "pdf_page": 85,
+   "page_label": "77"
+  },
+  {
+   "title": "4，边角之间的关系",
+   "pdf_page": 89,
+   "page_label": "81"
+  },
+  {
+   "title": "5.综合的成功",
+   "pdf_page": 91,
+   "page_label": "83"
+  },
+  {
+   "title": "1.艾尔多斯-莫迪尔不等式",
+   "pdf_page": 103,
+   "page_label": "95"
+  },
+  {
+   "title": "2.威森波克不等式",
+   "pdf_page": 107,
+   "page_label": "99"
+  },
+  {
+   "title": "2.匹多不等式",
+   "pdf_page": 109,
+   "page_label": "101"
+  },
+  {
+   "title": "4.一个“母不等式”的发现⋯ ⋯",
+   "pdf_page": 113,
+   "page_label": "105"
+  },
+  {
+   "title": "5. 控制不等式",
+   "pdf_page": 121,
+   "page_label": "113"
+  },
+  {
+   "title": "1. 面积关系及其应用⋯…⋯",
+   "pdf_page": 131,
+   "page_label": "123"
+  },
+  {
+   "title": "2.三角形其他元素间的关系",
+   "pdf_page": 138,
+   "page_label": "130"
+  },
+  {
+   "title": "3.三角形定型问题",
+   "pdf_page": 145,
+   "page_label": "137"
+  },
+  {
+   "title": "1.三角形的五心",
+   "pdf_page": 161,
+   "page_label": "153"
+  },
+  {
+   "title": "2.九点圆",
+   "pdf_page": 166,
+   "page_label": "158"
+  },
+  {
+   "title": "3.垂心组",
+   "pdf_page": 170,
+   "page_label": "162"
+  },
+  {
+   "title": "4. 费马点",
+   "pdf_page": 175,
+   "page_label": "167"
+  },
+  {
+   "title": "5.三角形共点圆举例⋯",
+   "pdf_page": 179,
+   "page_label": "171"
+  },
+  {
+   "title": "1. 塞瓦定理⋯⋯",
+   "pdf_page": 185,
+   "page_label": "177"
+  },
+  {
+   "title": "2.梅内劳斯定理",
+   "pdf_page": 190,
+   "page_label": "182"
+  },
+  {
+   "title": "E.类似重心⋯ •3w．",
+   "pdf_page": 193,
+   "page_label": "185"
+  },
+  {
+   "title": "4. 德沙格定理⋯⋯",
+   "pdf_page": 198,
+   "page_label": "190"
+  },
+  {
+   "title": "1. 西摩松定理⋯ ⋯",
+   "pdf_page": 204,
+   "page_label": "196"
+  },
+  {
+   "title": "2. 垂足三角形",
+   "pdf_page": 208,
+   "page_label": "200"
+  },
+  {
+   "title": "3. 西摩松定理的推广（一",
+   "pdf_page": 213,
+   "page_label": "205"
+  },
+  {
+   "title": "4. 西摩松定理的推广（=）⋯⋯",
+   "pdf_page": 218,
+   "page_label": "210"
+  },
+  {
+   "title": "1.直角三角形⋯",
+   "pdf_page": 227,
+   "page_label": "219"
+  },
+  {
+   "title": "2. 等腰三角形及其推广",
+   "pdf_page": 235,
+   "page_label": "227"
+  },
+  {
+   "title": "3. 黄金三角形",
+   "pdf_page": 241,
+   "page_label": "233"
+  },
+  {
+   "title": "4.三边成特殊数列的三角形",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "练习10",
+   "pdf_page": 247,
+   "page_label": "239"
+  }
+ ],
+ "noise": [
+  {
+   "title": "练习1… ⋯",
+   "pdf_page": 25,
+   "page_label": "17"
+  },
+  {
+   "title": "练习2",
+   "pdf_page": 44,
+   "page_label": "36"
+  },
+  {
+   "title": "练习3…⋯⋯⋯⋯",
+   "pdf_page": 69,
+   "page_label": "61"
+  },
+  {
+   "title": "练习4",
+   "pdf_page": 96,
+   "page_label": "88"
+  },
+  {
+   "title": "练习5",
+   "pdf_page": 128,
+   "page_label": "120"
+  },
+  {
+   "title": "练习6",
+   "pdf_page": 156,
+   "page_label": "148"
+  },
+  {
+   "title": "练习7",
+   "pdf_page": 183,
+   "page_label": "175"
+  },
+  {
+   "title": "练习8⋯⋯⋯⋯⋯⋯⋯..⋯⋯",
+   "pdf_page": 201,
+   "page_label": "193"
+  },
+  {
+   "title": "练习9",
+   "pdf_page": 225,
+   "page_label": "217"
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "book_id": "23",
+ "title": "凸图形",
+ "generated_at": "2026-12-28T07:17:00+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、圆",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、圆",
+   "orig_pdf_page": 6,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "visual",
+   "note": "heading not found by OCR on the linked page or between its neighbours; heading confirmed by visual inspection"
+  },
+  {
+   "tex_title": "二、凸性",
+   "tex_level": "sec",
+   "tex_page_label": "13",
+   "orig_title": "二、凸性",
+   "orig_pdf_page": 18,
+   "orig_page_label": "13",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、承托直线与凸包",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "三、承托直线与凸包",
+   "orig_pdf_page": 32,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、海莱定理",
+   "tex_level": "sec",
+   "tex_page_label": "36",
+   "orig_title": "四、海莱定理 海莱定理的证明（36）“三”减少为",
+   "orig_pdf_page": 41,
+   "orig_page_label": "36",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、覆盖定理",
+   "tex_level": "sec",
+   "tex_page_label": "46",
+   "orig_title": "五、覆盖定理",
+   "orig_pdf_page": 52,
+   "orig_page_label": "47",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、空间的凸集",
+   "tex_level": "sec",
+   "tex_page_label": "56",
+   "orig_title": "六、空间的凸集 概念与结果综述（57） 球的覆盖问 题（60）",
+   "orig_pdf_page": 62,
+   "orig_page_label": "57",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "习题解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "65",
+   "orig_title": "习題解答概要 2",
+   "orig_pdf_page": 71,
+   "orig_page_label": "66",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 70: the scan TOC page number was misread"
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "两个问题",
+   "pdf_page": 6,
+   "page_label": "1"
+  },
+  {
+   "title": "圆的凸性",
+   "pdf_page": 10,
+   "page_label": "5"
+  },
+  {
+   "title": "三个圆够了",
+   "pdf_page": 13,
+   "page_label": "8"
+  },
+  {
+   "title": "能更小些",
+   "pdf_page": 15,
+   "page_label": "10"
+  },
+  {
+   "title": "基本定理",
+   "pdf_page": 16,
+   "page_label": "11"
+  },
+  {
+   "title": "有界图形",
+   "pdf_page": 18,
+   "page_label": "13"
+  },
+  {
+   "title": "闭图形 形（16） 凸图形与内点（18）凸多边 形（20）有界闭凸图形的一个特征（21）",
+   "pdf_page": 19,
+   "page_label": "14"
+  },
+  {
+   "title": "图形的直径",
+   "pdf_page": 27,
+   "page_label": "22"
+  },
+  {
+   "title": "图形的分割",
+   "pdf_page": 29,
+   "page_label": "24"
+  },
+  {
+   "title": "承托直线",
+   "pdf_page": 32,
+   "page_label": "27"
+  },
+  {
+   "title": "承托直线的存在性",
+   "pdf_page": 34,
+   "page_label": "29"
+  },
+  {
+   "title": "沿给定方向的承托直线",
+   "pdf_page": 35,
+   "page_label": "30"
+  },
+  {
+   "title": "凸包 凸包的结构（33）",
+   "pdf_page": 36,
+   "page_label": "31"
+  },
+  {
+   "title": "凸图形的内切圆 •】",
+   "pdf_page": 44,
+   "page_label": "39"
+  },
+  {
+   "title": "三点集的覆盖圆 意有界图形的覆盖圆（48） 万能覆 盖（49）覆盖定理（51） 内接六边 形（53）内含中心对称图形（55）",
+   "pdf_page": 53,
+   "page_label": "48"
+  }
+ ],
+ "noise": [
+  {
+   "title": "公共点",
+   "pdf_page": 7,
+   "page_label": "2"
+  },
+  {
+   "title": "公共点",
+   "pdf_page": 9,
+   "page_label": "4"
+  },
+  {
+   "title": "盖不住",
+   "pdf_page": 12,
+   "page_label": "7"
+  },
+  {
+   "title": "二",
+   "pdf_page": 42,
+   "page_label": "37"
+  },
+  {
+   "title": "覆盖圆",
+   "pdf_page": 52,
+   "page_label": "47"
+  }
+ ]
+}

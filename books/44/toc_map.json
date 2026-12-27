@@ -1,0 +1,153 @@
+{
+ "book_id": "44",
+ "title": "运动场上的数学",
+ "generated_at": "2026-12-28T07:19:04+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "一、从起跑到冲刺",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、从起跑到冲刺",
+   "orig_pdf_page": 4,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、推铅球的最佳出手角",
+   "tex_level": "sec",
+   "tex_page_label": "8",
+   "orig_title": "二、推铅球的最佳出手角",
+   "orig_pdf_page": 13,
+   "orig_page_label": "10",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、投篮的抛物线方程",
+   "tex_level": "sec",
+   "tex_page_label": "15",
+   "orig_title": "三、投篮的抛物线方程⋯",
+   "orig_pdf_page": 21,
+   "orig_page_label": "18",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、跳高的起跳点",
+   "tex_level": "sec",
+   "tex_page_label": "22",
+   "orig_title": "四、跳高的起跳点⋯⋯",
+   "orig_pdf_page": 29,
+   "orig_page_label": "26",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、足球场上的射门与守门",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "五、足球场上的射门与守门。",
+   "orig_pdf_page": 35,
+   "orig_page_label": "32",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、击球方向的选择",
+   "tex_level": "sec",
+   "tex_page_label": "33",
+   "orig_title": "六、击球方向的选择",
+   "orig_pdf_page": 41,
+   "orig_page_label": "38",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、射门与射击的最佳机会",
+   "tex_level": "sec",
+   "tex_page_label": "39",
+   "orig_title": "七、射门与射击的最佳机会",
+   "orig_pdf_page": 48,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、运筹帷幄出奇制胜",
+   "tex_level": "sec",
+   "tex_page_label": "47",
+   "orig_title": "八、运筹帷幄出奇術胜⋯",
+   "orig_pdf_page": 56,
+   "orig_page_label": "53",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、教练们的对策和决策",
+   "tex_level": "sec",
+   "tex_page_label": "54",
+   "orig_title": "九、教练们的对策和决策",
+   "orig_pdf_page": 64,
+   "orig_page_label": "61",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、怎样排出比赛程序表？",
+   "tex_level": "sec",
+   "tex_page_label": "61",
+   "orig_title": "十、怎样排出比赛程序表？",
+   "orig_pdf_page": 72,
+   "orig_page_label": "69",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十一、哪种比赛办法好？",
+   "tex_level": "sec",
+   "tex_page_label": "69",
+   "orig_title": "十一、哪种比赛办法好？⋯",
+   "orig_pdf_page": 80,
+   "orig_page_label": "77",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十二、射箭场上的最佳策略",
+   "tex_level": "sec",
+   "tex_page_label": "74",
+   "orig_title": "十二、射箭场上的最佳策略• ⋯",
+   "orig_pdf_page": 87,
+   "orig_page_label": "84",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十三、谁是冠军？",
+   "tex_level": "sec",
+   "tex_page_label": "83",
+   "orig_title": "十三、谁是冠军？… ⋯",
+   "orig_pdf_page": 97,
+   "orig_page_label": "94",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

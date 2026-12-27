@@ -1,0 +1,241 @@
+{
+ "book_id": "38",
+ "title": "模糊数学",
+ "generated_at": "2026-12-28T07:18:42+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 4,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一 集合和逻辑",
+   "tex_level": "chapter",
+   "tex_page_label": "1",
+   "orig_title": "一 集合和逻辑⋯⋯",
+   "orig_pdf_page": 11,
+   "orig_page_label": null,
+   "source": "part",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1 集合",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": null,
+   "orig_pdf_page": 11,
+   "orig_page_label": "1",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "2 映射、直积和关系",
+   "tex_level": "sec",
+   "tex_page_label": "9",
+   "orig_title": "1 集合……⋯映射、直枫和关系",
+   "orig_pdf_page": 18,
+   "orig_page_label": "8",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "3 学一点逻辑",
+   "tex_level": "sec",
+   "tex_page_label": "13",
+   "orig_title": "E 学一点逻拜",
+   "orig_pdf_page": 23,
+   "orig_page_label": "13",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 28: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "4 集合的特征函数",
+   "tex_level": "sec",
+   "tex_page_label": "23",
+   "orig_title": "4 集含的特征函数",
+   "orig_pdf_page": 32,
+   "orig_page_label": "22",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二 模糊集的基本概念",
+   "tex_level": "chapter",
+   "tex_page_label": "28",
+   "orig_title": "模糊集的基本概念",
+   "orig_pdf_page": 37,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1 模糊子集",
+   "tex_level": "sec",
+   "tex_page_label": "28",
+   "orig_title": "模糊子集⋯",
+   "orig_pdf_page": 37,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "visual",
+   "note": "heading not found by OCR on the linked page or between its neighbours; heading confirmed by visual inspection"
+  },
+  {
+   "tex_title": "2 在图象识别中的应用",
+   "tex_level": "sec",
+   "tex_page_label": "34",
+   "orig_title": "2 在图象识剂中的应用",
+   "orig_pdf_page": 43,
+   "orig_page_label": "33",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "3 模糊数",
+   "tex_level": "sec",
+   "tex_page_label": "39",
+   "orig_title": "8 模糊数⋯",
+   "orig_pdf_page": 49,
+   "orig_page_label": "39",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "4 模糊关系",
+   "tex_level": "sec",
+   "tex_page_label": "43",
+   "orig_title": "4 模糊关系• ⋯",
+   "orig_pdf_page": 53,
+   "orig_page_label": "43",
+   "source": "manual",
+   "verified": "visual",
+   "note": "corrected from page 58 by visual inspection of the scan"
+  },
+  {
+   "tex_title": "三 模糊逻辑和模糊决策",
+   "tex_level": "chapter",
+   "tex_page_label": "51",
+   "orig_title": "模糊逻辑和模糊决策",
+   "orig_pdf_page": 62,
+   "orig_page_label": "52",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1 从二值逻辑到模糊逻辑",
+   "tex_level": "sec",
+   "tex_page_label": "51",
+   "orig_title": "1 从二值逻辑到模糊逻拜： •+",
+   "orig_pdf_page": 62,
+   "orig_page_label": "52",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "2 语言变量",
+   "tex_level": "sec",
+   "tex_page_label": "54",
+   "orig_title": "2 语言变量⋯",
+   "orig_pdf_page": 65,
+   "orig_page_label": "55",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "3 近似推理",
+   "tex_level": "sec",
+   "tex_page_label": "61",
+   "orig_title": "近似推理⋯",
+   "orig_pdf_page": 72,
+   "orig_page_label": "62",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4 MYCIN 系统的推理规则",
+   "tex_level": "sec",
+   "tex_page_label": "68",
+   "orig_title": "4 MYOIN 系统的推理规則 ⋯",
+   "orig_pdf_page": 79,
+   "orig_page_label": "69",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "四 前景的展望",
+   "tex_level": "chapter",
+   "tex_page_label": "71",
+   "orig_title": "四前景的展望⋯ •】",
+   "orig_pdf_page": 82,
+   "orig_page_label": "72",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1 人工智能",
+   "tex_level": "sec",
+   "tex_page_label": "71",
+   "orig_title": "1人工智能⋯•⋯",
+   "orig_pdf_page": 82,
+   "orig_page_label": "72",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "2 经济科学和管理科学",
+   "tex_level": "sec",
+   "tex_page_label": "73",
+   "orig_title": "2 经济科学和管理料学⋯",
+   "orig_pdf_page": 85,
+   "orig_page_label": "75",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "3 语言学、文学及其他",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "品 语言学、文学及其他⋯ +",
+   "orig_pdf_page": 90,
+   "orig_page_label": "80",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "4 活的数学",
+   "tex_level": "sec",
+   "tex_page_label": "79",
+   "orig_title": "生 活的数学",
+   "orig_pdf_page": 93,
+   "orig_page_label": "83",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

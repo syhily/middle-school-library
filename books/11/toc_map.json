@@ -1,0 +1,65 @@
+{
+ "book_id": "11",
+ "title": "不等式",
+ "generated_at": "2026-12-28T07:15:23+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "引 言",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "引言",
+   "orig_pdf_page": 5,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "一 不等式的基本性质",
+   "tex_level": "sec",
+   "tex_page_label": "3",
+   "orig_title": "一 不等式的基本性质 两类問題，—不等式有哪些基本性质？—一忽样証明它們？ 錯在郵里？一—进一步想想看",
+   "orig_pdf_page": 6,
+   "orig_page_label": "2",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二 不等式的解",
+   "tex_level": "sec",
+   "tex_page_label": "12",
+   "orig_title": "二 不等式的解 是不是必要的？-怎样解不等式？关于同解不等式的几个定理。 —这样做对嗎？——解几个不等式和看看它們的图象",
+   "orig_pdf_page": 16,
+   "orig_page_label": "12",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "三 不等式的证明",
+   "tex_level": "sec",
+   "tex_page_label": "50",
+   "orig_title": "三 不等式的証明 另一类問冠.—介紹几个絕对不等式的逛明",
+   "orig_pdf_page": 52,
+   "orig_page_label": "48",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四 不等式的某些应用",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "四不等式的某些应用⋯ 究竞哪一个数值最人或者最小？——从一个不算式推出的精論⋯ —二次三項式的最大值和最小值。—解几个应用經",
+   "orig_pdf_page": 76,
+   "orig_page_label": "72",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

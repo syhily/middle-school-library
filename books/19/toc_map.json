@@ -1,0 +1,153 @@
+{
+ "book_id": "19",
+ "title": "几何变换",
+ "generated_at": "2026-12-28T07:16:37+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 1,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、对称",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、对称",
+   "orig_pdf_page": 4,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、旋转和中心对称",
+   "tex_level": "sec",
+   "tex_page_label": "12",
+   "orig_title": "二、旋转和中心对称",
+   "orig_pdf_page": 14,
+   "orig_page_label": "11",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 4: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "三、平移",
+   "tex_level": "sec",
+   "tex_page_label": "23",
+   "orig_title": "三、平移",
+   "orig_pdf_page": 24,
+   "orig_page_label": "21",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 5: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "四、角的滑动",
+   "tex_level": "sec",
+   "tex_page_label": "31",
+   "orig_title": "四、角的滑动",
+   "orig_pdf_page": 32,
+   "orig_page_label": "29",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、等积变形",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "五、等积变形",
+   "orig_pdf_page": 38,
+   "orig_page_label": "35",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、相似",
+   "tex_level": "sec",
+   "tex_page_label": "49",
+   "orig_title": "六、相似",
+   "orig_pdf_page": 48,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、反演",
+   "tex_level": "sec",
+   "tex_page_label": "59",
+   "orig_title": "七、反演",
+   "orig_pdf_page": 57,
+   "orig_page_label": "54",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、平行投影和伸缩变换",
+   "tex_level": "sec",
+   "tex_page_label": "76",
+   "orig_title": "八、平行投影和伸缩变换",
+   "orig_pdf_page": 74,
+   "orig_page_label": "71",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、中心投影",
+   "tex_level": "sec",
+   "tex_page_label": "89",
+   "orig_title": "九、中心投影",
+   "orig_pdf_page": 86,
+   "orig_page_label": "83",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、变换群",
+   "tex_level": "sec",
+   "tex_page_label": "102",
+   "orig_title": "十、变换群",
+   "orig_pdf_page": 98,
+   "orig_page_label": "95",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题",
+   "tex_level": "sec",
+   "tex_page_label": "116",
+   "orig_title": "练习题",
+   "orig_pdf_page": 113,
+   "orig_page_label": "110",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 112: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "练习题解答概要",
+   "tex_level": "sec",
+   "tex_page_label": "130",
+   "orig_title": "练习题解答概要",
+   "orig_pdf_page": 125,
+   "orig_page_label": "122",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

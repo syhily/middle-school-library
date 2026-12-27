@@ -1,0 +1,164 @@
+{
+ "book_id": "28",
+ "title": "图论中的几个极值问题",
+ "generated_at": "2026-12-28T07:17:25+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内 容 提 要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 2,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "引言",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": null,
+   "orig_pdf_page": 4,
+   "orig_page_label": "1",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "一、无向图",
+   "tex_level": "sec",
+   "tex_page_label": "4",
+   "orig_title": "一、无向图",
+   "orig_pdf_page": 8,
+   "orig_page_label": "5",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 7: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "二、有向图",
+   "tex_level": "sec",
+   "tex_page_label": "23",
+   "orig_title": "二、有向图 ⋯",
+   "orig_pdf_page": 27,
+   "orig_page_label": "24",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、最短路问题",
+   "tex_level": "sec",
+   "tex_page_label": "35",
+   "orig_title": "三、最短路问题",
+   "orig_pdf_page": 39,
+   "orig_page_label": "36",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、服务点设置问题",
+   "tex_level": "sec",
+   "tex_page_label": "56",
+   "orig_title": "四、服务点设置问题",
+   "orig_pdf_page": 60,
+   "orig_page_label": "57",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、最小树问题",
+   "tex_level": "sec",
+   "tex_page_label": "65",
+   "orig_title": "五、最小树问题",
+   "orig_pdf_page": 69,
+   "orig_page_label": "66",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、最小点基问题",
+   "tex_level": "sec",
+   "tex_page_label": "86",
+   "orig_title": "六、最小点基问题 ⋯",
+   "orig_pdf_page": 90,
+   "orig_page_label": "87",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、最小树形图问题",
+   "tex_level": "sec",
+   "tex_page_label": "100",
+   "orig_title": "七、最小树形图问题",
+   "orig_pdf_page": 104,
+   "orig_page_label": "101",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、最大流问题",
+   "tex_level": "sec",
+   "tex_page_label": "116",
+   "orig_title": "八、最大流问题",
+   "orig_pdf_page": 122,
+   "orig_page_label": "119",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、二分图的最大匹配问题",
+   "tex_level": "sec",
+   "tex_page_label": "137",
+   "orig_title": "九、二分图的最大匹配问题",
+   "orig_pdf_page": 143,
+   "orig_page_label": "140",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十、任意图的最大匹配问题",
+   "tex_level": "sec",
+   "tex_page_label": "145",
+   "orig_title": "十、任意图的最大匹配问题",
+   "orig_pdf_page": 151,
+   "orig_page_label": "148",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "十一、最小边复盖问题",
+   "tex_level": "sec",
+   "tex_page_label": "165",
+   "orig_title": "十一、最小边复盖问题 i",
+   "orig_pdf_page": 173,
+   "orig_page_label": "170",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "结束语",
+   "tex_level": "sec",
+   "tex_page_label": "172",
+   "orig_title": null,
+   "orig_pdf_page": 181,
+   "orig_page_label": "178",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

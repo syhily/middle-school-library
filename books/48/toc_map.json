@@ -1,0 +1,414 @@
+{
+ "book_id": "48",
+ "title": "魔方",
+ "generated_at": "2026-12-28T07:19:43+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内 容 提 要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 4,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "第一章 概述",
+   "tex_level": "chapter",
+   "tex_page_label": "2",
+   "orig_title": "第一章 概述",
+   "orig_pdf_page": 8,
+   "orig_page_label": null,
+   "source": "part",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第1节 魔方简介",
+   "tex_level": "sec",
+   "tex_page_label": "2",
+   "orig_title": "第1节 魔方简介魔方的原始状态",
+   "orig_pdf_page": 8,
+   "orig_page_label": "1",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 9: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "第2节 魔方的原始状态",
+   "tex_level": "sec",
+   "tex_page_label": "3",
+   "orig_title": null,
+   "orig_pdf_page": 9,
+   "orig_page_label": "2",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "第3节 魔方的拆装",
+   "tex_level": "sec",
+   "tex_page_label": "5",
+   "orig_title": "第3节 魔方的拆装",
+   "orig_pdf_page": 11,
+   "orig_page_label": "4",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第4节 魔方的旋转动作及符号",
+   "tex_level": "sec",
+   "tex_page_label": "7",
+   "orig_title": "第4节 魔方的旋转动作及符号",
+   "orig_pdf_page": 13,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第5节 魔方的旋转程序",
+   "tex_level": "sec",
+   "tex_page_label": "16",
+   "orig_title": "第5节 魔方的旋转程序",
+   "orig_pdf_page": 20,
+   "orig_page_label": "13",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第二章 魔方的图案变化",
+   "tex_level": "chapter",
+   "tex_page_label": "22",
+   "orig_title": "第二章 魔方的图案变化",
+   "orig_pdf_page": 25,
+   "orig_page_label": "18",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第1节 魔方上图案的基本归类",
+   "tex_level": "sec",
+   "tex_page_label": "22",
+   "orig_title": "第1节 魔方上图案的基本归类 *",
+   "orig_pdf_page": 25,
+   "orig_page_label": "18",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第2节 图案变化的注意事项",
+   "tex_level": "sec",
+   "tex_page_label": "23",
+   "orig_title": "第2节 图案变化的注意事项” *",
+   "orig_pdf_page": 26,
+   "orig_page_label": "19",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第3节 简单的程序及图案",
+   "tex_level": "sec",
+   "tex_page_label": "24",
+   "orig_title": "第3节简单的程序及图案⋯",
+   "orig_pdf_page": 27,
+   "orig_page_label": "20",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第4节 由基本程序发展而成的程序及图案",
+   "tex_level": "sec",
+   "tex_page_label": "28",
+   "orig_title": "第4节 由基本程序发展而成的序及图案",
+   "orig_pdf_page": 31,
+   "orig_page_label": "24",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第5节 较复杂的程序及图案",
+   "tex_level": "sec",
+   "tex_page_label": "34",
+   "orig_title": "第5节较复杂的程序及图案",
+   "orig_pdf_page": 36,
+   "orig_page_label": "29",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第6节 图案的创新",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "第6节 图案的创新",
+   "orig_pdf_page": 40,
+   "orig_page_label": "33",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "第三章 魔方的还原",
+   "tex_level": "chapter",
+   "tex_page_label": "49",
+   "orig_title": "第三章 魔方的还原",
+   "orig_pdf_page": 50,
+   "orig_page_label": "43",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第1节 单面还原",
+   "tex_level": "sec",
+   "tex_page_label": "49",
+   "orig_title": "第1节 单面还原⋯",
+   "orig_pdf_page": 50,
+   "orig_page_label": "43",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第2节 两面还原",
+   "tex_level": "sec",
+   "tex_page_label": "54",
+   "orig_title": "第2节 两面还原",
+   "orig_pdf_page": 54,
+   "orig_page_label": "47",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第3节 六面还原",
+   "tex_level": "sec",
+   "tex_page_label": "63",
+   "orig_title": "第3节 六面还原",
+   "orig_pdf_page": 63,
+   "orig_page_label": "56",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第四章 特殊的还原问题",
+   "tex_level": "chapter",
+   "tex_page_label": "81",
+   "orig_title": "第四章 特珠的还原问题• *",
+   "orig_pdf_page": 78,
+   "orig_page_label": "71",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第1节 180^还原问题",
+   "tex_level": "sec",
+   "tex_page_label": "81",
+   "orig_title": "第1节 180°还原问題",
+   "orig_pdf_page": 78,
+   "orig_page_label": "71",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "第2节 中心块方向还原问题",
+   "tex_level": "sec",
+   "tex_page_label": "88",
+   "orig_title": "第2节 中心块方向还原问题",
+   "orig_pdf_page": 85,
+   "orig_page_label": "78",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "附表 I 图案变化程序总表",
+   "tex_level": "sec",
+   "tex_page_label": "98",
+   "orig_title": "附表I 图案变化程序总表",
+   "orig_pdf_page": 93,
+   "orig_page_label": "86",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "附表 II “二十式”还原法程序表",
+   "tex_level": "sec",
+   "tex_page_label": "110",
+   "orig_title": "附表工“二十式”还原法程序表",
+   "orig_pdf_page": 101,
+   "orig_page_label": "94",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "一、沿顺时针方向旋转90°",
+   "pdf_page": 13,
+   "page_label": "6"
+  },
+  {
+   "title": "二、沿逆时针方向旋转90°",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "三、旋转 180°",
+   "pdf_page": null,
+   "page_label": "C"
+  },
+  {
+   "title": "四、中间层旋袋",
+   "pdf_page": 17,
+   "page_label": "10"
+  },
+  {
+   "title": "一、六面对称图案",
+   "pdf_page": 25,
+   "page_label": "18"
+  },
+  {
+   "title": "二、四、二 称图家",
+   "pdf_page": 25,
+   "page_label": "18"
+  },
+  {
+   "title": "三、二二、二对称图案",
+   "pdf_page": 25,
+   "page_label": "18"
+  },
+  {
+   "title": "四、整休图案",
+   "pdf_page": 26,
+   "page_label": "19"
+  },
+  {
+   "title": "一、由AT，发展而成的程序及图案",
+   "pdf_page": 31,
+   "page_label": "24"
+  },
+  {
+   "title": "二、由AT：发展而成的程序及图案",
+   "pdf_page": 33,
+   "page_label": "26"
+  },
+  {
+   "title": "三、由AT，发展而成的程序及图案",
+   "pdf_page": 34,
+   "page_label": "27"
+  },
+  {
+   "title": "四、由AT.发展而成的程序及图案",
+   "pdf_page": 35,
+   "page_label": "28"
+  },
+  {
+   "title": "五、混合而成的程序及图案",
+   "pdf_page": 36,
+   "page_label": "29"
+  },
+  {
+   "title": "一、对称地旋转",
+   "pdf_page": 40,
+   "page_label": "33"
+  },
+  {
+   "title": "二、在某个程序上发展出新的程序",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "三、利用还原程序",
+   "pdf_page": 41,
+   "page_label": "34"
+  },
+  {
+   "title": "一、第一层的角块还原⋯",
+   "pdf_page": null,
+   "page_label": null
+  },
+  {
+   "title": "二、第一层的边块还原• ⋯",
+   "pdf_page": 52,
+   "page_label": "45"
+  },
+  {
+   "title": "一、邻两面还原",
+   "pdf_page": 55,
+   "page_label": "48"
+  },
+  {
+   "title": "二、对两面还原",
+   "pdf_page": 60,
+   "page_label": "53"
+  },
+  {
+   "title": "一、“二十式”还原法",
+   "pdf_page": 63,
+   "page_label": "56"
+  },
+  {
+   "title": "二、“十六式”还原法",
+   "pdf_page": 69,
+   "page_label": "62"
+  },
+  {
+   "title": "三、八角还原法",
+   "pdf_page": 72,
+   "page_label": "65"
+  },
+  {
+   "title": "四、第三层还原的辅助程序",
+   "pdf_page": 75,
+   "page_label": "68"
+  },
+  {
+   "title": "一、整体旋转动作与符号",
+   "pdf_page": 78,
+   "page_label": "71"
+  },
+  {
+   "title": "二、角块还原",
+   "pdf_page": 80,
+   "page_label": "73"
+  },
+  {
+   "title": "三、边块还原",
+   "pdf_page": 83,
+   "page_label": "76"
+  },
+  {
+   "title": "一、中心块方向还原的概念",
+   "pdf_page": 85,
+   "page_label": "78"
+  },
+  {
+   "title": "二、中心块方向还原程序",
+   "pdf_page": 87,
+   "page_label": "80"
+  },
+  {
+   "title": "三、减少动作的方法",
+   "pdf_page": 91,
+   "page_label": "84"
+  }
+ ],
+ "noise": []
+}

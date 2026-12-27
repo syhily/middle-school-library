@@ -1,0 +1,230 @@
+{
+ "book_id": "14",
+ "title": "射影几何趣谈",
+ "generated_at": "2026-12-28T07:21:54+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "引 言",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": null,
+   "orig_pdf_page": 5,
+   "orig_page_label": "1",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "一、从帕斯卡定理谈起",
+   "tex_level": "chapter",
+   "tex_page_label": "5",
+   "orig_title": "一、从帕斯卡定理谈起⋯",
+   "orig_pdf_page": 9,
+   "orig_page_label": "5",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 帕斯卡定理和它的初等证明",
+   "tex_level": "sec",
+   "tex_page_label": "5",
+   "orig_title": "1. 帕斯卡定理和它的初等证明",
+   "orig_pdf_page": 9,
+   "orig_page_label": "C",
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "2. 反 演",
+   "tex_level": "sec",
+   "tex_page_label": "7",
+   "orig_title": "2. 反演帕斯卡定理的第二个证明",
+   "orig_pdf_page": 11,
+   "orig_page_label": "7",
+   "source": "toc",
+   "verified": "visual",
+   "note": "标题在页尾；对应原书目录“2. 反演帕斯卡定理的第二个证明”"
+  },
+  {
+   "tex_title": "3. 中心射影",
+   "tex_level": "sec",
+   "tex_page_label": "14",
+   "orig_title": "3. 中心射影—为什么要引入无穷远点？",
+   "orig_pdf_page": 18,
+   "orig_page_label": "14",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4. 用射影几何解题",
+   "tex_level": "sec",
+   "tex_page_label": "25",
+   "orig_title": "4.用射影几何解題帕斯卡定理的第三个证明⋯",
+   "orig_pdf_page": 30,
+   "orig_page_label": "26",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "二、平面射影几何",
+   "tex_level": "chapter",
+   "tex_page_label": "34",
+   "orig_title": "二、平面射影几何",
+   "orig_pdf_page": 40,
+   "orig_page_label": "36",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. “此时无穷胜有穷”",
+   "tex_level": "sec",
+   "tex_page_label": "35",
+   "orig_title": "1.“此时无穷胜有穷再谈射影平面⋯ ⋯⋯",
+   "orig_pdf_page": 41,
+   "orig_page_label": "37",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "2. 复比和它的应用",
+   "tex_level": "sec",
+   "tex_page_label": "45",
+   "orig_title": "2. 复比和它的应用⋯⋯⋯⋯",
+   "orig_pdf_page": 53,
+   "orig_page_label": "49",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "3. 美的构图",
+   "tex_level": "sec",
+   "tex_page_label": "55",
+   "orig_title": "3. 美的构图调和点列",
+   "orig_pdf_page": 62,
+   "orig_page_label": "58",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4. 射影坐标",
+   "tex_level": "sec",
+   "tex_page_label": "64",
+   "orig_title": "4.射影坐标一代数工具的引入⋯",
+   "orig_pdf_page": 72,
+   "orig_page_label": "68",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "5. 对偶原理",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "6. 对偶原理 射影几何的内在美",
+   "orig_pdf_page": 86,
+   "orig_page_label": "82",
+   "source": "toc",
+   "verified": "visual",
+   "note": "标题在页尾练习之后；对应原书目录“6. 对偶原理 射影几何的内在美”"
+  },
+  {
+   "tex_title": "6. 再谈奇妙的圆锥曲线",
+   "tex_level": "sec",
+   "tex_page_label": "86",
+   "orig_title": "6. 再谈奇妙的圆锥曲线",
+   "orig_pdf_page": 96,
+   "orig_page_label": "92",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、什么是几何学？",
+   "tex_level": "chapter",
+   "tex_page_label": "96",
+   "orig_title": "三、什么是几何学？",
+   "orig_pdf_page": 105,
+   "orig_page_label": "101",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 仿射几何",
+   "tex_level": "sec",
+   "tex_page_label": "96",
+   "orig_title": "1.仿射几何射影几何的“子几何",
+   "orig_pdf_page": 105,
+   "orig_page_label": "101",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "2. 用仿射几何解题",
+   "tex_level": "sec",
+   "tex_page_label": "108",
+   "orig_title": "2.用仿射几何解题",
+   "orig_pdf_page": 120,
+   "orig_page_label": "116",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "3. 什么是几何学？",
+   "tex_level": "sec",
+   "tex_page_label": "117",
+   "orig_title": "2.什么是几何学？",
+   "orig_pdf_page": 128,
+   "orig_page_label": "124",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "4. 谈谈非欧几何",
+   "tex_level": "sec",
+   "tex_page_label": "123",
+   "orig_title": "4.谈谈非欧几何",
+   "orig_pdf_page": 135,
+   "orig_page_label": "131",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "部分练习题提示和答案",
+   "tex_level": "sec",
+   "tex_page_label": "133",
+   "orig_title": "部分练习题提示和答案",
+   "orig_pdf_page": 145,
+   "orig_page_label": "141",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [
+  {
+   "title": "2. 反演帕斯卡定理的第二个证明⋯",
+   "pdf_page": 11,
+   "page_label": "7"
+  },
+  {
+   "title": "6. 对偶原理射影几何的内在美 ⋯",
+   "pdf_page": 86,
+   "page_label": "82"
+  }
+ ],
+ "noise": []
+}

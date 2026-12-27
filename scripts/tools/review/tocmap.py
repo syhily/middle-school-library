@@ -1,23 +1,33 @@
 """Link the table of contents of an original scan with the re-typeset edition.
 
-Used by server.py (review app).  Three data sources are combined:
+Used by server.py (review app).  Data sources per book:
 
-  books/<id>/toc_original.json   table of contents of the scan (see below)
+  books/<id>/toc_map.json        the verified link (committed): for every typeset
+                                 TOC entry the page of the scan where the heading
+                                 starts, how the page was found and whether it was
+                                 verified; plus the scan-only TOC entries
+  books/<id>/toc_original.json   table of contents of the scan (offline OCR):
+                                 {"entries": [{"title", "page_label", "pdf_page"}],
+                                  "toc_pages": [...], "body_start_pdf_page": N, ...}
   build/<id>/main.toc            LaTeX table of contents of the typeset PDF
   books/<id>/source_map.json     body start page and part page ranges of the scan
 
-toc_original.json is committed next to source_map.json; it only depends on the
-scan, so it was produced once (offline OCR of the TOC pages):
+toc_map.json is produced once (scan TOC linked with main.toc by title, then every
+original page checked by OCR for the heading):
 
-  {"book_id": "01", "title": "...", "engine": "...", "generated_at": "...",
-   "toc_pages": [7, 8, ...],            # PDF pages of the scan holding the TOC
-   "body_start_pdf_page": 13,           # PDF page of printed page 1
-   "entries": [{"title": "绪 言", "page_label": "1", "pdf_page": 13, "toc_page": 7, "y": 0.43}],
-   "pages": [...]}                      # raw OCR lines of the TOC pages
+  {"book_id": "01", "generated_at": "...", "method": "...",
+   "entries": [{"tex_title": "绪 言", "tex_level": "chapter", "tex_page_label": "1",
+                "orig_title": "绪 言", "orig_pdf_page": 13, "orig_page_label": "1",
+                "source": "toc|page_ocr|inferred|part", "verified": "page_ocr"|null,
+                "note": null}],
+   "scan_only": [{"title", "pdf_page"}], "noise": [...]}
 
-build_toc() matches the entries with main.toc by title and order; the review
-app uses the result for the TOC panel and for scroll alignment.  The match is
-recomputed on every request, so a rebuilt book picks up its new page numbers.
+build_toc() takes the typeset entries from the current main.toc and looks each one
+up in toc_map.json by title, so a rebuilt book gets its new page numbers while the
+link to the scan stays fixed.  Typeset entries that are not in the map yet (added
+after the map was made) fall back to the automatic title match; without a map the
+whole link is automatic.  The review app uses the result for the TOC panel and for
+scroll alignment.
 """
 
 import json
@@ -189,8 +199,8 @@ def accept(score, orig, tex):
     return score >= 0.55
 
 
-def build_toc(book_dir, toc_json=None, tex_toc=None, parts=None):
-    """Match the scanned TOC entries with the LaTeX toc.
+def auto_link(book_dir, toc_json=None, tex_toc=None, parts=None):
+    """Match the scanned TOC entries with the LaTeX toc (no toc_map.json).
 
     Returns {"entries": [...], "summary": {...}, "orig_meta": {...}}.  Each
     entry is one typeset toc line with its scanned counterpart (or None), or a
@@ -293,11 +303,80 @@ def infer_pages(entries, body_start):
             e["orig"]["inferred"] = True
 
 
-def read_toc_original(path):
+def read_json(path):
     try:
         return json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}
+
+read_toc_original = read_json
+
+
+def build_toc(book_dir):
+    """Linked TOC of a book: toc_map.json when it exists (see module docstring),
+    otherwise the automatic match."""
+    book_dir = Path(book_dir)
+    tex_toc = parse_toc_file(book_dir.parents[1] / "build" / book_dir.name / "main.toc")
+    for i, t in enumerate(tex_toc):
+        t["index"] = i
+    toc_original = read_toc_original(book_dir / "toc_original.json")
+    toc_map = read_json(book_dir / "toc_map.json")
+    if toc_map.get("entries"):
+        result = linked_from_map(tex_toc, toc_map, auto_link(book_dir, toc_json=toc_original, tex_toc=tex_toc))
+        result["orig_meta"] = {k: toc_original.get(k) for k in ("generated_at", "engine", "toc_pages", "book_id")}
+        return result
+    return auto_link(book_dir, toc_json=toc_original, tex_toc=tex_toc)
+
+
+def linked_from_map(tex_toc, toc_map, auto):
+    """Typeset entries looked up in toc_map.json by title."""
+    # Same titles recur (a problem and its solution); consume the map entries in order.
+    by_title = {}
+    for m in toc_map["entries"]:
+        by_title.setdefault(norm_title(m["tex_title"]), []).append(m)
+    auto_by_title = {}
+    for e in auto["entries"]:
+        if e["tex"]:
+            auto_by_title.setdefault(norm_title(e["title"]), []).append(e)
+    entries = []
+    for t in tex_toc:
+        queue = by_title.get(norm_title(t["title"]))
+        m = queue.pop(0) if queue else None
+        auto_queue = auto_by_title.get(norm_title(t["title"]))
+        a = auto_queue[0] if auto_queue else None
+        e = {"level": t["level"], "title": t["title"], "tex": tex_entry(t),
+             "orig": None, "score": 0, "source": None, "note": None}
+        if m and m.get("orig_pdf_page"):
+            e["orig"] = {"title": m.get("orig_title") or t["title"], "page_label": m.get("orig_page_label"),
+                         "pdf_page": m["orig_pdf_page"], "source": m.get("source"),
+                         "verified": m.get("verified"), "note": m.get("note")}
+            e["source"], e["note"] = m.get("source") or "map", m.get("note")
+        elif m:
+            e["note"] = m.get("note")
+        elif a and a["orig"]:
+            e["orig"], e["source"] = dict(a["orig"], verified=None), "auto"
+            e["note"] = "not in toc_map.json; linked automatically"
+        entries.append(e)
+    for item in toc_map.get("scan_only", []):
+        entries.append({"level": "orig", "title": item["title"], "tex": None,
+                        "orig": {"title": item["title"], "page_label": item.get("page_label"),
+                                 "pdf_page": item.get("pdf_page"), "source": "scan_only"},
+                        "score": 0, "source": None, "note": "listed in the scan TOC only"})
+    ranks = [LEVEL_RANK[e["level"]] for e in entries if e["level"] in LEVEL_RANK and e["level"] != "front"]
+    top = min(ranks) if ranks else None
+    chapters = [e for e in entries if LEVEL_RANK.get(e["level"]) == top]
+    return {
+        "entries": entries,
+        "summary": {
+            "tex": len(tex_toc), "orig": len(toc_map["entries"]),
+            "matched": sum(1 for e in entries if e["orig"] and e["tex"]),
+            "verified": sum(1 for e in entries if e["orig"] and e["tex"] and e["orig"].get("verified")),
+            "auto": sum(1 for e in entries if e["source"] == "auto"),
+            "chapters": len(chapters), "chapters_matched": sum(1 for e in chapters if e["orig"]),
+            "unmatched_orig": len(toc_map.get("scan_only", [])),
+        },
+        "map_meta": {k: toc_map.get(k) for k in ("generated_at", "method")},
+    }
 
 
 def source_parts(book_dir):

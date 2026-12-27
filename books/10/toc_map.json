@@ -1,0 +1,164 @@
+{
+ "book_id": "10",
+ "title": "从√2谈起",
+ "generated_at": "2026-12-28T07:15:50+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内容提要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 2,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "写 在 前 面",
+   "tex_level": "front",
+   "tex_page_label": "II",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、从 2 谈起",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、从v2谈起",
+   "orig_pdf_page": 5,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、庞大的无理数家族",
+   "tex_level": "sec",
+   "tex_page_label": "6",
+   "orig_title": "二、庞大的无理数家族： ⋯",
+   "orig_pdf_page": 10,
+   "orig_page_label": "6",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、用有理数逼近无理数",
+   "tex_level": "sec",
+   "tex_page_label": "16",
+   "orig_title": "三、用有理数逼近无理数",
+   "orig_pdf_page": 22,
+   "orig_page_label": "18",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、最好的分数",
+   "tex_level": "sec",
+   "tex_page_label": "28",
+   "orig_title": "四、最好的分数 ⋯",
+   "orig_pdf_page": 34,
+   "orig_page_label": "30",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、奇妙的黄金数",
+   "tex_level": "sec",
+   "tex_page_label": "42",
+   "orig_title": "五、奇妙的黄金数",
+   "orig_pdf_page": 49,
+   "orig_page_label": "45",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、数学用表里的无理数近似值",
+   "tex_level": "sec",
+   "tex_page_label": "53",
+   "orig_title": "六、数学用表里的无理数近似值 ⋯",
+   "orig_pdf_page": 60,
+   "orig_page_label": "56",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、天衣无缝的数直线",
+   "tex_level": "sec",
+   "tex_page_label": "60",
+   "orig_title": "七、天衣无 的数直线⋯",
+   "orig_pdf_page": 68,
+   "orig_page_label": "64",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、无穷小之谜",
+   "tex_level": "sec",
+   "tex_page_label": "67",
+   "orig_title": "八、无穷小之谜 ⋯",
+   "orig_pdf_page": 76,
+   "orig_page_label": "72",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、和 e",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "九、s和e⋯",
+   "orig_pdf_page": 87,
+   "orig_page_label": "83",
+   "source": "toc",
+   "verified": "visual",
+   "note": "heading not found by OCR on the linked page or between its neighbours; heading confirmed by visual inspection"
+  },
+  {
+   "tex_title": "十、数系巡礼",
+   "tex_level": "sec",
+   "tex_page_label": "88",
+   "orig_title": "十、数系巡礼",
+   "orig_pdf_page": 99,
+   "orig_page_label": "95",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题的解答或提示",
+   "tex_level": "sec",
+   "tex_page_label": "92",
+   "orig_title": "练习题的解答或提示 附录 关于连分数的几个基本命题的证明。.17",
+   "orig_pdf_page": 103,
+   "orig_page_label": "99",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "附录 关于连分数的几个基本命题的证明",
+   "tex_level": "sec",
+   "tex_page_label": "109",
+   "orig_title": null,
+   "orig_pdf_page": 121,
+   "orig_page_label": "117",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

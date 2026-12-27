@@ -1,0 +1,186 @@
+{
+ "book_id": "18",
+ "title": "平面向量和空间向量",
+ "generated_at": "2026-12-28T07:16:23+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、平面向量",
+   "tex_level": "chapter",
+   "tex_page_label": "1",
+   "orig_title": "一 平面向量 ⋯",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 什么是向量",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "什么是向量⋯",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "2. 向量的加法",
+   "tex_level": "sec",
+   "tex_page_label": "5",
+   "orig_title": "2.向量的加法",
+   "orig_pdf_page": 10,
+   "orig_page_label": "5",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "3. 向量的减法",
+   "tex_level": "sec",
+   "tex_page_label": "13",
+   "orig_title": "3. 向量的減法",
+   "orig_pdf_page": 18,
+   "orig_page_label": "13",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "4. 向量的数乘",
+   "tex_level": "sec",
+   "tex_page_label": "20",
+   "orig_title": "4.向量的数乘",
+   "orig_pdf_page": 25,
+   "orig_page_label": "20",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "5. 向量的坐标表示",
+   "tex_level": "sec",
+   "tex_page_label": "27",
+   "orig_title": "6. 向量的坐标表示",
+   "orig_pdf_page": 32,
+   "orig_page_label": "27",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "6. 向量的数量积",
+   "tex_level": "sec",
+   "tex_page_label": "37",
+   "orig_title": "6. 向量的数量积",
+   "orig_pdf_page": 42,
+   "orig_page_label": "37",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "7. 平面向量在几何中的应用举例",
+   "tex_level": "sec",
+   "tex_page_label": "48",
+   "orig_title": "7.平西向量在几何中的应用举例",
+   "orig_pdf_page": 54,
+   "orig_page_label": "49",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、空间向量",
+   "tex_level": "chapter",
+   "tex_page_label": "56",
+   "orig_title": "二空间向量",
+   "orig_pdf_page": 61,
+   "orig_page_label": "56",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "1. 向量的加减和数乘",
+   "tex_level": "sec",
+   "tex_page_label": "56",
+   "orig_title": "1.向量的加減和数乘",
+   "orig_pdf_page": 61,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "2. 向量的坐标表示",
+   "tex_level": "sec",
+   "tex_page_label": "66",
+   "orig_title": "2.向量的坐标表示",
+   "orig_pdf_page": 71,
+   "orig_page_label": "66",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 68: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "3. 向量的数量积",
+   "tex_level": "sec",
+   "tex_page_label": "77",
+   "orig_title": "3. 向量的数量积⋯",
+   "orig_pdf_page": 83,
+   "orig_page_label": "78",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "4. 向量的向量积",
+   "tex_level": "sec",
+   "tex_page_label": "86",
+   "orig_title": "4．向量的向量积⋯⋯",
+   "orig_pdf_page": 90,
+   "orig_page_label": "85",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "5. 空间向量在几何中的应用举例",
+   "tex_level": "sec",
+   "tex_page_label": "98",
+   "orig_title": "6.空间向量在几何中的应用举例",
+   "orig_pdf_page": 102,
+   "orig_page_label": "97",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "练习题解答概要",
+   "tex_level": "chapter",
+   "tex_page_label": "110",
+   "orig_title": "练习题解答概要",
+   "orig_pdf_page": 114,
+   "orig_page_label": "109",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

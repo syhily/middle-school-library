@@ -1,0 +1,131 @@
+{
+ "book_id": "04",
+ "title": "怎样用配方法解题",
+ "generated_at": "2026-12-28T07:14:45+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "内 容 提 要",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "II",
+   "orig_title": null,
+   "orig_pdf_page": 4,
+   "orig_page_label": null,
+   "source": "manual",
+   "verified": "visual",
+   "note": "front matter heading located by visual inspection"
+  },
+  {
+   "tex_title": "一、完全平方式",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、完全平方式 +¥¥+%++++++++",
+   "orig_pdf_page": 6,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、怎样配方",
+   "tex_level": "sec",
+   "tex_page_label": "16",
+   "orig_title": "二，怎样配方",
+   "orig_pdf_page": 20,
+   "orig_page_label": "15",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三、用配方法分解因式",
+   "tex_level": "sec",
+   "tex_page_label": "20",
+   "orig_title": "三、用配方法分解因式",
+   "orig_pdf_page": 24,
+   "orig_page_label": "19",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、用配方法化简二次根式 a2b",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "四、用配方法化简二次根式vat2v⋯",
+   "orig_pdf_page": 41,
+   "orig_page_label": "36",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五、用配方法证明等式和不等式",
+   "tex_level": "sec",
+   "tex_page_label": "44",
+   "orig_title": "五、用配方法证明等式和不等式",
+   "orig_pdf_page": 46,
+   "orig_page_label": null,
+   "source": "inferred",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、用配方法解方程",
+   "tex_level": "sec",
+   "tex_page_label": "63",
+   "orig_title": "六、用配方法解方程 ⋯⋯",
+   "orig_pdf_page": 60,
+   "orig_page_label": "55",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、用配方法求函数的极值",
+   "tex_level": "sec",
+   "tex_page_label": "71",
+   "orig_title": "七、用配方法求函数的概食 ⋯",
+   "orig_pdf_page": 67,
+   "orig_page_label": "62",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、用配方法化简二元二次方程",
+   "tex_level": "sec",
+   "tex_page_label": "88",
+   "orig_title": "八、用配方法化筒二元二次方程",
+   "orig_pdf_page": 81,
+   "orig_page_label": "76",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "练习题答案和提示",
+   "tex_level": "sec",
+   "tex_page_label": "101",
+   "orig_title": "統习题答案和提示 ⋯…⋯⋯",
+   "orig_pdf_page": 93,
+   "orig_page_label": "88",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

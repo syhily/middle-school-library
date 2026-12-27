@@ -1,0 +1,76 @@
+{
+ "book_id": "02",
+ "title": "怎样列方程解应用题",
+ "generated_at": "2026-12-28T07:14:47+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "一 前言",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一 前言",
+   "orig_pdf_page": 5,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二 设直接未知数列方程",
+   "tex_level": "sec",
+   "tex_page_label": "5",
+   "orig_title": "二 设直接未知数列方程",
+   "orig_pdf_page": 9,
+   "orig_page_label": "5",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "三 设间接未知数列方程",
+   "tex_level": "sec",
+   "tex_page_label": "21",
+   "orig_title": "三设间按未知数列方程",
+   "orig_pdf_page": 9,
+   "orig_page_label": "5",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 25: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "四 列出方程组来解应用题",
+   "tex_level": "sec",
+   "tex_page_label": "28",
+   "orig_title": "四 列出方程组米解应用题",
+   "orig_pdf_page": 33,
+   "orig_page_label": "29",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "五 列出不定方程或不定方程组来解应用题",
+   "tex_level": "sec",
+   "tex_page_label": "38",
+   "orig_title": "五 列出不定方程或不定方程组来解应用题",
+   "orig_pdf_page": 42,
+   "orig_page_label": "38",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": "heading starts below the top region of the page"
+  },
+  {
+   "tex_title": "六 结束语",
+   "tex_level": "sec",
+   "tex_page_label": "47",
+   "orig_title": "六 结束语",
+   "orig_pdf_page": 52,
+   "orig_page_label": "48",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": []
+}

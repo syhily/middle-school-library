@@ -1,0 +1,137 @@
+{
+ "book_id": "12",
+ "title": "不等式的证明",
+ "generated_at": "2026-12-28T07:15:45+08:00",
+ "method": "scan TOC (toc_original.json) linked with build/<id>/main.toc by title; every original page checked by OCR for the heading",
+ "entries": [
+  {
+   "tex_title": "前 言",
+   "tex_level": "front",
+   "tex_page_label": "I",
+   "orig_title": null,
+   "orig_pdf_page": 3,
+   "orig_page_label": null,
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "front matter heading found before the body"
+  },
+  {
+   "tex_title": "一、证明不等式的意义和依据",
+   "tex_level": "sec",
+   "tex_page_label": "1",
+   "orig_title": "一、证明不等式的意义和依据 ⋯⋯⋯",
+   "orig_pdf_page": 6,
+   "orig_page_label": "1",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "二、证明不等式的基本思想方法",
+   "tex_level": "sec",
+   "tex_page_label": "10",
+   "orig_title": "一、证明不等式的基本思想方法！！",
+   "orig_pdf_page": 16,
+   "orig_page_label": "11",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 15: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "三、较复杂不等式的证明",
+   "tex_level": "sec",
+   "tex_page_label": "34",
+   "orig_title": "三、较复杂不等式的证明 問、利用函数的有关性质证明不",
+   "orig_pdf_page": 40,
+   "orig_page_label": "35",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "四、利用函数的有关性质证明不等式",
+   "tex_level": "sec",
+   "tex_page_label": "57",
+   "orig_title": null,
+   "orig_pdf_page": 63,
+   "orig_page_label": "58",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "not in the scan TOC; heading located by page OCR"
+  },
+  {
+   "tex_title": "五、应用数学归纳法证明不等式",
+   "tex_level": "sec",
+   "tex_page_label": "80",
+   "orig_title": "五、应用数学归纳法证明不等式",
+   "orig_pdf_page": 88,
+   "orig_page_label": "83",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "六、基本不等式 H G A 及其应用",
+   "tex_level": "sec",
+   "tex_page_label": "91",
+   "orig_title": "六、基本不等式 H≤G≤A及其应用",
+   "orig_pdf_page": 99,
+   "orig_page_label": "94",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "七、加权平均、幂平均和加权幂平均",
+   "tex_level": "sec",
+   "tex_page_label": "104",
+   "orig_title": "七、加权平均、幂平均和加权幂平均",
+   "orig_pdf_page": 112,
+   "orig_page_label": "107",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "八、利用凸函数性质证明不等式",
+   "tex_level": "sec",
+   "tex_page_label": "118",
+   "orig_title": "八、利用凸函数性质证明不等式",
+   "orig_pdf_page": 127,
+   "orig_page_label": "122",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  },
+  {
+   "tex_title": "九、著名不等式介绍",
+   "tex_level": "sec",
+   "tex_page_label": "125",
+   "orig_title": "九、著名不等式介绍",
+   "orig_pdf_page": 136,
+   "orig_page_label": "131",
+   "source": "page_ocr",
+   "verified": "page_ocr",
+   "note": "corrected from page 134: the scan TOC page number was misread"
+  },
+  {
+   "tex_title": "练习题解法提示",
+   "tex_level": "sec",
+   "tex_page_label": "145",
+   "orig_title": "练习题解法提示⋯",
+   "orig_pdf_page": 154,
+   "orig_page_label": "149",
+   "source": "toc",
+   "verified": "page_ocr",
+   "note": null
+  }
+ ],
+ "scan_only": [],
+ "noise": [
+  {
+   "title": "等式",
+   "pdf_page": 63,
+   "page_label": "58"
+  }
+ ]
+}
