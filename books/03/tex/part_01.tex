@@ -21,9 +21,9 @@
 
 如图，四个同样大小的直角三角形的斜边围成一个正方形；它们的直角边围成了一个更大的正方形。（为什么？请读者自证。）
 
-\zxswwrapl{0.3}{tikz/part_01_s000}{图 1}设直角三角形两直角边分别为 $a$、$b$，斜边为 $c$。图中大正方形面积
+\zxswblockl{0.44}{tikz/part_01_s000}{图 1}{设直角三角形两直角边分别为 $a$、$b$，斜边为 $c$。图中大正方形面积
 \[S_{\text{大}} = (a+b)^{2},\]
-小正方形面积
+小正方形面积}\noindent
 \[S_{\text{小}} = c^{2},\]
 直角三角形面积 $S_{\triangle} = \dfrac{1}{2}ab$。显然有
 \[S_{\text{大}} = S_{\text{小}} + 4S_{\triangle},\]
@@ -40,7 +40,7 @@
 \[\triangle ABC \backsim \triangle ACD \backsim \triangle CBD.\]
 （为什么？请读者自证。）
 
-\zxswwrapr{0.3}{tikz/part_01_s001}{图 2}根据相似三角形的面积与对应边的平方成正比的定理，可得
+\zxswblockr{0.5}{tikz/part_01_s001}{图 2}{根据相似三角形的面积与对应边的平方成正比的定理，可得}\noindent
 \[S_{\triangle ABC} : S_{\triangle ACD} : S_{\triangle CBD} = AB^{2} : AC^{2} : BC^{2}.\]
 也就是
 \[\begin{aligned}S_{\triangle ABC} &= kAB^{2}, & S_{\triangle ACD} &= kAC^{2},\\ S_{\triangle CBD} &= kBC^{2};\end{aligned}\]
@@ -59,7 +59,7 @@
 \[x^{2} + y^{2} \geqslant 2xy.\]
 当且仅当 $x=y$ 时等号才成立。
 
-\zxswwrapl{0.3}{tikz/part_01_s002}{图 3}生理学家和医学家们的研究发现：我们大脑的两个半球，左半球主要管抽象的东西——语言，逻辑，数字……，右半球主要管具体的东西——形象，图画，音乐……。把抽象的代数关系用具体的图形表示出来，便动员了两个半球同时工作，印象深、理解快、记得牢。用图形表示代数关系的重要方法之一，便是用面积关系来联系的。
+\zxswblockl{0.44}{tikz/part_01_s002}{图 3}{生理学家和医学家们的研究发现：我们大脑的两个半球，左半球主要管抽象的东西——语言，逻辑，数字……，右半球主要管具体的东西——形象，图画，音乐……。把抽象的代数关系用具体的图形表示出来，便动员了两个半球同时工作，印象深、理解快、记得牢。用图形表示代数关系的重要方法之一，便是用面积关系来联系的。}
 
 这本小册子的目的，是试图较为系统地阐述用面积关系证明几何命题的基本技巧和方法。
 
@@ -70,7 +70,7 @@
 
 2. 利用下列图形，给出勾股定理的几种证法。
 
-\zxswfig{0.72}{tikz/part_01_s003}{（第 2 题图）}
+\zxswfig{0.85}{tikz/part_01_s003}{（第 2 题图）}
 
 3. 用面积关系表示阿贝尔恒等式：
 \[
@@ -96,7 +96,7 @@
 等代入，便得到了与角、边都有联系的公式
 \[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C. \tag{II}\]
 
-\zxswwrapr{0.3}{tikz/part_01_s004}{图 4}这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。
+\zxswblockr{0.5}{tikz/part_01_s004}{图 4}{这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。}
 
 还有一个大家所熟知的海伦公式，即已知三角形三边求面积的公式\footnote{$s = \dfrac{1}{2}(a+b+c)$ 表示 $\triangle ABC$ 的周长的一半。}
 \[\triangle ABC = \sqrt{s(s-a)(s-b)(s-c)}. \tag{III}\]
@@ -134,7 +134,8 @@
 
 解这个方程，它的唯一的正实数根即为 $\triangle ABC$ 的面积。以下从略。\hfill $\square$
 
-\zxswwrapr{0.32}{tikz/part_01_s005}{图 5}\textbf{[例 2]}\quad 已知 $\triangle ABC$ 的三条中线为 $m_{a}$、$m_{b}$、$m_{c}$，求它的面积。
+\zxswfig{0.52}{tikz/part_01_s005}{图 5}
+\textbf{[例 2]}\quad 已知 $\triangle ABC$ 的三条中线为 $m_{a}$、$m_{b}$、$m_{c}$，求它的面积。
 
 \textbf{解}\quad 如图 5 所示，设三条中线 $AD$、$BE$、$CF$ 交于 $P$ 点，由于
 \[AP = \frac{2}{3}AD,\]
@@ -205,7 +206,7 @@
 
 \textbf{证明}\quad 四边形 $ABPC$ 可分凸四边形和凹四边形两种情形证明。
 
-\zxswfig{0.72}{tikz/part_01_s007}{图 7}
+\zxswfig{0.85}{tikz/part_01_s007}{图 7}
 
 如图 7（1）所示的凸四边形情形，
 \[
@@ -227,6 +228,7 @@ S_{ABPC} &= \triangle ABC + \triangle PBC\\
 
 对于非简单四边形，在习题中略作讨论；当后面引入带号面积再作统一处理。
 
+\Needspace{9\baselineskip}
 \zxswsub{练习题三}
 
 1. 试说明命题 1 及公式 (II)、(I) 都可以看成命题 2 的特殊情形。
@@ -261,7 +263,7 @@ $\because\ B = C$，将上式约去 $\dfrac{1}{2}a\sin C = \dfrac{1}{2}a\sin B$�
 \textbf{解}\quad 如图所示，写出面积方程
 \[\triangle ABC = \triangle I + \triangle II,\]
 
-\zxswfig{0.34}{tikz/part_01_s008}{图 8}
+\zxswfig{0.52}{tikz/part_01_s008}{图 8}
 
 再用面积公式代入（令 $A = 2\alpha$），得
 \[\frac{1}{2}bc\sin 2\alpha = \frac{1}{2}c\cdot AD\sin\alpha + \frac{1}{2}b\cdot AD\sin\alpha,\]
@@ -273,9 +275,9 @@ $\because\ B = C$，将上式约去 $\dfrac{1}{2}a\sin C = \dfrac{1}{2}a\sin B$�
 
 这个题常被认为是平面几何难题之一。用综合法证明颇难入手，这里我们利用面积方程来证明。
 
-\zxswwrapr{0.32}{tikz/part_01_s009}{图 9}\textbf{证明}\quad 列出与 $MH$ 有关的面积方程
+\zxswblockr{0.49}{tikz/part_01_s009}{图 9}{\textbf{证明}\quad 列出与 $MH$ 有关的面积方程
 \[\triangle MDE = \triangle MDH + \triangle MHE.\]
-用面积公式代入，得
+用面积公式代入，得}\noindent
 \[
 \begin{aligned}
 &\frac{1}{2}MD\cdot ME\sin(\alpha+\beta)\\
@@ -315,9 +317,9 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 求证：$LF:KF = LG:KG$。
 
-\zxswwrapl{0.34}{tikz/part_01_s010}{图 10}\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为
+\zxswblockl{0.47}{tikz/part_01_s010}{图 10}{\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为
 \[\frac{l-f}{f} = \frac{g-l}{g},\]
-即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是
+即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是}\noindent
 \[\frac{1}{f} + \frac{1}{g} = \frac{2}{l}.\]
 下面来证明这个等式。
 
@@ -364,7 +366,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 在上一节例 3、例 4、例 5 中，我们已经采用把一个三角形分为两个小三角形，分别求面积，令其相等的手段来证明一些命题。这是今后常用的一种方法。为使用方便起见，我们把这个方法所获得的结论写成命题的形式，称它为张角关系\footnote{这个命题是关于视点 $P$ 对 $A$、$B$、$C$ 三点的张角数量关系的描述。}，即：
 
-\zxswwrapl{0.34}{tikz/part_01_s011}{图 11}\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是
+\zxswblockl{0.5}{tikz/part_01_s011}{图 11}{\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是}\noindent
 \[\frac{\sin(\alpha+\beta)}{PC} = \frac{\sin\alpha}{PB} + \frac{\sin\beta}{PA}. \tag{1}\]
 
 \textbf{证明}\quad 如果 $A$、$B$、$C$ 三点共线，那末
@@ -399,7 +401,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 \textbf{正弦减法定理}\quad 如果 $0 \leqslant \beta \leqslant \alpha < 90^{\circ}$，那末有
 \[\sin(\alpha-\beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta.\]
 
-\zxswwrapl{0.32}{tikz/part_01_s012}{图 12}\textbf{证明}\quad 作 $\triangle PAC$ 使 $\angle C = 90^{\circ}$，令 $\angle APC = \alpha$；在 $AC$ 上取点 $B$，令 $\angle BPC = \beta$。列出面积方程
+\zxswblockr{0.49}{tikz/part_01_s012}{图 12}{\textbf{证明}\quad 作 $\triangle PAC$ 使 $\angle C = 90^{\circ}$，令 $\angle APC = \alpha$；在 $AC$ 上取点 $B$，令 $\angle BPC = \beta$。列出面积方程
 \[\triangle I = \triangle APC - \triangle II.\]
 \[
 \begin{aligned}
@@ -407,7 +409,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 &= \frac{1}{2}PA\cdot PC\sin\alpha - \frac{1}{2}PB\cdot PC\sin\beta,
 \end{aligned}
 \]
-两边同除以 $\dfrac{1}{2}PA\cdot PB$，得
+两边同除以 $\dfrac{1}{2}PA\cdot PB$，得}\noindent
 \[\sin(\alpha-\beta) = \frac{PC}{PB}\sin\alpha - \frac{PC}{PA}\sin\beta,\]
 再以 $\dfrac{PC}{PB} = \cos\beta$、$\dfrac{PC}{PA} = \cos\alpha$ 代入上式，即得减法定理。\hfill $\square$
 
@@ -430,18 +432,17 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 前面已用面积关系导出了勾股定理。从勾股定理可以推出广勾股定理——余弦定理。但是，余弦定理还可以从其它途径得到。下面介绍一种运用面积关系证明余弦定理的方法。
 
-\zxswwrapr{0.32}{tikz/part_01_s013}{图 13}\textbf{余弦定理}\quad 在 $\triangle ABC$ 中，有
+\zxswblockr{0.42}{tikz/part_01_s013}{图 13}{\textbf{余弦定理}\quad 在 $\triangle ABC$ 中，有
 \[c^{2} = a^{2} + b^{2} - 2ab\cos C.\]
 
-\textbf{证明}\quad 如图 13，把 $\triangle ABC$ 绕 $C$ 点旋转一个小角度 $\delta$，得到 $\triangle A'B'C \cong \triangle ABC$。
+\textbf{证明}\quad 如图 13，把 $\triangle ABC$ 绕 $C$ 点旋转一个小角度 $\delta$，得到 $\triangle A'B'C \cong \triangle ABC$。}
 
 写出面积方程
 \[S_{AA'BB'} = \triangle AA'C + \triangle BB'C + \triangle A'BC - \triangle AB'C,\]
 利用四边形面积公式（第三节命题 2）得
 \[
 \begin{aligned}
-&\frac{1}{2}AB\cdot A'B'\sin\delta = \frac{1}{2}AC\cdot A'C\sin\delta\\
-&\quad + \frac{1}{2}BC\cdot B'C\sin\delta\\
+&\frac{1}{2}AB\cdot A'B'\sin\delta = \frac{1}{2}AC\cdot A'C\sin\delta + \frac{1}{2}BC\cdot B'C\sin\delta\\
 &\quad + \frac{1}{2}A'C\cdot BC\sin(C-\delta) - \frac{1}{2}AC\cdot B'C\sin(C+\delta).
 \end{aligned}
 \]

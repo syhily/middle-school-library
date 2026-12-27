@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>对比审阅 · 中学生文库</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="back" id="back-link" href="#/" hidden title="返回书目列表">← 书目</a>
+    <a class="brand" href="#/">中学生文库<span class="brand-sub">对比审阅</span></a>
+    <div class="book-nav" id="book-nav" hidden>
+      <span class="book-id" id="book-id"></span>
+      <span class="book-title" id="book-title"></span>
+      <span class="book-author" id="book-author"></span>
+    </div>
+    <div class="tools" id="tools" hidden>
+      <div class="zoom" role="group" aria-label="缩放">
+        <button type="button" id="zoom-out" title="缩小 (-)" aria-label="缩小">−</button>
+        <button type="button" id="zoom-fit" title="适宽 (0)">适宽</button>
+        <button type="button" id="zoom-in" title="放大 (+)" aria-label="放大">+</button>
+      </div>
+      <button type="button" id="sync-toggle" aria-pressed="true" title="暂停 / 恢复两栏联动 (S)">同步：开</button>
+      <button type="button" id="open-panel" title="批注列表与对齐锚点">批注 <span class="count" id="ann-count">0</span></button>
+    </div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <dialog id="ann-dialog" class="ann-dialog" popover="manual" aria-labelledby="ann-dialog-title">
+    <form id="ann-form" class="ann-form" novalidate>
+      <h2 id="ann-dialog-title">新建批注</h2>
+      <p class="ann-meta" id="ann-dialog-meta"></p>
+
+      <label class="field">
+        <span>圈选文字（自动提取，可修改）</span>
+        <textarea id="ann-text" rows="3" spellcheck="false"></textarea>
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>原书 PDF 页码</span>
+          <input id="ann-left-page" type="number" min="1" step="1" required>
+        </label>
+        <label class="field">
+          <span>问题类型</span>
+          <select id="ann-kind">
+            <option value="">（未选）</option>
+            <option>文字</option>
+            <option>公式</option>
+            <option>图片</option>
+            <option>排版</option>
+            <option>标点</option>
+            <option>其他</option>
+          </select>
+        </label>
+      </div>
+      <label class="field">
+        <span>批注内容（需要怎么改）</span>
+        <textarea id="ann-note" rows="4" required placeholder="例如：公式 (3.2) 的编号应为 (3.3)，分式溢出了行宽"></textarea>
+      </label>
+
+      <details class="prompt-preview">
+        <summary>预览 Prompt</summary>
+        <pre id="ann-prompt-preview"></pre>
+      </details>
+      <p class="ann-error" id="ann-error" role="alert" hidden></p>
+
+      <div class="ann-actions">
+        <button type="button" class="btn" id="ann-cancel">取消</button>
+        <button type="button" class="btn danger" id="ann-delete" hidden>删除</button>
+        <span class="spacer"></span>
+        <button type="submit" class="btn primary" id="ann-save">保存</button>
+        <button type="button" class="btn primary" id="ann-save-copy">保存并复制 Prompt</button>
+      </div>
+      <p class="hint">⌘/Ctrl + Enter 保存 · Esc 取消</p>
+    </form>
+  </dialog>
+
+  <aside id="panel" class="panel" hidden aria-label="批注与对齐">
+    <div class="panel-head">
+      <h2>批注与对齐</h2>
+      <button type="button" class="btn icon" id="close-panel" aria-label="关闭面板">×</button>
+    </div>
+
+    <section class="panel-section">
+      <h3>对齐锚点 <small>左右页码对，用于两栏联动滚动</small></h3>
+      <p class="hint">两栏页码不一一对应时，先暂停同步，把左右两栏各自滚到对应位置，再点"添加锚点"（快捷键 A）。两锚点之间按比例插值。</p>
+      <div class="row">
+        <button type="button" class="btn" id="add-anchor">添加锚点</button>
+        <button type="button" class="btn" id="reset-anchors">恢复默认</button>
+      </div>
+      <ol class="anchor-list" id="anchor-list"></ol>
+    </section>
+
+    <section class="panel-section">
+      <h3>批注 <span class="count" id="panel-ann-count">0</span></h3>
+      <div class="row">
+        <button type="button" class="btn" id="copy-all">复制全部 Prompt</button>
+        <button type="button" class="btn" id="export-md">导出 Markdown</button>
+      </div>
+      <ol class="ann-list" id="ann-list"></ol>
+    </section>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="log-dialog" class="log-dialog" aria-labelledby="log-dialog-title">
+    <div class="log-head">
+      <h2 id="log-dialog-title">构建日志 <span class="muted" id="log-path"></span></h2>
+      <div class="row">
+        <button type="button" class="btn" id="log-copy">复制日志</button>
+        <button type="button" class="btn primary" id="log-close">关闭</button>
+      </div>
+    </div>
+    <pre id="log-text"></pre>
+  </dialog>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

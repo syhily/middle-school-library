@@ -51,6 +51,7 @@ All file and directory names in this repository are ASCII-only.
 ├── pipeline/             # Archived OCR / figure-cropping scripts and swarm proofreading guides
 ├── scripts/
 │   ├── build_book.py     # Merges parts, applies page-break policy, compiles with xelatex, compresses PDF
+│   ├── review/           # Side-by-side review tool (`make review`): stdlib HTTP server + pdf.js web app
 │   └── vectorize/        # Figure vectorization toolkit (PDF decompilation, raster tracing, TikZ preview)
 ├── styles/
 │   ├── zxsw.sty          # Custom book style (layout, fonts, chapter/page-break & copyright macros)
@@ -109,7 +110,23 @@ python3 scripts/build_book.py 01
 python3 scripts/build_book.py 1    # equivalent to 01
 ```
 
-## How the build works
+### Reviewing against the original scans (`make review`)
+
+```bash
+make review                 # start the side-by-side review tool on http://127.0.0.1:8765/ and open the browser
+make review PORT=9000      # use another port (busy ports are skipped automatically)
+make review NO_BROWSER=1   # do not open a browser window
+```
+
+`scripts/review/server.py` (Python standard library only) serves a small local web app that renders `original_pdfs/<id>.pdf` (left) and `output/<id>.pdf` (right) with the bundled [pdf.js](https://mozilla.github.io/pdf.js/) (Apache-2.0, vendored under `scripts/review/static/pdfjs/`). The book list shows all 48 volumes; pick one to open the comparison view:
+
+- **Linked scrolling** — whichever pane you scroll drives the other one immediately (frame by frame); the driven pane never feeds back, so scrolling feels free in both panes. Scrolling the left (original) pane moves the typeset pane to the matching position and vice versa. Page correspondence is interpolated between *alignment anchors* (toolbar `批注与对齐`): the default anchors are derived from `source_map.json` and the PDF page labels (front matter / body start / last page). Pause sync, scroll both panes to matching positions and click **添加锚点** (`A`) to refine the mapping; anchors are saved per book.
+- **Rectangle annotations** — drag a rectangle over the typeset page. The dialog extracts the selected text with the pdf.js text layer, pre-fills the original PDF page from the current mapping, and lets you enter the requested change. Each annotation is drawn on the page and listed in the side panel.
+- **Prompt for an AI assistant** — every annotation (or all annotations of a book at once) can be copied as a prompt containing the original PDF page, the typeset PDF page, the LaTeX part inferred from `source_map.json`, the rectangle position, the extracted text, the path of the cropped screenshot (`review/exports/`) and the note. **导出 Markdown** writes the same text to `review/prompts/<id>.md`.
+- **Reload / rebuild / jump to source** — **重载 PDF** re-reads `output/<id>.pdf` in place, **重新构建** runs `make <id>` in the background (status and log are shown in the toolbar, the PDF is reloaded automatically when the build succeeds), and the **源码** controls open the `books/<id>/tex/part_XX.tex` file that corresponds to the page currently shown (detected editors such as VS Code, Finder reveal, or copy the absolute path).
+
+Annotations, anchors, screenshots, prompts and build logs live under `review/` (git-ignored).
+
 
 `books/<id>/tex/part_00.tex` is the front-matter part (TikZ cover, `\makezxswtitlepage`, imprint page, prefaces in Roman-numbered front matter, `\makezxswtoc` and `\zxswmainmatter`). Subsequent parts contain the body text.
 

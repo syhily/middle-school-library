@@ -54,12 +54,14 @@ x_1^2 & x_2^2 & \cdots & x_k^2 \\
 x_1^k & x_2^k & \cdots & x_k^k
 \end{vmatrix} \footnotemark \neq 0.\quad (x_i \neq x_j,\ i, j = 1, 2, \cdots, k) \]
 \footnotetext{此式称为范得蒙行列式. 其值为
-\[ D = \begin{vmatrix}
+\[ \begin{aligned} D &= \begin{vmatrix}
 x_1 & x_2 & \cdots & x_n \\
 x_1^2 & x_2^2 & \cdots & x_n^2 \\
 \cdots & \cdots & \cdots & \cdots \\
 x_1^n & x_2^n & \cdots & x_n^n
-\end{vmatrix} = \prod_{1 \leqslant j < i \leqslant n} (x_i - x_j) = (x_2 - x_1)(x_3 - x_2) \cdots (x_n - x_{n-1}). \]
+\end{vmatrix} \\
+&= \prod_{1 \leqslant j < i \leqslant n} (x_i - x_j) = (x_2 - x_1)(x_3 - x_2) \cdots (x_n - x_{n-1}).
+\end{aligned} \]
 它的求法可参考本书第九节“递归数列的应用”中的例 8.}
 所以方程组(4.5)必有唯一一组解 $c_i\ (i=1, 2, \cdots, k)$，因此(4.4)是(4.2)的通解.
 

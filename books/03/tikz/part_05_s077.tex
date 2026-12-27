@@ -5,31 +5,29 @@
   d/.style={line width=0.55pt,dash pattern=on 3.5pt off 2.5pt},
   lbl/.style={inner sep=1pt,font=\fontsize{6.2}{7.4}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) rectangle (300,400);
-\draw[t] (100,0) -- (100,400);
-\draw[t] (200,0) -- (200,400);
+\draw[m] (0,0) rectangle (300,300);
+\draw[t] (100,0) -- (100,300);
+\draw[t] (200,0) -- (200,300);
 \draw[t] (0,100) -- (300,100);
 \draw[t] (0,200) -- (300,200);
-\draw[t] (0,300) -- (300,300);
-\draw[d] (0,400) -- (300,0);
-\draw[m] (0,355) rectangle (45,400);
-\draw[s] (0,355) -- (45,400);
-\draw[s] (0,377.5) -- (22.5,400);
-\draw[s] (0,325) rectangle (30,355);
-\draw[s] (0,325) -- (30,355);
-\draw[s] (0,340) -- (15,355);
-\draw[m] (0,305) rectangle (20,325);
-\draw[m] (120,222) rectangle (138,240);
-\draw[m] (155,181) rectangle (167,193);
-\draw[m] (178,162) rectangle (186,170);
-\draw[m] (196,139) rectangle (201,144);
-\node[anchor=south] at (50,406) {100};
-\node[anchor=south] at (150,406) {100};
-\node[anchor=south] at (250,406) {100};
-\node[anchor=east] at (-6,350) {100};
+\draw[d] (0,300) -- (300,0);
+% 嵌套正方形 a1^2 > a2^2 > a3 > ...，沿左边向下依次叠放，均与左上角贴边
+\draw[m] (0,240) rectangle (60,300);
+\draw[s] (0,270) -- (30,240);
+\draw[s] (30,300) -- (60,270);
+\draw[m] (0,204) rectangle (36,240);
+\draw[s] (0,222) -- (18,204);
+\draw[m] (0,182) rectangle (22,204);
+\draw[m] (150,134) rectangle (166,150);
+\draw[m] (190,100) rectangle (200,110);
+\draw[m] (220,74) rectangle (226,80);
+\draw[m] (245,51) rectangle (249,55);
+\node[anchor=south] at (50,306) {100};
+\node[anchor=south] at (150,306) {100};
+\node[anchor=south] at (250,306) {100};
 \node[anchor=east] at (-6,250) {100};
 \node[anchor=east] at (-6,150) {100};
 \node[anchor=east] at (-6,50) {100};
-\node[anchor=south west] at (2,382) {$a_{1}^{2}$};
-\node[anchor=south west] at (2,338) {$a_{2}^{2}$};
+\node[anchor=south west,inner sep=0.5pt,fill=white,font=\fontsize{9.5}{11.4}\selectfont] at (10,276) {$a_{1}^{2}$};
+\node[anchor=south west,inner sep=0.5pt,fill=white,font=\fontsize{9.5}{11.4}\selectfont] at (2,208) {$a_{2}^{2}$};
 \end{tikzpicture}
