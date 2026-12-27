@@ -23,8 +23,8 @@
 
 \zxswblockl{0.44}{tikz/part_01_s000}{图 1}{设直角三角形两直角边分别为 $a$、$b$，斜边为 $c$。图中大正方形面积
 \[S_{\text{大}} = (a+b)^{2},\]
-小正方形面积}\noindent
-\[S_{\text{小}} = c^{2},\]
+小正方形面积
+\[S_{\text{小}} = c^{2},\]}\noindent
 直角三角形面积 $S_{\triangle} = \dfrac{1}{2}ab$。显然有
 \[S_{\text{大}} = S_{\text{小}} + 4S_{\triangle},\]
 也就是
@@ -40,7 +40,7 @@
 \[\triangle ABC \backsim \triangle ACD \backsim \triangle CBD.\]
 （为什么？请读者自证。）
 
-\zxswblockr{0.5}{tikz/part_01_s001}{图 2}{根据相似三角形的面积与对应边的平方成正比的定理，可得}\noindent
+\zxswblockr{0.50}{tikz/part_01_s001}{图 2}{根据相似三角形的面积与对应边的平方成正比的定理，可得}\noindent
 \[S_{\triangle ABC} : S_{\triangle ACD} : S_{\triangle CBD} = AB^{2} : AC^{2} : BC^{2}.\]
 也就是
 \[\begin{aligned}S_{\triangle ABC} &= kAB^{2}, & S_{\triangle ACD} &= kAC^{2},\\ S_{\triangle CBD} &= kBC^{2};\end{aligned}\]
@@ -96,7 +96,7 @@
 等代入，便得到了与角、边都有联系的公式
 \[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C. \tag{II}\]
 
-\zxswblockr{0.5}{tikz/part_01_s004}{图 4}{这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。}
+\zxswblockr{0.50}{tikz/part_01_s004}{图 4}{这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。}
 
 还有一个大家所熟知的海伦公式，即已知三角形三边求面积的公式\footnote{$s = \dfrac{1}{2}(a+b+c)$ 表示 $\triangle ABC$ 的周长的一半。}
 \[\triangle ABC = \sqrt{s(s-a)(s-b)(s-c)}. \tag{III}\]
@@ -113,7 +113,7 @@
 &= \frac{4}{a^{2}}s(s-a)(s-b)(s-c).
 \end{aligned}
 \]
-由此即得公式 (III)。\hfill $\square$
+由此即得公式 (III)。\zxswqed
 
 三角形的面积公式远远不只以上三个，还可以导出已知三条高、或三条中线、或三条角平分线、或两角一边、或一边及另两边上的高、或一角一对边及这边上的中线等等求面积的公式。这样的公式至少也有几十种。但是，在应用面积关系解题时，有了这三个，也就足够用了。其它多种多样的三角形面积公式，都可以直接或间接地由这三个基本公式导出。请看以下的两个例子：
 
@@ -132,7 +132,7 @@
 展开后得方程
 \[16\left(\frac{1}{h_{b}^{2}}-\frac{1}{h_{c}^{2}}\right)^{2}\triangle^{4} - 8\left[a^{2}\left(\frac{1}{h_{b}^{2}}+\frac{1}{h_{c}^{2}}\right)-2\right]\triangle^{2} + a^{4} = 0.\]
 
-解这个方程，它的唯一的正实数根即为 $\triangle ABC$ 的面积。以下从略。\hfill $\square$
+解这个方程，它的唯一的正实数根即为 $\triangle ABC$ 的面积。以下从略。\zxswqed
 
 \zxswfig{0.52}{tikz/part_01_s005}{图 5}
 \textbf{[例 2]}\quad 已知 $\triangle ABC$ 的三条中线为 $m_{a}$、$m_{b}$、$m_{c}$，求它的面积。
@@ -193,7 +193,7 @@
 \[\triangle ABC = \triangle APC - \triangle APB.\]
 以下作类似推导可以证得
 \[\triangle ABC = \frac{1}{2}ab^{*}\sin C^{*}.\]
-如图 6（3）的情形也可类似地证明，这里从略。\hfill $\square$
+如图 6（3）的情形也可类似地证明，这里从略。\zxswqed
 
 显然，注意到图中虚线所表示的高，也可以由正弦的定义及公式 (I) 推证这个命题。
 
@@ -307,9 +307,8 @@ MD - MC &= 2MP = 2MO\sin\beta.
 把 (4) 代入 (3) 的右边，因为 $ME\cdot MF = MC\cdot MD$，所以 (3) 式的右边为零，即
 \[\sin(\alpha+\beta)\left(\frac{1}{MH} - \frac{1}{MG}\right) = 0.\]
 又
-\[\sin(\alpha+\beta) \neq 0,\]
-\[\therefore\quad \frac{1}{MH} - \frac{1}{MG} = 0.\]
-又 $MH$ 和 $MG$ 都不为零，所以 $MH = MG$。\hfill $\square$
+\[\sin(\alpha+\beta) \neq 0,\]\[\therefore\quad \frac{1}{MH} - \frac{1}{MG} = 0.\]
+又 $MH$ 和 $MG$ 都不为零，所以 $MH = MG$。\zxswqed
 
 下面的例题，被称为射影几何基本定理。
 
@@ -317,9 +316,9 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 求证：$LF:KF = LG:KG$。
 
-\zxswblockl{0.47}{tikz/part_01_s010}{图 10}{\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为
+\zxswblockl{0.47}{tikz/part_01_s010}{图 10}{\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为}\noindent
 \[\frac{l-f}{f} = \frac{g-l}{g},\]
-即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是}\noindent
+即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是
 \[\frac{1}{f} + \frac{1}{g} = \frac{2}{l}.\]
 下面来证明这个等式。
 
@@ -335,7 +334,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 \[\frac{\sin(\alpha+\beta)}{c} = \frac{\sin\alpha}{g} + \frac{\sin\beta}{a}. \tag{4}\]
 (1) $+$ (2) $-$ (3) $-$ (4)，得
 \[0 = \frac{2\sin\alpha}{l} - \frac{\sin\alpha}{f} - \frac{\sin\alpha}{g}.\]
-约去 $\sin\alpha$，移项，即得 $\dfrac{1}{f} + \dfrac{1}{g} = \dfrac{2}{l}$。\hfill $\square$
+约去 $\sin\alpha$，移项，即得 $\dfrac{1}{f} + \dfrac{1}{g} = \dfrac{2}{l}$。\zxswqed
 
 从以上几例看到，运用面积关系解题，具有简捷、明快的代数风格。较少添辅助线，有时甚至不用作图，只要写出适当的面积方程，问题常可迎刃而解。
 
@@ -366,7 +365,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 在上一节例 3、例 4、例 5 中，我们已经采用把一个三角形分为两个小三角形，分别求面积，令其相等的手段来证明一些命题。这是今后常用的一种方法。为使用方便起见，我们把这个方法所获得的结论写成命题的形式，称它为张角关系\footnote{这个命题是关于视点 $P$ 对 $A$、$B$、$C$ 三点的张角数量关系的描述。}，即：
 
-\zxswblockl{0.5}{tikz/part_01_s011}{图 11}{\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是}\noindent
+\zxswblockl{0.50}{tikz/part_01_s011}{图 11}{\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是}\noindent
 \[\frac{\sin(\alpha+\beta)}{PC} = \frac{\sin\alpha}{PB} + \frac{\sin\beta}{PA}. \tag{1}\]
 
 \textbf{证明}\quad 如果 $A$、$B$、$C$ 三点共线，那末
@@ -383,7 +382,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 \[\triangle PAB = \triangle I + \triangle II,\]
 这说明：
 \[\triangle ABC = |\triangle PAB - \triangle I - \triangle II| = 0,\]
-即 $A$、$B$、$C$ 三点共线。\hfill $\square$
+即 $A$、$B$、$C$ 三点共线。\zxswqed
 
 在命题 1（张角关系）中，取特殊情况可以证明下面的定理。
 
@@ -392,7 +391,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 \textbf{证明}\quad 在命题 1 中，取 $PC \perp AB$ 的特殊情形，那末当 $C$ 为垂足时，有
 \[\frac{PC}{PB} = \cos\beta, \qquad \frac{PC}{PA} = \cos\alpha, \tag{2}\]
-将 (1) 式乘以 $PC$，并将 (2) 式代入 (1) 式，即得加法定理。\hfill $\square$
+将 (1) 式乘以 $PC$，并将 (2) 式代入 (1) 式，即得加法定理。\zxswqed
 
 正弦加法定理是三角关系式中最基本的一个恒等式。常见的书上的证法不仅比这里复杂，而且将 $\alpha + \beta$ 限在 $90^{\circ}$ 的范围内，这里只要 $\alpha$、$\beta$ 分别是锐角就可以了。当然，应用了任意角三角函数定义及诱导公式后，不难把和角公式推广到任意角。
 
@@ -402,16 +401,16 @@ MD - MC &= 2MP = 2MO\sin\beta.
 \[\sin(\alpha-\beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta.\]
 
 \zxswblockr{0.49}{tikz/part_01_s012}{图 12}{\textbf{证明}\quad 作 $\triangle PAC$ 使 $\angle C = 90^{\circ}$，令 $\angle APC = \alpha$；在 $AC$ 上取点 $B$，令 $\angle BPC = \beta$。列出面积方程
-\[\triangle I = \triangle APC - \triangle II.\]
+\[\triangle I = \triangle APC - \triangle II.\]}\noindent
 \[
 \begin{aligned}
 \therefore\quad &\frac{1}{2}PA\cdot PB\sin(\alpha-\beta)\\
 &= \frac{1}{2}PA\cdot PC\sin\alpha - \frac{1}{2}PB\cdot PC\sin\beta,
 \end{aligned}
 \]
-两边同除以 $\dfrac{1}{2}PA\cdot PB$，得}\noindent
+两边同除以 $\dfrac{1}{2}PA\cdot PB$，得
 \[\sin(\alpha-\beta) = \frac{PC}{PB}\sin\alpha - \frac{PC}{PA}\sin\beta,\]
-再以 $\dfrac{PC}{PB} = \cos\beta$、$\dfrac{PC}{PA} = \cos\alpha$ 代入上式，即得减法定理。\hfill $\square$
+再以 $\dfrac{PC}{PB} = \cos\beta$、$\dfrac{PC}{PA} = \cos\alpha$ 代入上式，即得减法定理。\zxswqed
 
 容易把正弦减法定理推广到 $\alpha$、$\beta$ 为任意角的情形。这里不再赘述。
 
@@ -426,7 +425,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 \[\frac{PC}{PB} = \frac{\sin\gamma}{\sin t}, \qquad \frac{PC}{PA} = \frac{\sin\delta}{\sin t}\]
 代入张角关系式，得
 \[\sin(\alpha+\beta) = \frac{\sin\gamma}{\sin t}\sin\alpha + \frac{\sin\delta}{\sin t}\sin\beta,\]
-再用 $t = \beta + \gamma$ 代入上式，即得所要证的等式。\hfill $\square$
+再用 $t = \beta + \gamma$ 代入上式，即得所要证的等式。\zxswqed
 
 这个恒等式也可以用加法定理来验证。有兴趣的读者不妨一试。
 
@@ -434,7 +433,6 @@ MD - MC &= 2MP = 2MO\sin\beta.
 
 \zxswblockr{0.42}{tikz/part_01_s013}{图 13}{\textbf{余弦定理}\quad 在 $\triangle ABC$ 中，有
 \[c^{2} = a^{2} + b^{2} - 2ab\cos C.\]
-
 \textbf{证明}\quad 如图 13，把 $\triangle ABC$ 绕 $C$ 点旋转一个小角度 $\delta$，得到 $\triangle A'B'C \cong \triangle ABC$。}
 
 写出面积方程
@@ -453,7 +451,7 @@ MD - MC &= 2MP = 2MO\sin\beta.
 &-\cos C\sin\delta) - ab(\sin C\cos\delta + \cos C\sin\delta),
 \end{aligned}
 \]
-整理后约去 $\sin\delta$，即得所要证的结果。\hfill $\square$
+整理后约去 $\sin\delta$，即得所要证的结果。\zxswqed
 
 这种证法颇为有趣，但实际上 $AA'BB'$ 可能不是凸四边形而是凹四边形，甚至可能是非简单四边形。但不论哪种情形，上面的推理都行得通，这里不再一一分析。
 

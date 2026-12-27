@@ -77,18 +77,16 @@
 就可以了。
 
 \zxswblockl{0.46}{tikz/part_03_s038}{图 34}{\textbf{证明}
-\[\triangle PRS = \frac{1}{2}PR \cdot PS\sin\angle RPS,\tag{1}\]
+\[\triangle PRS = \frac{1}{2}PR \cdot PS\sin\angle RPS,\tag{1}\]}\noindent
 \[\begin{aligned}
 &\triangle PRQ + \triangle PSQ\\
 ={}& \frac{1}{2}[PR \cdot PQ\sin\angle RPQ\\
 &\quad + PS \cdot PQ\sin\angle SPQ].
 \end{aligned}\tag{2}\]
-令 $\angle RPQ = \alpha$、$\angle SPQ = \beta$，那末 $\angle RPS = \alpha + \beta$，令圆的半径为 $r$，$\angle PCQ = \angle 1$、$\angle PBQ = \angle 2$。由于点 $P$ 在圆周上，所以 $\angle 1 + \angle 2 = A$。又因为 $\angle PQC$、$\angle PRC$、$\angle PSB$、$\angle PQB$ 均为直角，所以}\noindent
+令 $\angle RPQ = \alpha$、$\angle SPQ = \beta$，那末 $\angle RPS = \alpha + \beta$，令圆的半径为 $r$，$\angle PCQ = \angle 1$、$\angle PBQ = \angle 2$。由于点 $P$ 在圆周上，所以 $\angle 1 + \angle 2 = A$。又因为 $\angle PQC$、$\angle PRC$、$\angle PSB$、$\angle PQB$ 均为直角，所以
 \[\alpha = \angle ACB,\quad \beta = \angle ABC,\quad \alpha + \beta = 180^{\circ} - A.\]
 又由弦、圆周角和半径的关系，得
-\[PR = PC\sin\angle PCR = 2r\sin\angle 2\sin(\alpha+\angle 1),\tag{3}\]
-\[PS = PB\sin\angle PBS = 2r\sin\angle 1\sin(\alpha+\angle 1),\tag{4}\]
-\[PQ = PC\sin\angle 1 = 2r\sin\angle 1\sin\angle 2.\tag{5}\]
+\[PR = PC\sin\angle PCR = 2r\sin\angle 2\sin(\alpha+\angle 1),\tag{3}\]\[PS = PB\sin\angle PBS = 2r\sin\angle 1\sin(\alpha+\angle 1),\tag{4}\]\[PQ = PC\sin\angle 1 = 2r\sin\angle 1\sin\angle 2.\tag{5}\]
 把 (3)、(4)、(5) 式代入 (1)、(2)，可发现所欲证的等式等价于下列等式
 \[\sin(\alpha+\beta)\sin(\alpha+\angle 1) = \sin\alpha\sin\angle 2 + \sin\beta\sin\angle 1.\]
 由于 $\alpha + \beta + \angle 1 + \angle 2 = 180^{\circ}$，这正是我们在第 23 页用面积关系证明过的恒等式，所以
@@ -100,13 +98,11 @@ $Q$、$R$、$S$ 三点共线。$\square$
 求证：$D$、$E$、$F$ 三点共线。（图 35）
 
 \zxswblockr{0.43}{tikz/part_03_s039}{图 35}{\textbf{证明}\quad 设 $\triangle ABD = s$，$\dfrac{AF}{BF} = \lambda$，$\dfrac{BD}{CD} = \mu$，那末 $\dfrac{AE}{CE} = \lambda\mu$。于是由比例定理，得}\noindent
-\[\triangle BDF = \frac{1}{1+\lambda}s,\quad \triangle BED = \frac{1}{1+\lambda\mu}s,\]
-\[\begin{aligned}
+\[\triangle BDF = \frac{1}{1+\lambda}s,\quad \triangle BED = \frac{1}{1+\lambda\mu}s,\]\[\begin{aligned}
 \triangle BEF &= \frac{1}{1+\lambda}\triangle ABE\\
 &= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu}\triangle ABC\\
 &= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu} \cdot \frac{\mu-1}{\mu}s,
-\end{aligned}\]
-\[\begin{aligned}
+\end{aligned}\]\[\begin{aligned}
 \therefore\quad &\triangle BEF + \triangle BED\\
 &= \left(\frac{\lambda}{1+\lambda} \cdot \frac{\mu-1}{1+\lambda\mu} + \frac{1}{1+\lambda\mu}\right)s\\
 &= \frac{s}{1+\lambda} = \triangle BDF.
@@ -136,8 +132,7 @@ $\therefore$ $D$、$E$、$F$ 三点共线。$\square$
 \[\begin{aligned}
 \frac{\triangle BOC}{\triangle AOC} &= \frac{\triangle BOC}{\triangle AOB} \cdot \frac{\triangle AOB}{\triangle AOC} = \frac{1}{\lambda\mu} \cdot \frac{\mu}{1} = \frac{1}{\lambda},\\
 \frac{\triangle BOF}{\triangle AOF} &= \frac{1}{\lambda},
-\end{aligned}\]
-\[\begin{aligned}
+\end{aligned}\]\[\begin{aligned}
 \therefore\quad \triangle BOC + \triangle BOF &= \frac{1}{\lambda}(\triangle AOC + \triangle AOF)\\
 &= \frac{1}{\lambda}[s - \triangle BOC - \triangle BOF].
 \end{aligned}\]
@@ -227,7 +222,9 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 
 \textbf{[例 2]}\quad $\square ABCD$ 对角线的交点为 $O$。在 $AB$ 的延长线上任取一点 $E$，连结 $OE$ 交 $BC$ 于 $F$。已知 $AB = a$，$AD = c$，$BE = b$，求 $BF$。（图 39）
 
-\zxswblockl{0.44}{tikz/part_03_s043}{图 39}{\textbf{分析}\quad 和未知量 $x = BF$ 相联系的三角形颇多。有 $\triangle BFE$、$\triangle BOF$、$\triangle BOE$，而其中 $\triangle BOE$ 既有已知边 $b$，又和有已知边 $a$ 的 $\triangle OAB$ 共顶点；同时，$\triangle BOE$ 和 $\triangle COE$ 共底 $OE$，且已知线段 $BC = c$ 是它们的共线斜高的和。因此，我们可从 $\triangle OBE$ 入手。}
+\zxswfig{0.44}{tikz/part_03_s043}{图 39}
+
+\textbf{分析}\quad 和未知量 $x = BF$ 相联系的三角形颇多。有 $\triangle BFE$、$\triangle BOF$、$\triangle BOE$，而其中 $\triangle BOE$ 既有已知边 $b$，又和有已知边 $a$ 的 $\triangle OAB$ 共顶点；同时，$\triangle BOE$ 和 $\triangle COE$ 共底 $OE$，且已知线段 $BC = c$ 是它们的共线斜高的和。因此，我们可从 $\triangle OBE$ 入手。
 
 \textbf{解}
 \[\frac{\triangle OBE}{\triangle OCE} = \frac{BF}{FC} = \frac{x}{c-x},\]
@@ -277,17 +274,16 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 \[\begin{aligned}
 \therefore\quad \sin^2 30^{\circ} &= \sin(t-30^{\circ})\sin(t+30^{\circ})\\
 &= \sin^2 t \cdot \cos^2 30^{\circ} - \cos^2 t \cdot \sin^2 30^{\circ},
-\end{aligned}\]
-\[\therefore\quad \sin^2 t - \frac{1}{4} = \frac{1}{4}.\]
+\end{aligned}\]\[\therefore\quad \sin^2 t - \frac{1}{4} = \frac{1}{4}.\]
 解得 $\sin t = \dfrac{\sqrt{2}}{2}$。由此可见，$\angle ADC$ 与 $\angle ADB$ 中，一角为 $45^{\circ}$，另一角为 $135^{\circ}$，看 $AB$、$AC$ 谁大谁小而确定角的大小。$\square$
 
 下面的例题是 1960 年国际数学竞赛的试题，用面积关系来解似乎并不难。
 
 \textbf{[例 5]}\quad 已知直角 $\triangle ABC$ 斜边 $BC$ 被分成 $n$ 等分，$n$ 为奇数。$A$ 点对着含有斜边中点那一小段的张角为 $\alpha$，$h$ 为 $BC$ 上的高，斜边的长为 $a$。求证：$\tg\alpha = \dfrac{4nh}{(n^2-1)a}$。
 
-\zxswblockr{0.41}{tikz/part_03_s046}{图 42}{\textbf{解}\quad 我们先解如图 42 所示更为一般的问题：“已知 $\triangle APQ$ 的中线 $AM = l$，高 $AD = h$，以及 $PQ = 2d$，求 $\tg\angle PAQ$。”由面积公式，得
+\zxswblockr{0.41}{tikz/part_03_s046}{图 42}{\textbf{解}\quad 我们先解如图 42 所示更为一般的问题：“已知 $\triangle APQ$ 的中线 $AM = l$，高 $AD = h$，以及 $PQ = 2d$，求 $\tg\angle PAQ$。”由面积公式，得}\noindent
 \[2\triangle APQ = AP \cdot AQ\sin\angle PAQ = 2dh,\tag{1}\]
-再先后对 $\triangle APQ$、$\triangle APM$、$\triangle AQM$ 使用余弦定理，得}\noindent
+再先后对 $\triangle APQ$、$\triangle APM$、$\triangle AQM$ 使用余弦定理，得
 \[\begin{aligned}
 &2AP \cdot AQ\cos\angle PAQ = AP^2 + AQ^2 - PQ^2\\
 ={}& d^2 + l^2 - 2dl\cos\beta\\
@@ -358,9 +354,9 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 
 \textbf{[例 1]}\quad 如果 $\alpha > 0$，$\beta > 0$，$\alpha + \beta < \pi$，那末不等式 $\alpha > \beta$ 和 $\sin\alpha > \sin\beta$ 等价。
 
-\zxswblockr{0.42}{tikz/part_03_s049}{图 44}{\textbf{证明}\quad 如图 44，作顶角 $A = \alpha - \beta$ 的等腰 $\triangle ABC$，在 $CB$ 的延长线上取一点 $D$，使 $\angle DAB = \beta$。（为什么可能？）那末显然有
+\zxswblockr{0.42}{tikz/part_03_s049}{图 44}{\textbf{证明}\quad 如图 44，作顶角 $A = \alpha - \beta$ 的等腰 $\triangle ABC$，在 $CB$ 的延长线上取一点 $D$，使 $\angle DAB = \beta$。（为什么可能？）那末显然有}\noindent
 \[\triangle ADC > \triangle ADB,\]
-即}\noindent
+即
 \[\frac{1}{2}AD \cdot AC\sin\alpha > \frac{1}{2}AD \cdot AB\sin\beta,\]
 由 $AB = AC$，即得 $\sin\alpha > \sin\beta$。又因当 $\alpha = \beta$ 时 $\sin\alpha = \sin\beta$，所以可知当 $\sin\alpha > \sin\beta$ 时必有 $\alpha > \beta$。$\square$
 
@@ -400,11 +396,10 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 
 \textbf{[例 3]}\quad 在 $\triangle ABC$ 内任取一点 $P$。连结 $AP$、$BP$、$CP$ 分别交对边于 $A'$、$B'$、$C'$。那末在比值 $\dfrac{AP}{PA'}$、$\dfrac{BP}{PB'}$、$\dfrac{CP}{PC'}$ 中，必有不大于 $2$ 者，也必有不小于 $2$ 者。（图 46）
 
-\zxswblockl{0.41}{tikz/part_03_s051}{图 46}{\textbf{证明}\quad 不妨设}\noindent
+\zxswblockl{0.41}{tikz/part_03_s051}{图 46}{\textbf{证明}\quad 不妨设
 \[\triangle PAB \leqslant \triangle PBC \leqslant \triangle PCA,\]
-那末
-\[\triangle PAB \leqslant \frac{1}{3}\triangle ABC,\quad \triangle PCA \geqslant \frac{1}{3}\triangle ABC.\]
-\[\therefore\quad \frac{PC'}{CC'} = \frac{\triangle PAB}{\triangle ABC} \leqslant \frac{1}{3},\]
+那末}\noindent
+\[\triangle PAB \leqslant \frac{1}{3}\triangle ABC,\quad \triangle PCA \geqslant \frac{1}{3}\triangle ABC.\]\[\therefore\quad \frac{PC'}{CC'} = \frac{\triangle PAB}{\triangle ABC} \leqslant \frac{1}{3},\]
 即 $PC' \leqslant \dfrac{1}{3}CC'$，从而 $PC \geqslant \dfrac{2}{3}CC'$，
 \[\therefore\quad \frac{CP}{PC'} \geqslant 2.\]
 同样，$\dfrac{PB'}{BB'} = \dfrac{\triangle PCA}{\triangle ABC} \geqslant \dfrac{1}{3}$，即 $PB' \geqslant \dfrac{1}{3}BB'$，从而 $PB \leqslant \dfrac{2}{3}BB'$，所以 $\dfrac{BP}{PB'} \leqslant 2$。$\square$
@@ -412,10 +407,9 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 以上两题，证起来似乎很轻松。但却都是国外的中学生数学竞赛试题呢。应用面积模型，还可以毫不费力地证明不等式：
 \[\sin x < x < \tg x.\quad \left(0 < x < \frac{\pi}{2}\right)\]
 
-\zxswblockl{0.4}{tikz/part_03_s052}{图 47}{这只要分析一下图 47 就可证实了。图中 $\overset{\frown}{AC}$ 是以 $O$ 为心，半径为 $1$ 的弧，
-\[\triangle OAC = \frac{1}{2}\sin x,\]
-\[\text{扇形 } OAC \text{ 面积} = \frac{1}{2}x,\]}\noindent
-\[\triangle OAB = \frac{1}{2}\tg x.\]
+\zxswblockl{0.40}{tikz/part_03_s052}{图 47}{这只要分析一下图 47 就可证实了。图中 $\overset{\frown}{AC}$ 是以 $O$ 为心，半径为 $1$ 的弧，
+\[\triangle OAC = \frac{1}{2}\sin x,\]}\noindent
+\[\text{扇形 } OAC \text{ 面积} = \frac{1}{2}x,\]\[\triangle OAB = \frac{1}{2}\tg x.\]
 这个不等式，是微积分学中一个重要的极限式
 \[\lim_{x \to 0}\frac{\sin x}{x} = 1\]
 的来源。\footnote{由 $\sin x < x$，得 $\dfrac{\sin x}{x} < 1$；由 $x < \tg x$，得 $\cos x < \dfrac{\sin x}{x}$，即当 $0 < x < \dfrac{\pi}{2}$ 时，$\cos x < \dfrac{\sin x}{x} < 1$，令 $x \to 0$，$\cos x \to 1$，即得 $\dfrac{\sin x}{x} \to 1$。}
@@ -427,16 +421,15 @@ ac &= x(c-x) + x(a-x) + 2x^2\\
 \textbf{证明}\quad 如图 48 所示，$p = AD$、$q = BE$、$r = CF$；
 
 \zxswblockr{0.44}{tikz/part_03_s053}{图 48}{由于
-\[\triangle ABC = \triangle ABD + \triangle ACD,\]
+\[\triangle ABC = \triangle ABD + \triangle ACD,\]}\noindent
 \[\begin{aligned}
 \therefore\quad &\frac{1}{2}bc\sin 2\alpha\\
 ={}& \frac{1}{2}cp\sin\alpha + \frac{1}{2}bp\sin\alpha
 \end{aligned}\]
-整理，得}\noindent
+整理，得
 \[2bc\cos\alpha = p(b+c).\]
 同理，得
-\[2ac\cos\beta = q(a+c),\]
-\[2ab\cos\gamma = r(a+b).\]
+\[2ac\cos\beta = q(a+c),\]\[2ab\cos\gamma = r(a+b).\]
 三式相乘，得
 \[8(abc)^2\cos\alpha\cos\beta\cos\gamma = pqr(a+b)(b+c)(c+a),\tag{1}\]
 再利用平均不等式
@@ -448,11 +441,9 @@ pqr &\leqslant abc\cos\alpha\cos\beta\cos\gamma\\
 &\leqslant abc\cos^3\left(\frac{\alpha+\beta+\gamma}{3}\right) = \frac{3\sqrt{3}}{8}abc. \qquad \square
 \end{aligned}\]
 以上证明的最后一步，用到不等式
-\[\frac{\cos\alpha + \cos\beta + \cos\gamma}{3} \leqslant \cos\frac{\alpha+\beta+\gamma}{3},\]
-\[\left(0 \leqslant \alpha \leqslant \frac{\pi}{2},\quad 0 \leqslant \beta \leqslant \frac{\pi}{2},\quad 0 \leqslant \gamma \leqslant \frac{\pi}{2};\quad \alpha+\beta+\gamma \geqslant \frac{\pi}{2}\right)\]
+\[\frac{\cos\alpha + \cos\beta + \cos\gamma}{3} \leqslant \cos\frac{\alpha+\beta+\gamma}{3},\]\[\left(0 \leqslant \alpha \leqslant \frac{\pi}{2},\quad 0 \leqslant \beta \leqslant \frac{\pi}{2},\quad 0 \leqslant \gamma \leqslant \frac{\pi}{2};\quad \alpha+\beta+\gamma \geqslant \frac{\pi}{2}\right)\]
 而它等价于
-\[\frac{\sin\lambda + \sin\mu + \sin\rho}{3} \leqslant \sin\frac{\lambda+\mu+\rho}{3}.\]
-\[(\lambda \geqslant 0,\ \mu \geqslant 0,\ \rho \geqslant 0,\ \lambda+\mu+\rho \leqslant \pi)\]
+\[\frac{\sin\lambda + \sin\mu + \sin\rho}{3} \leqslant \sin\frac{\lambda+\mu+\rho}{3}.\]\[(\lambda \geqslant 0,\ \mu \geqslant 0,\ \rho \geqslant 0,\ \lambda+\mu+\rho \leqslant \pi)\]
 这个不等式用面积模型来证明并不难，事实上，我们有更为一般的结论，即：
 
 \textbf{[例 5]}\quad 如果 $A > 0$，$B > 0$，$A + B \leqslant \pi$，又有 $A^{*} + B^{*} = A + B$，而且 $A \geqslant A^{*} \geqslant B^{*} \geqslant B$，那末必有
@@ -485,8 +476,8 @@ pqr &\leqslant abc\cos\alpha\cos\beta\cos\gamma\\
 \textbf{[例 6]}\quad 在 $\angle A$ 内有一定点 $P$，过 $P$ 作直线交两边于 $B$、$C$，问 $\left(\dfrac{1}{PB} + \dfrac{1}{PC}\right)$ 何时取得最大值？
 
 \zxswblockr{0.42}{tikz/part_03_s055}{图 50}{\textbf{解}\quad 如图 50，令
-\[\angle PAB = \alpha,\quad \angle PAC = \beta,\]
-在 $BC$ 上取 $D$ 使 $AD \perp BC$，设 $AD = h$，并用 $\triangle_1$、$\triangle_2$ 分别表示 $\triangle ABP$、$\triangle ACP$ 的面积，根据面积公式有}\noindent
+\[\angle PAB = \alpha,\quad \angle PAC = \beta,\]}\noindent
+在 $BC$ 上取 $D$ 使 $AD \perp BC$，设 $AD = h$，并用 $\triangle_1$、$\triangle_2$ 分别表示 $\triangle ABP$、$\triangle ACP$ 的面积，根据面积公式有
 \[\begin{aligned}
 \frac{1}{PC} + \frac{1}{PB} &= \frac{h}{2}\left(\frac{1}{\triangle_1} + \frac{1}{\triangle_2}\right) = \frac{h}{2} \cdot \frac{\triangle ABC}{\triangle_1\triangle_2}\\
 &= \frac{h}{2} \cdot \frac{2AB \cdot AC \cdot \sin(\alpha+\beta)}{AB \cdot AC \cdot AP^2\sin\alpha \cdot \sin\beta}\\

@@ -565,14 +565,16 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 可选首参 [w] 为每幅图的宽度比例（默认 0.47）
+% 可选首参 [w] 为每幅图的宽度比例（默认 0.47）。
+% 图宽在进入 minipage 前冻结：minipage 内 \linewidth 已变为 minipage 自身宽度，直接用 #1\linewidth 会双重缩放。
 \newcommand{\zxswfigpair}[5][0.47]{%
   \par\addvspace{6bp plus 2bp}%
+  \edef\zxsw@pairfigw{\the\dimexpr#1\linewidth\relax}%
   \begin{center}
     \begin{minipage}[b]{\dimexpr#1\linewidth+6bp\relax}\centering
-      \zxswfiggraphic{#1\linewidth}{#2}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\hfill
+      \zxswfiggraphic{\zxsw@pairfigw}{#2}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\hfill
     \begin{minipage}[b]{\dimexpr#1\linewidth+6bp\relax}\centering
-      \zxswfiggraphic{#1\linewidth}{#4}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #5}\end{minipage}%
+      \zxswfiggraphic{\zxsw@pairfigw}{#4}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #5}\end{minipage}%
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
@@ -665,8 +667,13 @@
   % 先在外层冻结图宽：进入 minipage 后 \linewidth 已变为 minipage 自身宽度
   \setlength{\zxswblockfigw}{\dimexpr#1\linewidth\relax}%
   \begin{minipage}[t]{\dimexpr#1\linewidth+10bp\relax}\vspace{0pt}\centering
-    \zxswfiggraphic{\zxswblockfigw}{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}%
+    \zxswfiggraphic{\zxswblockfigw}{#2}%
+    \ifblank{#3}{}{\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}}%
   \end{minipage}}
+% 节前分页（流水线在 \zxswsec 前插入）：上一节在本页只剩不足 5 行时不另起一页，避免孤页
+\newcommand{\zxswsecbreak}{%
+  \par\penalty-100
+  \ifdim\pagetotal<5\baselineskip\else\clearpage\fi}
 \newcommand{\zxswblock}[5]{%
   \par\addvspace{4bp plus 2bp}%
   \noindent\if l#4\relax
@@ -812,6 +819,9 @@
 \newenvironment{zxswsmalltable}{\par\addvspace{6bp}\centering\fontsize{9bp}{15bp}\selectfont\setlength{\tabcolsep}{3.5pt}}{\par\addvspace{6bp}}
 \newcommand{\zxswemph}[1]{\CJKunderdot{#1}}
 \newcommand{\zxswuline}[1]{\CJKunderline{#1}}
+% 证毕符号：紧随正文、右端对齐，且不得与前文断开。断点在 xeCJK 于全角标点后插入的
+% 弹性胶上，普通的 \nobreak\hfill 拦不住，须用 \xeCJKnobreak 封住后再 \hfill。
+\newcommand{\zxswqed}{\xeCJKnobreak\hfill$\square$}
 
 % ---------------- 丛书默认：精确环绕算法 + 公式行安全化 ----------------
 % \zxswwraplegacy：单本书需要退回旧算法时，在该书 part_00.tex 顶部调用

@@ -1,26 +1,31 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,
+\begin{tikzpicture}[x=1.4cm,y=1.4cm,line cap=round,line join=round,
   m/.style={line width=0.85pt},
   t/.style={line width=0.6pt},
   s/.style={line width=0.5pt},
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{11}{13.2}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) -- (4.0,0) -- (2.0,2.9) --cycle;
-\draw[t] (2.0,2.9) -- (1.35,0);
-\draw[d] (2.0,2.9) -- (2.0,0);
-\draw[s] (2.0,0) ++(90:0.17) -- ++(0:0.17) -- ++(270:0.17);
-\draw[s] (2.0,2.9) ++(222.6:0.52) arc (222.6:257.4:0.52);
-\draw[s] (2.0,2.9) ++(270:0.52) arc (270:304.6:0.52);
-\node[anchor=south] at (2.0,3.04) {$A$};
-\node[anchor=north east] at (-0.08,-0.1) {$B$};
-\node[anchor=north west] at (4.06,-0.1) {$C$};
-\node[anchor=north] at (1.35,-0.1) {$E$};
-\node[anchor=north west] at (2.06,-0.1) {$D$};
-\node[anchor=east] at (0.66,1.42) {$c$};
-\node[anchor=west] at (3.32,1.42) {$b$};
-\node[anchor=east] at (1.88,1.42) {$l$};
-\node at (1.62,1.0) {$\mathrm{I}$};
-\node at (2.42,1.0) {$\mathrm{II}$};
-\node[anchor=center] at (1.56,2.14) {$\beta$};
-\node[anchor=west] at (2.24,2.13) {$\alpha$};
+\coordinate (A) at (2.0,1.6);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.0,0);
+\coordinate (D) at (2.0,0);
+\coordinate (E) at (1.085,0);
+\draw[m] (B) -- (C) -- (A) --cycle;
+\draw[t] (A) -- (E);
+\draw[d] (A) -- (D);
+\draw[s] (D) ++(90:0.17) -- ++(0:0.17) -- ++(270:0.17);
+\draw[s] (A) ++(218.66:0.42) arc (218.66:240.23:0.42);
+\draw[s] (A) ++(270:0.30) arc (270:321.34:0.30);
+\node[anchor=south] at (2.0,1.66) {$A$};
+\node[anchor=north east] at (-0.04,-0.06) {$B$};
+\node[anchor=north west] at (4.04,-0.06) {$C$};
+\node[anchor=north] at (1.085,-0.06) {$E$};
+\node[anchor=north] at (2.0,-0.06) {$D$};
+\node[anchor=east] at (1.13,0.95) {$c$};
+\node[anchor=west] at (2.82,0.99) {$b$};
+\node[anchor=west] at (1.70,0.62) {$l$};
+\node at (1.02,0.47) {$\mathrm{I}$};
+\node at (2.16,0.59) {$\mathrm{II}$};
+\node at (1.55,1.04) {$\beta$};
+\node at (2.13,1.16) {$\alpha$};
 \end{tikzpicture}

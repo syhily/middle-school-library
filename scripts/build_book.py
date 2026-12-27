@@ -418,7 +418,8 @@ def enforce_page_breaks(text):
                 while insert_at > 0 and text[insert_at - 1] in " \t":
                     insert_at -= 1
                 out.append(text[cursor:insert_at])
-                out.append("\\clearpage\n\n")
+                # 章与前言节必另起一页；普通节用 \zxswsecbreak（上一页不足 5 行时不另起，避免孤页）
+                out.append(("\\clearpage" if kind in ("zxswchapter", "zxswfrontsec") else "\\zxswsecbreak") + "\n\n")
                 cursor = insert_at
                 breaks += 1
 
