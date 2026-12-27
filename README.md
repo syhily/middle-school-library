@@ -73,7 +73,7 @@ Scanned source PDFs and OCR intermediate dumps are **not** tracked in Git: `/ori
 ## Requirements
 
 - **Python 3.9+** — standard library only (`build_book.py` and `figcache.py` have no third-party Python dependencies).
-- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and standard packages (`ctex` / `xeCJK` with `fontset=none`, `tex-gyre` (`texgyretermes*`), `lm` (Latin Modern), `newtxmath`, `tikz`, `preview`, `etoolbox`, `needspace`, `titlesec`, etc.). **No system Chinese font package is required**: MiSans and OPPO Serif SC are bundled in `fonts/` (see [Fonts](#fonts-open--free-for-commercial-use)) and loaded by relative path.
+- **TeX Live 2022 or newer** (or MacTeX / MiKTeX) with `xelatex` and standard packages (`ctex` / `xeCJK` with `fontset=none`, `tex-gyre` (`texgyretermes*`), `lm` (Latin Modern), `newtxmath`, `tikz`, `etoolbox`, `needspace`, `titlesec`, etc.). **No system Chinese font package is required**: MiSans and OPPO Serif SC are bundled in `fonts/` (see [Fonts](#fonts-open--free-for-commercial-use)) and loaded by relative path.
 - **Ghostscript (`gs`)** — optional, used to compress grayscale figure images in output PDFs. Disable with `COMPRESS=0` if unavailable.
 
 ## Building
@@ -96,7 +96,7 @@ make -j8 JOBS=4 all   # run 8 books concurrently, each pre-rendering figures wit
 
 Each book is built in an isolated `build/<id>/` directory: the TikZ figures are pre-rendered once into `build/<id>/figcache/`, then `xelatex` runs until `.aux`/`.toc`/`.out` stop changing (two passes for a settled book, at most `PASSES=3`) and Ghostscript compresses the result. Final PDFs are written to `output/01.pdf` … `output/48.pdf` with ASCII names.
 
-**TikZ figure cache.** Every `books/<id>/tikz/*.tex` figure is compiled as a standalone page with the book's class and `zxsw.sty` preamble, in parallel (`JOBS`, default = CPU count) and keyed by a hash of the figure source, `styles/zxsw.sty` and the bundled font files, so only figures that actually changed are rendered again; later passes and builds include the cached PDFs instead of re-running TikZ (`\zxswfigcachemap` in `styles/zxsw.sty`). Figures that fail to render standalone fall back to in-document rendering automatically. Set `FIGCACHE=0` to always typeset figures inline (the previous behaviour); `make clean` also drops the cache.
+**TikZ figure cache.** The `books/<id>/tikz/*.tex` figures of a book are typeset once with the book's class and `zxsw.sty` preamble into a few multi-page PDFs under `build/<id>/figcache/` (each figure is one page; the PDFs are produced in parallel, `JOBS` workers), keyed by a hash of the figure sources, `styles/zxsw.sty` and the bundled font files. A chunk is rendered again only when one of its figures changes; later passes and builds include the cached pages instead of re-running TikZ (`\zxswfigcachemap` in `styles/zxsw.sty`). Figures are cached for both line-spacing contexts (body text and the `\normalbaselineskip` used inside minipages/parboxes) and the page matching the call site is used; figures placed in any other context, or that fail to render standalone, fall back to in-document rendering automatically. Set `FIGCACHE=0` to always typeset figures inline (the previous behaviour); `make clean` also drops the cache.
 
 ### Other targets and options
 
