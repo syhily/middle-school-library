@@ -5,7 +5,7 @@ Only replaces path arguments whose corresponding .tex file actually exists in bo
 Unconverted slots keep their original PNG path and continue to compile via \\includegraphics.
 
 Usage:
-  python3 scripts/vectorize/apply_refs.py <bid> [<bid> ...] [--all]
+  python3 scripts/tools/vectorize/apply_refs.py <bid> [<bid> ...] [--all]
 """
 import argparse
 import json

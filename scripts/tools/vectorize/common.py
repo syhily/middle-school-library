@@ -9,7 +9,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 WORK_ROOT = ROOT / "build" / "vec_work"
 
 FIG_MACROS = {

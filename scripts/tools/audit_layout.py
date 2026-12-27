@@ -14,10 +14,10 @@ Checks, per book, against build/NN/main.pdf, main.log, main.toc:
   * pages carrying a footnote (heuristic: footnote separator rule + mark)
 
 Usage:
-    python3 scripts/audit_layout.py 07 [07 13 ...] [--min-overfull 5] [--tol 5]
+    python3 scripts/tools/audit_layout.py 07 [07 13 ...] [--min-overfull 5] [--tol 5]
                                       [--near-blank 330] [--dpi 150] [--skip-diag]
                                       [--verbose] [--json PATH]
-    python3 scripts/audit_layout.py all          # every book with build/NN/main.pdf
+    python3 scripts/tools/audit_layout.py all          # every book with build/NN/main.pdf
 
 Dependencies: Python 3.9+ (standard library only), Ghostscript (`gs`),
 xelatex for the wrap-figure diagnostic pass.
@@ -30,9 +30,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
-# Page geometry of styles/zxsw.sty (\geometry), in mm.
+# Page geometry of template/zxsw.sty (\geometry), in mm.
 PAPER_W, PAPER_H = 130.0, 184.0
 MARGIN_L, MARGIN_R, MARGIN_T, MARGIN_B = 14.0, 14.0, 15.5, 18.5
 # Bands just outside the text block that the audit scans (at 150 dpi).

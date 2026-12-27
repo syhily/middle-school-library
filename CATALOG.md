@@ -1,10 +1,10 @@
-# 《中学生文库》目录（OCR 整理）
+# 《中学生文库》 Publisher Catalog (OCR transcription)
 
-来源文件：`《中学生文库》目录.pdf`（共 10 页，纯扫描图像，无文字层；标题为原印「上海教育出版社读者服务部中学生文库目录」）。
+Source file: `《中学生文库》目录.pdf` (10 pages, scanned images without a text layer; printed title 「上海教育出版社读者服务部中学生文库目录」).
 
-## 一、主目录（序号 001–306）
+## 1. Main catalog (serials 001–306)
 
-| 序号 | 书名 | 编著 |
+| Serial | Title | Author |
 |---|---|---|
 | `001` | 和青少年谈道德修养 | 吴运铎 |
 | `002` | 中学生怎样自学 | 本社 |
@@ -313,39 +313,39 @@
 | `305` | 陶瓷情 | 方草等 |
 | `306` | 海关古今谈 | 周熊 |
 
-## 二、中学生文库精选（盒装）目录
+## 2. 中学生文库精选 (boxed-set catalog)
 
-第 9–10 页为「中学生文库精选（盒装）」书目表，「序号」栏未印具体编号，按辑著录如下（相邻两页扫描存在 2 行重叠，已去重合并）：
+Pages 9–10 list the boxed sets of 「中学生文库精选」. The serial column is blank in the original, so they are recorded by set below (the two facing pages overlap by 2 rows in the scan; duplicates are merged):
 
-| 辑名 | 装帧规格 | 定价（元） | 包含书目 |
+| Set | Format | Price (yuan) | Contents |
 |---|---|---|---|
-| 思想修养辑 | 盒装 9 本 | 12.10 | 人民英雄纪念碑史话、和青少年谈道德修养、智慧之花、思维的技巧、美的奥秘、情感与人生、性格与人生、欲望与人生、中学生心理例话 |
-| 名人传记辑 | 盒装 4 本 | 10.05 | 中国历代一百名人传（上）、中国历代一百名人传（下）、外国历代一百名人传（上）、外国历代一百名人传（下） |
-| 作家读本辑 | 盒装 8 本 | 21.50 | 鲁迅读本、郭沫若读本、茅盾读本、巴金读本、冰心读本、老舍读本、曹禺读本、叶圣陶读本 |
-| 诗词散文辑 | 盒装 8 本 | 17.75 | 诗经菁华、古乐府选析、李白诗歌鉴赏、杜甫诗史、唐宋散文选讲、宋词例话、元明清散文选讲、中国现代短诗选 |
-| 历史故事辑 | 盒装 8 本 | 15.60 | 先秦历史故事、秦汉历史故事、魏晋南北朝历史故事、隋唐五代历史故事、宋元历史故事、明清历史故事、中国近代历史故事、中国现代历史故事 |
-| 数学导引辑 | 盒装 12 本 | 12.15 | 谈谈怎样学好数学、几何变换、几何作图不能问题、从√2谈起、初等极值问题、数学归纳法、递归数列、谈谈数学中的无限、奇数和偶数、抽屉原则及其他、趣味的图论问题、模糊数学 |
-| 科学探索辑 | 盒装 8 本 | 13.95 | 探索者之路、宇宙密码、体育运动中的力学、怎样获得香的享受、瀛海取宝、你了解生命吗、生物工程的魅力、人的生命历程 |
-| 地理大观辑 | 盒装 8 本 | 16.30 | 地球的故事、气候探奇、海底遨游、冰川奇观、名山揽胜、名川集锦、海外名城、南极之行 |
-| 古典小说辑 | 盒装 4 本 | 12.70 | 三国演义选粹、西游记选粹、水浒传选粹、红楼梦选粹 |
+| 思想修养辑 | Boxed, 9 vols. | 12.10 | 人民英雄纪念碑史话、和青少年谈道德修养、智慧之花、思维的技巧、美的奥秘、情感与人生、性格与人生、欲望与人生、中学生心理例话 |
+| 名人传记辑 | Boxed, 4 vols. | 10.05 | 中国历代一百名人传（上）、中国历代一百名人传（下）、外国历代一百名人传（上）、外国历代一百名人传（下） |
+| 作家读本辑 | Boxed, 8 vols. | 21.50 | 鲁迅读本、郭沫若读本、茅盾读本、巴金读本、冰心读本、老舍读本、曹禺读本、叶圣陶读本 |
+| 诗词散文辑 | Boxed, 8 vols. | 17.75 | 诗经菁华、古乐府选析、李白诗歌鉴赏、杜甫诗史、唐宋散文选讲、宋词例话、元明清散文选讲、中国现代短诗选 |
+| 历史故事辑 | Boxed, 8 vols. | 15.60 | 先秦历史故事、秦汉历史故事、魏晋南北朝历史故事、隋唐五代历史故事、宋元历史故事、明清历史故事、中国近代历史故事、中国现代历史故事 |
+| 数学导引辑 | Boxed, 12 vols. | 12.15 | 谈谈怎样学好数学、几何变换、几何作图不能问题、从√2谈起、初等极值问题、数学归纳法、递归数列、谈谈数学中的无限、奇数和偶数、抽屉原则及其他、趣味的图论问题、模糊数学 |
+| 科学探索辑 | Boxed, 8 vols. | 13.95 | 探索者之路、宇宙密码、体育运动中的力学、怎样获得香的享受、瀛海取宝、你了解生命吗、生物工程的魅力、人的生命历程 |
+| 地理大观辑 | Boxed, 8 vols. | 16.30 | 地球的故事、气候探奇、海底遨游、冰川奇观、名山揽胜、名川集锦、海外名城、南极之行 |
+| 古典小说辑 | Boxed, 4 vols. | 12.70 | 三国演义选粹、西游记选粹、水浒传选粹、红楼梦选粹 |
 
-注：第 9 页右栏顶部另有一组 8 种书（桥牌技法进阶、中外名歌名曲欣赏、外国绘画故事、中国历代书法名作赏析、摄影艺术欣赏、中外电影名作、中外著名建筑、外国雕塑撷英），扫描件上其上方未见单独的辑名标题，故未擅自归入上表某一辑；第 10 页左栏下部另印有「艺术体育辑」（盒装 10 本、定价 20.90 元），其下方在页内可见书目为「武术拳种和拳家、围棋基础」，完整跨页对应关系以原扫描图为准。
+Note: the top of the right-hand column on page 9 carries a further group of 8 titles (桥牌技法进阶、中外名歌名曲欣赏、外国绘画故事、中国历代书法名作赏析、摄影艺术欣赏、中外电影名作、中外著名建筑、外国雕塑撷英) with no set heading visible above it in the scan, so they are not assigned to any set in the table above. The lower part of the left-hand column on page 10 prints 「艺术体育辑」 (boxed set of 10 volumes, 20.90 yuan), with only 「武术拳种和拳家、围棋基础」 visible below it on that page; the full contents of that set run across the page break, so consult the original scan.
 
-## 三、本仓库重排版图书的新旧序号对照
+## 3. Mapping of this edition's book IDs to catalog serials and original scan numbers
 
-- 由于原目录本身收录不全（本仓库有 7 本书未出现在该目录 PDF 中），**不使用官方目录序号本身作为图书编号**，而是**按照目录中书目出现的先后顺序，从 `01` 到 `48` 依次顺序编号**；未出现在目录中的书再按**原编号顺序**依次排在最后。
-- 具体规则：
-  1. 先排能在目录中查到的 **41 本**，按官方主表序号从小到大排序：首本是官方 `010*`《思维的技巧》（原扫描编号 `47`），新编为 **`01`**；其后是官方 `150`–`189` 的 40 本数学书（原扫描编号 `01`–`40`），依次新编为 **`02`–`41`**。
-  2. 再排目录中未出现的 **7 本**，按原扫描编号从小到大排在后面：原 `41`→新 `42`，原 `42`→新 `43`，…，原 `46`→新 `47`，原 `48`→新 `48`。
-- 「原扫描编号」指原始扫描文件名前缀 `01`–`48`；「官方目录序号」指上面第一节主表中的三位序号。官方空白预留号（`190`–`192` 等）不参与图书编号。
+- The catalog is incomplete relative to this repository (7 volumes do not appear in the catalog PDF), so **the official catalog serials are not used as book IDs**. Books are numbered **`01`–`48` in the order they appear in the catalog**; volumes absent from the catalog are appended in **original scan-number order**.
+- In detail:
+  1. The **41 volumes** listed in the catalog come first, ordered by their serial in the main table: 《思维的技巧》 (serial `010`, original scan number `47`) becomes **`01`**, followed by the 40 mathematics volumes at serials `150`–`189` (original scan numbers `01`–`40`), which become **`02`–`41`**.
+  2. The **7 volumes** absent from the catalog follow in ascending original scan-number order: `41`→`42`, `42`→`43`, …, `46`→`47`, `48`→`48` (original → new).
+- "Original scan number" is the `01`–`48` prefix of the original scan filename; "catalog serial" is the three-digit number in the main table of Section 1. Blank reserved serials in the catalog (`190`–`192`, etc.) play no part in the numbering.
 
-| 新编号（01–48 顺序号） | 官方目录序号 | 重排版书名 | 原扫描编号 | 官方目录书名 / 说明 |
+| New ID (`01`–`48`) | Catalog serial | Title in this edition | Original scan number | Catalog title / note |
 | --- | --- | --- | --- | --- |
-| `01` | `010` | 思维的技巧 | `47` | 思维的技巧——实用形式逻辑讲话（重排本书名：思维的技巧） |
+| `01` | `010` | 思维的技巧 | `47` | 思维的技巧——实用形式逻辑讲话 (re-typeset title: 思维的技巧) |
 | `02` | `150` | 怎样列方程解应用题 | `01` | 怎样列方程解应用题 |
 | `03` | `151` | 面积关系帮你解题 | `02` | 面积关系帮你解题 |
 | `04` | `152` | 怎样用配方法解题 | `03` | 怎样用配方法解题 |
-| `05` | `153` | 根与系数的关系及其应用 | `04` | 根与系数的关系及应用（重排本书名：根与系数的关系及其应用） |
+| `05` | `153` | 根与系数的关系及其应用 | `04` | 根与系数的关系及应用 (re-typeset title: 根与系数的关系及其应用) |
 | `06` | `154` | 怎样添辅助线 | `05` | 怎样添辅助线 |
 | `07` | `155` | 圆和二次方程 | `06` | 圆和二次方程 |
 | `08` | `156` | 几何作图不能问题 | `07` | 几何作图不能问题 |
@@ -358,7 +358,7 @@
 | `15` | `163` | 数学万花镜 | `14` | 数学万花镜 |
 | `16` | `164` | 递归数列 | `15` | 递归数列 |
 | `17` | `165` | 从平面到空间 | `16` | 从平面到空间 |
-| `18` | `166` | 平面向量和空间向量 | `17` | 平面向量与空间向量（重排本书名：平面向量和空间向量） |
+| `18` | `166` | 平面向量和空间向量 | `17` | 平面向量与空间向量 (re-typeset title: 平面向量和空间向量) |
 | `19` | `167` | 几何变换 | `18` | 几何变换 |
 | `20` | `168` | 一些不像“几何”的几何学 | `19` | 一些不像“几何”的几何学 |
 | `21` | `169` | 复合推理与真值表 | `20` | 复合推理与真值表 |
@@ -366,7 +366,7 @@
 | `23` | `171` | 凸图形 | `22` | 凸图形 |
 | `24` | `172` | 三角恒等式及应用 | `23` | 三角恒等式及应用 |
 | `25` | `173` | 三角不等式及应用 | `24` | 三角不等式及应用 |
-| `26` | `174` | 抽屉原则及其他 | `25` | 抽屉原则及其它（重排本书名：抽屉原则及其他） |
+| `26` | `174` | 抽屉原则及其他 | `25` | 抽屉原则及其它 (re-typeset title: 抽屉原则及其他) |
 | `27` | `175` | 初等极值问题 | `26` | 初等极值问题 |
 | `28` | `176` | 图论中的几个极值问题 | `27` | 图论中的几个极值问题 |
 | `29` | `177` | 趣味的图论问题 | `28` | 趣味的图论问题 |
@@ -382,10 +382,10 @@
 | `39` | `187` | 人造卫星轨道的分析和计算 | `38` | 人造卫星轨道的分析和计算 |
 | `40` | `188` | 谈谈怎样学好数学 | `39` | 谈谈怎样学好数学 |
 | `41` | `189` | 世界数学名题选 | `40` | 世界数学名题选 |
-| `42` | — | 生物数学趣谈 | `41` | 目录未收录，按原扫描编号顺序排在后部 |
-| `43` | — | 漫话电子计算机 | `42` | 目录未收录，按原扫描编号顺序排在后部 |
-| `44` | — | 运动场上的数学 | `43` | 目录未收录，按原扫描编号顺序排在后部 |
-| `45` | — | SOS：编码纵横谈 | `44` | 目录未收录，按原扫描编号顺序排在后部 |
-| `46` | — | 数学探奇 | `45` | 目录未收录，按原扫描编号顺序排在后部 |
-| `47` | — | 三角形趣谈 | `46` | 目录未收录，按原扫描编号顺序排在后部 |
-| `48` | — | 魔方 | `48` | 目录未收录，按原扫描编号顺序排在后部 |
+| `42` | — | 生物数学趣谈 | `41` | Not listed in the catalog; appended in original scan-number order |
+| `43` | — | 漫话电子计算机 | `42` | Not listed in the catalog; appended in original scan-number order |
+| `44` | — | 运动场上的数学 | `43` | Not listed in the catalog; appended in original scan-number order |
+| `45` | — | SOS：编码纵横谈 | `44` | Not listed in the catalog; appended in original scan-number order |
+| `46` | — | 数学探奇 | `45` | Not listed in the catalog; appended in original scan-number order |
+| `47` | — | 三角形趣谈 | `46` | Not listed in the catalog; appended in original scan-number order |
+| `48` | — | 魔方 | `48` | Not listed in the catalog; appended in original scan-number order |

@@ -3,15 +3,15 @@
 rebuild, survey loose math blocks, apply macro conversion, rebuild if changed.
 
 Usage:
-    python3 scripts/audit_prep.py 07        # book number, 1..48 (zero-padded ok)
+    python3 scripts/tools/audit_prep.py 07        # book number, 1..48 (zero-padded ok)
 """
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CONVERT = ROOT / 'scripts' / 'convert_math_macros.py'
+ROOT = Path(__file__).resolve().parents[2]
+CONVERT = ROOT / 'scripts' / 'tools' / 'convert_math_macros.py'
 
 
 def sh(cmd):

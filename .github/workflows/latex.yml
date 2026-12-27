@@ -4,14 +4,14 @@ on:
   push:
     paths:
       - "Makefile"
-      - "styles/**"
+      - "template/**"
       - "fonts/**"
       - "scripts/**"
       - "books/**"
   pull_request:
     paths:
       - "Makefile"
-      - "styles/**"
+      - "template/**"
       - "fonts/**"
       - "scripts/**"
   workflow_dispatch:

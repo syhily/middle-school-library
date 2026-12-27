@@ -1,19 +1,19 @@
 \documentclass[tikz,border=0pt]{standalone}
 \usepackage{tikz}
 
-% 中学生文库徽标：黑底正方形，上方玫瑰状书形与小菱形，下方书本梯形内 ZXS 组合字。
-% 编译：pdflatex zxsw_logo.tex（生成 50mm x 50mm 矢量 zxsw_logo.pdf）
+% Series emblem: black square with a rose-like book shape and a small diamond above, and the
+% letters Z, X, S inside a book outline below. Build: pdflatex zxsw_logo.tex
 \begin{document}
 \begin{tikzpicture}[x=1mm,y=1mm]
   \fill[black] (-25,-25) rectangle (25,25);
 
-  % 外侧书本梯形边框：底边左右水平、正中央一小段向下折出尖角；顶横杠左右各一段
+  % book outline: trapezoid with a notch in the middle of its base, plus the top bar
   \draw[white,line width=1.3mm,line join=miter]
     (-10.36,2.71) -- (-20.73,-17.11) -- (-1.75,-17.11) -- (0,-18.40)
     -- (1.75,-17.11) -- (20.73,-17.11) -- (10.36,2.71) -- cycle;
   \fill[black] (-6.7,1.8) rectangle (6.7,3.86);
 
-  % 左右对称的 Z 与镜像 Z：解析相切圆角过渡，无衬线台阶，底脚连接内底部横线
+  % Z and its mirror image (the second path repeats the first without the reflection)
   \begin{scope}[xscale=-1]
     \fill[white]
       (-11.03,-1.43) --
@@ -39,18 +39,18 @@
     (-11.23,-1.63) .. controls (-11.23,-1.52) and (-11.14,-1.43) .. (-11.03,-1.43) --
     cycle;
 
-  % 中央 X（顶部与左右顶横杠齐平但分开，顶部与底部各有 V 形凹口）
+  % central X, level with the top bar but separate from it
   \fill[white]
     (-5.8,3.36) -- (-1.16,3.36) -- (0,1.1) -- (1.16,3.36) -- (5.8,3.36)
     -- (2.56,-3.8) -- (6.98,-12.42) -- (2.02,-12.42) -- (0,-8.53)
     -- (-2.02,-12.42) -- (-6.98,-12.42) -- (-2.56,-3.8) -- cycle;
 
-  % X 下方独立竖线：与其他部分均不相连，上下两头尖
+  % separate tapered stem below the X
   \fill[white]
     (0,-10.6) -- (0.32,-11.2) -- (0.32,-15.85)
     -- (0,-16.65) -- (-0.32,-15.85) -- (-0.32,-11.2) -- cycle;
 
-  % 上方玫瑰花瓣轮廓：左右尖耳外翘、下方颈部内收、花腹外鼓、底部圆润
+  % rose (book) outline above
   \def\zxswbookpath{%
     (0,14.25)
     .. controls (-0.9,14.3) and (-1.75,14.52) .. (-2.6,14.95)
@@ -70,13 +70,13 @@
     .. controls (1.75,14.52) and (0.9,14.3) .. (0,14.25) -- cycle}
   \fill[white] \zxswbookpath;
 
-  % 书底垂下的书签舌，伸入 X 顶部 V 口上方
+  % bookmark tongue hanging into the notch of the X
   \fill[white]
     (-1.0,6.42) -- (1.0,6.42) -- (0.5,4.3) -- (0.4,3.11)
     .. controls (0.35,2.91) and (-0.35,2.91) .. (-0.4,3.11)
     -- (-0.5,4.3) -- cycle;
 
-  % 书内交叉镂空线：裁剪在书形内，与顶部谷口自然融合
+  % crossed lines clipped to the book shape
   \begin{scope}
     \clip \zxswbookpath;
     \draw[black,line width=0.88mm,line cap=butt]
@@ -84,7 +84,7 @@
       (1.99,15.51) -- (-1.99,12.55);
   \end{scope}
 
-  % 顶部悬浮小菱形饰
+  % small floating diamond on top
   \fill[white] (0,18.0) -- (1.69,16.14) -- (0,14.83) -- (-1.69,16.14) -- cycle;
 \end{tikzpicture}
 \end{document}

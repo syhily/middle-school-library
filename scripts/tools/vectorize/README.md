@@ -4,8 +4,8 @@ This toolkit converts the scanned figure slots in `books/<id>/tex/` into pure-ve
 
 ## How integration works
 
-- `styles/zxsw.sty` defines `\zxswfiggraphic{width}{path}`. When a path argument in `\zxswfig`, `\zxswfigpair`, `\zxswfigtriple`, `\zxswwrapr` or `\zxswwrapl` is extensionless (for example `tikz/part_01_s000`) and `<path>.tex` exists, the figure is typeset directly as scaled TikZ via `\resizebox`; otherwise it falls back to `\includegraphics[width=...]{<path>}`.
-- `scripts/build_book.py` symlinks `books/<id>/tikz` into `build/<id>/tikz` before compiling, so `\input` inside TikZ figures resolves per book in isolated build directories.
+- `template/zxsw.sty` defines `\zxswfiggraphic{width}{path}`. When a path argument in `\zxswfig`, `\zxswfigpair`, `\zxswfigtriple`, `\zxswwrapr` or `\zxswwrapl` is extensionless (for example `tikz/part_01_s000`) and `<path>.tex` exists, the figure is typeset directly as scaled TikZ via `\resizebox`; otherwise it falls back to `\includegraphics[width=...]{<path>}`.
+- `scripts/build/build_book.py` symlinks `books/<id>/tikz` into `build/<id>/tikz` before compiling, so `\input` inside TikZ figures resolves per book in isolated build directories.
 - Unconverted slots can safely keep their original raster `figures/*.png` path. Original raster figure files in `books/<id>/figures/` are kept untouched for provenance.
 
 ## Files
@@ -30,7 +30,7 @@ Recreate an environment if needed:
 
 ```bash
 python3 -m venv .venv-vectorize
-.venv-vectorize/bin/pip install -r scripts/vectorize/requirements.txt
+.venv-vectorize/bin/pip install -r scripts/tools/vectorize/requirements.txt
 # brew install potrace tesseract   # macOS; apt equivalents on Linux
 ```
 
@@ -42,20 +42,20 @@ python3 -m venv .venv-vectorize
 PY=.venv-vectorize/bin/python   # or an existing venv with requirements installed
 
 # 1. Raster batch conversion (convert only slots without an existing .tex; never overwrites manual edits)
-$PY scripts/vectorize/raster_to_tikz.py <id> --workers 3 --only-missing
+$PY scripts/tools/vectorize/raster_to_tikz.py <id> --workers 3 --only-missing
 
 # Re-run specific slots with different settings without touching manual edits elsewhere:
-$PY scripts/vectorize/raster_to_tikz.py <id> --slots-file flagged_ids.txt --no-ocr
+$PY scripts/tools/vectorize/raster_to_tikz.py <id> --slots-file flagged_ids.txt --no-ocr
 
 # 2. Side-by-side visual review sheets (4, 6 or 9 pairs per landscape page)
-$PY scripts/vectorize/preview.py <id> --per-page 9 --dpi 100
-$PY scripts/vectorize/preview.py <id> --per-page 4 --slots-file fixed_ids.txt --out-dir build/vec_work/<id>/preview_fixed
+$PY scripts/tools/vectorize/preview.py <id> --per-page 9 --dpi 100
+$PY scripts/tools/vectorize/preview.py <id> --per-page 4 --slots-file fixed_ids.txt --out-dir build/vec_work/<id>/preview_fixed
 
 # 3. Rewrite figure path arguments in part_*.tex for slots that now have a .tex file
-python3 scripts/vectorize/apply_refs.py <id>
+python3 scripts/tools/vectorize/apply_refs.py <id>
 
 # 4. Full 3-pass book build verification
-python3 scripts/build_book.py <id>
+python3 scripts/build/build_book.py <id>
 ```
 
 TikZ conventions: every `.tex` is a standalone `\begin{tikzpicture}[x=...,y=...]...\end{tikzpicture}` (plus unique prefixed `\definecolor` definitions above it if custom colors are needed); connect polygon vertices with explicit `--`; math labels use `$...$` (`$\alpha$` etc.) and Chinese labels are plain CJK text in node braces.

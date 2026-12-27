@@ -2,7 +2,7 @@
 """Merge per-book LaTeX parts and compile a complete book PDF with XeLaTeX.
 
 Usage:
-  python3 scripts/build_book.py 01 [--passes 3] [--no-compress] [--jobs N] [--no-figcache]
+  python3 scripts/build/build_book.py 01 [--passes 3] [--no-compress] [--jobs N] [--no-figcache]
 
 Dependencies: Python 3.9+ (standard library only) and TeX Live with xelatex.
 Optional: Ghostscript (`gs`) for compressing embedded grayscale images.
@@ -21,7 +21,7 @@ from pathlib import Path
 
 from figcache import collect_figure_refs, ensure_figure_cache, write_figure_map
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 END_SENTENCE_PUNCT = "。！？!?；;：:”’」』）)】》…"
@@ -559,7 +559,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
     (bbuild / "merged_body.tex").write_text(merged_text, encoding="utf-8")
 
     for fname in ("zxsw.sty", "zxsw_logo.pdf"):
-        shutil.copy2(ROOT / "styles" / fname, bbuild / fname)
+        shutil.copy2(ROOT / "template" / fname, bbuild / fname)
 
     fig_link = bbuild / "figures"
     if fig_link.is_symlink() or fig_link.exists():

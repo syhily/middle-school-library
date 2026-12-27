@@ -2,7 +2,7 @@
 """Standalone side-by-side preview for semantic TikZ rework tasks (no shared manifest or build dir needed).
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/vectorize/rework_preview.py \
+  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/rework_preview.py \
       --slots-json path/to/slots.json --out-dir build/vec_work/rework/<task>/prev --per-page 6 --dpi 100
 
 slots.json: list of objects with keys:
@@ -25,7 +25,7 @@ from pathlib import Path
 import fitz
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def esc_tex(s):
@@ -75,9 +75,9 @@ def main():
         link.symlink_to(Path(it["tex_file"]))
     if (ROOT / "fonts").exists():
         (cbuild / "fonts").symlink_to(ROOT / "fonts", target_is_directory=True)
-    shutil.copy2(ROOT / "styles" / "zxsw.sty", cbuild / "zxsw.sty")
-    if (ROOT / "styles" / "zxsw_logo.pdf").exists():
-        shutil.copy2(ROOT / "styles" / "zxsw_logo.pdf", cbuild / "zxsw_logo.pdf")
+    shutil.copy2(ROOT / "template" / "zxsw.sty", cbuild / "zxsw.sty")
+    if (ROOT / "template" / "zxsw_logo.pdf").exists():
+        shutil.copy2(ROOT / "template" / "zxsw_logo.pdf", cbuild / "zxsw_logo.pdf")
 
     pp = args.per_page
     cols = {2: 2, 4: 2, 6: 3, 9: 3}[pp]

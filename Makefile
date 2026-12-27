@@ -16,7 +16,7 @@ BUILD_FLAGS := --passes $(PASSES) --jobs $(JOBS) $(if $(filter 0,$(COMPRESS)),--
 all: $(BOOK_IDS)
 
 $(BOOK_IDS):
-	@$(PYTHON) scripts/build_book.py $@ $(BUILD_FLAGS)
+	@$(PYTHON) scripts/build/build_book.py $@ $(BUILD_FLAGS)
 
 1: 01
 2: 02
@@ -35,7 +35,7 @@ clean:
 	rm -rf build output
 
 review:
-	@$(PYTHON) scripts/review/server.py --port $(PORT) $(if $(NO_BROWSER),--no-browser,)
+	@$(PYTHON) scripts/tools/review/server.py --port $(PORT) $(if $(NO_BROWSER),--no-browser,)
 
 help:
 	@echo "Usage (books numbered 01-48 in catalog order, then remaining books; see CATALOG.md):"

@@ -1,22 +1,23 @@
 # OCR and Swarm Proofreading Pipeline Archive
 
-This directory archives the OCR, page-planning, figure-cropping, and parallel swarm proofreading scripts and guidelines used to produce `books/<id>/tex/` and `books/<id>/figures/` from the scanned source PDFs.
-
-They were preserved from the retired `retypeset/` working directory before it was removed.
+This directory archives the OCR, reference-building, task-planning, figure-cropping and parallel swarm proofreading scripts and guide that produced `books/<id>/tex/` and `books/<id>/figures/` from the scanned source PDFs. They were preserved from the retired `retypeset/` working directory before it was removed.
 
 ## Contents
 
-- `scripts/` — 18 Python scripts from the original pipeline:
-  - Page rendering and local/cloud OCR: `render_pages.py`, `local_ocr.py` (OpenVINO RapidOCR PP-OCRv6 + RapidLayout), `cloud_ocr.py` (MinerU pipeline / VLM), `run_ocr.py`, `plan_chunks.py`, `prep_book.py`, `prep_unified.py`.
-  - Task planning and swarm dispatch bookkeeping: `master_plan.py`, `plan_tasks.py`, `claim_tasks.py`, `collect_ready.py`, `merge_done.py`.
-  - Part verification, figure cropping, compression and build helpers: `check_part.py`, `crop_fig.py`, `compress_pdf.py`, `build_book.py` (the earlier pipeline version; the maintained production builder is `../scripts/build_book.py`), plus model/timer helpers `run_2350_timer.py`, `switch_subagent_model.py`.
-- `SWARM_GUIDE.md` and `SWARM_GUIDE_V2.md` — the proofreading guidelines given to parallel swarm agents (LaTeX conventions, formula/equation numbering rules, footnote and figure restoration rules, cross-checking against page images).
+`scripts/`, in pipeline order:
+
+- Page rendering and OCR: `render_pages.py` (120-DPI page images), `run_ocr.py` (MinerU cloud OCR in pipeline and vlm modes, with resume and merge), `cloud_ocr.py` (MinerU re-run for missing chunks), `local_ocr.py` (local OpenVINO RapidOCR PP-OCRv6 + RapidLayout, enhanced figure crops and hi-res page images).
+- Reference building: `prep_book.py` (crops the figures located by the cloud OCR into `figures/`), `prep_unified.py` (per-page reference `work/dual_pages.md` combining every OCR source).
+- Task planning and dispatch: `plan_tasks.py` (page-range tasks with per-part reference and section plan), `master_plan.py` (final part manifests and a queue of uncovered page ranges), `claim_tasks.py` (atomic task claims for swarm dispatch).
+- Agent tools: `check_part.py` (compiles one fragment in isolation and renders previews), `crop_fig.py` (re-crops a figure).
+
+`SWARM_GUIDE.md` — the guide given to every proofreading sub-agent: iron rules, materials, proofreading standard, LaTeX conventions, `part_00` front matter, test compilation and report format.
 
 ## Usage note
 
-These are archived provenance/reference scripts. Several of them reference the original workspace directory layout (`retypeset/books/<old_scan_id>/...`, `retypeset/ocr/...`, `retypeset/toolchain/venv`, and third-party packages such as `rapidocr`, `rapid_layout`, `cv2`, `openvino`, `pymupdf`). They are **not** part of the standard book build.
+These are archived provenance/reference scripts. They reference the original workspace directory layout (`retypeset/books/<old_scan_id>/...`, `retypeset/ocr/...`, `retypeset/toolchain/venv`) and third-party packages such as `rapidocr`, `rapid_layout`, `cv2`, `openvino` and `pymupdf`. They are **not** part of the standard book build.
 
-To build the re-typeset PDFs from the checked-in LaTeX sources, use the repository root `Makefile` and `scripts/build_book.py` (standard-library Python 3 + `xelatex` + `gs`).
+To build the re-typeset PDFs from the checked-in LaTeX sources, use the repository root `Makefile` and `scripts/build/build_book.py` (standard-library Python 3 + `xelatex` + `gs`).
 
 ## Per-book source provenance
 

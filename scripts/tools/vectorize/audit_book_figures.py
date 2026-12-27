@@ -6,7 +6,7 @@ so \zxswfig / \zxswfigpair / \zxswfigtriple render at the exact same physical wi
 size and TikZ scale as inside output/<bid>.pdf.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/vectorize/audit_book_figures.py <bid> \
+  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/audit_book_figures.py <bid> \
       --out-dir build/vec_work/book_audit/<bid>/figs --per-page 2 --dpi 160
 
 Outputs out_dir/sheet_XXX.jpg and sheets_index.json, and reports missing_chars and any compile errors.
@@ -24,7 +24,7 @@ from pathlib import Path
 import fitz
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 TEXTWIDTH_MM = 102.0
 
 
@@ -275,9 +275,9 @@ def main():
     if (ROOT / 'books' / bid / 'figures').exists():
         (cbuild / 'figures').symlink_to(ROOT / 'books' / bid / 'figures', target_is_directory=True)
     (cbuild / 'fonts').symlink_to(ROOT / 'fonts', target_is_directory=True)
-    shutil.copy2(ROOT / 'styles' / 'zxsw.sty', cbuild / 'zxsw.sty')
-    if (ROOT / 'styles' / 'zxsw_logo.pdf').exists():
-        shutil.copy2(ROOT / 'styles' / 'zxsw_logo.pdf', cbuild / 'zxsw_logo.pdf')
+    shutil.copy2(ROOT / 'template' / 'zxsw.sty', cbuild / 'zxsw.sty')
+    if (ROOT / 'template' / 'zxsw_logo.pdf').exists():
+        shutil.copy2(ROOT / 'template' / 'zxsw_logo.pdf', cbuild / 'zxsw_logo.pdf')
 
     doc_tex = (
         '\\documentclass[UTF8,fontset=none]{ctexart}\n'

@@ -2,7 +2,7 @@
 """Render side-by-side comparison sheets (original image left vs TikZ .tex right) for converted slots.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/vectorize/preview.py <bid> [--per-page 9] [--dpi 100] [--out-dir PATH] [--slots-file ids.txt]
+  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/preview.py <bid> [--per-page 9] [--dpi 100] [--out-dir PATH] [--slots-file ids.txt]
 
 Previews slots that have BOTH an existing .tex file and an existing orig_image in build/vec_work/<bid>/manifest.json.
 Each landscape sheet contains --per-page pairs (4 -> 2x2, 6 -> 3x2, 9 -> 3x3).
@@ -17,7 +17,7 @@ from pathlib import Path
 
 import fitz
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def esc_tex(s):
@@ -59,8 +59,8 @@ def main():
         src = (ROOT / "books" / bid / sub) if sub != "fonts" else (ROOT / "fonts")
         if src.exists():
             (cbuild / sub).symlink_to(src, target_is_directory=True)
-    shutil.copy2(ROOT / "styles" / "zxsw.sty", cbuild / "zxsw.sty")
-    shutil.copy2(ROOT / "styles" / "zxsw_logo.pdf", cbuild / "zxsw_logo.pdf")
+    shutil.copy2(ROOT / "template" / "zxsw.sty", cbuild / "zxsw.sty")
+    shutil.copy2(ROOT / "template" / "zxsw_logo.pdf", cbuild / "zxsw_logo.pdf")
 
     pp = args.per_page
     cols = {4: 2, 6: 3, 9: 3}[pp]

@@ -1,5 +1,5 @@
-% zxsw.sty — 《中学生文库》重排版统一版式宏包
-% 用法：\documentclass[twoside,openany,fontset=none,UTF8]{ctexart} \usepackage{zxsw}
+% zxsw.sty — shared layout package of the 《中学生文库》 re-typeset series.
+% Usage: \documentclass[twoside,openany,fontset=none,UTF8]{ctexart} \usepackage{zxsw}
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{zxsw}[2026/12/27 v1.3 Middle School Library retypeset style]
 
@@ -30,7 +30,7 @@
 \RequirePackage{needspace}
 \RequirePackage{hyperref}
 
-% ---------------- 颜色 ----------------
+% ---- Colors ----
 \definecolor{zxswblue}{HTML}{18487A}
 \definecolor{zxswgray}{HTML}{5F646E}
 \definecolor{zxswrule}{HTML}{BFC1C5}
@@ -39,7 +39,7 @@
 \definecolor{coverdark}{HTML}{304139}
 \definecolor{covercream}{HTML}{FDFEF4}
 
-% ---------------- 字体 ----------------
+% ---- Fonts ----
 \providecommand{\zxswfontdir}{./fonts/}
 \IfFileExists{./fonts/MiSans-Regular.ttf}{\renewcommand{\zxswfontdir}{./fonts/}}{\renewcommand{\zxswfontdir}{../../fonts/}}
 
@@ -56,6 +56,7 @@
 \newcommand{\zxswcirclednum}[1]{\ensuremath{\text{\kern0.1em\tikz[baseline=(char.base)]\node[circle,draw,line width=0.42pt,inner sep=0pt,minimum size=1.02em,font=\normalfont\fontsize{6.1pt}{6.1pt}\selectfont] (char) {#1};\kern0.1em}}}
 
 
+% Unicode symbols and Greek letters in math mode; ⑪–⑳ are missing from OPPO Serif and drawn with TikZ.
 \newunicodechar{①}{\ensuremath{\text{\zxswsymfont ①}}}
 \newunicodechar{②}{\ensuremath{\text{\zxswsymfont ②}}}
 \newunicodechar{③}{\ensuremath{\text{\zxswsymfont ③}}}
@@ -119,13 +120,11 @@
 \newunicodechar{Δ}{\ensuremath{\Delta}}
 \newunicodechar{Ω}{\ensuremath{\Omega}}
 
-% ---------------- 中文标点禁则 ----------------
-% xeCJK 把省略号“……”和破折号“——”列为“长标点”(LongPunct)，默认允许在它们前后断行，
-% 会排出下一行以“”、”或“……”开头的版面。下面覆盖 xeCJK 的三个断行判定宏，只收紧断行、
-% 不动字距（相邻标点间仍用原来不压缩的 bound_kern，kern/glue 数值与默认完全一致）：
-%   1. 相邻标点之间，只要后者是收尾标点（”、，。等）就禁止断行；
-%   2. 收尾标点（含长标点）之前一律禁止断行，使“……”“——”不出现在行首。
-% 依赖 xeCJK 内部宏名（TeX Live 2026 验证），升级 TeX Live 后若有异常先检查此处。
+% ---- CJK punctuation line breaking ----
+% xeCJK treats "……" and "——" as long punctuation and allows breaks around them, which can
+% start a line with a closing mark. The overrides below only forbid breaks (before any closing
+% punctuation, and between adjacent punctuation); kern and glue values stay as xeCJK sets them.
+% They rely on xeCJK internals (checked with TeX Live 2026).
 \ExplSyntaxOn
 \cs_new_protected:Npn \zxsw@punct@nobreak@bound@kern:NN #1#2
   {
@@ -184,7 +183,7 @@
   }
 \ExplSyntaxOff
 
-% 旧数学符号兼容（老书用 tg/ctg/sh/ch/th 等）
+% Legacy notation of the original books (tg, ctg, sh, ch, th, ...)
 \providecommand{\tg}{\mathop{\mathrm{tg}}\nolimits}
 \providecommand{\ctg}{\mathop{\mathrm{ctg}}\nolimits}
 \providecommand{\sh}{\mathop{\mathrm{sh}}\nolimits}
@@ -193,7 +192,7 @@
 \providecommand{\arctg}{\mathop{\mathrm{arctg}}\nolimits}
 \providecommand{\arcctg}{\mathop{\mathrm{arcctg}}\nolimits}
 
-% ---------------- 页面几何（统一开本 130mm x 184mm）----------------
+% ---- Page geometry (130 mm x 184 mm) ----
 \geometry{
   paperwidth=130mm, paperheight=184mm,
   left=14mm, right=14mm, top=15.5mm, bottom=18.5mm,
@@ -202,14 +201,9 @@
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0pt}
 \setlength{\emergencystretch}{1.5em}
-% 行距与公式上下间距保留少量可伸缩量：\flushbottom 下页面缺高时（如整段公式块
-% 被整体挪到下页），不足量会均匀分摊到全页行距与展示公式间距上，而不是全部堆进
-% 公式上下，形成"解"与大段空白相间的空洞（Underfull \vbox badness 10000）。
-% 拉伸量按"满页 26 行 × 3.5bp ≈ 9mm + 公式间距"设计，正常页不受影响。
-% 页面填充策略：raggedbottom。本书含大量整段不拆的多行公式块（aligned/zxswmathblock），
-% 放不进本页剩余空间时整块移至下页，本页必然缺高；flushbottom 会把缺高全部压进
-% 页面可伸缩胶（公式上下间距、行距），形成"解"与公式间 2~3cm 的大片空洞。
-% raggedbottom 让缺高落到页底（视觉上等同章节结束的自然留白），正文行距保持不变。
+% Multi-line display blocks (aligned, zxswmathblock) move to the next page as a whole and leave
+% a page short; \raggedbottom puts that shortfall at the bottom of the page instead of stretching
+% every line and display skip. The stretch values below only matter under \flushbottom.
 \raggedbottom
 \AtBeginDocument{\fontsize{9.46bp}{16.32bp}\selectfont
   \baselineskip=16.32bp plus 3.5bp minus 1bp\relax
@@ -219,13 +213,13 @@
   \belowdisplayshortskip=3bp plus 2bp\relax
 }
 
-% ---------------- 页眉页脚 ----------------
+% ---- Running heads and feet ----
 \newcommand{\zxswbooktitle}{中学生文库}
 \providecommand{\zxswauthor}{}
 \providecommand{\zxswpublisher}{上海教育出版社}
 \hypersetup{unicode=true,colorlinks=false,pdfborder={0 0 0},bookmarksnumbered=true,hyperfootnotes=false}
 
-% 奇数页：左=节标题，右=书名；偶数页：左=书名，右=节标题
+% Odd pages: section | title; even pages: title | section.
 \fancypagestyle{zxswbody}{%
   \fancyhf{}%
   \renewcommand{\headrulewidth}{0.4pt}%
@@ -248,7 +242,7 @@
 }
 \pagestyle{zxswplain}
 
-% ---------------- 标题与标准目录 ----------------
+% ---- Headings and table of contents ----
 \newif\ifzxswautotoc \zxswautotocfalse
 \newcommand{\zxsw@tocentry}[3]{%
   \vskip 1.5bp plus 0.5bp\relax
@@ -276,8 +270,8 @@
 \makeatother
 \pdfstringdefDisableCommands{\def\quad{ }}
 
-% 带星号变体：\zxswsec*{...} 等不写入目录（用于练习题页等不应出现在目录中的标题）。
-% \zxswsub*{...} 则相反：普通 \zxswsub 不进目录，\zxswsub* 额外登记为目录二级条目。
+% Starred \zxswsec*, \zxswfrontsec* and \zxswchapter* stay out of the TOC. For \zxswsub it is
+% the reverse: only the starred form adds a second-level TOC entry.
 \NewDocumentCommand{\zxswsec}{s m}{%
   \par\addvspace{21bp plus 4bp}%
   \phantomsection
@@ -303,7 +297,6 @@
   \markboth{#2}{#2}%
 }
 \newlength{\zxswsubneed}
-% \zxswsub*{...}：标题进目录（二级缩进条目）；普通 \zxswsub 只作版内小标题
 \NewDocumentCommand{\zxswsub}{s m}{%
   \par\addvspace{10bp plus 2bp}%
   \IfBooleanTF{#1}{\phantomsection\ifzxswautotoc\addcontentsline{toc}{zxswsub}{#2}\fi}{}%
@@ -312,9 +305,8 @@
 }
 \makeatother
 
-% ---------------- 封面辅助宏（供负责封面的子代理自行设计 TikZ 封面）----------------
-% 子代理可在 part_00.tex 里写自己的封面代码，也可调用以下任意一个：
-% 1) \makezxswcover{书名}{作者}{出版社} —— 简洁标准封面
+% ---- Covers, title page, copyright page ----
+% \makezxswcover{title}{author}{publisher}: plain cover
 \newcommand{\makezxswcover}[3]{%
   \begin{titlepage}
   \thispagestyle{empty}%
@@ -330,8 +322,8 @@
   \end{center}
   \end{titlepage}%
 }
-% 2) \makezxswartcover{书名}{作者}{出版社}{TikZ图案代码（单位 bp，画布宽 368.5、高 521.57）}
-%    TikZ图案代码在灰绿背景上绘制，原点在左下角
+% \makezxswartcover{title}{author}{publisher}{tikz}: the TikZ code is drawn in bp over the
+% background with the origin at the bottom-left corner (canvas 368.5 x 521.57).
 \newcommand{\makezxswartcover}[4]{%
   \begin{titlepage}
   \thispagestyle{empty}%
@@ -358,7 +350,7 @@
   \end{center}
   \end{titlepage}%
 }
-% 3) \makezxswtitlepage{书名}{作者}{出版社} —— 扉页（对齐打版：丛书徽标 + 居中偏右标题区）
+% \makezxswtitlepage{title}{author}{publisher}: title page with the series emblem
 \providecommand{\zxswlogofile}{zxsw_logo.pdf}
 \newcommand{\makezxswtitlepage}[3]{%
   \clearpage
@@ -448,10 +440,8 @@
 \setlength{\footnotesep}{11bp}
 \setlength{\skip\footins}{8bp plus 2bp}
 
-% ---------------- 脚注编号：全丛书统一实心黑圈白字，每页重新编号 ----------------
-% 编号样式：黑色实心圆、白色镂空数字（正文内为上标小圈，页底圈码落在基线上）。
-% 编号规则：每页单独起编（本页第 1 条为 1），前后页按页序衔接。
-% hyperfootnotes=false：每页重编号会使脚注锚点跨页重名，而这些书不使用脚注内链，关闭之。
+% ---- Footnotes: black circle with a white number, numbered from 1 on every page ----
+% Per-page numbering repeats anchor names across pages, hence hyperfootnotes=false above.
 \RequirePackage[perpage,bottom]{footmisc}
 \protected\def\zxswfootcircnum#1{%
   \ensuremath{\text{\kern0.05em
@@ -460,13 +450,13 @@
   \kern0.05em}}%
 }
 \renewcommand{\thefootnote}{\zxswfootcircnum{\arabic{footnote}}}
-% 页底标记不加上标（旧书圈码站在基线上）；悬挂缩进几何沿用默认 1.8em
+% The mark in the note block sits on the baseline instead of being raised.
 \makeatletter
 \long\def\@makefntext#1{\parindent 1em\noindent
   \hb@xt@1.8em{\hss\@thefnmark}#1}
 \makeatother
 
-% 连续推理/多行算式紧凑块：在 \[...\] 内使用，整块不拆、行距紧凑
+% zxswmathblock: unbreakable, tightly set multi-line block for use inside \[...\]
 \newenvironment{zxswmathblock}[1][l]{%
   \begingroup
   \fontsize{9.5bp}{13.5bp}\selectfont
@@ -478,7 +468,7 @@
   \endgroup
 }
 
-% ---------------- 大括号分组排版宏 ----------------
+% ---- Brace layouts ----
 \tikzset{zxswbrace/.style={decorate,decoration={brace,amplitude=2.2mm,mirror},line width=0.75pt}}
 
 \newenvironment{zxswgroup}{%
@@ -504,8 +494,7 @@
   \end{tikzpicture}%
 }
 
-% 方程组/解组：TikZ 左花括号 + 等号对齐多行式（可带右侧编号）
-% 用法：\zxswcases{<左端> & <=右端> \quad... & <编号>\\ ...}，编号列可省略
+% \zxswcases{lhs & rhs & (number)\\ ...}: left brace and aligned columns; the number column is optional.
 \newcommand{\zxswcases}[1]{%
   \begin{tikzpicture}[baseline=(zxswcb.base),line width=0.75pt]
     \node[anchor=west,inner sep=0pt,outer sep=0pt] (zxswcb) at (0,0) {%
@@ -534,7 +523,7 @@
   \endgroup
 }
 
-% 三段论的格结构图：#1 #2 大前提左、右项；#3 #4 小前提左、右项；#5 中项连接线命令
+% \zxswgestruct: syllogism figure diagram; #1/#2 major premise terms, #3/#4 minor premise terms, #5 middle-term connectors.
 \newcommand{\zxswgestruct}[5]{%
   \begin{tikzpicture}[x=1mm,y=1mm,line width=0.6pt,baseline=(L2)]
     \node[inner sep=0.8pt] (L1) at (0,0) {$#1$};
@@ -551,29 +540,25 @@
   \end{tikzpicture}%
 }
 
-% ---------------- 插图排版宏 ----------------
-% #1 = 目标宽度（长度表达式），#2 = 图片路径（不含扩展名的 tikz/xxx 或直接图片路径）
-% 若存在 #2.tex（TikZ 矢量图文件）：优先使用 build_book.py 预渲染的缓存 PDF（由 build/<id>/zxswfigmap.tex 中的
-% \zxswfigcachemap 登记 PDF 与渲染时量得的图片盒子尺寸，见图缓存 scripts/figcache.py）；没有缓存时直接排入 TikZ。
-% 若不存在 #2.tex 则回退为 \includegraphics。
-% 两条路径的盒子尺寸逐 sp 一致，现有分页不变：
-%   * \input 会在文件末尾 \end{tikzpicture} 之后留下一个字间空格（文件末尾换行），\resizebox 把它计入自然宽度，
-%     图实际按 #1*w/(w+字间空格) 缩放（约小 1%）。缓存分支补上同一个空格。
-%   * 缓存 PDF 的页框只有 0.01bp 精度，不能作为盒子尺寸；\zxswfigcached 把盒子宽高深覆写为渲染时记录的精确值。
-%   * 图文件均为单张 tikzpicture 且不设 baseline，深度为 0。
+% ---- Figures ----
+% \zxswfiggraphic{width}{path}: inputs <path>.tex (TikZ) if it exists, else \includegraphics.
+% TikZ figures come from the PDFs pre-rendered by scripts/build/figcache.py (registered in
+% build/<id>/zxswfigmap.tex) and fall back to in-place typesetting. Both branches give the
+% same box: the cached one re-adds the interword space that \input leaves after the
+% tikzpicture (about 1% of the width) and overrides the box with the exact dimensions recorded
+% at render time, since the PDF page box is only accurate to 0.01bp.
 \newsavebox{\zxswfigbox}
-% 调用处的 \baselineskip 决定多行节点的行距：正文中是正文行距；minipage/parbox 内（\zxswfigpair、\zxswfigtriple、
-% 环绕与并排宏、手工 minipage）会被 \@parboxrestore 重置为 \normalbaselineskip。缓存对两种行距各渲染一页，
-% 按当前 \baselineskip 选页；其他行距（如 \small 分组内）退回现场渲染。
+% \baselineskip at the call site sets the line spacing of multi-line TikZ nodes: body text, or
+% \normalbaselineskip inside a minipage/parbox. The cache holds one page per variant (|b, |p);
+% any other spacing falls back to in-place typesetting.
 \AtBeginDocument{\edef\zxswbodybs{\the\dimexpr\baselineskip\relax}}
-% #1 缓存键（源路径|b 或 源路径|p） #2 缓存 PDF #3 页号 #4#5#6 图片盒子宽/高/深（sp）
+% \zxswfigcachemap{key}{pdf}{page}{width}{height}{depth} in sp; key = source path + |b or |p
 \newcommand{\zxswfigcachemap}[6]{%
   \expandafter\gdef\csname zxsw@figmap@#1\endcsname{#2}%
   \expandafter\gdef\csname zxsw@figpage@#1\endcsname{#3}%
   \expandafter\gdef\csname zxsw@figwd@#1\endcsname{#4}%
   \expandafter\gdef\csname zxsw@fight@#1\endcsname{#5}%
   \expandafter\gdef\csname zxsw@figdp@#1\endcsname{#6}}
-% #1 = 缓存键，#2 = 目标宽度
 \newcommand{\zxswfigcached}[2]{%
   \setbox\zxswfigbox=\hbox{\includegraphics[page=\csname zxsw@figpage@#1\endcsname]{\csname zxsw@figmap@#1\endcsname}}%
   \wd\zxswfigbox=\csname zxsw@figwd@#1\endcsname sp\relax
@@ -598,8 +583,8 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 可选首参 [w] 为每幅图的宽度比例（默认 0.47）。
-% 图宽在进入 minipage 前冻结：minipage 内 \linewidth 已变为 minipage 自身宽度，直接用 #1\linewidth 会双重缩放。
+% \zxswfigpair[w]{a}{caption}{b}{caption}: w is each figure's share of \linewidth (default 0.47),
+% frozen before entering the minipages, where \linewidth is already the minipage width.
 \newcommand{\zxswfigpair}[5][0.47]{%
   \par\addvspace{6bp plus 2bp}%
   \edef\zxsw@pairfigw{\the\dimexpr#1\linewidth\relax}%
@@ -611,7 +596,7 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 上下叠放的双图（每幅按各自宽度居中，标签字号可与单图一致）
+% \zxswfigstack: two figures one above the other.
 \newcommand{\zxswfigstack}[6]{%
   \par\addvspace{6bp plus 2bp}%
   \begin{center}
@@ -629,16 +614,13 @@
   \end{center}
   \addvspace{4bp plus 2bp}%
 }
-% 注意：wrapfigure 需放在长段落（≥5 行文字）的最前面。
-% 【环绕行数的两种算法】
-%  (1) 精确算法（丛书默认，\zxswsafemathon 在 \AtBeginDocument 中全局开启）：公式行已被
-%      改造成普通行（见下节），每行高度 ≥ 行距，窄行数 = ceil((图高 + 1 或 2 × intextsep + 8bp) / 行距)，
-%      图在页顶时 wrapfig 不下沉 intextsep，只加一份；图在页中时加两份。
-%  (2) 旧算法（单本书在 part_00.tex 顶部调用 \zxswwraplegacy 退回）：窄行数按 0.62 倍行距折算
-%      （预留约 1.6 倍图高的窄行区），公式行仍沿用安全化形态，仅环绕估算与 \clubpenalty 退回旧值。
-% 两种算法共用同一守卫：当前页剩余高度放不下“图高 + 3 行”时，先 \pagebreak
-% 把锚点段连同图推到新页顶（图始终与正文同页环绕，不漂浮、不穿图）。
-% 可选首参 [n] 仍可逐图追加预留行数，正常情况下无需使用。
+% ---- Wrapped figures ----
+% \zxswwrapr[n]{w}{file}{caption} / \zxswwrapl: place at the start of a paragraph of at least
+% five lines. Narrow lines = ceil((figure height + intextsep, twice in mid-page, + 8bp) /
+% baselineskip); this holds because \zxswsafemathon (below) makes every display an ordinary
+% line. \zxswwraplegacy switches a book back to the older estimate of 0.62 baselineskip per
+% narrow line. Both share a guard: when "figure + 3 lines" do not fit on the page, break first
+% so the figure stays with its paragraph. The optional [n] adds reserved lines.
 \newsavebox{\zxswwrapbox}
 \newlength{\zxswwrapbs}
 \newlength{\zxswwrapsep}
@@ -650,7 +632,7 @@
 \newif\ifzxswwrapprecise
 \newif\ifzxswwraptop
 \newif\ifzxswwrapbreak
-% #1 追加行数，#2 宽度比例，#3 图文件，#4 题注，#5 边（l/r）
+% #1 extra lines, #2 width fraction, #3 file, #4 caption, #5 side (l/r)
 \newcommand{\zxswwrapcommon}[5]{%
   \sbox\zxswwrapbox{\parbox[t]{#2\linewidth}{\centering
     \zxswfiggraphic{\linewidth}{#3}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #4}}}%
@@ -690,20 +672,19 @@
 \newcommand{\zxswwrapr}[4][0]{\zxswwrapcommon{#1}{#2}{#3}{#4}{r}}
 \newcommand{\zxswwrapl}[4][0]{\zxswwrapcommon{#1}{#2}{#3}{#4}{l}}
 
-% ---------------- 图 + 并排文字块（确定性版式，不依赖 wrapfig）----------------
-% \zxswblockr{宽}{文件}{题注}{文字} / \zxswblockl：图与旁边的一小段文字顶对齐、作为一个
-% 不可分割的整体；文字块以句子为界（不含过宽的公式），其余内容在块下方通栏。
-% 机制上不存在按行数估算，因此不可能重叠或穿图；块放不下时整体换页。
-% 块后接续的段落需在源文件里用 \noindent 开头（见 03 的用法）。
+% ---- Figure beside a short text block (deterministic, no wrapfig) ----
+% \zxswblockr{w}{file}{caption}{text} / \zxswblockl: figure and text, top-aligned, as one
+% unbreakable unit; text that does not fit beside the figure continues below. Keep the text to
+% a few sentences without wide formulas, and start any paragraph that continues after the block
+% with \noindent.
 \newlength{\zxswblockfigw}
 \newcommand{\zxswblockfig}[3]{%
-  % 先在外层冻结图宽：进入 minipage 后 \linewidth 已变为 minipage 自身宽度
   \setlength{\zxswblockfigw}{\dimexpr#1\linewidth\relax}%
   \begin{minipage}[t]{\dimexpr#1\linewidth+10bp\relax}\vspace{0pt}\centering
     \zxswfiggraphic{\zxswblockfigw}{#2}%
     \ifblank{#3}{}{\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}}%
   \end{minipage}}
-% 节前分页（流水线在 \zxswsec 前插入）：上一节在本页只剩不足 5 行时不另起一页，避免孤页
+% \zxswsecbreak (inserted by the builder before \zxswsec): no page break when fewer than five lines of the previous section are on this page.
 \newcommand{\zxswsecbreak}{%
   \par\penalty-100
   \ifdim\pagetotal<5\baselineskip\else\clearpage\fi}
@@ -720,47 +701,39 @@
 \newcommand{\zxswblockr}[4]{\zxswblock{#1}{#2}{#3}{r}{#4}}
 \newcommand{\zxswblockl}[4]{\zxswblock{#1}{#2}{#3}{l}{#4}}
 
-% ---------------- 公式行安全化：\zxswsafemathon ----------------
-% 把 \[ \] 改造成“居中的普通行”，使环绕图旁的行数与高度一致（精确环绕的前提）。
-%  * 公式整体装进 \hbox（不可在内部折行，过宽时按真实公式报 Overfull），前后各用
-%    \hspace*{\fill} 居中（自动适应当前行宽）；行首、行尾各放一个
-%    宽度为 \hsize 的胶：使“正文 + 公式”同行必然超宽而不可行，而换行处的胶会被
-%    TeX 丢弃，公式因此独占一行且与任何行宽无关；
-%  * 公式前一行末尾加 \hfil：与真实公式一致，该行左对齐、不被两端对齐拉宽；
-%  * 上下各加少量 kern 模拟 \abovedisplayskip / \belowdisplayskip；环绕段内公式按实际
-%    高度折成整数行（见下），使环绕区与图高严格一致；
-%  * 段末公式（后面紧跟 \par）直接以 \par 结束，避免多出一个空行；
-%  * 连续两个公式时，后一个不再加上方 kern；
-%  * 分页保护：公式前一行用 \vadjust{\penalty10000} 封住行间胶，配合
-%    \clubpenalty=10000 消除首行后的 club 节点，“引出行 + 公式”不会被拆开；
-%    公式之后保留 \penalty0，允许在公式后分页（与真实公式相同）。
+% ---- \zxswsafemathon: displays as ordinary lines ----
+% \[ \] become a centred line of their own so that lines beside a wrapped figure can be counted
+% exactly: the formula goes into an unbreakable \hbox, centred with \hspace*{\fill}, with
+% \hsize-wide glue at both ends so that nothing else fits on the line; the preceding line ends
+% with \hfil (left-aligned, as before a real display) and small kerns above and below stand in
+% for the display skips. The line before a display cannot be separated from it
+% (\vadjust{\penalty10000} plus \clubpenalty=10000); a break after the display stays allowed.
 \newif\ifzxswdispconsec
 \newif\ifzxswdispexact
 \newif\ifzxswdispeopar
 \newbox\zxswdispbox
-\newdimen\zxswdispabove   % 公式行上方附加量 x
-\newdimen\zxswdispbelow   % 公式行下方附加量 y
-\newdimen\zxswdispcost    % 临时
-\newdimen\zxswdispprevdp  % 上一行的深度（公式连续时用于精确计算行距）
-\newdimen\zxswdisplastk   % 最后一个幻影行的补偿 kern
-\newdimen\zxswdispslack  % 临时
-\newdimen\zxswdispy      % 公式行下方附加量 y
+\newdimen\zxswdispabove   % slack x added above the display line
+\newdimen\zxswdispbelow   % space below the display line
+\newdimen\zxswdispcost    % scratch
+\newdimen\zxswdispprevdp  % depth of the previous line (for consecutive displays)
+\newdimen\zxswdisplastk   % compensating kern of the last phantom line
+\newdimen\zxswdispslack   % scratch
+\newdimen\zxswdispy       % slack y added below the display line
 \newcount\zxswdispph
 \newcount\zxswdispi
 \let\zxswwfparshape\relax
 \def\zxswdispnext{}
 \def\zxswdisptagtext{}
 \let\zxswamsmathtag\tag
-% \tag{X} 在公式体内出现：记下编号，由 \zxswdispend 贴到行右端（自动加括号）；
-% \tag*{X} 与 amsmath 同义：X 原样贴到行右端，不加括号
+% \tag{X} inside the display: X goes at the right end of the line in parentheses (\tag* without).
 \makeatletter
 \def\zxswdisptag{\@ifstar{\zxswdisptagstar}{\zxswdisptagnostar}}
 \makeatother
 \def\zxswdisptagnostar#1{\gdef\zxswdisptagtext{(#1)}\ignorespaces}
 \def\zxswdisptagstar#1{\gdef\zxswdisptagtext{#1}\ignorespaces}
-% 环绕段内（wrapfig 把 \parshape 换成了 \WF@fudgeparshape）：公式按自然高度折成整数
-% k 行——公式行用零宽支撑盒精确占满 k 行的高度，其后补 k-1 个零高度幻影行（各计 1 行、
-% 高度用 kern 精确抵消），使环绕区高度与图高严格一致。
+% Inside a wrapped paragraph (wrapfig has replaced \parshape by \WF@fudgeparshape) a display
+% is rounded up to k lines: a zero-width strut makes the display line exactly k lines tall and
+% k-1 phantom lines of zero height follow, so the narrow region matches the figure height.
 \newcommand{\zxswdispstart}{%
   \ifx\parshape\zxswwfparshape \zxswdispexacttrue \else \zxswdispexactfalse \fi
   \ifhmode\unskip
@@ -775,24 +748,24 @@
   \hspace*{\fill}\setbox\zxswdispbox\hbox\bgroup\let\tag\zxswdisptag$\displaystyle}
 \newcommand{\zxswdispend}{$\egroup
   \futurelet\zxswdispnext\zxswdispmeasure}
-% 量好公式盒后：先决定上下附加量与幻影行补偿，再输出公式行
+% with the box measured: compute the extra spaces and the phantom compensation, then emit
 \def\zxswdispmeasure{%
   \zxswdispph=0 \zxswdispabove=0pt \zxswdispbelow=0pt \zxswdisplastk=0pt
   \ifzxswdispexact
     \zxswwrapbs=\baselineskip
-    % 上方自然距离 Da0（上一行深度按 2.3bp 或连续公式时保存的深度）
+    % natural distance above, Da0 (previous depth 2.3bp, or the saved depth of a consecutive display)
     \zxswdispcost=\dimexpr\zxswwrapbs-\zxswdispprevdp-\ht\zxswdispbox\relax
     \ifdim\zxswdispcost<1pt \zxswdispcost=1pt \fi
     \advance\zxswdispcost\dimexpr\zxswdispprevdp+\ht\zxswdispbox\relax
-    % 下方自然距离 Db0（下一行按正文行高 7.8bp 计）
+    % natural distance below, Db0 (next text line taken as 7.8bp tall)
     \zxswdispbelow=\dimexpr\zxswwrapbs-\dp\zxswdispbox-7.8bp\relax
     \ifdim\zxswdispbelow<1pt \zxswdispbelow=1pt \fi
     \advance\zxswdispbelow\dimexpr\dp\zxswdispbox+7.8bp\relax
-    % k = ceil((Da0+Db0)/bs)，幻影行数 k-1
+    % k = ceil((Da0+Db0)/bs); phantom lines = k-1
     \zxswdispslack=\dimexpr\zxswdispcost+\zxswdispbelow+\zxswwrapbs-1sp\relax
     \divide\zxswdispslack by \zxswwrapbs
     \zxswdispph=\numexpr\zxswdispslack-1\relax
-    % 凑整差值 = k*bs - Da0 - Db0，分为 x（上）与 y（下）
+    % rounding difference k*bs - Da0 - Db0, split into x (above) and y (below)
     \zxswdispslack=\dimexpr\numexpr\zxswdispph+1\relax\zxswwrapbs-\zxswdispcost-\zxswdispbelow\relax
     \ifx\zxswdispnext\zxswdispstart
       \zxswdispabove=\zxswdispslack \zxswdispy=0pt
@@ -800,7 +773,7 @@
       \zxswdispabove=\dimexpr\zxswdispslack/2\relax
       \zxswdispy=\dimexpr\zxswdispslack-\zxswdispabove\relax
     \fi
-    % 支撑盒附加量：a = max(0, bs-prevdp-ht-1pt) + x
+    % strut addition a = max(0, bs-prevdp-ht-1pt) + x
     \zxswdispslack=\dimexpr\zxswwrapbs-\zxswdispprevdp-\ht\zxswdispbox-1pt\relax
     \ifdim\zxswdispslack<0pt \zxswdispslack=0pt \fi
     \advance\zxswdispslack\zxswdispabove
@@ -809,10 +782,10 @@
     \zxswdispbelow=\dimexpr\zxswwrapbs-\dp\zxswdispbox-7.8bp-1pt\relax
     \ifdim\zxswdispbelow<0pt \zxswdispbelow=0pt \fi
     \advance\zxswdispbelow\zxswdispy
-    % 公式行实际深度 dp'，供连续公式与幻影链使用
+    % actual depth dp' of the display line, used by consecutive displays and the phantom chain
     \zxswdispprevdp=\dimexpr\dp\zxswdispbox+\zxswdispbelow\relax
-    % 幻影链末尾补偿：K = Db + y - bs - (max(bs-dp', 1pt) + dp')，
-    % 其中 Db = max(bs - dp' - 7.8bp, 1pt) + dp' + 7.8bp 是公式行到下一正文行的距离
+    % end compensation of the phantom chain: K = Db + y - bs - (max(bs-dp', 1pt) + dp'), where
+    % Db = max(bs - dp' - 7.8bp, 1pt) + dp' + 7.8bp is the distance to the next text line
     \zxswdisplastk=\dimexpr\zxswwrapbs-\zxswdispprevdp-7.8bp\relax
     \ifdim\zxswdisplastk<1pt \zxswdisplastk=1pt \fi
     \advance\zxswdisplastk\dimexpr\zxswdispprevdp+7.8bp+\zxswdispy\relax
@@ -857,12 +830,11 @@
 \newenvironment{zxswsmalltable}{\par\addvspace{6bp}\centering\fontsize{9bp}{15bp}\selectfont\setlength{\tabcolsep}{3.5pt}}{\par\addvspace{6bp}}
 \newcommand{\zxswemph}[1]{\CJKunderdot{#1}}
 \newcommand{\zxswuline}[1]{\CJKunderline{#1}}
-% 证毕符号：紧随正文、右端对齐，且不得与前文断开。断点在 xeCJK 于全角标点后插入的
-% 弹性胶上，普通的 \nobreak\hfill 拦不住，须用 \xeCJKnobreak 封住后再 \hfill。
+% \zxswqed: QED square flush right, never separated from the preceding text; the break would
+% sit on the glue xeCJK inserts after full-width punctuation, so \xeCJKnobreak is needed.
 \newcommand{\zxswqed}{\xeCJKnobreak\hfill$\square$}
 
-% ---------------- 丛书默认：精确环绕算法 + 公式行安全化 ----------------
-% \zxswwraplegacy：单本书需要退回旧算法时，在该书 part_00.tex 顶部调用
+% ---- Series defaults: exact wrapping and display safety ----
 \AtBeginDocument{\zxswsafemathon}
 \newcommand{\zxswwraplegacy}{\zxswwrapprecisefalse\clubpenalty=150\relax}
 

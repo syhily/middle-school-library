@@ -6,7 +6,7 @@ visually is the reliable way to check that every footnote was recovered in the
 re-typeset; the strip height is chosen to include the footnote band.
 
 Usage:
-    python3 scripts/fn_strips.py BOOK.pdf FIRST_PAGE LAST_PAGE [OUT_DIR]
+    python3 scripts/tools/fn_strips.py BOOK.pdf FIRST_PAGE LAST_PAGE [OUT_DIR]
 
 Writes OUT_DIR/s<p>.jpg strips and OUT_DIR/batch<i>.jpg montages (10 strips
 each). Read the montages and note pages whose strip contains a footnote line.

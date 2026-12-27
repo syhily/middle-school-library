@@ -2,7 +2,7 @@
 """Automated layout checks + side-by-side page rendering for a compiled book PDF.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/vectorize/audit_layout_pages.py <bid> \
+  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/audit_layout_pages.py <bid> \
       --out-dir build/vec_work/book_audit/<bid>/layout --dpi 120
 
 Checks on output/<bid>.pdf:
@@ -24,7 +24,7 @@ from pathlib import Path
 import fitz
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 MM = 72.0 / 25.4
 CAP_RE = re.compile(r'^\s*[（(]?图\s*[0-9一二三四五六七八九十]+')
 

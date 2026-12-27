@@ -3,10 +3,10 @@
 side-by-side sheets.
 
 Usage:
-    python3 scripts/render_pages.py 07 --pages 13,42 --per-row 2
-    python3 scripts/render_pages.py 03 --pages 94-96 --dpi 110 --per-row 3
-    python3 scripts/render_pages.py 05 --pages 75 --crop 768x400+0+100 --scale 200
-    python3 scripts/render_pages.py --pdf output/07.pdf --pages 1-3 --out review/07
+    python3 scripts/tools/render_pages.py 07 --pages 13,42 --per-row 2
+    python3 scripts/tools/render_pages.py 03 --pages 94-96 --dpi 110 --per-row 3
+    python3 scripts/tools/render_pages.py 05 --pages 75 --crop 768x400+0+100 --scale 200
+    python3 scripts/tools/render_pages.py --pdf output/07.pdf --pages 1-3 --out review/07
 
 Pages accept single numbers and ranges ("12-14,42"). Without --out, output goes
 to build/NN/render/ (for a book id) or next to the PDF (for --pdf). Sheets are
@@ -21,7 +21,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def sh(cmd):

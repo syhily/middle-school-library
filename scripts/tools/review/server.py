@@ -13,8 +13,8 @@ and every linked entry is an alignment anchor.
 
 Usage:
   make review                                  # start on the default port and open a browser
-  python3 scripts/review/server.py             # same, without make
-  python3 scripts/review/server.py --port 9000 --no-browser
+  python3 scripts/tools/review/server.py             # same, without make
+  python3 scripts/tools/review/server.py --port 9000 --no-browser
 
 Dependencies: Python 3.9+ (standard library only).
 Runtime data is written to review/ (git-ignored):
@@ -43,7 +43,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 DATA_DIR = ROOT / "review"
 BUILD_DIR = DATA_DIR / "build"
@@ -151,7 +151,7 @@ def source_parts(bid):
 def source_mtime(bid):
     """Newest modification time among the inputs that feed the typeset PDF."""
     latest = 0.0
-    for folder in (ROOT / "books" / bid, ROOT / "styles"):
+    for folder in (ROOT / "books" / bid, ROOT / "template"):
         for path in folder.rglob("*"):
             if path.is_file() and path.suffix.lower() in SOURCE_SUFFIXES:
                 latest = max(latest, path.stat().st_mtime)
@@ -229,7 +229,7 @@ def start_build(bid):
         if shutil.which("make"):
             command = ["make", bid]
         else:
-            command = [sys.executable, str(ROOT / "scripts" / "build_book.py"), bid]
+            command = [sys.executable, str(ROOT / "scripts" / "build" / "build_book.py"), bid]
         BUILD_DIR.mkdir(parents=True, exist_ok=True)
         log_path = BUILD_DIR / f"{bid}.log"
         with open(log_path, "w", encoding="utf-8") as log:

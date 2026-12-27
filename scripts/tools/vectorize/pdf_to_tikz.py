@@ -5,7 +5,7 @@ Preserves PDF clipping via native TikZ `\\clip` scopes (from extended drawing cl
 and places native PDF figure labels as LaTeX nodes anchored at their bbox centers.
 
 Run with an interpreter that has pymupdf (fitz):
-  /tmp/pdfcheck_venv/bin/python scripts/vectorize/pdf_to_tikz.py
+  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/pdf_to_tikz.py
 """
 import argparse
 import json

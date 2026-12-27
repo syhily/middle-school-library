@@ -12,8 +12,8 @@ when the log's file stack shows a ./tikz/... file that was \\input earlier;
 the dumped box content usually makes clear which formula is meant.
 
 Usage:
-    python3 scripts/locate_overfull.py 07 [--min 5] [--context 2]
-    python3 scripts/locate_overfull.py 05 --min 25 --context 0
+    python3 scripts/tools/locate_overfull.py 07 [--min 5] [--context 2]
+    python3 scripts/tools/locate_overfull.py 05 --min 25 --context 0
 
 Dependencies: Python 3.9+ (standard library only).
 """
@@ -22,7 +22,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OVERFULL_RE = re.compile(r"Overfull \\([hv])box \(([0-9.]+)pt too (?:wide|high)\)(.*)")
 LINES_RE = re.compile(r"(?:at lines (\d+)--(\d+)|at line (\d+))")
 PART_RE = re.compile(r"^% =+ (part_\w+) =+")
