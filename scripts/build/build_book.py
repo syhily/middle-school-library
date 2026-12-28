@@ -263,12 +263,6 @@ def enforce_page_breaks(text):
     has_chapter = any(h[2] == "zxswchapter" for h in headings)
     secs = [h for h in headings if h[2] == "zxswsec"]
     cn_secs = sum(1 for h in secs if CN_SEC_RE.match(norm_title(h[3])))
-    num_secs = [h for h in secs if NUM_SEC_RE.match(norm_title(h[3]))]
-    num_lens = []
-    for h in num_secs:
-        nxt = next((g[0] for g in headings if g[0] > h[0]), len(text))
-        num_lens.append(plain_char_count(text[h[1]:nxt]))
-    num_median = sorted(num_lens)[len(num_lens) // 2] if num_lens else 0
 
     out = []
     cursor = 0
@@ -277,20 +271,23 @@ def enforce_page_breaks(text):
     for h in headings:
         start, end, kind, title = h
         brk = False
+        hard = False
         if kind in ("zxswchapter", "zxswfrontsec"):
             brk = True
+            hard = True
         elif kind == "zxswsec":
             nt = norm_title(title)
             is_cn = bool(CN_SEC_RE.match(nt))
             is_num = bool(NUM_SEC_RE.match(nt))
             if has_chapter:
                 brk = is_cn
-            elif is_num and num_secs and len(num_secs) >= 30 and num_median < 800:
-                brk = False
             elif is_num and cn_secs >= 2:
+                # numbered subsections under Chinese-numbered chapters (e.g. book 16)
                 brk = False
             else:
+                # top-level section of a book without chapters: it is a chapter
                 brk = True
+                hard = True
 
         if brk:
             before = text[cursor:start] if start >= cursor else text[:start]
@@ -298,7 +295,7 @@ def enforce_page_breaks(text):
             lines = [ln for ln in tail_src.splitlines() if ln.strip() and not ln.lstrip().startswith("%")]
             last_line = lines[-1].strip() if lines else ""
             already_broken = bool(re.search(r"\\(?:clearpage|newpage|zxswmainmatter|zxswfrontmatter|makezxswtoc)\s*$", last_line))
-            if not already_broken and kind != "zxswchapter" and prev_h is not None:
+            if not hard and not already_broken and prev_h is not None:
                 gap_plain = plain_char_count(text[prev_h[1]:start])
                 limit = 200 if prev_h[2] == "zxswchapter" else 100
                 if gap_plain < limit:
@@ -308,8 +305,9 @@ def enforce_page_breaks(text):
                 while insert_at > 0 and text[insert_at - 1] in " \t":
                     insert_at -= 1
                 out.append(text[cursor:insert_at])
-                # 章与前言节必另起一页；普通节用 \zxswsecbreak（上一页不足 5 行时不另起，避免孤页）
-                out.append(("\\clearpage" if kind in ("zxswchapter", "zxswfrontsec") else "\\zxswsecbreak") + "\n\n")
+                # Chapters, top-level sections and front sections always start a new page;
+                # sub-sections inside a chapter use \zxswsecbreak to avoid orphan pages.
+                out.append(("\\clearpage" if hard else "\\zxswsecbreak") + "\n\n")
                 cursor = insert_at
                 breaks += 1
 
