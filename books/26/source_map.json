@@ -36,7 +36,25 @@
     }
   },
   "referenced_figures_source": {
-    "p0044_109_635.png": {
+    "dig_p010_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p011_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p011_002.png": {
+      "source_pdf_page": null
+    },
+    "dig_p012_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p020_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p030_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p044_001.png": {
       "source_pdf_page": 44,
       "bbox_per_mille": [
         109,
@@ -45,7 +63,7 @@
         831
       ]
     },
-    "p0045_610_332.png": {
+    "dig_p045_001.png": {
       "source_pdf_page": 45,
       "bbox_per_mille": [
         610,
@@ -54,7 +72,7 @@
         507
       ]
     },
-    "p0046_109_634.png": {
+    "dig_p046_001.png": {
       "source_pdf_page": 46,
       "bbox_per_mille": [
         109,
@@ -63,7 +81,7 @@
         836
       ]
     },
-    "p0047_623_698.png": {
+    "dig_p047_001.png": {
       "source_pdf_page": 47,
       "bbox_per_mille": [
         623,
@@ -72,7 +90,10 @@
         850
       ]
     },
-    "p0051_326_349.png": {
+    "dig_p049_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p051_001.png": {
       "source_pdf_page": 51,
       "bbox_per_mille": [
         326,
@@ -81,7 +102,7 @@
         433
       ]
     },
-    "p0053_673_385.png": {
+    "dig_p053_001.png": {
       "source_pdf_page": 53,
       "bbox_per_mille": [
         673,
@@ -89,27 +110,6 @@
         865,
         513
       ]
-    },
-    "part01_fig1.png": {
-      "source_pdf_page": null
-    },
-    "part01_fig2.png": {
-      "source_pdf_page": null
-    },
-    "part01_fig3.png": {
-      "source_pdf_page": null
-    },
-    "part01_fig4.png": {
-      "source_pdf_page": null
-    },
-    "part01_fig5.png": {
-      "source_pdf_page": null
-    },
-    "part01_fig6.png": {
-      "source_pdf_page": null
-    },
-    "part02_fig11.png": {
-      "source_pdf_page": null
     }
   }
 }

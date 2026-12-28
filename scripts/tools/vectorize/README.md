@@ -1,6 +1,6 @@
 # Figure Vectorization Pipeline (Raster / Vector PDF to TikZ)
 
-This toolkit converts the scanned figure slots in `books/<id>/tex/` into pure-vector TikZ `.tex` files stored under `books/<id>/tikz/<slot_id>.tex`, and points the LaTeX figure macros at them.
+This toolkit converts the scanned figure slots in `books/<id>/tex/` into pure-vector TikZ `.tex` files stored under `books/<id>/tikz/<slot_id>.tex` (slot ids are the figure file names `dig_p<page>_<n>`, see `scripts/tools/rename_figures.py`), and points the LaTeX figure macros at them.
 
 ## How integration works
 
@@ -19,7 +19,7 @@ This toolkit converts the scanned figure slots in `books/<id>/tex/` into pure-ve
 ## Intermediate and output locations
 
 - Per-book slot manifest: `build/vec_work/<id>/manifest.json` (git-ignored via `/build/`). Fields: `slot_id`, `part`, `macro`, `path_value` (original image reference), `current_tex_ref`, `orig_image` (absolute path to raster source), `tikz_base` (`tikz/<slot_id>`), `tikz_tex`, `caption`.
-- Generated TikZ sources (tracked in Git): `books/<id>/tikz/<slot_id>.tex`.
+- Generated TikZ sources (tracked in Git): `books/<id>/tikz/<slot_id>.tex`; the slot id is the stem of the figure file (`dig_p<page>_<n>`), so a TikZ file keeps the name of the raster crop it replaces.
 - Intermediate caches, OCR images, preview sheets: `build/vec_work/<id>/...` (git-ignored).
 
 ## Dependencies

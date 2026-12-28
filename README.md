@@ -39,8 +39,8 @@ All file and directory names are ASCII-only.
 │   ├── toc_original.json  # OCR'd table of contents of the scan (used by the review tool)
 │   ├── toc_map.json        # Verified link between the scan's TOC and the typeset TOC (original page per typeset entry)
 │   ├── tex/               # Proofread LaTeX parts; part_00.tex is the front matter
-│   ├── tikz/              # Vector TikZ figure sources (<slot_id>.tex)
-│   └── figures/           # Original cropped raster figures
+│   ├── tikz/              # Vector TikZ figure sources (dig_p<page>_<n>.tex, same name as the crop they replace)
+│   └── figures/           # Original cropped raster figures (dig_p<page>_<n>.png: page in the scan, n-th figure on that page)
 ├── fonts/                 # Bundled MiSans and OPPO Serif SC + licenses
 ├── pipeline/              # Archived OCR / figure-cropping / swarm proofreading scripts + guide
 ├── scripts/
@@ -91,7 +91,7 @@ make review PORT=9000 NO_BROWSER=1  # another port (busy ports are skipped); do 
 
 ## Vector TikZ figures
 
-Nearly all illustrations are standalone TikZ sources in `books/<id>/tikz/*.tex`: book `32` was decompiled from a vector reference PDF, book `01` redrawn from an EPUB, the rest traced from the scanned crops and visually reviewed against the originals. `\zxswfiggraphic{width}{path}` inputs `<path>.tex` when it exists and otherwise falls back to `\includegraphics`; only a few photographs and illegible historical diagrams remain raster (books `39`–`43`). Re-running the vectorization needs extra Python packages plus `potrace` and `tesseract` — see [`scripts/tools/vectorize/README.md`](scripts/tools/vectorize/README.md).
+Every figure file is named `dig_p<page>_<n>`: the page of the original scan it comes from and its position among the figures of that page (top to bottom, left to right); the raster crop `figures/dig_p034_001.png` and its TikZ version `tikz/dig_p034_001.tex` share the name, and `source_map.json` records the crop's bounding box on that page. Nearly all illustrations are standalone TikZ sources in `books/<id>/tikz/*.tex`: book `32` was decompiled from a vector reference PDF, book `01` redrawn from an EPUB, the rest traced from the scanned crops and visually reviewed against the originals. `\zxswfiggraphic{width}{path}` inputs `<path>.tex` when it exists and otherwise falls back to `\includegraphics`; only a few photographs and illegible historical diagrams remain raster (books `39`–`43`). Re-running the vectorization needs extra Python packages plus `potrace` and `tesseract` — see [`scripts/tools/vectorize/README.md`](scripts/tools/vectorize/README.md).
 
 ## Footnotes
 

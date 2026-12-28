@@ -27,7 +27,7 @@
 
 一只鸡蛋放在托盘里，这时候蛋壳与盘面是接触到的，并且整个鸡蛋位于托盘的一侧。把这画到平面上来就象图 26 那样，一条直线和一个卵形的边界相接触，并使整个卵形位于直线的一侧。
 
-\zxswfigpair{tikz/part_02_s027}{图 26}{tikz/part_02_s028}{图 27}
+\zxswfigpair{tikz/dig_p032_001}{图 26}{tikz/dig_p032_002}{图 27}
 
 \textbf{定义}\quad 设 $\mathscr{D}$ 是任意图形，$l$ 是直线。若（1）$\mathscr{D}$ 在 $l$ 的一侧，（2）$\mathscr{D}$ 与 $l$ 有公共点，则称 $l$ 为 $\mathscr{D}$ 的承托直线。
 
@@ -37,7 +37,7 @@
 
 例如，过三角形顶点可以作三角形的无数条承托直线，三角形各边所在的直线也都是承托直线，它们与三角形的公共部分是线段（就是三角形的边，图 28），带形的承托直线只有两条，就是带形的两条边。
 
-\zxswfigpair{tikz/part_02_s029}{图 28}{tikz/part_02_s030}{图 29}
+\zxswfigpair{tikz/dig_p033_001}{图 28}{tikz/dig_p033_002}{图 29}
 
 任给一个图形，承托直线不一定在它的边界上处处存在。如图 29，在 $P$ 处就不存在承托直线。从上面对定义的解释可知，要使 $\mathscr{D}$ 的边界点 $P$ 处有承托直线，$P$ 应属于 $\mathscr{D}$。而从上面的例子可以猜想到，要使承托直线存在，$\mathscr{D}$ 应该是凸的。下面证明确实如此。
 
@@ -47,7 +47,7 @@
 
 证明\quad 过 $P$ 的每一条直线被 $P$ 分成两条射线。这两条射线上不能同时有 $\mathscr{D}$ 的点，否则，$P$ 在 $\mathscr{D}$ 的两点的连线上，由 $\mathscr{D}$ 的凸性，$P$ 将属于 $\mathscr{D}$。因此，所有从 $P$ 出发的、与 $\mathscr{D}$ 相交的射线形成一个角形，其角至多为平角，该角形的边界不会穿过 $\mathscr{D}$ 的内部。当为锐角时（图 30），满足定理要求的直线有无数条。当为平角时（图 31），边界就是满足定理要求的（唯一的）直线。$\square$
 
-\zxswfigpair{tikz/part_02_s031}{图 30}{tikz/part_02_s032}{图 31}
+\zxswfigpair{tikz/dig_p034_001}{图 30}{tikz/dig_p034_002}{图 31}
 
 这个定理里作出的直线 $l$ 不一定是 $\mathscr{D}$ 的承托直线，因为，虽然它满足定义的条件（1），但不一定满足（2）。如图 31，$P$ 不属于 $\mathscr{D}$，$l$ 与 $\mathscr{D}$ 没有公共点。
 
@@ -75,7 +75,7 @@
 
 证明\quad 如图 32 所示，过 $\mathscr{D}$ 的每一点 $P$ 作平行于给定方向的直线 $l_p$。所有这些直线与垂直于给定方向的直线 $m$ 必相交，全体交点组成一个凸图形 $\mathscr{F}$，它有界（因为 $\mathscr{D}$ 有界），没有内点（因为它含于 $m$，而 $m$ 没有内点）。由命题 7，$\mathscr{F}$ 是线段。设它的端点分别为 $A$，$B$，则 $\mathscr{D}$ 中必有两点 $P_1$，$P_2$，使 $A$，$B$ 分别是直线 $l_{p_1}$，$l_{p_2}$ 与 $m$ 的交点。$l_{p_1}$，$l_{p_2}$ 就是所求的两条承托直线。$\square$
 
-\zxswfigpartb{0.42}{tikz/partb_00}{图 32}
+\zxswfigpartb{0.42}{tikz/dig_p036_002}{图 32}
 
 \zxswsubpartb{凸包}
 
@@ -99,7 +99,7 @@ $\mathscr{D}$ 由三点 $A$，$B$，$C$ 组成时，凸包按这三点的分布�
 
 $\mathscr{D}$ 由四点组成时，凸包有三种情形：线段（四点共线时），三角形（一点在另三点为顶点的三角形内时），四边形。这三种情形见图 33。
 
-\zxswfigpartb{0.88}{tikz/partb_01}{图 33}
+\zxswfigpartb{0.88}{tikz/dig_p037_002}{图 33}
 
 一般地，有限个点组成的图形 $\mathscr{D}$ 的凸包总是一个凸多边形或线段。至于得到几边形，要看这些点的分布情况而定。
 
@@ -115,7 +115,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 任取 $\mathscr{D}$ 的一点 $O$，以 $O$ 为心 $r$ 为半径作圆。因为 $a < r$，故圆 $O$ 包含 $\mathscr{D}$，从而包含 $\mathscr{C}$（因为圆 $O$ 是包含 $\mathscr{D}$ 的凸图形，而 $\mathscr{C}$ 是包含 $\mathscr{D}$ 的最小凸图形）。因此 $P$ 属于圆 $O$，$OP \leqslant r$，$O$ 也属于以 $P$ 为心，$r$ 为半径的圆（图 34）。由于 $O$ 是 $\mathscr{D}$ 的任意点，所以圆 $P$ 包含 $\mathscr{D}$，从而包含 $\mathscr{C}$，$PQ \leqslant r$。$\square$
 
-\zxswfigpartb{0.32}{tikz/partb_02}{图 34}
+\zxswfigpartb{0.32}{tikz/dig_p038_002}{图 34}
 
 如果 $\mathscr{D}$ 本身是凸的，它的凸包就是它自己。
 
@@ -135,7 +135,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 另一方面，我们证明 $\mathscr{K}$ 是包含 $\mathscr{D}$ 的凸图形，从而包含 $\mathscr{C}$。事实上，若 $A$，$B$ 是 $\mathscr{K}$ 的两个点，则 $A$ 在 $\mathscr{D}$ 的某 $n$ 个点 $P_1$，$P_2$，$\cdots$，$P_n$ 的凸包中，$B$ 在 $\mathscr{D}$ 的某 $m$ 个点 $Q_1$，$Q_2$，$\cdots$，$Q_m$ 的凸包中。于是 $A$，$B$ 在 $P_1$，$P_2$，$\cdots$，$P_n$，$Q_1$，$Q_2$，$\cdots$，$Q_m$ 这 $n + m$ 个点的凸包中，从而线段 $AB$ 也在这个凸包中（图 35 以 $n = 4$，$m = 3$ 为例）。这个凸包是 $\mathscr{K}$ 的一部分，所以 $AB$ 含于 $\mathscr{K}$，即 $\mathscr{K}$ 是凸的。$\mathscr{K}$ 包含 $\mathscr{D}$ 是明显的。$\square$
 
-\zxswfigpair{tikz/part_02_s033}{图 35}{tikz/part_02_s034}{图 36}
+\zxswfigpair{tikz/dig_p039_001}{图 35}{tikz/dig_p039_002}{图 36}
 
 由于有限个点的凸包是凸多边形或线段。当为多边形时，它总可以划分成许多小三角形，这些小三角形的顶点全是这个多边形的顶点。当为线段时，也可以说它是线段上三个点的凸包：两个端点加上其它任何一点（参看图 33）。这样，有限个点的凸包，是由这有限个点中任意三点的凸包合并而成的。于是，上述引理可进一步明确为
 
@@ -173,7 +173,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 考虑如图 37 所示的一列半平面 $\mathscr{D}_1$，$\mathscr{D}_2$，$\cdots$，$\mathscr{D}_n$，$\cdots$。这列半平面的边互相平行，前一个包含后一个，即 $i < j$ 时 $\mathscr{D}_i$ 包含 $\mathscr{D}_j$，随着 $n$ 的增大，$\mathscr{D}_n$ 将向上无限制地推移。这列半平面中任意三个都有公共点，但就整体来说没有。事实上，在 $\mathscr{D}_1$ 内任取一点 $P$，总有某一个 $\mathscr{D}_n$ 不包含 $P$。
 
-\zxswfigpartb{0.24}{tikz/partb_03}{图 37}
+\zxswfigpartb{0.24}{tikz/dig_p042_002}{图 37}
 
 在下面应用海莱定理时，我们不区分图形个数是有限个还是无限个，也不验证它们是不是闭图形，这是为了不致在细节上造成阅读时的麻烦。
 
@@ -199,7 +199,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 如果在上述命题中让矩形的高都趋于零，就变成一族平行线段。这时，要两条线段有公共点，除非它们落在同一直线上。因此得到：
 
-\zxswfigpair{tikz/part_02_s035}{图 38}{tikz/part_02_s036}{图 39}
+\zxswfigpair{tikz/dig_p043_001}{图 38}{tikz/dig_p043_002}{图 39}
 
 \textbf{推论 1}\quad 若直线上的一族线段中任意两条都相交，则它们有公共点。
 
@@ -223,7 +223,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 由于 $\mathscr{D}$ 内面积最大的圆总与 $\mathscr{D}$ 有公共的边界点，所以我们可以认为 $\mathscr{D}$ 的边界与圆周 $O$ 在 $P$ 处“相切”。因而才有内切圆的说法。
 
-\zxswfigpair{tikz/part_02_s037}{图 40}{tikz/part_02_s038}{图 41}
+\zxswfigpair{tikz/dig_p045_001}{图 40}{tikz/dig_p045_002}{图 41}
 
 三角形的内切圆是唯一的。一般说来，$\mathscr{D}$ 的内切圆不是唯一的。例如非正方形的矩形的内切圆就有无数个（图 41）。
 
@@ -237,7 +237,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 给你一个鸡蛋，要你量一量它的宽度，你大概不会没有办法吧。例如，如果你有卡钳，你会把它沿几个方向平行地推一下，然后以某个方向上卡钳张开的宽度作为蛋的宽度。在这个方向上，卡钳张开的宽度比在别的方向上的都小。这个过程反映到平面上，就相当于沿各个方向作卵形的平行的承托直线，然后把承托直线间的最小的距离作为宽度（图 42）。
 
-\zxswfigpair{tikz/part_02_s039}{图 42}{tikz/part_02_s040}{图 43}
+\zxswfigpair{tikz/dig_p046_001}{图 42}{tikz/dig_p046_002}{图 43}
 
 一般地，设 $\mathscr{D}$ 是有界闭凸图形。$\mathscr{D}$ 的沿 $l$ 方向的两条承托直线间的距离叫作 $\mathscr{D}$ 沿方向 $l$ 的宽度，记为 $d_l$。$d_l$ 的最小值叫 $\mathscr{D}$ 的宽度，记为 $d$。（可以证明，$d_l$ 的最大值就是 $\mathscr{D}$ 的直径。）
 
@@ -247,7 +247,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 
 特别地，若 $l_1$，$l_2$ 各与 $\mathscr{D}$ 只交于一点 $A$，$B$，根据上述结论，$A$ 点的投影应与 $B$ 重合，即线段 $AB$ 与 $l_1$，$l_2$ 垂直。这与圆的情况一样（图 44）。
 
-\zxswfigpartb{0.36}{tikz/partb_04}{图 44}
+\zxswfigpartb{0.36}{tikz/dig_p047_002}{图 44}
 
 \zxswsubpartb{内径与宽度的关系}
 
@@ -275,7 +275,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 \therefore \quad \frac{OB}{AB} \geqslant \frac{1}{3}, \qquad \frac{OA}{AB} \geqslant \frac{1}{3}.
 \]
 
-\zxswfigpair{tikz/part_02_s041}{图 45}{tikz/part_02_s042}{图 46}
+\zxswfigpair{tikz/dig_p048_001}{图 45}{tikz/dig_p048_002}{图 46}
 
 剩下来还要证明这族凸图形每三个有公共点。任取三个点 $A$、$B$、$C$ 收缩出图形 $\mathscr{D}_A$，$\mathscr{D}_B$，$\mathscr{D}_C$，如图 46。设 $P$，$M$，$N$ 分别是线段 $AB$，$BC$，$CA$ 的中点，$Q$ 是 $\triangle ABC$ 的重心，$D$ 是 $AM$ 与 $\mathscr{D}$ 的边界的交点，则 $\dfrac{AQ}{AD} \leqslant \dfrac{AQ}{AM} = \dfrac{2}{3}$，这说明 $Q$ 在 $\mathscr{D}_A$ 内。同理，$Q$ 在 $\mathscr{D}_B$，$\mathscr{D}_C$ 内。$\square$
 
@@ -290,7 +290,7 @@ $\because$ $\mathscr{C}$ 包含 $\mathscr{D}$，$\therefore b \geqslant a$。下
 \therefore \quad DO = CO + CD \geqslant \frac{1}{3}(CB + 3CD) \geqslant \frac{1}{3}DB.
 \]
 
-\zxswfigpartb{0.32}{tikz/partb_05}{图 47}
+\zxswfigpartb{0.32}{tikz/dig_p049_002}{图 47}
 
 过 $O$ 作 $l_1$，$l_2$ 的垂线交 $l_1$，$l_2$ 于 $E$，$F$。$\because \triangle ODE \backsim \triangle OBF$，
 
@@ -304,7 +304,7 @@ $\therefore OE \geqslant \dfrac{1}{3}EF = \dfrac{d}{3}$，$\therefore OA \geqsla
 
 证明\quad 我们只就含于的情况来证，另两种情况留给读者。在 $\mathscr{D}$ 中取定一点 $P$，那么平移后 $\mathscr{D}$ 的位置完全由平移后点 $P$ 的位置所确定。设 $\mathscr{F}$ 是任一凸图形，它包含 $\mathscr{D}$ 的平移图形，把 $\mathscr{F}$ 所含的 $P$ 的一切平移象记作 $\mathscr{F}^*$，如图 48，则 $\mathscr{F}^*$ 在含有两点 $A$，$B$ 的同时也含有线段 $AB$，所以 $\mathscr{F}^*$ 也是凸图形。对题设中的图形族的每个 $\mathscr{F}$，都构作相应的 $\mathscr{F}^*$。这些 $\mathscr{F}^*$ 组成一个有界闭凸图形族，由假设，其中任意三个有公共点，所以一切图形 $\mathscr{F}^*$ 有公共点 $Q$。把 $\mathscr{D}$ 平移得使点 $P$ 与点 $Q$ 重合，这时 $\mathscr{D}$ 就被含于每个 $\mathscr{F}$ 中。$\square$
 
-\zxswfigpartb{0.78}{tikz/partb_06}{图 48}
+\zxswfigpartb{0.78}{tikz/dig_p050_002}{图 48}
 
 \zxswsubpartb{习题四}
 
@@ -338,7 +338,7 @@ $\therefore OE \geqslant \dfrac{1}{3}EF = \dfrac{d}{3}$，$\therefore OA \geqsla
 
 与内切圆不同，$\mathscr{D}$ 的覆盖圆是唯一的。事实上，若 $\mathscr{D}$ 有两个不重合的覆盖圆 $O_1$，$O_2$，则它们的公共部分也覆盖 $\mathscr{D}$（图 49）。于是以公共弦为直径的圆覆盖 $\mathscr{D}$，而且比圆 $O_1$，$O_2$ 小，与覆盖圆的定义矛盾。
 
-\zxswfigpartb{0.32}{tikz/partb_07}{图 49}
+\zxswfigpartb{0.32}{tikz/dig_p052_002}{图 49}
 
 内径 $r$ 与宽度有关，相应地，可以猜想得到，围径 $R$ 应与直径 $D$ 有关。例如，从定义就可以知道，覆盖圆的直径不能比 $D$ 小，即有 $R \geqslant D/2$，另一方面，$R$ 不会无限制地大，总有个 $\lambda$，使 $R \leqslant \lambda D$。这个 $\lambda$ 是多大呢？下面就来探究这个问题。还是从最简单的情况想起。
 

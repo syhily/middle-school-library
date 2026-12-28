@@ -42,16 +42,7 @@
     }
   },
   "referenced_figures_source": {
-    "p0019_173_249.png": {
-      "source_pdf_page": 19,
-      "bbox_per_mille": [
-        173,
-        249,
-        434,
-        434
-      ]
-    },
-    "p0019_527_248.png": {
+    "dig_p019_001.png": {
       "source_pdf_page": 19,
       "bbox_per_mille": [
         527,
@@ -60,25 +51,16 @@
         434
       ]
     },
-    "p0020_204_351.png": {
-      "source_pdf_page": 20,
+    "dig_p019_002.png": {
+      "source_pdf_page": 19,
       "bbox_per_mille": [
-        204,
-        351,
-        480,
-        523
+        173,
+        249,
+        434,
+        434
       ]
     },
-    "p0020_212_095.png": {
-      "source_pdf_page": 20,
-      "bbox_per_mille": [
-        212,
-        95,
-        482,
-        279
-      ]
-    },
-    "p0020_533_092.png": {
+    "dig_p020_001.png": {
       "source_pdf_page": 20,
       "bbox_per_mille": [
         533,
@@ -87,7 +69,16 @@
         281
       ]
     },
-    "p0020_550_348.png": {
+    "dig_p020_002.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        212,
+        95,
+        482,
+        279
+      ]
+    },
+    "dig_p020_003.png": {
       "source_pdf_page": 20,
       "bbox_per_mille": [
         550,
@@ -96,7 +87,16 @@
         527
       ]
     },
-    "p0047_116_096.png": {
+    "dig_p020_004.png": {
+      "source_pdf_page": 20,
+      "bbox_per_mille": [
+        204,
+        351,
+        480,
+        523
+      ]
+    },
+    "dig_p047_001.png": {
       "source_pdf_page": 47,
       "bbox_per_mille": [
         116,
@@ -105,7 +105,7 @@
         270
       ]
     },
-    "p0055_093_561.png": {
+    "dig_p055_001.png": {
       "source_pdf_page": 55,
       "bbox_per_mille": [
         93,
@@ -114,7 +114,7 @@
         785
       ]
     },
-    "p0064_167_374.png": {
+    "dig_p064_001.png": {
       "source_pdf_page": 64,
       "bbox_per_mille": [
         167,
@@ -123,7 +123,7 @@
         568
       ]
     },
-    "p0064_538_384.png": {
+    "dig_p064_002.png": {
       "source_pdf_page": 64,
       "bbox_per_mille": [
         538,
@@ -132,7 +132,7 @@
         573
       ]
     },
-    "p0065_086_173.png": {
+    "dig_p065_001.png": {
       "source_pdf_page": 65,
       "bbox_per_mille": [
         86,
@@ -141,7 +141,7 @@
         365
       ]
     },
-    "p0097_096_586.png": {
+    "dig_p097_001.png": {
       "source_pdf_page": 97,
       "bbox_per_mille": [
         96,

@@ -55,10 +55,13 @@
     }
   },
   "referenced_figures_source": {
-    "loc_p0073_203_335.png": {
-      "source_pdf_page": 73
+    "dig_p011_001.png": {
+      "source_pdf_page": null
     },
-    "p0050_225_673.png": {
+    "dig_p019_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p050_001.png": {
       "source_pdf_page": 50,
       "bbox_per_mille": [
         225,
@@ -67,7 +70,16 @@
         864
       ]
     },
-    "p0055_106_718.png": {
+    "dig_p052_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p053_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p053_002.png": {
+      "source_pdf_page": null
+    },
+    "dig_p055_001.png": {
       "source_pdf_page": 55,
       "bbox_per_mille": [
         106,
@@ -76,7 +88,7 @@
         882
       ]
     },
-    "p0057_152_075.png": {
+    "dig_p057_001.png": {
       "source_pdf_page": 57,
       "bbox_per_mille": [
         152,
@@ -85,7 +97,7 @@
         425
       ]
     },
-    "p0059_170_137.png": {
+    "dig_p059_001.png": {
       "source_pdf_page": 59,
       "bbox_per_mille": [
         170,
@@ -94,7 +106,7 @@
         423
       ]
     },
-    "p0060_262_198.png": {
+    "dig_p060_001.png": {
       "source_pdf_page": 60,
       "bbox_per_mille": [
         262,
@@ -103,16 +115,7 @@
         529
       ]
     },
-    "p0061_131_288.png": {
-      "source_pdf_page": 61,
-      "bbox_per_mille": [
-        131,
-        288,
-        481,
-        484
-      ]
-    },
-    "p0061_567_279.png": {
+    "dig_p061_001.png": {
       "source_pdf_page": 61,
       "bbox_per_mille": [
         567,
@@ -121,7 +124,16 @@
         484
       ]
     },
-    "p0062_106_456.png": {
+    "dig_p061_002.png": {
+      "source_pdf_page": 61,
+      "bbox_per_mille": [
+        131,
+        288,
+        481,
+        484
+      ]
+    },
+    "dig_p062_001.png": {
       "source_pdf_page": 62,
       "bbox_per_mille": [
         106,
@@ -130,7 +142,7 @@
         866
       ]
     },
-    "p0064_170_703.png": {
+    "dig_p064_001.png": {
       "source_pdf_page": 64,
       "bbox_per_mille": [
         170,
@@ -139,7 +151,7 @@
         872
       ]
     },
-    "p0066_588_675.png": {
+    "dig_p066_001.png": {
       "source_pdf_page": 66,
       "bbox_per_mille": [
         588,
@@ -148,20 +160,8 @@
         874
       ]
     },
-    "part01_p011_fig1.png": {
-      "source_pdf_page": null
-    },
-    "part01_p019_zhenuo.png": {
-      "source_pdf_page": null
-    },
-    "part03_p052_fig3a.png": {
-      "source_pdf_page": null
-    },
-    "part03_p053_fig3b.png": {
-      "source_pdf_page": null
-    },
-    "part03_p053_fig3c.png": {
-      "source_pdf_page": null
+    "dig_p073_001.png": {
+      "source_pdf_page": 73
     }
   }
 }

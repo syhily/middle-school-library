@@ -47,22 +47,7 @@
     }
   },
   "referenced_figures_source": {
-    "loc_p0017_649_547.png": {
-      "source_pdf_page": 17
-    },
-    "loc_p0026_098_644.png": {
-      "source_pdf_page": 26
-    },
-    "p0006_200_162.png": {
-      "source_pdf_page": 6,
-      "bbox_per_mille": [
-        200,
-        162,
-        422,
-        347
-      ]
-    },
-    "p0006_534_160.png": {
+    "dig_p006_001.png": {
       "source_pdf_page": 6,
       "bbox_per_mille": [
         534,
@@ -71,7 +56,16 @@
         348
       ]
     },
-    "p0009_677_603.png": {
+    "dig_p006_002.png": {
+      "source_pdf_page": 6,
+      "bbox_per_mille": [
+        200,
+        162,
+        422,
+        347
+      ]
+    },
+    "dig_p009_001.png": {
       "source_pdf_page": 9,
       "bbox_per_mille": [
         677,
@@ -80,16 +74,7 @@
         777
       ]
     },
-    "p0010_189_355.png": {
-      "source_pdf_page": 10,
-      "bbox_per_mille": [
-        189,
-        355,
-        422,
-        507
-      ]
-    },
-    "p0010_535_350.png": {
+    "dig_p010_001.png": {
       "source_pdf_page": 10,
       "bbox_per_mille": [
         535,
@@ -98,7 +83,16 @@
         508
       ]
     },
-    "p0011_628_226.png": {
+    "dig_p010_002.png": {
+      "source_pdf_page": 10,
+      "bbox_per_mille": [
+        189,
+        355,
+        422,
+        507
+      ]
+    },
+    "dig_p011_001.png": {
       "source_pdf_page": 11,
       "bbox_per_mille": [
         628,
@@ -107,7 +101,7 @@
         423
       ]
     },
-    "p0012_574_169.png": {
+    "dig_p012_001.png": {
       "source_pdf_page": 12,
       "bbox_per_mille": [
         574,
@@ -116,7 +110,7 @@
         289
       ]
     },
-    "p0013_589_552.png": {
+    "dig_p013_001.png": {
       "source_pdf_page": 13,
       "bbox_per_mille": [
         589,
@@ -125,16 +119,7 @@
         680
       ]
     },
-    "p0014_145_571.png": {
-      "source_pdf_page": 14,
-      "bbox_per_mille": [
-        145,
-        571,
-        398,
-        693
-      ]
-    },
-    "p0014_475_465.png": {
+    "dig_p014_001.png": {
       "source_pdf_page": 14,
       "bbox_per_mille": [
         475,
@@ -143,7 +128,16 @@
         707
       ]
     },
-    "p0016_124_127.png": {
+    "dig_p014_002.png": {
+      "source_pdf_page": 14,
+      "bbox_per_mille": [
+        145,
+        571,
+        398,
+        693
+      ]
+    },
+    "dig_p016_001.png": {
       "source_pdf_page": 16,
       "bbox_per_mille": [
         124,
@@ -152,7 +146,10 @@
         340
       ]
     },
-    "p0019_255_328.png": {
+    "dig_p017_001.png": {
+      "source_pdf_page": 17
+    },
+    "dig_p019_001.png": {
       "source_pdf_page": 19,
       "bbox_per_mille": [
         255,
@@ -161,7 +158,7 @@
         477
       ]
     },
-    "p0019_622_355.png": {
+    "dig_p019_002.png": {
       "source_pdf_page": 19,
       "bbox_per_mille": [
         622,
@@ -170,7 +167,7 @@
         474
       ]
     },
-    "p0020_529_361.png": {
+    "dig_p020_001.png": {
       "source_pdf_page": 20,
       "bbox_per_mille": [
         529,
@@ -179,16 +176,7 @@
         498
       ]
     },
-    "p0021_236_427.png": {
-      "source_pdf_page": 21,
-      "bbox_per_mille": [
-        236,
-        427,
-        529,
-        550
-      ]
-    },
-    "p0021_570_426.png": {
+    "dig_p021_001.png": {
       "source_pdf_page": 21,
       "bbox_per_mille": [
         570,
@@ -197,7 +185,16 @@
         552
       ]
     },
-    "p0023_568_388.png": {
+    "dig_p021_002.png": {
+      "source_pdf_page": 21,
+      "bbox_per_mille": [
+        236,
+        427,
+        529,
+        550
+      ]
+    },
+    "dig_p023_001.png": {
       "source_pdf_page": 23,
       "bbox_per_mille": [
         568,
@@ -206,7 +203,13 @@
         628
       ]
     },
-    "p0028_090_185.png": {
+    "dig_p025_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p026_001.png": {
+      "source_pdf_page": 26
+    },
+    "dig_p028_001.png": {
       "source_pdf_page": 28,
       "bbox_per_mille": [
         90,
@@ -215,16 +218,7 @@
         336
       ]
     },
-    "p0029_632_623.png": {
-      "source_pdf_page": 29,
-      "bbox_per_mille": [
-        632,
-        623,
-        903,
-        875
-      ]
-    },
-    "p0029_699_159.png": {
+    "dig_p029_001.png": {
       "source_pdf_page": 29,
       "bbox_per_mille": [
         699,
@@ -233,7 +227,16 @@
         318
       ]
     },
-    "p0032_103_686.png": {
+    "dig_p029_002.png": {
+      "source_pdf_page": 29,
+      "bbox_per_mille": [
+        632,
+        623,
+        903,
+        875
+      ]
+    },
+    "dig_p032_001.png": {
       "source_pdf_page": 32,
       "bbox_per_mille": [
         103,
@@ -242,7 +245,7 @@
         830
       ]
     },
-    "p0034_202_133.png": {
+    "dig_p034_001.png": {
       "source_pdf_page": 34,
       "bbox_per_mille": [
         202,
@@ -251,7 +254,7 @@
         275
       ]
     },
-    "p0035_268_123.png": {
+    "dig_p035_001.png": {
       "source_pdf_page": 35,
       "bbox_per_mille": [
         268,
@@ -260,7 +263,7 @@
         281
       ]
     },
-    "p0036_175_118.png": {
+    "dig_p036_001.png": {
       "source_pdf_page": 36,
       "bbox_per_mille": [
         175,
@@ -269,7 +272,7 @@
         263
       ]
     },
-    "p0037_258_233.png": {
+    "dig_p037_001.png": {
       "source_pdf_page": 37,
       "bbox_per_mille": [
         258,
@@ -278,7 +281,7 @@
         415
       ]
     },
-    "p0037_605_243.png": {
+    "dig_p037_002.png": {
       "source_pdf_page": 37,
       "bbox_per_mille": [
         605,
@@ -287,7 +290,7 @@
         408
       ]
     },
-    "p0038_555_161.png": {
+    "dig_p038_001.png": {
       "source_pdf_page": 38,
       "bbox_per_mille": [
         555,
@@ -296,7 +299,7 @@
         346
       ]
     },
-    "p0041_637_153.png": {
+    "dig_p041_001.png": {
       "source_pdf_page": 41,
       "bbox_per_mille": [
         637,
@@ -305,16 +308,7 @@
         379
       ]
     },
-    "p0045_248_309.png": {
-      "source_pdf_page": 45,
-      "bbox_per_mille": [
-        248,
-        309,
-        479,
-        454
-      ]
-    },
-    "p0045_627_304.png": {
+    "dig_p045_001.png": {
       "source_pdf_page": 45,
       "bbox_per_mille": [
         627,
@@ -323,7 +317,16 @@
         443
       ]
     },
-    "p0046_119_397.png": {
+    "dig_p045_002.png": {
+      "source_pdf_page": 45,
+      "bbox_per_mille": [
+        248,
+        309,
+        479,
+        454
+      ]
+    },
+    "dig_p046_001.png": {
       "source_pdf_page": 46,
       "bbox_per_mille": [
         119,
@@ -332,7 +335,7 @@
         587
       ]
     },
-    "p0047_640_430.png": {
+    "dig_p047_001.png": {
       "source_pdf_page": 47,
       "bbox_per_mille": [
         640,
@@ -341,7 +344,7 @@
         563
       ]
     },
-    "p0048_614_289.png": {
+    "dig_p048_001.png": {
       "source_pdf_page": 48,
       "bbox_per_mille": [
         614,
@@ -350,7 +353,7 @@
         366
       ]
     },
-    "p0050_096_508.png": {
+    "dig_p050_001.png": {
       "source_pdf_page": 50,
       "bbox_per_mille": [
         96,
@@ -359,7 +362,7 @@
         591
       ]
     },
-    "p0054_225_132.png": {
+    "dig_p054_001.png": {
       "source_pdf_page": 54,
       "bbox_per_mille": [
         225,
@@ -368,16 +371,7 @@
         256
       ]
     },
-    "p0054_583_330.png": {
-      "source_pdf_page": 54,
-      "bbox_per_mille": [
-        583,
-        330,
-        865,
-        456
-      ]
-    },
-    "p0054_614_162.png": {
+    "dig_p054_002.png": {
       "source_pdf_page": 54,
       "bbox_per_mille": [
         614,
@@ -386,7 +380,16 @@
         254
       ]
     },
-    "p0055_663_430.png": {
+    "dig_p054_003.png": {
+      "source_pdf_page": 54,
+      "bbox_per_mille": [
+        583,
+        330,
+        865,
+        456
+      ]
+    },
+    "dig_p055_001.png": {
       "source_pdf_page": 55,
       "bbox_per_mille": [
         663,
@@ -395,7 +398,7 @@
         555
       ]
     },
-    "p0056_496_535.png": {
+    "dig_p056_001.png": {
       "source_pdf_page": 56,
       "bbox_per_mille": [
         496,
@@ -404,7 +407,7 @@
         662
       ]
     },
-    "p0057_616_199.png": {
+    "dig_p057_001.png": {
       "source_pdf_page": 57,
       "bbox_per_mille": [
         616,
@@ -413,16 +416,7 @@
         321
       ]
     },
-    "p0058_551_525.png": {
-      "source_pdf_page": 58,
-      "bbox_per_mille": [
-        551,
-        525,
-        783,
-        798
-      ]
-    },
-    "p0058_604_168.png": {
+    "dig_p058_001.png": {
       "source_pdf_page": 58,
       "bbox_per_mille": [
         604,
@@ -431,7 +425,16 @@
         310
       ]
     },
-    "p0059_215_518.png": {
+    "dig_p058_002.png": {
+      "source_pdf_page": 58,
+      "bbox_per_mille": [
+        551,
+        525,
+        783,
+        798
+      ]
+    },
+    "dig_p059_001.png": {
       "source_pdf_page": 59,
       "bbox_per_mille": [
         215,
@@ -440,7 +443,7 @@
         645
       ]
     },
-    "p0059_426_518.png": {
+    "dig_p059_002.png": {
       "source_pdf_page": 59,
       "bbox_per_mille": [
         426,
@@ -449,7 +452,7 @@
         649
       ]
     },
-    "p0059_717_520.png": {
+    "dig_p059_003.png": {
       "source_pdf_page": 59,
       "bbox_per_mille": [
         717,
@@ -458,7 +461,7 @@
         642
       ]
     },
-    "p0060_191_123.png": {
+    "dig_p060_001.png": {
       "source_pdf_page": 60,
       "bbox_per_mille": [
         191,
@@ -467,7 +470,7 @@
         289
       ]
     },
-    "p0060_529_620.png": {
+    "dig_p060_002.png": {
       "source_pdf_page": 60,
       "bbox_per_mille": [
         529,
@@ -476,16 +479,7 @@
         755
       ]
     },
-    "p0063_209_210.png": {
-      "source_pdf_page": 63,
-      "bbox_per_mille": [
-        209,
-        210,
-        481,
-        319
-      ]
-    },
-    "p0063_595_195.png": {
+    "dig_p063_001.png": {
       "source_pdf_page": 63,
       "bbox_per_mille": [
         595,
@@ -494,7 +488,16 @@
         321
       ]
     },
-    "p0065_222_143.png": {
+    "dig_p063_002.png": {
+      "source_pdf_page": 63,
+      "bbox_per_mille": [
+        209,
+        210,
+        481,
+        319
+      ]
+    },
+    "dig_p065_001.png": {
       "source_pdf_page": 65,
       "bbox_per_mille": [
         222,
@@ -503,7 +506,7 @@
         279
       ]
     },
-    "p0065_597_720.png": {
+    "dig_p065_002.png": {
       "source_pdf_page": 65,
       "bbox_per_mille": [
         597,
@@ -512,7 +515,7 @@
         836
       ]
     },
-    "p0067_636_400.png": {
+    "dig_p067_001.png": {
       "source_pdf_page": 67,
       "bbox_per_mille": [
         636,
@@ -521,7 +524,7 @@
         503
       ]
     },
-    "p0068_590_375.png": {
+    "dig_p068_001.png": {
       "source_pdf_page": 68,
       "bbox_per_mille": [
         590,
@@ -530,7 +533,7 @@
         494
       ]
     },
-    "p0069_620_201.png": {
+    "dig_p069_001.png": {
       "source_pdf_page": 69,
       "bbox_per_mille": [
         620,
@@ -539,7 +542,7 @@
         305
       ]
     },
-    "p0070_103_157.png": {
+    "dig_p070_001.png": {
       "source_pdf_page": 70,
       "bbox_per_mille": [
         103,
@@ -548,7 +551,7 @@
         291
       ]
     },
-    "p0070_567_651.png": {
+    "dig_p070_002.png": {
       "source_pdf_page": 70,
       "bbox_per_mille": [
         567,
@@ -557,7 +560,7 @@
         764
       ]
     },
-    "p0071_700_355.png": {
+    "dig_p071_001.png": {
       "source_pdf_page": 71,
       "bbox_per_mille": [
         700,
@@ -566,7 +569,7 @@
         465
       ]
     },
-    "p0089_662_475.png": {
+    "dig_p089_001.png": {
       "source_pdf_page": 89,
       "bbox_per_mille": [
         662,
@@ -575,16 +578,7 @@
         578
       ]
     },
-    "p0090_170_395.png": {
-      "source_pdf_page": 90,
-      "bbox_per_mille": [
-        170,
-        395,
-        423,
-        534
-      ]
-    },
-    "p0090_570_391.png": {
+    "dig_p090_001.png": {
       "source_pdf_page": 90,
       "bbox_per_mille": [
         570,
@@ -593,7 +587,16 @@
         540
       ]
     },
-    "p0091_689_491.png": {
+    "dig_p090_002.png": {
+      "source_pdf_page": 90,
+      "bbox_per_mille": [
+        170,
+        395,
+        423,
+        534
+      ]
+    },
+    "dig_p091_001.png": {
       "source_pdf_page": 91,
       "bbox_per_mille": [
         689,
@@ -602,7 +605,10 @@
         607
       ]
     },
-    "p0095_701_176.png": {
+    "dig_p093_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p095_001.png": {
       "source_pdf_page": 95,
       "bbox_per_mille": [
         701,
@@ -611,16 +617,7 @@
         280
       ]
     },
-    "p0097_663_657.png": {
-      "source_pdf_page": 97,
-      "bbox_per_mille": [
-        663,
-        657,
-        896,
-        774
-      ]
-    },
-    "p0097_680_161.png": {
+    "dig_p097_001.png": {
       "source_pdf_page": 97,
       "bbox_per_mille": [
         680,
@@ -629,16 +626,16 @@
         310
       ]
     },
-    "p0098_157_656.png": {
-      "source_pdf_page": 98,
+    "dig_p097_002.png": {
+      "source_pdf_page": 97,
       "bbox_per_mille": [
-        157,
-        656,
-        366,
-        868
+        663,
+        657,
+        896,
+        774
       ]
     },
-    "p0098_519_623.png": {
+    "dig_p098_001.png": {
       "source_pdf_page": 98,
       "bbox_per_mille": [
         519,
@@ -647,16 +644,16 @@
         871
       ]
     },
-    "p0099_207_713.png": {
-      "source_pdf_page": 99,
+    "dig_p098_002.png": {
+      "source_pdf_page": 98,
       "bbox_per_mille": [
-        207,
-        713,
-        515,
-        857
+        157,
+        656,
+        366,
+        868
       ]
     },
-    "p0099_584_697.png": {
+    "dig_p099_001.png": {
       "source_pdf_page": 99,
       "bbox_per_mille": [
         584,
@@ -665,7 +662,16 @@
         857
       ]
     },
-    "p0100_612_604.png": {
+    "dig_p099_002.png": {
+      "source_pdf_page": 99,
+      "bbox_per_mille": [
+        207,
+        713,
+        515,
+        857
+      ]
+    },
+    "dig_p100_001.png": {
       "source_pdf_page": 100,
       "bbox_per_mille": [
         612,
@@ -674,7 +680,7 @@
         739
       ]
     },
-    "p0101_612_186.png": {
+    "dig_p101_001.png": {
       "source_pdf_page": 101,
       "bbox_per_mille": [
         612,
@@ -683,7 +689,7 @@
         308
       ]
     },
-    "p0101_725_711.png": {
+    "dig_p101_002.png": {
       "source_pdf_page": 101,
       "bbox_per_mille": [
         725,
@@ -692,7 +698,7 @@
         858
       ]
     },
-    "p0102_140_423.png": {
+    "dig_p102_001.png": {
       "source_pdf_page": 102,
       "bbox_per_mille": [
         140,
@@ -701,7 +707,7 @@
         696
       ]
     },
-    "p0102_592_483.png": {
+    "dig_p102_002.png": {
       "source_pdf_page": 102,
       "bbox_per_mille": [
         592,
@@ -710,7 +716,7 @@
         641
       ]
     },
-    "p0103_551_645.png": {
+    "dig_p103_001.png": {
       "source_pdf_page": 103,
       "bbox_per_mille": [
         551,
@@ -719,34 +725,7 @@
         779
       ]
     },
-    "p0104_085_459.png": {
-      "source_pdf_page": 104,
-      "bbox_per_mille": [
-        85,
-        459,
-        362,
-        602
-      ]
-    },
-    "p0104_137_178.png": {
-      "source_pdf_page": 104,
-      "bbox_per_mille": [
-        137,
-        178,
-        374,
-        298
-      ]
-    },
-    "p0104_389_466.png": {
-      "source_pdf_page": 104,
-      "bbox_per_mille": [
-        389,
-        466,
-        554,
-        603
-      ]
-    },
-    "p0104_477_153.png": {
+    "dig_p104_001.png": {
       "source_pdf_page": 104,
       "bbox_per_mille": [
         477,
@@ -755,7 +734,16 @@
         304
       ]
     },
-    "p0104_594_453.png": {
+    "dig_p104_002.png": {
+      "source_pdf_page": 104,
+      "bbox_per_mille": [
+        137,
+        178,
+        374,
+        298
+      ]
+    },
+    "dig_p104_003.png": {
       "source_pdf_page": 104,
       "bbox_per_mille": [
         594,
@@ -764,7 +752,25 @@
         614
       ]
     },
-    "p0117_602_687.png": {
+    "dig_p104_004.png": {
+      "source_pdf_page": 104,
+      "bbox_per_mille": [
+        85,
+        459,
+        362,
+        602
+      ]
+    },
+    "dig_p104_005.png": {
+      "source_pdf_page": 104,
+      "bbox_per_mille": [
+        389,
+        466,
+        554,
+        603
+      ]
+    },
+    "dig_p117_001.png": {
       "source_pdf_page": 117,
       "bbox_per_mille": [
         602,
@@ -773,7 +779,7 @@
         827
       ]
     },
-    "p0120_533_444.png": {
+    "dig_p120_001.png": {
       "source_pdf_page": 120,
       "bbox_per_mille": [
         533,
@@ -782,16 +788,7 @@
         557
       ]
     },
-    "p0121_240_232.png": {
-      "source_pdf_page": 121,
-      "bbox_per_mille": [
-        240,
-        232,
-        454,
-        347
-      ]
-    },
-    "p0121_588_221.png": {
+    "dig_p121_001.png": {
       "source_pdf_page": 121,
       "bbox_per_mille": [
         588,
@@ -800,7 +797,16 @@
         351
       ]
     },
-    "p0121_647_598.png": {
+    "dig_p121_002.png": {
+      "source_pdf_page": 121,
+      "bbox_per_mille": [
+        240,
+        232,
+        454,
+        347
+      ]
+    },
+    "dig_p121_003.png": {
       "source_pdf_page": 121,
       "bbox_per_mille": [
         647,
@@ -809,7 +815,10 @@
         743
       ]
     },
-    "p0124_222_737.png": {
+    "dig_p123_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p124_001.png": {
       "source_pdf_page": 124,
       "bbox_per_mille": [
         222,
@@ -818,7 +827,10 @@
         862
       ]
     },
-    "p0127_724_501.png": {
+    "dig_p125_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p127_001.png": {
       "source_pdf_page": 127,
       "bbox_per_mille": [
         724,
@@ -827,7 +839,7 @@
         628
       ]
     },
-    "p0128_562_201.png": {
+    "dig_p128_001.png": {
       "source_pdf_page": 128,
       "bbox_per_mille": [
         562,
@@ -836,7 +848,10 @@
         329
       ]
     },
-    "p0136_099_240.png": {
+    "dig_p131_001.png": {
+      "source_pdf_page": null
+    },
+    "dig_p136_001.png": {
       "source_pdf_page": 136,
       "bbox_per_mille": [
         99,
@@ -845,7 +860,7 @@
         364
       ]
     },
-    "p0136_594_710.png": {
+    "dig_p136_002.png": {
       "source_pdf_page": 136,
       "bbox_per_mille": [
         594,
@@ -854,7 +869,7 @@
         851
       ]
     },
-    "p0137_705_606.png": {
+    "dig_p137_001.png": {
       "source_pdf_page": 137,
       "bbox_per_mille": [
         705,
@@ -863,7 +878,7 @@
         722
       ]
     },
-    "p0139_717_601.png": {
+    "dig_p139_001.png": {
       "source_pdf_page": 139,
       "bbox_per_mille": [
         717,
@@ -872,7 +887,7 @@
         710
       ]
     },
-    "p0141_519_161.png": {
+    "dig_p141_001.png": {
       "source_pdf_page": 141,
       "bbox_per_mille": [
         519,
@@ -881,7 +896,7 @@
         277
       ]
     },
-    "p0142_109_153.png": {
+    "dig_p142_001.png": {
       "source_pdf_page": 142,
       "bbox_per_mille": [
         109,
@@ -890,7 +905,7 @@
         365
       ]
     },
-    "p0143_747_708.png": {
+    "dig_p143_001.png": {
       "source_pdf_page": 143,
       "bbox_per_mille": [
         747,
@@ -899,7 +914,7 @@
         818
       ]
     },
-    "p0145_235_559.png": {
+    "dig_p145_001.png": {
       "source_pdf_page": 145,
       "bbox_per_mille": [
         235,
@@ -908,16 +923,7 @@
         699
       ]
     },
-    "p0145_237_741.png": {
-      "source_pdf_page": 145,
-      "bbox_per_mille": [
-        237,
-        741,
-        429,
-        859
-      ]
-    },
-    "p0145_656_561.png": {
+    "dig_p145_002.png": {
       "source_pdf_page": 145,
       "bbox_per_mille": [
         656,
@@ -926,7 +932,16 @@
         689
       ]
     },
-    "p0145_667_743.png": {
+    "dig_p145_003.png": {
+      "source_pdf_page": 145,
+      "bbox_per_mille": [
+        237,
+        741,
+        429,
+        859
+      ]
+    },
+    "dig_p145_004.png": {
       "source_pdf_page": 145,
       "bbox_per_mille": [
         667,
@@ -935,7 +950,7 @@
         861
       ]
     },
-    "p0147_198_129.png": {
+    "dig_p147_001.png": {
       "source_pdf_page": 147,
       "bbox_per_mille": [
         198,
@@ -944,25 +959,7 @@
         286
       ]
     },
-    "p0147_224_671.png": {
-      "source_pdf_page": 147,
-      "bbox_per_mille": [
-        224,
-        671,
-        409,
-        834
-      ]
-    },
-    "p0147_559_636.png": {
-      "source_pdf_page": 147,
-      "bbox_per_mille": [
-        559,
-        636,
-        836,
-        855
-      ]
-    },
-    "p0147_602_151.png": {
+    "dig_p147_002.png": {
       "source_pdf_page": 147,
       "bbox_per_mille": [
         602,
@@ -971,16 +968,25 @@
         276
       ]
     },
-    "p0149_249_439.png": {
-      "source_pdf_page": 149,
+    "dig_p147_003.png": {
+      "source_pdf_page": 147,
       "bbox_per_mille": [
-        249,
-        439,
-        509,
-        545
+        559,
+        636,
+        836,
+        855
       ]
     },
-    "p0149_674_436.png": {
+    "dig_p147_004.png": {
+      "source_pdf_page": 147,
+      "bbox_per_mille": [
+        224,
+        671,
+        409,
+        834
+      ]
+    },
+    "dig_p149_001.png": {
       "source_pdf_page": 149,
       "bbox_per_mille": [
         674,
@@ -989,7 +995,16 @@
         547
       ]
     },
-    "p0150_545_115.png": {
+    "dig_p149_002.png": {
+      "source_pdf_page": 149,
+      "bbox_per_mille": [
+        249,
+        439,
+        509,
+        545
+      ]
+    },
+    "dig_p150_001.png": {
       "source_pdf_page": 150,
       "bbox_per_mille": [
         545,
@@ -998,7 +1013,7 @@
         211
       ]
     },
-    "p0151_676_347.png": {
+    "dig_p151_001.png": {
       "source_pdf_page": 151,
       "bbox_per_mille": [
         676,
@@ -1007,16 +1022,7 @@
         482
       ]
     },
-    "p0152_547_661.png": {
-      "source_pdf_page": 152,
-      "bbox_per_mille": [
-        547,
-        661,
-        777,
-        797
-      ]
-    },
-    "p0152_578_279.png": {
+    "dig_p152_001.png": {
       "source_pdf_page": 152,
       "bbox_per_mille": [
         578,
@@ -1025,7 +1031,16 @@
         371
       ]
     },
-    "p0153_609_682.png": {
+    "dig_p152_002.png": {
+      "source_pdf_page": 152,
+      "bbox_per_mille": [
+        547,
+        661,
+        777,
+        797
+      ]
+    },
+    "dig_p153_001.png": {
       "source_pdf_page": 153,
       "bbox_per_mille": [
         609,
@@ -1034,7 +1049,7 @@
         803
       ]
     },
-    "p0155_242_737.png": {
+    "dig_p155_001.png": {
       "source_pdf_page": 155,
       "bbox_per_mille": [
         242,
@@ -1043,7 +1058,7 @@
         830
       ]
     },
-    "p0155_606_741.png": {
+    "dig_p155_002.png": {
       "source_pdf_page": 155,
       "bbox_per_mille": [
         606,
@@ -1052,7 +1067,7 @@
         854
       ]
     },
-    "p0156_117_186.png": {
+    "dig_p156_001.png": {
       "source_pdf_page": 156,
       "bbox_per_mille": [
         117,
@@ -1061,16 +1076,7 @@
         298
       ]
     },
-    "p0157_247_166.png": {
-      "source_pdf_page": 157,
-      "bbox_per_mille": [
-        247,
-        166,
-        444,
-        271
-      ]
-    },
-    "p0157_458_130.png": {
+    "dig_p157_001.png": {
       "source_pdf_page": 157,
       "bbox_per_mille": [
         458,
@@ -1079,7 +1085,7 @@
         268
       ]
     },
-    "p0157_605_139.png": {
+    "dig_p157_002.png": {
       "source_pdf_page": 157,
       "bbox_per_mille": [
         605,
@@ -1088,25 +1094,22 @@
         266
       ]
     },
-    "p0161_186_389.png": {
-      "source_pdf_page": 161,
+    "dig_p157_003.png": {
+      "source_pdf_page": 157,
       "bbox_per_mille": [
-        186,
-        389,
-        377,
-        505
+        247,
+        166,
+        444,
+        271
       ]
     },
-    "p0161_431_374.png": {
-      "source_pdf_page": 161,
-      "bbox_per_mille": [
-        431,
-        374,
-        632,
-        506
-      ]
+    "dig_p159_001.png": {
+      "source_pdf_page": null
     },
-    "p0161_686_358.png": {
+    "dig_p159_002.png": {
+      "source_pdf_page": null
+    },
+    "dig_p161_001.png": {
       "source_pdf_page": 161,
       "bbox_per_mille": [
         686,
@@ -1115,26 +1118,23 @@
         505
       ]
     },
-    "part01_p025_fig1_18.png": {
-      "source_pdf_page": null
+    "dig_p161_002.png": {
+      "source_pdf_page": 161,
+      "bbox_per_mille": [
+        431,
+        374,
+        632,
+        506
+      ]
     },
-    "part04_p093_fig234.png": {
-      "source_pdf_page": null
-    },
-    "part06_p123_fig36.png": {
-      "source_pdf_page": null
-    },
-    "part06_p125_fig38.png": {
-      "source_pdf_page": null
-    },
-    "part06_p131_fig39.png": {
-      "source_pdf_page": null
-    },
-    "part07_p159_fig20.png": {
-      "source_pdf_page": null
-    },
-    "part07_p159_fig21.png": {
-      "source_pdf_page": null
+    "dig_p161_003.png": {
+      "source_pdf_page": 161,
+      "bbox_per_mille": [
+        186,
+        389,
+        377,
+        505
+      ]
     }
   }
 }

@@ -139,7 +139,13 @@ def scan_book_slots(bid):
                 # skip slots that are already tikz/<name> with matching .tex (still record for idempotency)
                 img_path = resolve_book_image_path(bid, val)
                 cap = slot["captions"][pidx] if pidx < len(slot["captions"]) else ""
-                slot_id = f"{fp.stem}_s{len(out):03d}"
+                # Figure files are named dig_p<page>_<n> (scripts/tools/rename_figures.py); the
+                # TikZ version of a crop shares its name, so the slot id is the file stem.
+                stem = Path(val).name
+                if val.startswith(("figures/", "tikz/")):
+                    slot_id = stem[:-4] if stem.endswith(".png") else stem
+                else:
+                    slot_id = f"{fp.stem}_s{len(out):03d}"
                 old = old_by_id.get(slot_id)
                 if old and (not img_path or not str(val).startswith("figures/")):
                     if old.get("orig_image"):

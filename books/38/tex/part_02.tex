@@ -36,7 +36,7 @@
 
 又如，考虑人口的年龄分布，则可取论域 $U=[0,200]$。为描述“老年”这一模糊概念，我们稍作一些分析。按习惯的看法，不超过 50 岁，无论如何不能看成“老年”；过了 70 岁，大家都会认为是“老年”，因此，若以 $\mu(x)$ 表示“老年”$\underset{\sim}{O}$ 的隶属函数，这个函数的定义域是 $[0,200]$，它在 $[0,50]$ 上恒取 $0$，在 $[70,200]$ 上恒取 $1$。所剩的，也是麻烦的，是 $[50,70]$ 这一段过渡期。然而，一个明显的事实是：年龄越大，被认为是“老年”的根据越充分，所以，$\mu(x)$ 应是年龄 $x$ 的增函数，作为简化的假设，可以令它是一个线性函数，即 $\mu(x)$ 的图形如图 4 所示。
 
-\zxswfig{0.6}{tikz/part_02_s004}{图 4}
+\zxswfig{0.6}{tikz/dig_p039_001}{图 4}
 
 它的解析表达式为
 \[
@@ -92,10 +92,10 @@ $\underset{\sim}{A}\cup\underset{\sim}{B}=$“胖或高”
 论域 $U=[0,1]$，隶属函数 $\mu_{\underset{\sim}{A}}$、$\mu_{\underset{\sim}{B}}$ 由图 5 给出，那么 $\overline{\underset{\sim}{A}}$、$\underset{\sim}{A}\cup\underset{\sim}{B}$、$\underset{\sim}{A}\cap\underset{\sim}{B}$ 的隶属函数分别表示为图 6、图 7、图 8。
 
 \begin{center}
-\zxswfiggraphic{0.94\linewidth}{tikz/part_02_s005}
+\zxswfiggraphic{0.94\linewidth}{tikz/dig_p041_001}
 \end{center}
 \begin{center}
-\zxswfiggraphic{0.94\linewidth}{tikz/part_02_s006}
+\zxswfiggraphic{0.94\linewidth}{tikz/dig_p041_002}
 \end{center}
 
 普通集合的运算满足八条重要性质 S1)$\sim$S8)，那么模糊集的运算是否也具有这些性质？我们应该逐条加以验证。
@@ -152,7 +152,7 @@ S1)$\sim$S3) 的证明是显然的，因为“取大”、“取小”运算满�
 又如，1 和 7 有明确的界限吗？请看下列符号
 
 \begin{center}
-\zxswfiggraphic{0.4\textwidth}{tikz/part_02_s007}
+\zxswfiggraphic{0.4\textwidth}{tikz/dig_p044_001}
 \end{center}
 
 最左端的肯定是 1，最右端的肯定是 7，但是，中间几个呢？上方的一横该多长才能使 1 变成 7。这个例子告诉我们，数码字（更一般地，所有字）的概念确实是模糊的。
@@ -286,7 +286,7 @@ U=\{(A,\ B,\ C)\mid A\geqslant B\geqslant C\geqslant 0,\ A+B+C=180\}
 
 取论域 $U$ 为实数集，则 $\underset{\sim}{a}=$“$a$ 左右”的隶属函数可这样确定：$a$ 肯定算 $a$ 左右，$\mu(a)=1$。通常说起“$a$ 左右”，左右有界，设分别为 $\alpha$，$\beta$，$\alpha<\beta$，即小不能小于 $\alpha$，大不能大过 $\beta$，则对 $x\leqslant\alpha$、$x\geqslant\beta$，隶属函数 $\mu(x)$ 都恒等于 $0$。问题在于 $(\alpha,\ a)$ 与 $(a,\ \beta)$ 这两个区间，它们正是较难处理的“中间地带”。作为最粗糙的近似，设 $\mu(x)$ 在这两个区间都是线性函数（图 9）。称这种类型的模糊数为三角形模糊数，记作 $a_{\alpha}^{\beta}$ 或 $a(\alpha,\ \beta)$，它的隶属函数的解析式是
 
-\zxswfig{0.48}{tikz/part_02_s008}{图 9}
+\zxswfig{0.48}{tikz/dig_p051_001}{图 9}
 
 \[
 \mu(x)=
@@ -389,7 +389,7 @@ $\underset{\sim}{R}_1\subseteq U\times V$ 为 $U$ 与 $V$ 的二元模糊关系�
 \]
 则 $\underset{\sim}{R}_1$ 与 $\underset{\sim}{R}_2$ 的合成是 $U$ 与 $W$ 的二元模糊关系，以 $\underset{\sim}{R}_1\circ\underset{\sim}{R}_2$ 表示。它的隶属函数可由如下考虑确定：$\mu_{\underset{\sim}{R}_1\circ\underset{\sim}{R}_2}(u_1,\ w_1)$ 表示 $u_1$ 与 $w_1$ 符合关系 $\underset{\sim}{R}_1\circ\underset{\sim}{R}_2$ 的程度。但 $u_1$ 与 $w_1$ 不是直接发生关系而是通过中间元素 $v$ 间接发生关系，即
 
-\zxswfig{0.35}{tikz/part_02_s009}{}
+\zxswfig{0.35}{tikz/dig_p056_001}{}
 
 $u_1$ 与 $w_1$ 间接发生关系的方式有两个，$u_1-v_1-w_1$ 和 $u_1-v_2-w_1$。按第一种方式，$u_1$ 与 $w_1$ 符合关系就要求 $u_1$ 与 $v_1$ 符合关系（程度为 0.7），同时 $v_1$ 与 $w_1$ 符合关系（程度为 1），所以 $u_1$ 与 $w_1$ 符合关系的程度为 $0.7\wedge 1=0.7$。按第二种方式，$u_1$ 与 $w_1$ 符合关系要求 $u_1$ 与 $v_2$ 符合关系（程度为 0.2）同时 $v_2$ 与 $w_1$ 符合关系（程度为 0.1），所以 $u_1$ 与 $w_1$ 符合关系的程度为 $0.2\wedge 0.1=0.1$。两种方式中只要有一种实现，$u_1$ 与 $w_1$ 就算符合关系。进行析取，则隶属度应为
 \[

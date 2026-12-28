@@ -60,7 +60,7 @@
 
 \[\frac{EF}{a} = \frac{DF}{b} = \frac{DE}{c} = k.\quad (k > 0)\]
 
-\zxswfig{0.47}{tikz/part_04_e000}{图 51}
+\zxswfig{0.47}{tikz/dig_p083_001}{图 51}
 由面积公式，得\noindent
 \[\begin{aligned}
 \triangle DEF &= \triangle FME + \triangle FMD + \triangle DME \\
@@ -104,7 +104,7 @@
 
 有趣的是：这个数学命题的提出，虽然已有三百多年了。但直到近代，还有好几位数学家，认为用初等几何或初等三角方法（即不用微积分）来证明它是很困难的。其实不然，人们后来发现这个命题的初等证法相当多，而且最早可追溯到 1690 年惠更斯（Huygens）的证法。有兴趣的读者可参看《初等数学论丛》（3）上，铁铮的文章。下面提供一个应用面积关系的证法。
 
-\zxswfig{0.56}{tikz/part_04_e001}{图 52}
+\zxswfig{0.56}{tikz/dig_p085_001}{图 52}
 \textbf{证明}\quad 设 $B^{*}$ 是 $B$ 点关于 $l$ 的对称点（图 52），
 \[B^{*}C = BC, \quad B^{*}C' = BC'.\]
 过 $A$、$B^{*}$ 分别作 $CA$、$CB^{*}$ 的垂线，顺次交 $l$ 于 $E$、$D$；两直线交于 $F$。在 $\triangle DEF$ 中，\noindent
@@ -126,7 +126,7 @@
 \[AC \cdot BD \leqslant AB \cdot CD + AD \cdot BC,\]
 等号当且仅当 $A$、$B$、$C$、$D$ 共圆时成立。
 
-\zxswfig{0.65}{tikz/part_04_e002}{图 53}
+\zxswfig{0.65}{tikz/dig_p086_001}{图 53}
 \textbf{证明}\quad 等式成立的情形，我们在第八节已证明过了，这里，我们用面积关系再给出一个证明。
 
 作 $\triangle ABD$ 的外接圆 $\odot O$，不妨设 $C$ 不在圆外（否则可换作 $\triangle ABC$ 的外接圆，$D$ 不在圆外）。连结 $AC$，并延长交 $\overset{\frown}{BD}$ 于 $C^{*}$。过 $C^{*}$ 作直径 $A^{*}C^{*}$，作直线 $A^{*}B$、$A^{*}D$，又过 $C^{*}$ 作直线平行于 $AA^{*}$ 分别交直线 $A^{*}B$、$A^{*}D$ 于 $D^{*}$、$B^{*}$。于是
@@ -160,7 +160,7 @@ BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*}
 
 按通常的约定，一个简单多边形的面积的正负，依照所规定的边界“走向”而定：如果指定边界走向为逆时针方向，那末面积为正；如果边界走向为顺时针方向，那末面积为负。至于边界的走向，可以在图上用箭头表示，也可以用顶点的排列顺序表明（图 54）。
 
-\zxswfig{0.85}{tikz/part_04_e003}{图 54}
+\zxswfig{0.85}{tikz/dig_p088_001}{图 54}
 
 以后，为了区别带号与不带号面积，我们在表示面积的符号上划一横线，以表示带号面积。如
 \[\begin{aligned}
@@ -176,7 +176,7 @@ BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*}
 
 读者自己可检验如图 55 所示的四边形，不论 $ABCD$ 是顺时针还是逆时针旋转，这个关系总是成立的。有趣的是，两个三角形相合并时，公共边界上的走向彼此相反。把这条走向相反的边“抵消”后，剩下的恰是所并得的图形。
 
-\zxswfig{0.68}{tikz/part_04_e004}{图 55}
+\zxswfig{0.68}{tikz/dig_p089_001}{图 55}
 类似地，引进“有向角”的概念。约定，如果 $\zxswbtPartIV ABC$ 的顶点 $A$—$B$—$C$ 按逆时针方向旋转，那末 $\angle ABC$ 为正角，反之为负角，并用记号 $\zxswdaPartIV ABC$ 表示有向角。显然，$\zxswdaPartIV ABC$ 所表示的正是由 $\overline{BC}$ 转到 $\overline{BA}$ 所转过的角度。按照这种记法，三角形带号面积公式为\noindent
 \[\begin{aligned}
 \zxswbtPartIV ABC &= \frac{1}{2}bc\sin\zxswdaPartIV CAB \\
@@ -187,7 +187,7 @@ BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*}
 \[\zxswbsPartIV_{ABCD} = \frac{1}{2}AC \cdot BD \sin(\widehat{\overline{AC}}, \widehat{\overline{BD}}).\]
 这里 $\widehat{\overline{AC}}$、$\widehat{\overline{BD}}$ 表示由 $\overline{AC}$ 到 $\overline{BD}$ 所转过的角。这样的公式，把各种情形都统一起来了。即使在 $AB$ 和 $CD$ 相交时，它仍有意义，这时 $\zxswbsPartIV_{ABCD}$ 表示的是 $ABCD$ 由于边自交而形成的两块面积的代数和（图 56）。这一点，请读者自己检验。
 
-\zxswfig{0.85}{tikz/part_04_e005}{图 56}
+\zxswfig{0.85}{tikz/dig_p090_001}{图 56}
 
 当把三角形面积比化为线段比时，可以相应地采用有向线段和带号比值。这样，在第六节里讲过的比例定理对于带号面积的比依然成立。即
 
@@ -235,7 +235,7 @@ BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*}
 
 显然，$A_{1}$、$A_{2}$、$A_{3}$ 的规范重心坐标分别是 $(1, 0, 0)$、$(0, 1, 0)$、$(0, 0, 1)$；当 $M$ 在 $A_{1}A_{2}$ 上时，它的第三坐标 $\mu_{3} = 0$，在 $A_{2}A_{3}$、$A_{3}A_{1}$ 上时，分别有 $\mu_{1}$、$\mu_{2}$ 为 $0$。
 
-\zxswfig{0.44}{tikz/part_04_e006}{图 57}
+\zxswfig{0.44}{tikz/dig_p093_001}{图 57}
 坐标三角形的三边 $A_{2}A_{3}$、$A_{3}A_{1}$、$A_{1}A_{2}$ 把平面分成 7 个区域，各区域的规范重心坐标的正、负号如图 57 所示。
 
 刚才已指出，只要知道了 $M$ 的面积坐标中的任意两实数，便可以确定点 $M$ 的位置。习惯上常常用两个固定的坐标，例如 $(s_{1}, s_{2})$ 与 $s$ 的比来表示 $M$，即
@@ -250,7 +250,7 @@ BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*}
 
 下面，我们分别导出面积坐标系里的定比分点公式、直线方程、两点距离公式和三角形面积公式。
 
-\zxswfig{0.44}{tikz/part_04_e007}{图 58}
+\zxswfig{0.44}{tikz/dig_p094_001}{图 58}
 \textbf{1. 定比分点公式}\quad 如图 58，如果点 $M$ 在直线 $M_{1}M_{2}$ 上，且 $\overline{M_{1}M} : \overline{MM_{2}} = \lambda : 1$，$M = (s_{1}, s_{2}, s_{3})$，$M_{i} = (s_{1}^{i}, s_{2}^{i}, s_{3}^{i})\ (i = 1, 2)$。
 
 求证：
@@ -320,7 +320,7 @@ s_{2} & s_{2}^{1} & s_{2}^{2} \\
 \therefore\quad &\frac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}s_{1} + \frac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}s_{2} = \zxswbtPartIV PQA_{3}.
 \end{aligned} \tag{6}\]
 
-\zxswblockl{0.42}{tikz/part_04_e008}{图 59}{这仍是一个一次方程，因为 $\dfrac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}$、$\dfrac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}$、$\zxswbtPartIV PQA_{3}$ 都是与 $l$ 有关的常数。}
+\zxswblockl{0.42}{tikz/dig_p096_001}{图 59}{这仍是一个一次方程，因为 $\dfrac{\overline{A_{3}Q}}{\overline{A_{3}A_{2}}}$、$\dfrac{\overline{A_{3}P}}{\overline{A_{3}A_{1}}}$、$\zxswbtPartIV PQA_{3}$ 都是与 $l$ 有关的常数。}
 
 利用 $s_{i} = \dfrac{s\mu_{i}}{\mu_{1} + \mu_{2} + \mu_{3}}$ 代换，又可把 (6) 式化为重心坐标系里的齐次一次方程。
 
@@ -333,7 +333,7 @@ s_{2} & s_{2}^{1} & s_{2}^{2} \\
 
 这里，点到直线的距离是带有符号的。约定：如果 $A_{1}$、$A_{2}$ 位于 $l$ 的同侧，那末 $h_{1}$、$h_{2}$ 同号，否则，$h_{1}$、$h_{2}$ 异号。
 
-\zxswfig{0.42}{tikz/part_04_e009}{图 60}
+\zxswfig{0.42}{tikz/dig_p097_002}{图 60}
 如图 60，设直线 $l$ 交 $A_{1}A_{2}$ 于 $P$，则点 $P$ 的坐标为 $(\mu_{1}, \mu_{2}, 0)$。因点 $P$ 在直线 $l$ 上，所以
 
 \[c_{1}\mu_{1} + c_{2}\mu_{2} = 0.\]
@@ -346,7 +346,7 @@ s_{2} & s_{2}^{1} & s_{2}^{2} \\
 同理可证
 \[h_{2} : h_{3} = c_{2} : c_{3}.\]
 
-\zxswfig{0.52}{tikz/part_04_e010}{图 61}
+\zxswfig{0.52}{tikz/dig_p097_001}{图 61}
 \textbf{（3）两点之间距离的公式}\quad 如图 61，设 $M = (s_{1}, s_{2}, s_{3})$，$N = (t_{1}, t_{2}, t_{3})$。分别过 $M$、$N$ 作 $A_{1}A_{3}$ 的平行线交 $A_{3}A_{2}$ 于 $M'$、$N'$，作 $A_{3}A_{2}$ 的平行线交 $A_{1}A_{3}$ 于 $M''$、$N''$，又设 $MM'$ 与 $NN''$ 交于 $P$。
 
 那末
@@ -401,7 +401,7 @@ N &= (\rho_{1} : \rho_{2} : \rho_{3}), \quad \left(\rho_{1} + \rho_{2} + \rho_{3
 
 在（11）式中，以 $\rho_{3} = 1 - \rho_{1} - \rho_{2}$ 及 $\mu_{3} = 1 - \mu_{1} - \mu_{2}$ 代入，可化出（10）式的第一式。这些公式的推导，留给读者自己完成。
 
-\zxswfig{0.43}{tikz/part_04_e011}{图 62}
+\zxswfig{0.43}{tikz/dig_p100_001}{图 62}
 \textbf{（4）三角形的面积公式}\quad 设三点：
 \[L = (r_{1}, r_{2}, r_{3}), \quad M = (s_{1}, s_{2}, s_{3}),\]
 \[N = (t_{1}, t_{2}, t_{3}).\]
@@ -459,7 +459,7 @@ N &= (\rho_{1} : \rho_{2} : \rho_{3}), \quad \rho_{1} + \rho_{2} + \rho_{3} = 1.
 
 应用面积坐标解三角形的几何题，有时显得特别方便，这里我们仅举一例。（有兴趣的读者请参看《初等数学论丛》（3）中杨路的文章：《谈谈重心坐标》。）
 
-\zxswblockl{0.45}{tikz/part_04_e012}{图 63}{\textbf{[例]}\quad 如图 63，$\triangle A_{1}A_{2}A_{3}$ 的外接圆半径为 $R$，圆心为 $O$。由平面上任一点 $P$ 作 $A_{2}A_{3}$、$A_{3}A_{1}$、$A_{1}A_{2}$ 的垂线，垂足顺次为 $P_{1}$、$P_{2}$、$P_{3}$。记 $\zxswbtPartIV A_{1}A_{2}A_{3} = s$，$\zxswbtPartIV P_{1}P_{2}P_{3} = \Delta$。求证：}\noindent
+\zxswblockl{0.45}{tikz/dig_p102_001}{图 63}{\textbf{[例]}\quad 如图 63，$\triangle A_{1}A_{2}A_{3}$ 的外接圆半径为 $R$，圆心为 $O$。由平面上任一点 $P$ 作 $A_{2}A_{3}$、$A_{3}A_{1}$、$A_{1}A_{2}$ 的垂线，垂足顺次为 $P_{1}$、$P_{2}$、$P_{3}$。记 $\zxswbtPartIV A_{1}A_{2}A_{3} = s$，$\zxswbtPartIV P_{1}P_{2}P_{3} = \Delta$。求证：}\noindent
 \[\overline{OP^{2}} = R^{2}\left(1 - \frac{4\Delta}{s}\right).\]
 \textbf{证明}\quad 设 $P$ 在右手系 $\zxswbtPartIV A_{1}A_{2}A_{3}$ 下的面积坐标为
 \[P = (s_{1}, s_{2}, s_{3}).\]
