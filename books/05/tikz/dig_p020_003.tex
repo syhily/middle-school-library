@@ -1,10 +1,11 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
-\draw[->] (-12,0) -- (26,0) node[below left=0.5mm] {$x$};
-\draw[->] (0,-14) -- (0,22) node[below left=0.5mm] {$y$};
-\draw[line width=0.85pt] plot[domain=-2.5:22,samples=60,smooth] (\x,{-0.11*(\x-2.5)*(\x-17)});
-\fill (2.5,0) circle (0.55);
-\fill (17,0) circle (0.55);
-\node[below left=0.3mm] at (0,0) {$O$};
-\node[anchor=north west,inner sep=0.5pt] at (3.2,-0.8) {$(x_1,0)$};
-\node[anchor=south west,inner sep=0.5pt] at (17.6,0.8) {$(x_2,0)$};
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{6.2}{7.8}\selectfont]
+\path[use as bounding box] (-11.16,-25.50) rectangle (28.26,12.96);
+\draw[->] (-10.41,0) -- (27.63,0) node[below left=0.2mm] {$x$};
+\draw[->] (0,-25.26) -- (0,11.34) node[left=0.2mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-3.48:19.44,samples=90,smooth] (\x,{-0.174213*\x*\x+2.777258*\x+-5.549992});
+\node[below left=0.2mm] at (0,0) {$O$};
+\fill (2.34,0) circle (0.55);
+\fill (13.60,0) circle (0.55);
+\node[anchor=north west,inner sep=0.4pt] at (2.74,-0.5) {$(x_1,0)$};
+\node[anchor=south west,inner sep=0.4pt] at (14.00,0.7) {$(x_2,0)$};
 \end{tikzpicture}

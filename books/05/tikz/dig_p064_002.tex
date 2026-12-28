@@ -1,18 +1,19 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
-\draw[->] (-22,0) -- (28,0) node[below left=0.5mm] {$x$};
-\draw[->] (0,-13) -- (0,30) node[below left=0.5mm] {$y$};
-\draw[dash dot,line width=0.65pt] (-4,-12) -- (-4,30);
-\draw[line width=0.85pt] plot[domain=-17:12.5,samples=80,smooth] (\x,{0.125*(\x+4)*(\x+4)-8});
-\draw[dashed,line width=0.6pt] (12,0) -- (12,24);
-\fill (12,24) circle (0.55);
-\fill (-4,0) circle (0.5);
-\fill (-12,0) circle (0.5);
-\fill (4,0) circle (0.5);
-\node[inner sep=0.3pt,anchor=north east,font=\fontsize{7.2}{8.2}\selectfont] at (-4.5,-0.7) {$-\frac{b}{2a}$};
-\node[anchor=north east] at (-12.4,-0.8) {$x_1$};
-\node[anchor=north] at (-1.8,-0.9) {$O$};
-\node[anchor=north west] at (4.5,-0.8) {$x_2$};
-\node[anchor=north] at (12,-0.8) {$p$};
-\node[anchor=west] at (12.8,24) {$f(p)$};
-\node[anchor=east] at (-17.8,15) {$y=f(x)$};
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{7.5}{9.2}\selectfont]
+\path[use as bounding box] (-26.73,-16.50) rectangle (15.27,21.21);
+\draw[->] (-26.13,0) -- (14.82,0) node[below left=0.3mm] {$x$};
+\draw[->] (0,-15.69) -- (0,19.71) node[left=0.3mm] {$y$};
+\draw[dash dot,line width=0.65pt] (-4.63,-15.49) -- (-4.63,19.51);
+\draw[line width=0.85pt] plot[domain=-16.98:8.01,samples=90,smooth] (\x,{0.163213*\x*\x+1.509585*\x+-6.127766});
+\draw[dashed,line width=0.6pt] (6.45,0) -- (6.45,10.41);
+\fill (6.45,10.41) circle (0.55);
+\fill (-4.63,0) circle (0.5);
+\fill (-12.30,0) circle (0.5);
+\fill (3.05,0) circle (0.5);
+\node[anchor=north east] at (-5.13,-0.7) {$-\dfrac{b}{2a}$};
+\node[anchor=north east] at (-12.70,-0.7) {$x_1$};
+\node[anchor=north east] at (-0.5,-0.7) {$O$};
+\node[anchor=north west] at (3.45,-0.7) {$x_2$};
+\node[anchor=north west] at (6.95,-0.8) {$p$};
+\node[anchor=west] at (7.15,10.41) {$f(p)$};
+\node[anchor=east] at (-17.48,11.0) {$y=f(x)$};
 \end{tikzpicture}

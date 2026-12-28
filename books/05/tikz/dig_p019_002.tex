@@ -1,6 +1,7 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
-\draw[->] (-15,0) -- (18,0) node[below left=0.5mm] {$x$};
-\draw[->] (0,-10) -- (0,25) node[below left=0.5mm] {$y$};
-\draw[line width=0.85pt] plot[domain=-7.5:14.5,samples=60,smooth] (\x,{0.12*(\x-3.5)*(\x-3.5)+3.5});
-\node[below left=0.3mm] at (0,0) {$O$};
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{6.2}{7.8}\selectfont]
+\path[use as bounding box] (-10.11,-7.56) rectangle (27.33,32.16);
+\draw[->] (-9.39,0) -- (26.97,0) node[below left=0.2mm] {$x$};
+\draw[->] (0,-7.53) -- (0,30.84) node[left=0.2mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-3.48:19.35,samples=90,smooth] (\x,{0.176363*\x*\x+-2.805433*\x+13.103302});
+\node[below left=0.2mm] at (0,0) {$O$};
 \end{tikzpicture}

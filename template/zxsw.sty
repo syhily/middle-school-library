@@ -26,6 +26,11 @@
 \RequirePackage{newtxmath}
 \RequirePackage{tikz}
 \usetikzlibrary{arrows.meta,calc,patterns,positioning,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,shapes.geometric,intersections,through}
+% Figure sources declare a fixed frame with \path[use as bounding box] / \useasboundingbox;
+% treat it as an ordinary invisible path instead of freezing the picture box, so labels and
+% strokes reaching past the frame stay inside the figure's box (figcache crops the PDF page
+% to that box, which would otherwise cut them off).
+\tikzset{use as bounding box/.code={}}
 \RequirePackage{etoolbox}
 \RequirePackage{needspace}
 \RequirePackage{hyperref}

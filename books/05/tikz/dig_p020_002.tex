@@ -1,8 +1,9 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{8.5}{10.5}\selectfont]
-\draw[->] (-14,0) -- (18,0) node[below left=0.5mm] {$x$};
-\draw[->] (0,-10) -- (0,24) node[below left=0.5mm] {$y$};
-\draw[line width=0.85pt] plot[domain=-5:14,samples=60,smooth] (\x,{0.13*(\x-4.5)*(\x-4.5)});
-\fill (4.5,0) circle (0.55);
-\node[below left=0.3mm] at (0,0) {$O$};
-\node[anchor=north,inner sep=1pt] at (5.5,-1.5) {$\left(-\frac{b}{2a},0\right)$};
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,>=latex,font=\fontsize{6.2}{7.8}\selectfont]
+\path[use as bounding box] (-11.04,-10.65) rectangle (27.66,28.86);
+\draw[->] (-10.20,0) -- (26.76,0) node[below left=0.2mm] {$x$};
+\draw[->] (0,-10.11) -- (0,27.09) node[left=0.2mm] {$y$};
+\draw[line width=0.85pt] plot[domain=-3.18:19.47,samples=90,smooth] (\x,{0.171573*\x*\x+-2.778361*\x+11.246664});
+\node[below left=0.2mm] at (0,0) {$O$};
+\fill (8.10,0) circle (0.55);
+\node[anchor=north] at (8.10,-0.8) {$\left(-\dfrac{b}{2a},0\right)$};
 \end{tikzpicture}
