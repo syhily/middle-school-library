@@ -5,4 +5,5 @@
 \node[v,label=below:{$v_c$}] (e) at (5.5,0.35) {};
 \node[v,label=above right:{$v_j$}] (f) at (7.1,1.15) {};
 \draw[de] (a)--(b) (b)--(c) (c)--(d) (d)--(e) (e)--(f);
+  \path[use as bounding box] ([xshift=-1.53mm,yshift=-0.47mm]current bounding box.south west) rectangle ([xshift=1.53mm,yshift=0.47mm]current bounding box.north east);
 \end{tikzpicture}

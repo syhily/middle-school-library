@@ -1,5 +1,5 @@
 \definecolor{zxswvc001}{rgb}{0.2000,0.2000,0.2000}
-\definecolor{zxswvc002}{rgb}{0.0780,0.3530,0.6270}
+\definecolor{zxswvc002}{rgb}{0.0000,0.0000,0.0000}
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
 \begin{scope}\clip (0.00,0.00)rectangle(25.55,16.38);
 \draw[draw=zxswvc001,line width=0.45pt](9.55,3.10) --(10.18,2.59) --(10.82,2.15) --(11.46,1.77) --(12.10,1.44) --(12.73,1.18) --(13.37,0.97) --(14.01,0.82) --(14.65,0.74) --(15.28,0.71) --(15.92,0.74) --(16.56,0.82) --(17.20,0.97) --(17.83,1.18) --(18.47,1.44) --(19.11,1.77) --(19.75,2.15) --(20.38,2.59) --(21.02,3.10) --(21.66,3.66) --(22.30,4.28) --(22.93,4.95) --(23.57,5.69) --(24.21,6.49) --(24.84,7.35);
@@ -27,4 +27,5 @@
 \end{scope}
 \node[anchor=center,inner sep=0pt,font=\fontsize{6.50bp}{7.80bp}\selectfont] at (23.54,14.53) {$a$};
 \node[anchor=center,inner sep=0pt,font=\fontsize{6.50bp}{7.80bp}\selectfont] at (8.73,3.10) {$b$};
+  \path[use as bounding box] ([xshift=-1.42mm,yshift=-1.65mm]current bounding box.south west) rectangle ([xshift=1.42mm,yshift=1.65mm]current bounding box.north east);
 \end{tikzpicture}

@@ -15,4 +15,5 @@
 \draw plot[smooth] coordinates {(-1.2,0.5) (-1.0,0.7) (-0.9,1.05)};
 \draw plot[smooth] coordinates {(0.3,-0.6) (0.45,-0.85) (0.75,-0.8)};
 \draw[->] (0.2,1.89) arc (84:45:1.9);
+  \path[use as bounding box] ([xshift=-3.23mm,yshift=-2.20mm]current bounding box.south west) rectangle ([xshift=3.23mm,yshift=2.20mm]current bounding box.north east);
 \end{tikzpicture}

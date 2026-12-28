@@ -27,4 +27,5 @@
 \coordinate (C) at (3.584,-0.236);
 \fill (C) circle[radius=1.1pt];
 \node[above=3pt] at (C) {$C$};
+  \path[use as bounding box] ([xshift=-2.40mm,yshift=-2.92mm]current bounding box.south west) rectangle ([xshift=2.40mm,yshift=2.92mm]current bounding box.north east);
 \end{tikzpicture}

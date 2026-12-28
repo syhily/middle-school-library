@@ -3,4 +3,5 @@
 \draw (32,32)--(68,32)--(68,68)--(32,68)--cycle;
 \draw (8,8)--(32,32) (92,8)--(68,32) (92,92)--(68,68) (8,92)--(32,68);
 \foreach \p in {(8,8),(92,8),(92,92),(8,92),(32,32),(68,32),(68,68),(32,68)} \node[v] at \p {};
+  \path[use as bounding box] ([xshift=-6.53mm,yshift=-1.14mm]current bounding box.south west) rectangle ([xshift=6.53mm,yshift=1.14mm]current bounding box.north east);
 \end{tikzpicture}

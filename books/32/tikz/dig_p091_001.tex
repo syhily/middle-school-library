@@ -1,5 +1,5 @@
 \definecolor{zxswvc000}{rgb}{1.0000,1.0000,1.0000}
-\definecolor{zxswvc001}{rgb}{0.9447,0.9612,0.9776}
+\definecolor{zxswvc001}{rgb}{1.0000,1.0000,1.0000}
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
 \begin{scope}\clip (0.00,0.00)rectangle(13.55,31.00);
 \filldraw[fill=zxswvc000,line width=0.8pt](2.43,1.31) --(2.43,29.69) ..controls(3.12,30.12)and(3.72,29.26)..(5.01,29.69) --(5.01,1.31) ..controls(4.32,1.74)and(3.72,0.88)..(2.43,1.31) --cycle;
@@ -20,4 +20,5 @@
 \draw[line width=0.4pt,dash pattern=on 2.99pt off 1pt](8.88,8.97) --(8.88,20.32);
 \draw[line width=0.4pt,dash pattern=on 2.99pt off 1.99pt](5.01,8.28) --(5.01,21.01);
 \end{scope}
+  \path[use as bounding box] ([xshift=-0.58mm,yshift=-3.28mm]current bounding box.south west) rectangle ([xshift=0.58mm,yshift=3.28mm]current bounding box.north east);
 \end{tikzpicture}

@@ -15,4 +15,5 @@
 \node[rotate=-55,fill=white,inner sep=1.5pt] at (-1.05,1.1) {反方向卫星};
 \node[fill=white,inner sep=1.5pt] at (1.05,-1.62) {赤道卫星};
 \node[anchor=west,fill=white,inner sep=1.5pt] at (2.85,1.95) {正方向卫星};
+  \path[use as bounding box] ([xshift=-4.06mm,yshift=-1.12mm]current bounding box.south west) rectangle ([xshift=4.06mm,yshift=1.12mm]current bounding box.north east);
 \end{tikzpicture}

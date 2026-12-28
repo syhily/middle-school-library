@@ -17,4 +17,5 @@
 \coordinate (lx) at ($(b2.west)+(-8mm,0)$);
 \draw[lw] (b5.west) -- node[lb,above]{是} (lx |- b5.west) -- (lx |- b2.west);
 \draw[arr] (lx |- b2.west) -- (b2.west);
+  \path[use as bounding box] ([xshift=-0.62mm,yshift=-2.45mm]current bounding box.south west) rectangle ([xshift=0.62mm,yshift=2.45mm]current bounding box.north east);
 \end{tikzpicture}

@@ -1,4 +1,5 @@
 \begin{tikzpicture}[x=5.800mm,y=5.800mm,line width=0.55pt,line cap=round,line join=round]
 \path[pattern=north east lines] (5,5) rectangle (6,6);
 \draw[step=1,line width=0.5pt] (0,0) grid (8,8);
+  \path[use as bounding box] ([xshift=-0.21mm,yshift=-1.30mm]current bounding box.south west) rectangle ([xshift=0.21mm,yshift=1.30mm]current bounding box.north east);
 \end{tikzpicture}

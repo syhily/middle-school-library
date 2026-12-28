@@ -17,4 +17,5 @@
 \draw[fill=white, line width=0.85pt] (2.390,1.552) circle (0.11);
 \node[font=\fontsize{12}{14}\selectfont\bfseries, anchor=north east] at (-2.430,-1.632) {$A$};
 \node[font=\fontsize{12}{14}\selectfont\bfseries, anchor=south west] at (2.430,1.632) {$B$};
+  \path[use as bounding box] ([xshift=-1.48mm,yshift=-5.88mm]current bounding box.south west) rectangle ([xshift=1.48mm,yshift=5.88mm]current bounding box.north east);
 \end{tikzpicture}

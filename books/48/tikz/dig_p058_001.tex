@@ -69,4 +69,5 @@
 \draw[line width=0.65pt] (nd2.west) -- (4.103,-1.642);
 \node[inner sep=1.2pt,font=\fontsize{9.5}{11.4}\selectfont,name=nd3] at (10.329,-0.211) {上左后角};
 \draw[line width=0.65pt] (nd3.south) -- (10.826,-1.781);
+  \path[use as bounding box] ([xshift=-10.01mm,yshift=-3.34mm]current bounding box.south west) rectangle ([xshift=10.01mm,yshift=3.34mm]current bounding box.north east);
 \end{tikzpicture}

@@ -28,4 +28,5 @@
 \node[anchor=center] at (2.230,2.130) {$x$};
 \draw[decorate,decoration={brace,mirror,amplitude=5pt}] (0.000,-0.784) -- (2.934,-0.784) node[midway,below=10pt] {$y$};
 \draw[decorate,decoration={brace,mirror,amplitude=5pt}] (2.934,-0.784) -- (7.200,-0.784) node[midway,below=10pt] {$c-y$};
+  \path[use as bounding box] ([xshift=-1.17mm,yshift=-1.19mm]current bounding box.south west) rectangle ([xshift=1.17mm,yshift=1.19mm]current bounding box.north east);
 \end{tikzpicture}

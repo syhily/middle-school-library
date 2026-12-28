@@ -22,4 +22,5 @@
 \node[anchor=center] at (21.000,2.400) {{\fontsize{11.5bp}{13bp}\selectfont\bfseries 7t}};
 \begin{scope}\clip (21,0) circle[radius=6.8mm];\fill (13,-8) rectangle (29,-1.9);\end{scope}
 \draw[line width=0.6pt] (14.471,-1.9) -- (27.529,-1.9);
+  \path[use as bounding box] ([xshift=-2.80mm,yshift=-1.37mm]current bounding box.south west) rectangle ([xshift=2.80mm,yshift=1.37mm]current bounding box.north east);
 \end{tikzpicture}

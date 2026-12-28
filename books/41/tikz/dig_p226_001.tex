@@ -22,5 +22,6 @@
   \draw[thin,dashed] (\c) -- (\g);
 }
 \fill (S) circle (0.05);
+  \path[use as bounding box] ([xshift=-0.49mm,yshift=-1.36mm]current bounding box.south west) rectangle ([xshift=0.49mm,yshift=1.36mm]current bounding box.north east);
 \end{tikzpicture}
 

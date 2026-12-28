@@ -18,4 +18,5 @@
 \node[v,label=above right:{$v_1$}] (v1) at (2.8,3.7) {};
 \draw[de] (v1)--node[lb,above left]{$9-7=2$} node[lb,below right]{$a_1$} (u1);
 \end{scope}
+  \path[use as bounding box] ([xshift=-1.43mm,yshift=-3.90mm]current bounding box.south west) rectangle ([xshift=1.43mm,yshift=3.90mm]current bounding box.north east);
 \end{tikzpicture}

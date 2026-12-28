@@ -682,4 +682,5 @@
 \filldraw[fill=white, draw=black, line width=0.6pt] (3.878,1.957) circle[radius=0.062cm];
 \fill[black] (3.878,1.957) circle[radius=0.028cm];
 \draw[line width=0.7pt] plot[smooth] coordinates {(3.532,1.791) (3.708,1.708) (3.878,1.791)};
+  \path[use as bounding box] ([xshift=-3.34mm,yshift=-3.90mm]current bounding box.south west) rectangle ([xshift=3.34mm,yshift=3.90mm]current bounding box.north east);
 \end{tikzpicture}

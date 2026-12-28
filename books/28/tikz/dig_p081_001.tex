@@ -20,4 +20,5 @@
 \draw[arr] (l.south |- b5.west) -- (l.south);
 \draw[lw] (l.north) -- (b3.west -| l.north);
 \draw[arr] (b3.west -| l.north) -- (b3.west);
+  \path[use as bounding box] ([xshift=-0.50mm,yshift=-8.22mm]current bounding box.south west) rectangle ([xshift=0.50mm,yshift=8.22mm]current bounding box.north east);
 \end{tikzpicture}

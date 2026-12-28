@@ -10,4 +10,5 @@
 \node[above] at (4.3,0.04) {$y$};
 \draw (0,-0.12) -- (0,-1.25) (5.2,-0.12) -- (5.2,-1.25);
 \draw[<->] (0,-0.95) -- (5.2,-0.95) node[midway,fill=white] {$l$};
+  \path[use as bounding box] ([xshift=-2.01mm,yshift=-1.99mm]current bounding box.south west) rectangle ([xshift=2.01mm,yshift=1.99mm]current bounding box.north east);
 \end{tikzpicture}

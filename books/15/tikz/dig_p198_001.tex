@@ -9,4 +9,5 @@
 \draw[line width=0.8pt] plot[domain=0:180, samples=60, smooth] ({1.90*sin(\x)}, {2.20*cos(\x)});
 \fill[black] (0,2.20) circle (0.06cm);
 \fill[black] (0,-2.20) circle (0.06cm);
+  \path[use as bounding box] ([xshift=-1.28mm,yshift=-3.41mm]current bounding box.south west) rectangle ([xshift=1.28mm,yshift=3.41mm]current bounding box.north east);
 \end{tikzpicture}

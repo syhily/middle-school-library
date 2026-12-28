@@ -12,4 +12,5 @@
 \draw[smooth, tension=0.5] plot[smooth, tension=0.5] coordinates {(94.58,24.58) (95.50,15.83) (94.58,7.08)};
 \draw (86.67,7.08) ++(180.00:7.92 and 2.50) arc[start angle=180.00, end angle=360.00, x radius=7.92, y radius=2.50];
 \draw (86.67,24.58) ellipse[x radius=7.92, y radius=2.50, rotate=0.00];
+  \path[use as bounding box] ([xshift=-5.60mm,yshift=-3.66mm]current bounding box.south west) rectangle ([xshift=5.60mm,yshift=3.66mm]current bounding box.north east);
 \end{tikzpicture}

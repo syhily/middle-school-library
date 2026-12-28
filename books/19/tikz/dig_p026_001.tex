@@ -18,4 +18,5 @@
   \pgfmathsetmacro{\xb}{35+16*\t}
   \draw[dashed,line width=0.35pt,-{Latex[length=1.4mm,width=1.1mm]}] (\xb,1.5)--(\xb+4,10.5);
 }
+  \path[use as bounding box] ([xshift=-4.65mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=4.65mm,yshift=0.00mm]current bounding box.north east);
 \end{tikzpicture}

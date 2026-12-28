@@ -15,4 +15,5 @@
 \coordinate (sx) at ($(b3.west)+(-5mm,0)$);
 \draw[lw] (b3.west) -- (sx |- b3.west) -- (sx |- b2.west);
 \draw[arr] (sx |- b2.west) -- (b2.west);
+  \path[use as bounding box] ([xshift=-3.47mm,yshift=-1.25mm]current bounding box.south west) rectangle ([xshift=3.47mm,yshift=1.25mm]current bounding box.north east);
 \end{tikzpicture}

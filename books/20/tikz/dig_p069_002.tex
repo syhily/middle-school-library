@@ -8,4 +8,5 @@
 \draw (89.00,32.50) ellipse[x radius=4.80, y radius=13.00, rotate=0.00];
 \draw (45.00,32.50) ++(90.00:4.80 and 13.00) arc[start angle=90.00, end angle=270.00, x radius=4.80, y radius=13.00];
 \draw[dashed] (45.00,32.50) ++(-90.00:4.80 and 13.00) arc[start angle=-90.00, end angle=90.00, x radius=4.80, y radius=13.00];
+  \path[use as bounding box] ([xshift=-2.48mm,yshift=-3.92mm]current bounding box.south west) rectangle ([xshift=2.48mm,yshift=3.92mm]current bounding box.north east);
 \end{tikzpicture}
