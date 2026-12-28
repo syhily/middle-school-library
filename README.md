@@ -93,6 +93,45 @@ make review PORT=9000 NO_BROWSER=1  # another port (busy ports are skipped); do 
 
 Every figure file is named `dig_p<page>_<n>`: the page of the original scan it comes from and its position among the figures of that page (top to bottom, left to right); the raster crop `figures/dig_p034_001.png` and its TikZ version `tikz/dig_p034_001.tex` share the name, and `source_map.json` records the crop's bounding box on that page. Nearly all illustrations are standalone TikZ sources in `books/<id>/tikz/*.tex`: book `32` was decompiled from a vector reference PDF, book `01` redrawn from an EPUB, the rest traced from the scanned crops and visually reviewed against the originals. `\zxswfiggraphic{width}{path}` inputs `<path>.tex` when it exists and otherwise falls back to `\includegraphics`; only a few photographs and illegible historical diagrams remain raster (books `39`–`43`). Re-running the vectorization needs extra Python packages plus `potrace` and `tesseract` — see [`scripts/tools/vectorize/README.md`](scripts/tools/vectorize/README.md).
 
+### Geometry OCR and compiled TikZ verification
+
+`scripts/tools/geo_ocr/` provides a local, candidate-based pipeline for straight-line and circle figures. It detects fitted primitives and labels, extracts nearby text constraints (currently midpoint/extension constructions), generates a TikZ candidate, compiles figures with the book's preamble, reads the resulting vector PDF, and reports geometric differences. Outputs go to `build/geo_ocr/<book>/<figure>/`; book sources are never rewritten by these commands.
+
+Use the Python environment described in `scripts/tools/vectorize/README.md` (NumPy, OpenCV and PyMuPDF), then run from the repository root:
+
+```bash
+PY=.venv-vectorize/bin/python
+$PY scripts/tools/geo_ocr/cli.py extract 06 dig_p007_002
+$PY scripts/tools/geo_ocr/cli.py verify  06 dig_p007_002
+$PY scripts/tools/geo_ocr/cli.py audit   06 --limit 12
+```
+
+`extract` writes `geometry.json`, `candidate.tex`, `candidate-verification.json`, `candidate-detected.png` and `candidate-overlay.png`. `verify` checks the current book TikZ and writes `current-verification.json` plus `repair-prompt.md`. `audit` processes every crop (or the first `--limit` crops) and writes a score-sorted `build/geo_ocr/<book>/audit.json`. The score is a bidirectional centerline distance after similarity registration; it is a triage aid, and the generated names, labels and text constraints remain hypotheses requiring review against the scan and text.
+
+For stage-three model comparison, install the pinned CPU llama.cpp runtime and quantized weights (about 5.3 GB downloaded, plus the local C++ build):
+
+```bash
+$PY scripts/tools/geo_ocr/setup_models.py
+$PY scripts/tools/geo_ocr/cli.py compare 06 dig_p007_002
+```
+
+This runs GDP-4B for geometric relations, Qwen3-VL-2B for approximate point grounding and direct TikZ generation, and compares the current, model-assisted and direct-model outputs after compilation. Model weights, logs and generated candidates stay in `build/`; `setup_models.py` verifies model SHA-256 checksums. `--llama /path/to/llama-mtmd-cli` selects an existing runtime. Extraction and verification do not require model downloads.
+
+The extended comparison also runs PGDPNet's fitted primitives and DeTikZify's direct TikZ output through the same verifier. It needs Docker, the two images below, and about 4.5 GB of additional model downloads. The default is DeTikZify TinyLlama 1.1B; DeTikZify v2.5-8B is also supported but is slow for single-figure CPU generation:
+
+```bash
+docker build -f scripts/tools/geo_ocr/pgdp.Dockerfile -t geo-ocr/pgdp scripts/tools/geo_ocr
+docker build -f scripts/tools/geo_ocr/detikzify.Dockerfile -t geo-ocr/detikzify scripts/tools/geo_ocr
+$PY scripts/tools/geo_ocr/setup_models.py --models extended --skip-build
+$PY scripts/tools/geo_ocr/cli.py extended 06 dig_p007_002
+# on a Mac with an MPS-capable GPU:
+$PY scripts/tools/geo_ocr/setup_models.py --models detikzify1b --mps --skip-build
+$PY scripts/tools/geo_ocr/cli.py extended 06 dig_p007_002 --mps
+# optional large model: append --large-model; setup: --models detikzify
+```
+
+Results and model logs are saved in `extended-comparison.json` and the figure's work directory. Add `--reuse` to the `extended` command to compile and verify existing model outputs without rerunning inference. PGDPNet uses the public `PeijieWang/PGDPNet` checkpoint; its text labels remain separate candidates because upstream does not provide character OCR.
+
 ## Footnotes
 
 All 48 volumes share one footnote style, defined centrally in `template/zxsw.sty` (black circle marker, numbering restarts on every page), so individual books need no footnote settings. Always use `\footnotemark` bare: wrapping it in `\text{...}` steps the counter several times and corrupts the per-page numbers.
