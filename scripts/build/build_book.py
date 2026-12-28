@@ -9,6 +9,7 @@ Optional: Ghostscript (`gs`) for compressing embedded grayscale images.
 """
 
 import argparse
+import difflib
 import hashlib
 import json
 import os
@@ -194,6 +195,36 @@ def merge_book_tex(parts_data):
     return "\n".join(merged)
 
 
+HEADER_RE = re.compile(r"^% =+ (\S+) =+$")
+
+
+def build_line_map(merged_text, files):
+    """For every source file, which lines of the final merged text are identical
+    to which lines of the file: [{"name", "header_line", "anchors":
+    [[merged_line, source_line, length], ...]}].  SyncTeX reports positions in
+    merged_body.tex; the review tool uses this map to name the real file and
+    line (scripts/tools/review/server.py, locate)."""
+    lines = merged_text.splitlines()
+    headers = {}
+    for n, line in enumerate(lines, 1):
+        m = HEADER_RE.match(line)
+        if m:
+            headers[m.group(1)] = n
+    out = []
+    for fp in files:
+        name = fp.stem
+        start = headers.get(name)
+        if not start:
+            continue
+        end = min((h for h in headers.values() if h > start), default=len(lines) + 1)
+        src = fp.read_text(encoding="utf-8").splitlines()
+        region = lines[start:end - 1]
+        anchors = [[start + 1 + blk.b, blk.a + 1, blk.size]
+                   for blk in difflib.SequenceMatcher(None, src, region, autojunk=False).get_matching_blocks() if blk.size]
+        out.append({"name": name, "header_line": start, "anchors": anchors})
+    return out
+
+
 HEADING_CMD_RE = re.compile(r"\\(zxswchapter|zxswsec|zxswfrontsec)\s*\{")
 CN_SEC_RE = re.compile(r"^\s*[一二三四五六七八九十]{1,3}[、\s]")
 NUM_SEC_RE = re.compile(r"^\s*\d+(?:\s*[.．]|\s+)(?![0-9])")
@@ -333,7 +364,7 @@ def run_latex_passes(bbuild: Path, passes: int, timeout: int):
     Returns (last_log, passes_run, converged, error_context) where error_context is
     None unless a pass failed.
     """
-    cmd = ["xelatex", "-interaction=nonstopmode", "-halt-on-error", "main.tex"]
+    cmd = ["xelatex", "-interaction=nonstopmode", "-halt-on-error", "-synctex=1", "main.tex"]
     last_log = ""
     prev_sig = None
     converged = False
@@ -402,6 +433,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
     merged_text = merge_book_tex(parts_data)
     merged_text, page_breaks = enforce_page_breaks(merged_text)
     (bbuild / "merged_body.tex").write_text(merged_text, encoding="utf-8")
+    (bbuild / "linemap.json").write_text(json.dumps(build_line_map(merged_text, files), ensure_ascii=False), encoding="utf-8")
 
     for fname in ("zxsw.sty", "zxsw_logo.pdf"):
         shutil.copy2(ROOT / "template" / fname, bbuild / fname)

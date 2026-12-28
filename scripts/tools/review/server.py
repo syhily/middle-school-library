@@ -58,6 +58,7 @@ EDITOR_APPS = [
 ]
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import locate  # noqa: E402
 import tocmap  # noqa: E402
 
 for ext, ctype in ((".mjs", "text/javascript"), (".wasm", "application/wasm"),
@@ -261,17 +262,46 @@ def write_list(kind, bid, items):
     os.replace(tmp, path)
 
 
+def sanitize_rect(rect):
+    rect = rect or {}
+    return {k: float(rect.get(k, 0.0)) for k in ("x", "y", "w", "h")}
+
+
+def sanitize_tex(tex):
+    """Source location stored with an annotation (see locate.py)."""
+    if not isinstance(tex, dict) or not tex.get("file"):
+        return None
+    figures = []
+    for f in tex.get("figures") or []:
+        if isinstance(f, dict) and f.get("name"):
+            figures.append({
+                "name": str(f["name"])[:64], "tikz": str(f.get("tikz", ""))[:160],
+                "tikz_lines": int(f.get("tikz_lines") or 0), "png": str(f.get("png", ""))[:160],
+                "page": int(f["page"]) if f.get("page") else None,
+                "bbox": [float(v) for v in f["bbox"]][:4] if isinstance(f.get("bbox"), list) else None,
+                "ref_file": str(f.get("ref_file", ""))[:32], "ref_line": int(f.get("ref_line") or 0),
+                "call": str(f.get("call", ""))[:300],
+            })
+    return {"file": re.sub(r"[^\w-]", "", str(tex["file"]))[:32], "line": int(tex.get("line") or 0),
+            "line_end": int(tex.get("line_end") or tex.get("line") or 0),
+            "snippet": str(tex.get("snippet", ""))[:2000], "figures": figures[:12]}
+
+
 def sanitize_annotation(item):
     rect = item.get("rect") or {}
+    left_rect = item.get("leftRect")
     return {
         "id": str(item.get("id", ""))[:32],
         "rightPage": int(item.get("rightPage", 1)),
         "leftPage": int(item.get("leftPage") or item.get("rightPage") or 1),
-        "rect": {k: float(rect.get(k, 0.0)) for k in ("x", "y", "w", "h")},
+        "rect": sanitize_rect(rect),
+        "leftRect": sanitize_rect(left_rect) if isinstance(left_rect, dict) and left_rect.get("w") else None,
         "text": str(item.get("text", "")),
         "note": str(item.get("note", "")),
         "kind": str(item.get("kind", "")),
         "image": str(item.get("image", "")),
+        "imageLeft": str(item.get("imageLeft", "")),
+        "tex": sanitize_tex(item.get("tex")),
         "createdAt": str(item.get("createdAt", "")),
         "updatedAt": str(item.get("updatedAt", "")),
     }
@@ -516,6 +546,21 @@ class ReviewHandler(BaseHTTPRequestHandler):
             target.write_text(text, encoding="utf-8")
             return self.send_json({"path": target.relative_to(ROOT).as_posix()})
 
+        m = re.fullmatch(r"/api/book/(\d{2})/locate", path)
+        if m and method == "POST":
+            if m[1] not in BOOKS:
+                return self.send_error(404)
+            payload = self.read_json()
+            try:
+                page = int(payload["page"])
+                rect = {k: float((payload.get("rect") or {}).get(k, 0)) for k in ("x", "y", "w", "h")}
+                size = [float(v) for v in payload.get("size") or []] if len(payload.get("size") or []) == 2 else None
+            except (KeyError, TypeError, ValueError) as exc:
+                return self.send_error(400, f"expected {{page, rect: {{x, y, w, h}}, size: [w, h]}}: {exc}")
+            if payload.get("side") == "original":
+                return self.send_json(locate.locate_original(m[1], page, rect))
+            return self.send_json(locate.locate_typeset(m[1], page, rect, str(payload.get("text") or ""), size))
+
         m = re.fullmatch(r"/api/book/(\d{2})/(annotations|anchors)(?:/([\w-]+))?", path)
         if m:
             bid, kind, item_id = m[1], m[2], m[3]
@@ -548,9 +593,11 @@ class ReviewHandler(BaseHTTPRequestHandler):
                     items = read_list(kind, bid)
                     kept = [a for a in items if a.get("id") != item_id]
                     for a in items:
-                        image = a.get("image") if a.get("id") == item_id else None
-                        if image and image.startswith("review/exports/"):
-                            (ROOT / image).unlink(missing_ok=True)
+                        if a.get("id") != item_id:
+                            continue
+                        for image in (a.get("image"), a.get("imageLeft")):
+                            if image and image.startswith("review/exports/"):
+                                (ROOT / image).unlink(missing_ok=True)
                     write_list(kind, bid, kept)
                 return self.send_json(kept)
 

@@ -33,6 +33,9 @@ const state = {
   tocActive: -1,
   anchorCache: null,
   selection: null,
+  leftSel: null,
+  locate: null,
+  locateOrig: null,
   editingId: null,
   dialogPage: null,
   dialogRect: null,
@@ -459,14 +462,22 @@ class DocView {
 
   /* drag selection ----------------------------------------------------- */
 
+  drawRect(page, rect, cls) {
+    const el = document.createElement("div");
+    el.className = cls;
+    Object.assign(el.style, { left: `${rect.x * 100}%`, top: `${rect.y * 100}%`,
+      width: `${rect.w * 100}%`, height: `${rect.h * 100}%` });
+    page.overlay.append(el);
+    return el;
+  }
+
   bindSelection() {
     const sc = this.scroller;
     sc.addEventListener("pointerdown", (e) => {
       if (e.button !== 0 || !state.selectMode || this.drag) return;
-      if (e.target.closest(".ann-box")) return;
+      if (e.target.closest(".ann-box, button, a, input, select, textarea")) return;
       const pageEl = e.target.closest(".page");
       if (!pageEl) return;
-      if ($("#ann-dialog").open) closeDialog();
       e.preventDefault();
       this.drag = { p: this.pages[+pageEl.dataset.index], x0: e.clientX, y0: e.clientY,
         pointerId: e.pointerId, moved: false, rectEl: null, rect: null };
@@ -498,7 +509,8 @@ class DocView {
       try { if (sc.hasPointerCapture(e.pointerId)) sc.releasePointerCapture(e.pointerId); } catch { /* synthetic event */ }
       if (!d.moved) return;
       if (!d.rect || d.rect.w * d.rect.h < 0.0004) { d.rectEl?.remove(); return; }
-      openAnnotationDialog(d.p, d.rect, d.rectEl);
+      d.rectEl.classList.add(this.side === "original" ? "left" : "right");
+      onSelection(this, d.p, d.rect, d.rectEl);
     };
     sc.addEventListener("pointerup", finish);
     sc.addEventListener("pointercancel", (e) => {
@@ -793,22 +805,53 @@ function leftPageForRight(rightPage, frac = 0) {
   return clamp(Math.floor(mapCoord(rightPage + frac, "right")), 1, L.pages.length);
 }
 
+const perMille = (v) => Math.round(v * 1000);
+
+function rectText(rect) {
+  return `左上 (${pct(rect.x)}, ${pct(rect.y)})，右下 (${pct(rect.x + rect.w)}, ${pct(rect.y + rect.h)})`;
+}
+
 function annBlock(ann, index) {
   const b = state.book;
-  const src = sourceFileFor(ann.leftPage);
   const text = ann.text ? "\n  > " + ann.text.replace(/\n/g, "\n  > ") : "（无文字，应为图片或公式）";
-  return [
-    `## ${index}. 重排版第 ${ann.rightPage} 页（原书第 ${ann.leftPage} 页）`,
+  const lines = [
+    `## ${index}. 重排版第 ${ann.rightPage} 页${ann.leftPage ? `（原书第 ${ann.leftPage} 页）` : ""}`,
     ``,
-    `- 原书 PDF：${b.original.path} 第 ${ann.leftPage} 页`,
     `- 重排版 PDF：${b.typeset.path} 第 ${ann.rightPage} 页`,
-    `- LaTeX 源文件：${src ? `${src}（按原书页码对应 books/${b.id}/source_map.json 的 files_source_pages）` : "未在 source_map.json 的 files_source_pages 中找到对应源文件"}`,
-    `- 圈选位置：重排版第 ${ann.rightPage} 页，左上 (${pct(ann.rect.x)}, ${pct(ann.rect.y)})，右下 (${pct(ann.rect.x + ann.rect.w)}, ${pct(ann.rect.y + ann.rect.h)})，相对页面宽高的比例`,
+    `- 圈选位置（重排版）：${rectText(ann.rect)}，相对页面宽高的比例`,
+  ];
+  if (ann.leftPage) {
+    lines.push(`- 原书 PDF：${b.original.path} 第 ${ann.leftPage} 页`);
+    if (ann.leftRect) {
+      lines.push(`- 圈选位置（原书）：${rectText(ann.leftRect)}，相对页面宽高的比例；页面坐标 [${perMille(ann.leftRect.x)}, ${perMille(ann.leftRect.y)}, ${perMille(ann.leftRect.x + ann.leftRect.w)}, ${perMille(ann.leftRect.y + ann.leftRect.h)}]‰（千分比，与 source_map.json 一致）`);
+    } else {
+      lines.push(`- 原书位置：第 ${ann.leftPage} 页（按目录对应推算，未框选）`);
+    }
+  }
+  const tex = ann.tex || {};
+  if (tex.file) {
+    const span = tex.line_end && tex.line_end !== tex.line ? `第 ${tex.line}–${tex.line_end} 行` : `第 ${tex.line} 行`;
+    lines.push(`- LaTeX 源码：books/${b.id}/tex/${tex.file}.tex ${span}（圈选区域在源码中的位置，按 SyncTeX 定位）：`);
+    lines.push("  ```", ...String(tex.snippet || "").split("\n").map((l) => "  " + l), "  ```");
+  } else {
+    const src = sourceFileFor(ann.leftPage);
+    lines.push(`- LaTeX 源文件：${src ? `${src}（按原书页码对应 books/${b.id}/source_map.json 的 files_source_pages，未能定位到行）` : "未能定位源文件"}`);
+  }
+  for (const f of tex.figures || []) {
+    const parts = [];
+    if (f.tikz) parts.push(`TikZ 源文件 ${f.tikz}${f.tikz_lines ? `（${f.tikz_lines} 行）` : ""}`);
+    if (f.png) parts.push(`原书裁切图 ${f.png}`);
+    if (f.page) parts.push(`原书 PDF 第 ${f.page} 页` + (f.bbox ? `，框 [${f.bbox.map(perMille).join(", ")}]‰` : ""));
+    lines.push(`- 图片 ${f.name}：${parts.join("；") || "无文件记录"}`);
+    if (f.ref_file) lines.push(`  引用处：books/${b.id}/tex/${f.ref_file}.tex 第 ${f.ref_line} 行 \`${f.call || ""}\``);
+  }
+  lines.push(
     `- 圈选文字（自动提取，可能有误）：${text}`,
-    `- 圈选截图：${ann.image || "（无）"}`,
+    `- 圈选截图：${ann.image || "（无）"}${ann.imageLeft ? `；原书截图：${ann.imageLeft}` : ""}`,
     `- 问题类型：${ann.kind || "未分类"}`,
     `- 修改要求：${ann.note.replace(/\n/g, "\n  ")}`,
-  ].join("\n");
+  );
+  return lines.join("\n");
 }
 
 function buildPrompt(ann) {
@@ -819,7 +862,7 @@ function buildPrompt(ann) {
     `书籍：${b.id}《${b.title}》（${b.author}）`,
     annBlock(ann, annIndex(ann.id) + 1),
     ``,
-    `请先打开原书该页与圈选截图核对问题，再修改对应的 LaTeX 源文件，运行 \`make ${b.id}\` 重新编译，并在 ${b.typeset.path} 中确认结果。`,
+    `请先打开原书该页与圈选截图核对问题，再修改对应的 LaTeX 源文件（图片问题修改对应的 TikZ 源文件），运行 \`make ${b.id}\` 重新编译，并在 ${b.typeset.path} 中确认结果。`,
   ].join("\n");
 }
 
@@ -851,40 +894,44 @@ function updateAnnCount() {
 }
 
 function renderAnnotations() {
-  const view = state.views.typeset;
-  if (!view) return;
-  const byPage = new Map();
-  state.annotations.forEach((a, i) => {
-    if (!byPage.has(a.rightPage)) byPage.set(a.rightPage, []);
-    byPage.get(a.rightPage).push([i, a]);
-  });
-  for (const p of view.pages) {
-    const list = byPage.get(p.num) || [];
-    const key = list.map(([i, a]) => `${i}:${a.id}:${a.kind}:${a.note}`).join("|");
-    if (p.annKey === key) continue;
-    p.annKey = key;
-    p.overlay.querySelectorAll(".ann-box").forEach((e) => e.remove());
-    for (const [i, a] of list) {
-      const box = document.createElement("div");
-      box.className = "ann-box";
-      box.dataset.id = a.id;
-      box.style.left = `${a.rect.x * 100}%`;
-      box.style.top = `${a.rect.y * 100}%`;
-      box.style.width = `${a.rect.w * 100}%`;
-      box.style.height = `${a.rect.h * 100}%`;
-      box.title = `#${i + 1}${a.kind ? ` [${a.kind}]` : ""}\n${a.note}`;
-      const badge = document.createElement("span");
-      badge.className = "ann-badge";
-      badge.textContent = String(i + 1);
-      box.append(badge);
-      box.addEventListener("pointerdown", (e) => e.stopPropagation());
-      box.addEventListener("click", (e) => {
-        e.stopPropagation();
-        openAnnotationDialog(p, a.rect, null, a);
-      });
-      p.overlay.append(box);
+  const R = state.views.typeset, L = state.views.original;
+  if (!R || !L) return;
+  const draw = (view, pageOf, rectOf, cls, keyName) => {
+    const byPage = new Map();
+    state.annotations.forEach((a, i) => {
+      const page = pageOf(a);
+      if (!page) return;
+      if (!byPage.has(page)) byPage.set(page, []);
+      byPage.get(page).push([i, a]);
+    });
+    for (const p of view.pages) {
+      const list = byPage.get(p.num) || [];
+      const key = list.map(([i, a]) => `${i}:${a.id}:${a.kind}:${a.note}:${JSON.stringify(rectOf(a))}`).join("|");
+      if (p[keyName] === key) continue;
+      p[keyName] = key;
+      p.overlay.querySelectorAll(".ann-box" + (cls ? "." + cls : "")).forEach((e) => e.remove());
+      for (const [i, a] of list) {
+        const rect = rectOf(a);
+        const box = document.createElement("div");
+        box.className = "ann-box" + (cls ? " " + cls : "");
+        box.dataset.id = a.id;
+        Object.assign(box.style, { left: `${rect.x * 100}%`, top: `${rect.y * 100}%`, width: `${rect.w * 100}%`, height: `${rect.h * 100}%` });
+        box.title = `#${i + 1}${a.kind ? ` [${a.kind}]` : ""}\n${a.note}`;
+        const badge = document.createElement("span");
+        badge.className = "ann-badge";
+        badge.textContent = String(i + 1);
+        box.append(badge);
+        box.addEventListener("pointerdown", (e) => e.stopPropagation());
+        box.addEventListener("click", (e) => {
+          e.stopPropagation();
+          openAnnotationDialog(R.pages[a.rightPage - 1], a.rect, null, a);
+        });
+        p.overlay.append(box);
+      }
     }
-  }
+  };
+  draw(R, (a) => a.rightPage, (a) => a.rect, "", "annKey");
+  draw(L, (a) => (a.leftRect ? a.leftPage : null), (a) => a.leftRect, "left", "annKeyLeft");
   updateAnnCount();
   renderAnnList();
 }
@@ -902,7 +949,7 @@ function renderAnnList() {
         <button type="button" class="btn" data-act="copy">复制 Prompt</button>
         <button type="button" class="btn danger" data-act="delete">删除</button>
       </div>
-    </li>`).join("") || `<li class="muted">还没有批注。在右栏拖动鼠标圈选即可新建。</li>`;
+    </li>`).join("") || `<li class="muted">还没有批注。在任一栏拖动鼠标圈选即可新建。</li>`;
   ol.querySelectorAll("button[data-act]").forEach((btn) => btn.addEventListener("click", () => {
     const li = btn.closest("li");
     const ann = state.annotations.find((a) => a.id === li.dataset.id);
@@ -918,12 +965,13 @@ function renderAnnList() {
 function jumpToAnnotation(ann) {
   const R = state.views.typeset, L = state.views.original;
   if (R.pages[ann.rightPage - 1]) R.scrollToPage(ann.rightPage, { silent: true });
-  if (state.sync && L.pages[ann.leftPage - 1]) L.scrollToPage(ann.leftPage, { silent: true });
-  const box = R.pages[ann.rightPage - 1]?.overlay.querySelector(`.ann-box[data-id="${CSS.escape(ann.id)}"]`);
-  if (box) {
-    box.classList.remove("flash");
-    void box.offsetWidth;
-    box.classList.add("flash");
+  if (L.pages[ann.leftPage - 1]) L.scrollToPage(ann.leftPage, { silent: true });
+  for (const view of [R, L]) {
+    for (const box of view.pages.flatMap((p) => [...p.overlay.querySelectorAll(`.ann-box[data-id="${CSS.escape(ann.id)}"]`)])) {
+      box.classList.remove("flash");
+      void box.offsetWidth;
+      box.classList.add("flash");
+    }
   }
 }
 
@@ -962,76 +1010,229 @@ function positionDialog(sel) {
   dlg.style.top = `${Math.round(top)}px`;
 }
 
-function openAnnotationDialog(page, rect, rectEl, existing = null) {
+/* ------------------------------------------------------------------ selection flow */
+
+/* A drag on either pane: with no dialog open it starts an annotation from that
+   side; with the dialog open it refines the side it was made on. */
+function onSelection(view, page, rect, rectEl) {
+  if (!$("#ann-dialog").open) {
+    if (view.side === "typeset") openAnnotationDialog(page, rect, rectEl);
+    else openAnnotationDialog(null, null, null, null, { page: page.num, rect, rectEl });
+    return;
+  }
+  if (view.side === "typeset") setDialogTypesetRect(page, rect, rectEl);
+  else setDialogLeftRect(page.num, rect, rectEl, false);
+}
+
+function setDialogTypesetRect(page, rect, rectEl) {
   const dlg = $("#ann-dialog");
-  const isNew = !existing;
+  if (state.selection?.rectEl) state.selection.rectEl.remove();
+  if (!rectEl) rectEl = state.views.typeset.drawRect(page, rect, "sel-rect right");
+  state.selection = { page, rect, rectEl };
+  state.dialogPage = page;
+  state.dialogRect = rect;
+  state.locate = null;
+  renderDialogMeta();
+  $("#ann-text").value = "";
+  dlg.show();  // no-op when already open
+  positionDialog(selectionRect(page, rect));
+  updatePromptPreview();
+  extractAndLocate(page, rect);
+}
+
+/* The original side of the annotation: a rect drawn by the user, or one taken
+   from the figure record (auto) that the user may replace by dragging. */
+function setDialogLeftRect(page, rect, rectEl, auto) {
+  const L = state.views.original;
+  page = page?.num ?? page;
+  if (state.leftSel?.rectEl && state.leftSel.rectEl !== rectEl) state.leftSel.rectEl.remove();
+  if (!rectEl) rectEl = L.drawRect(L.pages[page - 1], rect, "sel-rect left" + (auto ? " auto" : ""));
+  rectEl.classList.add("left");
+  state.leftSel = { page, rect, rectEl, auto };
+  $("#ann-left-page").value = String(page);
+  renderDialogMeta();
+  updatePromptPreview();
+  locateOriginalSide(page, rect);
+  if (!auto || state.dialogPage) return;
+  L.scrollToPage(page, { silent: true });
+}
+
+function renderDialogMeta() {
+  if (!state.dialogPage && !state.leftSel) return;
+  const b = state.book;
+  $("#ann-dialog-title").textContent = state.editingId ? `编辑批注 #${annIndex(state.editingId) + 1}` : "新建批注";
+  const right = state.dialogPage
+    ? `重排版 ${b.typeset.path} 第 ${state.dialogPage.num} 页 · 圈选 ${pct(state.dialogRect.w)} × ${pct(state.dialogRect.h)}`
+    : "重排版：尚未圈选 —— 请在右栏拖动框选对应区域";
+  $("#ann-dialog-meta").textContent = right;
+  const status = $("#ann-left-sel");
+  if (state.leftSel) {
+    status.textContent = `第 ${state.leftSel.page} 页 ${rectText(state.leftSel.rect)}${state.leftSel.auto ? "（自动：来自图片记录，可在左栏重新框选）" : ""}`;
+    status.classList.toggle("auto", !!state.leftSel.auto);
+  } else {
+    status.textContent = $("#ann-left-page").value ? `第 ${$("#ann-left-page").value} 页（页码按目录推算，可在左栏拖动框选）` : "未框选";
+    status.classList.remove("auto");
+  }
+  $("#ann-save").disabled = !state.dialogPage;
+  $("#ann-save-copy").disabled = !state.dialogPage;
+  $("#ann-text").disabled = !state.dialogPage;
+  renderLocate();
+}
+
+/* What the located source and figures look like in the dialog. */
+function renderLocate() {
+  const box = $("#ann-locate");
+  if (!box) return;
+  const hits = state.locate?.hits || [];
+  const primary = hits.find((h) => h.primary) || hits[0];
+  const figures = [];
+  for (const h of hits) for (const f of h.figures || []) if (!figures.some((x) => x.name === f.name)) figures.push(f);
+  for (const f of state.locateOrig?.figures || []) if (!figures.some((x) => x.name === f.name)) figures.push(f);
+  const parts = [];
+  if (primary) {
+    const span = primary.line_end && primary.line_end !== primary.line ? `第 ${primary.line}–${primary.line_end} 行` : `第 ${primary.line} 行`;
+    parts.push(`源码：<code>${esc(primary.file)}.tex</code> ${span}` + (hits.length > 1 ? `（另有 ${hits.length - 1} 处邻近命中）` : ""));
+  } else if (state.dialogPage) {
+    parts.push(state.locate ? "源码：未能定位（请重新构建以生成 SyncTeX 数据）" : "源码：定位中…");
+  }
+  for (const f of figures.slice(0, 3)) {
+    parts.push(`图片 <code>${esc(f.name)}</code>` + (f.page ? `，原书第 ${f.page} 页` : "") + (f.tikz ? "，TikZ" : "") + (f.ref_file ? `，引用于 ${esc(f.ref_file)}.tex:${f.ref_line}` : ""));
+  }
+  box.innerHTML = parts.map((t, i) => `<div>${i === 0 && primary ? `<button type="button" class="link" id="ann-open-source" title="在所选编辑器中打开源码">${t}</button>` : t}</div>`).join("");
+  $("#ann-open-source")?.addEventListener("click", () => openSourceFile(`books/${state.book.id}/tex/${primary.file}.tex`));
+  if (primary) {
+    $("#ann-prompt-preview").closest("details")?.setAttribute("open", "");
+  }
+}
+
+async function extractAndLocate(page, rect) {
+  const dlg = $("#ann-dialog");
+  const token = {};
+  state.locateToken = token;
+  renderLocate();
+  let text = "";
+  try { text = await state.views.typeset.textInRect(page, rect); } catch (err) { console.error("text extraction failed", err); }
+  if (state.locateToken !== token || state.dialogPage !== page) return;
+  if (!$("#ann-text").value) $("#ann-text").value = text;
+  try {
+    const res = await api(`/api/book/${state.book.id}/locate`, jsonBody({ page: page.num, rect, text,
+      size: [page.w, page.h] }));
+    if (state.locateToken !== token) return;
+    state.locate = res;
+    renderLocate();
+    updatePromptPreview();
+    // the figure's recorded place in the scan becomes the original selection unless the user set one
+    const fig = (res.hits || []).flatMap((h) => h.figures || []).find((f) => f.page && f.bbox && f.bbox.length === 4);
+    if (fig && !state.leftSel && !$("#ann-left-page").dataset.touched) {
+      const [x0, y0, x1, y1] = fig.bbox;
+      setDialogLeftRect(fig.page, { x: x0, y: y0, w: x1 - x0, h: y1 - y0 }, null, true);
+      if (!state.sync) state.views.original.scrollToPage(fig.page, { silent: true });
+    }
+  } catch (err) {
+    console.error("locate failed", err);
+    if (state.locateToken === token) { state.locate = { hits: [] }; renderLocate(); }
+  }
+}
+
+async function locateOriginalSide(page, rect) {
+  const token = {};
+  state.locateOrigToken = token;
+  try {
+    const res = await api(`/api/book/${state.book.id}/locate`, jsonBody({ side: "original", page, rect }));
+    if (state.locateOrigToken !== token) return;
+    state.locateOrig = res;
+    renderLocate();
+    updatePromptPreview();
+  } catch (err) {
+    console.error("locate (original) failed", err);
+  }
+}
+
+function openAnnotationDialog(page, rect, rectEl, existing = null, leftFirst = null) {
+  const dlg = $("#ann-dialog");
   closeDialog();
-  if (rectEl) { state.views.typeset.pages[page.index].overlay.append(rectEl); state.selection = { page, rect, rectEl }; }
-  else if (isNew) {
-    rectEl = document.createElement("div");
-    rectEl.className = "sel-rect";
-    Object.assign(rectEl.style, { left: `${rect.x * 100}%`, top: `${rect.y * 100}%`,
-      width: `${rect.w * 100}%`, height: `${rect.h * 100}%` });
-    page.overlay.append(rectEl);
+  const L = state.views.original;
+  // typeset side
+  if (page) {
+    if (!rectEl) rectEl = state.views.typeset.drawRect(page, rect, "sel-rect right");
     state.selection = { page, rect, rectEl };
   }
   state.editingId = existing?.id ?? null;
   state.dialogPage = page;
   state.dialogRect = rect;
-
-  $("#ann-dialog-title").textContent = existing ? `编辑批注 #${annIndex(existing.id) + 1}` : `新建批注`;
-  $("#ann-dialog-meta").textContent =
-    `重排版 ${state.book.typeset.path} 第 ${page.num} 页 · 圈选 ${pct(rect.w)} × ${pct(rect.h)}`;
-  $("#ann-left-page").max = String(state.views.original.pages.length || 9999);
-  $("#ann-left-page").value = String(existing ? existing.leftPage : leftPageForRight(page.num, rect.y));
+  state.locate = null;
+  state.locateOrig = null;
+  // original side: the saved one, the one just drawn, or none (page inferred from the TOC)
+  delete $("#ann-left-page").dataset.touched;
+  const leftRect = existing?.leftRect, leftPage = existing ? existing.leftPage : leftFirst?.page ?? leftPageForRight(page.num, rect.y);
+  $("#ann-left-page").max = String(L.pages.length || 9999);
+  $("#ann-left-page").value = String(leftPage);
+  state.leftSel = null;
+  if (leftFirst) setDialogLeftRect(leftFirst.page, leftFirst.rect, leftFirst.rectEl, false);
+  else if (leftRect && L.pages[leftPage - 1]) setDialogLeftRect(leftPage, leftRect, null, false);
   $("#ann-kind").value = existing?.kind ?? "";
   $("#ann-text").value = existing?.text ?? "";
   $("#ann-note").value = existing?.note ?? "";
   $("#ann-error").hidden = true;
-  $("#ann-delete").hidden = isNew;
-
+  $("#ann-delete").hidden = !existing;
   if (!dlg.open) dlg.show();
-  positionDialog(selectionRect(page, rect));
+  if (page) positionDialog(selectionRect(page, rect));
+  else if (state.leftSel) positionDialog(selectionRect(L.pages[leftPage - 1], state.leftSel.rect));
+  renderDialogMeta();
   updatePromptPreview();
   $("#ann-note").focus();
-
-  if (isNew) {
-    state.views.typeset.textInRect(page, rect).then((text) => {
-      if (dlg.open && state.editingId === null && state.dialogPage === page && !$("#ann-text").value) {
-        $("#ann-text").value = text;
-        updatePromptPreview();
-      }
-    }).catch((err) => console.error("text extraction failed", err));
-  }
+  if (page) extractAndLocate(page, rect);
+  if (state.leftSel) locateOriginalSide(state.leftSel.page, state.leftSel.rect);
 }
 
 function closeDialog() {
   const dlg = $("#ann-dialog");
   if (dlg?.open) dlg.close();
   if (state.selection?.rectEl) state.selection.rectEl.remove();
+  if (state.leftSel?.rectEl) state.leftSel.rectEl.remove();
   state.selection = null;
+  state.leftSel = null;
+  state.locate = null;
+  state.locateOrig = null;
   state.editingId = null;
+  state.dialogPage = null;
 }
 
 function dialogAnnotation() {
   const existing = state.annotations.find((a) => a.id === state.editingId);
-  const rect = state.dialogRect;
+  const rect = state.dialogRect || { x: 0, y: 0, w: 0, h: 0 };
+  const pageInput = clamp(parseInt($("#ann-left-page").value, 10) || 1, 1, state.views.original.pages.length || 1);
+  const leftSel = state.leftSel && state.leftSel.page === pageInput ? state.leftSel : null;
+  const hits = state.locate?.hits || [];
+  const primary = hits.find((h) => h.primary) || hits[0];
+  const figures = [];
+  for (const h of hits) for (const f of h.figures || []) if (!figures.some((x) => x.name === f.name)) figures.push(f);
+  for (const f of state.locateOrig?.figures || []) if (f.refs?.length && !figures.some((x) => x.name === f.name)) {
+    const ref = f.refs[0];
+    figures.push({ ...f, ref_file: ref.file, ref_line: ref.line, call: ref.call });
+  }
   return {
     id: existing?.id ?? newId(),
-    rightPage: state.dialogPage.num,
-    leftPage: clamp(parseInt($("#ann-left-page").value, 10) || 1, 1, state.views.original.pages.length || 1),
+    rightPage: state.dialogPage?.num ?? existing?.rightPage ?? 1,
+    leftPage: pageInput,
     rect: { x: r4(rect.x), y: r4(rect.y), w: r4(rect.w), h: r4(rect.h) },
+    leftRect: leftSel ? { x: r4(leftSel.rect.x), y: r4(leftSel.rect.y), w: r4(leftSel.rect.w), h: r4(leftSel.rect.h) } : null,
     text: $("#ann-text").value.trim(),
     note: $("#ann-note").value.trim(),
     kind: $("#ann-kind").value,
+    tex: primary ? { file: primary.file, line: primary.line, line_end: primary.line_end, snippet: primary.snippet,
+                     figures: figures.map((f) => ({ name: f.name, tikz: f.tikz || "", tikz_lines: f.tikz_lines || 0, png: f.png || "",
+                       page: f.page || null, bbox: f.bbox || null, ref_file: f.ref_file || "", ref_line: f.ref_line || 0, call: f.call || "" })) }
+                : (existing?.tex ?? null),
     image: existing?.image ?? "",
+    imageLeft: existing?.imageLeft ?? "",
     createdAt: existing?.createdAt ?? "",
     updatedAt: "",
   };
 }
 
 function updatePromptPreview() {
-  if (!state.dialogPage) return;
+  if (!state.dialogPage && !state.leftSel) return;
   const ann = dialogAnnotation();
   if (!ann.note) { $("#ann-prompt-preview").textContent = "（填写批注内容后生成）"; return; }
   const saved = state.annotations.some((a) => a.id === ann.id);
@@ -1049,19 +1250,27 @@ function showAnnError(message) {
   el.hidden = false;
 }
 
+async function exportCrop(view, page, rect, name) {
+  const dataUrl = await view.cropToDataUrl(page, rect);
+  const out = await api(`/api/book/${state.book.id}/export`, jsonBody({ name, dataUrl }));
+  return out.path;
+}
+
 async function saveAnnotation({ copyAfter = false } = {}) {
   const ann = dialogAnnotation();
+  if (!state.dialogPage) { showAnnError("请先在右栏（重排版）框选对应区域。"); return; }
   if (!ann.note) { showAnnError("请填写批注内容。"); $("#ann-note").focus(); return; }
   const existing = state.annotations.find((a) => a.id === ann.id);
   const buttons = document.querySelectorAll("#ann-dialog button");
   buttons.forEach((b) => { b.disabled = true; });
   try {
-    if (!existing) {
-      const dataUrl = await state.views.typeset.cropToDataUrl(state.dialogPage, ann.rect);
-      const name = `p${String(ann.rightPage).padStart(3, "0")}-${ann.id}.png`;
-      const out = await api(`/api/book/${state.book.id}/export`, jsonBody({ name, dataUrl }));
-      ann.image = out.path;
-    }
+    const stem = `p${String(ann.rightPage).padStart(3, "0")}-${ann.id}`;
+    if (!existing?.image) ann.image = await exportCrop(state.views.typeset, state.dialogPage, ann.rect, `${stem}.png`);
+    else ann.image = existing.image;
+    const leftChanged = !existing || JSON.stringify(existing.leftRect) !== JSON.stringify(ann.leftRect) || existing.leftPage !== ann.leftPage;
+    if (state.leftSel && (leftChanged || !existing.imageLeft)) {
+      ann.imageLeft = await exportCrop(state.views.original, state.views.original.pages[state.leftSel.page - 1], state.leftSel.rect, `${stem}-original.png`);
+    } else ann.imageLeft = existing?.imageLeft ?? "";
     state.annotations = await api(`/api/book/${state.book.id}/annotations`, jsonBody(ann));
     sortAnnotations();
     const prompt = buildPrompt(ann);
@@ -1192,7 +1401,8 @@ function renderCompareShell() {
     </div>`;
 
   state.views.original = new DocView("original", $("#scroll-original"), $("#pages-original"));
-  state.views.typeset = new DocView("typeset", $("#scroll-typeset"), $("#pages-typeset"), { annotatable: true });
+  state.views.typeset = new DocView("typeset", $("#scroll-typeset"), $("#pages-typeset"));
+  for (const view of Object.values(state.views)) view.bindSelection();
 
   for (const side of SIDES) {
     const scroller = $(`#scroll-${side}`);
@@ -1268,6 +1478,16 @@ async function initEditors() {
 function selectedPart() {
   const name = $("#source-part")?.value;
   return state.book?.sources?.find((p) => p.name === name) ?? null;
+}
+
+async function openSourceFile(path, app = $("#editor-select").value) {
+  try {
+    await api("/api/open", jsonBody({ path, app }));
+    const label = app === "finder" ? "Finder" : $("#editor-select").selectedOptions[0]?.textContent ?? "应用";
+    toast(`已在 ${label} 中打开 ${path.split("/").pop()}`);
+  } catch (err) {
+    toast(`打开失败：${err.message}`);
+  }
 }
 
 async function openSource(app) {
@@ -1519,6 +1739,15 @@ function wire() {
     $(sel).addEventListener("input", updatePromptPreview);
     $(sel).addEventListener("change", updatePromptPreview);
   }
+  $("#ann-left-page").addEventListener("input", (e) => {
+    e.target.dataset.touched = "1";
+    const page = clamp(parseInt(e.target.value, 10) || 1, 1, state.views.original.pages.length || 1);
+    if (state.leftSel && page !== state.leftSel.page) {
+      const rect = state.leftSel.rect;
+      setDialogLeftRect(page, rect, null, false);
+    }
+    renderDialogMeta();
+  });
   $("#ann-cancel").addEventListener("click", closeDialog);
   $("#ann-save-copy").addEventListener("click", () => saveAnnotation({ copyAfter: true }));
   $("#ann-delete").addEventListener("click", async () => {

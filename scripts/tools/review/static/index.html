@@ -42,7 +42,7 @@
       <div class="field-row">
         <label class="field">
           <span>原书 PDF 页码</span>
-          <input id="ann-left-page" type="number" min="1" step="1" required>
+          <input id="ann-left-page" type="number" min="1" step="1">
         </label>
         <label class="field">
           <span>问题类型</span>
@@ -57,6 +57,9 @@
           </select>
         </label>
       </div>
+      <div class="sel-status" id="ann-left-sel">未框选</div>
+      <div class="locate" id="ann-locate"></div>
+
       <label class="field">
         <span>批注内容（需要怎么改）</span>
         <textarea id="ann-note" rows="4" required placeholder="例如：公式 (3.2) 的编号应为 (3.3)，分式溢出了行宽"></textarea>
@@ -75,7 +78,7 @@
         <button type="submit" class="btn primary" id="ann-save">保存</button>
         <button type="button" class="btn primary" id="ann-save-copy">保存并复制 Prompt</button>
       </div>
-      <p class="hint">⌘/Ctrl + Enter 保存 · Esc 取消</p>
+      <p class="hint">⌘/Ctrl + Enter 保存 · Esc 取消 · 左右两栏都可拖动框选；图片会自动关联 TikZ 源文件与原书位置</p>
     </form>
   </dialog>
 
