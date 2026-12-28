@@ -5,17 +5,18 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,0) -- (4.5,0) -- (4.5,3.5) --cycle;
-\draw[m] (4.5,3.5) -- (2.8,0);
-\draw[s] (4.5,0.2) -- (4.3,0.2) -- (4.3,0);
-\draw[s] (4.105,3.193) arc (217.875:244.093:0.5);
-\node[anchor=center] at (3.996,2.878) {$\alpha$};
-\draw[s] (4.282,3.05) arc (244.093:270:0.5);
-\node[anchor=center] at (4.321,2.72) {$\beta$};
+\draw[m] (0,0) -- (4.85,0) -- (4.83,2.78) -- cycle;
+\draw[m] (4.83,2.78) -- (3.08,0);
+\draw[s] (4.85,0.18) -- (4.67,0.18) -- (4.67,0);
+\draw[s] (4.439988156067386, 2.555521133305866) arc (209.92341197069044:237.80973269817858:0.45);
+\node[anchor=center] at (4.25,2.22) {$\alpha$};
+\draw[s] (4.5902703625992975, 2.399172347443456) arc (237.80973269817858:270.4121927414023:0.45);
+\node[anchor=center] at (4.60,2.00) {$\beta$};
 \node[anchor=north east] at (-0.1,-0.16) {$A$};
-\node[anchor=north] at (2.8,-0.18) {$B$};
-\node[anchor=north west] at (4.6,-0.16) {$C$};
-\node[anchor=south west] at (4.62,3.64) {$P$};
+\node[anchor=north] at (3.08,-0.18) {$B$};
+\node[anchor=north west] at (4.97,-0.16) {$C$};
+\node[anchor=south west] at (4.95,2.90) {$P$};
 \node[anchor=center] at (1.55,0.75) {$I$};
-\node[anchor=center] at (3.8,1.05) {$II$};
+\node[anchor=center] at (4.05,0.92) {$II$};
+  \path[use as bounding box] ([xshift=-1.85mm,yshift=-4.45mm]current bounding box.south west) rectangle ([xshift=1.85mm,yshift=4.45mm]current bounding box.north east);
 \end{tikzpicture}

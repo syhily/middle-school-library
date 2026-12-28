@@ -1,5 +1,9 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,font=\fontsize{9}{11}\selectfont]
-\fill[pattern=north east lines] (0,0) rectangle (72,26);
+\begin{scope}
+  \clip (0,0) rectangle (72,26);
+  \foreach \x in {-34,-31.9,...,72}
+    \draw[line width=0.45pt] (\x,0) -- (\x+12.4,26);
+\end{scope}
 \draw (0,0) rectangle (96,26);
 \draw[line width=0.85pt] (72,0) -- (72,26);
 \draw[dash pattern=on 3pt off 2pt] (48,0) -- (48,26);
@@ -14,4 +18,5 @@
 \node[fill=white,inner sep=0.8pt,font=\fontsize{7.5}{8.5}\selectfont,align=center] at (68,13) {1\\4\\亩};
 \node at (84,15.5) {$x$亩};
 \node at (84,7) {（棉花田）};
+  \path[use as bounding box] ([xshift=-0.65mm,yshift=-6.18mm]current bounding box.south west) rectangle ([xshift=0.65mm,yshift=6.18mm]current bounding box.north east);
 \end{tikzpicture}

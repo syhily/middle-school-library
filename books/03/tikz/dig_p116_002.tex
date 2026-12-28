@@ -5,21 +5,22 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont},
   every node/.style={lbl}]
-\draw[m] (0,3.157) circle (1.643);
-\draw[m] (-2.9,0) -- (2.9,0) -- (1.15,4.8) -- (-1.15,4.8) --cycle;
+\draw[m] (0,3.6388) circle (1.1612);
+\draw[m] (-1.92,0) -- (1.92,0) -- (0.95,4.8) -- (-0.95,4.8) -- cycle;
 \draw[m] (0,4.8) -- (0,0);
-\draw[d] (-2.9,0) -- (0,3.157);
-\draw[d] (2.9,0) -- (0,3.157);
-\draw[d] (0,3.157) -- (-1.543,3.722);
-\draw[d] (0,3.157) -- (1.15,4.8);
-\draw[d] (0,3.157) -- (-1.15,4.8);
-\draw[s] (-2.25,0) arc (0:69.969:0.65);
-\node[anchor=center] at (-1.948,0.444) {$\alpha$};
-\node[anchor=center] at (0.38,3.507) {$1$};
-\fill (0,3.157) circle (0.035);
-\node[anchor=west] at (0.26,3.107) {$O$};
-\node[anchor=south east] at (-1.25,5) {$D$};
-\node[anchor=south west] at (1.25,5) {$C$};
-\node[anchor=north east] at (-3.02,-0.2) {$A$};
-\node[anchor=north west] at (3.02,-0.2) {$B$};
+\draw[d] (-1.92,0) -- (0,3.6388);
+\draw[d] (1.92,0) -- (0,3.6388);
+\draw[d] (0,3.6388) -- (-1.1383,3.8689);
+\draw[d] (0,3.6388) -- (0.95,4.8);
+\draw[d] (0,3.6388) -- (-0.95,4.8);
+\draw[s] (-1.42,0) arc (0:62:0.5);
+\node[anchor=center] at (-1.32,0.30) {$\alpha$};
+\node[anchor=center] at (0.26,4.45) {$1$};
+\fill (0,3.6388) circle (0.035);
+\node[anchor=west] at (0.16,3.59) {$O$};
+\node[anchor=south east] at (-1.01,4.94) {$D$};
+\node[anchor=south west] at (1.01,4.94) {$C$};
+\node[anchor=north east] at (-1.98,-0.08) {$A$};
+\node[anchor=north west] at (1.98,-0.08) {$B$};
+  \path[use as bounding box] ([xshift=-1.30mm,yshift=-4.91mm]current bounding box.south west) rectangle ([xshift=1.30mm,yshift=4.91mm]current bounding box.north east);
 \end{tikzpicture}

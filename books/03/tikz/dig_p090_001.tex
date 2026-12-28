@@ -42,26 +42,30 @@
 \node[anchor=north] at (1.6,-0.68) {$\overline{S}_{ABCD}>0$};
 \end{scope}
 \begin{scope}[shift={(8.3,0.55)}]
-\draw[m] (0,0) -- (2.7,2.5) -- (2.85,0.05);
-\draw[t] (2.85,0.05) -- (0.1,2.55);
-\draw[m] (0.1,2.55) -- (0,0);
-\draw[t] (0.1,2.55) -- (2.7,2.5);
-\draw[t] (0,0) -- (2.85,0.05);
-\draw[d] (2.7,2.5) ++(-1:0.25) -- ++(-1:1.5);
-\draw[s] (2.7,2.5) ++(222.8:0.42) arc (222.8:273.5:0.42);
-\draw[->,s] (0.653,0.605) -- (0.859,0.795);
-\draw[->,s] (2.003,1.855) -- (2.209,2.045);
-\draw[->,s] (2.184,0.656) -- (1.976,0.844);
-\draw[->,s] (0.809,1.906) -- (0.601,2.094);
-\draw[->,s] (0.056,1.435) -- (0.044,1.115);
-\draw[->,s] (2.765,1.435) -- (2.785,1.115);
-\node[anchor=north east] at (-0.12,-0.1) {$A$};
-\node[anchor=south] at (2.7,2.64) {$B$};
-\node[anchor=north west] at (2.95,-0.06) {$C$};
-\node[anchor=south east] at (-0.04,2.68) {$D$};
-\node[anchor=center] at (1.48,1.02) {$P$};
-\node[anchor=center, font=\fontsize{13}{16}\selectfont] at (0.45,1.30) {$+$};
-\node[anchor=center, font=\fontsize{13}{16}\selectfont] at (2.32,1.30) {$-$};
-\node[anchor=north] at (1.4,-0.68) {$\overline{S}_{ABCD}=\overline{\triangle}APD+\overline{\triangle}PBC$};
+\draw[m] (0,1.0) -- (2.5,2.6736) -- (2.8512,0.0083);
+\draw[t] (2.8512,0.0083) -- (0.0207,2.5083);
+\draw[m] (0.0207,2.5083) -- (0,1.0);
+\draw[t] (0.0207,2.5083) -- (2.5,2.6736);
+\draw[t] (0,1.0) -- (2.8512,0.0083);
+\draw[d] (2.5,2.6736) -- ++(-21.25:2.394);
+\draw[->,s] (2.5,2.6736) ++(-21.25:0.5) arc (-21.25:183.81:0.5);
+\draw[->,s] (3.655,2.225) -- (3.897,2.131);
+\draw[->,s] (0.442,1.296) -- (0.658,1.44);
+\draw[->,s] (1.442,1.965) -- (1.658,2.11);
+\draw[->,s] (1.9579,0.7972) -- (1.7631,0.9694);
+\draw[->,s] (0.6842,1.9222) -- (0.4894,2.0944);
+\draw[->,s] (0.013,1.914) -- (0.009,1.654);
+\draw[->,s] (2.62,1.763) -- (2.654,1.505);
+\draw[->,s] (1.117,2.581) -- (0.858,2.564);
+\draw[->,s] (1.132,0.606) -- (1.377,0.521);
+\node[anchor=center] at (-0.021,2.694) {$D$};
+\node[anchor=center] at (2.5,2.86) {$B$};
+\node[anchor=center] at (2.74,-0.219) {$C$};
+\node[anchor=center] at (-0.136,0.793) {$A$};
+\node[anchor=center] at (0.938,1.393) {$P$};
+\node[anchor=center, font=\fontsize{13}{16}\selectfont] at (0.236,1.723) {$+$};
+\node[anchor=center, font=\fontsize{13}{16}\selectfont] at (1.942,1.537) {$-$};
+\node[anchor=center] at (1.4,-0.72) {$\overline{S}_{ABCD}=\overline{\triangle}APD+\overline{\triangle}PBC$};
 \end{scope}
+  \path[use as bounding box] ([xshift=-1.82mm,yshift=-0.43mm]current bounding box.south west) rectangle ([xshift=1.82mm,yshift=0.43mm]current bounding box.north east);
 \end{tikzpicture}

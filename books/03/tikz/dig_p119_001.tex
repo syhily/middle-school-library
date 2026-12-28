@@ -9,11 +9,11 @@
 \coordinate (A) at (1.77,-0.819);
 \coordinate (B) at (-0.165,1.943);
 \coordinate (C) at (-1.58,-1.142);
-\coordinate (Q) at (1.878,0.527);
-\coordinate (Cp) at (-1.878,-0.527);
+\coordinate (Q) at (1.8775,0.5269);
+\coordinate (Cp) at (-1.8775,-0.5269);
 \coordinate (P) at (1.498,0.343);
-\coordinate (Ap) at (0.633,3.095);
-\coordinate (Bp) at (2.56,-0.882);
+\coordinate (Ap) at (1.0061,3.6320);
+\coordinate (Bp) at (2.2663,-0.8588);
 \draw[d] (Cp) -- (Q);
 \draw[d] (Cp) -- (B) -- (Ap);
 \draw[d] (Cp) -- (A) -- (Bp);
@@ -22,19 +22,17 @@
 \draw[t] (C) -- (Q);
 \draw[t] (P) -- (A);
 \draw[t] (P) -- (B);
-\draw[t] (Q) -- (A);
+\draw[d] (Q) -- (A);
 \draw[m] (0,0) circle (1.95);
 \draw[m] (A) -- (B) -- (C) --cycle;
-\draw[m] (Cp) -- (C);
 \draw[s] (A) ++(-4.6:0.14) -- ++(85.4:0.14) -- ++(175.4:0.14);
 \draw[s] (B) ++(-34.7:0.14) -- ++(55.3:0.14) -- ++(145.3:0.14);
-\draw[s] (Q) ++(-64.2:0.14) -- ++(-154.2:0.14) -- ++(115.8:0.14);
 \fill (O) circle (0.04);
 \draw[t,fill=white] (P) circle (0.05);
 \draw[t,fill=white] (A) circle (0.045);
 \draw[t,fill=white] (B) circle (0.045);
 \draw[t,fill=white] (Q) circle (0.045);
-\node[anchor=south] at (0.60,3.18) {$A'$};
+\node[anchor=south east] at (0.99,3.66) {$A'$};
 \node[anchor=south east] at (-0.20,2.00) {$B$};
 \node[anchor=south west] at (1.95,0.56) {$Q$};
 \node[anchor=north east] at (1.46,0.30) {$P$};
@@ -42,5 +40,6 @@
 \node[anchor=east] at (-1.98,-0.50) {$C'$};
 \node[anchor=north east] at (-1.64,-1.20) {$C$};
 \node[anchor=north west] at (1.72,-0.90) {$A$};
-\node[anchor=north west] at (2.60,-0.92) {$B'$};
+\node[anchor=north west] at (2.33,-0.88) {$B'$};
+  \path[use as bounding box] ([xshift=-1.28mm,yshift=-6.43mm]current bounding box.south west) rectangle ([xshift=1.28mm,yshift=6.43mm]current bounding box.north east);
 \end{tikzpicture}

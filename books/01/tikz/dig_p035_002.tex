@@ -2,11 +2,12 @@
   \begin{scope}
     \clip (-10,0) circle (15.2);
     \clip (10,0) circle (15.2);
-    \foreach \b in {-22,-19.2,...,20}
-      \draw[black!55,line width=0.6pt] (-12,\b) -- (12,{\b+10});
+    \foreach \b in {-12.5,-10,...,12.5}
+      \draw[line width=0.85pt] (-32,{\b+5.64}) -- (32,{\b-5.64});
   \end{scope}
   \draw (-10,0) circle (15.2);
   \draw (10,0) circle (15.2);
   \node[font=\fontsize{11}{12.5}\selectfont] at (-15,0) {$A$};
   \node[font=\fontsize{11}{12.5}\selectfont] at (15,0) {$B$};
+  \path[use as bounding box] ([xshift=-3.19mm,yshift=-4.02mm]current bounding box.south west) rectangle ([xshift=3.19mm,yshift=4.02mm]current bounding box.north east);
 \end{tikzpicture}

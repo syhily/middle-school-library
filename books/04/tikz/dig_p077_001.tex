@@ -2,8 +2,8 @@
 \coordinate (A) at (0,0);
 \coordinate (B) at (32,0);
 \coordinate (C) at (24,27);
-\coordinate (Q) at (10.08,11.34);
-\coordinate (P) at (28.64,11.34);
+\coordinate (Q) at (5.52,6.21);
+\coordinate (P) at (29.1948,9.4675);
 \draw (A) -- (B) -- (C) -- cycle;
 \draw (Q) -- (P);
 \node[above right=0.4mm] at (C) {$C$};
@@ -11,4 +11,5 @@
 \node[below right=0.5mm] at (B) {$B$};
 \node[above left=0.3mm] at (Q) {$Q$};
 \node[above right=0.3mm] at (P) {$P$};
+  \path[use as bounding box] ([xshift=-2.95mm,yshift=-3.74mm]current bounding box.south west) rectangle ([xshift=2.95mm,yshift=3.74mm]current bounding box.north east);
 \end{tikzpicture}

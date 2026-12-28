@@ -5,16 +5,17 @@
   d/.style={line width=0.55pt,dash pattern=on 2.8pt off 2pt},
   lbl/.style={inner sep=1.2pt,font=\fontsize{14}{16.8}\selectfont},
   every node/.style={lbl}]
-\draw[m] (2.3,3.4) -- (0,0) -- (4.8,0) --cycle;
-\draw[t] (2.3,3.4) -- (2.55,0);
-\draw[t] (0,0) -- (3.358,1.961);
-\draw[t] (4.8,0) -- (1.396,2.064);
-\draw[t,fill=white] (2.445,1.428) circle (0.045);
-\node[anchor=south] at (2.3,3.56) {$A$};
+\draw[m] (1.46,2.58) -- (0.00,0.00) -- (4.94,0.00) -- cycle;
+\draw[t] (1.46,2.58) -- (2.2204,0.00);
+\draw[t] (0.00,0.00) -- (3.24,1.26);
+\draw[t] (4.94,0.00) -- (0.64,1.13);
+\draw[t,fill=white] (1.992,0.7747) circle (0.045);
+\node[anchor=south] at (1.50,2.66) {$A$};
 \node[anchor=north east] at (-0.14,-0.15) {$B$};
-\node[anchor=north west] at (4.94,-0.15) {$C$};
-\node[anchor=north] at (2.55,-0.2) {$D$};
-\node[anchor=west] at (3.5,1.98) {$E$};
-\node[anchor=east] at (1.22,2.08) {$F$};
-\node[anchor=center] at (2.656,1.825) {$P$};
+\node[anchor=north west] at (5.08,-0.15) {$C$};
+\node[anchor=north] at (2.2204,-0.2) {$D$};
+\node[anchor=west] at (3.38,1.30) {$E$};
+\node[anchor=east] at (0.55,1.35) {$F$};
+\node[anchor=center] at (2.032,0.9747) {$P$};
+  \path[use as bounding box] ([xshift=-3.91mm,yshift=-6.28mm]current bounding box.south west) rectangle ([xshift=3.91mm,yshift=6.28mm]current bounding box.north east);
 \end{tikzpicture}

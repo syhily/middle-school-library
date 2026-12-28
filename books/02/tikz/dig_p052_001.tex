@@ -1,13 +1,20 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,>=latex]
-\draw[line width=0.65pt] (-11,-13) -- (-11,13) arc (180:0:11) -- (11,-13) arc (0:-180:11) -- cycle;
+\draw[line width=0.65pt] (-11.2,-13) -- (-11.2,13) arc (180:0:11.2) -- (11.2,-13) arc (0:-180:11.2) -- cycle;
 \draw[line width=0.65pt] (-12.8,-13) -- (-12.8,13) arc (180:0:12.8) -- (12.8,-13) arc (0:-180:12.8) -- cycle;
 \draw[line width=0.65pt] (-14.6,-13) -- (-14.6,13) arc (180:0:14.6) -- (14.6,-13) arc (0:-180:14.6) -- cycle;
-\draw[line width=0.7pt] (-19,8) -- (-10.2,8);
-\draw[->, line width=0.9pt] (-12.8,18) -- (-12.8,11);
-\draw[->, line width=0.9pt] (-12.8,1) -- (-12.8,7);
-\draw[->, line width=0.9pt] (12.8,-10) -- (12.8,4);
-\node[anchor=west, font=\fontsize{8.5}{10.5}\selectfont] at (-10,8) {相遇点};
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (5.5,-18.5) {乙};
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (18.5,-19.5) {甲};
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (18,-26) {出发点};
+\draw[line width=0.65pt] (-14.6,22.4) -- (-11.2,22.4);
+\draw[line width=0.65pt] (11.2,22.4) -- (14.6,22.4);
+\draw[line width=0.65pt] (-14.6,22.4) -- (-14.6,-22.2);
+\draw[line width=0.65pt] (14.6,22.4) -- (14.6,-22.2);
+\draw[line width=0.65pt] (-14.6,-22.2) -- (-11.3,-22.2);
+\draw[line width=0.65pt] (11.3,-22.2) -- (14.6,-22.2);
+\draw[line width=0.7pt] (-14.6,13.6) -- (-11,13.6);
+\draw[->, line width=0.9pt] (-12.1,17.3) -- (-12.65,13.95);
+\draw[->, line width=0.9pt] (-12.8,8.9) -- (-12.8,12.5);
+\draw[->, line width=0.9pt] (12.8,-15.2) -- (12.8,-10.9);
+\node[anchor=west, font=\fontsize{8.5}{10.5}\selectfont] at (-10.2,13.6) {相遇点};
+\node[font=\fontsize{8.5}{10.5}\selectfont] at (7.2,-20.3) {乙};
+\node[font=\fontsize{8.5}{10.5}\selectfont, fill=white, inner sep=1pt] at (13.8,-19.5) {甲};
+\node[font=\fontsize{8.5}{10.5}\selectfont] at (15.4,-24.0) {出发点};
+  \path[use as bounding box] ([xshift=-0.9mm,yshift=-0.9mm]current bounding box.south west) rectangle ([xshift=0.9mm,yshift=0.9mm]current bounding box.north east);
 \end{tikzpicture}
