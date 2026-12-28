@@ -18,7 +18,7 @@ Conversions:
   \\left\\{aligned   -> \\zxswcases{...}
 
 Usage:
-    python3 scripts/tools/convert_math_macros.py BOOK_DIR/tex/part_*.tex
+    python3 scripts/tools/convert_math_macros.py BOOK_DIR/tex/*_chapter.tex
 """
 import re
 import sys

@@ -102,7 +102,7 @@ def source_map_info(bid):
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return {}
-    keys = ("parts_source_pages", "body_start_pdf_page", "source_pdf_pages")
+    keys = ("files_source_pages", "body_start_pdf_page", "source_pdf_pages")
     return {k: data[k] for k in keys if k in data}
 
 
@@ -125,29 +125,24 @@ def toc_payload(bid):
     return toc
 
 
-def source_parts(bid):
-    """LaTeX parts of a book with the original-PDF page range each one covers."""
+def source_files(bid):
+    """Source files of a book (00_front.tex, 01_chapter.tex, ... in reading order)
+    with the original-PDF page range each one covers."""
     book_dir = ROOT / "books" / bid
-    try:
-        names = json.loads((book_dir / "book.json").read_text(encoding="utf-8")).get("parts", [])
-    except (OSError, json.JSONDecodeError):
-        names = []
-    if not names:
-        names = sorted(p.stem for p in (book_dir / "tex").glob("part_*.tex"))
-    ranges = source_map_info(bid).get("parts_source_pages", {})
-    parts = []
-    for name in names:
-        path = book_dir / "tex" / f"{name}.tex"
-        rng = ranges.get(name) or {}
-        parts.append({
-            "name": name,
-            "path": path.relative_to(ROOT).as_posix(),
-            "absPath": str(path),
-            "exists": path.is_file(),
-            "start": rng.get("start_pdf_page"),
-            "end": rng.get("end_pdf_page"),
-        })
-    return parts
+    found = []
+    for path in (book_dir / "tex").glob("*.tex"):
+        m = re.match(r"^(\d{2,3})_", path.stem)
+        if m:
+            found.append((int(m.group(1)), path))
+    ranges = source_map_info(bid).get("files_source_pages", {})
+    return [{
+        "name": path.stem,
+        "path": path.relative_to(ROOT).as_posix(),
+        "absPath": str(path),
+        "exists": True,
+        "start": (ranges.get(path.name) or {}).get("start_pdf_page"),
+        "end": (ranges.get(path.name) or {}).get("end_pdf_page"),
+    } for _, path in sorted(found)]
 
 
 def source_mtime(bid):
@@ -313,7 +308,7 @@ def book_payload(bid):
     book["typeset"] = pdf_info("typeset", bid)
     book["typeset"]["stale"] = book["typeset"]["exists"] and source_mtime(bid) > book["typeset"]["mtime"] + 1
     book["source_map"] = source_map_info(bid)
-    book["parts"] = source_parts(bid)
+    book["sources"] = source_files(bid)
     book["annotations"] = read_list("annotations", bid)
     book["anchors"] = read_list("anchors", bid)
     book["toc"] = toc_payload(bid)

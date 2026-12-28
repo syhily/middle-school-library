@@ -1,0 +1,75 @@
+\zxswsec{三、一个公式表示多种面积}
+
+前面说过，面积公式 (II)
+\[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C\]
+用途最广，因为它把长度、角度和面积三种度量联系在一起了。另外，它还有一个有趣的特点——“一身而兼多任”，可以表示好几种图形的面积。
+
+本来，在公式
+\[\triangle ABC = \frac{1}{2}ab\sin C\]
+中，$a$、$b$ 表示 $\triangle ABC$ 中角 $C$ 的两夹边。但我们稍一留心，便可发现，完全能够给 $a$、$b$、$C$ 以更广义的解释。
+
+把这广义的解释写成
+
+\textbf{[命题 1]}\quad 在 $\triangle ABC$ 中，设 $BC = a$，在直线 $BC$ 上任取一点 $P$，设 $AP = b^{*}$\footnote{我们把 $AP$ 叫做 $\triangle ABC$ 在 $BC$ 边上的斜高。}，$AP$ 与 $BC$ 所成的角（锐角或钝角任取其一）为 $C^{*}$，那末有
+\[\triangle ABC = \frac{1}{2}ab^{*}\sin C^{*}.\]
+
+\textbf{证明}\quad 如果点 $P$ 与 $B$、$C$ 之一重合，所要证的就是前面的公式 (II)。如果不重合，不外有以下三种情形：
+
+\zxswfig{0.85}{tikz/dig_p018_001}{图 6}
+
+如图 6（1）的情形，直接用公式 (II)，有
+\[
+\begin{aligned}
+\triangle ABC &= \triangle ABP + \triangle APC = \frac{1}{2}AP\cdot BP\sin C^{*}\\
+&\quad + \frac{1}{2}AP\cdot CP\sin C^{*}\\
+&= \frac{1}{2}AP\cdot(BP+CP)\sin C^{*}\\
+&= \frac{1}{2}AP\cdot BC\sin C^{*}\\
+&= \frac{1}{2}ab^{*}\sin C^{*}.
+\end{aligned}
+\]
+如图 6（2）的情形，可以由
+\[\triangle ABC = \triangle APC - \triangle APB.\]
+以下作类似推导可以证得
+\[\triangle ABC = \frac{1}{2}ab^{*}\sin C^{*}.\]
+如图 6（3）的情形也可类似地证明，这里从略。\zxswqed
+
+显然，注意到图中虚线所表示的高，也可以由正弦的定义及公式 (I) 推证这个命题。
+
+命题 1 通常也称为斜高公式。
+
+进一步考虑：如果 $P$ 点不在直线 $BC$ 上，那末又有什么结论呢？
+
+\textbf{[命题 2]}\quad $ABPC$ 是四边互不相交的四边形，设 $BC = a$，$AP = b^{*}$，直线 $AP$ 与 $BC$ 相交所成的角及交点（锐角或钝角任取其一）都设为 $C^{*}$。那末四边形 $ABPC$ 的面积
+\[S_{ABPC} = \frac{1}{2}ab^{*}\sin C^{*}.\]
+
+\textbf{证明}\quad 四边形 $ABPC$ 可分凸四边形和凹四边形两种情形证明。
+
+\zxswfig{0.85}{tikz/dig_p019_001}{图 7}
+
+如图 7（1）所示的凸四边形情形，
+\[
+\begin{aligned}
+S_{ABPC} &= \triangle ABC + \triangle PBC\\
+&= \frac{1}{2}BC\cdot AC^{*}\sin C^{*} + \frac{1}{2}BC\cdot PC^{*}\sin C^{*}\\
+&= \frac{1}{2}BC\cdot(AC^{*}+PC^{*})\sin C^{*}\\
+&= \frac{1}{2}ab^{*}\sin C^{*}.
+\end{aligned}
+\]
+如图 7（2）所示的凹四边形情形，
+\[S_{ABPC} = \triangle ABC - \triangle PBC,\]
+作类似的推导，可证得
+\[S_{ABPC} = \frac{1}{2}ab^{*}\sin C^{*}. \qquad \square\]
+
+我们把四边互不相交的四边形叫做简单四边形。命题 2 可以叙述为
+
+简单四边形的面积，等于其对角线之积乘以对角线夹角的正弦之半。
+
+对于非简单四边形，在习题中略作讨论；当后面引入带号面积再作统一处理。
+
+\Needspace{9\baselineskip}
+\zxswsub{练习题三}
+
+1. 试说明命题 1 及公式 (II)、(I) 都可以看成命题 2 的特殊情形。
+
+2. 如果四边形 $ABPC$ 的两边 $AB$、$PC$ 交于 $Q$，“对角线”$AP$、$CB$ 之延长线交于 $C^{*}$。令 $BC = a$、$AP = b$，求证：
+\[\left|\triangle ACQ - \triangle BPQ\right| = \frac{1}{2}ab\sin C^{*}.\]

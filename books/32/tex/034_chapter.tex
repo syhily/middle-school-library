@@ -1,0 +1,44 @@
+\zxswsec{34. 变幅外摆线}
+
+设圆 $O$ 是一个定圆，圆 $O_{1}$ 是与圆 $O$ 相切的动圆，$M$ 是固定在圆 $O_{1}$ 平面内的一点，但不在圆 $O_{1}$ 的圆周上。当圆 $O_{1}$ 在圆 $O$ 外面绕圆 $O$ 无滑动地滚动时，$M$ 的轨迹叫做变幅外摆线。
+
+变幅外摆线可分成两类：当 $M$ 在动圆 $O_{1}$ 内部时，曲线叫做短幅外摆线；当 $M$ 在动圆 $O_{1}$ 外部时，曲线叫做长幅外摆线。
+
+例如，当动圆与定圆相等时，根据第 33 节可知长幅外摆线成为带绕扣的帕斯卡蜗线，短幅外摆线是无绕扣又无尖点的蜗线，而外摆线则是带尖点的蜗线，即心脏线。
+
+\zxswfig{0.34}{tikz/dig_p062_001}{图 34.1}
+
+如图 34.1，设定圆 $O$ 的半径为 $R$，动圆 $O_{1}$ 的半径为 $r$，点 $M$ 到 $O_{1}$ 的距离为 $h$。取 $O$ 为坐标原点，并且选取 $x$ 轴，使当 $O_{1}$ 转动到 $x$ 轴正半轴上时，射线 $O_{1}M$ 与 $O_{1}O$ 同向。又设当圆 $O_{1}$ 滚动到图 34.1 中的任意位置时，点 $M$ 的坐标为 $(x, y)$，$\angle OO_{1}M = t$。仿照 27 节外摆线的求法，知 $\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - \pi + t$。因为 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$，所以向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= \left((R + r)\cos\frac{r}{R}t,\ (R + r)\sin\frac{r}{R}t\right) + (h\cos\alpha,\ h\sin\alpha) \\
+&= \left((R + r)\cos\frac{r}{R}t - h\cos\left(t + \frac{r}{R}t\right),\ (R + r)\sin\frac{r}{R}t\right. \\
+&\qquad \left. - h\sin\left(t + \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
+\[
+\zxswcases{$x$ & $= (R + mR)\cos mt - h\cos(t + mt),$\\$y$ & $= (R + mR)\sin mt - h\sin(t + mt).$} \qquad (m > 0)
+\]
+当 $h > mR$ 时曲线为长幅外摆线，$h < mR$ 时为短幅外摆线。若 $h = mR$，则上述方程化为外摆线的方程。
+
+在图 34.2～34.4 中分别画出了 $m = \dfrac{1}{4}$ 时的长幅外摆线、外摆线和短幅外摆线。
+
+\zxswfigtriple{tikz/dig_p063_001}{图 34.2}{tikz/dig_p063_002}{图 34.3}{tikz/dig_p063_003}{图 34.4}
+
+由于变幅外摆线和外摆线的方程可以写成上面的统一形式，所以有时也把它们统称为外摆线族曲线。
+
+外摆线族曲线的方程还可写成其它形式。例如，设 $W$ 是与 $M$ 关于 $O_{1}$ 对称的点，那么 $W$ 的轨迹与 $M$ 的轨迹形状相同，仅仅是位置不同。如图 34.5，有
+\[
+\angle OO_{1}M = t,\quad O_{1}W = h,
+\]
+向量 $\overrightarrow{O_{1}W}$ 的幅角
+\[
+\beta = t + \frac{r}{R}t = t + mt,
+\]
+所以由 $\overrightarrow{OW} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}W}$ 可以得到点 $W$ 的坐标是
+\[
+\zxswcases{$x$ & $= (R + mR)\cos mt + h\cos(t + mt),$\\$y$ & $= (R + mR)\sin mt + h\sin(t + mt).$} \qquad (m > 0)
+\]
+
+\zxswfig{0.3}{tikz/dig_p063_004}{图 34.5}

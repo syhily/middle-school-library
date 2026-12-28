@@ -15,52 +15,6 @@
     11,
     12
   ],
-  "parts_source_pages": {
-    "part_00": {
-      "start_pdf_page": 1,
-      "end_pdf_page": 12
-    },
-    "part_01": {
-      "start_pdf_page": 13,
-      "end_pdf_page": 35
-    },
-    "part_02": {
-      "start_pdf_page": 36,
-      "end_pdf_page": 58
-    },
-    "part_03": {
-      "start_pdf_page": 59,
-      "end_pdf_page": 80
-    },
-    "part_04": {
-      "start_pdf_page": 81,
-      "end_pdf_page": 102
-    },
-    "part_05": {
-      "start_pdf_page": 103,
-      "end_pdf_page": 125
-    },
-    "part_06": {
-      "start_pdf_page": 126,
-      "end_pdf_page": 148
-    },
-    "part_07": {
-      "start_pdf_page": 149,
-      "end_pdf_page": 170
-    },
-    "part_08": {
-      "start_pdf_page": 171,
-      "end_pdf_page": 196
-    },
-    "part_09": {
-      "start_pdf_page": 197,
-      "end_pdf_page": 220
-    },
-    "part_10": {
-      "start_pdf_page": 221,
-      "end_pdf_page": 243
-    }
-  },
   "referenced_figures_source": {
     "dig_p034_001.png": {
       "source_pdf_page": 34,
@@ -145,6 +99,48 @@
     },
     "dig_p178_001.png": {
       "source_pdf_page": null
+    }
+  },
+  "files_source_pages": {
+    "00_front.tex": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 12
+    },
+    "01_chapter.tex": {
+      "start_pdf_page": 13,
+      "end_pdf_page": 17
+    },
+    "02_chapter.tex": {
+      "start_pdf_page": 18,
+      "end_pdf_page": 57
+    },
+    "03_chapter.tex": {
+      "start_pdf_page": 58,
+      "end_pdf_page": 73
+    },
+    "04_chapter.tex": {
+      "start_pdf_page": 74,
+      "end_pdf_page": 99
+    },
+    "05_chapter.tex": {
+      "start_pdf_page": 100,
+      "end_pdf_page": 129
+    },
+    "06_chapter.tex": {
+      "start_pdf_page": 130,
+      "end_pdf_page": 152
+    },
+    "07_chapter.tex": {
+      "start_pdf_page": 153,
+      "end_pdf_page": 179
+    },
+    "08_chapter.tex": {
+      "start_pdf_page": 180,
+      "end_pdf_page": 202
+    },
+    "09_chapter.tex": {
+      "start_pdf_page": 203,
+      "end_pdf_page": 243
     }
   }
 }

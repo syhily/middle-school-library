@@ -1,0 +1,66 @@
+\zxswsec{托勒密定理}
+
+“圆内接四边形两组对边乘积之和等于对角线的乘积。”
+
+这是平面几何学中的一条著名定理，在三角学发展史上具有重要意义。定理原载古希腊天文学家、数学家托勒密（Ptolomy，85？～165？）的《大汇编》一书中，《大汇编》也称《天文学集成》，是托勒密的代表作。全书十三大卷，从地球是宇宙中心这一假设出发，应用几何知识解释天体的视运动，建立了一个相当完整但又复杂的地心说理论体系。在十六世纪哥白尼创立了日心说之前，托勒密学说是西方世界认识宇宙的基本出发点。
+
+必须指出，托勒密的天体学说是错误的，但是，他对天文学说进行数学描述与论证却是开创性的。托勒密力求把他的天文学建立在“不容置疑的数学的基础上”，这无论对当时和现在乃至将来都具有重大意义。
+
+托勒密学说的理论基础是三角学，因而三角学也正是在为天文学服务中，由希帕恰斯（Hipparchus，约公元前180～125）和托勒密先后创立的，其中托勒密定理又起了很重要的作用。
+
+我们知道，三角函数表的制作是三角学研究的一个基本内容，历史上更是这样，天文学和其他科学的许多问题最早都是通过三角函数表来解决的。在制作三角函数表的同时，也发展和充实了三角学的其他内容。
+
+最早的三角函数表实际上是一种“弦表”，它列出了圆心角与弦长之间的对应关系。“弦表”的制作离不开“托勒密定理”，因为“托勒密定理”可以解决已知某弧（圆心角）所对的弦长，求这弧的倍弧、半弧所对的弦长问题；还可以解决已知两弧分别所对的弦长，求这两弧的和与差所对的弦长问题。彻底些说，只要给定一些特殊弧（圆心角），如 $60^\circ$、$72^\circ$、$90^\circ$ 弧所对的弦长，利用托勒密定理就可以得出 $0^\circ$ 至 $360^\circ$ 各弧（圆心角）所对的弦长。
+
+例如，已知 $\overset{\frown}{AB}$ 和 $\overset{\frown}{AC}$ 所对的弦长分别是 $AB$ 和 $AC$，求这两弧之差 $\overset{\frown}{BC}$ 所对的弦长。
+
+如图 2-41，在半径为 $R$ 的圆内以 $AB$、$AC$、直径 $AD$ 以及 $BD$ 为边作内接四边形。设 $AB=a$，$AC=b$，根据托勒密定理，有
+
+\[\begin{aligned}
+a\cdot DC&=BC\cdot 2R+b\cdot BD,\\
+\therefore\quad BC&=\frac{a\cdot DC-b\cdot BD}{2R}.
+\end{aligned}\]
+
+\zxswfig{0.38}{tikz/dig_p223_001}{图 2-41}
+
+由直角三角形 $ADC$ 和 $ABD$，可以算出
+
+\[DC=\sqrt{4R^{2}-b^{2}},\qquad BD=\sqrt{4R^{2}-a^{2}},\]
+
+\[\therefore\ BC=\frac{a\sqrt{4R^{2}-b^{2}}-b\sqrt{4R^{2}-a^{2}}}{2R}.\]
+
+可以发现，上述计算过程用现代术语表达，就是已知 $\sin A$ 及 $\sin B$，计算 $\sin(A-B)$ 的过程。现将《托勒密定理》的证明介绍如下。
+
+\zxswfig{0.34}{tikz/dig_p224_001}{图 2-42}
+
+证明　如图 2-42 所示，过点 $A$ 作 $\angle DAE=\angle BAC$，则 $\angle DAC=\angle BAE$。
+
+又 $\angle ABD=\angle ACD$，于是 $\triangle ABE\backsim\triangle ACD$，
+
+\[\therefore\ \frac{AB}{AC}=\frac{BE}{CD},\]
+
+即
+
+\[AB\cdot CD=AC\cdot BE.\tag{1}\]
+
+再看 $\triangle AED$ 和 $\triangle ABC$，由作图，知
+
+\[\angle DAE=\angle BAC,\]
+
+又 $\angle ADB=\angle ACB$，于是 $\triangle AED\backsim\triangle ABC$。
+
+\[\therefore\ \frac{AD}{AC}=\frac{DE}{BC},\]
+
+即
+
+\[AD\cdot BC=AC\cdot DE.\tag{2}\]
+
+（1）+（2），得
+
+\[\begin{aligned}
+& AB\cdot CD+AD\cdot BC=AC\cdot BE+AC\cdot DE\\
+&\quad=AC(BE+DE)\\
+&\quad=AC\cdot BD,
+\end{aligned}\]
+
+即圆内接四边形两组对边乘积之和等于对角线的乘积。

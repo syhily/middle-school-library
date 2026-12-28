@@ -1,0 +1,26 @@
+\zxswsec{33. 蜗线也是外摆线}
+
+如图 33.1，设动圆 $C$ 和定圆 $O$ 的半径相等，$P$ 是在动圆平面内与动圆固定连接的一点。当圆 $C$ 在圆 $O$ 外面绕着圆 $O$ 无滑动地滚动时，$P$ 点的轨迹是一条帕斯卡蜗线，证明如下。
+
+\zxswfigpair{tikz/dig_p060_001}{图 33.1}{tikz/dig_p060_002}{图 33.2}
+
+设圆 $O$ 和圆 $C$ 的半径为 $\dfrac{l}{2}$，$CP = r$。如图 33.2，$C$ 和 $P$ 的初始位置 $C_{0}$ 和 $P_{0}$ 在 $x$ 轴上，$E$ 是圆 $O$ 和圆 $C_{0}$ 的切点。当圆 $C$ 滚动到图 33.2 的位置时，因为圆 $C$ 和圆 $O$ 相等，$\overset{\frown}{DE} = \overset{\frown}{DF}$，所以可设 $\angle COE = \angle OCF = \theta$，于是 $\overrightarrow{OP}$ 的幅角 $\alpha = 2\theta$，由 $\overrightarrow{OP} = \overrightarrow{OC} + \overrightarrow{CP}$ 得向量 $\overrightarrow{OP}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= (l\cos\theta, l\sin\theta) + (r\cos\alpha, r\sin\alpha) \\
+&= (l\cos\theta + r\cos2\theta,\ l\sin\theta + r\sin2\theta).
+\end{aligned}
+\]
+在图 33.2 中，取 $OO_{1} = OP = r$，把坐标原点平移到 $O_{1}$，得到 $P$ 点的新坐标为
+\[
+\begin{aligned}
+X & = l\cos\theta + r\cos2\theta + r,\\Y & = l\sin\theta + r\sin2\theta.
+\end{aligned}
+\]
+取 $O_{1}$ 为极点，$O_{1}O$ 为极轴，设 $P$ 点的极坐标为 $(\rho, \theta)$，则易证
+\[
+\angle OO_{1}P = \theta,\quad O_{1}P = \rho = \sqrt{X^{2} + Y^{2}} = 2r\cos\theta + l.
+\]
+这就证明了 $P$ 点的轨迹是帕斯卡蜗线 $\rho = 2r\cos\theta + l$。
+
+当 $P$ 点在动圆外部时，$P$ 到圆心 $C$ 的距离 $r$ 大于圆 $O$ 的半径 $\dfrac{l}{2}$，即 $2r > l$，这时得到带绕扣的蜗线。当 $P$ 在动圆的圆周上时，$r = \dfrac{l}{2}$，即 $2r = l$，这时得到带尖点的蜗线，即心脏线。当 $P$ 在动圆内部时，$r < \dfrac{l}{2}$，即 $2r < l$，这时得到无绕扣又无尖点的蜗线。

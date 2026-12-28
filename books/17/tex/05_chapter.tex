@@ -1,0 +1,458 @@
+\zxswsec{五\quad 借助向量进行推广}
+
+在前面几节里，已经把平面几何的很多定理、问题、思考方法和解题经验推广到了立体几何. 虽然举出的例子在几何学宝库中只占极小的一角，却已经能够看出，这种推广工作是大有作为的. 要能使推广工作进行得更快、更方便、更富有成效，就要对推广所用的工具和方法加以改进. 在这一节里，我们将要简单地介绍利用向量进行推广的方法.
+
+先简单扼要地介绍一下向量的知识.
+
+在物理学中，有很多常见物理量既要考虑大小，又要考虑方向，如力、速度、加速度等. 既有大小、又有方向的量，叫做向量. 在几何上，用一条带有方向的线段来表示向量. 线段的长度表示向量的大小，线段的方向指明向量的方向. 如果这条有向线段的始点是 $A$，终点是 $B$，就把它所表示的向量记成 $\overrightarrow{AB}$. 有时也用一个字母来记向量，如 $\vec{a}$、$\vec{f}$（图 5.1），等等.
+\zxswfig{0.23}{tikz/dig_p088_001}{图 5.1}
+
+在物理上，力和加速度虽然都是向量，性质却有所不同. 对于一个力，要考虑大小、方向和着力点三个要素；而对于加速度，却只要考虑大小和方向两个要素.
+
+在几何上，如果没有特别说明，一般总是只考虑向量的大小和方向，而不管它的起点位置如何. 例如，在图 5.2 中，向量 $\overrightarrow{AB}$ 和 $\overrightarrow{CD}$ 的大小相等，方向相同，所以 $\overrightarrow{AB}=\overrightarrow{CD}$. 向量 $\overrightarrow{AB}$ 和 $\overrightarrow{BC}$ 虽然长度相等，但是方向不同，这两个向量不能互相比较. 向量 $\overrightarrow{AC}$ 和 $\overrightarrow{DB}$ 大小相等，方向平行，但是指向相反，这时规定 $\overrightarrow{DB}=-\overrightarrow{AC}$. 一般地，对于任何向量 $\overrightarrow{AB}$，总有
+\[\overrightarrow{BA}=-\overrightarrow{AB}.\]
+\zxswfig{0.28}{tikz/dig_p089_001}{图 5.2}
+
+也有些场合，向量的始点和终点的位置显得很重要. 例如在把向量 $\vec{a}$ 与向量 $\vec{b}$ 相加时，可以采用三角形法则：如图 5.3，把向量 $\vec{b}$ 的始点与 $\vec{a}$ 的终点重合，那么从 $\vec{a}$ 的始点指向 $\vec{b}$ 的终点的向量就是 $\vec{a}$ 与 $\vec{b}$ 的和，记为 $\vec{a}+\vec{b}$.
+\zxswfig{0.26}{tikz/dig_p089_002}{图 5.3}
+
+根据向量加法法则，回顾图 5.2，可以看出，图中
+\[
+\begin{aligned}
+\overrightarrow{AB}+\overrightarrow{BC} & =\overrightarrow{AC},\\\overrightarrow{DB}+\overrightarrow{BC} & =\overrightarrow{DC}.
+\end{aligned}
+\]
+
+一般地，任意给定三点 $M$、$N$、$P$，用不着看图，就能写出向量加法的等式：
+\[\overrightarrow{MN}+\overrightarrow{NP}=\overrightarrow{MP}.\]
+
+这样的向量等式对各种情况都是适用的（图 5.4）. 因此，在几何中应用向量，常可用一个统一的向量等式代替对各种不同相关位置的逐一讨论.
+\zxswfig{0.28}{tikz/dig_p090_001}{图 5.4}
+
+有时需要把向量 $\overrightarrow{AB}$ 与 $\overrightarrow{BA}$ 相加. 这时认为向量加法的三角形法则仍然适用，不过结果所得向量的始点和终点重合于同一点 $A$.
+
+始点和终点重合的向量叫做零向量，记为 $\vec{0}$. 零向量的大小为 $0$，方向不确定.
+
+用记号 $|\vec{a}|$ 表示向量 $\vec{a}$ 的大小. 容易知道
+\[|\vec{a}|\geqslant 0,\]
+其中的等号当且仅当 $\vec{a}$ 为零向量时成立.
+
+对于任意实数 $p$ 和一个给定的向量 $\vec{a}$，可以作出一个新的向量，记为 $p\vec{a}$，使得：
+
+当 $p>0$ 时，$p\vec{a}$ 与 $\vec{a}$ 同方向，且 $p\vec{a}$ 的长度是 $\vec{a}$ 的长度的 $p$ 倍；
+
+当 $p<0$ 时，$p\vec{a}$ 与 $\vec{a}$ 反方向，且 $p\vec{a}$ 的长度是 $\vec{a}$ 的长度的 $|p|$ 倍；
+
+当 $p=0$ 时，$p\vec{a}$ 是零向量.
+
+例如，在图 5.5 中画出了向量 $\vec{a}$、$3\vec{a}$ 和 $-2\vec{a}$.
+\zxswfig{0.24}{tikz/dig_p090_002}{图 5.5}
+
+由 $p\vec{a}$ 的意义知道，对于任一向量 $\vec{a}$ 和任意实数 $p$、$q$，总有
+\[p\vec{a}+q\vec{a}=(p+q)\vec{a}.\]
+
+向量的加法运算满足交换律和结合律：
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\vec{b}+\vec{a},\\(\vec{a}+\vec{b})+\vec{c} & =\vec{a}+(\vec{b}+\vec{c}).
+\end{aligned}
+\]
+这两个运算律的几何意义如图 5.6 和 5.7 所示.
+\zxswfigpair{tikz/dig_p091_002}{图 5.6}{tikz/dig_p091_001}{图 5.7}
+
+向量的减法规定为向量加法的逆运算. 就是说，如果
+\[\vec{c}+\vec{b}=\vec{a},\]
+那么规定
+\[\vec{a}-\vec{b}=\vec{c}.\]
+容易验证
+\[\vec{a}-\vec{b}=\vec{a}+(-\vec{b}).\]
+
+在平面直角坐标系 $xOy$ 中，一个向量 $\vec{a}$ 可分解成平行于 $x$ 轴的向量 $\vec{a}_{x}$ 与平行于 $y$ 轴的向量 $\vec{a}_{y}$ 的和（图 5.8）. 设 $x$ 轴和 $y$ 轴正方向上的单位向量分别是 $\vec{i}$ 和 $\vec{j}$，那么可写
+\[\vec{a}_{x}=a_{1}\vec{i},\ \vec{a}_{y}=a_{2}\vec{j},\]
+\begin{minipage}{\linewidth}
+\zxswfig{0.24}{tikz/dig_p091_003}{图 5.8}
+\end{minipage}
+
+因而有向量分解式
+\[\vec{a}=a_{1}\vec{i}+a_{2}\vec{j},\]
+上式中的实数 $a_{1}$、$a_{2}$ 叫做向量 $\vec{a}$ 的分量. 上式也可简写成
+\[\vec{a}=\{a_{1},a_{2}\}.\]
+
+如果另有一个向量 $\vec{b}=\{b_{1},b_{2}\}$，那么为了使 $\vec{a}=\vec{b}$，必须且只需 $a_{1}=b_{1}$，且 $a_{2}=b_{2}$.
+
+此外还有
+\[
+\begin{aligned}
+p\vec{a} & =\{pa_{1},pa_{2}\},\\\vec{a}+\vec{b} & =\{a_{1}+b_{1},a_{2}+b_{2}\},\\\vec{a}-\vec{b} & =\{a_{1}-b_{1},a_{2}-b_{2}\},\\|\vec{a}| & =\sqrt{a_{1}^{2}+a_{2}^{2}}.
+\end{aligned}
+\]
+
+对于任意两个向量 $\vec{a}$ 和 $\vec{b}$，规定一种乘法运算，叫做 $\vec{a}$ 与 $\vec{b}$ 的内积，记为 $\vec{a}\cdot\vec{b}$，其结果是一个实数，由下式确定：
+\[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}.\]
+
+内积有下列性质：
+\[
+\begin{aligned}
+\vec{b}\cdot\vec{a} & =\vec{a}\cdot\vec{b},\\\vec{a}\cdot(p\vec{b}+q\vec{c}) & =p\vec{a}\cdot\vec{b}+q\vec{a}\cdot\vec{c},\\\vec{a}\cdot\vec{a} & =|\vec{a}|^{2}.
+\end{aligned}
+\]
+
+通常把 $\vec{a}\cdot\vec{a}$ 简单地写成 $\vec{a}^{2}$.
+
+[例1] 根据图 5.9，求 $\vec{a}$、$\vec{b}$、$\vec{a}+\vec{b}$、$\vec{a}\cdot\vec{b}$、$\vec{a}^{2}$、$|\vec{a}|$ 和 $|\vec{b}|$.
+\zxswfig{0.27}{tikz/dig_p092_001}{图 5.9}
+
+解　由图示尺寸得
+\[\vec{a}=\{3,4\},\quad \vec{b}=\{5,1\},\]
+因而
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\{3+5,4+1\}=\{8,5\},\\\vec{a}\cdot\vec{b} & =3\cdot 5+4\cdot 1=19,\\\vec{a}^{2} & =\vec{a}\cdot\vec{a}=3^{2}+4^{2}=25,\\|\vec{a}| & =\sqrt{3^{2}+4^{2}}=5,\\|\vec{b}| & =\sqrt{5^{2}+1}=\sqrt{26}.
+\end{aligned}
+\]
+
+[例2] 证明等式
+\[(\vec{a}+\vec{b})^{2}+(\vec{a}-\vec{b})^{2}=2(\vec{a}^{2}+\vec{b}^{2}),\]
+并说明其几何意义.
+
+证明　
+\[\begin{aligned}
+&(\vec{a}+\vec{b})^{2}+(\vec{a}-\vec{b})^{2}\\
+&\quad=(\vec{a}^{2}+2\vec{a}\cdot\vec{b}+\vec{b}^{2})\\
+&\qquad+(\vec{a}^{2}-2\vec{a}\cdot\vec{b}+\vec{b}^{2})\\
+&\quad=2(\vec{a}^{2}+\vec{b}^{2}).
+\end{aligned}\]
+\zxswfig{0.25}{tikz/dig_p093_001}{图 5.10}
+
+如图 5.10，设 $\overrightarrow{AB}=\vec{b}$，$\overrightarrow{AD}=\vec{a}$，作平行四边形 $ABCD$，则
+\[\overrightarrow{AC}=\vec{a}+\vec{b},\quad \overrightarrow{BD}=\vec{a}-\vec{b}.\]
+本题向量等式的几何意义是
+\[AC^{2}+BD^{2}=AD^{2}+BC^{2}+AB^{2}+CD^{2},\]
+即：平行四边形对角线的平方和等于各边的平方和.
+
+[例3] 设 $\vec{a}$ 和 $\vec{b}$ 都不是零向量，它们的夹角为 $\theta$，则
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\]
+
+证明　如图 5.11，设
+\[\overrightarrow{MP}=\vec{a},\ \overrightarrow{MN}=\vec{b},\]
+则
+\[\overrightarrow{NP}=\vec{a}-\vec{b}.\]
+\zxswfig{0.24}{tikz/dig_p093_002}{图 5.11}
+
+如果 $M$、$N$、$P$ 三点不在一直线上，那么由 $\triangle MNP$，应用余弦定理，得
+\[\begin{aligned}
+\cos\theta
+&=\frac{MP^{2}+MN^{2}-NP^{2}}{2MP\cdot MN}\\
+&=\frac{|\vec{a}|^{2}+|\vec{b}|^{2}-|\vec{a}-\vec{b}|^{2}}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}^{2}+\vec{b}^{2}-(\vec{a}-\vec{b})^{2}}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}^{2}+\vec{b}^{2}-(\vec{a}^{2}-2\vec{a}\cdot\vec{b}+\vec{b}^{2})}{2|\vec{a}|\cdot|\vec{b}|}\\
+&=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.
+\end{aligned}\]
+
+如果 $M$、$N$、$P$ 三点在一直线上，那么
+\[\vec{a}=p\vec{b},\]
+其中 $p$ 是某个实数，$p\neq 0$. 因而
+\[\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}
+=\frac{p\vec{b}\cdot\vec{b}}{|p\vec{b}|\cdot|\vec{b}|}
+=\frac{p|\vec{b}|^{2}}{|p|\cdot|\vec{b}|\cdot|\vec{b}|}
+=\frac{p}{|p|}.\]
+当 $\vec{a}$ 与 $\vec{b}$ 同向时，$p>0$，$\dfrac{p}{|p|}=1$，而这时 $\vec{a}$ 与 $\vec{b}$ 的夹角 $\theta=0$，$\cos\theta$ 也等于 1；当 $\vec{a}$ 与 $\vec{b}$ 反向时，$p<0$，$\dfrac{p}{|p|}=-1$，这时 $\theta=\pi$，因而 $\cos\theta$ 也等于 $-1$. 所以，在各种情形下，都有
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\]
+
+在证明例 3 时，只用到向量的内积和长度的性质，没有用到向量沿坐标轴方向的分解式.
+
+如果利用向量在平面直角坐标系中的分解式
+\[\vec{a}=\{a_{1},a_{2}\},\ \vec{b}=\{b_{1},b_{2}\},\]
+那么可得到平面向量 $\vec{a}$、$\vec{b}$ 的夹角余弦的计算公式：
+\[\cos\theta=\frac{a_{1}b_{1}+a_{2}b_{2}}{\sqrt{a_{1}^{2}+a_{2}^{2}}\sqrt{b_{1}^{2}+b_{2}^{2}}}.\]
+
+由于余弦值在 $-1$ 与 $1$ 之间，上式右边的值也应该在 $-1$ 与 $1$ 之间. 这样就引出一个不等式问题.
+
+[例4] 设 $a_{1}$、$a_{2}$ 和 $b_{1}$、$b_{2}$ 是任意实数，证明：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2},\]
+当且仅当 $a_{1}$、$a_{2}$ 与 $b_{1}$、$b_{2}$ 成比例时，上式中的等号成立.
+
+证明　
+\[\begin{aligned}
+&(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})-(a_{1}b_{1}+a_{2}b_{2})^{2}\\
+&\quad=(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}+a_{2}^{2}b_{2}^{2})\\
+&\qquad-(a_{1}^{2}b_{1}^{2}+2a_{1}b_{1}a_{2}b_{2}+a_{2}^{2}b_{2}^{2})\\
+&\quad=a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}-2a_{1}b_{1}a_{2}b_{2}\\
+&\quad=(a_{2}b_{1}-a_{1}b_{2})^{2}\geqslant 0.
+\end{aligned}\]
+为了使上式中的等号成立，即
+\[a_{2}b_{1}-a_{1}b_{2}=0,\]
+必须且只需
+\[a_{1}:b_{1}=a_{2}:b_{2}.\]
+
+现在开始把视线从平面图形转向空间图形.
+
+在空间里，仍然可以像在平面上那样用有向线段表示向量，有向线段的大小表示向量的长度，仍然可以按照三角形法则把两个向量相加. 所以，关于向量的长度和加法的那些考虑，以及得到的那些性质，只要不涉及沿坐标轴方向的分解，无论对于平面里的向量，或是对于空间中的向量，都同样适用.
+
+当涉及沿坐标轴方向的分解时，空间向量要比平面向量稍许复杂些. 在空间指明一点的位置时，不但要说明它相对于某个参照物的前后、左右的距离，还要说明上下的高度. 因此，空间一点仅有两个坐标 $x$ 和 $y$ 是不够的，还需要引进它的第三个坐标.
+
+如图 5.12，在空间取定一个平面 $Oxy$，在这平面内按通常方式建立平面直角坐标系 $Oxy$. 然后过 $O$ 点作直线 $Oz\perp$ 平面 $Oxy$，并且在 $Oz$ 上选取正方向，使得按 $Ox$、$Oy$、$Oz$ 顺序构成右手系，就是说，设想把右手的大姆指竖起来，用其余四个指头握住直线 $Oz$，那么当其余四指沿着从 $Ox$ 的正方向旋转 $90^{\circ}$ 到达 $Oy$ 的正方向时，大姆指恰好指着 $Oz$ 的正方向. 又在 $Oz$ 上选取长度单位，使它与 $Ox$、$Oy$ 的长度单位相同. 这样就得到空间直角坐标系 $Oxyz$，它有三个坐标轴 $Ox$、$Oy$、$Oz$，有三个坐标平面 $Oxy$、$Oyz$、$Ozx$.
+\zxswfig{0.29}{tikz/dig_p096_001}{图 5.12}
+
+对于平面 $Oxy$ 内的点 $N$，如果它在平面直角坐标系 $Oxy$ 中的坐标是 $(x,y)$，就规定它在空间直角坐标系 $Oxyz$ 中的坐标是 $(x,y,0)$.
+
+对于不在平面 $Oxy$ 内的点 $M$，作 $MN\perp$ 平面 $Oxy$，垂足为 $N$. 如果 $N$ 的坐标是 $(x,y,0)$，那么 $M$ 的坐标就是 $(x,y,z)$，这里
+\[|z|=NM,\]
+$z$ 的符号依 $\overrightarrow{NM}$ 的方向而定：当 $\overrightarrow{NM}$ 的方向与 $Oz$ 轴正方向相同时，$z>0$，相反时，$z<0$.
+
+设 $Ox$ 轴、$Oy$ 轴、$Oz$ 轴正方向上的单位向量分别是 $\vec{i}$、$\vec{j}$、$\vec{k}$，
+与平面内的情形相类似，空间中的任一向量 $\vec{a}$ 可以沿着平行于坐标轴的方向分解，得到分解式
+\[\vec{a}=a_{1}\vec{i}+a_{2}\vec{j}+a_{3}\vec{k},\]
+其中 $a_{1}$、$a_{2}$、$a_{3}$ 是实数，叫做向量 $\vec{a}$ 的分量. 上式也可简单地写成
+\[\vec{a}=\{a_{1},a_{2},a_{3}\}.\]
+这时
+\[
+\begin{aligned}
+|\vec{a}| & =\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}},\\p\vec{a} & =\{pa_{1},pa_{2},pa_{3}\},
+\end{aligned}
+\]
+其中 $p$ 是任意实数. 设另有一个向量
+\[\vec{b}=\{b_{1},b_{2},b_{3}\},\]
+那么
+\[
+\begin{aligned}
+\vec{a}+\vec{b} & =\{a_{1}+b_{1},a_{2}+b_{2},a_{3}+b_{3}\},\\\vec{a}-\vec{b} & =\{a_{1}-b_{1},a_{2}-b_{2},a_{3}-b_{3}\}.
+\end{aligned}
+\]
+
+向量 $\vec{a}$ 与 $\vec{b}$ 的内积 $\vec{a}\cdot\vec{b}$ 由下式定义：
+\[\vec{a}\cdot\vec{b}=a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}.\]
+
+容易验证，关于平面内两个向量的内积的那些性质，对于空间向量的内积仍然适用. 特别，例 3 中关于两个非零向量的夹角的公式，对于空间向量同样适用.
+
+这样就产生一个想法：如果一个平面几何命题的正确性可以利用向量证明，那么就可利用类似的向量证法研究相应的立体几何命题.
+
+在例 2 中，曾经用向量的运算证明，平行四边形的对角线的平方和，等于各边的平方和. 能不能用类似的方法来研究平行六面体的对角线的平方和呢？
+
+[例5] 平行六面体的对角线的平方和与各棱的平方和之间有什么关系？
+
+解　如图 5.13，设在平行六面体 $ABCD-EFGH$ 中，
+\[
+\begin{aligned}
+\overrightarrow{AB} & =\vec{a},\\\overrightarrow{AD} & =\vec{b},\\\overrightarrow{AE} & =\vec{c},
+\end{aligned}
+\]
+\zxswfig{0.34}{tikz/dig_p098_001}{图 5.13}
+
+那么平行六面体的对角线可表示为：
+\[\begin{aligned}
+\overrightarrow{AG}&=\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CG}=\vec{a}+\vec{b}+\vec{c},\\
+\overrightarrow{BH}&=\overrightarrow{BA}+\overrightarrow{AD}+\overrightarrow{DH}=-\vec{a}+\vec{b}+\vec{c},\\
+\overrightarrow{DF}&=\overrightarrow{DA}+\overrightarrow{AE}+\overrightarrow{EF}=-\vec{b}+\vec{c}+\vec{a},\\
+\overrightarrow{EC}&=\overrightarrow{EA}+\overrightarrow{AB}+\overrightarrow{BC}=-\vec{c}+\vec{a}+\vec{b}.
+\end{aligned}\]
+因而平行六面体的对角线平方和为
+\[\begin{aligned}
+&AG^{2}+BH^{2}+DF^{2}+EC^{2}\\
+&\quad=(\vec{a}+\vec{b}+\vec{c})^{2}+(-\vec{a}+\vec{b}+\vec{c})^{2}\\
+&\qquad+(-\vec{b}+\vec{c}+\vec{a})^{2}+(-\vec{c}+\vec{a}+\vec{b})^{2}\\
+&\quad=(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}+2\vec{a}\cdot\vec{b}+2\vec{a}\cdot\vec{c}+2\vec{b}\cdot\vec{c})\\
+&\qquad+(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}-2\vec{a}\cdot\vec{b}-2\vec{a}\cdot\vec{c}+2\vec{b}\cdot\vec{c})\\
+&\qquad+(\vec{b}^{2}+\vec{c}^{2}+\vec{a}^{2}-2\vec{b}\cdot\vec{c}-2\vec{a}\cdot\vec{b}+2\vec{a}\cdot\vec{c})\\
+&\qquad+(\vec{c}^{2}+\vec{a}^{2}+\vec{b}^{2}-2\vec{a}\cdot\vec{c}-2\vec{b}\cdot\vec{c}+2\vec{a}\cdot\vec{b})\\
+&\quad=4(\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2})\\
+&\quad=(AB^{2}+DC^{2}+HG^{2}+EF^{2})\\
+&\qquad+(AD^{2}+BC^{2}+FG^{2}+EH^{2})\\
+&\qquad+(AE^{2}+BF^{2}+CG^{2}+DH^{2}).
+\end{aligned}\]
+所以，平行六面体的对角线的平方和，等于各棱的平方和.
+
+[例6] 设 $A$、$B$、$C$、$D$ 是空间任意四点，证明：
+\[AB^{2}+BC^{2}+CD^{2}+DA^{2}\geqslant AC^{2}+BD^{2}.\]
+什么时候等号成立？
+
+解　如图 5.14，设
+\[
+\begin{aligned}
+\overrightarrow{DA} & =\vec{a},\\\overrightarrow{DB} & =\vec{b},\\\overrightarrow{DC} & =\vec{c},
+\end{aligned}
+\]
+则
+\[
+\begin{aligned}
+\overrightarrow{AB} & =\vec{b}-\vec{a},\\\overrightarrow{BC} & =\vec{c}-\vec{b},\quad \overrightarrow{CA}=\vec{a}-\vec{c}.
+\end{aligned}
+\]
+\zxswfig{0.32}{tikz/dig_p099_001}{图 5.14}
+
+因而
+\[\begin{aligned}
+&(AB^{2}+BC^{2}+CD^{2}+DA^{2})-(AC^{2}+BD^{2})\\
+&\quad=(\vec{b}-\vec{a})^{2}+(\vec{c}-\vec{b})^{2}+\vec{c}^{2}+\vec{a}^{2}-(\vec{a}-\vec{c})^{2}-\vec{b}^{2}\\
+&\quad=(\vec{b}^{2}-2\vec{a}\cdot\vec{b}+\vec{a}^{2})+(\vec{c}^{2}-2\vec{b}\cdot\vec{c}+\vec{b}^{2})+\vec{c}^{2}+\vec{a}^{2}\\
+&\qquad-(\vec{a}^{2}-2\vec{a}\cdot\vec{c}+\vec{c}^{2})-\vec{b}^{2}\\
+&\quad=\vec{a}^{2}+\vec{b}^{2}+\vec{c}^{2}-2\vec{a}\cdot\vec{b}-2\vec{b}\cdot\vec{c}+2\vec{a}\cdot\vec{c}\\
+&\quad=(\vec{a}-\vec{b}+\vec{c})^{2}\geqslant 0,\\
+\therefore\quad &AB^{2}+BC^{2}+CD^{2}+DA^{2}\geqslant AC^{2}+BD^{2}.
+\end{aligned}\]
+要使上式中的等号成立，必须且只需
+\[\vec{a}-\vec{b}+\vec{c}=\vec{0},\]
+即
+\[\vec{b}=\vec{a}+\vec{c}.\]
+这时 $ABCD$ 是平行四边形. 因而，当且仅当 $ABCD$ 是平行四边形时，不等式中的等号成立.
+
+从例 6 的解答过程看出，无论四点 $A$、$B$、$C$、$D$ 在不在同一个平面内，向量方法的叙述都同样适用. 这也反映出
+向量方法的一个优点：有许多几何问题，无论涉及的图形在不在同一个平面内，都可以借助向量，归结成同一个代数问题. 解决了这个代数问题，回到几何，如果局限在一个平面内考虑，就得到相应的平面几何问题的解答；如果着眼于空间图形，则得到相应的立体几何问题的解答.
+
+以上所说的，是用向量解几何题对几何带来的好处. 这是说代数怎样帮助几何.
+
+利用向量解几何题时，要把几何问题归结成代数问题，以便用代数方法解决，所得到的这些代数问题未必都是原先熟知的. 因此，从代数的眼光看来，就会感到，借助几何直观，发现了有价值的代数问题. 这样一来，几何又可以帮助代数.
+
+前面已经有了一个几何帮助代数的例子. 在例 4 中，曾经通过几何的考虑，引出一个不等式：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2}.\]
+这个不等式的几何意义是：平面内两个向量的夹角的余弦在 $-1$ 与 $1$ 之间.
+
+从几何上，立刻就能发现，这个结论可以推广为：空间中两个向量的夹角的余弦在 $-1$ 与 $1$ 之间. 从这个推广后的几何结论，能够引出怎样的不等式呢？
+
+无论在平面内，或是在空间中，两个任意非零向量 $\vec{a}$、$\vec{b}$ 的夹角 $\theta$ 总可用下面的公式计算：
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|}.\tag{1}\]
+
+在空间中，利用向量沿坐标轴方向的分解，可设
+\[
+\begin{aligned}
+\vec{a} & =\{a_{1},a_{2},a_{3}\},\\\vec{b} & =\{b_{1},b_{2},b_{3}\}.
+\end{aligned}
+\]
+把向量运算用分量 $a_{1}$、$a_{2}$、$a_{3}$ 和 $b_{1}$、$b_{2}$、$b_{3}$ 表达出来，(1) 式成为
+\[\cos\theta=\frac{a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3}}{\sqrt{a_{1}^{2}+a_{2}^{2}+a_{3}^{2}}\sqrt{b_{1}^{2}+b_{2}^{2}+b_{3}^{2}}}.\tag{2}\]
+从 (2) 式立刻看出相应的不等式，并且能猜出其中等号成立的条件. 这些将在下面的例 7 中讨论.
+
+[例7] 设 $a_{1}$、$a_{2}$、$a_{3}$ 和 $b_{1}$、$b_{2}$、$b_{3}$ 是任意实数，则
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2};\]
+当且仅当有序数组 $(a_{1},a_{2},a_{3})$ 和 $(b_{1},b_{2},b_{3})$ 中的各数对应成比例时，上式中的等号成立.
+
+证明　
+\[\begin{aligned}
+&(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})-(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}\\
+&\quad=(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{1}^{2}+a_{3}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}+a_{2}^{2}b_{2}^{2}+a_{3}^{2}b_{2}^{2}\\
+&\qquad+a_{1}^{2}b_{3}^{2}+a_{2}^{2}b_{3}^{2}+a_{3}^{2}b_{3}^{2})\\
+&\qquad-(a_{1}^{2}b_{1}^{2}+a_{2}^{2}b_{2}^{2}+a_{3}^{2}b_{3}^{2}+2a_{1}b_{1}a_{2}b_{2}\\
+&\qquad+2a_{1}b_{1}a_{3}b_{3}+2a_{2}b_{2}a_{3}b_{3})\\
+&\quad=(a_{2}^{2}b_{1}^{2}+a_{1}^{2}b_{2}^{2}-2a_{1}b_{1}a_{2}b_{2})\\
+&\qquad+(a_{3}^{2}b_{1}^{2}+a_{1}^{2}b_{3}^{2}-2a_{1}b_{1}a_{3}b_{3})\\
+&\qquad+(a_{3}^{2}b_{2}^{2}+a_{2}^{2}b_{3}^{2}-2a_{2}b_{2}a_{3}b_{3})\\
+&\quad=(a_{2}b_{1}-a_{1}b_{2})^{2}+(a_{3}b_{1}-a_{1}b_{3})^{2}\\
+&\qquad+(a_{2}b_{3}-a_{3}b_{2})^{2}\\
+&\quad\geqslant 0,
+\end{aligned}\]
+所以
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}.\]
+为了使上式中的等号成立，必须且只需下列三式同时成立：
+\[
+\begin{aligned}
+a_{2}b_{1}-a_{1}b_{2} & =0,\\a_{3}b_{1}-a_{1}b_{3} & =0,\\a_{2}b_{3}-a_{3}b_{2} & =0.
+\end{aligned}
+\]
+这三个等式可以合并写成
+\[\frac{a_{1}}{b_{1}}=\frac{a_{2}}{b_{2}}=\frac{a_{3}}{b_{3}},\]
+所以当且仅当 $(a_{1},a_{2},a_{3})$ 和 $(b_{1},b_{2},b_{3})$ 中的各数对应成比例时，不等式中的等号成立.
+
+经验表明，一个代数命题如果对于 $n=2$ 和 $n=3$ 时都成立，那么很可能对于任意正整数 $n$ 都成立. 例 4 的不等式是：
+\[(a_{1}^{2}+a_{2}^{2})(b_{1}^{2}+b_{2}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2})^{2}.\]
+例 7 的不等式是：
+\[(a_{1}^{2}+a_{2}^{2}+a_{3}^{2})(b_{1}^{2}+b_{2}^{2}+b_{3}^{2})\geqslant(a_{1}b_{1}+a_{2}b_{2}+a_{3}b_{3})^{2}.\]
+由此猜想一般形式下的不等式，得到下面的例 8.
+
+[例8] 设 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 和 $b_{1}$、$b_{2}$、$\cdots$、$b_{n}$ 是 $2n$ 个任意实数（$n>1$），那么
+\[
+\begin{aligned}
+(a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2})(b_{1}^{2}+b_{2}^{2}+\cdots+b_{n}^{2})\\\geqslant(a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})^{2};
+\end{aligned}
+\]
+当且仅当有序数组 $(a_{1},a_{2},\cdots,a_{n})$ 和 $(b_{1},b_{2},\cdots,b_{n})$ 中的各数对应成比例时，上式中的等号成立.
+
+证明　用 $\sum\limits_{(i,j)}$ 表示对下标 $i$、$j$ 的组合求和，其中 $i\neq j$；$i,j=1,2,\cdots,n$. 那么
+\[\begin{aligned}
+&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2=\left(\sum_{i=1}^{n}a_ib_i\right)^2\\
+={}&\sum_{i=1}^{n}a_i^2b_i^2+2\sum_{(i,j)}a_ib_ia_jb_j;
+\end{aligned}\]
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+={}&\left(\sum_{i=1}^{n}a_i^2\right)\left(\sum_{j=1}^{n}b_j^2\right)=\sum_{i=1}^{n}\sum_{j=1}^{n}a_i^2b_j^2\\
+={}&\sum_{i=1}^{n}a_i^2b_i^2+\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2).
+\end{aligned}\]
+后式减前式，得到
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+&\quad-(a_1b_1+a_2b_2+\cdots+a_nb_n)^2\\
+={}&\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2)-2\sum_{(i,j)}a_ib_ia_jb_j\\
+={}&\sum_{(i,j)}(a_i^2b_j^2+a_j^2b_i^2-2a_ib_ia_jb_j)\\
+={}&\sum_{(i,j)}(a_ib_j-a_jb_i)^2\\
+\geqslant{}&0,
+\end{aligned}\]
+所以
+\[\begin{aligned}
+&(a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)\\
+\geqslant{}&(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\end{aligned}\]
+上式中的等号成立的条件是
+\[a_ib_j-a_jb_i=0,\]
+\[(i\neq j;\ i,j=1,2,\cdots,n)\]
+
+即
+\[\frac{a_1}{b_1}=\frac{a_2}{b_2}=\cdots=\frac{a_n}{b_n}.\]
+
+例 8 中的不等式是一个非常重要的不等式，叫做柯西不等式。
+
+把例 8 与例 4、例 7 类比，可以看出，对于一个任意的大于 $1$ 的正整数 $n$，可以把一个含有 $n$ 个实数的有序数组 $a_1,a_2,\cdots,a_n$ 叫做一个 $n$ 维向量，记为 $\vec{a}$：
+\[\vec{a}=\{a_1,a_2,\cdots,a_n\}.\]
+规定
+\[
+\begin{aligned}
+|\vec{a}| & =\sqrt{a_1^2+a_2^2+\cdots+a_n^2},\\p\vec{a} & =\{pa_1,pb_2,\cdots,pa_n\},\footnotemark
+\end{aligned}
+\]
+\footnotetext{原书第二式中“$pb_2$”系误植，应为“$pa_2$”。}
+对于另一个 $n$ 维向量
+\[\vec{b}=\{b_1,b_2,\cdots,b_n\},\]
+规定
+\[\vec{a}\cdot\vec{b}=a_1b_1+a_2b_2+\cdots+a_nb_n,\]
+如果令
+\[\cos\theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|\cdot|\vec{b}|},\]
+那么
+\[-1\leqslant\cos\theta\leqslant1,\]
+其中 $\cos\theta=1$ 的条件是
+\[\vec{b}=p\vec{a},\ p>0;\]
+$\cos\theta=-1$ 的条件是
+\[\vec{b}=p\vec{a},\ p<0.\]
+
+这样一来，对于任意正整数 $n(>1)$，也可以像 $n=2$ 和 $n=3$ 的情形一样，把 $|\vec{a}|$ 叫做 $\vec{a}$ 的长度，$\vec{a}\cdot\vec{b}$ 叫做 $\vec{a}$ 与 $\vec{b}$ 的内积，$\theta$ 叫做 $\vec{a}$ 与 $\vec{b}$ 的夹角，等等. 在这些术语之下，$n$ 维向量仍具备通常 $2$ 维和 $3$ 维下的很多性质.
+
+相应地，注意到平面内一点的直角坐标是有序的二实数组 $(x,y)$，空间中一点的直角坐标是有序的三实数组 $(x,y,z)$，我们也可把含有 $n$ 个实数的任一有序组 $(x_1,x_2,\cdots,x_n)$ 叫做 $n$ 维空间 $V_n$ 中的一点 $X$. 原点 $O$ 的坐标是 $(0,0,\cdots,0)$. 点 $X(x_1,x_2,\cdots,x_n)$ 对应于向量
+\[\overrightarrow{OX}=\{x_1,x_2,\cdots,x_n\}\]
+若 $Y(y_1,y_2,\cdots,y_n)$ 是 $V_n$ 中的另一点，则
+\[\begin{gathered}
+\overrightarrow{OY}=\{y_1,y_2,\cdots,y_n\},\\
+\begin{aligned}
+\overrightarrow{XY}&=\overrightarrow{OY}-\overrightarrow{OX}\\
+&=\{y_1-x_1,y_2-x_2,\cdots,y_n-x_n\}.
+\end{aligned}
+\end{gathered}\]
+由此，利用向量的加减法、向量与实数相乘，可以把关于直线、平面、相交、平行、一直线上的线段比等的许多几何定理和问题推广到 $V_n$ 中来，得到一套几何学，叫做仿射几何学.
+
+进而，还可在 $V_n$ 中引进距离概念，例如可规定两点 $X$ 和 $Y$ 之间的距离是
+\[\begin{aligned}
+XY&=|\overrightarrow{XY}|\\
+&=\sqrt{(y_1-x_1)^2+(y_2-x_2)^2+\cdots+(y_n-x_n)^2},
+\end{aligned}\]
+这样就能讨论有关距离的很多问题，利用向量的长度、向量的内积等，可以把有关长度、交角、垂直等许多定理和问题推广到 $n$ 维情形，这样得到的几何学，内容比仿射几何学更加丰富，叫做欧几里得几何学，简称欧氏几何学. 相应地，所讨论的 $n$ 维空间叫做 $n$ 维欧氏空间，记为 $E_n$. 平面几何是 $E_2$ 的几何，立体几何是 $E_3$ 的几何. 立体几何中所说的“空间”，是按狭义理解的，更确切地说，立体几何是讨论 $3$ 维欧氏空间 $E_3$ 中的图形. 平面几何研究平面图形，也就是研究 $2$ 维欧氏空间 $E_2$ 中的图形. 在这本小册子里，我们着重讨论了怎样把研究平面图形的经验用来研究空间图形，即怎样从 $E_2$ 到 $E_3$，顺便也显示出怎样从直观的平面形象通向抽象的 $n$ 维空间概念.
+
+在把平面几何定理推广到立体几何时，从一个平面几何定理可以得到多个不同的立体几何定理. 例如，关于三角形边角关系的正弦定理，推广到立体几何中，可以推广到三面角，成为三面角的正弦公式（第三节例 6），也可以推广到四面体，得到“非对称式”推广（第四节例 7）、部分推广（第四节例 8）和加权推广（第四节例 9），还可以推广到某些特殊曲面上，得到关于球面三角形的球面正弦定理（第三节例 17），等等. 由此不难想象，在把平面几何和立体几何推广到 $n$ 维空间的几何以后，内容将大为丰富，困难也显著增加，需要提出各种新颖巧妙的数学思想，驾驭一切可用的数学工具，因而它不但从理论上提出各种有直观背景的重要课题，预见某些深刻的结果，而且在应用形式上也更加灵活多样. 在几何学的崇山峻岭中，蕴含着无数宝藏，等待人们去采掘.
+
+\zxswsub{练习五}
+
+1. 设 $\vec{a}\cdot\vec{b}=0$，证明 $(\vec{a}+\vec{b})^2=\vec{a}^2+\vec{b}^2$，并说明其几何意义.
+
+2. 设 $\vec{a}\cdot\vec{b}=0$，$\vec{a}\cdot\vec{c}=0$，$\vec{b}\cdot\vec{c}=0$，证明
+\[(\vec{a}+\vec{b}+\vec{c})^2=\vec{a}^2+\vec{b}^2+\vec{c}^2,\]
+并说明其几何意义.
+
+3. 利用向量证明：若四面体有两双对棱互相垂直，则第三双对棱也互相垂直.
+
+4. 设四面体 $ABCD$ 中，三双对棱分别互相垂直，求证
+\[AB^2+CD^2=AC^2+BD^2=AD^2+BC^2.\]

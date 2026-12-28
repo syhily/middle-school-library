@@ -1,0 +1,87 @@
+\zxswsec{五、正项级数收敛或发散的检验}
+
+要检验一个正项级数是否收敛，并不是很容易的事。但人们已经建立起许多检验的方法，它的基础是比较法。设：
+
+(i) $\sum a_n = a_1 + a_2 + \cdots + a_n + \cdots$
+
+和
+
+(ii) $\sum b_n = b_1 + b_2 + \cdots + b_n + \cdots$
+
+是两个正项级数。我们说，如果(i)收敛，又 $b_n \leq ka_n$（$n = 1, 2, \cdots$，$k$ 是一正数）成立，那么(ii)一定收敛，这因为，如记(i)的 $n$ 项部分和是 $S_n$，(ii)的 $n$ 项部分和是 $S_n'$，那么
+\[ S_n' \leq k S_n, \]
+(i)收敛，所以序列 $(kS_n)$ 不会发散到 $+\infty$ 去，从而序列 $(S_n')$ 也不会发散到 $+\infty$ 去，所以(ii)收敛。因为级数的收敛性不会因为除去（或添加）有限项而改变，所以只要从某一 $N$ 开始，即 $n \geq N$ 时，$b_n \leq ka_n$，从(i)的收敛就得出(ii)收敛。
+
+这里还可以推出另外一条比较定理：设(i)收敛，
+
+\[ \frac{b_{n+1}}{b_n} \leq \frac{a_{n+1}}{a_n}\quad (n = 1, 2 \cdots) \]
+成立\footnote{这括号里的数 $(n = 1, 2 \cdots)$ 也可以改为 $(n = N, N+1, N+2, \cdots)$，这里 $N$ 是一个确定的正整数。}，那么(ii)收敛。这是因为，从上式就能得出
+\[ \frac{b_{n+1}}{a_{n+1}} \leq \frac{b_n}{a_n} \leq \cdots \leq \frac{b_2}{a_2} \leq \frac{b_1}{a_1}, \]
+记 $\dfrac{b_1}{a_1} = k$，就有 $b_n \leq ka_n$，从而得出(ii)收敛的结论。
+
+我们把(i)取作等比级数即第 12 页中的(4)
+\[ 1 + r + r^{2} + \cdots + r^{n} + \cdots\quad (0 < r < 1) \]
+来作比较，就得出：如果 $\dfrac{b_{n+1}}{b_n} < r < 1$，那么(ii)就收敛。举例来说，我们要证：
+\[ (6)\ 1 + 2r_1 + 3r_1^{2} + \cdots + nr_1^{n} + \cdots\quad (0 < r_1 < 1) \]
+收敛。这时 $\dfrac{b_{n+1}}{b_n} = \dfrac{n+1}{n} r_1$，取 $N$ 使 $\dfrac{N+1}{N} r_1 = \left(1 + \dfrac{1}{N}\right) r_1 < r < 1$。这里 $r$ 是比 $r_1$ 大的而又小于 $1$ 的一个已给的数。当 $n \geq N$ 时
+\[ \frac{b_{n+1}}{b_n} = \left(1 + \frac{1}{n}\right) r_1 \leq \left(1 + \frac{1}{N}\right) r_1 < r < 1, \]
+所以级数(6)收敛。顺便还可以得出 $\lim_{n \to \infty} (n r_1^{n}) = 0$（$0 < r_1 < 1$）。
+
+在这里我们还可以得出一个收敛准则，如果 $\lim_{n \to \infty} \dfrac{b_{n+1}}{b_n} = r < 1$，那么级数(ii)就收敛。因为在这时，取 $n$ 充分大，$\dfrac{b_{n+1}}{b_n}$ 和 $r$ 可以非常接近，$r$ 既然小于 $1$，那么在 $n$ 充分大时，$\dfrac{b_{n+1}}{b_n}$ 也就小于某一正数 $r'(<1)$。用这个方法来判断(6)的收敛性，就更方便了。因为我们很容易算出
+\[ \lim_{n \to \infty} \frac{(n+1) r_1^{n+1}}{n r_1^{n}} = \lim_{n \to \infty} \left(1 + \frac{1}{n}\right) r_1 = r_1 < 1, \]
+这种判别法称为达朗倍尔（D'Alembert）判别法。
+
+另外一个用以作为比较的级数是：
+\[ (7)\ \frac{1}{1^{a}} + \frac{1}{2^{a}} + \frac{1}{3^{a}} + \cdots + \frac{1}{n^{a}} + \cdots\quad (a > 1) \]
+对这个级数而言，第 $(n+1)$ 项和第 $n$ 项的比是：
+\[ \frac{n^{a}}{(n+1)^{a}} = \frac{1}{\left(1 + \frac{1}{n}\right)^{a}}, \]
+它显然小于 $1$，但 $n \to \infty$ 时，它的极限是 $1$，可是不存在一个 $r(r < 1)$ 使 $\dfrac{1}{\left(1 + \dfrac{1}{n}\right)^{a}} < r < 1$。所以用上面的方法不能判定它的收敛。但我们还是可以证明它收敛。作
+\[ \begin{aligned}
+S_1 &= 1, \\
+S_3 &= 1 + \frac{1}{2^{a}} + \frac{1}{3^{a}} < 1 + \left(\frac{1}{2^{a}} + \frac{1}{2^{a}}\right) = 1 + \frac{1}{2^{a-1}}, \\
+S_7 &= 1 + \frac{1}{2^{a}} + \frac{1}{3^{a}} + \frac{1}{4^{a}} + \frac{1}{5^{a}} + \frac{1}{6^{a}} + \frac{1}{7^{a}} \\
+&< 1 + \left(\frac{1}{2^{a}} + \frac{1}{2^{a}}\right) + \left(\frac{1}{4^{a}} + \frac{1}{4^{a}} + \frac{1}{4^{a}} + \frac{1}{4^{a}}\right)
+\end{aligned} \]
+
+\[ = 1 + \frac{1}{2^{a-1}} + \frac{1}{4^{a-1}} = 1 + \frac{1}{2^{a-1}} + \left(\frac{1}{2^{a-1}}\right)^2. \]
+
+同理：
+\[ \begin{aligned}
+S_{15} &< 1 + \frac{1}{2^{a-1}} + \frac{1}{4^{a-1}} + \frac{1}{8^{a-1}} \\
+&= 1 + \frac{1}{2^{a-1}} + \left(\frac{1}{2^{a-1}}\right)^2 + \left(\frac{1}{2^{a-1}}\right)^3.
+\end{aligned} \]
+\[ \cdots\cdots \]
+
+一般地有
+\[ \begin{aligned}
+S_{2^n-1} &< 1 + \frac{1}{2^{a-1}} + \left(\frac{1}{2^{a-1}}\right)^2 + \cdots \\
+&\quad + \left(\frac{1}{2^{a-1}}\right)^{n-1} < \frac{1}{1 - \frac{1}{2^{a-1}}}. \quad (n>1)
+\end{aligned} \]
+
+（因为当 $a>1$ 时，$\dfrac{1}{2^{a-1}}<1$.）从而可见，所有的部份和 $S_m$ 都小于一个定数，所以这个级数不是发散于 $+\infty$ 的，因而是收敛的。此外，我们已经知道，如(7)中的 $a=1$，它就成为发散的。
+
+如果(i)是发散级数，则用它也可以作出一些判别级数发散的准则，我们可以概括起来说：如果成立下列条件之一，级数(ii)就是发散的：
+\[ \begin{aligned}
+&\text{i)}\quad b_n \geqslant k a_n, \\
+&\text{ii)}\quad \frac{b_{n+1}}{b_n} \geqslant \frac{a_{n+1}}{a_n}, \\
+&\text{iii)}\quad \frac{b_{n+1}}{b_n} \geqslant 1, \quad \text{或}\quad \lim_{n\to\infty} \frac{b_{n+1}}{b_n} = k \geqslant 1.
+\end{aligned} \]
+
+它们的证明和上面的论述相仿。举一个例子：考察级数
+\[ 1 + 1 \cdot r + (1 \cdot 2) r^2 + \cdots + (n!) r^n + \cdots \]
+
+这时，
+\[ \frac{b_{n+1}}{b_n} = \frac{(n!) r^n}{((n-1)!) r^{n-1}} = n r. \]
+
+当 $r>0$ 时，只要 $n$ 充分大，$nr>1$，因而级数是发散的。
+
+从此很容易得出
+\[ \frac{1}{1^a} + \frac{1}{2^a} + \frac{1}{3^a} + \cdots + \frac{1}{n^a} + \cdots \quad (0<a<1) \]
+
+是发散的，因为这时，
+\[ \frac{1}{n^a} > \frac{1}{n}. \]
+
+而
+\[ 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n} + \cdots \]
+
+已知是发散的。

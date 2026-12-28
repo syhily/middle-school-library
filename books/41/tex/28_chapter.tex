@@ -1,0 +1,137 @@
+\zxswsec{欧拉数 $e$}
+
+“求函数 $f(n)=\left(1+\dfrac{1}{n}\right)^{n}$ 及 $F(n)=\left(1+\dfrac{1}{n}\right)^{n+1}$ 当 $n$ 无限增大时的极限。”
+
+1728 年，欧拉在一篇未发表的著作中提出并回答了这个问题。欧拉证明了上述极限存在，是一个无理数，特记作 $e$。1748 年，欧拉再次得出：$\left(1+\dfrac{x}{n}\right)^{n}$ 当 $n$ 无限增大时极限为 $e^{x}$。显然，这是前面那个结果的更一般情况了。关于这些结论的证明涉及到高等数学，这里就不谈了。
+
+为了记念欧拉的贡献，后人称数 $e$ 为欧拉数。下面，来看欧拉数 $e$ 是一个怎样的无理数。
+
+\begin{center}向 $e$ 的趋近\end{center}
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c||c|c|}
+\toprule
+$n$ & $\left(1+\dfrac{1}{n}\right)^{n}$ & $n$ & $\left(1+\dfrac{1}{n}\right)^{n}$ \\
+\midrule
+1 & 2 & 10 & 2.5936 \\
+2 & 2.25 & 20 & 2.6534 \\
+3 & 2.3014 & 50 & 2.6915 \\
+4 & 2.4414 & 100 & 2.7051 \\
+5 & 2.4888 & 200 & 2.7164 \\
+\bottomrule
+\end{tabular}
+\end{zxswsmalltable}
+
+可以看到，$\left(1+\dfrac{1}{n}\right)^{n}$ 的值随着 $n$ 的增大而增大，然而增大的速度却变得越来越慢，当 $n$ 从 1 增大一倍变为 2 时，该式的值增加 0.25，但当 $n$ 从 100 增大一倍到达 200 时，该式的值只增加 0.013。这种情况，用数学术语说，就是 $\left(1+\dfrac{1}{n}\right)^{n}$ 当 $n\to\infty$ 时的极限收敛得很慢。事实上，即使我们把 $n$ 增加到 200，解出 $\left(1+\dfrac{1}{200}\right)^{200}$，也只能得到 $e$ 的精确到小数二位的值。
+
+十八世纪，许多人在寻求计算欧拉数 $e$ 的更好办法，这些工作导致了 $e$ 或 $e^{x}$ 的许多表达式，其中 $e$ 级数就是一种较好的运算方法。所谓 $e$ 级数是指
+\[1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\cdots+\frac{1}{(n-1)!}+\frac{1}{n!}+\cdots\]
+牛顿首先证明这一级数是收敛的。他甚至得出了更一般的 $e^{x}$ 的级数表达式
+\[e^{x}=1+x+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\cdots+\frac{x^{n}}{n!}+\cdots\]
+不过，牛顿的解法和所作的证明不太严谨且过于复杂。下面，给出 $e$ 级数收敛和求值的较简明的叙述。
+
+注意到
+\[\begin{aligned}
+&\frac{1}{1!}=1,\\
+&\frac{1}{2!}=\frac{1}{2},\\
+&\frac{1}{3!}=\frac{1}{2}\cdot\frac{1}{3}<\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{2^{2}},\\
+&\frac{1}{4!}=\frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4}<\frac{1}{2}\cdot\frac{1}{2}\cdot\frac{1}{2}=\frac{1}{2^{3}},\\
+&\cdots\cdots\cdots\cdots\\
+&\frac{1}{n!}=\frac{1}{2}\cdot\frac{1}{3}\cdot\frac{1}{4}\cdots\frac{1}{n}<\underbrace{\frac{1}{2}\cdot\frac{1}{2}\cdots\frac{1}{2}}_{n-1\text{ 个}}=\frac{1}{2^{n-1}}.
+\end{aligned}\]
+
+于是
+\[\begin{aligned}
+a_{n+1}&=1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\cdots+\frac{1}{n!}\\
+&<1+1+\frac{1}{2}+\frac{1}{2^{2}}+\frac{1}{2^{3}}+\cdots+\frac{1}{2^{n-1}}\\
+&=1+\frac{1-\left(\frac{1}{2}\right)^{n}}{1-\frac{1}{2}}=1+2\left[1-\left(\frac{1}{2}\right)^{n}\right]\\
+&=3-\frac{1}{2^{n-1}}<3.
+\end{aligned} \tag{1}\]
+
+数列 $a_{1}$，$a_{2}$，$a_{3}$，…，$a_{n}$，… 是一个单调递增有上界的数列，所以这个数列当 $n$ 趋向于无穷大时，它必有极限，并且容易看出其极限 $e$ 是在 2 与 3 之间。
+
+取 $e$ 的前 $n$ 项之和为近似值，则误差 $R_{n}$ 为
+\[\begin{aligned}
+R_{n}&=\frac{1}{n!}+\frac{1}{(n+1)!}+\frac{1}{(n+2)!}+\cdots\\
+&=\frac{1}{n!}\left[1+\frac{1}{n+1}+\frac{1}{(n+1)(n+2)}\right.\\
+&\quad\left.+\frac{1}{(n+1)(n+2)(n+3)}+\cdots\right],
+\end{aligned}\]
+而
+\[\frac{1}{(n+1)(n+2)}<\frac{1}{(n+1)^{2}},\]
+\[\frac{1}{(n+1)(n+2)(n+3)}<\frac{1}{(n+1)^{3}},\]
+\[\cdots\cdots\cdots\cdots\]
+于是
+\[\begin{aligned}
+R_{n}&<\frac{1}{n!}\left[1+\frac{1}{n+1}+\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\cdots\right]\\
+&=\frac{1}{n!}\cdot\frac{1}{1-\frac{1}{n+1}}=\frac{1}{n!}\cdot\frac{n+1}{n}.
+\end{aligned}\]
+若 $n=8$，则 $e=a_{8}+R_{8}$。
+\[\begin{aligned}
+a_{8}&=1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\frac{1}{4!}+\frac{1}{5!}+\frac{1}{6!}+\frac{1}{7!}\\
+&\approx 2.718253968,
+\end{aligned}\]
+\[R_{8}=\frac{1}{8!}\cdot\frac{9}{8}\approx 0.000027901,\]
+\[e\approx 2.718253968+0.000027901\]
+\[=2.718281869.\]
+当 $n$ 取充分大的值，利用电子计算机可以得到上万位小数的 $e$ 的近似值，即
+\[e=2.718281828459045\cdots\]
+
+$e$ 是一个无理数，可以用反证法来证明。
+
+如果 $e$ 是有理数，那么可设 $e=\dfrac{q}{p}$。由于 $2<e<3$，因此 $\dfrac{q}{p}$ 不可能是整数，它的分母 $p$ 不能等于 1 至少等于 2，我们在 $e=\dfrac{q}{p}$ 的两边同乘以 $p!=1\cdot 2\cdot 3\cdots p$，得
+\[e\cdot p!=q\cdot 2\cdot 3\cdots(p-1). \tag{2}\]
+将 (2) 展开，得
+\[\begin{aligned}
+&\left[1+\frac{1}{1!}+\frac{1}{2!}+\frac{1}{3!}+\cdots+\frac{1}{(p-2)!}+\frac{1}{(p-1)!}+\frac{1}{p!}\right.\\
+&\quad\left.+\frac{1}{(p+1)!}+\frac{1}{(p+2)!}+\cdots\right]\cdot p!\\
+&=q\cdot 2\cdot 3\cdots(p-1).\\
+&[p!+p!+3\cdot 4\cdot 5\cdots p+4\cdot 5\cdot 6\cdots p+\cdots+(p-1)\cdot p+p\\
+&\quad\left.+1\right]+\frac{1}{p+1}+\frac{1}{(p+1)(p+2)}+\cdots\\
+&=q\cdot 2\cdot 3\cdots(p-1).
+\end{aligned}\]
+等式的右边显然是整数，等式的左边是方括号内的整数部分和余下各项的和，现看余下各项的和：
+\[\begin{aligned}
+&\frac{1}{p+1}+\frac{1}{(p+1)(p+2)}+\frac{1}{(p+1)(p+2)(p+3)}+\cdots\\
+<&\frac{1}{3}+\frac{1}{3^{2}}+\frac{1}{3^{3}}+\cdots\\
+=&\frac{1}{3}\left(1+\frac{1}{3}+\frac{1}{3^{2}}+\cdots\right)\\
+=&\frac{1}{3}\cdot\frac{1}{1-\frac{1}{3}}=\frac{1}{2}.
+\end{aligned}\]
+
+所以等式左边不可能是整数，引起矛盾，这说明 $e$ 不能是有理数而是无理数。
+
+1728 年，欧拉首先将 $e$ 作为指数函数和对数函数的底，将指数函数 $e^{x}$ 的展开式中的 $x$ 用 $ix$ 代替（$i$ 为虚数单位），便得到
+\[e^{ix}=1+ix+\frac{(ix)^{2}}{2!}+\frac{(ix)^{3}}{3!}+\frac{(ix)^{4}}{4!}+\frac{(ix)^{5}}{5!}+\frac{(ix)^{6}}{6!}+\frac{(ix)^{7}}{7!}+\frac{(ix)^{8}}{8!}+\cdots\]
+因为 $i^{2}=-1$，$i^{3}=-i$，$i^{4}=1$，$i^{5}=i$，$i^{6}=-1$，$i^{7}=-i$，$i^{8}=1$，…
+于是得到
+\[\begin{aligned}
+e^{ix}&=1+ix-\frac{x^{2}}{2!}-i\frac{x^{3}}{3!}+\frac{x^{4}}{4!}+i\frac{x^{5}}{5!}-\frac{x^{6}}{6!}-i\frac{x^{7}}{7!}+\frac{x^{8}}{8!}+\cdots\\
+&=\left(1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}-\frac{x^{6}}{6!}+\cdots\right)\\
+&\quad+i\left(x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}+\cdots\right).
+\end{aligned}\]
+利用 $\cos x$ 和 $\sin x$ 的幂级数展开式：
+\[\cos x=1-\frac{x^{2}}{2!}+\frac{x^{4}}{4!}-\frac{x^{6}}{6!}+\cdots\]
+\[\sin x=x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}+\cdots\]
+便得到著名的欧拉公式：
+\[e^{ix}=\cos x+i\sin x. \tag{3}\]
+设 $x=\pi$ 或 $x=-\pi$，得
+\[e^{i\pi}=-1 \quad \text{或} \quad e^{i\pi}+1=0.\]
+这是数学中 $e$、$i$、$\pi$ 和 1 构成的重要关系式。
+
+将欧拉公式中的 $x$ 用 $-x$ 代替，便得到
+\[e^{-ix}=\cos x-i\sin x. \tag{4}\]
+(3)$-$(4)，得
+\[\sin x=\frac{e^{ix}-e^{-ix}}{2i}. \tag{5}\]
+(3)$+$(4)，得
+\[\cos x=\frac{e^{ix}+e^{-ix}}{2}. \tag{6}\]
+(5)$\div$(6)，得
+\[\tg x=\frac{e^{ix}-e^{-ix}}{i(e^{ix}+e^{-ix})}.\]
+利用指数函数还可以得到双曲函数，它们的定义是：
+
+双曲正弦
+\[\mathrm{sh}\,x=\frac{e^{x}-e^{-x}}{2};\]
+双曲余弦
+\[\mathrm{ch}\,x=\frac{e^{x}+e^{-x}}{2};\]
+双曲正切
+\[\mathrm{th}\,x=\frac{e^{x}-e^{-x}}{e^{x}+e^{-x}},\]
+等等。
+
+欧拉数 $e$ 的引进，推动了数学的发展，在数学中具有极重要的地位。

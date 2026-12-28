@@ -1,0 +1,128 @@
+\zxswsec{斐波那契数列}
+
+“某人想知道一年后一对兔子可以繁殖成几对兔子，他筑了一道围墙，把一对兔子关在里面，已知一对兔子每一个月可以生一对小兔子，而每一对小兔子生下后第二个月就可以生兔子，问一对小兔子一年后能繁殖成几对兔子？”
+
+意大利数学家列奥那多·斐波那契（Fibonacci, 1170?～1250?）在 1202 年所著的《算盘书》中有这样一个题目。他是这样解的：设一对未成熟的兔子用“$\bigcirc$”表示，一对成熟的兔子用“$\triangle$”表示，则根据条件有：
+
+\zxswfig{0.88}{tikz/dig_p095_001}{图 1-15}
+
+由图 1-15 看出，到第六个月围墙内有 13 对兔子；还可看出，从第三个月开始，每个数都是它相邻的前两个数的和，按这规律可写出数列：
+\[1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377.\]
+可见一年后共有兔子 377 对。
+
+这是个有限项数列。按上述规律写出的无限项数列，就是斐波那契数列。
+
+如果设 $F_0=1$，$F_1=1$，$F_2=2$，$F_3=3$，$F_4=5$，$F_5=8$，$F_6=13$，$F_7=21$，$F_8=34$，$F_9=55$，$F_{10}=89$，…则此数列应有下面的递推关系：
+\[F_{n+2}=F_{n+1}+F_n. \quad (n=0,1,\cdots)\]
+这个关系可用数学归纳法来证明，且
+\[F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right].\]
+
+\textbf{证明}\quad 当 $n=0$，$n=1$ 时，
+\[F_0=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^1-\left(\frac{1-\sqrt{5}}{2}\right)^1\right]=1,\]
+\[\begin{aligned}
+F_1&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^2-\left(\frac{1-\sqrt{5}}{2}\right)^2\right]\\
+&=\frac{1}{\sqrt{5}}\left(\frac{1+2\sqrt{5}+5-1+2\sqrt{5}-5}{4}\right)\\
+&=\frac{1}{4\sqrt{5}}\cdot 4\sqrt{5}=1.
+\end{aligned}\]
+
+当 $n=2$ 时，
+\[\begin{aligned}
+F_2&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^3-\left(\frac{1-\sqrt{5}}{2}\right)^3\right]\\
+&=\frac{1}{\sqrt{5}}\left(\frac{1+3\sqrt{5}+15+5\sqrt{5}-1+3\sqrt{5}-15+5\sqrt{5}}{8}\right)\\
+&=\frac{1}{8\sqrt{5}}\cdot 16\sqrt{5}=2,
+\end{aligned}\]
+即
+\[F_2=F_1+F_0.\]
+结论正确。
+
+假设当 $n=k$ 及 $n=k+1$ 时有
+\[F_k=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\right],\]
+\[F_{k+1}=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+2}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+2}\right],\]
+证明当 $n=k+2$ 时等式的正确性。
+\[\begin{aligned}
+F_{k+1}+F_k&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+2}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+2}\right]\\
+&\quad+\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{1+\sqrt{5}}{2}+1\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{1-\sqrt{5}}{2}+1\right)\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{3+\sqrt{5}}{2}\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{3-\sqrt{5}}{2}\right)\right]\\
+\end{aligned}\]
+\[\begin{aligned}
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{6+2\sqrt{5}}{4}\right)\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{6-2\sqrt{5}}{4}\right)\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+1}\left(\frac{1+\sqrt{5}}{2}\right)^2\right.\\
+&\quad\left.-\left(\frac{1-\sqrt{5}}{2}\right)^{k+1}\left(\frac{1-\sqrt{5}}{2}\right)^2\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{k+3}-\left(\frac{1-\sqrt{5}}{2}\right)^{k+3}\right]\\
+&=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{(k+2)+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{(k+2)+1}\right]\\
+&=F_{k+2}.
+\end{aligned}\]
+
+因此，当 $n=k+2$ 时，$F_{k+2}=F_{k+1}+F_k$ 成立，这也就证明了对于任何自然数 $n$，等式均成立。
+
+斐波那契数列有广泛的应用价值，从叶子在植物梗子上的排列，花朵的花瓣数，蜜蜂的繁殖，人口年龄结构的预测，优选法，直到方程论，涉及面之广，引起了科学家的密切注意和极大兴趣。美国专门出版一份《斐波那契季刊》，登载斐波那契数列在应用上的新发现及有关理论。
+
+下面，我们来看些实例：
+
+从蜜蜂的繁殖来看，蜜蜂的生长规律是很有趣的，雄蜂只有母亲，没有父亲，因为蜂后产的卵，受精的孵化为雌蜂（即工蜂或蜂后），未受精的孵化为雄蜂，人们在追溯雄蜂的祖先时，发现一只雄蜂的第 $n$ 代的祖先数目刚好就是斐波那契数列的第 $n$ 项 $F_n$。如以 $\ast$ 表示雄蜂，$\times$ 表示雌蜂，就得雄蜂的家属结构图（图 1-16）。
+
+\zxswfig{0.86}{tikz/dig_p099_001}{图 1-16}
+
+雄蜂第六代的排列情况与钢琴的 13 个半音阶排列完全吻合（图 1-17）。因此音调也与斐波那契数列有关。
+
+\zxswfig{0.38}{tikz/dig_p099_002}{图 1-17}
+
+由斐波那契数列还可以导出一个很有用的分数数列：
+
+在 $F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right]$ 中，设 $a=\left(\frac{1+\sqrt{5}}{2}\right)$，则
+\[-\frac{1}{a}=-\frac{2}{1+\sqrt{5}}=\frac{2(1-\sqrt{5})}{4}=\frac{1-\sqrt{5}}{2}.\]
+通项公式可简写成
+\[F_n=\frac{1}{\sqrt{5}}\left[a^{n+1}-\left(-\frac{1}{a}\right)^{n+1}\right].\]
+同样
+\[F_{n+1}=\frac{1}{\sqrt{5}}\left[a^{n+2}-\left(-\frac{1}{a}\right)^{n+2}\right],\]
+则
+\[\begin{aligned}
+\frac{F_n}{F_{n+1}}&=\frac{a^{n+1}-\left(-\frac{1}{a}\right)^{n+1}}{a^{n+2}-\left(-\frac{1}{a}\right)^{n+2}}
+=\frac{a^{n+1}\left[1-\frac{(-1)^{n+1}}{a^{2n+2}}\right]}{a^{n+1}\left[a-\frac{(-1)^{n+2}}{a^{2n+3}}\right]}\\
+&=\frac{1-\frac{(-1)^{n+1}}{a^{2n+2}}}{a-\frac{(-1)^{n+2}}{a^{2n+3}}}.
+\end{aligned}\]
+
+当 $n\to\infty$ 时，$\frac{(-1)^{n+1}}{a^{2n+2}}\to 0$，$\frac{(-1)^{n+2}}{a^{2n+3}}\to 0$。
+
+于是 $\lim\limits_{n\to\infty}\dfrac{F_n}{F_{n+1}}=\dfrac{1}{a}=\dfrac{\sqrt{5}-1}{2}$。
+
+这说明当 $n$ 无限大时，斐波那契数列前后两项比的极限为黄金分割点（黄金分割后面还作专门介绍）。因此，可以作出如下的数列：
+\[\frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \frac{8}{13},\ \frac{13}{21},\ \frac{21}{34},\cdots\]
+
+当需要进行某一种试验，在试验次数已知时，就可以用这一串分数中的某一个来安排试验，这就是优选法中所谓的“分数法”。
+
+例如，某产品 1 公斤需加入某种贵重金属 30 至 60 克。由于试验范围是 $60-30=30$，根据分数数列中的 $\frac{21}{34}$，30 接近于 34，则将试验范围扩大到 30 至 64 克，以 $\frac{21}{34}$ 来安排试验。
+
+第一次试验：
+\[30+(64-30)\times\frac{21}{34}=51,\]
+加入 51 克作第一次试验。
+
+第二次试验：
+\[30+64-51=43,\]
+加入 43 克作第二次试验。
+
+比较两次试验的结果，再按照“分数法”做下去，这样只要做七次试验就能得出最好点。
+
+美国数学家吉弗在 1953 年就用“分数法”安排试验。法国数学家鲁卡斯把斐波那契数列用于研究素数的分布，效益甚好，他还构造出一种类似斐波那契数列的鲁卡斯数列：
+\[1,3,4,7,11,18,29,\cdots\]
+
+从斐波那契数列的通项公式
+\[F_n=\frac{1}{\sqrt{5}}\left[\left(\frac{1+\sqrt{5}}{2}\right)^{n+1}-\left(\frac{1-\sqrt{5}}{2}\right)^{n+1}\right]\]
+来看是无理式形式，但斐波那契数列中的每一项都是正整数，而且，由于 $-1<\dfrac{1-\sqrt{5}}{2}<0$，因此，在计算时可由下列方法得到：当 $n$ 是奇数时，则 $n+1$ 为偶数，后面一项是小于 $1$ 大于 $0$ 的数，$F_n$ 可以取 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^{n+1}$ 的整数部分；当 $n$ 是偶数时，则 $n+1$ 为奇数，后面一项是大于 $-1$ 小于 $0$ 的数，$F_n$ 可以取 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1+\sqrt{5}}{2}\right)^{n+1}$ 的整数部分再加 $1$。
+
+这就是说，后面一项 $\dfrac{1}{\sqrt{5}}\left(\dfrac{1-\sqrt{5}}{2}\right)^{n+1}$ 是不必计算出来的。
+
+最后我们还可看到，斐波那契数列有一个基本性质，即
+\[F_0+F_1+F_2+\cdots+F_{n-2}=F_n-1.\]
+如 $F_0=F_1=1$，$F_2=2$，$F_3=3$，$F_4=5$，$F_5=8$，$F_6=13$，…可以看出：
+\[F_0+F_1+F_2+F_3+F_4=1+1+2+3+5=12;\]
+又
+\[F_6-1=13-1=12,\]
+因此，$F_0+F_1+F_2+F_3+F_4=F_6-1$。
+
+同样，对于 $n$ 为任意正整数，
+\[F_0+F_1+F_2+\cdots+F_{n-2}=F_n-1.\]

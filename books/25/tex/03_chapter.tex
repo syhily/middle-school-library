@@ -1,0 +1,143 @@
+\zxswsec{三、用微分学知识证明三角不等式}
+
+一元微分学知识中有不少可以用来证明不等式，这些知识对于证明三角不等式当然也是有用的。关于求函数的最大（小）值可参见中学课本。比较常用的其他知识有下面三条。
+
+（1）\textbf{函数的单调性}：前面说过函数的单调性相当于一个条件不等式（$x>y \Rightarrow f(x)>$（或 $<$）$f(y)$），而借助于导数可以方便地确定某些函数的单调性。即如果 $f(x)$ 在 $[a,b]$ 上可导，那么
+
+$f'(x)>0(<0) \Rightarrow f(x)$ 在 $[a,b]$ 上是严格的增（减）函数。
+
+即 $f'(x)>0 \Rightarrow$ 若 $x_{1}>x_{2}$ 则 $f(x_{1})>f(x_{2})$；
+$f'(x)<0 \Rightarrow$ 若 $x_{1}>x_{2}$ 则 $f(x_{1})<f(x_{2})$。
+特别地，如果 $f(a)=g(a)$，$a<x$ 时有 $f'(x)<g'(x)$，那么 $f(x)<g(x)$。
+
+（2）\textbf{函数的凸凹性}：前面说过凸（凹）函数有很好的不等式性质，而借助于导数可以容易地确定一个函数是否为凸（凹）函数。即如果 $f(x)$ 在 $[a,b]$ 上有二阶导数，那么
+
+$f''(x)>0(<0) \Rightarrow f(x)$ 在 $[a,b]$ 上是凸（凹）函数。
+
+即 $f''(x)>0 \Rightarrow \dfrac{f(x_{1})+\cdots+f(x_{n})}{n} \geqslant f\left(\dfrac{x_{1}+\cdots+x_{n}}{n}\right)$，
+\[ f''(x)<0 \Rightarrow \frac{f(x_{1})+\cdots+f(x_{n})}{n} \leqslant f\left(\frac{x_{1}+\cdots+x_{n}}{n}\right). \]
+
+（3）\textbf{拉格朗日中值定理、带拉格朗日余项的泰勒展开式}：如果 $f(x)$ 在 $[a,b]$ 上连续，在 $(a,b)$ 上可导，则有 $\xi$ 使 $a<\xi<b$ 且
+\[ f(b)-f(a)=f'(\xi)(b-a). \]
+如果 $f(x)$ 在 $[x_{0},x]$ 或 $[x,x_{0}]$ 上 $n+1$ 阶可导，则
+\begin{align*}
+f(x)={}&f(x_{0})+\frac{x-x_{0}}{1!}f'(x_{0})+\frac{(x-x_{0})^{2}}{2!}f''(x_{0})\\
+&+\cdots+\frac{(x-x_{0})^{n}}{n!}f^{(n)}(x_{0})+\frac{(x-x_{0})^{n+1}}{(n+1)!}f^{(n+1)}(\xi).
+\end{align*}
+其中 $x_{0}<\xi<x$ 或 $x<\xi<x_{0}$。
+
+这两个定理往往可以得出一个把 $f(x)$ 与多项式函数联系起来的不等式。
+
+我们现在举例说明这些知识的应用。
+
+[例 1] 如果 $0<x<y<\pi$，那么
+\[ \frac{x}{\sin x}<\frac{y}{\sin y}. \]
+
+\textbf{证明}\quad 这就是要证
+\[ f(x)=\frac{x}{\sin x} \]
+在 $(0,\pi)$ 上是增函数。
+\[ \because\quad f'(x)=\frac{\sin x-x\cos x}{\sin^{2}x}, \]
+$\therefore$ 当 $0<x<\dfrac{\pi}{2}$，$f'(x)=\dfrac{\cos x}{\sin^{2}x}(\tg x-x)>0$，
+当 $\dfrac{\pi}{2} \leqslant x<\pi$，$\sin x>0$，$-x\cos x \geqslant 0$，$f'(x)>0$。所以在 $(0,\pi)$ 上 $f'(x)>0$，即 $f(x)$ 在 $(0,\pi)$ 上是增函数。由此，
+\[ \frac{x}{\sin x}<\frac{y}{\sin y}. \]
+特别地，在 $\left(0,\dfrac{\pi}{2}\right)$，$f(x)<f\left(\dfrac{\pi}{2}\right)$，即有不等式
+\[ \sin x>\frac{2}{\pi}x. \]
+
+[例 2] 如果 $0 \leqslant x<1$，那么
+\[ \frac{2}{\pi}\cdot\frac{x}{1-x} \leqslant \tg\frac{\pi x}{2} \leqslant \frac{\pi}{2}\cdot\frac{x}{1-x}. \]
+
+\textbf{证明}\quad 令
+\[ f(x)=\frac{2}{\pi}\cdot\frac{x}{1-x},\quad g(x)=\tg\frac{\pi x}{2}, \]
+\[ h(x)=\frac{\pi}{2}\cdot\frac{x}{1-x}, \]
+则 $f'(x)=\dfrac{2}{\pi(1-x)^{2}}$，$h'(x)=\dfrac{\pi}{2(1-x)^{2}}$，
+\[ g'(x)=\frac{\pi}{2\cos^{2}\dfrac{\pi}{2}x}=\frac{\pi}{2\sin^{2}\dfrac{\pi}{2}(1-x)}. \]
+设 $y=\dfrac{\pi}{2}(1-x)$，
+
+则 $0<y \leqslant \dfrac{\pi}{2}$，
+\[ \therefore\quad \frac{2y}{\pi} \leqslant \sin y<y. \]
+（参见例 1）
+\[ \therefore\quad \frac{4}{\pi^{2}(1-x)^{2}}=\frac{1}{y^{2}}<\frac{1}{\sin^{2}y} \leqslant \frac{\pi^{2}}{4y^{2}}=\frac{1}{(1-x)^{2}}. \]
+即 $\dfrac{2}{\pi(1-x)^{2}}<\dfrac{\pi}{2\sin^{2}\dfrac{\pi}{2}(1-x)} \leqslant \dfrac{\pi}{2(1-x)^{2}}$
+
+即 $f'(x)<g'(x) \leqslant h'(x)$，$0 \leqslant x<1$。
+
+$\because$ $f(0)=g(0)=h(0)$，
+\[ \therefore\quad f(x) \leqslant g(x) \leqslant h(x),\quad 0 \leqslant x<1, \]
+即 $\dfrac{2}{\pi}\cdot\dfrac{x}{1-x} \leqslant \tg\dfrac{\pi x}{2} \leqslant \dfrac{\pi}{2}\cdot\dfrac{x}{1-x}$，$0 \leqslant x<1$。
+
+[例 3] 如果
+\[ -\frac{\pi}{2} \leqslant x_{i} \leqslant \frac{\pi}{2},\quad i=1,2,\cdots,n, \]
+那么 $\dfrac{\cos x_{1}+\cos x_{2}+\cdots+\cos x_{n}}{n} \leqslant \cos\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}$。
+
+如果 $0 \leqslant x_{i}<\dfrac{\pi}{2}$，$i=1,2,\cdots,n$，
+
+那么 $\dfrac{\tg x_{1}+\tg x_{2}+\cdots+\tg x_{n}}{n} \geqslant \tg\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}$。
+
+\textbf{证明}\quad 用上一节的方法可以证明 $f(x)=\cos x$ 在 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 上是凹函数，$f(x)=\tg x$ 在 $\left[0,\dfrac{\pi}{2}\right)$ 上是凸函数。这里用微分知识来做。
+
+$(\cos x)''=-\cos x \leqslant 0$，$-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$，
+\[ \therefore\quad y=\cos x \]
+是 $\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]$ 上的凹函数；
+
+$\because$ $(\tg x)''=\dfrac{2\sin x}{\cos^{3}x}>0$，$0 \leqslant x<\dfrac{\pi}{2}$，
+
+$\therefore$ $y=\tg x$ 在 $\left[0,\dfrac{\pi}{2}\right)$ 上是凸函数。由于 $y=\cos x$、$y=\tg x$ 都是连续的非线性函数，所以等号当且仅当 $x_{1}=x_{2}=\cdots=x_{n}$ 时成立。本例与上一小节例 4 都是很有用的定理，是本书命题 2 的推广。
+
+[例 4] 证明，如果 $0<x_{i}<\pi$，$i=1,2,\cdots,n$。那么
+\[ \frac{\sin x_{1}\sin x_{2}\cdots\sin x_{n}}{x_{1}x_{2}\cdots x_{n}} \leqslant \left[\frac{\sin\left(\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right)}{\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}}\right]. \]
+
+\textbf{证明}\quad 先证明 $y=\ln\left(\dfrac{\sin x}{x}\right)$ 在 $(0,\pi)$ 上是凹函数。
+\[ y'=\frac{x}{\sin x}\cdot\frac{x\cos x-\sin x}{x^{2}}=\ctg x-\frac{1}{x}, \]
+\[ y''=-\csc^{2}x+\frac{1}{x^{2}}=\frac{1}{x^{2}}-\frac{1}{\sin^{2}x}<0, \]
+$\therefore$ $y$ 是凹函数。
+\begin{align*}
+&\frac{1}{n}\left[\ln\left(\frac{\sin x_{1}}{x_{1}}\right)+\ln\left(\frac{\sin x_{2}}{x_{2}}\right)+\cdots+\ln\left(\frac{\sin x_{n}}{x_{n}}\right)\right]\\
+&\quad \leqslant \ln\left[\frac{\sin\left(\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right)}{\dfrac{x_{1}+x_{2}+\cdots+x_{n}}{n}}\right],
+\end{align*}
+即得所要证的不等式。
+
+[例 5] 当 $x>0$ 时，证明
+\[ \sin x \leqslant x,\quad \sin x \geqslant x-\frac{x^{3}}{3!}, \]
+\[ \sin x \leqslant x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}, \]
+\[ \sin x \geqslant x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!},\ \cdots. \]
+
+\textbf{证明}\quad 用泰勒展开式证。
+\[ \sin x=x\cos\xi_{1} \leqslant x. \]
+\[ \sin x=x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}\cos\xi_{2} \leqslant x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}. \]
+\[ \sin x=x-\frac{x^{3}}{3!}\cos\xi_{3} \geqslant x-\frac{x^{3}}{3!}. \]
+\begin{align*}
+\sin x&=x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}\cos\xi_{4}\\
+&\geqslant x-\frac{x^{3}}{3!}+\frac{x^{5}}{5!}-\frac{x^{7}}{7!}.
+\end{align*}
+…………。
+
+其中 $0<\xi_{1},\xi_{2},\xi_{3},\xi_{4}<x$。
+
+这里 $\sin x \leqslant x$ 成立的条件，比命题 4 显然放宽了，而 $\sin x \leqslant x-\dfrac{x^{3}}{3!}+\dfrac{x^{5}}{5!}$ 在 $x$ 较小时要比 $\sin x \leqslant x$ 强。但是这里
+\[ \sin x \geqslant x\left(1-\frac{x^{2}}{3}\right) \]
+比 14 页例 7 中的
+\[ \sin x \geqslant x\left(1-\frac{x^{2}}{4}\right) \]
+要弱一些。这是因为那里的条件更强一点。
+
+[例 6] 证明 $|\sin x-\sin y| \leqslant |x-y|$。
+
+\textbf{证明}\quad 用拉格朗日中值定理证。
+
+$\because$ $\sin x-\sin y=(x-y)\cos\xi$，$x<\xi<y$。
+
+$\therefore$ $|\sin x-\sin y|=|x-y||\cos\xi| \leqslant |x-y|$。
+
+例 6 在数学分析中是有用的。
+
+\zxswsub{练习题九}
+
+1. 求证，如果 $0<x<y<\dfrac{\pi}{2}$，那么 $\dfrac{x}{\tg x}>\dfrac{y}{\tg y}$。
+
+2. 求证，如果 $0<x<\dfrac{\pi}{2}$，那么 $\tg x>x+\dfrac{x^{3}}{3}$。
+
+3. 求证，在 $\left(0,\dfrac{\pi}{2}\right)$ 有
+\[ \cos x<\left(\frac{\sin x}{x}\right)^{3}. \]
+
+4. 求证，如果 $-\infty<x \leqslant y<\infty$，那么 $\tg x-\tg y \leqslant \sec x-\sec y$。
+
+5. 求证，在 $\triangle ABC$ 中，如果 $A=kB>B$，那么 $a<kb$。

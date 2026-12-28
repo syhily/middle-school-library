@@ -1,0 +1,114 @@
+\zxswsec{六、卫星在轨道上转角与时间的关系}
+
+在上一节，我们已经从人造卫星的面积速度守恒定律
+\[ r^2\frac{d\theta}{dt} = C_1 \tag{6$\cdot$1} \]
+和能量守恒定律
+\[ \frac{1}{2}\left[\left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2\right] - \frac{\mu}{r} = C_2 \tag{6$\cdot$2} \]
+出发，导出了极坐标系下的椭圆轨道方程
+\[ r = \frac{p}{1 + e\cos\theta}, \tag{6$\cdot$3} \]
+其中
+\[ p = \frac{C_1^2}{\mu}. \tag{6$\cdot$4} \]
+将（6·3）代入（6·1），并利用（6·4），可得
+\[ \frac{d\theta}{dt} = \frac{C_1}{r^2} = \frac{\mu^{1/2}}{p^{3/2}}(1 + e\cos\theta)^2, \tag{6$\cdot$5} \]
+或
+\[ \frac{dt}{d\theta} = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{1}{(1 + e\cos\theta)^2}. \tag{6$\cdot$6} \]
+利用此式就能导出卫星在轨道上的转角 $\theta$ 与时间 $t$ 的关系，以便确定卫星在轨道上每一时刻的位置。现推导如下。
+
+为了简化起见，设卫星处于近地点时刻为初始时刻，即
+$\theta = 0$ 时，$t = 0$，则将（6·6）式积分一次就有
+\[ t = \frac{p^{3/2}}{\mu^{1/2}}\int_0^{\theta}\frac{d\theta}{(1 + e\cos\theta)^2}, \tag{6$\cdot$7} \]
+由查积分表或参阅附录 II，可得上式的不定积分，因此
+\[ \begin{aligned} t &= \frac{p^{3/2}}{\mu^{1/2}}\int_0^{\theta}\frac{d\theta}{(1 + e\cos\theta)^2} \\ &= \frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\left(\frac{1 - e}{\sqrt{1 - e^2}}\tg\frac{\theta}{2}\right)\right. \\ &\quad \left.- \frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} + C\right]_0^{\theta} \end{aligned} \]
+最后即得
+\[ t(\theta) = \frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\dfrac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta}\right], \tag{6$\cdot$8} \]
+这就是时间 $t$ 关于变量 $\theta$ 在开区间 $(-\pi, \pi)$ 中的表达式。在实际计算中，$\theta$ 的变化范围是很大的，并不只是在 $(-\pi, \pi)$ 中。那么（6·8）式在 $(-\pi, \pi)$ 以外的区间是否成立呢？注意到（6·8）式右端第一项中包含一个由正切函数和反正切函数组成的复合函数，为了弄清它在 $(-\pi, \pi)$ 区间以外的性质，我们首先来单独考察它，并记作 $\varphi(\theta)$，即
+\[ \varphi(\theta) = \arctg\frac{(1 - e)\tg\dfrac{\theta}{2}}{(1 - e^2)^{1/2}}. \]
+我们知道，正切函数 $\tg\dfrac{\theta}{2}$ 当 $\theta = \pm\pi$，$\pm 3\pi$，$\pm 5\pi$，…时是没有意义的，因此 $\varphi(\theta)$ 在这些点也是没有意义的。从正切函数和反正切函数的函数图象可知，它们都是不连续函数。为了严密起见，我们讨论 $\varphi(\theta)$ 在 $\theta = \pi$ 时的情形。由微积分知识可知
+\[ \lim_{\theta \to \pi - 0} \tg\frac{\theta}{2} = +\infty, \qquad \lim_{\theta \to \pi + 0} \tg\frac{\theta}{2} = -\infty, \]
+而
+\[ \lim_{\psi \to +\infty} \arctg\psi = \frac{\pi}{2}, \qquad \lim_{\psi \to -\infty} \arctg\psi = -\frac{\pi}{2}. \]
+所以
+\[ \lim_{\theta \to \pi - 0} \varphi(\theta) = \frac{\pi}{2}, \qquad \lim_{\theta \to \pi + 0} \varphi(\theta) = -\frac{\pi}{2}. \]
+这些式子的直观意义是：当 $\theta$ 值由小到大越过 $\pi$ 点时，$\varphi(\theta)$ 的值是不连续的，即发生了“突变”，一下子从 $\dfrac{\pi}{2}$ 跳到 $-\dfrac{\pi}{2}$，通常就称函数在 $\theta = \pi$ 有间断性的跳跃，而且把前后两个函数值之差：
+\[ \lim_{\theta \to \pi - 0} \varphi(\theta) - \lim_{\theta \to \pi + 0} \varphi(\theta) = -\frac{\pi}{2} - \frac{\pi}{2} = -\pi \]
+称为跃度，即函数 $\varphi(\theta)$ 在 $\theta = \pi$ 点的跃度为 $-\pi$。对于 $\theta = -\pi$，$\pm 3\pi$，$\pm 5\pi$，…也可得到同样的结论。
+
+现在可以求 $t(\theta)$ 在 $(\pi, 3\pi)$ 中的表达式了。我们已知（6·8）式的右端第一项中的 $\varphi(\theta)$ 在 $\theta = \pi$ 处具有跃度为 $-\pi$ 的间断性跳跃，而它的第二项是关于一切 $\theta$ 连续的。因为时间 $t$ 关于转角 $\theta$ 应当是连续的，所以为了保持 $t(\theta)$ 在 $\theta = \pi$ 时连续，可以对 $(\pi, 3\pi)$ 中的 $\varphi(\theta)$ 增加一个 $\pi$ 值，以抵消跃度 $-\pi$，对于 $t(\theta)$ 就有
+\[ t(\theta) = \zxswcases{$\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right],$\\$\qquad (-\pi < \theta < \pi).$\\[8pt]$\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right]$\\$\qquad + \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}},\quad (\pi < \theta < 3\pi).$} \]
+如此继续，可得在 $(3\pi, 5\pi)$，$(5\pi, 7\pi)$ 等区间中的表达式。最后，我们就得到一般区间成立的、时间关于转角的连续性表达式为
+
+当 $(2i - 1)\pi < \theta < (2i + 1)\pi$ 时，
+\[ \begin{aligned} t = t(\theta) =\ &\frac{p^{3/2}}{\mu^{1/2}}\left[\frac{2}{(1 - e^2)^{3/2}}\arctg\frac{(1 - e)\tg\frac{\theta}{2}}{(1 - e^2)^{1/2}} - \frac{e}{1 - e^2}\frac{\sin\theta}{1 + e\cos\theta}\right] \\ &+ \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}}i\pi, \qquad i = 0, 1, 2, 3, \cdots \end{aligned} \tag{6$\cdot$9} \]
+
+为了说明上述时间关于转角表达式的一些应用，下面将给出两个例子，讨论卫星的周期公式、卫星在近地点和远地点的速度。然后，在偏心率 $e$ 较小的情形下，我们要推导转角 $\theta$ 关于时间 $t$ 的近似公式，以便于预报卫星在椭圆轨道上的位置，因此这个近似公式是很重要的。
+
+\textbf{[例1]}\quad 确定人造卫星的周期公式，并复算我国“东方红一号”卫星的周期。
+
+\textbf{解}\quad 从椭圆轨道方程（6·3）式可以看出，从 $\theta = 0$ 增加到 $\theta = 2\pi$ 就相当于卫星绕地球一周，所以从时间关于转角的公式（6·9）可确定从 $\theta = 0$ 增加到 $\theta = 2\pi$ 所需的时间，即周期为
+\[ \tau = t(2\pi) - t(0) = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2\pi}{(1 - e^2)^{3/2}}. \tag{6$\cdot$10} \]
+我们还可求得周期 $\tau$ 的另一表达式。设卫星的近地点高度为 $h_1$，远地点高度为 $h_2$，地球半径为 $R$，由
+\[ \frac{p}{1 + e} = R + h_1, \qquad \frac{p}{1 - e} = R + h_2, \]
+可得
+\[ \frac{p}{1 - e^2} = \frac{1}{2}\left(\frac{p}{1 + e} + \frac{p}{1 - e}\right) = R + \frac{h_1 + h_2}{2}, \tag{6$\cdot$11} \]
+代入（6·10）式就得到
+\[ \tau = \frac{2\pi}{\mu^{1/2}}\left(R + \frac{h_1 + h_2}{2}\right)^{3/2} = \frac{2\pi}{\mu^{1/2}}\cdot a^{3/2}, \tag{6$\cdot$12} \]
+其中
+\[ a = R + \frac{h_1 + h_2}{2} = \frac{p}{1 - e^2} \]
+恰为椭圆轨道的半长轴。（6·12）式表明，周期 $\tau$ 与半长轴 $a$ 的半立方成正比，这正是对于人造卫星情形的开普勒第三定律。当已知周期 $\tau$ 时，也可由（6·12）式求得半长轴 $a$。
+
+现在不难求得我国“东方红一号”卫星的周期。因上节已经算得椭圆轨道的参数 $p = 7668$ 千米，$e = 0.12485$，而地球引力常数 $\mu = 1.4349708 \times 10^9$ 千米$^3$/分$^2$，于是可算得
+\[ b = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}} = 36.2972\ \text{分}, \]
+代入（6·10）式，即得
+\[ \tau = b\pi = 114.031\ \text{分}, \]
+这与新闻公报中所报导的周期（114 分）是相符合的。
+
+\textbf{[例2]}\quad 确定人造卫星的近地点速度 $v_1$ 和远地点速度 $v_2$ 的公式，并对我国“东方红一号”卫星进行计算。
+
+\textbf{解}\quad 因为在近地点与远地点，卫星的径向距离分别达到最小和最大值，因此它的径向速度为零，而只有沿转角方向的速度 $r\dfrac{d\theta}{dt}$，由（6·3）式与（6·5）式即得
+\[ v = r\frac{d\theta}{dt} = \frac{\mu^{1/2}}{p^{1/2}}(1 + e\cos\theta), \tag{6$\cdot$13} \]
+以 $\theta = 0$ 代入，即得近地点的速度为
+\[ v_1 = \frac{\mu^{1/2}}{p^{1/2}}(1 + e), \tag{6$\cdot$14} \]
+类似地，以 $\theta = \pi$ 代入，可得远地点的速度为
+\[ v_2 = \frac{\mu^{1/2}}{p^{1/2}}(1 - e). \tag{6$\cdot$15} \]
+将我国“东方红一号”卫星的数据 $p$ 与 $e$ 代入上面两式，得
+\[ v_1 = 8.11\ \text{千米/秒}, \qquad v_2 = 6.31\ \text{千米/秒}. \]
+另外，还可以推出 $v_1$、$v_2$ 关于 $R, h_1, h_2$ 的公式
+\[ v_1 = \mu^{1/2}\cdot a^{-1/2}\cdot\left(\frac{R + h_2}{R + h_1}\right)^{1/2}, \tag{6$\cdot$16} \]
+\[ v_2 = \mu^{1/2}\cdot a^{-1/2}\cdot\left(\frac{R + h_1}{R + h_2}\right)^{1/2}, \tag{6$\cdot$17} \]
+其中 $a$ 仍是椭圆轨道的半长轴。上两式的推导可由
+\[ \frac{p}{1 + e} = R + h_1, \qquad \frac{p}{1 - e} = R + h_2, \qquad a = \frac{p}{1 - e^2} \]
+得出，详细过程请读者自行完成。
+
+下面我们给出转角关于时间的近似公式。因为大多数人造卫星的偏心率 $e$ 是较小的，满足 $0 \leqslant e \leqslant 0.2$，所以我们考虑在时间关于转角的公式（6·8）或（6·9）中对 $e$ 作一阶近似，可以得到
+\[ t(\theta) \approx \frac{p^{3/2}}{\mu^{1/2}}\theta - 2\frac{p^{3/2}}{\mu^{1/2}}e\sin\theta. \tag{6$\cdot$18} \]
+其推导过程从略。注意到公式中 $\theta = 0$ 对应于卫星在近地点，则当 $\theta = \pi$ 时，卫星应在远地点，所需时间恰为半个周期。照顾到这一点，而且 $(1 - e^2)^{3/2} \approx 1$，上式可修改为
+\[ \begin{aligned} t = t(\theta) =\ &\frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{1}{(1 - e^2)^{3/2}}\theta \\ &- 2\frac{p^{3/2}}{\mu^{1/2}}e\sin\theta, \end{aligned} \tag{6$\cdot$19} \]
+它已满足
+\[ t(\pi) = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{\pi}{(1 - e^2)^{3/2}} = \frac{\tau}{2}. \]
+所以这个时间关于转角的近似公式（6·19）与原式（6·9）不仅只相差 $e$ 的二阶小量，而且还保持了周期的一致性。
+
+由（6·19）式可得
+\[ \theta = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}t + 2e(1 - e^2)^{3/2}\sin\theta, \tag{6$\cdot$20} \]
+再将此式本身代入此式右边的 $\theta$，并略去关于 $e$ 的高次项便得到
+\[ \begin{aligned} \theta = \theta(t) =\ &\frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}\cdot t \\ &+ 2e(1 - e^2)^{3/2}\cdot\sin\left[\frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2}\cdot t\right], \end{aligned} \tag{6$\cdot$21} \]
+这就是转角关于时间的近似公式。对于偏心率 $e$ 较小的情形，（6·21）式应用起来是很方便的。
+
+\textbf{[例3]}\quad 试确定我国“东方红一号”卫星在轨道平面内的运动规律。
+
+\textbf{解}\quad 求运动规律，也就是要求极坐标参数方程 $r(t)$ 和 $\theta(t)$ 的表达式。因“东方红一号”卫星轨道的偏心率较小，可以应用转角关于时间的近似公式（6·21），而时间关于转角的公式则仍用（6·9）式。
+
+我们已经知道卫星的轨道参数为 $p = 7668$ 千米，$e = 0.12485$，以及地球引力常数 $\mu = 1.4349708 \times 10^9$ 千米$^3$/分$^2$，于是可以算出（6·9）式中的系数（现记作 $a_1$、$a_2$、$a_3$）为
+\[ a_1 = \frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{2}{(1 - e^2)^{3/2}} = 36.2972\ \text{分}, \]
+\[ a_2 = \frac{1 - e}{(1 - e^2)^{1/2}} = 0.8821\ \text{分}, \]
+\[ a_3 = -\frac{p^{3/2}}{\mu^{1/2}}\cdot\frac{e}{(1 - e^2)} = -2.2481\ \text{分}. \]
+因此，“东方红一号”卫星的时间表达式可具体写为：
+当 $(2i - 1)\pi < \theta < (2i + 1)\pi\ (i = 0, 1, 2, \cdots)$ 时
+\[ \begin{aligned} t = t(\theta) =\ &a_1\arctg\left(a_2\tg\frac{\theta}{2}\right) \\ &+ a_3\frac{\sin\theta}{1 + e\cos\theta} + a_1 i\pi \\ =\ &36.2972\arctg\left(0.8821\tg\frac{\theta}{2}\right) \\ &- 2.2481\frac{\sin\theta}{1 + 0.12485\cos\theta} \\ &+ 36.2972\,i\pi. \end{aligned} \tag{6$\cdot$22} \]
+同样，可以算出（6·21）式中的系数（现记作 $b_1$、$b_2$）为
+\[ b_1 = \frac{\mu^{1/2}}{p^{3/2}}(1 - e^2)^{3/2} = 0.0551, \]
+\[ b_2 = 2e(1 - e^2)^{3/2} = 0.2439. \]
+所以，“东方红一号”卫星转角关于时间的近似公式为
+\[ \theta = \theta(t) = 0.0551t + 0.2439\sin(0.0551t). \tag{6$\cdot$23} \]
+而卫星的椭圆轨道方程为
+\[ r = r(t) = \frac{7668}{1 + 0.12485\cos[\theta(t)]}, \tag{6$\cdot$24} \]
+上式中的 $\theta(t)$ 应以（6·23）式代入。所以公式（6·23）和（6·24）就是“东方红一号”卫星在轨道平面内的运动规律。这些公式中的时间均以分为单位，转角以弧度为单位，而距离以千米为单位。

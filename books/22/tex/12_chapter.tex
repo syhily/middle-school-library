@@ -1,0 +1,166 @@
+\zxswsec{十二\quad 不等式方面的例题}
+
+数学归纳法在证明不等式方面，也很有用。下面我们举几个例子。
+
+\textbf{例 1}\quad 求证 $n$ 个非负数的几何平均数不大于它们的算术平均数。
+
+$n$ 个非负数 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 的几何平均数是
+\[ (a_{1}a_{2}\cdots\cdots a_{n})^{\frac{1}{n}}; \]
+算术平均数是
+\[ \frac{a_{1}+a_{2}+\cdots\cdots+a_{n}}{n}. \]
+所以本题就是要求证明：
+\[ (a_{1}a_{2}\cdots\cdots a_{n})^{\frac{1}{n}}\leq\frac{a_{1}+a_{2}+\cdots\cdots+a_{n}}{n}.\tag{1} \]
+
+\textbf{证明}\quad 当 $n=1$ 的时候，(1) 式不证自明。如果 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 里有一个等于 $0$，(1) 式也不证自明。
+
+现在假设
+\[ 0<a_{1}\leq a_{2}\leq\cdots\cdots\leq a_{n}. \]
+如果 $a_{1}=a_{n}$，那末所有的 $a_{j}$（$j=1,2,\cdots\cdots,n$）都相等，(1) 式也就不证自明。所以我们进一步假设 $a_{1}<a_{n}$，并且假设
+\[ (a_{1}a_{2}\cdots\cdots a_{n-1})^{\frac{1}{n-1}}\leq\frac{a_{1}+a_{2}+\cdots\cdots+a_{n-1}}{n-1}\tag{2} \]
+成立。显然 (2) 式的右边 $\dfrac{a_{1}+a_{2}+\cdots\cdots+a_{n-1}}{n-1}<a_{n}$。因为
+\[ \begin{aligned}
+\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}&=\frac{(n-1)\dfrac{a_{1}+a_{2}+\cdots+a_{n-1}}{n-1}+a_{n}}{n}\\
+&=\frac{a_{1}+a_{2}+\cdots+a_{n-1}}{n-1}+\frac{a_{n}-\dfrac{a_{1}+a_{2}+\cdots+a_{n-1}}{n-1}}{n},
+\end{aligned} \]
+把等式两边都乘方 $n$（$n>1$）次，并且由
+\[ (a+b)^{n}>a^{n}+na^{n-1}b,\quad(a>0,b>0) \]
+可知
+\[ \begin{aligned}
+&\left(\frac{a_{1}+a_{2}+\cdots\cdots+a_{n}}{n}\right)^{n}\\
+&\qquad>\left(\frac{a_{1}+a_{2}+\cdots\cdots+a_{n-1}}{n-1}\right)^{n}\\
+&\quad+n\left(\frac{a_{1}+a_{2}+\cdots+a_{n-1}}{n-1}\right)^{n-1}\left(\frac{a_{n}-\dfrac{a_{1}+a_{2}+\cdots+a_{n-1}}{n-1}}{n}\right)\\
+&\qquad=a_{n}\left(\frac{a_{1}+a_{2}+\cdots\cdots+a_{n-1}}{n-1}\right)^{n-1}\\
+&\qquad\geq a_{n}(a_{1}a_{2}\cdots\cdots a_{n-1})\\
+&\qquad=a_{1}a_{2}\cdots\cdots a_{n},
+\end{aligned} \]
+所以
+\[ (a_{1}a_{2}\cdots\cdots a_{n})^{\frac{1}{n}}\leq\frac{a_{1}+a_{2}+\cdots\cdots+a_{n}}{n}. \]
+也成立。于是定理得证。
+
+上面的证明中还说明了，当各数都相等的时候，(1) 式才会出现等号。
+
+下面是另一个证法，它提出了数学归纳法的另一变着“反向归纳法”。
+
+\textbf{别证}\quad 当 $n=2$ 的时候，(1) 式是
+\[ (a_{1}a_{2})^{\frac{1}{2}}\leq\frac{a_{1}+a_{2}}{2}. \]
+这可以由 $(a_{1}^{\frac{1}{2}}-a_{2}^{\frac{1}{2}})^{2}\geq 0$ 直接推出。
+
+现在我们来证明，当 $n=2^{p}$，$p$ 是任意自然数的时候，定理都是成立的。（用数学归纳法）
+
+假设当 $n=2^{k}$ 的时候，(1) 式是成立的，那末
+\[ \begin{aligned}
+&(a_{1}a_{2}\cdots\cdots a_{2^{k+1}})^{\frac{1}{2^{k+1}}}\\
+&\quad=[(a_{1}a_{2}\cdots\cdots a_{2^{k}})^{\frac{1}{2^{k}}}(a_{2^{k}+1}a_{2^{k}+2}\cdots\cdots a_{2^{k+1}})^{\frac{1}{2^{k}}}]^{\frac{1}{2}}\\
+&\quad\leq\frac{1}{2}[(a_{1}a_{2}\cdots\cdots a_{2^{k}})^{\frac{1}{2^{k}}}+(a_{2^{k}+1}a_{2^{k}+2}\cdots\cdots a_{2^{k+1}})^{\frac{1}{2^{k}}}]\\
+&\quad\leq\frac{1}{2}\Big[\frac{a_{1}+a_{2}+\cdots\cdots+a_{2^{k}}}{2^{k}}\\
+&\qquad\quad+\frac{a_{2^{k}+1}+a_{2^{k}+2}+\cdots\cdots+a_{2^{k+1}}}{2^{k}}\Big]\\
+&\quad=\frac{a_{1}+a_{2}+\cdots\cdots+a_{2^{k+1}}}{2^{k+1}}.
+\end{aligned} \]
+所以当 $n=2^{k+1}$ 的时候，(1) 式也是成立的。因此，当 $n=2^{p}$，$p$ 是任何自然数的时候，(1) 式都是成立的。
+
+进一步再推到一般的 $n$。我们在假设当 $n=k$ 的时候，(1) 式成立的前提下来证明，当 $n=k-1$ 的时候，它也成立。
+
+取 $a_{k}=\dfrac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}$。因为当 $n=k$ 的时候，(1) 式是成立的，所以
+\[ \begin{aligned}
+\frac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}&=\frac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}+a_{k}}{k}\\
+&\geq(a_{1}a_{2}\cdots\cdots a_{k-1}a_{k})^{\frac{1}{k}}\\
+&=\left(a_{1}a_{2}\cdots\cdots a_{k-1}\cdot\frac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}\right)^{\frac{1}{k}}.
+\end{aligned} \]
+两边同除以 $\left(\dfrac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}\right)^{\frac{1}{k}}$，得
+\[ \left(\frac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}\right)^{\frac{k-1}{k}}\geq(a_{1}a_{2}\cdots\cdots a_{k-1})^{\frac{1}{k}}. \]
+由此得
+\[ \frac{a_{1}+a_{2}+\cdots\cdots+a_{k-1}}{k-1}\geq(a_{1}a_{2}\cdots\cdots a_{k-1})^{\frac{1}{k-1}}. \]
+即得所证。
+
+至此定理就完全得到了证明。
+
+\textbf{例 2}\quad（加权平均）设 $p_{1}$，$p_{2}$，$\cdots\cdots$，$p_{n}$ 是 $n$ 个正数，它们的和是 $1$。那末，当 $a_{v}\geq 0$（$v=1,2,\cdots\cdots,n$）的时候，
+\[ a_{1}^{p_{1}}a_{2}^{p_{2}}\cdots\cdots a_{n}^{p_{n}}\leq p_{1}a_{1}+p_{2}a_{2}+\cdots\cdots+p_{n}a_{n}.\tag{3} \]
+例 1 显然是例 2 在 $p_{1}=p_{2}=\cdots\cdots=p_{n}=\dfrac{1}{n}$ 时的特例。但例 2 也并未走得很远。事实上，如果 $p_{1}$，$p_{2}$，$\cdots\cdots$，$p_{n}$ 是正有理数，它们的公分母是 $l$，那末可以记做 $p_{v}=\dfrac{m_{v}}{l}$，而 $m_{1}+m_{2}+\cdots\cdots+m_{n}=l$。我们想要证明的就变成是
+\[ (a_{1}^{m_{1}}a_{2}^{m_{2}}\cdots\cdots a_{n}^{m_{n}})^{\frac{1}{l}}\leq\frac{m_{1}a_{1}+m_{2}a_{2}+\cdots\cdots+m_{n}a_{n}}{l}. \]
+这就是例 1 里取 $m_{1}$ 个等于 $a_{1}$，$m_{2}$ 个等于 $a_{2}$，$\cdots\cdots$，$m_{n}$ 个等于 $a_{n}$ 的特例而已。也就是，(3) 式对适合于 $p_{1}+p_{2}+\cdots\cdots+p_{n}=1$ 的任意 $n$ 个正有理数 $p_{1}$，$p_{2}$，$\cdots\cdots$，$p_{n}$ 都成立。
+
+读者如果学过极限的概念，就不难推出 (3) 式对所有适合于 $p_{1}+p_{2}+\cdots\cdots+p_{n}=1$ 的正实数 $p_{1}$，$p_{2}$，$\cdots\cdots$，$p_{n}$ 都成立。
+
+\textbf{例 3}\quad 设 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 是正数，并且
+\[ \begin{aligned}
+&(x+a_{1})(x+a_{2})\cdots\cdots(x+a_{n})\\
+&\qquad=x^{n}+c_{1}x^{n-1}+c_{2}x^{n-2}+\cdots\cdots+c_{n}.
+\end{aligned} \]
+这里 $c_{r}$ 是从 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 里每次任意取 $r$ 个乘起来的总和，它一定含有 $C_{n}^{r}$ 项。而 $C_{n}^{r}$ 就是从 $n$ 个元素里每次取 $r$ 个的组合数，也就是
+\[ C_{n}^{r}=\frac{n(n-1)\cdots\cdots(n-r+1)}{1\cdot 2\cdots\cdots r}. \]
+现在定义 $P_{r}$ 是从 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 里每次取 $r$ 个的乘积的平均数，就是
+\[ P_{r}=\frac{c_{r}}{C_{n}^{r}}. \]
+不难看到，$P_{1}$ 就是 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 的算术平均数，而 $P_{n}$ 就是 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n}$ 的几何平均数的 $n$ 次方。
+
+比例 1 更广泛些有以下的结果：
+\[ P_{1}\geq P_{2}^{\frac{1}{2}}\geq P_{3}^{\frac{1}{3}}\cdots\cdots\geq P_{n}^{\frac{1}{n}}.\tag{4} \]
+为了方便，我们再定义 $c_{0}=1$，$P_{0}=1$。于是这个结果可以由以下的结果推导出来：
+\[ P_{r-1}P_{r+1}\leq(P_{r})^{2}.\quad(1\leq r\leq n)\tag{5} \]
+我们先用归纳法证明 (5) 式。当 $n=2$ 的时候，它就是
+\[ a_{1}a_{2}\leq\left(\frac{a_{1}+a_{2}}{2}\right)^{2}, \]
+所以 (5) 式一定成立。
+
+假设对于 $(n-1)$ 个数 $a_{1}$，$a_{2}$，$\cdots\cdots$，$a_{n-1}$，(5) 式是成立的。而用 $c'_{r}$、$P'_{r}$ 分别表示由这 $(n-1)$ 个数所做成的 $c_{r}$、$P_{r}$。又设 $c'_{0}=P'_{0}=1$，$c'_{n}=P'_{n}=0$，那末
+\[ c_{r}=c'_{r}+a_{n}c'_{r-1}\quad(1\leq r\leq n) \]
+和
+\[ P_{r}=\frac{n-r}{n}P'_{r}+\frac{r}{n}a_{n}P'_{r-1}.\quad(1\leq r\leq n) \]
+（这里用到了 $\dfrac{C_{n-1}^{r}}{C_{n}^{r}}=\dfrac{n-r}{n}$，$\dfrac{C_{n-1}^{r-1}}{C_{n}^{r}}=\dfrac{r}{n}$。）
+
+因此
+\[ n^{2}(P_{r-1}P_{r+1}-P_{r}^{2})=A+Ba_{n}+Ca_{n}^{2}.\quad(1\leq r\leq n-1) \]
+这里
+\[ \begin{aligned}
+A&=[(n-r)^{2}-1]P'_{r-1}P'_{r+1}-(n-r)^{2}P'^{2}_{r},\\
+B&=(n-r+1)(r+1)P'_{r-1}P'_{r}\\
+&\quad+(n-r-1)(r-1)P'_{r-2}P'_{r+1}\\
+&\quad-2r(n-r)P'_{r-1}P'_{r},\\
+C&=(r^{2}-1)P'_{r-2}P'_{r}-r^{2}P'^{2}_{r-1}.
+\end{aligned} \]
+由归纳法的假定与 \zxswerrata{$P'_{0}=P'_{0}=1$}{原书误印，应为 $c'_{0}=P'_{0}=1$}，易见
+\[ \begin{aligned}
+P'_{r-1}P'_{r+1}&\leq P'^{2}_{r},\quad(1\leq r\leq n-2)\\
+P'_{r-2}P'_{r}&\leq P'^{2}_{r-1}.\quad(2\leq r\leq n-1)
+\end{aligned} \]
+由此推得
+\[ P'_{r-2}P'_{r+1}\leq P'_{r-1}P'_{r}.\quad(2\leq r\leq n-1) \]
+因此，当 $1\leq r\leq n-1$ 的时候，
+\[ \begin{aligned}
+A&\leq\{[(n-r)^{2}-1]-(n-r)^{2}\}P'^{2}_{r}=-P'^{2}_{r},\\
+B&\leq[(n-r+1)(r+1)+(n-r-1)(r-1)\\
+&\qquad-2r(n-r)]P'_{r-1}P'_{r}=2P'_{r-1}P'_{r},\\
+C&\leq[(r^{2}-1)-r^{2}]P'^{2}_{r-1}=-P'^{2}_{r-1}.
+\end{aligned} \]
+所以
+\[ \begin{aligned}
+n^{2}(P_{r-1}P_{r+1}-P_{r}^{2})&\leq-P'^{2}_{r}+2P'_{r-1}P'_{r}-P'^{2}_{r-1}\\
+&=-(P'_{r}-P'_{r-1})^{2}\leq 0.
+\end{aligned} \]
+因此
+\[ P_{r-1}P_{r+1}\leq P_{r}^{2}. \]
+即得所证。
+
+再由 (5) 推出 (4) 来，由 (5) 可知
+\[ \begin{aligned}
+(P_{0}P_{2})(P_{1}P_{3})^{2}&(P_{2}P_{4})^{3}\cdots\cdots(P_{r-1}P_{r+1})^{r}\\
+&\leq P_{1}^{2}P_{2}^{4}P_{3}^{6}\cdots\cdots P_{r}^{2r},
+\end{aligned} \]
+得
+\[ P_{r+1}^{r}\leq P_{r}^{r+1}, \]
+就是
+\[ P_{r}^{\frac{1}{r}}\geq P_{r+1}^{\frac{1}{r+1}}. \]
+这就是 (4) 式。
+
+从这个题目就可以推出：
+\[ c_{r-1}c_{r+1}<c_{r}^{2}.\tag{6} \]
+因为由
+\[ P_{r-1}P_{r+1}\leq P_{r}^{2} \]
+得出
+\[ c_{r-1}c_{r+1}<\frac{(r+1)(n-r+1)}{r(n-r)}c_{r-1}c_{r+1}\leq c_{r}^{2}. \]
+所以这是较弱的结论。
+
+由 (6) 推出，当 $r<s$ 的时候，（要不要用归纳法？）
+\[ c_{r-1}c_{s}<c_{r}c_{s-1}.\tag{7} \]
+由此也证明了，如果方程
+\[ x^{n}+c_{1}x^{n-1}+\cdots\cdots+c_{n}=0 \]
+只有负根，那末它的系数一定适合于 (6) 与 (7)。

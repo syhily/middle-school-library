@@ -1,0 +1,41 @@
+\zxswsec{12. 利用微分三角形求曲线的弧长}
+
+在讨论曲线的性质和应用时，很多问题都与曲线的弧长有关。这时可以利用下面介绍的微分三角形。
+
+如图 12.1，设 $M(x, y)$ 是曲线 $\Gamma$ 上的任意点，$N(x + dx,\ y + \Delta y)$ 是曲线 $\Gamma$ 上靠近 $M$ 的点。为了看得清楚，图中把 $N$ 与 $M$ 之间的距离有意画大了。又设图中 $NP$ 平行于 $y$ 轴，$MP$ 平行于 $x$ 轴，$MQ$ 是曲线 $\Gamma$ 在 $M$ 点的切线，$MQ$ 与 $x$ 轴的夹角为 $\alpha$，那么从 $MP = dx$ 和
+\[ \tg \alpha = \frac{dy}{dx} \]
+可得
+\[ PQ = dy,\quad PN = \Delta y = dy + QN. \]
+
+\zxswfig{0.4}{tikz/dig_p023_001}{图 12.1}
+
+当 $dx$ 非常小时，$QN$ 比 $dy$ 小得多，可以忽略，这时可近似地认为 $N$ 点与 $Q$ 点重合。相应地，一小段曲线弧 $\overset{\frown}{MN}$ 可以近似看成切线上的对应线段 $MQ$。用 $\Delta s$ 表示弧 $\overset{\frown}{MN}$ 的长度，$ds$ 表示线段 $MQ$ 的长度，那么当 $dx$ 非常小时就有
+\[ \Delta y \approx dy,\quad \Delta s \approx ds. \]
+因而，正像 $dy$ 叫做 $y$ 的微分一样，$ds$ 叫做弧长 $s$ 的微分。对于直角三角形 $MPQ$，应用勾股定理得到
+\[ (ds)^2 = (dx)^2 + (dy)^2. \]
+通常把上式简写成
+\[ ds^2 = dx^2 + dy^2, \]
+并且把线段 $MQ$ 画成与曲线弧 $\overset{\frown}{MN}$ 重合在一起，使图 12.1 简化成图 12.2 的形状。图 12.2 中由微分 $dx$、$dy$ 和 $ds$ 组成的直角三角形就叫做微分三角形。微分三角形很容易记住，并且从它立刻可写出
+\[ ds = \sqrt{dx^2 + dy^2}. \]
+
+\zxswfig{0.35}{tikz/dig_p024_001}{图 12.2}
+
+$ds$ 只不过是一小段弧长。再将 $ds$ 积分，就能求出弧长 $s$ 了。具体说来，如果曲线是由参数方程 $x = \varphi(\theta)$，$y = f(\theta)$ 给出的，用撇号表示对参数 $\theta$ 的导数，那么
+\[ ds = \sqrt{(x'\,d\theta)^2 + (y'\,d\theta)^2} = \sqrt{x^{\prime 2} + y^{\prime 2}}\,d\theta, \]
+因而曲线在 $\theta = \theta_{1}$ 和 $\theta = \theta_{2}$ 的两点间的弧长是
+\[ s = \int_{\theta_{1}}^{\theta_{2}} \sqrt{x^{\prime 2} + y^{\prime 2}}\,d\theta. \]
+直角坐标方程 $y = f(x)$ 可看成参数方程的特例，这时参数 $\theta = x$，因而 $x' = 1$，曲线在 $x = x_{1}$ 和 $x = x_{2}$ 的两点间的弧长是
+\[ s = \int_{x_{1}}^{x_{2}} \sqrt{1 + y^{\prime 2}}\,dx. \]
+作为例子，我们现在来求摆线一拱的长。摆线方程是
+\[ x = r(\theta - \sin\theta),\quad y = r(1 - \cos\theta).\quad (0 \leqslant \theta \leqslant 2\pi) \]
+由此得到摆线一拱的弧长是
+\[
+\begin{aligned}
+s &= \int_{0}^{2\pi} \sqrt{x^{\prime 2} + y^{\prime 2}}\,d\theta = \int_{0}^{2\pi} \sqrt{r^{2}(1 - \cos\theta)^{2} + r^{2}\sin^{2}\theta}\,d\theta \\
+  &= \int_{0}^{2\pi} r\sqrt{1 - 2\cos\theta + \cos^{2}\theta + \sin^{2}\theta}\,d\theta \\
+  &= \int_{0}^{2\pi} r\sqrt{2(1 - \cos\theta)}\,d\theta = \int_{0}^{2\pi} r\sqrt{4\sin^{2}\frac{\theta}{2}}\,d\theta \\
+  &= 2r\int_{0}^{2\pi} \sin\frac{\theta}{2}\,d\theta = \left.-4r\cos\frac{\theta}{2}\right|_{0}^{2\pi} = 8r.
+\end{aligned}
+\]
+
+由于摆线的拱高是 $2r$，所以摆线一拱的弧长恰好是拱高的 $4$ 倍。

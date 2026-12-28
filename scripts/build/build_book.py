@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge per-book LaTeX parts and compile a complete book PDF with XeLaTeX.
+"""Merge the chapter files of a book (books/<id>/tex/NN_*.tex, in name order) and compile it with XeLaTeX.
 
 Usage:
   python3 scripts/build/build_book.py 01 [--passes 3] [--no-compress] [--jobs N] [--no-figcache]
@@ -59,8 +59,11 @@ def sanitize_part(src_text, part_name, is_first, is_last, defined_names):
         out_lines.append(ln)
     s = "\n".join(out_lines)
 
-    # Rename colliding \newcommand definitions and \def names with part-specific suffix
-    cmds = set(re.findall(r"\\(?:newcommand|providecommand|renewcommand)\s*\{?\s*\\([A-Za-z@]+)", s))
+    # Rename colliding \newcommand definitions and \def names with a file-specific
+    # suffix.  \renewcommand is left alone: redefining an existing macro
+    # (\arraystretch & co.) is its purpose, and renaming it would silently
+    # drop the redefinition.
+    cmds = set(re.findall(r"\\(?:newcommand|providecommand)\s*\{?\s*\\([A-Za-z@]+)", s))
     defs = set(re.findall(r"\\(?:gdef|edef|xdef|def)\s*\\([A-Za-z@]+)", s))
     for name in sorted(cmds | defs):
         if name in ("makeatletter", "makeatother") or name.startswith("zxsw"):
@@ -101,37 +104,8 @@ def sanitize_part(src_text, part_name, is_first, is_last, defined_names):
                 block_txt = s[block_start:block_end]
                 s_rem = (s[:block_start] + s[block_end:]).rstrip()
                 s = s_rem + "\n\n" + block_txt + "\n"
-                warnings.append("moved makezxswtoc after trailing frontsec sections in part_00")
+                warnings.append("moved makezxswtoc after trailing frontsec sections in the front file")
     return s.strip(), warnings
-
-def last_visible_char(s):
-    lines = []
-    for l in s.splitlines():
-        if l.strip().startswith("%"):
-            continue
-        lines.append(re.sub(r"(?<!\\)%.*", "", l))
-    t = "\n".join(lines).strip()
-    if not t:
-        return "", ""
-    # Structural endings that always imply a break
-    tail_struct = bool(re.search(r"(\\end\{[A-Za-z*]+\}|\\\[|\\makezxswtoc|\\zxswmainmatter|\\zxswsub\{.*\}|\\zxswfig[a-z]*\{.*)$", t.strip(), re.S))
-    if tail_struct and not t.rstrip().endswith("$"):
-        return "\n\n", t[-60:]
-    last = t.rstrip()[-1]
-    return last, t[-60:]
-
-def strip_part_markers(body):
-    out = []
-    for l in body.splitlines():
-        st = l.strip()
-        if st.startswith("% <<<PART_START>>>") or st.startswith("% <<<PART_END>>>"):
-            continue
-        if "<<<PART_END>>>" in l or "<<<PART_START>>>" in l:
-            l = re.sub(r"\s*%\s*<<<PART_(?:END|START)>>>(?:\s*book=[^\n]*)?", "", l)
-        if st.startswith("% PART_START_P") or st.startswith("% PART_END_P"):
-            continue
-        out.append(l)
-    return "\n".join(out).strip()
 
 def normalize_front_titlepage(s, warnings):
     import re as _re
@@ -196,145 +170,27 @@ def normalize_front_titlepage(s, warnings):
                 warnings.append("normalized cover to page-anchored overlay")
     return s
 
+SOURCE_FILE_RE = re.compile(r"^(\d{2,3})_[A-Za-z0-9]+\.tex$")
+
+
+def source_files(tdir):
+    """The chapter files of a book in reading order: 00_front.tex, 01_chapter.tex, ..."""
+    found = []
+    for p in tdir.iterdir():
+        m = SOURCE_FILE_RE.match(p.name)
+        if m:
+            found.append((int(m.group(1)), p))
+    return [p for _, p in sorted(found)]
+
+
 def merge_book_tex(parts_data):
-    # Normalize a common cross-part inconsistency: titles like "1. ..." that are subsections of a "一、..." hierarchy
-    # Use each book's dominant convention: if book has Chinese-numeral zxswsec (一、 / 1. / 第X章), demote numbered minor zxswsec to zxswsub
-    # when its siblings elsewhere are zxswsub. We do a lightweight rule: if a \zxswsec title matches r"^\d+\. " and is NOT preceded in its part or neighboring structure as main,
-    # check overall book ratio of zxswsec with Chinese numerals.
-    full = "\n".join(b for _, b, _ in parts_data)
-    cn_secs = len(re.findall(r"\\zxswsec\{\s*(?:[一二三四五六七八九十]{1,3}[、\s]|第[一二三四五六七八九十0-9]+[章节编])", full))
-    if cn_secs >= 3:
-        # demote isolated numeric "3. xxx" sections ONLY if same book mostly uses \zxswsub for "1. xxx"
-        sub_num = len(re.findall(r"\\zxswsub\{\s*\d+\s*[.．]", full))
-        sec_num = len(re.findall(r"\\zxswsec\{\s*\d+\s*[.．]", full))
-        if sub_num > sec_num:
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = re.sub(r"\\zxswsec\{(\s*\d+\s*[.．][^}]*)\}", r"\\zxswsub{\1}", b)
-                if b2 != b:
-                    w.append("demoted numeric sub-section zxswsec->zxswsub for book consistency")
-                    parts_data[i] = (name, b2, w)
-
-    # Anchor heading hierarchy conventions from first body part (part_01) to harmonize later parts
-    import re as _re
-    anchor_body = None
-    for name, b, _w in parts_data:
-        if name != "part_00" and len(b) > 500:
-            anchor_body = b
-            break
-    if anchor_body is not None:
-        # 1) Chapter vs section for 第X章 / 第X节
-        ch_in_anchor = bool(_re.search(r"\\zxswchapter\{[ \u3000]*第[一二三四五六七八九十0-9]+章", anchor_body))
-        sec_ch_in_anchor = bool(_re.search(r"\\zxswsec\{[ \u3000]*第[一二三四五六七八九十0-9]+章", anchor_body))
-        if ch_in_anchor and not sec_ch_in_anchor:
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = _re.sub(r"\\zxswsec\{(\s*第[一二三四五六七八九十0-9]+章[^}]*)\}", r"\\zxswchapter{\1}", b)
-                if b2 != b:
-                    parts_data[i] = (name, b2, w + ["aligned 第X章 to zxswchapter per part_01"])
-        # Follow part_01's convention for Chinese-numeral top-level headings (一、):
-        cn_main_secs = len(_re.findall(r"\\zxswsec\{\s*[一二三四五六七八九十]{1,3}[、\s]", "\n".join(bb for _, bb, _ in parts_data)))
-        anchor_cn_ch = bool(_re.search(r"\\zxswchapter\{\s*[一二三四五六七八九十]{1,3}[、\s]", anchor_body))
-        anchor_cn_sec = bool(_re.search(r"\\zxswsec\{\s*[一二三四五六七八九十]{1,3}[、\s]", anchor_body))
-        if anchor_cn_ch and not anchor_cn_sec:
-            # part_01 uses zxswchapter for 一、 (two-level book with 1. subsections as zxswsec): promote others to zxswchapter
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = _re.sub(r"\\zxswsec\{(\s*[一二三四五六七八九十]{1,3}[、\s][^}]*)\}", r"\\zxswchapter{\1}", b)
-                if b2 != b:
-                    parts_data[i] = (name, b2, w + ["promoted 一、 to zxswchapter per part_01"])
-        elif cn_main_secs >= 2 or anchor_cn_sec:
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = _re.sub(r"\\zxswchapter\{(\s*[一二三四五六七八九十]{1,3}[、\s][^}]*)\}", r"\\zxswsec{\1}", b)
-                if b2 != b:
-                    parts_data[i] = (name, b2, w + ["unified 一、 to zxswsec per part_01"])
-        # 2) Numeric "1. xxx" as zxswsub vs zxswsec: follow part_01's dominant style
-        anchor_sub_n = len(_re.findall(r"\\zxswsub\{\s*\d+\s*[.．]\s*\S", anchor_body))
-        anchor_sec_n = len(_re.findall(r"\\zxswsec\{\s*\d+\s*[.．]\s*\S", anchor_body))
-        # Only apply when anchor clearly distinguishes (e.g. anchor uses one form for numeric sub-items and Chinese numerals for main sections)
-        if anchor_sub_n > 0 and anchor_sub_n > anchor_sec_n:
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = _re.sub(r"\\zxswsec\{(\s*\d+\s*[.．][^}]*)\}", r"\\zxswsub{\1}", b)
-                if b2 != b:
-                    parts_data[i] = (name, b2, w + ["demoted numeric sub-items to zxswsub per part_01"])
-        elif anchor_sec_n >= 2 and anchor_sec_n > anchor_sub_n:
-            # Numeric main numbering like 1. 2. ... used as main sections in part_01 -> keep zxswsec across parts
-            for i, (name, b, w) in enumerate(parts_data):
-                b2 = _re.sub(r"\\zxswsub\{(\s*\d+\s*[.．][^}]*)\}", r"\\zxswsec{\1}", b)
-                if b2 != b:
-                    parts_data[i] = (name, b2, w + ["promoted numeric main sections to zxswsec per part_01"])
-
-    # Unify "练习一 / 练习二 ... / 练习1" subsection headings across parts
-    import re as _re
-    sub_ex = sum(len(_re.findall(r"\\zxswsub\{[ \u3000]*练[ \u3000]*习", b)) for _, b, _ in parts_data)
-    sec_ex = sum(len(_re.findall(r"\\zxswsec\{[ \u3000]*练[ \u3000]*习(?![^}]*答案)", b)) for _, b, _ in parts_data)
-    # Keep standalone "练习题" / "练习题解答概要" sections as zxswsec (top-level back matter),
-    # only unify numbered "练习一".."练习十" or "练习1" when book mostly uses zxswsub for them
-    if sub_ex > 0 and sub_ex >= sec_ex:
-        pat_num_ex = _re.compile(r"\\zxswsec\{([ \u3000]*练[ \u3000]*习[ \u3000]*[一二三四五六七八九十百0-9]+)\}")
-        for i, (name, b, w) in enumerate(parts_data):
-            b2 = pat_num_ex.sub(r"\\zxswsub{\1}", b)
-            if b2 != b:
-                w.append("unified numbered exercise headings to zxswsub")
-                parts_data[i] = (name, b2, w)
-    elif sec_ex > sub_ex and sub_ex > 0:
-        # If standalone numbered exercises are treated as main sections (some books' TOC lists them), promote consistently
-        pat_num_sub = _re.compile(r"\\zxswsub\{([ \u3000]*练[ \u3000]*习[ \u3000]*[一二三四五六七八九十百0-9]+)\}")
-        for i, (name, b, w) in enumerate(parts_data):
-            b2 = pat_num_sub.sub(r"\\zxswsec{\1}", b)
-            if b2 != b:
-                w.append("unified numbered exercise headings to zxswsec")
-                parts_data[i] = (name, b2, w)
-
-    # Move dangling headings at end of part i to beginning of part i+1 so they don't sit alone on a page
-    for i in range(len(parts_data) - 1):
-        name, body, w = parts_data[i]
-        nname, nbody, nw = parts_data[i + 1]
-        tail_match = re.search(r"(\n[ \t]*\\(?:zxswsec|zxswsub|zxswchapter)\{[^\n]+\}[ \t]*)$", "\n" + body)
-        if tail_match:
-            heading_line = tail_match.group(1).strip()
-            body_cut = body[:tail_match.start()].rstrip()
-            parts_data[i] = (name, body_cut, w + [f"moved trailing heading {heading_line[:20]} to next part"])
-            parts_data[i + 1] = (nname, heading_line + "\n" + nbody.lstrip(), nw)
-
-    # Overlap check between adjacent parts based on shared 10-char text runs at end/start
+    """Concatenate the source files in name order.  Each file is a complete unit
+    (front matter or one chapter, see scripts/tools/split_chapters.py), so the
+    seams need no repair; the heading and page-break policy below works on the
+    whole text."""
     merged = []
-    for i, (name, body, warns) in enumerate(parts_data):
-        body = strip_part_markers(body)
-        parts_data[i] = (name, body, warns)
-        prev_name, prev_body, _ = parts_data[i - 1] if i > 0 else (None, "", [])
-        header = f"% ================= {name} =================\n"
-        if i == 0:
-            merged.append(header + body + "\n\n")
-            continue
-
-        tprev = prev_body.rstrip()
-        cur_stripped = body.lstrip()
-        starts_with_heading = bool(re.match(r"^\\(zxswsec|zxswfrontsec|zxswchapter|zxswsub|footnote)\b", cur_stripped))
-        starts_with_fig_or_env = bool(re.match(r"^\\(zxswfig|zxswfigpair|zxswfigtriple|begin\{(align|equation|gather|itemize|enumerate|longtable|tabular|center|titlepage|footnotesize))", cur_stripped))
-
-        prev_ends_env = bool(re.search(r"\\end\{[A-Za-z*]+\}\s*$", tprev)) or (
-            bool(re.search(r"\\zxsw(fig|figpair|figtriple)\{", tprev[-120:])) and not tprev.endswith(("。", "！", "？", "."))
-        )
-        last_char = tprev[-1] if tprev else ""
-        mid_sentence = (
-            last_char in ("，", "、", "；", "—", "（", "-", "=", "+", "〈", "「", "“")
-            or ("\u4e00" <= last_char <= "\u9fff")
-        ) and (last_char not in "。") and not prev_ends_env
-
-        # Also merge if prev ends with comma/Chinese char and current starts with closing punctuation
-        cur_starts_punct = cur_stripped[:1] in ("。", "，", "、", "！", "？", "）", "”")
-        # Inline merge when current part starts with a display formula that continues the previous clause
-        m_disp = re.match(r"^\\\[(.*?)\\\]\s*$", cur_stripped, re.S)
-        can_inline_disp = bool(m_disp) and not starts_with_heading and (last_char in ("，", "、", "；", "—", "（") or last_char == "$" or (len(tprev) > 0 and "\u4e00" <= last_char <= "\u9fff"))
-        # Only inline if formula is short (single line / under 140 chars) and doesn't contain \begin{align} / multi-line environments
-        if can_inline_disp and len(m_disp.group(1)) < 160 and "\\begin" not in m_disp.group(1) and (mid_sentence or last_char not in ("。", "！")):
-            inline_f = "$" + m_disp.group(1).strip() + "$"
-            if merged:
-                merged[-1] = merged[-1].rstrip() + "% [cross-part inline formula join]\n" + inline_f + "\n\n"
-                continue
-        if (mid_sentence or cur_starts_punct) and not starts_with_heading and not starts_with_fig_or_env:
-            if merged:
-                merged[-1] = merged[-1].rstrip() + "% [cross-part continuous]\n" + cur_stripped + "\n\n"
-                continue
-        merged.append(header + cur_stripped + "\n\n")
+    for name, body, _warns in parts_data:
+        merged.append(f"% ================= {name} =================\n" + body.strip() + "\n\n")
     return "\n".join(merged)
 
 
@@ -512,33 +368,22 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
     if not meta_path.exists():
         raise SystemExit(f"Unknown book id {bid}: missing {meta_path}")
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
-    expected = meta["parts"]
 
     tdir = bdir / "tex"
     bbuild = ROOT / "build" / bid
     bbuild.mkdir(parents=True, exist_ok=True)
 
-    missing = []
-    raw_parts = {}
-    for p in expected:
-        fp = tdir / f"{p}.tex"
-        if not fp.exists():
-            missing.append(p)
-            continue
-        s_txt = fp.read_text(encoding="utf-8")
-        if "PART_END" not in s_txt:
-            missing.append(f"{p} (missing end marker)")
-        else:
-            raw_parts[p] = s_txt
-    if missing:
-        return {"book": bid, "status": "INCOMPLETE", "missing_parts": missing}
+    files = source_files(tdir)
+    if not files:
+        return {"book": bid, "status": "INCOMPLETE", "missing_parts": [f"books/{bid}/tex/NN_front.tex, NN_chapter.tex, ..."]}
 
     parts_data = []
     defined_names = set()
     seen_mainmatter = False
     all_warns = []
-    for i, name in enumerate(expected):
-        body, warns = sanitize_part(raw_parts[name], name, i == 0, i == len(expected) - 1, defined_names)
+    for i, fp in enumerate(files):
+        name = fp.stem
+        body, warns = sanitize_part(fp.read_text(encoding="utf-8"), name, i == 0, i == len(files) - 1, defined_names)
         if "\\zxswmainmatter" in body:
             if seen_mainmatter:
                 body = body.replace("\\zxswmainmatter", "")
@@ -550,7 +395,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
 
     if not seen_mainmatter:
         for i, (name, body, warns) in enumerate(parts_data):
-            if not re.search(r"\\zxswfrontsec", body[:500]) or name != "part_00":
+            if i != 0 or not re.search(r"\\zxswfrontsec", body[:500]):
                 parts_data[i] = (name, "\\zxswmainmatter\n\n" + body, warns)
                 break
 
@@ -652,7 +497,7 @@ def build(bid: str, timeout: int = 1200, passes: int = 3, compress: bool = True,
         "missing_chars_count": len(missing_chars),
         "missing_chars_sample": sorted(set(missing_chars))[:10],
         "big_overfull_25pt_count": len(big_over),
-        "parts": len(parts_data),
+        "files": len(parts_data),
         "page_breaks_inserted": page_breaks,
         "passes_run": passes_run,
         "converged": converged,

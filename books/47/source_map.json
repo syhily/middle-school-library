@@ -16,56 +16,6 @@
     31,
     33
   ],
-  "parts_source_pages": {
-    "part_00": {
-      "start_pdf_page": 1,
-      "end_pdf_page": 8
-    },
-    "part_01": {
-      "start_pdf_page": 9,
-      "end_pdf_page": 33
-    },
-    "part_02": {
-      "start_pdf_page": 34,
-      "end_pdf_page": 55
-    },
-    "part_03": {
-      "start_pdf_page": 56,
-      "end_pdf_page": 84
-    },
-    "part_04": {
-      "start_pdf_page": 85,
-      "end_pdf_page": 102
-    },
-    "part_05": {
-      "start_pdf_page": 103,
-      "end_pdf_page": 129
-    },
-    "part_06": {
-      "start_pdf_page": 130,
-      "end_pdf_page": 155
-    },
-    "part_07": {
-      "start_pdf_page": 156,
-      "end_pdf_page": 182
-    },
-    "part_08": {
-      "start_pdf_page": 183,
-      "end_pdf_page": 203
-    },
-    "part_09": {
-      "start_pdf_page": 204,
-      "end_pdf_page": 226
-    },
-    "part_10": {
-      "start_pdf_page": 227,
-      "end_pdf_page": 246
-    },
-    "part_11": {
-      "start_pdf_page": 247,
-      "end_pdf_page": 258
-    }
-  },
   "referenced_figures_source": {
     "dig_p019_001.png": {
       "source_pdf_page": 19,
@@ -783,6 +733,56 @@
     },
     "dig_p258_001.png": {
       "source_pdf_page": 258
+    }
+  },
+  "files_source_pages": {
+    "00_front.tex": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 8
+    },
+    "01_chapter.tex": {
+      "start_pdf_page": 9,
+      "end_pdf_page": 26
+    },
+    "02_chapter.tex": {
+      "start_pdf_page": 27,
+      "end_pdf_page": 45
+    },
+    "03_chapter.tex": {
+      "start_pdf_page": 46,
+      "end_pdf_page": 70
+    },
+    "04_chapter.tex": {
+      "start_pdf_page": 71,
+      "end_pdf_page": 102
+    },
+    "05_chapter.tex": {
+      "start_pdf_page": 103,
+      "end_pdf_page": 130
+    },
+    "06_chapter.tex": {
+      "start_pdf_page": 131,
+      "end_pdf_page": 160
+    },
+    "07_chapter.tex": {
+      "start_pdf_page": 161,
+      "end_pdf_page": 184
+    },
+    "08_chapter.tex": {
+      "start_pdf_page": 185,
+      "end_pdf_page": 203
+    },
+    "09_chapter.tex": {
+      "start_pdf_page": 204,
+      "end_pdf_page": 226
+    },
+    "10_chapter.tex": {
+      "start_pdf_page": 227,
+      "end_pdf_page": 249
+    },
+    "11_chapter.tex": {
+      "start_pdf_page": 250,
+      "end_pdf_page": 258
     }
   }
 }

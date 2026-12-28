@@ -1,0 +1,85 @@
+\zxswsec{51. 极坐标系中的微分三角形}
+
+在第 12 节曾经介绍微分三角形，这是如图 51.1 所示的一个示意图，从图中可以明显地看出下列关系：
+\[
+\begin{aligned}
+ds^{2} & = dx^{2} + dy^{2},\\\tg\alpha & = \frac{dy}{dx},
+\end{aligned}
+\]
+其中 $\alpha$ 是曲线的切线与 $x$ 轴的夹角。当一条曲线由直角坐标方程或参数方程给出时，利用上面两个公式可以计算曲线的弧长和讨论曲线的切线的性质。如果一条曲线由极坐标方程给出，就不能直接利用上面两个公式了。现在我们来推导极坐标系中的对应公式，并且设计一个帮助记忆公式的图形。
+
+\zxswfig{0.34}{tikz/dig_p096_001}{图 51.1}
+
+利用关系式
+\[
+x = \rho\cos\theta,\quad y = \rho\sin\theta,
+\]
+可得出 $dx$ 及 $dy$。我们把 $x$、$y$、$\rho$、$\theta$ 都看成是参变量 $t$ 的函数。把 $x=\rho\cos\theta$ 的两边对 $t$ 求导，得
+\[
+\frac{dx}{dt} = \frac{d\rho}{dt}\cos\theta + \rho\frac{d\cos\theta}{dt} = \frac{1}{dt}(\cos\theta\,d\rho - \rho\sin\theta\,d\theta),
+\]
+所以
+\[
+dx = \cos\theta\,d\rho - \rho\sin\theta\,d\theta,
+\]
+同理可得
+\[
+dy = \sin\theta\,d\rho + \rho\cos\theta\,d\theta.
+\]
+
+两式平方后相加，得到
+\[
+dx^{2} + dy^{2} = (d\rho)^{2} + \rho^{2}(d\theta)^{2}.
+\]
+代入公式 $ds^{2}=dx^{2}+dy^{2}$，并且省略掉 $d\rho$ 和 $d\theta$ 外面的括弧，就得到极坐标系中计算弧长微分的公式
+\[
+ds^{2} = d\rho^{2} + \rho^{2}d\theta^{2}.
+\]
+上式可变形为
+\[
+\left(\frac{ds}{d\theta}\right)^{2} = \left(\frac{d\rho}{d\theta}\right)^{2} + \rho^{2}.
+\]
+用撇号表示对极角 $\theta$ 的导数，开方后得到
+\[
+s' = \sqrt{\rho'^{2}+\rho^{2}}.
+\]
+由此积分，可知曲线 $\rho=\rho(\theta)$ 在 $\theta=\theta_{1}$ 和 $\theta=\theta_{2}$ 的两点间的弧长可用下式算出：
+\[
+s = \int_{\theta_{1}}^{\theta_{2}} \sqrt{\rho'^{2}+\rho^{2}}\,d\theta.
+\]
+其次，设曲线在点 $M(\rho,\ \theta)$ 的切线 $MT$ 与极半径 $OM$ 的夹角为 $\psi$，与 $Ox$ 轴的夹角为 $\alpha$，从图 51.2 中 $\triangle OMT$ 的外角 $\alpha$ 等于两个不相邻的内角 $\theta$、$\psi$ 的和，得到
+\[
+\psi = \alpha - \theta,
+\]
+因而
+\[
+\begin{aligned}
+\tg\psi & = \tg(\alpha-\theta) = \frac{\tg\alpha - \tg\theta}{1+\tg\alpha\tg\theta} \\
+& = \frac{\dfrac{dy}{dx} - \dfrac{y}{x}}{1+\dfrac{dy}{dx}\cdot\dfrac{y}{x}} = \frac{x\,dy - y\,dx}{x\,dx + y\,dy}.
+\end{aligned}
+\]
+
+\zxswfig{0.36}{tikz/dig_p097_001}{图 51.2}
+
+由于 $x\,dx + y\,dy = \dfrac{1}{2}d(x^{2}+y^{2}) = \dfrac{1}{2}d(\rho^{2}) = \rho\,d\rho$，
+\[
+\begin{aligned}
+x\,dy - y\,dx & = \rho\cos\theta(\sin\theta\,d\rho + \rho\cos\theta\,d\theta) \\
+& \quad - \rho\sin\theta(\cos\theta\,d\rho - \rho\sin\theta\,d\theta) = \rho^{2}d\theta,
+\end{aligned}
+\]
+代入 $\tg\psi$ 的表达式，约去 $\rho$ 后得到公式
+\[
+\tg\psi = \frac{\rho\,d\theta}{d\rho}.
+\]
+上式右边的分子和分母同除以 $d\theta$，并注意 $\dfrac{d\rho}{d\theta}=\rho'$，上面的公式化为
+\[
+\tg\psi = \frac{\rho}{\rho'}.
+\]
+如图 51.3，设 $M$ 和 $N$ 是曲线上邻近的两点，$O$ 为极点，$\overset{\frown}{MP}$ 是以 $O$ 为圆心的圆弧，点 $M$ 的极坐标为 $(\rho,\ \theta)$，曲线在 $M$ 处的切线与极半径 $OM$ 的夹角为 $\psi$。记 $\angle MON$ 为 $d\theta$，则 $\overset{\frown}{MP}$ 的弧长为 $\rho\,d\theta$。由于圆半径垂直于过其外端所作圆的切线，因而 $\overset{\frown}{MP}$ 与 $PN$ 正交，$\overset{\frown}{MP}$ 也与 $OM$ 正交。由此得到曲线弧 $\overset{\frown}{MN}$ 和圆弧 $\overset{\frown}{MP}$ 在 $M$ 点的切线的夹角为 $\dfrac{\pi}{2}-\psi$。设想图中的点 $N$ 和 $M$ 非常靠近，因而曲线弧 $\overset{\frown}{MN}$ 和圆弧 $\overset{\frown}{MP}$ 都可近似看成线段，这样就得到一个近似的直角三角形 $MPN$，它的斜边是 $ds$，两条直角边是 $\rho\,d\theta$ 和 $d\rho$，一个锐角等于 $\dfrac{\pi}{2}-\psi$，在这个直角三角形中用勾股定理和锐角三角函数定义，得到
+\[
+ds^{2} = d\rho^{2} + (\rho\,d\theta)^{2},\quad \tg\psi = \ctg\left(\frac{\pi}{2}-\psi\right) = \frac{\rho\,d\theta}{d\rho},
+\]
+这正是前面利用微分法严格证明的两个公式。$MPN$ 可称为极坐标系中的微分三角形。
+
+\zxswfig{0.22}{tikz/dig_p098_001}{图 51.3}

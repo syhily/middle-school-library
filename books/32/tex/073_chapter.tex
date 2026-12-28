@@ -1,0 +1,60 @@
+\zxswsec{73. 环索线}
+
+如图 73.1，已知定点 $A$ 和定直线 $l$. 作 $AO \perp l$，垂足为 $O$. 设 $B$ 是直线 $l$ 上的动点，在直线 $AB$ 上向 $B$ 点两侧取 $BM = BN = BO$，则 $M$ 和 $N$ 的轨迹叫做环索线.
+
+\zxswfig{0.3}{tikz/dig_p136_001}{}
+
+环索线是 1645 年发现的，第一个研究这种曲线的人是意大利数学家托里拆利，因而这种曲线在很长时间里被叫做“托里拆利的翅膀”. 只是到了十九世纪，数学文献里才采用现在的名称 strophoid，这个术语来源于希腊词，原意是“旋转”. 在中文里，考虑到这种曲线的形状像绕了一环的绳索，所以把它形象化地称为“环索线”.
+
+根据定义容易导出环索线的极坐标方程. 如图 73.1，设 $AO = a$，$\angle OAB = \theta$，则 $AB = \dfrac{a}{\cos\theta}$，$BO = a\tg\theta$. 取 $A$ 为极点，$AO$ 为极轴，则点 $M$ 的极坐标是 $(\rho, \theta)$，这里
+\[
+\begin{aligned}
+\rho &= AM = AB + BM = AB + BO \\
+&= \frac{a}{\cos\theta} + a\tg\theta = \frac{a}{\cos\theta}(1 + \sin\theta).
+\end{aligned}
+\]
+把 $N$ 的极角看成 $\theta_1 = \theta + \pi$，则其极半径为
+\[
+\begin{aligned}
+\rho_1 &= -AN = -(AB - BN) = -(AB - BO) \\
+&= -\frac{a}{\cos\theta} + a\tg\theta = \frac{a}{\cos(\theta + \pi)} + a\tg(\theta + \pi)
+\end{aligned}
+\]
+\[
+= \frac{a}{\cos\theta_1} + a\tg\theta_1 = \frac{a}{\cos\theta_1}(1 + \sin\theta_1).
+\]
+由此可见，$M$ 和 $N$ 的坐标都满足方程
+\[
+\rho = a\,\frac{1 + \sin\theta}{\cos\theta},
+\]
+这就是环索线的极坐标方程.
+
+在同一个极坐标系中，如果我们改变考虑方法，认为点 $N$ 的极角是 $\theta$，极半径 $\rho = AN$，点 $M$ 的极角是 $\theta_1 = \theta + \pi$，极半径 $\rho_1 = -AM$，仿照上面的讨论过程，可得
+\[
+\rho = a\,\frac{1 - \sin\theta}{\cos\theta},
+\]
+这是环索线极坐标方程的另一种形式.
+
+把环索线的极坐标方程改写成形式
+\[
+\rho\cos\theta - a = a\sin\theta,
+\]
+两边乘以 $\rho$，然后平方，得到
+\[
+\rho^2(\rho\cos\theta - a)^2 = a^2(\rho\sin\theta)^2.
+\]
+化为直角坐标，这里坐标原点是极点 $A$，$x$ 轴是极轴 $AO$，得到
+\[
+(x^2 + y^2)(x - a)^2 = a^2 y^2.
+\]
+化简后成为 $y^2 = (x - a)^2 \dfrac{x}{2a - x}$.
+
+通常应用环索线的方程时，是选取图 73.1 中的定直线 $l$ 做 $y$ 轴，$O$ 为坐标原点. 这时只要把上述方程中的 $x - a$ 换成 $x$，$y$ 不变，得到
+\[
+y^2 = x^2\,\frac{a + x}{a - x}.
+\]
+在第 65 节中已经知道史留斯蚌线的方程是
+\[
+y^2 = \frac{x + 2r - a}{a - x}\,x^2,
+\]
+当 $r = a$ 时化为环索线的方程. 可见环索线是史留斯蚌线的特例，属于其中的长幅蔓叶线.

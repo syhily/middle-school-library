@@ -1,0 +1,116 @@
+\zxswsec{四、面积公式小试锋芒}
+
+我们已经熟悉了几个基本的面积公式。现在，书归正传，谈谈如何利用面积关系解题。
+
+先通过下面几个小小例题，领略一下用面积关系解题的方法的风格。
+
+\textbf{[例 1]}\quad 在 $\triangle ABC$ 中，如果 $a = b$，求证：$a$、$b$ 两边上的高相等。
+
+\textbf{证明}\quad 由面积公式
+\[\triangle ABC = \frac{1}{2}ah_{a}, \quad \triangle ABC = \frac{1}{2}bh_{b},\]
+\[\therefore\quad \frac{1}{2}ah_{a} = \frac{1}{2}bh_{b},\]
+$\because\ a = b$，将上式约去 $\dfrac{1}{2}a = \dfrac{1}{2}b$，即得
+\[h_{a} = h_{b}. \qquad \square\]
+
+\textbf{[例 2]}\quad 在 $\triangle ABC$ 中，如果 $B = C$，求证：$b = c$。
+
+\textbf{证明}\quad 由面积公式
+\[\triangle ABC = \frac{1}{2}ab\sin C, \quad \triangle ABC = \frac{1}{2}ac\sin B,\]
+\[\therefore\quad \frac{1}{2}ab\sin C = \frac{1}{2}ac\sin B.\]
+$\because\ B = C$，将上式约去 $\dfrac{1}{2}a\sin C = \dfrac{1}{2}a\sin B$，即得
+\[b = c. \qquad \square\]
+
+\textbf{[例 3]}\quad 已知 $\triangle ABC$ 的两边 $b$、$c$ 及角 $A$，求 $A$ 的角平分线的长。
+
+\textbf{解}\quad 如图所示，写出面积方程
+\[\triangle ABC = \triangle I + \triangle II,\]
+
+\zxswfig{0.52}{tikz/dig_p022_001}{图 8}
+
+再用面积公式代入（令 $A = 2\alpha$），得
+\[\frac{1}{2}bc\sin 2\alpha = \frac{1}{2}c\cdot AD\sin\alpha + \frac{1}{2}b\cdot AD\sin\alpha,\]
+\[\therefore\quad AD = \frac{bc\sin 2\alpha}{(b+c)\sin\alpha} = \frac{2bc\cos\alpha}{b+c}. \qquad \square\]
+
+这几个题，本来平常，利用面积方程来做，更显得“不费工夫”！但是，利用面积方程对付比较复杂的题目，是不是也常常能够奏效呢？请看下面的两个例。
+
+\textbf{[例 4]}\quad 已知 $\odot O$ 的弦 $AB$ 的中点为 $M$；过 $M$ 任作两弦 $CD$、$EF$；连结 $CF$、$DE$ 分别交 $AB$ 于 $G$、$H$。求证：$MG = MH$。（图 9）
+
+这个题常被认为是平面几何难题之一。用综合法证明颇难入手，这里我们利用面积方程来证明。
+
+\zxswblockr{0.49}{tikz/dig_p022_002}{图 9}{\textbf{证明}\quad 列出与 $MH$ 有关的面积方程
+\[\triangle MDE = \triangle MDH + \triangle MHE.\]
+用面积公式代入，得}\noindent
+\[
+\begin{aligned}
+&\frac{1}{2}MD\cdot ME\sin(\alpha+\beta)\\
+={}&\frac{1}{2}MD\cdot MH\sin\beta + \frac{1}{2}ME\cdot MH\sin\alpha,
+\end{aligned}
+\]
+这里 $\alpha = \angle EMH$，$\beta = \angle DMH$。将上式约去 $\dfrac{1}{2}$，两端除以 $MD\cdot ME\cdot MH$，得
+\[\frac{\sin(\alpha+\beta)}{MH} = \frac{\sin\beta}{ME} + \frac{\sin\alpha}{MD}; \tag{1}\]
+同理
+\[\frac{\sin(\alpha+\beta)}{MG} = \frac{\sin\beta}{MF} + \frac{\sin\alpha}{MC}. \tag{2}\]
+(1) $-$ (2)，得
+\[
+\begin{aligned}
+&\sin(\alpha+\beta)\left(\frac{1}{MH} - \frac{1}{MG}\right)\\
+={}&\frac{\sin\beta}{ME\cdot MF}(MF-ME) - \frac{\sin\alpha}{MC\cdot MD}(MD-MC).
+\end{aligned} \tag{3}
+\]
+设 $P$、$Q$ 分别是 $DC$、$EF$ 的中点，那末显然有
+\[
+\left.
+\begin{aligned}
+MF - ME &= 2MQ = 2MO\sin\alpha,\\
+MD - MC &= 2MP = 2MO\sin\beta.
+\end{aligned}
+\right\} \tag{4}
+\]
+把 (4) 代入 (3) 的右边，因为 $ME\cdot MF = MC\cdot MD$，所以 (3) 式的右边为零，即
+\[\sin(\alpha+\beta)\left(\frac{1}{MH} - \frac{1}{MG}\right) = 0.\]
+又
+\[\sin(\alpha+\beta) \neq 0,\]\[\therefore\quad \frac{1}{MH} - \frac{1}{MG} = 0.\]
+又 $MH$ 和 $MG$ 都不为零，所以 $MH = MG$。\zxswqed
+
+下面的例题，被称为射影几何基本定理。
+
+\textbf{[例 5]}\quad 已知四边形 $ABCD$ 两对对边的延长线分别交于 $K$、$L$；过 $K$、$L$ 作直线，对角线 $AC$、$BD$ 之延长线分别交 $KL$ 于 $G$、$F$。（图 10）
+
+求证：$LF:KF = LG:KG$。
+
+\zxswblockl{0.47}{tikz/dig_p024_001}{图 10}{\textbf{证明}\quad 令 $KA = a$，$KB = b$，$KC = c$，…，$KL = l$；$\angle DKC = \alpha$，$\angle CKG = \beta$。由于 $LF = l-f$，$LG = g-l$，所以将要证明的式子变形为}\noindent
+\[\frac{l-f}{f} = \frac{g-l}{g},\]
+即 $\dfrac{l}{f} - 1 = 1 - \dfrac{l}{g}$，也就是
+\[\frac{1}{f} + \frac{1}{g} = \frac{2}{l}.\]
+下面来证明这个等式。
+
+列出面积方程
+\[\triangle AKL = \triangle AKB + \triangle BKL,\]
+并用面积公式代入，得
+\[\frac{1}{2}al\sin(\alpha+\beta) = \frac{1}{2}ab\sin\alpha + \frac{1}{2}bl\sin\beta,\]
+两端除以 $\dfrac{1}{2}abl$，得
+\[\frac{\sin(\alpha+\beta)}{b} = \frac{\sin\alpha}{l} + \frac{\sin\beta}{a}. \tag{1}\]
+类似地，列出关于 $\triangle DKL$、$\triangle DKF$、$\triangle AKG$ 的三个面积方程
+\[\frac{\sin(\alpha+\beta)}{c} = \frac{\sin\alpha}{l} + \frac{\sin\beta}{d}; \tag{2}\]
+\[\frac{\sin(\alpha+\beta)}{b} = \frac{\sin\alpha}{f} + \frac{\sin\beta}{d}; \tag{3}\]
+\[\frac{\sin(\alpha+\beta)}{c} = \frac{\sin\alpha}{g} + \frac{\sin\beta}{a}. \tag{4}\]
+(1) $+$ (2) $-$ (3) $-$ (4)，得
+\[0 = \frac{2\sin\alpha}{l} - \frac{\sin\alpha}{f} - \frac{\sin\alpha}{g}.\]
+约去 $\sin\alpha$，移项，即得 $\dfrac{1}{f} + \dfrac{1}{g} = \dfrac{2}{l}$。\zxswqed
+
+从以上几例看到，运用面积关系解题，具有简捷、明快的代数风格。较少添辅助线，有时甚至不用作图，只要写出适当的面积方程，问题常可迎刃而解。
+
+但是，以上几例是不是偶然碰巧可用面积关系来解呢？用面积关系能不能对付一般的、大量的几何题呢？
+
+\zxswsub{练习题四}
+
+1. 求证：在三角形中，大边上的高较短。
+
+2. 求证：在三角形中，较大的角的角平分线较短。由此推出史坦纳——雷米欧司（Steiner-Lehmus）定理：如果三角形的两分角线相等，那末它是等腰三角形。
+
+3. 在图 8 中，试证明：$\dfrac{b}{c} = \dfrac{DC}{DB}$。
+
+4. 在例 5 中，如果 $AC \parallel KL$，试证：$F$ 是 $KL$ 的中点。
+
+5. 在 $\triangle ABC$ 内任取一点 $P$，连结 $AP$、$BP$、$CP$ 分别交对边于 $D$、$E$、$F$。$EF$ 交 $AP$ 于 $Q$。求证：
+\[\frac{PQ}{PD} = \frac{AQ}{AD}.\]

@@ -1,0 +1,471 @@
+\zxswsec{四\quad 从三角形到四面体}
+
+最简单的多边形是三角形，最简单的多面体是四面体. 四面体在立体几何中的地位，类似于三角形在平面几何中的地位. 可以参考三角形的某些重要性质，对于四面体提出类似的问题进行研究. 这时，有理由期望，所得的结论也与三角形的情形在一定程度上相类似. 进行这种尝试的结果，在很多场合下如愿以偿，但也有不少时候碰壁而归.
+
+在这一节里，我们就来试一试，看看能不能以某种形式把三角形的性质推广到四面体.
+
+[例1] 设在四面体中，有一个三面角是直三面角. 证明：直三面角所对的面的面积的平方，等于其余各个面的面积的平方和.
+
+证明 设在四面体 $ABCD$ 中，三面角 $D$-$ABC$ 是直三面角，因而
+\[
+DA\perp DB,\quad DA\perp DC,
+\]
+\[
+DB\perp DC.
+\]
+由此推出 $DC\perp$ 平面 $DAB$.
+\zxswfig{0.42}{tikz/dig_p069_001}{图 4.1}
+
+如图4.1，在平面 $DAB$ 内作 $DE\perp AB$，垂足为 $E$；连 $CE$，则 $CE\perp AB$. 记
+\[
+DA=a,\quad DB=b,\quad DC=c,
+\]
+并且用 $S$、$S_1$、$S_2$、$S_3$ 分别表示 $\triangle ABC$、$\triangle DAB$、$\triangle DAC$、$\triangle DBC$ 的面积. 于是有
+\[
+S=\frac{1}{2}AB\cdot CE,\quad S_1=\frac{1}{2}AB\cdot DE,
+\]
+\[
+S_2=\frac{1}{2}ac,\qquad S_3=\frac{1}{2}bc.
+\]
+\[
+\begin{aligned}
+\therefore\quad 4S^2&=CE^2\cdot AB^2\\
+&=(DE^2+c^2)\cdot AB^2\\
+&=DE^2\cdot AB^2+c^2(a^2+b^2)\\
+&=(AB\cdot DE)^2+(ac)^2+(bc)^2\\
+&=4S_1^2+4S_2^2+4S_3^2.
+\end{aligned}
+\]
+\[
+\therefore\quad S^2=S_1^2+S_2^2+S_3^2,
+\]
+这正是所要证明的结论.
+
+容易看出，例1的结论很像勾股定理. 勾股定理断言：直角三角形中，斜边长度的平方等于两条直角边的长度的平方和. 把勾股定理与例1对照，可以看出它们之间具有下列对应关系：
+
+三角形$\to$四面体；
+
+直角$\to$直三面角；
+
+边$\to$面；
+
+长度$\to$面积；
+
+$c^2=a^2+b^2\to S^2=S_1^2+S_2^2+S_3^2$.
+
+采用这样一种对应方式，能不能把三角形的其他重要性质推广到四面体呢？
+
+例如，三角形有射影定理：
+\[
+a=b\cos C+c\cos B
+\]
+(参看图4.2)，四面体有没有类似的关系式呢？
+
+为了回答这个问题，我们先来看看，三角形的面积在正射影下怎样变化.
+\zxswfig{0.32}{tikz/dig_p071_001}{图 4.2}
+
+[例2] 已知二面角 $P$-$MN$-$Q$ 的大小为 $\theta$，$\triangle ABC$ 的面积为 $S$，并且点 $B$ 和 $C$ 在棱 $MN$ 上，$A$ 在面 $PMN$ 内. 设 $A$ 在平面 $QMN$ 内的正射影是 $H$，求 $\triangle HBC$ 的面积. (设 $\theta\neq\dfrac{\pi}{2}$)
+
+解 作 $\triangle ABC$ 的高 $AD$，连 $HD$，则由三垂线定理的逆定理，得 $HD\perp BC$. 所以
+\[
+S=S_{\triangle ABC}=\frac{1}{2}BC\cdot AD,
+\]
+\[
+S_{\triangle HBC}=\frac{1}{2}BC\cdot HD.
+\]
+\[
+\therefore\quad \frac{S_{\triangle HBC}}{S}=\frac{HD}{AD}=\cos\angle ADH.
+\]
+\zxswfig{0.38}{tikz/dig_p071_002}{图 4.3}
+
+当 $0<\theta<\dfrac{\pi}{2}$ 时，$\angle ADH=\theta$，因而
+\[
+S_{\triangle HBC}=S\cos\theta;
+\]
+当 $\dfrac{\pi}{2}<\theta<\pi$ 时，$\angle ADH=\pi-\theta$，因而
+\[
+S_{\triangle HBC}=S\cos(\pi-\theta)=-S\cos\theta.
+\]
+
+[例3] 在四面体 $A_1A_2A_3A_4$ 中，把顶点 $A_j$ 所对的面的面积记为 $S_j$，面积分别为 $S_j$ 和 $S_k$ 的两个面所成的二面角的大小记为 $\theta_{jk}$，这里 $\theta_{kj}=\theta_{jk}(j\neq k;\ j,k=1,2,3,4)$. 试证明：
+\[
+\begin{aligned}
+S_1&=S_2\cos\theta_{12}+S_3\cos\theta_{13}+S_4\cos\theta_{14},\\
+S_2&=S_1\cos\theta_{21}+S_3\cos\theta_{23}+S_4\cos\theta_{24},\\
+S_3&=S_1\cos\theta_{31}+S_2\cos\theta_{32}+S_4\cos\theta_{34},\\
+S_4&=S_1\cos\theta_{41}+S_2\cos\theta_{42}+S_3\cos\theta_{43}.
+\end{aligned}
+\]
+证明 作 $A_1H\perp$ 平面 $A_2A_3A_4$，垂足为 $H$；连 $A_2H$、$A_3H$、$A_4H$. 如果 $H$ 在 $\triangle A_2A_3A_4$ 内部，利用例2，得
+\[
+S_{\triangle HA_2A_3}=S_4\cos\theta_{14},
+\]
+\[
+S_{\triangle HA_3A_4}=S_2\cos\theta_{12},
+\]
+\[
+S_{\triangle HA_2A_4}=S_3\cos\theta_{13}.
+\]
+因而
+\[
+\begin{aligned}
+S_1&=S_{\triangle HA_3A_4}+S_{\triangle HA_2A_4}+S_{\triangle HA_2A_3}\\
+&=S_2\cos\theta_{12}+S_3\cos\theta_{13}\\
+&\quad +S_4\cos\theta_{14}.
+\end{aligned}
+\]
+\begin{minipage}{\linewidth}
+\zxswfig{0.3}{tikz/dig_p072_001}{图 4.4}
+\end{minipage}
+
+如果 $H$ 在 $\triangle A_2A_3A_4$ 外部，例如设 $H$ 在 $\angle A_3A_2A_4$ 内部，但 $H$ 与 $A_2$ 位于 $A_3A_4$ 异侧(图4.5). 这时
+\[
+S_{\triangle HA_3A_4}=-S_2\cos\theta_{12},
+\]
+\[
+S_{\triangle HA_2A_4}=S_3\cos\theta_{13},
+\]
+\[
+S_{\triangle HA_2A_3}=S_4\cos\theta_{14},
+\]
+因而
+\[
+\begin{aligned}
+S_{1}&=S_{\triangle HA_2A_4}+S_{\triangle HA_2A_3}-S_{\triangle HA_3A_4}\\
+&=S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}+S_{2}\cos\theta_{12}.
+\end{aligned}\]
+
+类似地，可以讨论点 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 外部其他区域的情形，以及 $H$ 在 $\triangle A_{2}A_{3}A_{4}$ 的某条边上或与某个顶点重合的情形，在所有情形下都得到
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}.\]
+同理可证
+\[
+\begin{aligned}
+S_{2} & =S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\\S_{3} & =S_{1}\cos\theta_{31}+S_{2}\cos\theta_{32}+S_{4}\cos\theta_{34},\\S_{4} & =S_{1}\cos\theta_{41}+S_{2}\cos\theta_{42}+S_{3}\cos\theta_{43}.
+\end{aligned}
+\]
+\zxswfig{0.3}{tikz/dig_p073_001}{图 4.5}
+
+显然，例 3 的结论，是三角形的射影定理的一种推广.
+
+[例4] 证明：四面体中，任何三个面的面积的和，必定大于第四个面的面积.
+
+证明　沿用上题的记号，有
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14}.\tag{1}\]
+但是 $\theta_{12}$、$\theta_{13}$ 和 $\theta_{14}$ 都大于 $0$ 和小于 $\pi$，所以
+\[\cos\theta_{12}<1,\ \cos\theta_{13}<1,\ \cos\theta_{14}<1,\]
+因而从 (1) 式得到
+\[S_{1}<S_{2}+S_{3}+S_{4},\]
+即
+\[S_{2}+S_{3}+S_{4}>S_{1}.\]
+同理
+\[
+\begin{aligned}
+S_{1}+S_{3}+S_{4}>S_{2},\\S_{1}+S_{2}+S_{4}>S_{3},\\S_{1}+S_{2}+S_{3}>S_{4}.
+\end{aligned}
+\]
+
+例 4 的结论，类似于三角形中任意两边之和大于第三边.
+
+[例5] 四面体 $A_{1}A_{2}A_{3}A_{4}$ 中，恒成立
+\[\begin{aligned}
+S_{1}^{2}&=S_{2}^{2}+S_{3}^{2}+S_{4}^{2}-2S_{2}S_{3}\cos\theta_{23}\\
+&\quad-2S_{2}S_{4}\cos\theta_{24}-2S_{3}S_{4}\cos\theta_{34},
+\end{aligned}\]
+这里 $S_{j}$ 表示顶点 $A_{j}$ 所对的面的面积，$\theta_{jk}$ 表示面积分别为 $S_{j}$ 和 $S_{k}$ 的两个面所成的二面角的大小.
+
+证明　利用例 3 的结果，有
+\[S_{1}=S_{2}\cos\theta_{12}+S_{3}\cos\theta_{13}+S_{4}\cos\theta_{14},\]
+因而
+\[S_{1}^{2}=S_{1}S_{2}\cos\theta_{12}+S_{1}S_{3}\cos\theta_{13}+S_{1}S_{4}\cos\theta_{14}.\tag{1}\]
+由于
+\[S_{2}=S_{1}\cos\theta_{21}+S_{3}\cos\theta_{23}+S_{4}\cos\theta_{24},\]
+其中 $\theta_{21}=\theta_{12}$，所以
+\[\begin{aligned}
+S_{1}S_{2}\cos\theta_{12}&=S_{2}(S_{2}-S_{3}\cos\theta_{23}-S_{4}\cos\theta_{24})\\
+&=S_{2}^{2}-S_{2}S_{3}\cos\theta_{23}-S_{2}S_{4}\cos\theta_{24}.
+\end{aligned}\]
+同理
+\[\begin{aligned}
+S_{1}S_{3}\cos\theta_{13}&=S_{3}^{2}-S_{2}S_{3}\cos\theta_{23}-S_{3}S_{4}\cos\theta_{34},\\
+S_{1}S_{4}\cos\theta_{14}&=S_{4}^{2}-S_{2}S_{4}\cos\theta_{24}-S_{3}S_{4}\cos\theta_{34}.
+\end{aligned}\]
+把上面三个等式代入 (1) 式，整理后，就得到
+\[\begin{aligned}
+S_{1}^{2}&=S_{2}^{2}+S_{3}^{2}+S_{4}^{2}-2S_{2}S_{3}\cos\theta_{23}\\
+&\quad-2S_{2}S_{4}\cos\theta_{24}-2S_{3}S_{4}\cos\theta_{34}.
+\end{aligned}\]
+
+例 5 的结论，类似于三角形的余弦定理：
+\[a^{2}=b^{2}+c^{2}-2bc\cos A.\]
+
+作为例 5 结论的特例，如果三面角 $A_{1}$ 是直三面角，那么
+\[\theta_{23}=\theta_{24}=\theta_{34}=\frac{\pi}{2},\]
+这时例 5 的结论简化为
+\[S_{1}^{2}=S_{2}^{2}+S_{3}^{2}+S_{4}^{2},\]
+这就是例 1 的结论.
+
+[例6] 四面体 $ABCD$ 中，二面角 $C-AB-D$ 的分角面交棱 $CD$ 于点 $E$，则
+\[\frac{CE}{ED}=\frac{S_{\triangle ABC}}{S_{\triangle ABD}}.\]
+\zxswfig{0.25}{tikz/dig_p075_001}{图 4.6}
+
+证明　如图 4.6，考虑三面角 $A-BCD$，由于 $BAE$ 是二面角 $C-AB-D$ 的分角面，利用第三节例 7 的结论，得到
+\[\frac{\sin\angle CAE}{\sin\angle EAD}=\frac{\sin\angle BAC}{\sin\angle BAD}.\]
+因而
+\[\begin{aligned}
+\frac{S_{\triangle ABC}}{S_{\triangle ABD}}
+&=\frac{\frac{1}{2}AB\cdot AC\cdot\sin\angle BAC}{\frac{1}{2}AB\cdot AD\cdot\sin\angle BAD}\\
+&=\frac{AC}{AD}\cdot\frac{\sin\angle BAC}{\sin\angle BAD}
+ =\frac{AC}{AD}\cdot\frac{\sin\angle CAE}{\sin\angle EAD}\\
+&=\frac{\frac{1}{2}AC\cdot AE\cdot\sin\angle CAE}{\frac{1}{2}AD\cdot AE\cdot\sin\angle EAD}
+ =\frac{S_{\triangle ACE}}{S_{\triangle AED}}.
+\end{aligned}\]
+把 $CE$ 和 $ED$ 分别看成 $\triangle ACE$ 和 $\triangle AED$ 的底边，
+那么这两个三角形的高相等，因而它们的面积比等于底边的比：
+\[\frac{S_{\triangle ACE}}{S_{\triangle AED}}=\frac{CE}{ED}.\]
+\[\therefore\quad \frac{CE}{ED}=\frac{S_{\triangle ABC}}{S_{\triangle ABD}}.\]
+
+例 6 的结论，类似于三角形的角平分线的性质：三角形中，一个角的平分线把对边分成的两条线段的比，等于角的两边的比. 在这样类比时，图 4.6 中的二面角 $C-AB-D$ 对应于三角形的一个角，二面角的平分面对应于角平分线，二面角的两个面对应于角的两边，二面角所对的棱对应于角的对边，二面角的两个面的面积比对应于角的两边长度的比.
+
+[例7] 设在四面体 $ABCD$ 中，二面角 $A-CD-B$ 的大小为 $\theta$；棱 $AB$ 与面 $ACD$、$BCD$ 的夹角分别为 $\alpha$、$\beta$；点 $A$、$B$ 到棱 $CD$ 的距离分别为 $b$、$a$，则
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+\zxswfig{0.28}{tikz/dig_p076_001}{图 4.7}
+
+证明　如图 4.7，作 $AH\perp$ 平面 $BCD$，垂足为 $H$；连 $BH$，则由题设知
+\[\begin{aligned}
+&\angle ABH=\beta,\\
+\therefore\quad &AH=AB\sin\beta.
+\end{aligned}\tag{1}\]
+又在平面 $BCD$ 内作 $HE\perp CD$，垂足为 $E$；连 $AE$，则由三垂线定理得 $AE\perp CD$. 因而，由题设得
+\[AE=b.\]
+这时 $\angle AEH$ 等于 $\theta$ 或 $\pi-\theta$，因而
+\[\sin\angle AEH=\sin\theta.\]
+\[\therefore\quad AH=AE\sin\angle AEH=b\sin\theta.\tag{2}\]
+由 (1) 式和 (2) 式得
+\[AB\sin\beta=b\sin\theta,\]
+\[\therefore\quad \frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+同理
+\[\frac{a}{\sin\alpha}=\frac{AB}{\sin\theta}.\]
+\[\therefore\quad \frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{AB}{\sin\theta}.\]
+
+例 7 的结论，可以看成正弦定理在立体几何中的一种“非对称式”推广：三角形的两条边换成四面体的两个面 $ACD$ 和 $BCD$，三角形的第三边换成四面体的棱 $AB$.
+
+[例8] 设在四面体 $ABCD$ 中，棱 $AB$ 与面 $ACD$、$BCD$ 的夹角分别为 $\alpha$、$\beta$，则
+\[\frac{S_{\triangle BCD}}{\sin\alpha}=\frac{S_{\triangle ACD}}{\sin\beta}.\]
+
+证明　沿用上题记号，有
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta},\]
+因而
+\[\frac{\frac{1}{2}CD\cdot a}{\sin\alpha}=\frac{\frac{1}{2}CD\cdot b}{\sin\beta},\]
+即
+\[\frac{S_{\triangle BCD}}{\sin\alpha}=\frac{S_{\triangle ACD}}{\sin\beta}.\]
+
+例 8 的结论可以看成正弦定理在立体几何中的部分推广.
+
+[例9] 设四面体 $ABCD$ 的体积为 $V$，$\triangle DBC$、$\triangle DCA$、$\triangle DAB$ 的面积为 $S_{1}$、$S_{2}$、$S_{3}$，棱 $DA$、$DB$、$DC$ 上的二面角为 $\alpha$、$\beta$、$\gamma$，则
+\[\begin{aligned}
+&\frac{S_{1}}{\sin\alpha}\cdot AD=\frac{S_{2}}{\sin\beta}\cdot BD\\
+={}&\frac{S_{3}}{\sin\gamma}\cdot CD=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+\zxswfig{0.28}{tikz/dig_p078_001}{图 4.8}
+
+证明　如图 4.8，作 $AH\perp$ 面 $BCD$，垂足为 $H$；在面 $BCD$ 内作 $HE\perp DC$，垂足为 $E$；连 $AE$，则 $AE\perp DC$. 因而
+\[AH=AE\sin\angle AEH=AE\sin\gamma.\]
+又由
+\[S_{\triangle ACD}=\frac{1}{2}CD\cdot AE,\]
+注意 $S_{\triangle ACD}=S_{2}$，得
+\[AE=\frac{2S_{2}}{CD}.\]
+所以
+\[\begin{aligned}
+V&=\frac{1}{3}\cdot S_{\triangle BCD}\cdot AH=\frac{1}{3}S_{1}\cdot AE\sin\gamma\\
+&=\frac{1}{3}S_{1}\cdot\frac{2S_{2}}{CD}\cdot\sin\gamma=\frac{2S_{1}S_{2}}{3CD}\sin\gamma,\\
+\therefore\quad &\frac{S_{3}}{\sin\gamma}\cdot CD=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+同理可证
+\[\begin{aligned}
+\frac{S_{1}}{\sin\alpha}\cdot AD&=\frac{2S_{1}S_{2}S_{3}}{3V},\\
+\frac{S_{2}}{\sin\beta}\cdot BD&=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+因而
+\[\begin{aligned}
+\frac{S_{1}}{\sin\alpha}\cdot AD&=\frac{S_{2}}{\sin\beta}\cdot BD=\frac{S_{3}}{\sin\gamma}\cdot CD\\
+&=\frac{2S_{1}S_{2}S_{3}}{3V}.
+\end{aligned}\]
+
+例 9 的结论也很像三角形的正弦定理，不过在例 9 的等式中，三个比 $\dfrac{S_{1}}{\sin\alpha}$、$\dfrac{S_{2}}{\sin\beta}$、$\dfrac{S_{3}}{\sin\gamma}$ 各乘上一个因子，所以例 9 可看成正弦定理在立体几何中的加权推广.
+
+例 7～例 9 表明，同一个平面几何定理，从不同角度进行推广，可能得到多种不同的立体几何定理.
+
+下面考虑三角形的另外一些重要性质在四面体中的推广.
+
+例如，可以考虑三角形的五心：外心，内心，旁心，重心，垂心.
+
+三角形的外接圆，可以推广为四面体的外接球；三角形的内切圆，可以推广为四面体的内切球；三角形的旁切圆，可以推广为四面体的旁切球. 这些都是显而易见的.
+
+三角形的重心是三条中线的公共点. 四面体中有没有类似的特殊点呢？
+
+[例10] 将四面体的每个顶点和对面的重心相连接，所得四条线段交于一点，并且其中每条线段被交点分成的两段的比都是 $3:1$.
+
+证明　如图 4.9，设在四面体 $ABCD$ 中，面 $BCD$、$CDA$、$DAB$、$ABC$ 的重心顺次为 $E$、$F$、$G$、$H$. 取 $CD$ 的中点 $M$，连 $AM$、$BM$，则由 $\triangle ACD$ 知道点 $F$ 在 $AM$ 上，并且
+\[AF=2FM;\]
+由 $\triangle BCD$ 知道点 $E$ 在 $BM$ 上，并且
+\[BE=2EM.\]
+现在在平面 $ABM$ 内应用梅涅劳斯定理（第三节例 9）. 设 $AE$ 与 $BF$ 相交于 $O$，对于 $\triangle AEM$ 和截线 $BOF$ 应用梅涅劳斯定理，得
+\[\frac{AO}{OE}\cdot\frac{EB}{BM}\cdot\frac{MF}{FA}=1,\]
+式中 $\dfrac{EB}{BM}=\dfrac{2}{3}$，$\dfrac{MF}{FA}=\dfrac{1}{2}$，
+\[
+\begin{aligned}
+\frac{AO}{OE}\cdot\frac{2}{3}\cdot\frac{1}{2} & =1,\\\therefore\quad AO:OE & =3:1.
+\end{aligned}\qquad (1)
+\]
+同理 $AE$ 与 $CG$ 交于点 $O'$，使得
+\[AO':O'E=3:1,\]
+因而 $O'$ 与 $O$ 重合，即 $CG$ 过点 $O$. 同理 $DH$ 也通过点 $O$. 并且，仿照 (1) 式可得
+\[
+\begin{aligned}
+BO:OF & =3:1,\\CO:OG & =3:1,\\DO:OH & =3:1.
+\end{aligned}
+\]
+\zxswfig{0.28}{tikz/dig_p080_001}{图 4.9}
+
+例 10 中的 $O$ 点是三角形的重心在立体几何中的推广，称为四面体 $ABCD$ 的重心. 如果四面体 $ABCD$ 是用六根均匀铁丝 $AB$、$BC$、$CA$、$AD$、$BD$、$CD$ 焊接而成的模型，并且在顶点 $A$、$B$、$C$、$D$ 各焊上一个重量相等的金属球，那么这个四面体金属模型的物理重心恰好与几何上的重心 $O$ 重合.
+
+五心当中，就剩下垂心了. 四面体的四条高线是否总是交于一点呢？
+
+[例11] 举出一个反例，说明四面体的四条高线未必交于同一点.
+
+解　如图 4.10，作正三角形 $ABC$，设它的三边上的高是 $AE$、$BF$、$CG$. 作 $AD\perp$ 平面 $ABC$，并且取 $AD=AE$，连 $DB$、$DC$、$DE$，取 $DE$ 的中点 $H$，连 $AH$. 那么在四面体 $ABCD$ 中，$DA$ 是面 $ABC$ 上的高.
+\zxswfig{0.28}{tikz/dig_p081_001}{图 4.10}
+
+由于 $DA\perp CG$，$AB\perp CG$，所以 $CG\perp$ 平面 $ADB$，即 $CG$ 是面 $ADB$ 上的高. 同理 $BF$ 是面 $ACD$ 上的高.
+
+又由 $AD=AE$，$H$ 是 $DE$ 的中点，得 $AH\perp DE$. 再从 $BC\perp AE$，$BC\perp AD$，得 $BC\perp$ 平面 $ADE$，因而 $BC\perp AH$. 所以 $AH\perp$ 平面 $BCD$，即 $AH$ 是面 $BCD$ 上的高. 四面体的四条高里，$AH$ 与 $AD$ 交于 $A$，$BF$ 与 $CD$\footnote{原书此处印作“$CD$”，按几何关系应为“$CG$”。} 交于正三角形 $ABC$ 的中心 $O$，$O$ 和 $A$ 是不同的两点.
+
+上面的这个反例表明，存在着四条高线不交于同一点的四面体.
+
+这样一来，就不能一般地讨论任意四面体的垂心了. 毕竟空间图形比平面图形复杂得多，不能指望平面图形的所有性质都能转移到空间图形中来.
+
+四面体的四条高线有没有什么一般性质呢？下面的例子提供了一条有趣的性质：
+
+[例12] 求证：如果四面体的两条高相交，那么另两条高也相交.
+
+证明　如图 4.11，设四面体 $ABCD$ 的两条高 $AE$ 和 $BF$ 相交，交点为 $S$. 由 $AE\perp$ 平面 $BCD$，得 $AE\perp CD$. 由 $BF\perp$ 平面 $ACD$，得 $BF\perp CD$. $CD$ 垂直于平面 $ABS$ 内两条相交直线 $AE$ 和 $BF$，所以 $CD\perp$ 平面 $ABS$. 由此推出
+\[CD\perp AB.\]
+\zxswfig{0.26}{tikz/dig_p082_001}{图 4.11}
+
+进而，由于 $CD\perp AB$，所以可通过 $CD$ 作平面 $CDN$，使 $AB\perp$ 平面 $CDN$（图 4.12）. 设平面 $CDN$ 交棱 $AB$ 于 $N$. 作 $\triangle CDN$ 的高 $CG$ 和 $DH$，则 $CG$ 和 $DH$ 相交.
+
+由于 $CG\perp DN$，$CG\perp AB$，所以 $CG\perp$ 平面 $ADB$，即 $CG$ 是 $ADB$ 面上的高. 同理 $DH$ 是 $ABC$ 面上的高. 这样就证明了，四面体 $ABCD$ 的另两条高 $CG$ 和 $DH$ 也相交.
+\zxswfig{0.27}{tikz/dig_p083_001}{图 4.12}
+
+现在考虑三角形的面积公式，看看它们能否以适当方式推广到四面体的体积计算中来.
+
+关于三角形的面积，有三个常用公式：
+\[S=\frac{1}{2}ah_{a},\tag{1}\]
+\[S=\frac{1}{2}bc\sin A,\tag{2}\]
+\[S=\sqrt{s(s-a)(s-b)(s-c)},\tag{3}\]
+其中 $s=\dfrac{1}{2}(a+b+c)$.
+
+与三角形的面积公式 (1) 相对应，可以把四面体看成一个三棱锥，因而它的体积 $V$ 可用棱锥体积公式计算：
+\[V=\frac{1}{3}Sh,\]
+其中 $S$ 是底面积，$h$ 是高.
+
+对于三角形的面积公式 (2) 和 (3)，有没有相应的计算四面体体积的公式呢？
+
+[例13] 设四面体的任意两个面的面积分别是 $S_{1}$ 和 $S_{2}$，这两个面所成的二面角的大小是 $\theta$，这两个面的公共棱的长度是 $l$，四面体的体积是 $V$，那么
+\[V=\frac{2}{3l}S_{1}S_{2}\sin\theta.\]
+\zxswfig{0.27}{tikz/dig_p083_002}{图 4.13}
+
+证明　如图 4.13，设在四面体 $ABCD$ 中，
+\[S_{\triangle DBC}=S_{1},\ S_{\triangle DCA}=S_{2},\ CD=l,\]
+二面角 $A-CD-B=\theta$；又记
+\[S_{\triangle DAB}=S_{3},\]
+则由本节例 9，得
+\[\begin{aligned}
+&\frac{S_{3}}{\sin\theta}\cdot l=\frac{2S_{1}S_{2}S_{3}}{3V},\\
+\therefore\quad &V=\frac{2}{3l}S_{1}S_{2}\sin\theta.
+\end{aligned}\]
+
+上面这个四面体体积公式，类似于三角形的面积公式 (2).
+
+最后看三角形的面积公式 (3). 这个公式就是著名的海伦——秦九韶公式，它告诉我们，怎样根据三角形三边的长度计算三角形的面积.
+
+如果已知四面体的各条棱的长度，能不能根据它们求出四面体的体积来呢？
+
+[例14] 设在四面体 $ABCD$ 中，$BC=a$，$CA=b$，$AB=c$，$DA=x$，$DB=y$，$DC=z$，则其体积 $V$ 可按下式计算：
+\[V=\frac{1}{12}\sqrt{LMN+(2xyz)^{2}-(xL)^{2}-(yM)^{2}-(zN)^{2}},\]
+其中
+\[
+\begin{aligned}
+L & =y^{2}+z^{2}-a^{2},\quad M=z^{2}+x^{2}-b^{2},\\N & =x^{2}+y^{2}-c^{2}.
+\end{aligned}
+\]
+
+证明　如图 4.14，设二面角 $A-CD-B=\theta$，
+\[S_{\triangle DBC}=S_{1},\quad S_{\triangle DCA}=S_{2},\]
+则由例 13 得
+\[V=\frac{2}{3z}S_{1}S_{2}\sin\theta.\tag{1}\]
+又记
+\[
+\begin{aligned}
+\angle BDC & =\alpha,\quad \angle CDA=\beta,\\\angle ADB & =\gamma,
+\end{aligned}
+\]
+则
+\[S_{1}=\frac{1}{2}yz\sin\alpha,\quad S_{2}=\frac{1}{2}zx\sin\beta,\]
+代入 (1) 式，得
+\[V=\frac{1}{6}xyz\sin\alpha\sin\beta\sin\theta.\tag{2}\]
+将 (2) 式两边同乘以 6，平方后，得
+\[36V^{2}=x^{2}y^{2}z^{2}\sin^{2}\alpha\sin^{2}\beta\sin^{2}\theta.\tag{3}\]
+对于三面角 $D-ABC$，应用三面角的余弦公式（第三节例 3），得
+\[\cos\theta=\frac{\cos\gamma-\cos\alpha\cos\beta}{\sin\alpha\sin\beta}.\tag{4}\]
+又由 $\triangle DBC$、$\triangle DCA$、$\triangle DAB$ 应用余弦定理，得
+\[\begin{aligned}
+\cos\alpha&=\frac{y^{2}+z^{2}-a^{2}}{2yz}=\frac{L}{2yz},\\
+\cos\beta&=\frac{z^{2}+x^{2}-b^{2}}{2zx}=\frac{M}{2zx},\\
+\cos\gamma&=\frac{x^{2}+y^{2}-c^{2}}{2xy}=\frac{N}{2xy}.
+\end{aligned}\]
+因而
+\[\begin{aligned}
+\sin^{2}\alpha\sin^{2}\beta\sin^{2}\theta
+&=\sin^{2}\alpha\sin^{2}\beta(1-\cos^{2}\theta)\\
+&=\sin^{2}\alpha\sin^{2}\beta-(\cos\gamma-\cos\alpha\cos\beta)^{2}\\
+&=\left(1-\frac{L^{2}}{4y^{2}z^{2}}\right)\left(1-\frac{M^{2}}{4z^{2}x^{2}}\right)\\
+&\quad-\left(\frac{N}{2xy}-\frac{L}{2yz}\cdot\frac{M}{2zx}\right)^{2}\\
+&=\left(1-\frac{L^{2}}{4y^{2}z^{2}}-\frac{M^{2}}{4z^{2}x^{2}}+\frac{L^{2}M^{2}}{16x^{2}y^{2}z^{4}}\right)\\
+&\quad-\left(\frac{N^{2}}{4x^{2}y^{2}}+\frac{L^{2}M^{2}}{16x^{2}y^{2}z^{4}}-\frac{LMN}{4x^{2}y^{2}z^{2}}\right)\\
+&=\frac{1}{4x^{2}y^{2}z^{2}}\Bigl(4x^{2}y^{2}z^{2}-x^{2}L^{2}-y^{2}M^{2}\\
+&\qquad -z^{2}N^{2}+LMN\Bigr).
+\end{aligned}\]
+代入 (3) 式，得
+\[36V^{2}=\frac{1}{4}\left(4x^{2}y^{2}z^{2}-x^{2}L^{2}-y^{2}M^{2}-z^{2}N^{2}+LMN\right).\]
+上式两边同除以 36，然后开平方，就得到
+\[V=\frac{1}{12}\sqrt{LMN+(2xyz)^{2}-(xL)^{2}-(yM)^{2}-(zN)^{2}}.\]
+
+\zxswsub{练\quad 习\quad 四}
+
+1. 长方体 $ABCD-A'B'C'D'$ 中，$AB=a$，$BC=b$，$BB'=c$，求顶点 $B'$ 到截面 $A'C'B$ 的距离.
+
+2. 设四面体的三双对棱分别相等，一个面与其余三个面所成的二面角分别为 $\alpha$、$\beta$、$\gamma$，则
+\[\cos\alpha+\cos\beta+\cos\gamma=1.\]
+
+3. 设四面体 $ABCD$ 中，$BC=AD=a$，$CA=BD=b$，$AB=CD=c$，在长度为 $a$、$b$、$c$ 的棱上的二面角分别是 $\alpha$、$\beta$、$\gamma$，则
+\[\frac{a}{\sin\alpha}=\frac{b}{\sin\beta}=\frac{c}{\sin\gamma}.\]
+
+4. 设在四面体 $ABCD$ 中，通过棱 $BC$ 的截面 $BCE$ 交对棱 $AD$ 于 $E$，并设二面角 $E-BC-A$ 和 $E-BC-D$ 分别为 $\alpha$、$\beta$，则
+\[\frac{\sin(\alpha+\beta)}{S_{\triangle EBC}}=\frac{\sin\alpha}{S_{\triangle DBC}}+\frac{\sin\beta}{S_{\triangle ABC}}.\]
+
+5. 四面体中，如果一个顶点在对面内的射影是这个三角形的垂心，则四面体的三组对棱分别互相垂直.
+
+6. 四面体中，如果一个顶点在它对面内的射影是这个面的垂心，那么其余顶点在各自对面内的射影也分别是这些面的垂心.
+
+7. 熟知三角形的三边确定它的面积. 试问：四面体四个面的面积能不能确定它的体积？
+
+8. 若四面体某一个面的三条棱长为 $a$、$b$、$c$，它们的对棱的长分别为 $x$、$y$、$z$，记
+\[\begin{aligned}
+P_{1}&=(ax)^{2}(b^{2}+c^{2}+y^{2}+z^{2}-a^{2}-x^{2}),\\
+P_{2}&=(by)^{2}(c^{2}+a^{2}+z^{2}+x^{2}-b^{2}-y^{2}),\\
+P_{3}&=(cz)^{2}(a^{2}+b^{2}+x^{2}+y^{2}-c^{2}-z^{2}),\\
+Q&=(abc)^{2}+(ayz)^{2}+(bzx)^{2}+(cxy)^{2},
+\end{aligned}\]
+那么这个四面体的体积为
+\[V=\frac{1}{12}\sqrt{P_{1}+P_{2}+P_{3}-Q}.\]

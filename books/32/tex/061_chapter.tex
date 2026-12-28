@@ -1,0 +1,46 @@
+\zxswsec{61. 蔓叶线}
+
+蔓叶线有几种不同的定义方法，现在常用的定义是：设 $OA$ 是定圆的定直径，过 $A$ 作切线 $l$，过 $O$ 任作直线交圆于 $C$，交 $l$ 于 $B$，并在射线 $OB$ 上取 $OM=CB$，则 $M$ 的轨迹叫做蔓叶线（图 61.1）。为了纪念它的发现者狄奥克勒斯，也叫做狄奥克勒斯蔓叶线。
+
+选取极坐标系，使 $O$ 为极点，$OA$ 为极轴，并且记 $OA=a$。设 $\angle AOM=\theta$，$OM=\rho$，$OB=\rho_{1}$，$OC=\rho_{2}$，则有
+\[
+\rho=\rho_{1}-\rho_{2},\qquad \rho_{1}=\frac{a}{\cos\theta},\quad \rho_{2}=a\cos\theta.
+\]
+
+由此得到
+\[
+\rho=\frac{a}{\cos\theta}-a\cos\theta,
+\]
+即
+\[
+\rho=a\sin\theta\tg\theta.
+\]
+
+\zxswfig{0.32}{tikz/dig_p116_001}{图 61.1}
+
+这就是蔓叶线的极坐标方程。上式可改写成
+\[
+\rho^{2}=\frac{a\rho^{2}\sin^{2}\theta}{\rho\cos\theta},
+\]
+利用关系式 $x=\rho\cos\theta$，$y=\rho\sin\theta$，化为直角坐标得
+\[
+x^{2}+y^{2}=\frac{ay^{2}}{x},
+\]
+变形后得到蔓叶线的直角坐标方程为
+\[
+y^{2}=\frac{x^{3}}{a-x}.
+\]
+
+从直角坐标方程看出，当 $x\to a$ 时，$y\to\pm\infty$，因而直线 $x=a$ 是蔓叶线的渐近线。蔓叶线的整个图形夹在 $y$ 轴和它的平行直线 $x=a$ 之间，并且在坐标原点处有一个尖点。
+
+下面是一个关于蔓叶线的轨迹问题。
+
+如图 61.2，在定圆中作两条互相垂直的直径 $AB$ 和 $CD$。在圆周上向 $C$ 点两侧任意取 $\overset{\frown}{CP}=\overset{\frown}{CN}$，作 $PS\parallel CD$，设直线 $PS$ 和 $AN$ 的交点为 $M$，则 $M$ 的轨迹是蔓叶线的弧。
+
+\zxswfig{0.28}{tikz/dig_p116_002}{图 61.2}
+
+为了证明上述结论，设 $PS$ 与 $AB$ 的交点为 $S$；又作 $NQ\perp AB$，垂足为 $Q$；作圆的切线 $BK$，交直线 $AN$ 于 $K$。$PS$、$NQ$ 和 $KB$ 都垂直于 $AB$，所以 $PS\parallel NQ\parallel KB$。从 $\overset{\frown}{CP}=\overset{\frown}{CN}$ 得 $\overset{\frown}{PA}=\overset{\frown}{NB}$，由此可得 $AS=QB$。再从 $AM:MN:NK=AS:SQ:QB$，得 $AM=NK$。因而 $M$ 在一条蔓叶线上。又因为点 $M$ 必在定圆内部，所以 $M$ 的轨迹是蔓叶线位于圆内的部分。
+
+在狄奥克勒斯的时代，人们认为图 61.2 中的轨迹就是整个蔓叶线。因而当时所说的蔓叶线只是它位于定圆内的曲线弧 $CMAD$。这段蔓叶线弧与半圆周 $\overset{\frown}{CBD}$ 合在一起，很像常春藤的一片叶子（图 61.3），“蔓叶线”的名称就是由此而来的。直到十七世纪以后，才开始注意蔓叶线在定圆外部的无穷分支。
+
+\zxswfig{0.28}{tikz/dig_p117_001}{图 61.3}

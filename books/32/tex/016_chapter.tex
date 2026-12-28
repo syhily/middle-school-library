@@ -1,0 +1,60 @@
+\zxswsec{16. 利用摆线板画摆线}
+
+如图 16.1，木板 $OAB$ 的轮廓线，在 $OA$ 部分是摆线的半拱弧，$AB$ 为拱高。用一段没有伸缩性的柔软细线绷紧在摆线弧 $\overset{\frown}{OA}$ 上。
+
+现在把线的一端固定在 $O$ 点，另一端系一个小环，用笔尖套在 $A$ 端的小环里拉紧细线，并且移动笔尖，使细线从 $A$ 端开始逐渐离开摆线板而伸直，一直到整个细线刚好完全伸直为止。这时笔尖将画出图 16.1 中虚线所示的曲线弧 $\overset{\frown}{AK}$。这 $\overset{\frown}{AK}$ 是一条什么曲线呢？
+
+\zxswfigpair{tikz/dig_p032_002}{图 16.1}{tikz/dig_p032_001}{图 16.2}
+
+如图 16.2 选取坐标系，半拱摆线弧 $\overset{\frown}{OA}$ 的方程是
+\[ x = r(\theta - \sin\theta),\quad y = r(1 - \cos\theta), \]
+其中 $0 \leqslant \theta \leqslant \pi$。设当笔尖从 $A$ 移到点 $N(X, Y)$ 时，细线被拉直的部分是 $MN$，弯曲部分是 $\overset{\frown}{OM}$，这时 $M(x, y)$ 是摆线上的点，$MN$ 是摆线的切线，并且线段 $MN$ 的长度等于摆线弧 $\overset{\frown}{MA}$ 的弧长 $s$。设切线 $MN$ 与 $x$ 轴的夹角为 $\alpha$，则因为 $\overrightarrow{ON} = \overrightarrow{OM} + \overrightarrow{MN}$，所以 $N$ 点的坐标为
+\[
+\begin{aligned}
+X & = x + MN\cos\alpha,\\Y & = y + MN\sin\alpha,
+\end{aligned}
+\]
+并且
+\[
+\begin{aligned}
+\tg\alpha &= \frac{dy}{dx} = \frac{y'\,d\theta}{x'\,d\theta} = \frac{r\sin\theta}{r(1 - \cos\theta)} \\
+&= \ctg\frac{\theta}{2} = \tg\left(\frac{\pi}{2} - \frac{\theta}{2}\right), \\
+\therefore\quad &\alpha = \frac{\pi}{2} - \frac{\theta}{2};
+\end{aligned}
+\]
+\[
+\begin{aligned}
+MN = s &= \int_{\theta}^{\pi} \sqrt{x'^{2} + y'^{2}}\,d\theta \\
+&= \int_{\theta}^{\pi} \sqrt{r^{2}(1 - \cos\theta)^{2} + r^{2}\sin^{2}\theta}\,d\theta \\
+&= \int_{\theta}^{\pi} 2r\sin\frac{\theta}{2}\,d\theta = \left.-4r\cos\frac{\theta}{2}\right|_{\theta}^{\pi} = 4r\cos\frac{\theta}{2}.
+\end{aligned}
+\]
+综合上列各式，得到
+\[
+\begin{aligned}
+X &= r(\theta - \sin\theta) + 4r\cos\frac{\theta}{2}\cos\left(\frac{\pi}{2} - \frac{\theta}{2}\right) \\
+&= r(\theta - \sin\theta) + 4r\cos\frac{\theta}{2}\sin\frac{\theta}{2} \\
+&= r(\theta - \sin\theta) + 2r\sin\theta \\
+&= r(\theta + \sin\theta), \\
+Y &= r(1 - \cos\theta) + 4r\cos\frac{\theta}{2}\sin\left(\frac{\pi}{2} - \frac{\theta}{2}\right) \\
+&= r(1 - \cos\theta) + 4r\cos^{2}\frac{\theta}{2} \\
+&= r(1 - \cos\theta) + 2r(1 + \cos\theta) \\
+&= 2r + r(1 + \cos\theta).
+\end{aligned}
+\]
+下面我们来证明 $N$ 点的轨迹也是摆线。令
+\[ \theta = \theta_{1} + \pi,\quad (0 \leqslant \theta \leqslant \pi) \]
+$N$ 点的坐标 $X$ 和 $Y$ 化为
+\[ X = \pi r + r(\theta_{1} - \sin\theta_{1}),\quad Y = 2r + r(1 - \cos\theta_{1}). \]
+把坐标原点平移到点 $(\pi r, 2r)$（图 16.3），则点 $(X, Y)$ 在新坐标系中的坐标 $(X', Y')$ 由下式决定：
+\[ X' = X - \pi r,\quad Y' = Y - 2r. \]
+
+\zxswfig{0.35}{tikz/dig_p034_001}{图 16.3}
+
+因而曲线弧 $\overset{\frown}{AK}$ 在新坐标系中的方程是
+\[
+\begin{aligned}
+X' & = r(\theta_{1} - \sin\theta_{1}),\\Y' & = r(1 - \cos\theta_{1}),
+\end{aligned}
+\]
+其中 $-\pi \leqslant \theta_{1} \leqslant 0$。这说明 $\overset{\frown}{AK}$ 也是摆线的半拱弧，并且其拱高与原摆线 $\overset{\frown}{OA}$ 的拱高相等，都是 $2r$，区别只在于 $\overset{\frown}{OA}$ 是前半拱，$\overset{\frown}{KA}$ 是后半拱，并且位置不同。

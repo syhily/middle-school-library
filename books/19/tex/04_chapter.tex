@@ -1,0 +1,107 @@
+\zxswsec{四、角的滑动}
+
+在保持图形形状和大小不变的各种几何变换中，除去上面三节介绍的几种而外，还有一种比较常用的，就是角的滑动.
+
+如图 4.1，设 $\angle M$ 保持大小不变，此外只要求角的一边通过定点 $A$，另一边通过定点 $B$，这时这个角就在平面内滑动. 滑动时，角的顶点 $M$ 画出图中以 $AB$ 为弦的弓形弧 $AMB$，以及关于 $AB$ 与它对称的另一段弓形弧（图中略去未画）. 如果角顶 $M$ 滑动到与定点 $B$ 重合的位置，如图 4.1 中的 $\angle ABT$，就得到一个弦切角. 如果继续滑动，让角的一边仍通过 $A$ 点，另一边的反向延长线通过 $B$ 点，如图 4.1 中 $\angle APQ$ 的位置，就变成圆内接四边形 $AMBP$ 的外角.
+
+\zxswfig{0.28}{tikz/dig_p034_001}{图 4.1}
+
+由此可见，角的滑动是与四点共圆联系在一起的. 通过滑动，可以将一个圆周角变为同弧上的一组圆周角，或者变为弦切角，或者变为圆内接四边形的外角.
+
+\textbf{法则}\quad 若问题可归结为对一些角的讨论，而这些角又比较分散，则可尝试借助角的滑动，将它们聚拢起来.
+
+\textbf{[例 1]}\quad 已知两圆 $O_1$ 和 $O_2$ 相交于两点 $A, B$. 在圆 $O_1$ 上任取第三点 $P$，设直线 $PA$ 和 $PB$ 分别交圆 $O_2$ 于点 $M$ 和 $N$，证明弦 $MN$ 的长度为一定.
+
+\textbf{分析}\quad 本题的条件实际上是 $\angle APB$ 的两边或一边及另一边的反向延长线沿两个定点 $A$ 和 $B$ 滑动. 所需证的结论是圆 $O_2$ 的弦 $MN$ 为定长，可归结为证 $MN$ 所对的圆周角大小一定.
+
+\textbf{证明}\quad 设圆 $O_1$ 中被包含在圆 $O_2$ 内的弧所对的圆周角为 $\alpha$，圆 $O_2$ 被含于圆 $O_1$ 内的弧所对的圆周角为 $\beta$，则 $\alpha$ 和 $\beta$ 都是定角（图 4.2）. 下面分四种不同情形讨论.
+
+\zxswfig{0.3}{tikz/dig_p035_001}{图 4.2}
+
+1. $P$ 点在圆 $O_2$ 外部，且 $A$ 在 $P$ 与 $M$ 之间，$B$ 在 $P$ 与 $N$ 之间（图 4.2）. 连 $AN$，则
+\[ \angle MAN = \angle APN + \angle ANP = \alpha+\beta\ (\text{定角}), \]
+所以弦 $MN$ 为定长，设用 $l$ 记这个定长.
+
+2. 若 $P$ 在圆 $O_2$ 外，$A$ 在 $P$ 与 $M$ 之间，$N$ 在 $P$ 与 $B$ 之间（图 4.3），则
+\begin{align*}
+\angle MAN &= \angle APN + \angle ANP \\
+&= \angle APN + \angle AMB \\
+&= \alpha+\beta,
+\end{align*}
+故 $MN$ 的长仍为 $l$.
+
+\zxswfigpair{tikz/dig_p035_002}{图 4.3}{tikz/dig_p035_003}{图 4.4}
+
+3. 若 $P$ 在圆 $O_2$ 内（图 4.4），则
+\begin{align*}
+\angle MAN &= \pi - \angle APN - \angle ANP \\
+&= \pi - \angle AQB - \angle ANB = \pi - \alpha - \beta \\
+&= \pi - (\alpha+\beta),
+\end{align*}
+但因大小为 $\pi-(\alpha+\beta)$ 的圆周角与大小为 $\alpha+\beta$ 的圆周角所对的弦长相同，故此时 $MN$ 仍有定长 $l$.
+
+4. 还有一种情形，通常画图时不易发现，但确实是存在的. 这就是 $P$ 在圆 $O_2$ 外，$M$ 在 $P$ 与 $A$ 之间，同时 $N$ 在 $P$ 与 $B$ 之间（图 4.5）. 这时
+
+\zxswfig{0.27}{tikz/dig_p035_004}{图 4.5}
+
+\begin{align*}
+\angle MAN &= \angle ANB - \angle APN = (\pi-\beta) - \alpha \\
+&= \pi - (\alpha+\beta),
+\end{align*}
+所以 $MN$ 仍为定长 $l$.
+
+总之，对于各种可能位置，$MN$ 都等于同一定长 $l$.
+
+\textbf{[例 2]}\quad 已知相交的两个圆周 $a$ 和 $b$，其交点为 $A$ 和 $B$. 只用直尺，找出这两个圆的圆心来.
+
+\textbf{分析}\quad 由例 1，已知相交二圆周及其交点，可以只用直尺在每一圆中作出任意多条定长的弦来. 而若 $MN$ 和 $KL$ 是同一圆中具有相同长度的两条弦（图 4.6），就有 $MN=LK$，两边同减去 $MK$ 后得 $KN=LM$，所以 $MK \parallel LN$ 且 $KN=ML$，即 $MKNL$ 是圆内接等腰梯形. 由对称性，它的对角线交点 $Y$ 和两腰延长线交点 $X$ 都在底边 $LN$ 的垂直平分线上，因而直线 $XY$ 通过圆心. 类似地再作出一条通过圆心的直线，两线交点就是圆心.
+
+\zxswfig{0.3}{tikz/dig_p036_001}{图 4.6}
+
+\textbf{作法}\quad 如图 4.7，在圆周 $b$ 上任取一个不同于 $A$ 和 $B$ 的点 $P$，作直线 $PA$ 和 $PB$，分别交圆 $a$ 于 $M$ 和 $N$. 在圆 $b$ 上再任取另一点 $Q$，作直线 $QA$ 和 $QB$，分别交圆 $a$ 于 $K$ 和 $L$. 作直线 $MK$ 和 $LN$，设其交点为 $X$. 作直线 $MN$ 和 $KL$，设其交点为 $Y$，作直线 $XY$，则它必过圆 $a$ 的圆心. 类似地再作一条通过圆 $a$ 的圆心的直线，与 $XY$ 交于点 $O_1$，则 $O_1$ 就是圆 $a$ 的圆心. 仿此可只用直尺作出圆 $b$ 的圆心.
+
+\zxswfig{0.38}{tikz/dig_p036_002}{图 4.7}
+
+波兰数学家史坦因豪斯写的著名通俗读物《数学万花镜》中，记载了这个不用圆规的作图方法，但是没有给出证明. 根据例 2 的分析过程，读者不难自己补出证明.
+
+\textbf{[例 3]}\quad 为了使圆外切四边形能够内接于另一个圆，必须且只须联结相对切点的两线互相垂直.
+
+\textbf{分析}\quad 本题归结为求圆外切四边形对角互补的条件，可试将一双对角转移到圆内，以便讨论.
+
+\textbf{证明}\quad 如图 4.8，设四边形 $ABCD$ 外切于圆 $O$，各边切点顺次为 $E, F, G, H$；$EG$ 与 $FH$ 交于点 $P$. 连 $OE, OF, OG, OH$. 于是 $OE \perp AB$，$OF \perp BC$. 因而 $O, E, F, B$ 四点共圆，由此 $\angle EOF = 180^\circ - \angle B$. 类似地得到 $\angle GOH = 180^\circ - \angle D$. 所以
+\[ \angle EOF + \angle GOH = 360^\circ - (\angle B + \angle D). \]
+
+\zxswfig{0.3}{tikz/dig_p037_001}{图 4.8}
+
+再连 $EH$，又有
+\begin{align*}
+\angle EPF &= \angle EHF + \angle HEG \\
+&= \frac{1}{2}\angle EOF + \frac{1}{2}\angle GOH,
+\end{align*}
+以上式代入，立刻得到
+\[ \angle EPF = 180^\circ - \frac{1}{2}(\angle B + \angle D). \]
+由此推出，当且仅当 $\angle EPF = 90^\circ$ 时，$\angle B + \angle D = 180^\circ$，即四边形 $ABCD$ 内接于圆，证完.
+
+这个例子很有用处. 我们知道，平常做几何题时，如果问题中有一个四边形内接于圆又外切于另一个圆，这个问题的图形就很难画. 例 3 提供了一种简便方法，只要在一个圆中任意作两条互相垂直的弦，再过它们的端点作切线，这些切线所成的四边形不但外切于圆，而且一定还内接于一个圆.
+
+\textbf{[例 4]}\quad 在圆 $O$ 中，通过 $BC$ 弦的中点 $A$ 任作二弦 $PQ, RS$. 设 $PS$ 及 $RQ$ 分别交 $BC$ 于 $M$ 及 $N$，则 $AM = AN$.
+
+\textbf{分析}\quad $A$ 点是弦 $BC$ 的中点，又应该是线段 $MN$ 的中点，所以线段 $AM$ 和 $AN$ 应该关于直线 $OA$ 对称. 可尝试作 $S$ 关于直线 $OA$ 的对称点 $K$，证明 $\triangle SAM$ 与 $\triangle KAN$ 全等（图 4.9）.
+
+\zxswfig{0.29}{tikz/dig_p038_001}{图 4.9}
+
+\textbf{证明}\quad 连直线 $AO$，作 $SK \perp AO$，交圆周于 $K$，则点 $S$ 和 $K$ 关于直线 $AO$ 对称，因而
+\[ AS = AK. \tag{1} \]
+又因 $A$ 是 $BC$ 弦的中点，所以 $OA \perp BC$，由此 $BC \parallel SK$，并且
+\[ \angle SAM = \angle KAN,\quad \text{（对称）} \tag{2} \]
+\[ \angle RSK = \angle SAM.\quad \text{（内错角）} \tag{3} \]
+但 $R, S, K, Q$ 四点共圆，所以
+\[ \angle RSK + \angle RQK = 180^\circ. \]
+以 (3) 式和 (2) 式代入，得
+\[ \angle KAN + \angle KQN = 180^\circ, \]
+所以 $K, Q, N, A$ 四点共圆，由此得到
+\[ \angle AKN = \angle AQN = \angle PSR, \]
+结合 (1) 式和 (2) 式，便知 $\triangle SAM \cong \triangle KAN$，所以最后得到
+\[ AM = AN. \]
+
+本例是初等几何中一个较困难的题目，虽然用了对称和角的滑动（四点共圆），思路仍比较曲折. 第九节中将利用中心射影给出一种简单证法.

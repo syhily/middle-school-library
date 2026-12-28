@@ -1,0 +1,158 @@
+\zxswsec{附录\quad 关于连分数的几个基本命题的证明}
+
+\zxswsub{1. 把正实数 $\alpha$ 展成连分数的一般方法}
+
+我们用递推法定义 $a_{0}$，$a_{1}$，$a_{2}$，…，$a_{n}$，…首先令
+\[\alpha_{0}=\alpha,\quad a_{0}=[\alpha_{0}]. \tag{1}\]
+（这里 $[\alpha_{0}]$ 表示 $\alpha_{0}$ 的整数部分。即不超过 $\alpha_{0}$ 的最大整数。）
+
+若已有了 $\alpha_{k}$ 和 $a_{k}=[\alpha_{k}]$，$\alpha_{k}\neq a_{k}$，则定义
+\[\alpha_{k+1}=\frac{1}{\alpha_{k}-a_{k}},\quad a_{k+1}=[\alpha_{k+1}]. \tag{2}\]
+显然永远有 $\alpha_{k+1}>1$，$(k=0,1,2,\cdots)$
+
+如果 $\alpha_{n}=a_{n}$，那么过程终止。$[a_{0},a_{1},a_{2},\cdots,a_{n}]$ 就是 $\alpha$ 的连分数。注意，这时，由 $0<\alpha_{n-1}-a_{n-1}<1$，则 $a_{n}\geqslant 2$。
+
+如果恒有 $\alpha_{k}>a_{k}$，那么得到无穷连分数
+\[[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots],\]
+
+\zxswsub{2. 根据定义 (2) 可得}
+\[\alpha_{n}=a_{n}+\frac{1}{\alpha_{n+1}}. \tag{3}\]
+在 (3) 式中取 $n=0,1,2,\cdots$ 可得
+\[\alpha_{0}=a_{0}+\frac{1}{\alpha_{1}},\quad \alpha_{1}=a_{1}+\frac{1}{\alpha_{2}},\ \cdots,\ \alpha_{m-1}=a_{m-1}+\frac{1}{\alpha_{m}}. \tag{4}\]
+由 (4) 式可得
+\[\alpha_{0}=a_{0}+\cfrac{1}{a_{1}+\cfrac{1}{a_{2}+\cfrac{1}{\ddots\quad a_{m-1}+\cfrac{1}{\alpha_{m}}}}}. \tag{5}\]
+由 (5) 式可见，若某个 $\alpha_{m}$ 为整数，则 $\alpha_{0}$ 为有理数。
+
+反过来，如果 $\alpha_{0}$ 是有理数，$\alpha_{0}=\dfrac{B_{0}}{A_{0}}$ 为既约分数，显然 $\alpha_{1},\alpha_{2},\cdots,\alpha_{n}$ 都是有理数。设 $\alpha_{k}=\dfrac{B_{k}}{A_{k}}$。由于 $k=1,2,3,\cdots$ 时，有 $\alpha_{k}>1$，故 $B_{k}>A_{k}$。若 $\alpha_{k}$ 不是整数，则有正整数 $R_{k}<A_{k}$，使
+\[\alpha_{k}=a_{k}+\frac{R_{k}}{A_{k}},\]
+由 (3) 式得
+\[\alpha_{k+1}=\frac{A_{k}}{R_{k}}=\frac{B_{k+1}}{A_{k+1}}. \tag{6}\]
+可见 $A_{k+1}\leqslant R_{k}<A_{k}$。这样到某一步会有 $A_{k}=1$，$\alpha_{k}$ 为整数，即 $\alpha_{0}$ 可展成有限连分数。至此，第 40 页命题 9 得到了证明。
+
+\zxswsub{3. 近似分数的递推公式及其推论}
+
+设 $[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots]$ 是有穷或无穷的连分数，则既约分数
+\[\frac{p_{k}}{q_{k}}=[a_{0},a_{1},\cdots,a_{k}],\quad(p_{0}=a_{0},\ q_{0}=1) \tag{7}\]
+叫做 $[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots]$ 的第 $k$ 个近似分数。
+
+对 $k\geqslant 2$，有递推公式
+\[\zxswcases{$p_{k}$ & $=a_{k}p_{k-1}+p_{k-2},$\\$q_{k}$ & $=a_{k}q_{k-1}+q_{k-2}.$} \tag{8}\]
+
+我们对 $k$ 用数学归纳来证明 (8)。当 $k=2$，(8) 式可以直接验证。设当 $k<n$ 时 (8) 成立。考虑连分数 $[a_{1},a_{2},\cdots,a_{n}]$，并且用
+\[\frac{u_{r}}{v_{r}}=[a_{1},a_{2},\cdots,a_{r+1}] \tag{9}\]
+表示它的第 $r$ 个近似分数。由于
+\[[a_{0},a_{1},\cdots,a_{n}]=a_{0}+\frac{1}{[a_{1},a_{2},\cdots,a_{n}]}, \tag{10}\]
+所以得（注意：由 $u_{n-1}$ 与 $v_{n-1}$ 互质，可知 $p_{n}$ 与 $q_{n}$ 互质）
+\[\zxswcases{$p_{n}$ & $=a_{0}u_{n-1}+v_{n-1},$\\$q_{n}$ & $=u_{n-1}.$} \tag{11}\]
+又按照归纳法的假设
+\[\zxswcases{$u_{n-1}$ & $=a_{n}u_{n-2}+u_{n-3},$\\$v_{n-1}$ & $=a_{n}v_{n-2}+v_{n-3}.$} \tag{12}\]
+（注意！这里是 $a_{n}$ 而不是 $a_{n-1}$，因为 $[a_{1},a_{2},\cdots,a_{n}]$ 是从 $a_{1}$ 开始的。）再应用公式 (11) 可得
+\[\begin{cases}
+\begin{aligned}
+p_{n}&=a_{0}(a_{n}u_{n-2}+u_{n-3})+(a_{n}v_{n-2}+v_{n-3})\\
+&=a_{n}(a_{0}u_{n-2}+v_{n-2})+(a_{0}u_{n-3}+v_{n-3})\\
+&=a_{n}p_{n-1}+p_{n-2},
+\end{aligned}\\
+q_{n}=a_{n}u_{n-2}+u_{n-3}=a_{n}q_{n-1}+q_{n-2}.
+\end{cases} \tag{13}\]
+于是 (8) 式得证。
+
+公式 (8) 是连分数的一个很重要的基本性质。如果约定 $p_{-1}=1$，$q_{-1}=0$，则 (8) 式对 $k=1$ 也成立。从公式 (8) 可得
+
+\textbf{推论 1}\quad (i) $p_{k}\geqslant p_{k-1}$，$q_{k}\geqslant q_{k-1}$，且当 $k>2$ 时等式成立。
+
+(ii) $p_{k}\geqslant 2p_{k-2}$，$q_{k}\geqslant 2q_{k-2}$，故 $q_{k}\geqslant(\sqrt{2})^{k-1}$。$(k\geqslant 2)$
+
+\textbf{推论 2}\quad 对一切 $k\geqslant 0$ 有
+\[q_{k}p_{k-1}-p_{k}q_{k-1}=(-1)^{k}. \tag{14}\]
+
+\textbf{推论 3}\quad 对一切 $k\geqslant 1$ 有
+\[q_{k}p_{k-2}-p_{k}q_{k-2}=(-1)^{k-1}a_{k}. \tag{15}\]
+
+推论 1 (i) 可由 (8) 式直接看出成立。现在来证明推论 1 (ii)。
+
+由推论 1 (i) 知，当 $k\geqslant 2$ 时，$q_{k}\geqslant q_{k-1}$，又因为
+\[q_{k}=a_{k}q_{k-1}+q_{k-2}\geqslant q_{k-1}+q_{k-2}\geqslant 2q_{k-2}.\]
+所以 $q_{2k}\geqslant 2q_{2k-2}\geqslant 2\cdot 2q_{2k-4}\geqslant\cdots\geqslant 2^{k}q_{0}=2^{k}$；
+\[q_{2k+1}\geqslant 2q_{2k-1}\geqslant\cdots\geqslant 2^{k}q_{1}\geqslant 2^{k}.\]
+因此 $q_{k}\geqslant 2^{\frac{k-1}{2}}=(\sqrt{2})^{k-1}$。
+
+推论 2 的证明可这样完成：将 (8) 中两式分别乘以 $q_{k-1}$ 和 $p_{k-1}$，再由第二式减去第一式，得
+\[q_{k}p_{k-1}-p_{k}q_{k-1}=-(q_{k-1}p_{k-2}-p_{k-1}q_{k-2}).\]
+又因
+\[q_{0}p_{-1}-p_{0}q_{-1}=1,\]
+故 (14) 式对一切 $k\geqslant 0$ 成立。
+
+推论 3 的证明方法与证明推论 2 的方法相类似：将 (8) 式中两式分别乘以 $q_{k-2}$ 和 $p_{k-2}$，从第二式减去第一式，再用推论 2 即得 (15) 式。
+
+由推论 2 得，对一切 $k\geqslant 1$，有
+\[\frac{p_{k-1}}{q_{k-1}}-\frac{p_{k}}{q_{k}}=\frac{(-1)^{k}}{q_{k}q_{k-1}}, \tag{16}\]
+由推论 3，得
+\[\frac{p_{k-2}}{q_{k-2}}-\frac{p_{k}}{q_{k}}=\frac{(-1)^{k-1}a_{k}}{q_{k}q_{k-2}}, \tag{17}\]
+于是有
+
+\textbf{推论 4}\quad 当 $k$ 增大时，$\dfrac{p_{2k}}{q_{2k}}$ 是递增序列，$\dfrac{p_{2k+1}}{q_{2k+1}}$ 是递减序列。而且任一个奇数阶近似分数 $\dfrac{p_{2l+1}}{q_{2l+1}}$ 大于任一个偶数阶的近似分数 $\dfrac{p_{2k}}{q_{2k}}$。
+
+推论 4 的前一论断由 (17) 式给出。另一方面，由 (16) 式可知 $\dfrac{p_{2k-1}}{q_{2k-1}}>\dfrac{p_{2k}}{q_{2k}}$，再由 $\dfrac{p_{2k}}{q_{2k}}$ 的递增性及 $\dfrac{p_{2k-1}}{q_{2k-1}}$ 的递减性，就可知它的后一论断成立。
+
+根据本书第八节所介绍的数列极限的基本定理递增（减）有界数列必有极限，以及推论 4，可知两个数列 $\left\{\dfrac{p_{2k}}{q_{2k}}\right\}$、$\left\{\dfrac{p_{2k+1}}{q_{2k+1}}\right\}$ 都有确定的极限。由 (16) 式，以及推论 1 之 (ii)，可知 $q_{k}\to+\infty(k\to+\infty)$，故
+\[\left|\frac{p_{2k}}{q_{2k}}-\frac{p_{2k+1}}{q_{2k+1}}\right|=\frac{1}{q_{2k}q_{2k+1}}\to 0.\quad(k\to+\infty) \tag{18}\]
+这说明两个数列趋于同一个极限 $\beta$。$\beta$ 叫做此连分数的值。
+
+但是，$\beta$ 的连分式是否就是 $[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots]$ 呢？
+
+\zxswsub{4. 正数 $\alpha$ 的连分数的值 $\beta=\alpha$}
+
+在 1 中，我们给出了把 $\alpha>0$ 展开成连分式的方法，并指出：若 $\alpha$ 是有理数，其连分式是有限的，且其值正是 $\alpha$。又知若 $\alpha$ 是无理数，其连分式必为无限的。设它是
+\[[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots]\]
+在 3 中又证明了这个连分式的渐近分式 $\dfrac{p_{k}}{q_{k}}$，当 $k\to+\infty$ 时有确定的极限 $\beta$。这个 $\beta$ 是否正是原来的那个 $\alpha$？
+
+为了回答这个问题，需要一个
+
+\textbf{定理}\quad 若 $\alpha$ 可展开为连分数 $[a_{0},a_{1},a_{2},\cdots,a_{n},\cdots]$，则对任意 $k$，$\alpha$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间。反之，若对任意 $k$，$\alpha$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，则 $\alpha$ 可展开为连分数 $[a_{0},a_{1},a_{2},\cdots,a_{n};\cdots]$。这里 $\dfrac{p_{k}}{q_{k}}=[a_{0},a_{1},a_{2},\cdots,a_{k}]$ 是第 $k$ 个近似分数。
+
+\textbf{证明}\quad 先证前一个论断。对 $k$ 行数学归纳。若 $k=0$，显然有
+\[\alpha>[\alpha]=a_{0}=\frac{p_{0}}{q_{0}},\]
+另一方面，有
+\[\alpha=a_{0}+\frac{1}{\alpha_{1}}=a_{0}+\frac{1}{a_{1}+(\alpha_{1}-a_{1})}<a_{0}+\frac{1}{a_{1}}=\frac{p_{1}}{q_{1}}.\]
+故论断对 $k=0$ 成立。若论断对 $k<n$ 成立，由于 $\alpha_{1}$ 的连分数展式为 $[a_{1},a_{2},\cdots,a_{n},\cdots]$，故 $\alpha_{1}$ 在 $[a_{1},a_{2},\cdots,a_{n}]$ 和 $[a_{1},a_{2},\cdots,a_{n+1}]$ 之间，于是 $\alpha=a_{0}+\dfrac{1}{\alpha_{1}}$ 在
+\[\frac{p_{n}}{q_{n}}=a_{0}+\frac{1}{[a_{1},a_{2},\cdots,a_{n}]}\]
+和
+\[\frac{p_{n+1}}{q_{n+1}}=a_{0}+\frac{1}{[a_{1},a_{2},\cdots,a_{n+1}]}\]
+之间，由数学归纳法，前一论断得证。
+
+现在来证后一论断。设对任意的 $k\geqslant 0$，$\alpha$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，经证 $\alpha$ 的第 $n$ 个近似分数为 $[a_{0},a_{1},a_{2},\cdots,a_{n}]$。对 $n$ 行数学归纳。$n=0$，结论显然成立。设论断对 $n<m$ 成立。由于
+\[\alpha=a_{0}+\frac{1}{\alpha_{1}},\quad[a_{0},a_{1},\cdots,a_{k}]=a_{0}+\frac{1}{[a_{1},a_{2},\cdots,a_{k}]},\]
+由 $\alpha$ 在 $[a_{0},a_{1},\allowbreak\cdots,a_{k}]$ 和 $[a_{0},a_{1},\allowbreak\cdots,a_{k+1}]$ 之间，可知 $\alpha_{1}$ 在 $[a_{1},a_{2},\allowbreak\cdots,a_{k}]$ 和 $[a_{1},a_{2},\allowbreak\cdots,a_{k+1}]$ 之间。由归纳前提可知 $\alpha_{1}$ 的第 $m-1$ 个近似分数为 $[a_{1},a_{2},\cdots,a_{m}]$，故 $\alpha$ 的第 $m$ 个近似分数为
+\[a_{0}+[a_{1},a_{2},\cdots,a_{m}]^{-1}=[a_{0},a_{1},\cdots,a_{m}].\]
+由数学归纳法，后一论断也得证。定理证毕。
+
+由此定理可知，任意无理数 $\alpha>0$ 可展成这样的无限连分数 $[a_{0},a_{1},\cdots,a_{n},\cdots]$，其近似分数 $\dfrac{p_{k}}{q_{k}}\to\alpha(k\to+\infty)$。反过来，任意无限连分数 $[a_{0},a_{1},\cdots,a_{n},\cdots]$，其近似分数 $\dfrac{p_{k}}{q_{k}}$ 的极限 $\beta$ 的连分数展式正是 $[a_{0},a_{1},\cdots,a_{n},\cdots]$。这就证明了第 40 页的命题 10。
+
+最后，让我们来完成第 40 页的命题 11 的证明。
+
+设 $\alpha$ 展开成连分数后，第 $k$ 个近似分数是 $\dfrac{p_{k}}{q_{k}}$，由上面这个定理，$\alpha$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，故
+\[\left|\alpha-\frac{p_{k}}{q_{k}}\right|\leqslant\left|\frac{p_{k+1}}{q_{k+1}}-\frac{p_{k}}{q_{k}}\right|=\frac{1}{q_{k}q_{k+1}}. \tag{19}\]
+此即命题 11 中的 (23)。
+
+剩下的是证明：若分数 $\dfrac{p}{q}$ 的分母 $q\leqslant q_{k}$，则必有
+\[\left|\alpha-\frac{p_{k}}{q_{k}}\right|\leqslant\left|\alpha-\frac{p}{q}\right|, \tag{20}\]
+等式仅当 $\dfrac{p}{q}=\dfrac{p_{k}}{q_{k}}$ 或 $k=1$，$\alpha=a_{0}+\dfrac{1}{2}$ 时成立。事实上，若 $\dfrac{p}{q}$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，则有
+\[\frac{|pq_{k}-qp_{k}|}{qq_{k}}=\left|\frac{p}{q}-\frac{p_{k}}{q_{k}}\right|\leqslant\left|\frac{p_{k}}{q_{k}}-\frac{p_{k+1}}{q_{k+1}}\right|=\frac{1}{q_{k}q_{k+1}}. \tag{21}\]
+
+由 $q\leqslant q_{k}<q_{k+1}$ 推知 $|pq_{k}-qp_{k}|=0$，即
+\[\frac{p}{q}=\frac{p_{k}}{q_{k}}.\]
+若 $\dfrac{p_{k}}{q_{k}}$ 在 $\dfrac{p}{q}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，因 $\alpha$ 在 $\dfrac{p_{k}}{q_{k}}$ 和 $\dfrac{p_{k+1}}{q_{k+1}}$ 之间，(20) 式显然成立。等式显然仅当 $\dfrac{p}{q}=\dfrac{p_{k}}{q_{k}}$ 时成立。
+
+最后，若 $\dfrac{p_{k+1}}{q_{k+1}}$ 在 $\dfrac{p}{q}$ 和 $\dfrac{p_{k}}{q_{k}}$ 之间，则当 (20) 不成立时，有
+\[\begin{aligned}
+\frac{1}{q_{k}q_{k+1}}&=\left|\frac{p_{k}}{q_{k}}-\frac{p_{k+1}}{q_{k+1}}\right|\geqslant\left|\frac{p_{k}}{q_{k}}-\alpha\right|\\
+&\geqslant\left|\alpha-\frac{p}{q}\right|\geqslant\left|\frac{p}{q}-\frac{p_{k+1}}{q_{k+1}}\right|=\frac{|pq_{k+1}-qp_{k+1}|}{qq_{k+1}}.
+\end{aligned}\]
+由于 $q\leqslant q_{k}$，不可能有 $\dfrac{p}{q}=\dfrac{p_{k+1}}{q_{k+1}}$，故 $|pq_{k+1}-qp_{k+1}|\geqslant 1$。于是，上列不等式只有在所有 $\geqslant$ 号都取等号时成立。于是
+\[q=q_{k},\]
+且 $\alpha=\dfrac{p_{k+1}}{q_{k+1}}$，且又有
+\[\frac{p_{k}}{q_{k}}-\frac{p_{k+1}}{q_{k+1}}=\frac{p_{k+1}}{q_{k+1}}-\frac{p}{q_{k}}, \tag{22}\]
+即
+\[\frac{p_{k}+p}{q_{k}}=\frac{2p_{k+1}}{q_{k+1}}, \tag{23}\]
+于是 $(p_{k}+p)=\dfrac{2p_{k+1}q_{k}}{q_{k+1}}$。因为 $|q_{k}p_{k+1}-p_{k}q_{k+1}|=1$，所以 $q_{k+1}$ 与 $p_{k+1}q_{k}$ 互质，于是 $q_{k+1}$ 整除 $2$，这只有 $q_{k}=1$，$q_{k+1}=2$。注意到 $\alpha=\dfrac{p_{k+1}}{q_{k+1}}$，所以 $\alpha=\dfrac{p_{k+1}}{2}$，$p_{k+1}$ 为奇数，$k=0$。命题 11 证毕。

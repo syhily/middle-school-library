@@ -1,0 +1,79 @@
+\zxswsec{23. 白宫主人的轶事}
+
+美国的一位近代史专家，在整理历届白宫主人的档案时，偶然发现了下面一段奇怪的记录：
+
+\begin{center}
+\begin{tabular}{ccccc}
+\texttt{SHEAE} & \texttt{OCICE} & \texttt{ERBNH} & \texttt{VOLER} & \texttt{ADROW}\\
+\texttt{GETAD} & \texttt{RCPRR} & \texttt{RPSAF} & \texttt{YIOTA} & \texttt{DWFAE}\\
+\texttt{TIFII} & \texttt{RYAUT} & \texttt{IRNEN} & \texttt{GREEA} & \texttt{HDIOD}\\
+\texttt{LKNRS} & \texttt{HNRIO} & \texttt{DEEUD} & \texttt{RENOW} & \texttt{SMHN}
+\end{tabular}
+\end{center}
+
+看到这种五字一组，不可读通的文字，这位专家马上知道它是“货真价实”的密码了。但那一年美国国内外都未发生过重大事件。历史学家情知这不会有什么大事，但由于解不开这个疑谜，心中始终放不下来。
+
+有一天他遇见了一位多年不见的朋友，是位在一所大学里教概率论的教授。历史学家给他看了这份纪录。教授花了一些时间进行分析研究，先是统计，然后又进行相当繁复的计算。然后笑道：“据我看来，这是一种相当简单的密码，它不是属于代换型，而是组合型的。”他恐怕老朋友听不懂，又解释说，在这份密码里，各个英文字母的出现概率，同通常英文字母的理论出现概率（在第25节“范诺的巧思”中有附表，可参看）基本上是一致的，所以密码里出现的字母，就是它们的“本来面目”，而不是“替身”；只是字母与字母之间的连接不按照通常的顺序，而是按照一种特定的顺序而已。这份密码共有19组，每组5个字母，再加上最后4个字母，一共是$5\times19+4=99$个字母。而99是一个合数，它可以分解为$99=3\times33=9\times11=11\times9$。但是$3\times33$的这种分解，看来似乎不像。经过测算与探索，教授排出了下列表格：
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|ccccccccccc}
+\hline\hline
+ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11\\
+\hline
+1 & S & E & E & T & P & D & I & E & I & N & R\\
+2 & H & E & R & A & S & W & R & N & O & R & E\\
+3 & E & R & A & D & A & F & Y & G & D & I & N\\
+4 & A & B & D & R & F & A & A & R & L & O & O\\
+5 & E & N & R & C & Y & E & U & E & K & D & W\\
+6 & O & H & O & P & I & T & T & E & N & E & S\\
+7 & C & V & W & R & O & I & I & A & R & E & M\\
+8 & I & O & G & R & T & F & R & H & S & U & H\\
+9 & C & L & E & R & A & I & N & D & H & D & N\\
+\hline\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+他笑咪咪地说道：“按照 $5\to11\to8\to1\to9\to6\to2\to10\to4\to3\to7$ 的次序来衔接每一行的字母，这一行读完之后，再按同样的次序读第二行。如法泡制，直到读完。当然，把单词与单词分开，某些字母要用大写，我是毫不怀疑你有此能力的。”
+
+破译后的信息是：
+
+\begin{center}
+\textit{\zxswerrata{Presilent}{原文如此，应为 President} Eisenhower arranged \zxswerrata{Fridcy}{原文如此，应为 Friday} for a laborday cruise on the Potomac River with his four grandchildren.}
+\end{center}
+
+（艾森豪威尔总统安排星期五作为工作日的休息，与他的四个孙儿女到波多马克河上游览。）
+
+历史学家于是恍然大悟，这位总统在日理万几之暇，真是雅兴不浅哩！
+
+由于西方文字都是由字母组成的，每个字母都是独立部件，而且个数又不多，所以这种组合式密码在历史上是比较常见的。汉字就不一样，一般地说，不能把它们拆得很零碎（拆到点、横、直、撇、捺等基本笔划，虽然似乎很彻底，但重新组成字就非常困难），而只能拆成较大的“零件”，例如把“张”分割为“弓”、“长”，“鸿”割裂成“江”、“鸟”等等。用这样的方式编成密码，就容易被人识破。
+
+据说清朝末年有位秀才，曾经编造过一个密码，其内容是关于民间盛传清朝皇室的一件秘闻的。密文如下（为了便于读者理解，下面有的地方已改用简化部首）：
+
+\begin{center}
+\begin{tabular}{ccccc@{\qquad}ccccc}
+台 & 亥 & 口 & 隹 & 麦 & 欮 & 回 & 非 & 莫 & 女\\
+言 & 阝 & 阝 & 门 & 小 & 扌 & 页 & 贵 & 彐 & 心\\
+土 & 口 & 兑 & 余 & 氵 & 骨 & 禾 & 又 & 川 & 辶\\
+小 & 巩 & & & & & & & &
+\end{tabular}
+\end{center}
+
+局外人一看，真是莫名其妙。但你若把这32个零部件排成一张 $8\times4$ 的长方形表格：
+
+\begin{zxswsmalltable}
+\begin{tabular}{cccccccc}
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\
+\toprule
+台 & 麦 & 莫 & 阝 & 页 & 土 & 氵 & 川\\
+亥 & 欮 & 女 & 门 & 贵 & 口 & 骨 & 辶\\
+口 & 回 & 言 & 小 & 彐 & 兑 & 禾 & 小\\
+隹 & 非 & 阝 & 扌 & 心 & 余 & 又 & 巩\\
+\bottomrule
+\end{tabular}
+\end{zxswsmalltable}
+
+再按照 $8\to5\to7\to1\to4\to2\to3\to6$ 这个密钥（看来这位秀才很有一点数学头脑，因为前面六个数字正好就是 $\frac{6}{7}$ 化成小数时的循环节；而余下的3，6两个数字按照自然顺序排列）重新组合成汉字，于是你就能识破天机：
+
+“顺治陵墓遗骸阙如当和尚说恐难排除。”
+
+原来，民间传说，清世祖顺治皇帝爱新觉罗·福临年纪轻轻就看破红尘，到五台山出家做和尚去了。这事真伪难辨，有待于历史学家与考古学家来鉴定了。但这位秀才的杰作却是难能可贵的！

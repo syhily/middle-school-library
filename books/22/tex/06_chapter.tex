@@ -1,0 +1,168 @@
+\zxswsec{六\quad “题”与“解”}
+
+数学里，有时候出题容易解题难。凡事问一个为什么，有时候要回答出来确不容易。但也有时候，出题困难解题易。题目本身就包括了解题的方法，难不难在解，而难在怎样想出这个题目来。最显著的是用归纳法来证明一些代数恒等式。这时，难不难在应用归纳法来证明，而难在怎样想出这些恒等式来。本书开始时所举的例子，就是：人家怎样想出
+\[ \begin{aligned}
+1^{3}+2^{3}+\cdots\cdots+n^{3} &= \left[\frac{1}{2}n(n+1)\right]^{2} \\
+&= (1+2+3+\cdots\cdots+n)^{2}
+\end{aligned} \]
+来的？
+
+一般地说：求证一个形如
+
+\[ a_{1}+\cdots\cdots+a_{n}=S_{n} \tag{1} \]
+的恒等式，本身就建议我们求证“$a_{n+1}+S_{n}=S_{n+1}$”或者“$S_{n+1}-S_{n}=a_{n+1}$”。而一般讲来由“$a$”求“$S$”较难，由“$S$”求“$a$”较易。并且如果证明了
+\[ S_{n+1}-S_{n}=a_{n+1}, \]
+我们还可以把级数 (1) 写成
+\[ \begin{aligned}
+&a_{1}+a_{2}+\cdots\cdots+a_{n} \\
+&\quad =S_{1}+(S_{2}-S_{1})+(S_{3}-S_{2})+\cdots\cdots+(S_{n}-S_{n-1}) \\
+&\quad =S_{n}.
+\end{aligned} \]
+交叉消去即得所求。（注意：上面这个等式的成立也要用归纳法加以证明才合乎严格要求。）
+
+下面我们举些例子：
+
+\textbf{例 1}\quad 求证：
+\[ \begin{aligned}
+&4\cdot 7\cdot 10+7\cdot 10\cdot 13+10\cdot 13\cdot 16+\cdots\cdots \\
+&\quad +(3n+1)(3n+4)(3n+7) \\
+&\quad =\frac{1}{12}[(3n+1)(3n+4)(3n+7)(3n+10) \\
+&\quad \quad -1\cdot 4\cdot 7\cdot 10].\quad (n\geq 1)
+\end{aligned} \]
+
+看了这个公式，就可以知道：一定会有 $a_{n}=S_{n}-S_{n-1}$，也就是
+\[ \begin{aligned}
+&\frac{1}{12}[(3n+1)(3n+4)(3n+7)(3n+10) \\
+&\quad \quad -(3n-2)(3n+1)(3n+4)(3n+7)] \\
+&\quad =(3n+1)(3n+4)(3n+7).
+\end{aligned} \]
+
+一算真对。我们就可以用交叉消去法（或者归纳法）来证明这个公式了。
+
+\textbf{例 2}\quad 求证：
+\[ \begin{aligned}
+&\frac{1}{3\cdot 7\cdot 11}+\frac{1}{7\cdot 11\cdot 15}+\frac{1}{11\cdot 15\cdot 19}+\cdots\cdots \\
+&\quad +\frac{1}{(4n-1)(4n+3)(4n+7)} \\
+&\quad =\frac{1}{8}\left(\frac{1}{3\cdot 7}-\frac{1}{(4n+3)(4n+7)}\right).\quad (n\geq 1)
+\end{aligned} \]
+
+这个恒等式可以由
+\[ \begin{aligned}
+&\frac{1}{8}\left[\frac{1}{(4n-1)(4n+3)}-\frac{1}{(4n+3)(4n+7)}\right] \\
+&\quad =\frac{1}{(4n-1)(4n+3)(4n+7)}
+\end{aligned} \]
+推出。
+
+\textbf{例 3}\quad 求证：
+\[ \begin{aligned}
+&\sin x+\sin 2x+\cdots\cdots+\sin nx \\
+&\quad =\frac{\sin\frac{1}{2}(n+1)x\sin\frac{1}{2}nx}{\sin\frac{1}{2}x}.\quad (n\geq 1)
+\end{aligned} \]
+
+从这个恒等式可以得到启发：
+\[ \begin{aligned}
+&\frac{\left[\sin\frac{1}{2}(n+1)x\sin\frac{1}{2}nx-\sin\frac{1}{2}nx\sin\frac{1}{2}(n-1)x\right]}{\sin\frac{1}{2}x} \\
+&\quad =\frac{\sin\frac{1}{2}nx\left[\sin\frac{1}{2}(n+1)x-\sin\frac{1}{2}(n-1)x\right]}{\sin\frac{1}{2}x} \\
+&\quad =2\sin\frac{1}{2}nx\cos\frac{1}{2}nx=\sin nx.
+\end{aligned} \]
+
+反过来，可以用这个等式来证明原来的恒等式。
+
+用同样的方法，我们可以处理以下的题目：
+
+\textbf{例 4}\quad 求证：
+\[ \begin{aligned}
+&\frac{1}{2}+\cos x+\cos 2x+\cdots\cdots+\cos nx \\
+&\quad =\frac{\sin\left(n+\frac{1}{2}\right)x}{2\sin\frac{1}{2}x}.\quad (n\geq 0)
+\end{aligned} \]
+
+\textbf{例 5}\quad 求证：
+\[ \begin{aligned}
+&\frac{1}{2}\tg\frac{x}{2}+\frac{1}{2^{2}}\tg\frac{x}{2^{2}}+\cdots\cdots+\frac{1}{2^{n}}\tg\frac{x}{2^{n}} \\
+&\quad =\frac{1}{2^{n}}\ctg\frac{x}{2^{n}}-\ctg x.\quad (n\geq 1)
+\end{aligned} \]
+（这里，$x$ 不等于 $\pi$ 的整数倍）
+
+\textbf{例 6}\quad 求证：
+\[ \begin{aligned}
+&\cos\alpha\cos 2\alpha\cos 4\alpha\cdots\cdots\cos 2^{n}\alpha \\
+&\quad =\frac{\sin 2^{n+1}\alpha}{2^{n+1}\sin\alpha}.\quad (n\geq 0)
+\end{aligned} \]
+
+这些例题的真困难不是在于既得公式之后去寻求它们的证明，而是在于这批恒等式是怎样获得的。
+
+我国古代堆垛术所得出的一些公式，也都属于这一类。
+
+\textbf{例 7}\quad 求证：当 $n\geq 1$ 的时候，
+\[ \begin{aligned}
+&1+(1+9)+(1+9+25)+\cdots\cdots \\
+&\quad +[1^{2}+3^{2}+5^{2}+\cdots\cdots+(2n-1)^{2}] \\
+&\quad =\frac{1}{3}\left[n^{2}(n+1)^{2}-\frac{1}{2}n(n+1)\right]\footnotemark.
+\end{aligned} \]
+\footnotetext{陈世仁（1676—1722）。}
+
+以下五题采自元朱世杰：算学启蒙（1299），四元玉鉴（1303）。
+
+\textbf{例 8}\quad
+\[ \begin{aligned}
+&a+2(a+b)+3(a+2b)+\cdots\cdots+n[a+(n-1)b] \\
+&\quad =\frac{1}{6}n(n+1)[2bn+(3a-2b)].\quad (n\geq 1)
+\end{aligned} \]
+
+\textbf{例 9}\quad
+\[ \begin{aligned}
+&[a+(n-1)b]+2[a+(n-2)b]+\cdots\cdots \\
+&\quad +(n-1)(a+b)+na \\
+&\quad =\frac{1}{6}n(n+1)[bn+(3a-b)].\quad (n\geq 1)
+\end{aligned} \]
+
+作为练习，读者可以试由例 8 直接推出例 9 来；试用两两相加两两相减找出例 8 例 9 的恒等式来。
+
+\textbf{例 10}\quad
+\[ \begin{aligned}
+&a+3(a+b)+6(a+2b)+\cdots\cdots \\
+&\quad +\frac{n}{2}(n+1)[a+(n-1)b] \\
+&\quad =\frac{1}{24}n(n+1)(n+2)[3bn+(4a-3b)].\quad (n\geq 1)
+\end{aligned} \]
+
+\textbf{例 11}\quad
+\[ \begin{aligned}
+&[a+(n-1)b]+3[a+(n-2)b]+\cdots\cdots \\
+&\quad +\frac{1}{2}n(n-1)(a+b)+\frac{1}{2}n(n+1)a \\
+&\quad =\frac{1}{24}n(n+1)(n+2)[bn+(4a-b)].\quad (n\geq 1)
+\end{aligned} \]
+
+\textbf{例 12}\quad 在级数
+\[ 1+3+7+12+19+27+37+48+61+\cdots\cdots \]
+里，如果 $a_{n}$ 是它的第 $n$ 项，那末
+\[ a_{2l}=3l^{2},\qquad a_{2l-1}=3l(l-1)+1. \]
+这里 $l$ 是大于或者等于 $1$ 的整数。求证：
+\[ \begin{aligned}
+S_{2l-1} &= \frac{1}{2}l(4l^{2}-3l+1); \\
+S_{2l} &= \frac{1}{2}l(4l^{2}+3l+1).
+\end{aligned} \]
+
+最后一题启发我们想到归纳法的另一“变着”：“翘翘板归纳法”——有两个命题 $A_{n}$、$B_{n}$，如果“$A_{1}$ 是正确的”，“假设 $A_{k}$ 是正确的，那末 $B_{k}$ 也是正确的”，“假设 $B_{k}$ 是正确的，那末 $A_{k+1}$ 也是正确的”，那末，对于任何自然数 $n$，命题 $A_{n}$、$B_{n}$ 都是正确的。
+
+这里命题 $A_{n}$ 是“$S_{2n-1}=\dfrac{1}{2}n(4n^{2}-3n+1)$”，而命题 $B_{n}$ 是“$S_{2n}=\dfrac{1}{2}n(4n^{2}+3n+1)$”。
+
+显而易见，$A_{1}$ 是正确的，即 $S_{1}=1$。
+
+假设 $S_{2k-1}=\dfrac{1}{2}k(4k^{2}-3k+1)$，那末
+\[ S_{2k}=\frac{1}{2}k(4k^{2}-3k+1)+3k^{2}=\frac{1}{2}k(4k^{2}+3k+1). \]
+
+这就是说，假设 $A_{k}$ 是正确的，那末 $B_{k}$ 也是正确的。
+
+又假设 $S_{2k}=\dfrac{1}{2}k(4k^{2}+3k+1)$，那末
+\[ \begin{aligned}
+S_{2k+1} &= \frac{1}{2}k(4k^{2}+3k+1)+3k(k+1)+1 \\
+&= \frac{1}{2}(k+1)[4(k+1)^{2}-3(k+1)+1].
+\end{aligned} \]
+
+也就是说，假设 $B_{k}$ 是正确的，那末 $A_{k+1}$ 也是正确的。
+
+因此，$A_{n}$、$B_{n}$ 对于任何自然数 $n$，都是正确的。
+
+这个题目是朱世杰研究圆锥垛积得出来的。但照上面这样写下来，就显得有些造作了。
+
+不仅出现过“翘翘板归纳法”，而且还出现过若干结论螺旋式上升的证明方法。例如：有 $5$ 个命题 $A_{n}$、$B_{n}$、$C_{n}$、$D_{n}$、$E_{n}$。现在知道 $A_{1}$ 是正确的，又 $A_{k}\to B_{k}$\footnote{我们用 $A_{k}\to B_{k}$ 表示“假设 $A_{k}$ 是正确的，那末 $B_{k}$ 也是正确的。”}，$B_{k}\to C_{k}$，$C_{k}\to D_{k}$，$D_{k}\to E_{k}$，并且 $E_{k}\to A_{k+1}$，这样，这五个命题就都是正确的。

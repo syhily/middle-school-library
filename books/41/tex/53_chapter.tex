@@ -1,0 +1,150 @@
+\zxswsec{欧拉的四面体问题}
+
+“以四面体的六条棱长表示它的体积.”
+
+欧拉提出这问题后，用向量代数的基本运算进行解决. 下面来看这问题的计算过程：
+
+假设四面体为 $OABC$，六条棱长分别为 $l$、$m$、$n$、$p$、$q$、$r$，四面体的底面为 $\triangle OAB$，面积为 $S$，四面体的体积为 $V$（图 2-87）.
+
+为了便于计算，把三个向量 $\overrightarrow{OA}$、$\overrightarrow{OB}$、$\overrightarrow{OC}$ 按右手系排列，即把 $\overrightarrow{OA}$ 看作右手的大姆指，$\overrightarrow{OB}$ 看作食指，$\overrightarrow{OC}$ 看作中指，则向量积 $\overrightarrow{OA}\times\overrightarrow{OB}$ 为
+
+\zxswfig{0.36}{tikz/dig_p280_001}{}
+
+\[
+\overrightarrow{OA}\times\overrightarrow{OB}=(p\cdot q\sin\theta)\cdot\vec{C}^{0},
+\]
+$\vec{C}^{0}$ 表示垂直于 $\overrightarrow{OA}$、$\overrightarrow{OB}$ 的单位向量，方向服从右手系. 而它的模为
+\[
+\begin{aligned}
+|\overrightarrow{OA}\times\overrightarrow{OB}|&=p\cdot q\sin\theta\\
+&=\text{以棱长 }p\text{、}q\text{ 为边的平行四边形的面积}\\
+&=2S.
+\end{aligned}
+\]
+又
+\[
+\begin{aligned}
+2S\cdot OD&=2S\cdot r\cos\alpha\\
+&=\text{以棱长 }p\text{、}q\text{、}r\text{ 为边的平行六面体体积}\\
+&=6V.
+\end{aligned}
+\]
+而向量的混合积
+\[
+\begin{aligned}
+(\overrightarrow{OA}\times\overrightarrow{OB})\cdot\overrightarrow{OC}&=|\overrightarrow{OA}\times\overrightarrow{OB}|\cdot|\overrightarrow{OC}|\cos\alpha\\
+&=2S\cdot r\cos\alpha\\
+&=\text{以棱长 }p\text{、}q\text{、}r\text{ 为边的平行六面体的体积}\\
+&=6V.
+\end{aligned}
+\]
+于是得到
+\[
+6V=(\overrightarrow{OA}\times\overrightarrow{OB})\cdot\overrightarrow{OC}.\tag{1}
+\]
+这里混合积的三个因子一定要按右手系的顺序，否则会出现负值.
+
+现在引进直角坐标系，将四面体的顶点 $O$ 作为原点，设 $A$、$B$、$C$ 三点的坐标分别为 $A(a_{1},b_{1},c_{1})$，$B(a_{2},b_{2},c_{2})$，$C(a_{3},b_{3},c_{3})$，则根据混合积的计算公式得
+\[
+(\overrightarrow{OA}\times\overrightarrow{OB})\cdot\overrightarrow{OC}=\begin{vmatrix}a_{1}&b_{1}&c_{1}\\a_{2}&b_{2}&c_{2}\\a_{3}&b_{3}&c_{3}\end{vmatrix}.\tag{2}
+\]
+将（2）代入（1）中，得
+\[
+6V=\begin{vmatrix}a_{1}&b_{1}&c_{1}\\a_{2}&b_{2}&c_{2}\\a_{3}&b_{3}&c_{3}\end{vmatrix}.\tag{3}
+\]
+
+将（3）平方，得
+\[
+36V^{2}=\begin{vmatrix}a_{1}&b_{1}&c_{1}\\a_{2}&b_{2}&c_{2}\\a_{3}&b_{3}&c_{3}\end{vmatrix}\cdot\begin{vmatrix}a_{1}&b_{1}&c_{1}\\a_{2}&b_{2}&c_{2}\\a_{3}&b_{3}&c_{3}\end{vmatrix}.
+\]
+由于行列式转置后其值不变，将第二个行列式进行转置后再相乘，得
+\[
+36V^{2}=\begin{vmatrix}a_{1}&b_{1}&c_{1}\\a_{2}&b_{2}&c_{2}\\a_{3}&b_{3}&c_{3}\end{vmatrix}\cdot\begin{vmatrix}a_{1}&a_{2}&a_{3}\\b_{1}&b_{2}&b_{3}\\c_{1}&c_{2}&c_{3}\end{vmatrix}.
+\]
+两个三阶行列式相乘后仍为三阶行列式，其第 $i$（$i=1,2,3$）行第 $j$（$j=1,2,3$）列的值等于第一个行列式中第 $i$ 行与第二个行列式中第 $j$ 列的对应项乘积之和，即得 $36V^{2}$ 的值为
+{\footnotesize\setlength{\arraycolsep}{3pt}
+\[
+\begin{vmatrix}
+a_{1}^{2}+b_{1}^{2}+c_{1}^{2}&a_{1}a_{2}+b_{1}b_{2}+c_{1}c_{2}&a_{1}a_{3}+b_{1}b_{3}+c_{1}c_{3}\\
+a_{1}a_{2}+b_{1}b_{2}+c_{1}c_{2}&a_{2}^{2}+b_{2}^{2}+c_{2}^{2}&a_{2}a_{3}+b_{2}b_{3}+c_{2}c_{3}\\
+a_{1}a_{3}+b_{1}b_{3}+c_{1}c_{3}&a_{2}a_{3}+b_{2}b_{3}+c_{2}c_{3}&a_{3}^{2}+b_{3}^{2}+c_{3}^{2}
+\end{vmatrix}.
+\]
+}
+根据向量的数量积的坐标表示：
+\[
+\begin{aligned}
+\overrightarrow{OA}\cdot\overrightarrow{OA}&=a_{1}^{2}+b_{1}^{2}+c_{1}^{2},\\
+\overrightarrow{OA}\cdot\overrightarrow{OB}&=a_{1}\cdot a_{2}+b_{1}\cdot b_{2}+c_{1}\cdot c_{2},\\
+\overrightarrow{OA}\cdot\overrightarrow{OC}&=a_{1}\cdot a_{3}+b_{1}\cdot b_{3}+c_{1}\cdot c_{3},\\
+\overrightarrow{OB}\cdot\overrightarrow{OB}&=a_{2}^{2}+b_{2}^{2}+c_{2}^{2},\\
+\overrightarrow{OB}\cdot\overrightarrow{OC}&=a_{2}\cdot a_{3}+b_{2}\cdot b_{3}+c_{2}\cdot c_{3},\\
+\overrightarrow{OC}\cdot\overrightarrow{OC}&=a_{3}^{2}+b_{3}^{2}+c_{3}^{2},
+\end{aligned}
+\]
+于是得
+\[
+36V^{2}=\begin{vmatrix}
+\overrightarrow{OA}\cdot\overrightarrow{OA}&\overrightarrow{OA}\cdot\overrightarrow{OB}&\overrightarrow{OA}\cdot\overrightarrow{OC}\\
+\overrightarrow{OA}\cdot\overrightarrow{OB}&\overrightarrow{OB}\cdot\overrightarrow{OB}&\overrightarrow{OB}\cdot\overrightarrow{OC}\\
+\overrightarrow{OA}\cdot\overrightarrow{OC}&\overrightarrow{OB}\cdot\overrightarrow{OC}&\overrightarrow{OC}\cdot\overrightarrow{OC}
+\end{vmatrix}.\tag{4}
+\]
+由向量的数量积定义，得
+\[
+\overrightarrow{OA}\cdot\overrightarrow{OA}=p\cdot p\cos 0=p^{2}.
+\]
+同理，$\overrightarrow{OB}\cdot\overrightarrow{OB}=q^{2}$，$\overrightarrow{OC}\cdot\overrightarrow{OC}=r^{2}$.
+
+再由余弦定理
+\[
+\overrightarrow{OA}\cdot\overrightarrow{OB}=p\cdot q\cos\theta=\frac{p^{2}+q^{2}-n^{2}}{2}.
+\]
+同理，$\overrightarrow{OA}\cdot\overrightarrow{OC}=\dfrac{p^{2}+r^{2}-m^{2}}{2}$；
+
+\[
+\overrightarrow{OB}\cdot\overrightarrow{OC}=\frac{q^{2}+r^{2}-l^{2}}{2}.
+\]
+于是（4）用六条棱的长度表示的四面体体积为
+\[
+36V^{2}=\begin{vmatrix}
+p^{2}&\dfrac{p^{2}+q^{2}-n^{2}}{2}&\dfrac{p^{2}+r^{2}-m^{2}}{2}\\[6pt]
+\dfrac{p^{2}+q^{2}-n^{2}}{2}&q^{2}&\dfrac{q^{2}+r^{2}-l^{2}}{2}\\[6pt]
+\dfrac{p^{2}+r^{2}-m^{2}}{2}&\dfrac{q^{2}+r^{2}-l^{2}}{2}&r^{2}
+\end{vmatrix}.\tag{5}
+\]
+这就是欧拉的四面体公式. 知道六条棱的长度，代入三阶行列式中，计算出行列式的值后就能求出四面体的体积.
+
+例如，设四面体的六条棱分别为
+\[
+l=10,\quad m=15,\quad n=12,
+\]
+\[
+p=14,\quad q=13,\quad r=11,
+\]
+则
+\[
+\frac{p^{2}+q^{2}-n^{2}}{2}=110.5,\qquad \frac{p^{2}+r^{2}-m^{2}}{2}=46,
+\]
+\[
+\frac{q^{2}+r^{2}-l^{2}}{2}=95.
+\]
+代入（5），得
+\[
+\begin{aligned}
+36V^{2}&=\begin{vmatrix}196&110.5&46\\110.5&169&95\\46&95&121\end{vmatrix}\\
+&=196\cdot\begin{vmatrix}169&95\\95&121\end{vmatrix}-110.5\cdot\begin{vmatrix}110.5&46\\95&121\end{vmatrix}\\
+&\quad+46\cdot\begin{vmatrix}110.5&46\\169&95\end{vmatrix}\\
+&=196\cdot(20449-9025)-110.5\cdot(13370.5-4370)\\
+&\quad+46\cdot(10497.5-7774)\\
+&=196\cdot11424-110.5\cdot9000.5+46\cdot2723.5\\
+&=1369829.75.
+\end{aligned}
+\]
+\[
+V^{2}\approx 38050.82689.
+\]
+\[
+V\approx 195\text{（立方单位）},
+\]
+四面体的体积为 $195$ 立方单位.

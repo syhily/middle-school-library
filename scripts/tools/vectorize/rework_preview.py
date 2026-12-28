@@ -6,7 +6,7 @@ Usage:
       --slots-json path/to/slots.json --out-dir build/vec_work/rework/<task>/prev --per-page 6 --dpi 100
 
 slots.json: list of objects with keys:
-  id       - short label printed above the pair (e.g. part_01_s000)
+  id       - short label printed above the pair (e.g. dig_p012_001)
   tex_file - path to the TikZ .tex file to input (absolute or repo-relative)
   orig_png - path to the original figure PNG/JPG (absolute or repo-relative)
   caption  - optional caption string

@@ -1,0 +1,47 @@
+\zxswsec{50. 摆线齿轮}
+
+钟表和某些其它仪表中的齿轮，齿廓曲线不用圆的渐伸线，而是采用外摆线和内摆线。这样的齿轮叫做摆线齿轮。通过研究内摆线和外摆线的法线的性质，就能知道摆线齿轮啮合也能得到固定的传动比。
+
+为此，我们把内摆线和外摆线的参数方程写成下面的统一形式（参考第 36 节）：
+\[
+\begin{aligned}
+x & = (R-mR)\cos m\theta + mR\cos(\theta-m\theta),\\y & = (R-mR)\sin m\theta - mR\sin(\theta-m\theta),
+\end{aligned}
+\]
+其中当 $0<m<1$ 时为内摆线，$m>1$ 时为外摆线。用撇号表示对参数 $\theta$ 的导数，得到
+\[
+\begin{aligned}
+x' & = -m(R-mR)\sin m\theta - (1-m)mR\sin(\theta-m\theta) \\
+& = m(m-1)R[\sin m\theta + \sin(\theta-m\theta)], \\
+y' & = m(R-mR)\cos m\theta - (1-m)mR\cos(\theta-m\theta) \\
+& = m(m-1)R[-\cos m\theta + \cos(\theta-m\theta)].
+\end{aligned}
+\]
+所以曲线在点 $M(x,\ y)$ 的切线 $MT$ 的斜率是
+\[
+\begin{aligned}
+k_{1} & = \frac{dy}{dx} = \frac{y'\,d\theta}{x'\,d\theta} \\
+& = \frac{-\cos m\theta + \cos(\theta-m\theta)}{\sin m\theta + \sin(\theta-m\theta)}.
+\end{aligned}
+\]
+另一方面，如图 50.1，考虑圆周上的点 $N(R\cos m\theta,\ R\sin m\theta)$，直线 $MN$ 的斜率是
+\[
+k_{2} = \frac{y - R\sin m\theta}{x - R\cos m\theta}.
+\]
+把 $x$、$y$ 用参数表达式代入，得到
+\[
+\begin{aligned}
+k_{2} & = \frac{[(R-mR)\sin m\theta - mR\sin(\theta-m\theta)] - R\sin m\theta}{[(R-mR)\cos m\theta + mR\cos(\theta-m\theta)] - R\cos m\theta} \\
+& = \frac{-mR[\sin m\theta + \sin(\theta-m\theta)]}{-mR[\cos m\theta - \cos(\theta-m\theta)]} \\
+& = -\frac{1}{k_{1}},
+\end{aligned}
+\]
+所以 $MN\perp MT$，即 $MN$ 是曲线的法线，这说明内摆线和外摆线在任意点 $M$ 的法线一定通过点 $N(R\cos m\theta,\ R\sin m\theta)$，这里 $\theta$ 是点 $M$ 的参数值。令
+\[
+m\theta = \omega t,
+\]
+其中 $\omega$ 为常数，$t$ 为时间变量，那么随着 $t$ 的增大，点 $N$ 将会沿着圆周，以角速度 $\omega$ 绕 $O$ 点匀速旋转。如果与此同时，我们让图中的曲线和圆周一起绕 $O$ 点以角速度 $\omega$ 沿相反方向旋转，那么这两个相反的旋转就会互相抵消，使 $N$ 点始终停留在一个固定位置，即图中的定点 $B$ 处。因而，如果 $O$ 是一个齿轮的旋转中心，而把齿轮的齿廓曲线做成外摆线或内摆线，那么当这个齿轮以角速度 $\omega$ 旋转时，齿廓上动点 $M$ 处的法线总是通过定点 $B$。由此可设法选择一对摆线齿轮，并且把它们的中心间隔一个适当的距离，使得在传动过程中，这一对齿轮在啮合点处的公共法线总是通过连心线上的一个定点，因而根据第 49 节的讨论，这时一定得到固定的传动比。
+
+\zxswfig{0.34}{tikz/dig_p095_001}{图 50.1}
+
+从上面十分粗略的介绍中，已经可以看出，摆线齿轮在设计、制造、安装等方面的要求都比渐开线齿轮要高些，因而摆线齿轮的应用范围也不如渐开线齿轮广泛，在研究齿轮原理时，需要对曲线的知识作很多深入的研究。

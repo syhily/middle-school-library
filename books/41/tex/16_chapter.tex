@@ -1,0 +1,37 @@
+\zxswsec{依普西克的级数问题}
+
+“在公差为 $d$ 的项数为偶数的算术级数中，后面一半的各项之和减去前面一半的各项之和等于项数一半平方的 $d$ 倍。”
+
+偶数项算术级数（等差数列）的一般形式可写成
+\[
+a_1,\ a_2,\ \cdots,\ a_n,\ a_{n+1},\ a_{n+2},\ \cdots,\ a_{2n},
+\]
+其中
+\[
+\begin{aligned}
+a_n&=a_1+(n-1)d,\\
+a_{n+1}&=a_1+nd,\\
+a_{2n}&=a_1+(2n-1)d,
+\end{aligned}
+\]
+$d$ 为算术级数的公差。
+
+如果前面一半的各项之和为 $s_1$，后面一半的各项之和为 $s_2$，则
+\[
+\begin{aligned}
+s_1&=\frac{n(a_1+a_n)}{2}=\frac{n}{2}\left[a_1+a_1+(n-1)d\right]\\
+&=na_1+\frac{n}{2}(n-1)d,\\
+s_2&=\frac{n(a_{n+1}+a_{2n})}{2}\\
+&=\frac{n}{2}\left[a_1+nd+a_1+(2n-1)d\right]\\
+&=na_1+\frac{n}{2}(3n-1)d.
+\end{aligned}
+\]
+因此
+\[
+\begin{aligned}
+s_2-s_1&=\left[na_1+\frac{n}{2}(3n-1)d\right]-\left[na_1+\frac{n}{2}(n-1)d\right]\\
+&=\frac{n}{2}\left[3n-1-n+1\right]d\\
+&=\frac{n}{2}\cdot 2nd=n^2d.
+\end{aligned}
+\]
+希腊亚历山大城的依普西克（Hypsiclos，约公元前180年），曾为欧几里得的《原本》写过第十四卷，还创作了许多有趣的数学问题。

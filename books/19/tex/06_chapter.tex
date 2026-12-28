@@ -1,0 +1,150 @@
+\zxswsec{六、相似}
+
+将一个图形变到与它相似的图形，这样的变换叫做相似变换. 若将一定点 $O$ 与已知图形 $F$ 上的每一点 $P$ 相连，且在射线 $OP$ 上取点 $Q$，使 $\dfrac{OQ}{OP}$ 为定比，则对应点 $Q$ 组成的图形 $G$ 一定与 $F$ 相似，它们的对应线段平行且有同向. 在这种特殊位置下的一对相似形 $F$ 和 $G$，称为顺位似，$O$ 点叫做它们的外位似中心. 如果不是在射线 $OP$ 上取对应点，而是在 $OP$ 的反向延长线上取对应点 $M$，使 $\dfrac{OM}{OP}$ 为定比，则对应点 $M$ 组成的图形 $\Phi$ 也一定与 $F$ 相似，它们的对应线段平行且反向. 图形 $F$ 和 $\Phi$ 称为逆位似，$O$ 点叫做它们的内位似中心. 顺位似图形和逆位似图形统称为位似形，将一个图形变到它的位似形的特殊相似变换叫做位似变换. 平常我们通过摄影将一张图片缩小，或者放电影时将拷贝上的画面放大到银幕上，就是在进行空间中的位似变换. 因此，一个位似变换可以看成将图形放大或缩小的简单动作，而一个一般的相似变换可看成将图形放缩后再通过对称、平移、旋转等变换搬到任意位置.
+
+在相似变换下，两个互相对应的图形，它们的所有对应角都相等，所有对应线段都成比例，这个定比称为它们的相似比. 两个相似形的面积之比，等于其相似比的平方.
+
+相似变换在解初等数学问题中也有着广泛的应用. 现在将最常见的应用方式归纳成几个法则，分别介绍如下.
+
+\textbf{法则 1}\quad 当问题涉及线段长度和平行（或共线）关系时，可试将一些线段分别变换到其位似形中的对应线段，使相互关系明朗化.
+
+最常见的涉及线段长和平行（或共线）关系的问题如：
+
+1. 关于平行四边形的问题，要证明一双对边平行且相等.
+
+2. 关于线段中点的问题，要研究共线且相等的两条线段.
+
+3. 关于 $n$ 等分线段或将一线段扩大 $n$ 倍的问题，要研究共线的两线段之比.
+
+4. 证明空间两直线相交，可试证它们是一个梯形或平行四边形的两条对角线.
+
+利用位似变换解题时如需作辅助线，往往是作一些平行线，其中特别常用的是作三角形两边中点的连线. 如果问题中已经包含一些平行线，则尽量利用这些现成的平行线构作位似形.
+
+\textbf{[例 1]}\quad 过梯形 $ABCD$ 的对角线交点 $M$ 作底 $AB$ 的平行线，交两腰于 $P$ 和 $Q$，求证
+\[ MP = MQ. \]
+
+\textbf{分析}\quad 如图 6.1，问题中包含三条互相平行的直线 $AB, CD$ 和 $PQ$，利用它们可构成好几对位似三角形，梯形的四个顶点和对角线交点都可作为位似中心. 可尝试先以 $D$ 为位似中心，将 $PM$ 放大成 $AB$，然后以 $C$ 为位似中心，将 $AB$ 缩成 $MQ$，证明一放一缩的倍数相同，因而放大与缩小抵消.
+
+\zxswfig{0.32}{tikz/dig_p050_001}{图 6.1}
+
+\textbf{证明}\quad 从 $\triangle DPM \backsim \triangle DAB$ 得
+\[ \frac{PM}{AB} = \frac{DM}{DB}, \]
+从 $\triangle CMQ \backsim \triangle CAB$ 得
+\[ \frac{MQ}{AB} = \frac{CM}{CA}. \]
+又从 $\triangle MCD \backsim \triangle MAB$ 得
+\[ \frac{DM}{BM} = \frac{CM}{AM}, \]
+应用合比定理得到
+\[ \frac{DM}{DB} = \frac{CM}{CA}, \]
+所以
+\[ \frac{PM}{AB} = \frac{MQ}{AB}, \]
+因而 $PM = MQ$.
+
+\textbf{[例 2]}\quad 证明梯形对角线交点与两腰延长线交点的连线必定平分底边.
+
+\textbf{分析}\quad 如图 6.2，例 1 中已证得 $M$ 是 $PQ$ 的中点. 利用位似变换可将 $PQ$ 变换到底边的位置.
+
+\textbf{证明}\quad 如图 6.2，设梯形两底为 $AB$ 和 $CD$，对角线交点为 $M$，两腰延长线交点为 $N$，直线 $NM$ 交 $AB$ 于 $E$，交 $CD$ 于 $F$. 过 $M$ 作直线平行于 $AB$，交 $AD$ 于 $P$，交 $BC$ 于 $Q$，则从
+\[ \triangle NPM \backsim \triangle NAE \]
+得
+\[ \frac{PM}{AE} = \frac{NM}{NE}, \]
+从 $\triangle NMQ \backsim \triangle NEB$ 得
+\[ \frac{MQ}{EB} = \frac{NM}{NE}, \]
+所以
+\[ \frac{PM}{AE} = \frac{MQ}{EB}. \]
+但由例 1 得 $PM = MQ$，所以 $AE = EB$. 同理 $CF = FD$.
+
+\zxswfig{0.28}{tikz/dig_p051_001}{图 6.2}
+
+\textbf{[例 3]}\quad 证明空间四边形两双对边中点的连线相交，且在交点互相平分.
+
+\textbf{分析}\quad 本题归结为证明空间四边形各边中点连成的四边形是平行四边形. 可试作空间四边形的一条对角线，构成两对位似的三角形.
+
+\zxswfig{0.29}{tikz/dig_p051_002}{图 6.3}
+
+\textbf{证明}\quad 如图 6.3，设空间四边形 $ABCD$ 的各边中点顺次为 $E, F, G, H$. 连 $AC$，则 $EF \parallel AC$，且 $EF = \dfrac{1}{2}AC$；$HG \parallel AC$，$HG = \dfrac{1}{2}AC$. 因而 $EF \parallel HG$ 且 $EF = HG$. 所以 $EFGH$ 是平行四边形，由此推出线段 $EG$ 和 $FH$ 必定相交，且在交点互相平分.
+
+\textbf{[例 4]}\quad 已知边长为 $a$ 的正六边形 $ABCDEF$，只用直尺作出长度为 $\dfrac{a}{2}, \dfrac{a}{3}, \dfrac{a}{4}, \dfrac{a}{5}, \cdots\cdots$ 的线段.
+
+\textbf{分析}\quad 正六边形的三双对边分别平行，且每边长度都是 $a$. 连结每两个相对顶点的对角线都平行于一边，长度为 $2a$，并且恰好以正六边形的中心为其中点. 问题限定只用直尺，不用圆规，因而不能按通常的办法将线段任意等分，但是可充分利用正六边形的有利条件构作许多位似的三角形. 再注意已知图形中有很多条平行线，所以具备了利用位似求得比例线段的有利条件.
+
+\textbf{解}\quad 如图 6.4，连对角线 $AD, BE, CF$，则它们都通过正六边形的中心 $O$，并且正六边形的每三个相邻顶点都与 $O$ 点构成一个边长为 $a$ 的菱形的四个顶点.
+
+\zxswfig{0.31}{tikz/dig_p052_001}{图 6.4}
+
+连 $AC$，交 $OB$ 于 $A_1$，则 $OA_1 = A_1B$，因而
+\[ OA_1 = \frac{1}{2}OB = \frac{a}{2}. \]
+连 $A_1D$，交 $OC$ 于 $A_2$，则
+\[ \frac{CA_2}{OA_2} = \frac{CD}{OA_1} = 2, \]
+所以 $CO = 3A_2O$，即
+\[ OA_2 = \frac{1}{3}OC = \frac{a}{3}. \]
+连 $A_2E$，交 $OD$ 于 $A_3$，则
+\[ \frac{DA_3}{OA_3} = \frac{DE}{OA_2} = 3, \]
+所以 $DO = 4A_3O$，即
+\[ OA_3 = \frac{1}{4}OD = \frac{a}{4}. \]
+如此继续，连 $A_3F$ 交 $OE$ 于 $A_4$，连 $A_4A$ 交 $OF$ 于 $A_5$，可顺次作出线段 $OA_4, OA_5, \cdots$，使得
+\[ OA_n = \frac{a}{n+1}.\quad (n = 1, 2, 3, \cdots) \]
+
+\textbf{法则 2}\quad 若问题涉及过一定点的若干射线，而直接讨论某一图形的形状、大小和位置又有困难，可试以这定点为位似中心，将指定图形作位似变换，转移到便于研究的位置.
+
+\textbf{[例 5]}\quad 求圆 $O$ 外一定点 $M$ 与圆 $O$ 上一点 $A$ 的连线的中点 $B$ 的轨迹.
+
+\zxswfig{0.38}{tikz/dig_p053_001}{图 6.5}
+
+\textbf{解}\quad 如图 6.5，从 $A$ 点到 $B$ 点的变换是以 $M$ 为外位似中心的位似变换，其相似比为
+\[ k = \frac{MB}{MA} = \frac{1}{2}. \]
+$A$ 点描出整个圆 $O$ 时，$B$ 点随之画出圆 $O$ 的位似形，即以 $MO$ 的中点 $Q$ 为圆心的圆，其半径等于圆 $O$ 半径的一半.
+
+\textbf{[例 6]}\quad 已知圆 $O$ 和它的两条半径 $OA, OB$，求作一条弦，使它被半径 $OA$ 和 $OB$ 三等分.
+
+\textbf{分析}\quad 设 $MN$ 为所求作的弦（图 6.6），它与 $OA$ 交于 $P$，与 $OB$ 交于 $Q$，满足 $MP = PQ = QN$. 由对称性知 $OP = OQ$，故可以 $O$ 点为位似中心作位似变换，将 $PQ$ 变到 $AB$. 这时 $M$ 和 $N$ 变为直线 $AB$ 上的点 $C$ 和 $D$，满足 $CA = AB = BD$. 点 $C$ 和 $D$ 很容易作出.
+
+\zxswfig{0.31}{tikz/dig_p054_001}{图 6.6}
+
+\textbf{作法}\quad 将 $AB$ 向两侧延长，在延长线上截取 $AC = AB = BD$. 连 $OC, OD$，分别交圆周于 $M$ 和 $N$，则弦 $MN$ 即为所求.
+
+\textbf{法则 3}\quad 在用对称、平移和旋转法解题的过程中，有时仅
+借助一种变换还不能最后解决问题，往往需要位似变换与它们配合.
+
+\textbf{[例 7]}\quad 以 $\triangle ABC$ 的三边为底边作三个彼此相似的等腰三角形 $BCL, CAM$ 和 $ABN$，使 $\triangle BCL$ 和 $\triangle CAM$ 都在 $\triangle ABC$ 外侧，但 $\triangle ABN$ 是向 $\triangle ABC$ 内侧作的. 求证 $CMNL$ 是平行四边形.
+
+\textbf{分析}\quad 如图 6.7，由于三角形 $BCL$ 和 $ABN$ 是相似的等腰三角形，所以 $\angle CBL = \angle ABN$. 故可将 $\triangle NBL$ 绕 $B$ 点旋转，使 $\angle NBL$ 落在 $\angle ABC$ 的位置.
+
+\zxswfig{0.31}{tikz/dig_p055_001}{图 6.7}
+
+假使这些相似的等腰三角形都是正三角形，那末通过上述旋转之后，$\triangle NBL$ 就会与 $\triangle ABC$ 重合，因而得到 $LN = CA = CM$，类似地得到 $CL = MN$，立刻可推出四边形 $CMNL$ 是平行四边形. 但实际上现在这些等腰三角形未必是正三角形，只能从它们相似，得到
+\[ \frac{CM}{CA} = \frac{BL}{BC} = \frac{BN}{BA}. \tag{1} \]
+因此将 $\triangle NBL$ 绕 $B$ 旋转后，一般说来，我们只能得到一个与 $\triangle ABC$ 位似的 $\triangle BPQ$. 这时再作位似变换，将 $PQ$ 放缩，变到 $CA$，再利用 (1) 式证明 $PQ$ 与 $CM$ 相等，问题便可解决.
+
+以上是探求解题途径时的思路. 通过这一番探索，发现关键在于 $\triangle NBL$ 与 $\triangle ABC$ 相似. 下面叙述解题步骤时，就不必将这曲折思路全部写出，而要设法尽量写得简单些了.
+
+\textbf{证明}\quad 从等腰三角形 $BCL$ 与 $ABN$ 相似，得
+\[ \angle CBL = \angle ABN,\quad \frac{BL}{BC} = \frac{BN}{BA}. \]
+由此推出 $\angle NBL = \angle ABC$，所以
+\[ \triangle NBL \backsim \triangle ABC. \]
+同理
+\[ \triangle ANM \backsim \triangle ABC, \]
+所以
+\[ \triangle NBL \backsim \triangle ANM. \]
+但 $NB = AN$，所以 $\triangle NBL$ 与 $\triangle ANM$ 不但相似，而且全等. 由此得到\[
+\begin{aligned}
+LN & = MA = MC,\\MN & = LB = LC,
+\end{aligned}
+\]所以四边形 $CMNL$ 是平行四边形.
+
+\textbf{[例 8]}\quad 如图 6.8，已知相交二直线 $OX, OY$ 及其上各一点 $A, B$，在 $OX$ 上沿 $OA$ 方向顺次取点 $A_1, A_2, A_3, \cdots$，在 $OY$ 上沿 $OB$ 方向顺次取点 $B_1, B_2, B_3, \cdots$，使
+\[ AA_1 = BB_1,\ A_1A_2 = B_1B_2,\ A_2A_3 = B_2B_3,\ \cdots. \]
+再取线段 $AB, A_1B_1, A_2B_2, \cdots$ 的中点 $M, M_1, M_2, \cdots$，证明这些中点都在一条直线上.
+
+\textbf{分析}\quad 如果 $OA = OB$，由对称性立刻知道各中点都在 $\angle AOB$ 的分角线上.
+
+如果 $OA \neq OB$，则可保持直线 $OY$ 不动，而使直线 $OX$ 沿着它自己平行移动，让 $A$ 点的新位置到 $O$ 的距离等于 $OB$，以便应用 $OA = OB$ 情形的简单结论. 对于每个线段 $A_kB_k$，其一端 $B_k$ 不动，另一端 $A_k$ 平移一个固定距离 $d$，那末由位似变换知道其中点 $M_k$ 必沿同一方向平移距离 $d/2$，可见诸 $M_k$ 应在 $\angle AOB$ 的分角线平移所得的某直线上.
+
+\zxswfig{0.36}{tikz/dig_p056_001}{图 6.8}
+
+\textbf{证明}\quad 记 $A = A_0, B = B_0, M = M_0$. 若 $OA = OB$，则 $OA_k = OB_k\ (k = 0, 1, 2, 3, \cdots)$，因而由对称性，诸中点 $M_k$ 都在 $\angle AOB$ 的分角线 $OZ$ 上.
+
+若 $OA \neq OB$，则在射线 $OA$ 上取点 $C = C_0$，使得 $OC = OB$. 将直线 $OX$ 沿 $AC$ 方向平移，使 $A$ 落到 $C$ 处，而设 $A_k$ 落到 $C_k$，$k = 1, 2, 3, \cdots$（图 6.8）. 于是成立等式 $OC_k = OB_k$，因而由对称性，诸线段 $B_kC_k$ 的中点 $N_k$ 都在 $\angle BOA$ 的分角线 $OZ$ 上. 但由 $\triangle B_kA_kC_k$ 得到
+\[ M_kN_k \parallel A_kC_k,\quad M_kN_k = \frac{1}{2}A_kC_k, \]
+所以对于 $k = 0, 1, 2, \cdots$，都有
+\[ M_kN_k \parallel AC,\quad M_kN_k = \frac{1}{2}AC. \]
+因此，将直线 $OZ$ 沿 $CA$ 方向平移至直线 $l$，使 $N$ 点落到 $M$ 的位置（即过 $M$ 作 $l \parallel OZ$），则每个中点 $M_k$ 都在直线 $l$ 上，这正是所需证明的.

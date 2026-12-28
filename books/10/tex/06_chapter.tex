@@ -1,0 +1,143 @@
+\zxswsec{六、数学用表里的无理数近似值}
+
+（你已经知道，平方根表和立方根表里有很多是无理数的近似值。在对数表和三角函数表里，也有许多无理数的近似值，你知道吗？）
+
+$\sqrt{2}$ 是无理数。可见在平方根表里查到的 $\sqrt{2}=1.4142$ 是近似值。不管用多少位的表，也只能是近似值。
+
+我们又知道 $\sin 45^{\circ}=\cos 45^{\circ}=\dfrac{\sqrt{2}}{2}$。可见，在正弦函数表里查到的 $\sin 45^{\circ}=0.7071$，也只能是无理数的近似值。
+
+我们用的表，还有正切函数表，常用对数表。在这些表里面出现的数字，哪些是准确的函数值？哪些是有理数的近似值？哪些是无理数的近似值呢？
+
+平方表很简单。表里列出了从 $1.00$ 到 $9.99$ 这些数的平方的四位有效数字，这 900 个数的平方都是有理数。但除了其中有 90 个数（$1.00, 1.10, 1.20, \cdots, 9.90$）的平方可以用四位数字准确地表示外，别的都要用 5—6 位来表示。可见，表中数字百分之九十是近似值。不过，是有理数的近似值。
+
+类似的分析，可知立方表里只有 22 个数是准确值。其它都是有理数的近似值。
+
+用第二节里介绍过的知识，可以弄清楚，在平方根表里，除了三十多个可以开尽的数外，其它的都是近似值。但这却是无理数的近似值了。
+
+立方根表可以类似地分析。
+
+常用对数表也是容易分析的。我们可以证明
+
+\noindent\textbf{〔命题 12〕}\quad 若 $x$ 是有理数，则只有 $x=10^{n}$（$n$ 为整数）时，$\lg x$ 才是有理数。
+
+\textbf{证明}\quad 设 $\lg x=y$。按定义，$10^{y}=x$。记 $x=\dfrac{k}{m}$，$m$、$k$ 没有大于 1 的公约数。如果 $y$ 是有理数，$y=\dfrac{q}{p}$，$p$、$q$ 没有大于 1 的公约数。由
+\[10^{\frac{q}{p}}=\frac{k}{m},\]
+两端 $p$ 次方，得
+\[10^{q}=\frac{k^{p}}{m^{p}}, \quad \text{即} \quad m^{p}10^{q}=k^{p}.\]
+由于 $m$、$k$ 没有大于 1 的公约数，由 $m^{p}10^{q}=k^{p}$ 可知 $m=1$。于是 $k^{p}=10^{q}$，可见 $k$ 一定是 10 的整数次幂。而 \zxswerrata{$x=\dfrac{-k}{m}=\dfrac{k}{1}$}{原书分子“$-k$”多一负号，应为 $x=\dfrac{k}{m}=\dfrac{k}{1}$。}，故 $x$ 是 10 的整数次幂。证毕。
+
+这样，在常用对数表里，除了 $\lg 10=1.0000$ 外，剩下的都是无理数的近似值了。
+
+用类似的方法可以证明，在反对数表里，除了 $10^{0}=1$ 外，其它都是无理数的近似值。
+
+三角函数表，可不象这么简单了。
+
+通常，三角函数表里，自变量——角度的取值，是用度、分、秒表示的。比如，在余弦表里可以查到 $\cos 31^{\circ}6'=0.8563$。按照弧度与角度互化的方法，$\pi$ 弧度 $=180^{\circ}$，有
+\[31^{\circ}6'=\left(\frac{31}{180}+\frac{6}{180\times 60}\right)\pi=\frac{311\pi}{1800}\text{（弧度）}.\]
+
+这样，如以弧度为单位，表上列出的角度便都是 $\pi$ 的有理倍数。我们只要针对 $\cos\dfrac{m}{n}\pi$ 这类函数值研究便可以了。
+
+设 $\dfrac{m}{n}\pi=\varphi$，则 $\cos n\varphi=\cos m\pi=\pm 1$。如果我们找到了 $\cos n\varphi$ 和 $\cos\varphi$ 之间的联系，就容易对 $\cos\varphi$ 进行分析了。你一定会想到，利用和角公式或和差化积，容易达到这个目的。首先，都知道
+\begin{align*}
+\cos 2\varphi&=2\cos^{2}\varphi-1,\\
+\cos 3\varphi&=\cos(2\varphi+\varphi)+\cos(2\varphi-\varphi)-\cos\varphi\\
+&=2\cos 2\varphi\cos\varphi-\cos\varphi\\
+&=4\cos^{3}\varphi-3\cos\varphi.
+\end{align*}
+
+从这里容易想到：可以用递推的方法把 $\cos n\varphi$ 展成 $\cos\varphi$ 的多项式。
+
+具体一些，有
+
+\noindent\textbf{〔命题 13〕}\quad 若 $n$ 是正整数，则有恒等式
+\[\cos n\varphi=2^{n-1}(\cos\varphi)^{n}+a_{1}(\cos\varphi)^{n-1}+\cdots+a_{n-1}\cos\varphi+a_{n} \tag{1}\]
+其中 $a_{1}, a_{2}, \cdots, a_{n}$ 都是整数。若 $n$ 为奇数，则 $a_{n}=0$；$n$ 为偶数，则 $a_{n}=(-1)^{\frac{n}{2}}$。
+
+\textbf{证明}\quad 根据恒等式
+\[\cos n\varphi+\cos(n-2)\varphi=2\cos(n-1)\varphi\cos\varphi,\]
+即得递推关系式
+\[\cos n\varphi=2\cos(n-1)\varphi\cdot\cos\varphi-\cos(n-2)\varphi. \tag{2}\]
+对 $n$ 作数学归纳，设 $\cos(n-1)\varphi$、$\cos(n-2)\varphi$ 都可以展成 (1) 的形式
+\[\left.\begin{aligned}
+&\cos(n-1)\varphi\\
+&\quad=2^{n-2}(\cos\varphi)^{n-1}+b_{1}(\cos\varphi)^{n-2}+\cdots+b_{n-1},\\
+&\cos(n-2)\varphi\\
+&\quad=2^{n-3}(\cos\varphi)^{n-2}+c_{1}(\cos\varphi)^{n-3}+\cdots+c_{n-2}.
+\end{aligned}\right\} \tag{3}\]
+把 (3) 式代入 (2) 式，即可把 $\cos n\varphi$ 表示成 (1) 的形式。由归纳法，(1) 式得证。
+
+(1) 式既然是恒等式，那么它对 $\varphi$ 的一切值成立。取 $\varphi=\dfrac{\pi}{2}$，则因 $\cos\dfrac{\pi}{2}=0$，得 $a_{n}=\cos\dfrac{n\pi}{2}$。所以当 $n$ 为奇数时，$a_{n}=0$；$n$ 为偶数时，$a_{n}=(-1)^{\frac{n}{2}}$。
+
+应用命题 13，我们立刻能判断 $\cos\dfrac{m}{n}\pi$ 什么时候是无理数了。
+
+\noindent\textbf{〔命题 14〕}\quad 若 $n$ 为奇数，$\cos\dfrac{m}{n}\pi\neq\pm 1$ 或 $\pm\dfrac{1}{2}$，则 $\cos\dfrac{m}{n}\pi$ 必为无理数。
+
+\textbf{证明}\quad 在 (1) 式中，设 $\varphi=\dfrac{m}{n}\pi$，得（注意，$n$ 为奇数，$a_{n}=0$）
+\[(-1)^{m}=2^{n-1}(\cos\varphi)^{n}+a_{1}(\cos\varphi)^{n-1}+\cdots+a_{n-1}\cos\varphi. \tag{4}\]
+由 (4) 式可见 $\cos\varphi\neq 0$。设 $x=\dfrac{1}{\cos\varphi}$，代入 (4) 式，整理得
+\[\begin{aligned}
+&x^{n}+(-1)^{m+1}a_{n-1}x^{n-1}+\cdots+(-1)^{m+1}a_{1}x\\
+&\quad+(-1)^{m+1}2^{n-1}=0.
+\end{aligned} \tag{5}\]
+由 (5) 式可知，若 $x$ 为有理数，$x$ 一定是整数（第二节，命题 5）。又由 (5) 式可知
+\[x^{n}+(-1)^{m+1}a_{n-1}x^{n-1}+\cdots+(-1)^{m+1}a_{1}x=(-1)^{m}2^{n-1}. \tag{6}\]
+
+可见 $x$ 一定是 $(-1)^{m}2^{n-1}$ 的约数，因而 $x=\pm 2^{k}$（$0\leqslant k\leqslant n-1$）。即当 $n$ 为奇数时，
+\[\cos\varphi=\cos\frac{m}{n}\pi=\pm\frac{1}{2^{k}}\quad (0\leqslant k\leqslant n-1).\]
+但是 $\cos 2\varphi=\cos\dfrac{2m}{n}\pi$ 也满足形如 (4) 的等式，故又有
+\[\cos 2\varphi=\pm\frac{1}{2^{p}}\ (0\leqslant p\leqslant n-1).\]
+由 $\cos 2\varphi=2\cos^{2}\varphi-1$，得
+\[\pm\frac{1}{2^{p}}=\frac{1}{2^{2k-1}}-1. \tag{7}\]
+可见 $p$、$k$ 都不能大于 1。即 $\cos\varphi=\pm 1$ 或 $\pm\dfrac{1}{2}$。证毕。
+
+把命题 14 灵活地运用一下，当 $n$ 为偶数时，$\cos\dfrac{m}{n}\pi$ 何时为无理数的问题也解决了：
+
+\noindent\textbf{〔命题 15〕}\quad 若 $n$、$m$ 为任意整数，$n\neq 0$，如果
+\[\cos\frac{m}{n}\pi\neq 0,\ \pm 1,\ \pm\frac{1}{2},\]
+则 $\cos\dfrac{m}{n}\pi$ 必为无理数。
+
+\textbf{证明}\quad 设 $n=2^{k}p$，$p$ 为奇数，我们对 $k$ 作数学归纳法证明。当 $k=0$ 时，$n$ 为奇数，由命题 14 知道，如果
+\[\cos\frac{m}{n}\pi\neq 0,\ \pm 1,\ \pm\frac{1}{2},\]
+则 $\cos\dfrac{m}{n}\pi$ 必为无理数。
+
+现在设 $\cos\dfrac{m}{2^{k}p}\pi$ 只能取到 $0$、$\pm 1$、$\pm\dfrac{1}{2}$ 这些有理数值，否则必为无理数，再证 $\cos\dfrac{m}{2^{k+1}p}\pi$ 也是如此。设
+\[\psi=\frac{m}{2^{k+1}p}\pi,\]
+则由 $\cos 2\psi=2\cos^{2}\psi-1$ 可知，如果 $\cos\psi$ 是有理数，$\cos 2\psi$ 也是有理数，于是由归纳假设 $\cos 2\psi=0,\ \pm 1,\ \pm\dfrac{1}{2}$，故 $2\cos^{2}\psi-1=0$，或 $\pm 1$，或 $\pm\dfrac{1}{2}$。可见，若 $\cos\psi$ 是有理数，也只能是 $0$（当 $\cos 2\psi=-1$）或 $\pm 1$（当 $\cos 2\psi=1$）或 $\pm\dfrac{1}{2}$（当 $\cos 2\psi=-\dfrac{1}{2}$）。由数学归纳法，命题 15 得证。
+
+现在，我们已经知道，在余弦函数表里，除了 $\cos 0^{\circ}=1$，$\cos 90^{\circ}=0$ 和 $\cos 60^{\circ}=\dfrac{1}{2}$ 这三个值外，全部是无理数的近似值！
+
+正弦函数又如何呢？很显然有：
+
+\noindent\textbf{〔命题 16〕}\quad 若 $\sin\dfrac{m}{n}\pi\neq 0,\ \pm 1,\ \pm\dfrac{1}{2}$，则 $\sin\dfrac{m}{n}\pi$ 必为无理数，此处 $m$、$n$ 是任意整数，$n\neq 0$。
+
+\textbf{证明}\quad 根据
+\[\sin\frac{m}{n}\pi=\cos\left(\frac{\pi}{2}-\frac{m}{n}\pi\right)=\cos\frac{n-2m}{2n}\pi,\]
+即由命题 15 推出本命题。
+
+现在，我们乘胜前进，看看正切函数表里有哪些有理数是代表准确值的。
+
+\noindent\textbf{〔命题 17〕}\quad 若 $m$、$n$ 是任意整数，$n\neq 0$，则 $\tg\dfrac{m}{n}\pi$ 除了取 $0$ 和 $\pm 1$ 这些值之外，只能取无理数值。
+
+\textbf{证明}\quad 若 $\tg\dfrac{m}{n}\pi=\alpha$，$\alpha$ 为有理数。记 $\dfrac{m}{n}\pi=\varphi$，则
+\[\tg^{2}\varphi=\frac{\sin^{2}\varphi}{\cos^{2}\varphi}=\alpha^{2},\]
+即
+\[\frac{1-\cos^{2}\varphi}{\cos^{2}\varphi}=\alpha^{2}.\]
+由此解出 $\cos^{2}\varphi=\dfrac{1}{1+\alpha^{2}}$，从而 $\cos 2\varphi=\dfrac{2}{1+\alpha^{2}}-1$。要使 $\cos 2\varphi$ 是有理数，由命题 15，必须 $\cos 2\varphi=0$，或 $\pm 1$，或 $\pm\dfrac{1}{2}$。故 $\cos\varphi$ 只能取 $0$、$\pm 1$、$\pm\dfrac{1}{2}$、$\pm\dfrac{\sqrt{3}}{2}$、$\pm\dfrac{\sqrt{2}}{2}$，和这些值对应，$\sin\varphi$ 只能取 $\pm 1$、$0$、$\pm\dfrac{\sqrt{3}}{2}$、$\pm\dfrac{1}{2}$、$\pm\dfrac{\sqrt{2}}{2}$。想要 $\alpha=\dfrac{\sin\varphi}{\cos\varphi}$ 是有理数，只有 $\cos\varphi=\pm 1$ 或 $\pm\dfrac{\sqrt{2}}{2}$，对应地，只有当 $\tg\varphi=0,\ \pm 1$ 时才可能是有理数。命题 17 证毕。
+
+这样，正切函数表里，只有 $\tg 0^{\circ}=0$，$\tg 45^{\circ}=1$ 这两个准确值。别的都是无理数的近似值！
+
+从以上分析可见，我们在计算中，用到的许多数据本来都应该是无理数，只不过为了方便，都用有理数来近似地代替它们罢了。
+
+\zxswsub{练习题六}
+
+1. 若 $a$ 和 $b$ 都是正的有理数。求证：只有当 $a$、$b$ 是同一个有理数的整数幂时（例如 $a=\left(\dfrac{3}{5}\right)^{7}$，$b=\left(\dfrac{3}{5}\right)^{-2}$），$\log_{a}b$ 才是有理数。
+
+2. 若 $a$ 不是任何整系数代数方程的根，$b$ 是正的有理数，$a>0$，问在什么情形下 $\log_{a}b$ 才是有理数？
+
+3. 如果 $\sin\varphi$ 是有理数，那么 $\sin n\varphi$（$n$ 是整数）什么时候是有理数？
+
+4. 如果 $\varphi=\dfrac{m}{n}\pi$，那么当 $\sin\varphi+\cos\varphi$ 为何值时是有理数？
+
+5. 如果 $\varphi=\dfrac{m}{n}\pi$，那么当 $\sin\varphi$ 为何值时是整系数二次方程
+\[kx^{2}+l=0\]
+的根？

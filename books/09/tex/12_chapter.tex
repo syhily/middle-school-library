@@ -1,0 +1,25 @@
+\zxswsec{附录}
+
+\zxswsub{引理3的严格证明}
+
+对于引理 1 的证明，为便于读者理解，前面我们采用了一些几何直观方法，因为在证明引理 3 时用到了引理 1，显然这是不够严格的。下面提供一个避免用引理 1 的引理 3 的证明。
+
+如图 44，设两个矩形 $OABC$ 和 $OMNP$ 等积，令 $OA$、$OC$、$OM$、$OP$ 的长分别是 $l_{1}, h_{1}, l_{2}, h_{2}$。则有 $l_{1}h_{1}=l_{2}h_{2}$，即 $\dfrac{l_{1}}{l_{2}}=\dfrac{h_{2}}{h_{1}}$，因而 $AP \parallel MC$。又 $\dfrac{l_{1}-l_{2}}{h_{2}-h_{1}}=\dfrac{l_{2}}{h_{1}}$，即 $\dfrac{BD}{ND}=\dfrac{OM}{OC}$，有 $\triangle OMC \backsim \triangle DBN$，所以 $BN \parallel MC$。因此直线 $MC$、$AP$、$BN$ 互相平行。
+
+\zxswfig{0.35}{tikz/dig_p075_001}{图 44}
+
+下面分两种情形讨论：
+
+\zxswsub{1. 线段 $AP$ 和矩形 $OMDC$ 相交}
+
+设 $AP$ 和矩形 $OMDC$ 的 $MD$、$CD$ 交于 $F$、$G$，$FG$ 与矩形 $OABC$ 和 $OMNP$ 的公共部分截得五边形 $OMFGC$（图中的阴影线部分）。在矩形 $OABC$ 中有三角形 $GAB$ 和三角形 $FMA$；在矩形 $OMNP$ 中有三角形 $PFN$ 和三角形 $PCG$。由 $NB \parallel PA \parallel CM$，很容易证明 $\triangle FMA \cong \triangle NDB \cong \triangle PCG$，$\triangle GAB \cong \triangle PFN$，这就证得两个矩形是等组的。
+
+\zxswsub{2. 线段 $AP$ 和矩形 $OMDC$ 不相交}
+
+设 $AP$ 和矩形 $OMDC$ 不相交，$AP$ 和 $MN$、$CB$ 分别交于 $F$、$G$（图 45）。又 $CD=PN=GB=l_{2}$，因而 $2l_{2}<l_{1}$（上一种情形则是 $2l_{2}\geqslant l_{1}$）。设 $E$ 为 $OA$ 的中点，再从 $OM$ 方向，在线段 $OA$ 上依次作等于 $OM$ 的线段 $MQ$、$QT$、…。假设作到第 $k$ 个线段时，第一次使分点 $T$ 落在 $OE$ 的右边（即 $T$ 点位在线段 $EA$ 之内，图中 $k=3$）。对于线段 $OT$ 而言，有 $OT\geqslant\dfrac{1}{2}OA=\dfrac{1}{2}l_{1}$，即 $2OT\geqslant l_{1}$。
+
+\zxswfig{0.35}{tikz/dig_p076_001}{图 45}
+
+在矩形 $OMNP$ 中作一些平行于 $OM$ 的线段，使把矩形分成 $k$ 个全等的小矩形 $1, 2, 3, \cdots, k$。再沿 $OA$ 方向横向把这些小矩形依次标上 $k, k-1, \cdots, 3, 2, 1$（矩形 $k$ 未动）。结果这些小矩形拼成了一个新的矩形 $OTUV$。显然，矩形 $OTUV$ 与矩形 $OMNP$ 等组。
+
+现在矩形 $OTUV$ 与矩形 $OABC$ 不仅等积，而且矩形 $OTUV$ 的 $OT$ 边长，已满足不等式 $2OT\geqslant l_{1}$，将问题转化为第一种情形。因而矩形 $OTUV$ 和 $OABC$ 等组。再按引理 2，就有矩形 $OMNP$ 和 $OABC$ 等组。

@@ -1,0 +1,67 @@
+\zxswsec{36. 内外摆线本是一家}
+
+在第 35 节中，我们刚刚导出了内摆线族曲线的参数方程
+\[
+\begin{aligned}
+x & = (R - mR)\cos mt + h\cos(t - mt),\\y & = (R - mR)\sin mt - h\sin(t - mt),
+\end{aligned}
+\]
+并且强调其中的 $m$ 值应该在 0 与 1 之间。现在我们倒过来考虑，从上面的参数方程出发，给定了常数 $R$、$h$ 和 $m$ 之后，就可用描点法画出对应的曲线。如果我们在这方程中令 $m$ 取大于 1 的数值，结果画出的曲线会具有怎样的形状呢？
+
+为了解答这个问题，我们限定
+\[ m > 1, \]
+并且令
+\[ m_{1} = m - 1,\quad h_{1} = mR - R,\quad R_{1} = \frac{h}{m}, \]
+则有 $m_{1} > 0$，$h_{1} > 0$，$R_{1} > 0$，并且
+\[ m = m_{1} + 1,\quad h = mR_{1} = R_{1} + m_{1}R_{1}. \]
+将这些关系式代入上面的参数方程，得到
+\[
+\begin{aligned}
+x & = -h_{1}\cos(t + m_{1}t) + (R_{1} + m_{1}R_{1})\cos(-m_{1}t),\\y & = -h_{1}\sin(t + m_{1}t) - (R_{1} + m_{1}R_{1})\sin(-m_{1}t),
+\end{aligned}
+\]
+即
+\[
+\begin{aligned}
+x & = (R_{1} + m_{1}R_{1})\cos m_{1}t - h_{1}\cos(t + m_{1}t),\\y & = (R_{1} + m_{1}R_{1})\sin m_{1}t - h_{1}\sin(t + m_{1}t),
+\end{aligned}
+\]
+其中 $R_{1}$、$h_{1}$ 和 $m_{1}$ 都是正数。这正是第 34 节中导出的外摆线族曲线的方程。
+
+进而，当 $h = mR$ 时，有
+\[
+\begin{aligned}
+R_{1} & = \frac{h}{m} = \frac{mR}{m} = R,\\h_{1} & = mR - R = (m - 1)R = m_{1}R_{1},
+\end{aligned}
+\]
+因而这时得到外摆线。
+
+当 $h > mR$ 时，有
+\[
+\begin{aligned}
+R_{1} & = \frac{h}{m} > \frac{mR}{m} = R,\\h_{1} & = (m - 1)R = m_{1}R < m_{1}R_{1},
+\end{aligned}
+\]
+因而这时得到短幅外摆线。
+
+当 $h < mR$ 时，有
+\[
+\begin{aligned}
+R_{1} & = \frac{h}{m} < \frac{mR}{m} = R,\\h_{1} & = (m - 1)R = m_{1}R > m_{1}R_{1},
+\end{aligned}
+\]
+因而这时得到长幅外摆线。
+
+由此可见，内摆线族曲线和外摆线族曲线都属于一个更大的曲线族，它们的方程可以统一写成
+\[
+\begin{aligned}
+x & = (R - mR)\cos mt + h\cos(t - mt),\\y & = (R - mR)\sin mt - h\sin(t - mt),
+\end{aligned}
+\]
+其中 $R$、$h$、$m$ 都是正数。当 $0 < m < 1$ 时得到内摆线族曲线，$m > 1$ 时得到外摆线族曲线。当 $m = 1$ 时曲线退缩为一点 $(h, 0)$。特别，内摆线和外摆线的方程可以统一写成形式
+\[
+\begin{aligned}
+x & = (R - mR)\cos mt + mR\cos(t - mt),\\y & = (R - mR)\sin mt - mR\sin(t - mt),
+\end{aligned}
+\]
+当 $0 < m < 1$ 时为内摆线，$m > 1$ 时为外摆线。

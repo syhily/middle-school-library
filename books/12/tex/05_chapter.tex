@@ -1,0 +1,274 @@
+\zxswsec{五、应用数学归纳法证明不等式}
+
+数学归纳法又称完全归纳法，它是在研究以自然数为变量或与自然数有关的命题时常采用的推理方法之一. 数学归纳法的基本理论有：设有一个关于自然数 $n$ 的命题 $P(n)$. 若当 $n=1$ 时命题真，即 $P(1)$ 成立，而在设 $n=k$ 时命题真后，可推得 $n=k+1$ 时命题也真，即若假设 $P(k)$ 成立，可推得 $P(k+1)$ 成立（$k$ 为自然数），则此命题对一切自然数 $n$ 都真，即命题 $P(n)$ 对任何自然数都成立.
+
+很明显，数学归纳法应有两个步骤. 第一步是递推的基础，它起着奠基作用，第二步是“从 $k$ 到 $k+1$”的递推，实现从“有限”过渡到“无限”. 这两步缺一不可. 至于这个方法本身，它的依据是归纳公理，一般不加证明就采用了.
+
+和等式的证明一样，对于与自然数 $n$ 有关的不等式命题也常采用数学归纳法加以证明. 下面我们举例说明.
+
+\textbf{[例 1]}\quad 证明 $1+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\cdots+\frac{1}{n^{2}} < 2-\frac{1}{n}$ ($n>1$)
+
+\textbf{分析}\quad 用数学归纳法证时，要证当 $n=k+1$ 时，不等式 $A \vee B$ 成立. 一般先根据当 $n=k$ 时假设成立的不等式对 $A$（或 $B$）放大或缩小，得出 $A \vee C$（或得出 $C \vee B$）. 再设法证明 $C \vee B$ 成立（或 $A \vee C$ 成立），从而得出 $A \vee B$ 的结论.
+
+\textbf{证明}\quad i) 当 $n=2$ 时，
+\[\text{左边}=1+\frac{1}{2^{2}}=\frac{5}{4},\quad \text{右边}=2-\frac{1}{2}=\frac{3}{2},\]
+\[\therefore\ 1+\frac{1}{2^{2}} < 2-\frac{1}{2}.\]
+
+ii) 设 $n=k$ 时，结论成立，即有
+\[1+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\cdots+\frac{1}{k^{2}} < 2-\frac{1}{k},\]
+则当 $n=k+1$ 时，
+\[\begin{aligned}
+\because\ & 1+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\cdots+\frac{1}{k^{2}}+\frac{1}{(k+1)^{2}} \\
+& < 2-\frac{1}{k}+\frac{1}{(k+1)^{2}} \\
+& = 2-\frac{(k+1)^{2}-k}{k\cdot(k+1)^{2}} \\
+& = 2-\frac{k^{2}+k+1}{k(k+1)^{2}} \quad \text{（这里已推出“}A<C\text{”）} \\
+& < 2-\frac{k^{2}+k}{k(k+1)^{2}} \\
+& = 2-\frac{1}{k+1} \quad \text{（完成“}C<B\text{”的证明）},
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\ & 1+\frac{1}{2^{2}}+\frac{1}{3^{2}}+\cdots+\frac{1}{k^{2}}+\frac{1}{(k+1)^{2}} \\
+& < 2-\frac{1}{k+1}
+\end{aligned}\]
+成立.
+
+故对于大于 $1$ 的一切自然数 $n$，原不等式成立.
+
+用数学归纳法证不等式时，常遇到用简单的递推代换不一定行得通的情形，这是由于有时无法将 $n=k$ 时的不等式代换到 $n=k+1$ 时的不等式中去；有时虽能代换，但代换后的式子找不到或不存在递推关系. 这时经常需要利用前面几节介绍过的凑配、逼近、放大、缩小等方法，对 $n=k$ 时假设成立的不等式进行变形、运算，方能推得 $n=k+1$ 时要证的不等式成立.
+
+\textbf{[例 2]}\quad 已知 $a>0$、$a \neq 1$、$n \in N$，求证
+\[\frac{1+a^{2}+a^{4}+\cdots+a^{2n}}{a+a^{3}+a^{5}+\cdots+a^{2n-1}} > \frac{n+1}{n}.\]
+
+\textbf{分析}\quad 本题如不用数学归纳法证明，对不等式左边分子、分母求和，所得的式子很难与右边式子进行比较. 用数学归纳法证明，可将原式去分母变形为等价的不等式
+\[\begin{aligned}
+& n(1+a^{2}+a^{4}+\cdots+a^{2n}) \\
+& \quad -(n+1)(a+a^{3}+a^{5}+\cdots+a^{2n-1}) > 0.
+\end{aligned}\]
+
+\textbf{证明}\quad i) 当 $n=1$ 时，
+\[\text{左边}=(1+a^{2})-2a=(a-1)^{2}>0\]
+\[=\text{右边}\quad (\because\ a \neq 1)\]
+
+ii) 设 $n=k$ 时，
+\[\begin{aligned}
+& k(1+a^{2}+a^{4}+\cdots+a^{2k}) \\
+& \quad -(k+1)(a+a^{3}+\cdots+a^{2k-1}) > 0
+\end{aligned}\]
+成立，
+
+则 $n=k+1$ 时，要证
+
+\[\begin{aligned}
+& (k+1)(1+a^{2}+a^{4}+\cdots+a^{2k+2}) \\
+& \quad -(k+2)(a+a^{3}+\cdots+a^{2k+1}) > 0 \quad \text{成立}.
+\end{aligned}\]
+即
+\[\begin{aligned}
+& k(1+a^{2}+\cdots+a^{2k})-(k+1)(a+a^{3}+\cdots+a^{2k-1}) \\
+& \quad +(1+a^{2}+\cdots+a^{2k})-(a+a^{3}+\cdots+a^{2k-1}) \\
+& \quad +(k+1)a^{2k+2}-(k+2)a^{2k+1} > 0.
+\end{aligned}\]
+
+由归纳假定，只要证
+\[\begin{aligned}
+M =\ & (1+a^{2}+\cdots+a^{2k})-(a+a^{3}+\cdots+a^{2k-1}) \\
+& +(k+1)a^{2k+2}-(k+2)a^{2k+1} \geqslant 0
+\end{aligned}\]
+即可.
+
+\[\begin{aligned}
+M =\ & (1-a+a^{2}-a^{3}+a^{4}-a^{5}+\cdots+a^{2k}-a^{2k+1}) \\
+& +(k+1)a^{2k+2}-(k+1)a^{2k+1} \\
+=\ & [(1-a)+a^{2}(1-a)+a^{4}(1-a)+\cdots \\
+& +a^{2k}(1-a)]-(k+1)a^{2k+1}(1-a) \\
+=\ & (1-a)[1+a^{2}+a^{4}+\cdots+a^{2k}-(k+1)a^{2k+1}].
+\end{aligned}\]
+
+下面分 $a>1$ 和 $0<a<1$ 两种情形讨论.
+
+若 $0<a<1$，则 $1$、$a^{2}$、$a^{4}$、$\cdots$、$a^{2k-2}$ 均大于 $a^{2k}$，
+\[\begin{aligned}
+\therefore\ M &> (1-a)[\underbrace{a^{2k}+a^{2k}+\cdots+a^{2k}}_{k+1\,\text{项}}-(k+1)a^{2k+1}] \\
+&= (1-a)[(k+1)a^{2k}-(k+1)a^{2k+1}] \\
+&= (k+1)a^{2k}(1-a)^{2} > 0.
+\end{aligned}\]
+
+若 $a>1$ 则 $1$、$a^{2}$、$a^{4}$、$\cdots$、$a^{2k-2}$ 均小于 $a^{2k}$，
+\[\begin{aligned}
+M &= (a-1)[(k+1)a^{2k+1}-(1+a^{2}+a^{4}+\cdots+a^{2k})] \\
+&> (a-1)[(k+1)a^{2k+1}-(\underbrace{a^{2k}+a^{2k}+\cdots+a^{2k}}_{k+1\,\text{项}})] \\
+&= (a-1)[(k+1)a^{2k+1}-(k+1)a^{2k}] \\
+&= (k+1)a^{2k}(a-1)^{2} > 0.
+\end{aligned}\]
+
+$\therefore\ M>0$ 总成立.
+
+因此当 $n=k+1$ 时，
+\[\begin{aligned}
+& (k+1)(1+a^{2}+a^{4}+\cdots+a^{2k+2}) \\
+& \quad -(k+2)(a+a^{3}+\cdots+a^{2k+1}) > 0
+\end{aligned}\]
+也成立.
+
+所以对于一切自然数 $n$ 原不等式成立.
+
+\textbf{[例 3]}\quad 如果 $n$ 个（$n \geqslant 2$）正数的积等于 $1$，那么这 $n$ 个正数的和必不小于 $n$. 即若 $x_{1}$，$x_{2}$，$\cdots$，$x_{n}$ 都是正数，且有
+\[x_{1}\cdot x_{2}\cdot\cdots\cdot x_{n}=1,\]
+则
+\[x_{1}+x_{2}+\cdots+x_{n} \geqslant n.\]
+
+\textbf{分析}\quad 利用数学归纳法证题，第二步实现递推，一般是一个难点，这就要正确使用假设条件，设法将 $n=k+1$ 的式子转化成 $n=k$ 时的关系，再推得要求的结论.
+
+\textbf{证明}\quad i) 当 $n=2$ 时，设两正数 $x_{1}$、$x_{2}$ 满足条件 $x_{1}x_{2}=1$，可令
+\[x_{1}=\frac{p}{q},\ x_{2}=\frac{q}{p}.\ (p,q \in R^{+})\]
+$\because\ (p-q)^{2} \geqslant 0$（$x_{1}=x_{2}$ 时，等号成立），
+\[\therefore\ p^{2}+q^{2} \geqslant 2pq,\]
+\[\therefore\ \frac{p}{q}+\frac{q}{p} \geqslant 2,\quad \text{即}\quad x_{1}+x_{2} \geqslant 2.\]
+结论成立.
+
+ii) 设 $n=k$ 时结论成立，即当 $x_{i}>0$ ($i=1,2,\cdots,k$)，$x_{1}\cdot x_{2}\cdot\cdots\cdot x_{k}=1$ 时，有
+\[x_{1}+x_{2}+\cdots+x_{k} \geqslant k.\]
+则在 $n=k+1$ 时，
+
+① 若 $x_{1}=x_{2}=\cdots=x_{k+1}=1$，则
+\[x_{1}+x_{2}+\cdots+x_{k+1}=k+1,\]
+结论显然成立.
+
+② 若 $x_{1}$，$x_{2}$，$\cdots$，$x_{k}$，$x_{k+1}$ 不都相等时，
+
+由于 $x_{1}\cdot x_{2}\cdot\cdots\cdot x_{k}\cdot x_{k+1}=1$，
+
+所以在 $x_{1}$，$x_{2}$，$\cdots$，$x_{k}$，$x_{k+1}$ 中至少有一个大于 $1$，有一个小于 $1$.
+
+又由于 $x_{1}$，$x_{2}$，$\cdots$，$x_{k}$，$x_{k+1}$ 它们之间无顺序性，故不妨设 $x_{1}<1$，$x_{k+1}>1$. 而乘积可写为：
+\[(x_{1}\cdot x_{k+1})\cdot x_{2}\cdot\cdots\cdot x_{k}=1.\]
+
+由假设，对 $k$ 个数 $(x_{1}x_{k+1})$、$x_{2}$、$\cdots$、$x_{k}$ 来说，
+\[x_{1}\cdot x_{k+1}+x_{2}+\cdots+x_{k} \geqslant k.\]
+
+而
+\[\begin{aligned}
+& x_{1}+x_{2}+\cdots+x_{k}+x_{k+1} \\
+& \quad =[(x_{1}\cdot x_{k+1})+x_{2}+\cdots+x_{k}]+x_{k+1}-x_{1}x_{k+1}+x_{1} \\
+& \quad \geqslant k+x_{k+1}-x_{1}x_{k+1}+x_{1} \\
+& \quad = k+1+x_{k+1}(1-x_{1})-1+x_{1} \\
+& \quad = k+1+(x_{k+1}-1)(1-x_{1}) \\
+& \quad > k+1.
+\end{aligned}\]
+（这里 $(x_{k+1}-1)(1-x_{1})>0$）
+
+$\therefore\ x_{1}+x_{2}+\cdots+x_{k+1} > k+1$，
+
+结论仍然成立.
+
+所以对于一切自然数 $n$ ($n \geqslant 2$) 结论成立，并且只限于 $x_{1}=x_{2}=\cdots=x_{n}$ 时，等号成立.
+
+\textbf{[例 4]}\quad 若 $x_{i}$、$y_{i}$ ($i=1,2,\cdots,n$) 是实数，且
+\[x_{1} \geqslant x_{2} \geqslant \cdots \geqslant x_{n};\quad y_{1} \geqslant y_{2} \geqslant \cdots \geqslant y_{n}.\]
+而 $z_{1}$、$z_{2}$、$\cdots$、$z_{n}$ 是 $y_{1}$、$y_{2}$、$\cdots$、$y_{n}$ 的任一种重新排列.
+
+求证：$x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{n}y_{n} \geqslant x_{1}z_{1}+x_{2}z_{2}+\cdots+x_{n}z_{n}$.
+
+\textbf{证明}\quad i) 当 $n=1$ 时，显然左边 $=x_{1}y_{1}>x_{1}z_{1}=$ 右边.
+
+当 $n=2$ 时，左边 $=x_{1}y_{1}+x_{2}y_{2}$；
+
+右边只能是 $x_{1}y_{2}+x_{2}y_{1}$ 或 $x_{1}y_{1}+x_{2}y_{2}$.
+
+后一种情形左、右相等，而前一种情形有：
+\[(x_{1}y_{1}+x_{2}y_{2})-(x_{1}y_{2}+x_{2}y_{1})=(x_{1}-x_{2})(y_{1}-y_{2}) \geqslant 0.\]
+\[(\because\ x_{1} \geqslant x_{2},\ y_{1} \geqslant y_{2})\]
+\[\therefore\ x_{1}y_{1}+x_{2}y_{2} \geqslant x_{1}z_{1}+x_{2}z_{2}.\]
+
+ii) 设 $n=k$ 时，
+\[x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{k}y_{k} \geqslant x_{1}z_{1}+x_{2}z_{2}+\cdots+x_{k}z_{k}\]
+成立.
+
+则 $n=k+1$ 时，
+\[\text{左边}=x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{k}y_{k}+x_{k+1}y_{k+1},\]
+\[\text{右边}=x_{1}z'_{1}+x_{2}z'_{2}+\cdots+x_{k}z'_{k}+x_{k+1}z'_{k+1}.\]
+（$z'_{1}$、$z'_{2}$、$\cdots$、$z'_{k+1}$ 是 $y_{1}$、$y_{2}$、$\cdots$、$y_{k+1}$ 的一种排列）
+
+① 若 $z'_{k+1}=y_{k+1}$，则
+\[x_{k+1}y_{k+1}=x_{k+1}z'_{k+1}.\]
+
+\[\begin{aligned}
+\therefore\ & x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{k}y_{k}+x_{k+1}y_{k+1} \\
+& \geqslant x_{1}z'_{1}+x_{2}z'_{2}+\cdots+x_{k}z'_{k}+x_{k+1}z'_{k+1}.
+\end{aligned}\]
+
+② 若 $z'_{k+1} \neq y_{k+1}$，则 $z'_{1}$、$z'_{2}$、$\cdots$、$z'_{k}$ 中必有一数为 $y_{k+1}$，不妨设 $z'_{i}=y_{k+1}$（$1 \leqslant i \leqslant k$）那么 $z'_{k+1}$ 是 $y_{1}$、$y_{2}$、$\cdots$、$y_{k}$ 中的某一个数.
+
+则
+\[\begin{aligned}
+\text{右边} &= x_{1}z'_{1}+\cdots+x_{i-1}z'_{i-1}+x_{i}z'_{i}+x_{i+1}z'_{i+1}+\cdots+x_{k+1}z'_{k+1} \\
+&= x_{1}z'_{1}+\cdots+x_{i-1}z'_{i-1}+x_{i}z'_{k+1}+x_{i+1}z'_{i+1}+\cdots \\
+& \quad +x_{k+1}z'_{k+1}-x_{i}z'_{k+1}+x_{i}z'_{i} \\
+&= (x_{1}z'_{1}+\cdots+x_{i-1}z'_{i-1}+x_{i}z'_{k+1}+x_{i+1}z'_{i+1}+\cdots \\
+& \quad +x_{k}z'_{k})+x_{k+1}z'_{k+1}-x_{i}z'_{k+1}+x_{i}z'_{i}.
+\end{aligned}\]
+
+$\because$ 括号中的 $k$ 项中的 $z'_{1}$、$z'_{2}$、$\cdots$、$z'_{i-1}$、$z'_{k+1}$、$z'_{i+1}$、$\cdots$、$z'_{k}$ 是 $y_{1}$、$y_{2}$、$\cdots$、$y_{k}$ 的一种排列.
+
+$\therefore$ 由假设有：
+\[\begin{aligned}
+& x_{1}z'_{1}+\cdots+x_{i-1}z'_{i-1}+x_{i}z'_{k+1}+x_{i+1}z'_{i+1}+\cdots+x_{k}z'_{k} \\
+& \quad \leqslant x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{k}y_{k}.
+\end{aligned}\]
+
+这样，只要证
+\[x_{k+1}y_{k+1} \geqslant x_{k+1}z'_{k+1}-x_{i}z'_{k+1}+x_{i}z'_{i}.\]
+（用比较法证）
+
+$\because\ z'_{i}=y_{k+1}$，
+\[\begin{aligned}
+\therefore\ & x_{k+1}y_{k+1}-(x_{k+1}z'_{k+1}-x_{i}z'_{k+1}+x_{i}z'_{i}) \\
+& = (x_{k+1}y_{k+1}-x_{k+1}z'_{k+1})+(x_{i}z'_{k+1}-x_{i}y_{k+1}) \\
+& = x_{k+1}(y_{k+1}-z'_{k+1})+x_{i}(z'_{k+1}-y_{k+1}) \\
+& = (y_{k+1}-z'_{k+1})(x_{k+1}-x_{i})
+\end{aligned}\]
+
+而 $x_{k+1} \leqslant x_{i}$，$y_{k+1} \leqslant z'_{k+1}$（$z'_{k+1}$ 是 $y_{1}$，$y_{2}$，$\cdots$，$y_{k}$ 中的一个数）
+\[\therefore\ (y_{k+1}-z'_{k+1})(x_{k+1}-x_{i}) \geqslant 0\]
+\[\therefore\ x_{k+1}y_{k+1} \geqslant x_{k+1}z'_{k+1}-x_{i}z'_{k+1}+x_{i}z'_{i}\]
+\[\begin{aligned}
+\therefore\ & x_{1}y_{1}+x_{2}y_{2}+\cdots+x_{k}y_{k}+x_{k+1}y_{k+1} \\
+& \geqslant x_{1}z'_{1}+x_{2}z'_{2}+\cdots+x_{k}z'_{k}+x_{k+1}z'_{k+1}
+\end{aligned}\]
+成立.
+
+所以对一切自然数 $n$，原不等式成立.
+
+这个不等式说明了，对于和式 $\sum x_{i}y_{i}$ 来说，$x_{i}$、$y_{i}$ 都按从小到大的顺序排列时，这个和式最大；类似地还可证明，$x_{i}$ 和 $y_{i}$ 按大、小相反的顺序排列时，和式最小. 即
+\[\zxswcases{$x_{1}$ & $\geqslant x_{2} \geqslant \cdots \geqslant x_{n},$\\$y_{1}$ & $\leqslant y_{2} \leqslant \cdots \leqslant y_{n}$}\]
+时，$\sum x_{i}y_{i}$ 最小.
+
+这两个排序不等式，在有关排队论的问题中有着重要的应用. 也可以这个不等式为依据，推导出许多其他的不等式.
+
+对某些较复杂的不等式，为了解决在证明过程中无法把 $n=k$ 时假设成立的不等式代换到 $n=k+1$ 时要证的不等式中去的矛盾，有时可利用改变形式的数学归纳法去证明. 常用的有一种“逆推数学归纳法”：先证明对某些特殊的自然数的无穷数列不等式成立（这时由于这些数的特殊性，不等式变得较易证明了），它构成了归纳的基础；再证明假设当 $n=k$ 时不等式成立，可导出当 $n=k-1$ 时不等式也成立，从而就可归纳出对一切自然数 $n$，不等式都成立. 这种证法的好处是从 $n=k$ 向 $n=k-1$ 转化时，是从“多”向“少”转化，多出的部分就可自由选取而使之适合证明的需要（我们前面介绍过的利用
+\[\sin\frac{A+B+C+D}{4} \geqslant \frac{\sin A+\sin B+\sin C+\sin D}{4}\]
+证明
+\[\sin\frac{A+B+C}{3} \geqslant \frac{\sin A+\sin B+\sin C}{3},\]
+就是运用这种从“多”向“少”转化的方法）. 下面一章中，将要应用这一方法证明基本不等式 $H \leqslant G \leqslant A$ 的一般情形.
+
+\zxswsub{练习题五}
+
+用数学归纳法证明：
+
+1. $\sqrt{a+\sqrt{a+\sqrt{a+\cdots+\sqrt{a}}}} < \sqrt{a}+1$（$n$ 重根号）.
+
+2. 若 $x_{1}, x_{2}, \cdots, x_{n}$ 同号，且都大于 $-1$. 则
+\[(1+x_{1})(1+x_{2})\cdot\cdots\cdot(1+x_{n}) > 1+x_{1}+x_{2}+\cdots+x_{n}.\]
+
+3. $n \in N$、$n>1$，则 $n|\sin x| > |\sin nx|$.
+
+4. 求证：若数列 $\{a_{n}\}$ 有 $a_{n}>0$、$a_{n+1} \leqslant a_{n}-a_{n}^{2}$，则
+\[a_{n} < \frac{1}{n}.\]
+
+5. 已知数列 $\{x_{n}\}$，其中 $x_{1}=\alpha>2$，
+\[x_{n+1}=\frac{x_{n}^{2}}{2(x_{n}-1)} \quad (n=1,2,\cdots).\]
+求证：(1) 若 $\alpha \leqslant 3$，则
+\[x_{n} \leqslant 2+\frac{1}{2^{n-1}};\]
+
+(2) 若 $\alpha>3$，则当
+\[n \geqslant \frac{\lg\frac{\alpha}{3}}{\lg\frac{4}{3}}\]
+时，必有 $x_{n+1}<3$.

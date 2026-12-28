@@ -1,0 +1,51 @@
+\zxswsec{75. 斜环索线}
+
+在机械产品设计过程中，需要很多理论知识，其中有一个理论分支叫做机构综合学. 在机构综合学中用到很多有关曲线的知识，特别是常常讨论一种所谓布尔密斯特曲线，也就是斜环索线. 它是环索线的一种直接推广.
+
+如图 75.1，已知定直线 $l$，$l$ 上的定点 $O$ 和不在 $l$ 上的定点 $A$. 设 $B$ 是 $l$ 上的动点，在直线 $AB$ 上向 $B$ 点两侧取 $BM = BN = BO$，则 $M$ 和 $N$ 的轨迹就叫做斜环索线. 特例当 $AO \perp l$ 时，斜环索线化为前面已讨论过的环索线.
+
+\zxswfig{0.3}{tikz/dig_p139_004}{}
+
+作 $AD \perp l$，垂足为 $D$. 我们取 $A$ 为极点，$AD$ 为极轴，来求斜环索线的极坐标方程. 为此，记 $AD = a$，$OD = |b|$，其中 $b$ 的符号根据点 $O$ 的位置决定：当 $O$ 在极轴上方时 $b > 0$，$O$ 在极轴下方时 $b < 0$，$O$ 在极轴上（即与 $D$ 重合）时 $b = 0$. 设 $\angle DAB = \theta$，则
+\[
+\begin{aligned}
+AB & = \frac{a}{\cos\theta}, \quad DB = a\tg\theta,\\OB & = DB - DO = a\tg\theta - b.
+\end{aligned}
+\]
+这时点 $M$ 的极角是 $\theta$，极半径是
+\[
+\begin{aligned}
+\rho &= AM = AB + BM = AB + BO \\
+&= \frac{a}{\cos\theta} + a\tg\theta - b.
+\end{aligned}
+\]
+把点 $N$ 的极角看成 $\theta_1 = \theta + \pi$，则其极半径为
+\[
+\begin{aligned}
+\rho_1 &= -AN = -(AB - BN) = -(AB - BO) \\
+&= -\frac{a}{\cos\theta} + a\tg\theta - b = \frac{a}{\cos\theta_1} + a\tg\theta_1 - b.
+\end{aligned}
+\]
+因而点 $M$ 和 $N$ 的极坐标都满足方程
+\[
+\rho = \frac{a}{\cos\theta} + a\tg\theta - b,
+\]
+这就是斜环索线的极坐标方程.
+
+把斜环索线的极坐标方程改写成
+\[
+\rho\cos\theta - a = a\sin\theta - b\cos\theta,
+\]
+两边同乘以 $\rho$，然后平方，得到
+\[
+\rho^2(\rho\cos\theta - a)^2 = (a\rho\sin\theta - b\rho\cos\theta)^2.
+\]
+化为直角坐标，取 $A$ 为坐标原点，$AD$ 为 $x$ 轴，则有 $\rho\cos\theta = x$，$\rho\sin\theta = y$，方程化为
+\[
+(x^2 + y^2)(x - a)^2 = (ay - bx)^2.
+\]
+化简后得到
+\[
+(x^2 + y^2)(x - 2a) + (a^2 - b^2)x + 2aby = 0
+\]
+这就是斜环索线的直角坐标方程.

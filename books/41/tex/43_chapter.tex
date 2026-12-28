@@ -1,0 +1,110 @@
+\zxswsec{帕斯卡六边形定理}
+
+“任何内接于圆锥曲线（圆，椭圆，双曲线及抛物线）的六边形，三组对边（或它们的延长线）的交点在一直线上。”（图 2-47）
+
+\zxswfig{0.62}{tikz/dig_p229_002}{图 2-47}
+
+布莱兹·帕斯卡（Blaise Pascal，1623～1662）是法国的数学家、物理学家、哲学家，他在 16 岁写了《试论圆锥曲线》，其中“帕斯卡六边形定理”作为现代射影几何基本定理之一而载入史册。从这条定理可以推出圆锥曲线的许许多多性质，帕斯卡自己就推得 400 余条定理。可以这样说，仅此定理就足以使帕斯卡作为一流数学家而名扬世界。
+
+下面，我们来证明对于内接于圆的任意六边形，每双对边或其延长线的交点在一直线上。
+
+证明这定理要用到两个辅助定理：梅内劳斯\footnote{梅内劳斯·亚历山大（公元前一世纪末）是古希腊天文学家和几何学家，在他所写的球面三角论文中有这著名定理。}定理与梅内劳斯定理的逆定理，这两个定理是这样的：
+
+\textbf{梅内劳斯定理}\quad 一条直线截 $\triangle ABC$ 的三条边 $AB$、$AC$、$BC$（或其延长线）所得的交点分别为 $X$、$Y$、$Z$，则
+\[
+\frac{AX}{XB}\cdot\frac{BZ}{ZC}\cdot\frac{CY}{YA}=1.
+\]
+
+这个定理可以通过 $\triangle ABC$ 的三顶点 $A$、$B$、$C$ 分别向直线任作三条平行线来证明（图 2-48）。如果平行线与直线的交点是 $D$、$E$、$F$，则 $BD \parallel AE \parallel CF$。根据相交直线与平行直线截成比例线段的定理，可得
+
+\zxswfig{0.42}{tikz/dig_p232_001}{图 2-48}
+
+\[
+\frac{AX}{XB}=\frac{AE}{BD},
+\]
+\[
+\frac{BZ}{ZC}=\frac{BD}{CF},
+\]
+\[
+\frac{CY}{YA}=\frac{CF}{AE}.
+\]
+
+三式相乘，得
+\[
+\frac{AX}{XB}\cdot\frac{BZ}{ZC}\cdot\frac{CY}{YA}
+=\frac{AE}{BD}\cdot\frac{BD}{CF}\cdot\frac{CF}{AE}=1.
+\]
+
+\textbf{梅内劳斯定理的逆定理}\quad 在 $\triangle ABC$ 的边 $AB$、$AC$、$BC$（或其延长线）上分别取点 $X$、$Y$、$Z$，若
+\[
+\frac{AX}{XB}\cdot\frac{BZ}{ZC}\cdot\frac{CY}{YA}=1,
+\]
+则 $X$、$Y$、$Z$ 在同一直线上。
+
+这个定理可以用同一法来证明。假设结论不成立，即 $X$、$Y$、$Z$ 不在一直线上，则可另找一点 $Z'$（图 2-49），使 $X$、$Y$、$Z'$ 在一直线上，然后证明点 $Z'$ 与点 $Z$ 是同一点，即 $X$、$Y$、$Z$ 在同一直线上。
+
+很明显，如果 $X$、$Y$、$Z'$ 三点在一直线上，根据梅内劳斯定理有
+\[
+\frac{AX}{XB}\cdot\frac{BZ'}{Z'C}\cdot\frac{CY}{YA}=1.
+\]
+但已知
+\[
+\frac{AX}{XB}\cdot\frac{BZ}{ZC}\cdot\frac{CY}{YA}=1,
+\]
+\[
+\therefore\quad \frac{BZ'}{Z'C}=\frac{BZ}{ZC}.
+\]
+所以 $Z'$ 与 $Z$ 重合，$X$、$Y$、$Z$ 在同一直线上。
+
+下面，就圆的情况证明帕斯卡六边形定理：
+
+已知：$ABCDEF$ 为 $\odot O$ 的内接任意六边形（图 2-50），$L$、$M$、$N$ 分别为六边形三组对边 $AB$ 与 $ED$、$BC$ 与 $FE$、$AF$ 与 $CD$ 延长线的交点。
+
+求证：$L$、$M$、$N$ 在一直线上。
+
+\zxswfig{0.86}{tikz/dig_p233_001}{图 2-50}
+
+\textbf{证明}\quad 因 $LDE$ 为 $\triangle IJK$ 的截线，根据梅内劳斯定理，有
+\[
+\frac{LJ}{LK}\cdot\frac{EK}{EI}\cdot\frac{DI}{DJ}=1.
+\]
+同样，直线 $MCB$ 为 $\triangle IJK$ 的截线，有
+\[
+\frac{MK}{MI}\cdot\frac{CI}{CJ}\cdot\frac{BJ}{BK}=1;
+\]
+直线 $NFA$ 是 $\triangle IJK$ 的截线，有
+\[
+\frac{NI}{NJ}\cdot\frac{AJ}{AK}\cdot\frac{FK}{FI}=1.
+\]
+
+三式相乘，得
+\[
+\frac{LJ}{LK}\cdot\frac{EK}{EI}\cdot\frac{DI}{DJ}\cdot
+\frac{MK}{MI}\cdot\frac{CI}{CJ}\cdot\frac{BJ}{BK}\cdot
+\frac{NI}{NJ}\cdot\frac{AJ}{AK}\cdot\frac{FK}{FI}=1,
+\]
+
+整理，得
+\[
+\frac{LJ}{LK}\cdot\frac{MK}{MI}\cdot\frac{NI}{NJ}\cdot
+\frac{EK\cdot FK}{AK\cdot BK}\cdot\frac{DI\cdot CI}{EI\cdot FI}\cdot
+\frac{BJ\cdot AJ}{DJ\cdot CJ}=1.
+\]
+
+根据圆幂定理
+\[
+EK\cdot FK=AK\cdot BK,
+\]
+\[
+DI\cdot CI=EI\cdot FI,
+\]
+\[
+BJ\cdot AJ=DJ\cdot CJ.
+\]
+
+于是上式化简为
+\[
+\frac{LJ}{LK}\cdot\frac{MK}{MI}\cdot\frac{NI}{NJ}=1.
+\]
+
+由梅内劳斯定理的逆定理，知 $LMN$ 为 $\triangle IJK$ 的截线，即 $L$、$M$、$N$ 三点在一直线上。

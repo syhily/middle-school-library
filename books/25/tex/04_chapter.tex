@@ -1,0 +1,388 @@
+\zxswsec{四、三角不等式在初等几何上的应用}
+
+\zxswsub{1. 解几何极值问题}
+
+用带“$=$”的不等式求最大（小）值常常很便利。但也有一些要注意的地方。例如，利用 $f(x) \leqslant c$ 确定 $f(x)$ 的最大值为 $c$ 时，就必须满足以下两点：
+
+（1）“$=$”在 $x$ 的取值范围内可以达到；
+
+（2）$c$ 为独立于 $x$ 的常数。
+
+违反了（1），答案肯定是错的。违反了（2）则有可能答案对，但解题的论据是不成立的。
+
+为了说明并强调这两点，我们举几个错误的例子。
+
+例如，由 $\sin x \leqslant 1$ 和 $\cos x \leqslant 1$ 可得 $\sin x+\cos x \leqslant 2$，但 $2$ 不是 $\sin x+\cos x$ 的最大值，因为“$=$”实际上达不到。我们已经熟知，$\sin x+\cos x$ 的最大值是 $\sqrt{2}$。
+
+又例如当 $x>-\dfrac{1}{2}$ 时，
+\[ (x+2)(2x+1) \leqslant \left(\frac{3x+3}{2}\right)^{2}, \]
+等号仅当 $x+2=2x+1$ 即 $x=1$ 时取得。但我们不能说 $(x+2)(2x+1)$ 当 $x=1$ 时取得最大值
+\[ \left(\frac{3\times 1+3}{2}\right)^{2}=9. \]
+因为 $\left(\dfrac{3x+3}{2}\right)^{2}$ 仅当 $x=1$ 时取得常数 $9$，并不是与 $x$ 无关的。事实上 $(x+2)(2x+1)$ 没有最大值。
+
+一种容易出现的错误如下：因为 $2\cos^{2}x \leqslant 2$，所以
+\[ \cos^{2}x-1 \leqslant 1-\cos^{2}x, \]
+$1-\cos^{2}x$ 的最大值是 $1$，于是就错误地断定 $\cos^{2}x-1$ 的最大值是 $1$。实际上 $\cos^{2}x-1$ 的最大值是 $0$。错误的原因在于，当
+\[ f(x) \leqslant g(x) \leqslant c \]
+时，我们不能简单地认为 $g(x)$ 的最大值 $c$ 就是 $f(x)$ 的最大值。这是因为两个等号成立的条件不一定相同。只有条件相同，$c$ 才是 $f(x)$ 的最大值。
+
+下面我们再举几个正确运用三角不等式求几何极值的例子。
+
+[例 1] 如果 $\triangle ABC$ 的面积 $\Delta$ 一定，且满足下列条件之一：（1）三边乘积最小，（2）三边之和最小，（3）三边平方和最小，（4）外接圆最小，那么三角形是正三角形。
+
+相应地，如果 $\triangle ABC$ 具有下列条件之一，（1）三边乘积一定，（2）三边之和一定，（3）三边平方和一定，（4）外接圆一定，那么具有最大面积 $\Delta$ 时 $\triangle ABC$ 是正三角形。
+
+\textbf{证明}\quad 由于
+\[ \Delta \leqslant \frac{\sqrt{3}}{4}(abc)^{2/3},\quad \Delta \leqslant \frac{s^{2}}{3\sqrt{3}}, \]
+\[ \Delta \leqslant \frac{a^{2}+b^{2}+c^{2}}{4\sqrt{3}},\quad \Delta \leqslant \frac{3\sqrt{3}}{4}R^{2}, \]
+当且仅当 $a=b=c$ 时取“$=$”，所以本例得证。
+
+[例 2] 求证，在 $\triangle ABC$ 中，如果 $\dfrac{h_{a}}{r}$ 一定，那么角 $A$ 最大时 $\triangle ABC$ 是等腰三角形；如果 $A$ 一定，那么 $\dfrac{h_{a}}{r}$ 最大时 $\triangle ABC$ 是等腰三角形。
+
+\textbf{证明}\quad
+\begin{align*}
+\frac{h_{a}}{r}&=\frac{2\Delta}{a}\cdot\frac{s}{\Delta}=\frac{2s}{a}=\frac{a+b+c}{a}\\
+&=1+\frac{b+c}{a}=1+\frac{\sin B+\sin C}{\sin A}\\
+&=1+\frac{2\sin\dfrac{B+C}{2}\cos\dfrac{B-C}{2}}{2\sin\dfrac{B+C}{2}\cos\dfrac{B+C}{2}}\\
+&=1+\frac{\cos\dfrac{B-C}{2}}{\cos\dfrac{B+C}{2}} \leqslant 1+\frac{1}{\cos\dfrac{B+C}{2}}\\
+&=1+\frac{1}{\sin\dfrac{A}{2}},
+\end{align*}
+即 $\dfrac{h_{a}}{r} \leqslant 1+\dfrac{1}{\sin\dfrac{A}{2}}$。
+
+其中等号当且仅当 $B=C$ 时取得。得证。
+
+从这两个例子可以看出，一个不等式
+\[ f \leqslant g \]
+往往可以给出两个对偶的极值命题：当 $g$ 为常数时，函数 $f$ 有最大值 $g$；当 $f$ 是常数时，函数 $g$ 有最小值 $f$。
+
+[例 3] 求证，外接同一椭圆的各个 $n$ 边形中，以各相邻顶点离心角之差相等的 $n$ 边形面积最大。
+
+\textbf{证明}\quad 令 $n$ 边形 $A_{1}A_{2}\cdots A_{n}$ 的外接椭圆参数方程为
+\[ \zxswcases{$x$ & $=a\cos\varphi,$\\$y$ & $=b\sin\varphi,$} \]
+（$\varphi$ 为离心角）。
+
+各顶点为 $A_{i}(a\cos\varphi_{i},b\sin\varphi_{i})$，$i=1,2,\cdots,n$，$\varphi_{1}<\varphi_{2}<\cdots<\varphi_{n}$，面积为 $S$，则
+\begin{align*}
+2S&=\begin{vmatrix} a\cos\varphi_{1} & b\sin\varphi_{1} \\ a\cos\varphi_{2} & b\sin\varphi_{2} \end{vmatrix}+\cdots+\begin{vmatrix} a\cos\varphi_{1} & b\sin\varphi_{1} \\ a\cos\varphi_{n} & b\sin\varphi_{n} \end{vmatrix}\\
+&=ab\big[|\sin(\varphi_{2}-\varphi_{1})|+\cdots+|\sin(\varphi_{n}-\varphi_{1})|\big]\\
+&=ab\big[\sin(\varphi_{2}-\varphi_{1})+\cdots+\sin(\varphi_{1}+2\pi-\varphi_{n})\big],
+\end{align*}
+因为张角 $\varphi_{2}-\varphi_{1}$，$\varphi_{3}-\varphi_{2}$，…，$\varphi_{n}-\varphi_{n-1}$，$\varphi_{1}+2\pi-\varphi_{n}$ 显然都可小于 $\pi$，$\sin x$ 在 $(0,\pi)$ 上是凹函数，
+\[ \therefore\quad 2S \leqslant nab\sin\frac{2\pi}{n}. \]
+等号当且仅当 $\varphi_{2}-\varphi_{1}=\varphi_{3}-\varphi_{2}=\cdots=\varphi_{1}+2\pi-\varphi_{n}$ 时成立。于是本例得证。
+
+特别，当 $a=b$ 时，有下述结论：
+
+外接同一圆的各个 $n$ 边形中，以正 $n$ 边形的面积最大，其最大值为 $\dfrac{1}{2}na^{2}\sin\dfrac{2\pi}{n}$。
+
+[例 4] 如果 $P$、$Q$ 在 $\triangle ABC$ 周界上，被 $PQ$ 截出的三角形面积与 $\triangle ABC$ 面积之比为定值 $\lambda$，求 $PQ$ 的最小长。
+
+\textbf{解}\quad 先令 $P$ 在 $A$、$B$ 间，$Q$ 在 $A$、$C$ 间，设 $\angle APQ=P$，$\angle AQP=Q$，那么
+\begin{align*}
+PQ^{2}&=\frac{2\lambda\Delta\sin A}{\sin P\sin Q}=\frac{4\lambda\Delta\sin A}{\cos(P-Q)+\cos A}\\
+&\geqslant \frac{4\lambda\Delta\sin A}{1+\cos A}=4\lambda\Delta\tg\frac{A}{2}.
+\end{align*}
+当且仅当 $P=Q$ 时，“$=$”成立。此时 $PQ^{2}$ 达到最小值 $4\lambda\Delta\tg\dfrac{A}{2}$。如果 $P$、$Q$ 在 $BC$、$AC$ 上时，同理可知 $PQ^{2}$ 最小值为 $4\lambda\Delta\tg\dfrac{C}{2}$。如果 $P$、$Q$ 在 $BC$、$AB$ 上时，$PQ^{2}$ 最小值为 $4\lambda\Delta\tg^{2}\dfrac{B}{2}$。
+
+不妨设 $A \leqslant B \leqslant C$，从而 $\tg\dfrac{A}{2} \leqslant \tg\dfrac{B}{2} \leqslant \tg\dfrac{C}{2}$，所以最小的 $PQ$ 两端应置于最小角的夹边上，且 $AP=AQ=\sqrt{\lambda bc}$。
+
+本例告诉我们，要把一个三角形的田分成面积比为 $\lambda:(1-\lambda)$ 的两部分，为了使其中的田埂最短（这样可能占用较少的田亩），必须截出一个等腰三角形田块，其顶角为原三角形的最小角。
+
+\zxswsub{练习题十}
+
+1. 求证，如果 $\triangle ABC$ 面积一定，那么具有最大内切圆的三角形是正三角形；如果内切圆一定，则具有最小面积的三角形是正三角形。
+
+2. 求证，如果周长一定，那么具有最大内切圆的三角形是正三角形；如果内切圆一定，那么具有最小周长的三角形是正三角形。
+
+3. 求证，如果内切圆一定，那么具有最小外接圆的三角形是正三角形；如果外接圆一定，那么具有最大内切圆的三角形是正三角形。
+
+4. 求证，如果周长一定，那么具有最小外接圆的三角形是正三角形；如果外接圆一定，那么具有最大周长的三角形是正三角形。
+
+5. 求证，如果内切圆一定，那么三高之和最小的三角形是正三角形；如果三高之和一定，那么具有最大内切圆的三角形是正三角形。
+
+6. 求证，如果内切圆一定，那么三条角平分线之和最小的三角形是正三角形；如果三条角平分线之和一定，那么具有最大内切圆的三角形是正三角形。
+
+7. 求证，如果周长一定，那么三高之和最大的三角形是正三角形；如果三高之和一定，那么具有最小周长的三角形是正三角形。
+
+8. 求证，如果周长一定，那么三条角平分线之和最大的三角形是正三角形；如果三条角平分线之和一定，那么具有最小周长的三角形是正三角形。
+
+9. 求证，如果外接圆一定，那么（1）三高之和最大，或（2）三条角平分线之和最大，或（3）三条中线之和最大的三角形是正三角形；如果（1）三高之和一定，或（2）三条角平分线之和一定，或（3）三条中线之和一定，那么具有最小外接圆的三角形是正三角形。
+
+10. 求证，如果 $a$、$A$（或 $a$、$R$，或 $A$、$R$）一定，那么具有最大面积的三角形是等腰三角形。
+
+11. 求证，如果 $\Delta$、$A$ 一定，那么具有最小 $a$ 的三角形是等腰三角形。
+
+12. 求证，如果 $\Delta$、$a$（或 $h$、$a$ 或 $\Delta$、$h$）一定，那么具有最大 $A$ 的三角形是等腰三角形。
+
+13. 求证，如果 $R$、$A$（或 $a$、$A$，或 $R$、$a$）一定，那么具有最大 $h_{a}$ 的三角形是等腰三角形。
+
+14. 求证，如果 $h_{a}$、$\Delta$ 一定，那么具有最小 $R$ 的三角形是等腰三角形。
+
+15. 求证，如果 $h_{a}$、$R$ 一定，那么具有最大 $\Delta$ 的三角形是等腰三角形。
+
+16. 试由
+\[ h_{a} \leqslant r\left(1+\csc\frac{A}{2}\right), \]
+\[ r \leqslant s\tg\frac{A}{2}\left(\sec\frac{A}{2}-\tg\frac{A}{2}\right)^{2}, \]
+\[ s \leqslant 2R\cos\frac{A}{2}\left(1+\sin\frac{A}{2}\right), \]
+\[ r \leqslant 2R\sin\frac{A}{2}\left(1-\sin\frac{A}{2}\right), \]
+构造一些几何极值问题。
+
+17. 试由 $b+c=4R\cos\dfrac{A}{2}\cos\dfrac{B-C}{2} \leqslant 4R\cos\dfrac{A}{2}=\dfrac{a}{\sin\dfrac{A}{2}}$，构造一些几何极值问题。
+
+18. 求过原点的两条正交直线被椭圆
+\[ \frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1 \]
+截得两条线段，求这两线段之和的最大值和最小值。
+
+19. 求证，如果 $m_{a}+m_{b}+m_{c}$ 一定，那么具有最大面积的三角形是正三角形。
+
+20. $ABCD$ 是平行四边形，$P$ 在射线 $AD$ 上运动，$PB$ 交 $AC$ 于 $O$，试求 $S(P)=\triangle AOP+\triangle BOC$ 的最小值。
+
+\zxswsub{2. 解几何不等问题}
+
+用三角方法结合几何性质证题，比单纯的几何方法有更广阔的天地。三角方法用引进辅助变量的办法代替添辅助线、辅助圆，等等。这样解题的思路更显豁、更多样。一般说，选择辅助变量，也象添辅助图形那样，以力求能联系已知与未知条件作为目标。
+
+\zxswfig{0.30}{tikz/dig_p119_001}{}
+
+\textbf{[例 1]}\quad 求证，如果在 $\triangle ABC$ 中，$P$ 在 $B$、$C$ 之间（图 4），$\angle BAP=\alpha$，$\angle CAP=\beta$，那么 $\triangle ABC$ 的面积
+\[ \triangle\geqslant\frac{2AP^{2}}{\ctg\alpha+\ctg\beta}. \]
+等号当且仅当 $BP=PC$ 时才成立。
+
+\textbf{证明}\quad 选 $P=\angle APC$ 为辅助变量。
+\begin{align*}
+\triangle&=\triangle ABP+\triangle ACP\\
+&=\frac{AP^{2}}{2}\cdot\frac{\sin P\sin\alpha}{\sin(P-\alpha)}+\frac{AP^{2}}{2}\cdot\frac{\sin P\sin\beta}{\sin(P+\beta)}\\
+&=\frac{AP^{2}}{2}\left(\frac{1}{\ctg\alpha-\ctg P}+\frac{1}{\ctg\beta+\ctg P}\right).
+\end{align*}
+\[ \because\quad P>\alpha,\quad P+\beta<\pi, \]
+\[ \therefore\quad \ctg\alpha-\ctg P>0,\quad \ctg\beta+\ctg P>0. \]
+由
+\[ \frac{1}{x}+\frac{1}{y}\geqslant\frac{4}{x+y}, \]
+得
+\[ \triangle\geqslant\frac{2AP^{2}}{\ctg\alpha+\ctg\beta}. \]
+其中当且仅当
+\[ \ctg\alpha-\ctg P=\ctg\beta+\ctg P, \]
+即 $\triangle APB=\triangle APC$，亦即 $BP=CP$ 时取等号。
+
+\textbf{[例 2]}\quad 求证，如果 $P$ 在 $\triangle ABC$ 内，$b=c$，$\angle APC\leqslant\angle APB$，那么 $BP\leqslant PC$。
+
+\textbf{证明}\quad 选 $AP=p$，$BP=m$，$CP=n$ 为辅助变量。则
+\begin{align*}
+&\because\quad \angle APC\leqslant\angle APB,\\
+&\therefore\quad \cos\angle APC\geqslant\cos\angle APB,\\
+&\therefore\quad 0\leqslant\cos\angle APC-\cos\angle APB\\
+&\quad=\frac{p^{2}+n^{2}-b^{2}}{2pn}-\frac{p^{2}+m^{2}-b^{2}}{2pm}\\
+&\quad=\frac{(n-m)(b^{2}-p^{2}+mn)}{2pmn}.
+\end{align*}
+容易证明 $b>p$ 即 $b^{2}>p^{2}$，所以
+\[ \frac{b^{2}-p^{2}+mn}{2pmn}>0. \]
+\[ \therefore\quad n\geqslant m. \]
+
+\textbf{[例 3]}\quad 求证，如果 $\triangle ABC$ 中，$E$ 在 $A$、$B$ 间，$F$ 在 $A$、$C$ 间，$BE=CF$，那么 $EF<BC$。
+
+\textbf{证明}\quad 选 $BE=m$（图 5）作为辅助变量。
+\begin{align*}
+&BC^{2}-EF^{2}\\
+&\quad=b^{2}+c^{2}-2bc\cos A-(b-m)^{2}-(c-m)^{2}\\
+&\quad\quad+2(b-m)(c-m)\cos A\\
+&\quad=2m(1-\cos A)(b+c-m)>0.
+\end{align*}
+于是本例得证。
+
+\zxswfigpair{tikz/dig_p121_001}{图 5}{tikz/dig_p121_002}{图 6}
+
+\textbf{[例 4]}\quad 求证，正 $\triangle ABC$ 的内接三角形的周长 $2s'\geqslant s$。
+
+\textbf{证明}\quad 如图 6，引进辅助变量
+\[ \frac{b_{2}+c_{1}}{p}=\frac{\sin y+\sin x}{\sin A}=\frac{\cos\dfrac{x-y}{2}}{\sin\dfrac{A}{2}}\leqslant\frac{1}{\sin\dfrac{A}{2}}=2. \]
+\[ \therefore\quad b_{2}+c_{1}\leqslant 2p, \]
+同理，
+\[ c_{2}+a_{1}\leqslant 2q,\quad a_{2}+b_{1}\leqslant 2r. \]
+\begin{align*}
+\therefore\quad 2s'&=p+q+r\geqslant\frac{1}{2}(b_{2}+c_{1}+c_{2}+a_{1}+a_{2}+b_{1})\\
+&=\frac{1}{2}(a+b+c)=s.
+\end{align*}
+
+\textbf{[例 5]}\quad 已知四条直线 $m_{1}$、$m_{2}$、$m_{3}$、$m_{4}$ 依次相交于 $O$ 点，过直线 $m_{1}$ 上任意点 $A_{1}$，引平行于 $m_{4}$ 的直线而交直线 $m_{2}$ 于 $A_{2}$，过 $A_{2}$ 引直线平行于 $m_{1}$ 而交 $m_{3}$ 于 $A_{3}$，过 $A_{3}$ 引平行于 $m_{2}$ 的直线交 $m_{4}$ 于 $A_{4}$，过 $A_{4}$ 引平行于 $m_{3}$ 的直线交 $m_{1}$
+于 $B$ 点，证明
+\[ OB\leqslant\frac{OA_{1}}{4}. \]
+
+\textbf{证明}\quad 如图 7，在 $\triangle OA_{1}A_{2}$、$\triangle OA_{2}A_{3}$、$\triangle OA_{3}A_{4}$、$\triangle OA_{4}B$ 中，应用正弦定理，并经过一些等角代替，可得
+\begin{align*}
+\frac{OA_{2}}{OA_{1}}&=\frac{\sin\alpha_{4}}{\sin(\alpha_{2}+\alpha_{3})},\\
+\frac{OA_{3}}{OA_{2}}&=\frac{\sin\alpha_{1}}{\sin(\alpha_{3}+\alpha_{4})},\\
+\frac{OA_{4}}{OA_{3}}&=\frac{\sin\alpha_{2}}{\sin(\alpha_{4}+\alpha_{1})},\\
+\frac{OB}{OA_{4}}&=\frac{\sin\alpha_{3}}{\sin(\alpha_{1}+\alpha_{2})}.
+\end{align*}
+
+\zxswfig{0.52}{tikz/dig_p122_001}{图 7}
+
+以上四式相乘，于是我们的问题变成一个三角不等式问题，即要求证明
+\begin{align*}
+&\sin\alpha_{1}\sin\alpha_{2}\sin\alpha_{3}\sin\alpha_{4}\\
+&\quad\leqslant\frac{1}{4}\sin(\alpha_{1}+\alpha_{2})\sin(\alpha_{2}+\alpha_{3})\\
+&\quad\quad\times\sin(\alpha_{3}+\alpha_{4})\sin(\alpha_{4}+\alpha_{1}),
+\end{align*}
+其中 $0<\alpha_{1}$，$\alpha_{2}$，$\alpha_{3}$，$\alpha_{4}<\pi$，$\alpha_{1}+\alpha_{2}+\alpha_{3}+\alpha_{4}=\pi$。
+
+这个问题又可以改述成
+
+求证：如果 $A+B+C+D=2\pi$，那么
+\begin{align*}
+&4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\sin\frac{D}{2}\\
+&\quad\leqslant\sin\frac{A+B}{2}\sin\frac{B+C}{2}\sin\frac{C+D}{2}\sin\frac{D+A}{2}.
+\end{align*}
+
+下面我们就来证明这个不等式
+
+$\because$ 不等式左边
+\begin{align*}
+&=\left(\cos\frac{A-C}{2}-\cos\frac{A+C}{2}\right)\\
+&\quad\times\left(\cos\frac{B-D}{2}+\cos\frac{A+C}{2}\right),
+\end{align*}
+不等式右边
+\begin{align*}
+&=\frac{1}{4}\left(\cos\frac{A-C}{2}-\cos\frac{A+2B+C}{2}\right)\\
+&\quad\times\left(\cos\frac{A-C}{2}-\cos\frac{A+2D+C}{2}\right)\\
+&=\frac{1}{4}\left(\cos\frac{A-C}{2}+\cos\frac{B-D}{2}\right)^{2}.
+\end{align*}
+利用
+\[ xy\leqslant\frac{1}{4}(x+y)^{2}, \]
+可得左边 $\leqslant$ 右边。证明毕。
+
+在上面的三角不等式的证明中，仅仅利用了 $A+B+C+D=2\pi$，根本没有依赖图形的特征。如果依赖上述图形，还可得到下面的证明，因为
+\begin{align*}
+\frac{OB}{OA_{1}}&=\frac{\triangle OBA_{3}}{\triangle OA_{1}A_{2}}
+=\frac{\triangle OA_{4}A_{3}}{\triangle OA_{2}A_{3}}\cdot\frac{\triangle OA_{2}A_{3}}{\triangle OA_{1}A_{2}}\\
+&=\frac{A_{4}A_{3}}{OA_{2}}\cdot\frac{A_{2}A_{3}}{OA_{1}}
+=\frac{OA_{1}-A_{2}A_{3}}{OA_{1}}\cdot\frac{A_{2}A_{3}}{OA_{1}}\\
+&\leqslant\frac{1}{4}\left(\frac{OA_{1}-A_{2}A_{3}}{OA_{1}}+\frac{A_{2}A_{3}}{OA_{1}}\right)^{2}=\frac{1}{4}.
+\end{align*}
+\[ \therefore\quad 4OB\leqslant OA_{1}. \]
+
+\textbf{[例 6]}\quad 在凸 $ABCD$ 中，$AB=a$，$BC=b$，$CD=c$，$DA=d$，$AC=e$，$BD=f$，$p=\dfrac{1}{2}(a+b+c+d)$，面积为 $S$，$AC$ 交 $BD$ 于 $P$（图 8），求证
+\begin{align*}
+&(1)\quad S\leqslant\frac{1}{2}ef\leqslant\frac{1}{2}(ac+bd);\\
+&(2)\quad S\leqslant\frac{1}{4}(a+c)(b+d)\leqslant\frac{p^{2}}{4}.
+\end{align*}
+
+\zxswfig{0.36}{tikz/dig_p123_001}{}
+
+\textbf{证明}\quad (1) $\displaystyle S=\frac{1}{2}ef\sin\angle APD\leqslant\frac{1}{2}ef$。
+
+不妨设 $\angle BAC\leqslant\angle BDC$，则 $ABCD$ 内有一点 $E$，使 $\angle EDC=\angle BAC$，$\angle ECD=\angle BCA$，即 $E$ 能使得
+\[ \triangle ABC\sim\triangle DEC, \]
+若设 $DE=f_{1}$，$BE=f_{2}$，$CE=g$，那么有
+\[ \frac{e}{a}=\frac{c}{f_{1}},\qquad \text{即}\quad ef_{1}=ac. \tag{①} \]
+\[ \frac{e}{b}=\frac{c}{g}, \]
+可设
+\[ \frac{e}{b}=\frac{c}{g}=k, \]
+则 $e=bk$，$c=gk$，
+\begin{align*}
+d^{2}&=e^{2}+c^{2}-2ec\cos\angle DCA\\
+&=k^{2}(b^{2}+g^{2}-2bg\cos\angle DCA)=k^{2}f_{2}^{2},
+\end{align*}
+\[ \therefore\quad d=kf_{2}=\frac{e}{b}f_{2},\qquad \therefore\quad ef_{2}=bd. \tag{②} \]
+由①、②得
+\[ ef\leqslant e(f_{1}+f_{2})=ac+bd, \]
+\[ \therefore\quad S\leqslant\frac{1}{2}ef\leqslant\frac{1}{2}(ac+bd). \]
+
+上述两个不等号中“$=$”成立的条件依次是（i）$AC\perp BD$；（ii）$A$、$B$、$C$、$D$ 共圆（托勒米定理）。
+
+(2) 因为
+\[ S=\frac{1}{2}ad\sin A+\frac{1}{2}bc\sin C\leqslant\frac{1}{2}(ad+bc). \]
+结合本例 (1)，有
+\[ 2S\leqslant\frac{1}{2}ac+\frac{1}{2}bd+\frac{1}{2}ad+\frac{1}{2}bc=\frac{1}{2}(a+b)(c+d), \]
+\[ \therefore\quad S\leqslant\frac{1}{4}(a+b)(c+d). \]
+而
+\[ (a+b)(c+d)\leqslant\left(\frac{a+b+c+d}{2}\right)^{2}=p^{2}, \]
+\[ \therefore\quad S\leqslant\frac{1}{4}(a+b)(c+d)\leqslant\frac{1}{4}p^{2}. \]
+
+上述两个不等号中“$=$”成立的条件依次是（i）$\angle A=\angle C=90^{\circ}$，$AC\perp BD$；（ii）$a+b=c+d$。由此可知，周长一定的四边形中，以正方形面积最大；面积一定的四边形中，以正方形的周长最小。
+
+如果 $P$ 不在 $\triangle ABC$ 外，$P$ 到三边距离为 $p$、$q$、$r$；$P$ 到三顶点距离为 $x$、$y$、$z$（图 9），那么
+
+\zxswfig{0.38}{tikz/dig_p125_001}{}
+
+\[ \begin{aligned}(1)\quad &xyz\geqslant(q+r)(r+p)\\
+&\quad\times(p+q)\geqslant 8pqr;\end{aligned} \]
+\[ (2)\quad x+y+z\geqslant 2(p+q+r). \]
+其中 (2) 叫 Erdős-Mordell 不等式。这两个不等式的证明可以参见《几何不等式》（上海教育出版社，1980 年版）。
+
+上述不等式中 $p$、$q$、$r$ 分别是 $\triangle PBC$、$\triangle PCA$、$\triangle PAB$ 的高。自然会问，把这些高换一下，比如说换成这些三角形中的角平分线 $p_{t}$、$q_{t}$、$r_{t}$，会不会出现相应的不等式？这就是下面的例题。
+
+\textbf{[例 7]}\quad 如果 $P$ 不在 $\triangle ABC$ 外，$\triangle BPC$、$\triangle CPA$、$\triangle APB$ 中由 $P$ 点引出的角平分线记为 $p_{t}$、$q_{t}$、$r_{t}$，$P$ 到三顶点
+的距离是 $x$、$y$、$z$，那么
+\[ (1)\quad xyz\geqslant 8p_{t}q_{t}r_{t}; \]
+\[ (2)\quad x+y+z\geqslant 2(p_{t}+q_{t}+r_{t}). \]
+
+\textbf{证明}\quad 设 $\angle BPC=\alpha$，$\angle CPA=\beta$，$\angle APB=\gamma$，则
+\[ \alpha+\beta+\gamma=2\pi. \]
+(1) $\because\quad \displaystyle p_{t}=\frac{2yz}{y+z}\cos\frac{\alpha}{2}\leqslant\sqrt{yz}\cos\frac{\alpha}{2},$
+\[ \therefore\quad p_{t}q_{t}r_{t}\leqslant xyz\cos\frac{\alpha}{2}\cos\frac{\beta}{2}\cos\frac{\gamma}{2}\leqslant\frac{1}{8}xyz, \]
+其中用到 $\cos\dfrac{\alpha}{2}\cos\dfrac{\beta}{2}\cos\dfrac{\gamma}{2}\leqslant\dfrac{1}{8}$（$\alpha+\beta+\gamma=2\pi$）。
+
+\begin{align*}
+(2)\quad 2(p_{t}+q_{t}+r_{t})&\leqslant 2\sqrt{yz}\cos\frac{\alpha}{2}+2\sqrt{zx}\cos\frac{\beta}{2}\\
+&\quad+2\sqrt{xy}\cos\frac{\gamma}{2}\leqslant x+y+z.\quad\text{（命题 7）}
+\end{align*}
+
+由于三角形的每条角平分线不小于同一顶点引出的高，所以从这个不等式可以推出 Erdős-Mordell 不等式。
+
+\textbf{[例 8]}\quad 求证，如果在图 10 的 $ABCD$ 中，$AB=a$，$BC=b$，$CD=c$，$DA=d$，
+\[ \angle BAC=\alpha_{1}<\frac{\pi}{2}, \]
+\[ \angle DAC=\alpha_{2}>\frac{\pi}{2}, \]
+$x_{1}$、$x_{2}>0$，
+\[ \frac{\cos\alpha_{1}}{\cos(\pi-\alpha_{2})}=\frac{x_{1}}{x_{2}}, \]
+
+\zxswfig{0.34}{tikz/dig_p126_001}{图 10}
+
+那么
+\[ \frac{a}{x_{1}}+\frac{d}{x_{2}}<\frac{b}{x_{1}}+\frac{c}{x_{2}}. \]
+
+\textbf{证明}
+\[ \frac{b}{\sin\alpha_{1}}=\frac{AC}{\sin B}=\frac{a}{\sin(\alpha_{1}+B)}, \]
+\begin{align*}
+a-b&=\frac{AC}{\sin B}(\sin\alpha_{1}\cos B+\cos\alpha_{1}\sin B-\sin\alpha_{1})\\
+&=AC\left(\cos\alpha_{1}-\sin\alpha_{1}\tg\frac{B}{2}\right);
+\end{align*}
+\[ d-c=AC\left(\cos\alpha_{2}-\sin\alpha_{2}\tg\frac{D}{2}\right). \]
+\[ c-d=AC\left[\cos(\pi-\alpha_{2})+\sin\alpha_{2}\tg\frac{D}{2}\right]>0, \]
+\begin{align*}
+\therefore\quad \frac{a-b}{c-d}&=\frac{\cos\alpha_{1}-\sin\alpha_{1}\tg\dfrac{B}{2}}{\cos(\pi-\alpha_{2})+\sin\alpha_{1}\tg\dfrac{D}{2}}\\
+&<\frac{\cos\alpha_{1}}{\cos(\pi-\alpha_{2})}=\frac{x_{1}}{x_{2}}.
+\end{align*}
+\[ \therefore\quad ax_{2}-bx_{2}<cx_{1}-dx_{1}. \]
+两边除以 $x_{1}x_{2}$，移项得证。\footnote{校订注：上一分式分母中的 $\sin\alpha_{1}$ 系原书误植，依前文 $c-d$ 的表达式应为 $\sin\alpha_{2}$。}
+
+本例的成立，实际上给出了从光行最速原理推导斯涅耳折射定律的证明。有兴趣的读者可以参见《初等数学论丛》第三辑（上海教育出版社，1981 年版）。
+
+\zxswsub{练习题十一}
+
+1. 求证，如果在 $\triangle ABC$ 中 $O$ 是外心，$PQ$ 是内切圆直径，那么 $OP+OQ\leqslant 2(R-r)$。
+
+2. 求证，如果在锐角 $\triangle ABC$ 中 $H$ 是垂心，那么 $C\geqslant B\Leftrightarrow HC\leqslant HB$。
+
+3. 求证，在 $\triangle ABC$ 中，
+(1) $h_{a}h_{b}h_{c}\geqslant 27r^{3}$；
+(2) $r_{a}r_{b}r_{c}\geqslant 27r^{3}$。
+
+4. 求证，如果 $\triangle ABC$ 中内切圆的平行于 $BC$、$CA$、$AB$ 的切线，被另两边所截线段长为 $p_{1}$、$p_{2}$、$p_{3}$，则 $abc\geqslant 27p_{1}p_{2}p_{3}$。
+
+5. 求证，如果 $P$ 在正三角形 $ABC$ 的外接圆上，那么
+(1) $PA\cdot PB\cdot PC\leqslant 2R^{3}$；
+(2) $PA+PB+PC\leqslant 4R$。
+
+6. 求证，如果 $A'$、$B'$、$C'$、$D'$ 分别在四边形 $ABCD$ 的 $AB$、$BC$、$CD$、$DA$ 上，且
+\[ \frac{AA'}{A'B}=\frac{BB'}{B'C}=\frac{CC'}{C'D}=\frac{DD'}{D'A}=\lambda, \]
+那么 $A'B'C'D'$ 的面积 $\geqslant\dfrac{1}{2}ABCD$ 的面积。
+
+7. 求证，如果 $r$、$R$ 是正 $n$ 边形的内、外半径，那么 $R\leqslant 2r$。
+
+8. 求证，如果半径 $R$ 的 $\odot O$ 中，二平行弦 $CD$、$EF$ 交直径 $AB$ 于 $P$、$Q$，交角是 $\dfrac{\pi}{4}$，$C$、$E$ 在 $AB$ 同侧，那么
+\[ PC\cdot QE+PD\cdot QF\leqslant 2R^{2}. \]
+
+9. 求证，如果 $\odot O_{1}$ 交 $\odot O_{2}$ 于 $P$、$Q$，割线 $APB$ 交 $\odot O_{1}$ 于 $A$，交 $\odot O_{2}$ 于 $B$，$\odot O_{1}$ 与 $\odot O_{2}$ 的半径各是 $r_{1}$ 与 $r_{2}$，$\angle O_{1}PO_{2}=\alpha$，那么
+\[ PA\cdot PB\leqslant 4r_{1}r_{2}\sin^{2}\frac{\alpha}{2}. \]
+
+10. 求证，如果 $\triangle ABC$ 的重心是 $G$，中线 $AD$、$BE$、$CF$ 交 $\triangle ABC$ 的外接圆于 $A'$、$B'$、$C'$，那么
+\[ \frac{AG}{A'G}\cdot\frac{BG}{B'G}\cdot\frac{CG}{C'G}\leqslant 1. \]

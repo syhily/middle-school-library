@@ -3,17 +3,11 @@
   "title": "不等式",
   "author": "张弛",
   "publisher": "上海教育出版社",
-  "parts": [
-    "part_00",
-    "part_01",
-    "part_02",
-    "part_03",
-    "part_04"
-  ],
   "figure_count": 36,
   "old_id": "10",
   "catalog_id": "159",
   "catalog_listed": true,
   "catalog_title": "不等式",
-  "typeset_pages": 95
+  "typeset_pages": 94,
+  "chapters": 5
 }

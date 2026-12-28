@@ -1,0 +1,72 @@
+\zxswsec{52. 渐开线变压器}
+
+普通变压器中，把若干块矽钢片平行地叠置在一起；但是有一种特殊的变压器，却是把矽钢片弯曲起来，一片紧靠一片地像图 52.1 那样裹在一个圆柱上。应该把矽钢片的中心线弯曲成什么曲线，才能使弯曲后的矽钢片一片紧靠一片地裹紧在圆柱上呢？
+
+\zxswfig{0.26}{tikz/dig_p099_001}{图 52.1}
+
+答案是：应该弯曲成圆的渐伸线。
+
+应用工厂里流行的术语来说，就是弯曲成圆的渐开线。正因为如此，这种变压器被取名为渐开线变压器。
+
+为什么要把矽钢片弯曲成圆的渐伸线呢？
+
+为了回答这个问题，我们设圆柱的截面圆半径为 $r$，矽钢片厚度为 $\delta$，并且假定 $\delta$ 比圆柱截面圆的周长 $2\pi r$ 小得多。设总共用 $n$ 片填满圆周。一片厚度为 $\delta$ 的矽钢片占据圆周上长为 $\delta$ 的弧，那么
+\[
+n\delta = 2\pi r.
+\]
+又设矽钢片横截面的面积在弯曲时不变，并且中心线的长度也不变。以上这些假定都是合理的。
+
+如图 52.2，设圆柱的截面圆为圆 $O$，有一片矽钢片的中心线交圆 $O$ 于点 $A$。选取极坐标系，使 $O$ 为极点，$OA$ 为极轴。设 $M(\rho,\ \theta)$ 是弯曲矽钢片中心线上任一点，曲线弧 $\overset{\frown}{AM}$ 的弧长是 $s$。以 $O$ 为圆心、$\rho$ 为半径作圆，与原来半径为 $r$ 的圆围成一个环形，其面积为 $\pi(\rho^{2}-r^{2})$。一片矽钢片位于这环内的部分，中心线长度为 $s$，厚度为 $\delta$，因而面积为 $s\delta$。环内共有 $n$ 片矽钢片，因而又有
+\[
+ns\delta = \pi(\rho^{2}-r^{2}).
+\]
+
+\zxswfig{0.36}{tikz/dig_p100_001}{图 52.2}
+
+把 $n\delta=2\pi r$ 代入，约去 $\pi$ 后得到
+\[
+\rho^{2}-r^{2} = 2rs.
+\]
+对 $\theta$ 求导，注意 $s'=\sqrt{\rho^{2}+\rho'^{2}}$（第 51 节），得
+\[
+2\rho\rho' = 2r\sqrt{\rho^{2}+\rho'^{2}}.
+\]
+两边除以 2，然后平方，得到
+\[
+\begin{aligned}
+\rho^{2}\rho'^{2} & = r^{2}\rho^{2} + r^{2}\rho'^{2},\\\therefore\quad \rho' & = \frac{r\rho}{\sqrt{\rho^{2}-r^{2}}}.
+\end{aligned}
+\]
+由于 $\rho'=\dfrac{d\rho}{d\theta}$，上式可化为
+\[
+\frac{d\theta}{d\rho} = \frac{\sqrt{\rho^{2}-r^{2}}}{r\rho},
+\]
+式中 $r$ 为常数。积分，得
+\[
+\theta = \frac{\sqrt{\rho^{2}-r^{2}}}{r} - \operatorname{arc}\cos\frac{r}{\rho} + C,
+\]
+$C$ 为积分常数。由于当 $\rho=r$ 时 $\theta=0$，得 $C=0$，因而曲线方程为
+\[
+\theta = \frac{\sqrt{\rho^{2}-r^{2}}}{r} - \operatorname{arc}\cos\frac{r}{\rho}.
+\]
+
+下面把曲线方程化成熟知的形式。为此，令
+\[
+\begin{aligned}
+\varphi & = \frac{\sqrt{\rho^{2}-r^{2}}}{r},\quad \alpha = \operatorname{arc}\cos\frac{r}{\rho},\\\sqrt{\rho^{2}-r^{2}} & = r\varphi,\quad \cos\alpha = \frac{r}{\rho},\\\sin\alpha & = \sqrt{1-\left(\frac{r}{\rho}\right)^{2}} = \frac{\sqrt{\rho^{2}-r^{2}}}{\rho} = \frac{r\varphi}{\rho},\\\theta & = \varphi - \alpha.
+\end{aligned}
+\]
+把极坐标 $(\rho,\ \theta)$ 化成直角坐标 $(x,\ y)$，得
+\[
+\begin{aligned}
+x & = \rho\cos\theta = \rho\cos(\varphi-\alpha) \\
+& = \rho(\cos\varphi\cos\alpha + \sin\varphi\sin\alpha) \\
+& = \rho\left(\frac{r}{\rho}\cos\varphi + \frac{r\varphi}{\rho}\sin\varphi\right) \\
+& = r(\cos\varphi + \varphi\sin\varphi), \\
+y & = \rho\sin\theta = \rho\sin(\varphi-\alpha) \\
+& = \rho(\sin\varphi\cos\alpha - \cos\varphi\sin\alpha) \\
+& = \rho\left(\frac{r}{\rho}\sin\varphi - \frac{r\varphi}{\rho}\cos\varphi\right) \\
+& = r(\sin\varphi - \varphi\cos\varphi),
+\end{aligned}
+\]
+其中 $r$ 为常数。这正是圆的渐伸线的参数方程（参考第 47 节）。这样就证明了，矽钢片的中心线应该弯曲成圆的渐伸线。

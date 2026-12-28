@@ -1,0 +1,20 @@
+\zxswsec{47. 圆的渐伸线}
+
+在桌上铺一张白纸，纸上放一只大口瓶的盖子，并且把一端系有铅笔的细线绕在瓶盖的圆周外面，手执铅笔拉紧细线，让线逐渐放开伸直，铅笔就在纸上画出一条螺旋形曲线，这条曲线叫做圆的渐伸线（图 47.1）。瓶盖映在纸上的圆形轮廓，叫做这条曲线的基圆。在工厂里和在制图学课本里，习惯于把这种曲线叫做圆的渐开线。
+
+\zxswfigpair{tikz/dig_p089_002}{图 47.1}{tikz/dig_p089_001}{图 47.2}
+
+如图 47.2，设 $P(x,\ y)$ 是圆的渐伸线上的任意点，$B$ 是基圆 $O$ 上的对应点。$A$ 是圆的渐伸线与圆 $O$ 的交点。根据圆的渐伸线的画法知道，图中的线段 $BP$ 是把 $\overset{\frown}{BA}$ 拉直而成的，并且 $PB$ 是圆 $O$ 的切线。取 $O$ 为坐标原点，$OA$ 为 $x$ 轴正方向。设圆 $O$ 的半径为 $a$，$\angle AOB=\phi$，则 $\overrightarrow{BP}$ 的幅角为 $\phi-\dfrac{\pi}{2}$，由 $\overrightarrow{OP}=\overrightarrow{OB}+\overrightarrow{BP}$ 得向量 $\overrightarrow{OP}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x,\ y) & = (a\cos\phi,\ a\sin\phi) \\
+& \quad + \left(a\phi\cos\left(\phi-\frac{\pi}{2}\right),\ a\phi\sin\left(\phi-\frac{\pi}{2}\right)\right) \\
+& = (a\cos\phi+a\phi\sin\phi,\ a\sin\phi-a\phi\cos\phi).
+\end{aligned}
+\]
+所以圆的渐伸线的参数方程为
+\[
+\begin{aligned}
+x & = a(\cos\phi+\phi\sin\phi),\\y & = a(\sin\phi-\phi\cos\phi).
+\end{aligned}
+\]

@@ -1,0 +1,113 @@
+\zxswsec{十三、几个著名定理的面积证法}
+
+这一节，我们来证明三个与不等式有关的著名定理。有趣的是，这三个定理在证明过程中都用到了面积关系。
+
+第一个与史坦纳（Steiner）问题有关。所谓史坦纳问题是这样的：有 $A$、$B$、$C$ 三个村庄，各村庄的小学生人数分别为 $a$、$b$、$c$，把学校建在什么地方，才能使所有学生所走的路程总和最短？即：给了平面上三个点，如何在三点所在的平面上选取点 $P$，使 $aPA + bPB + cPC$ 取得最小值？
+
+容易证明，$P$ 点在 $\triangle ABC$ 的外部是一定不行的。下面的定理告诉我们，应当如何在 $\triangle ABC$ 之内选择点 $P$。
+
+\textbf{[例 1]}\quad \textbf{史坦纳（Steiner）定理}\quad 设点 $M$ 是 $\triangle ABC$ 内一点，使
+\[\frac{\sin\angle BMC}{a} = \frac{\sin\angle CMA}{b} = \frac{\sin\angle AMB}{c},\]
+又设 $P$ 为 $\triangle ABC$ 内任一点。求证：
+\[aPA + bPB + cPC \geqslant aMA + bMB + cMC.\]
+其等号仅当 $P$ 与 $M$ 重合时成立。
+
+\textbf{证明}\quad 如图 51，过 $A$、$B$、$C$ 分别作 $MA$、$MB$、$MC$ 之垂线。设三垂线构成了三角形 $DEF$，那末
+\[\sin D = \sin\angle BMC, \quad \sin E = \sin\angle CMA, \quad \sin F = \sin\angle AMB.\]
+由正弦定理和题设的比例式，得
+
+\[\frac{EF}{a} = \frac{DF}{b} = \frac{DE}{c} = k.\quad (k > 0)\]
+
+\zxswfig{0.47}{tikz/dig_p083_001}{图 51}
+由面积公式，得\noindent
+\[\begin{aligned}
+\triangle DEF &= \triangle FME + \triangle FMD + \triangle DME \\
+&= \frac{1}{2}(EF \cdot MA + FD \cdot MB\\
+&\qquad\quad + DE \cdot MC) \\
+&= \frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
+\end{aligned}\]
+
+另一方面有
+\[\begin{aligned}
+&\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
+={}&\frac{1}{2}(EF \cdot PA + FD \cdot PB\\
+&\qquad\qquad + DE \cdot PC) \\
+\geqslant{}&\triangle PEF + \triangle PDF + \triangle PDE\\
+={}&\triangle DEF. \\
+\therefore\quad &\frac{k}{2}(a \cdot PA + b \cdot PB + c \cdot PC) \\
+\geqslant{}&\frac{k}{2}(a \cdot MA + b \cdot MB + c \cdot MC).
+\end{aligned}\]
+
+想要等号成立，显然，必须有 $EF \perp PA$、$FD \perp PB$、$DE \perp PC$ 同时成立，也就是 $P$ 点与 $M$ 点必须重合。
+
+读者容易发现，假设 $P$ 点在 $\triangle ABC$ 内的条件是多余的。
+也就是说：$P$ 是平面上任意一点时，所证的不等式仍然成立。不过要细致地进行讨论。
+
+另外，满足题设条件的 $M$ 是否一定在 $\triangle ABC$ 内存在呢？显然不见得。因为，如果这样的 $M$ 存在，一定有一个非退化三角形，它的三边分别为 $a$、$b$、$c$。这样 $a$、$b$、$c$ 三个数中任一个必须小于另两个之和。如果不然，例如：$a \geqslant b + c$，这时，它的解就是把学校设在学生最多的那个村庄。想一想，为什么？
+
+另外，即使存在 $\triangle DEF$，使它的三边分别与 $a$、$b$、$c$ 成比例，显然还应当有
+\[\angle AMB > \angle ACB, \quad \angle CMA > \angle CBA, \quad \angle BMC > \angle BAC;\]
+也就是说，$\triangle DEF$ 的三个角 $D$、$E$、$F$ 和 $\triangle ABC$ 的三个角 $A$、$B$、$C$ 之间还应当有（位置如图 51）
+\[E + F > A, \quad D + F > B, \quad D + E > C.\]
+如果不然，当 $E + F \leqslant A$ 时，学校应设在 $A$ 处，等等。这些，这里不再细细讨论了。
+
+取 $a = b = c$ 的特例，所得的 $M$ 点显然应当满足 $\angle AMB = \angle BMC = \angle CMA = 120^{\circ}$。这样的点 $M$ 到 $A$、$B$、$C$ 三点距离之和最小，$M$ 叫做 $\triangle ABC$ 的费马点。有趣的是：如果分别在 $\triangle ABC$ 三边上向外作正三角形 $\triangle BCL$、$\triangle CAM$、$\triangle ABN$，则 $LA$、$MB$、$NC$ 三直线恰好交于 $\triangle ABC$ 的费马点 $M$。这一点，请读者参考练习题九第 10 题自己加以思考\footnote{关于这种特例的另一种证法还可参看 1978 年全国数学竞赛陕西省的题的题解。}。
+
+\textbf{[例 2]}\quad 光线由 $A$ 到 $B$，在介质分界面 $l$ 上折射。设 $C$ 为 $l$ 上一点，直线 $AC$、$BC$ 与 $l$ 所夹锐角分别为 $\theta_{1}$、$\theta_{2}$，又设 $C'$ 是 $l$ 上另一点。求证：当 $v_{1}$、$v_{2}$（光线在两种不同介质中的速度）满足
+\[v_{1} : v_{2} = \cos\theta_{1} : \cos\theta_{2}\]
+时，必有
+\[\frac{AC'}{v_{1}} + \frac{BC'}{v_{2}} > \frac{AC}{v_{1}} + \frac{BC}{v_{2}}.\]
+
+所要证的不等式的物理意义是：光线按折射定律运行时，所费时间最少。因而，如果我们承认了费马（Fermat）的光行最速原理，由这一数学命题，便可推出光的折射律。
+
+有趣的是：这个数学命题的提出，虽然已有三百多年了。但直到近代，还有好几位数学家，认为用初等几何或初等三角方法（即不用微积分）来证明它是很困难的。其实不然，人们后来发现这个命题的初等证法相当多，而且最早可追溯到 1690 年惠更斯（Huygens）的证法。有兴趣的读者可参看《初等数学论丛》（3）上，铁铮的文章。下面提供一个应用面积关系的证法。
+
+\zxswfig{0.56}{tikz/dig_p085_001}{图 52}
+\textbf{证明}\quad 设 $B^{*}$ 是 $B$ 点关于 $l$ 的对称点（图 52），
+\[B^{*}C = BC, \quad B^{*}C' = BC'.\]
+过 $A$、$B^{*}$ 分别作 $CA$、$CB^{*}$ 的垂线，顺次交 $l$ 于 $E$、$D$；两直线交于 $F$。在 $\triangle DEF$ 中，\noindent
+\[\begin{aligned}
+&EF \cdot C'A + DF \cdot C'B^{*}\\
+>{}&2(\triangle C'EF + \triangle C'DF) \\
+={}&2\triangle DEF = 2(\triangle CEF + \triangle CDF) \\
+={}&EF \cdot CA + DF \cdot CB^{*}.
+\end{aligned}\]
+
+由正弦定理，得
+\[\frac{EF}{DF} = \frac{\sin\angle FDE}{\sin\angle FED} = \frac{\cos\theta_{2}}{\cos\theta_{1}} = \frac{v_{2}}{v_{1}},\]
+\[\therefore\quad v_{2} \cdot AC' + v_{1} \cdot B^{*}C' > v_{2} \cdot AC + v_{1} \cdot B^{*}C.\]
+两端除以 $v_{1}v_{2}$，并以 $BC'$、$BC$ 代替 $B^{*}C'$、$B^{*}C$，即得所要证的不等式。$\qquad \square$
+
+第三个例子，是托勒密不等式。
+
+\textbf{[例 3]}\quad 如图 53，设 $ABCD$ 是凸四边形，求证：
+\[AC \cdot BD \leqslant AB \cdot CD + AD \cdot BC,\]
+等号当且仅当 $A$、$B$、$C$、$D$ 共圆时成立。
+
+\zxswfig{0.65}{tikz/dig_p086_001}{图 53}
+\textbf{证明}\quad 等式成立的情形，我们在第八节已证明过了，这里，我们用面积关系再给出一个证明。
+
+作 $\triangle ABD$ 的外接圆 $\odot O$，不妨设 $C$ 不在圆外（否则可换作 $\triangle ABC$ 的外接圆，$D$ 不在圆外）。连结 $AC$，并延长交 $\overset{\frown}{BD}$ 于 $C^{*}$。过 $C^{*}$ 作直径 $A^{*}C^{*}$，作直线 $A^{*}B$、$A^{*}D$，又过 $C^{*}$ 作直线平行于 $AA^{*}$ 分别交直线 $A^{*}B$、$A^{*}D$ 于 $D^{*}$、$B^{*}$。于是
+\[\begin{gathered}\angle BAD = \angle B^{*}A^{*}D^{*},\\ \angle D^{*} = \angle AA^{*}B = \angle ADB,\end{gathered}\]
+\[\therefore\quad \triangle ABD \backsim \triangle A^{*}B^{*}D^{*}.\]
+\[A^{*}B^{*} = kAB, \quad A^{*}D^{*} = kAD, \quad B^{*}D^{*} = kBD,\]
+而且 $AC^{*}$ 等于 $\triangle A^{*}B^{*}D^{*}$ 在 $B^{*}D^{*}$ 上的高。因而
+\[\begin{aligned}
+BC^{*} \cdot A^{*}D^{*} + DC^{*} \cdot A^{*}B^{*} &= 2(\triangle A^{*}C^{*}D^{*} + \triangle A^{*}C^{*}B^{*}) \\
+&= 2\triangle A^{*}B^{*}D^{*} = AC^{*} \cdot B^{*}D^{*}.
+\end{aligned}\]
+\[\therefore\quad BC^{*} \cdot AD + DC^{*} \cdot AB = AC^{*} \cdot BD.\]
+
+由此可见，如果 $A$、$B$、$C$、$D$ 共圆，即 $C$ 与 $C^{*}$ 重合时，所要证的不等式等号成立。
+
+如果 $C$ 与 $C^{*}$ 不重合，那末 $BC$、$DC$ 不都垂直于 $A^{*}D^{*}$、$A^{*}B^{*}$，因而
+\[\begin{aligned}
+&BC \cdot A^{*}D^{*} + CD \cdot A^{*}B^{*} + CC^{*} \cdot B^{*}D^{*} \\
+>{}&2(\triangle A^{*}D^{*}C + \triangle A^{*}B^{*}C + \triangle B^{*}D^{*}C) \\
+={}&2\triangle A^{*}B^{*}D^{*} = AC^{*} \cdot B^{*}D^{*}. \\
+\therefore\quad &BC \cdot A^{*}D^{*} + CD \cdot A^{*}B^{*} > (AC^{*} - CC^{*}) \cdot B^{*}D^{*} \\
+={}&AC \cdot B^{*}D^{*}.
+\end{aligned}\]
+再以 $A^{*}B^{*} = kAB$ 等代入，即得所要证的不等式；当 $A$、$B$、$C$、$D$ 共圆时，等号成立。$\qquad \square$
+
+附带提一句，托勒密不等式对任意四边形也成立。其它情形，略加讨论，就可化为凸四边形的情形，这里从略。

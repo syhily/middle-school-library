@@ -1,0 +1,27 @@
+\zxswsec{24. 内摆线}
+
+已知半径为 $R$ 的定圆 $O$ 和半径为 $r$ 的动圆 $O_{1}$，这里 $r < R$。当圆 $O_{1}$ 在圆 $O$ 内无滑动地滚动时，圆 $O_{1}$ 上一点 $M$ 的轨迹叫做内摆线。
+
+\zxswfig{0.35}{tikz/dig_p045_001}{图 24.1}
+
+\zxswfig{0.48}{tikz/dig_p045_002}{图 24.2}
+
+现在推导内摆线的方程。如图 24.1，选取直角坐标系，使定圆的圆心 $O$ 为原点，并且使圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 是轨迹上的一点。当圆 $O_{1}$ 滚动到图中的任意位置时，点 $M$ 从初始位置 $A(R, 0)$ 移到位置 $(x, y)$。设这时两圆接触点为 $N$，则因为 $r < R$，点 $O_{1}$ 必在线段 $ON$ 上。记 $\angle NO_{1}M = t$，则大圆的 $\overset{\frown}{NA}$ 和小圆的 $\overset{\frown}{NM}$ 的长度都是 $rt$。$\angle AON = \dfrac{rt}{R}$，$\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{rt}{R} - t$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$，得到向量 $\overrightarrow{OM}$ 的坐标表示式为
+
+\[
+\begin{aligned}
+(x, y) ={}& ((R - r)\cos\angle AON,\ (R - r)\sin\angle AON) \\
+& + (r\cos\alpha,\ r\sin\alpha) \\
+={}& \left((R - r)\cos\frac{r}{R}t + r\cos\left(t - \frac{r}{R}t\right),\right. \\
+& \left.(R - r)\sin\frac{r}{R}t - r\sin\left(t - \frac{r}{R}t\right)\right)
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到内摆线的参数方程是
+\[
+\begin{aligned}
+x &= (R - mR)\cos mt + mR\cos(t - mt), \\
+y &= (R - mR)\sin mt - mR\sin(t - mt).
+\end{aligned}
+\qquad (0 < m < 1)
+\]
+当 $m$ 取 $0$ 与 $1$ 之间的不同数值时，可以得到各种不同形状的内摆线。图 24.2 画出了其中的几种情形。图中 $m = \dfrac{1}{2}$ 的情形在第 21 节已详细讨论过。

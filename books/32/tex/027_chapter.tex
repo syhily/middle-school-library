@@ -1,0 +1,26 @@
+\zxswsec{27. 外摆线}
+
+已知半径为 $R$ 的定圆 $O$ 和半径为 $r$ 的动圆 $O_{1}$。当圆 $O_{1}$ 在圆 $O$ 外无滑动地滚动时，圆 $O_{1}$ 上一点 $M$ 的轨迹叫做外摆线。
+
+\zxswfig{0.32}{tikz/dig_p051_001}{图 27.1}
+
+现在推导外摆线的方程。如图 27.1，选取直角坐标系，使定圆的圆心 $O$ 为原点，并且使圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 是轨迹上的一点。当圆 $O_{1}$ 滚动到图中的任意位置时，点 $M$ 从初始位置 $A(R, 0)$ 移到位置 $(x, y)$。设这时两圆接触点为 $N$，记 $\angle NO_{1}M = t$，则 $\overset{\frown}{NA}$ 和 $\overset{\frown}{NM}$ 的长度都是 $rt$，因而 $\angle AON = \dfrac{rt}{R}$，$\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - \pi + t$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$ 可得向量 $\overrightarrow{OM}$ 的坐标表示式为
+
+\[
+\begin{aligned}
+(x, y) ={}& ((R + r)\cos\angle AON,\ (R + r)\sin\angle AON) \\
+& + (r\cos\alpha,\ r\sin\alpha) \\
+={}& \left((R + r)\cos\frac{r}{R}t - r\cos\left(t + \frac{r}{R}t\right),\right. \\
+& \left.(R + r)\sin\frac{r}{R}t - r\sin\left(t + \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到外摆线的参数方程是
+\[
+\begin{aligned}
+x &= (R + mR)\cos mt - mR\cos(t + mt), \\
+y &= (R + mR)\sin mt - mR\sin(t + mt).
+\end{aligned}
+\]
+其中 $m$ 可取任意正数。当 $m$ 取不同数值时，得到不同形状的外摆线。图 27.2 画出其中 $m = 2$ 和 $m = \dfrac{3}{5}$ 的两种情形。$m = \dfrac{3}{5}$ 时的外摆线构成一幅美丽的图案。
+
+\zxswfig{0.55}{tikz/dig_p052_001}{图 27.2}

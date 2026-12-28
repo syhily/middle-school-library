@@ -1,0 +1,164 @@
+\zxswsec{33. 老祖宗的传家宝}
+
+我国古代《孙子算经》中关于“物不知数”一题的解法，国外学术界称为“中国剩余定理”，它曾在证明希尔伯特第十问题中起了重大作用，使人们刮目相看。想不到的是，这个“古老的智慧”，在现代计算机的程序设计里，竟也找到了它的应用。
+
+让我们从一个“貌不惊人”的、极普通的问题说起。设想你手头有 1～15 共十五个连续自然数，要把它们填满一张 $3\times 5$ 的矩形表格，你将怎么填？
+
+对于这样一个问题，大部分的人会不加思索地选取下面两种填法之一吧（表 1、2）！
+
+\begin{zxswsmalltable}
+\begin{minipage}{0.46\textwidth}\centering
+表 1\par\medskip
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+1 & 2 & 3 & 4 & 5\\
+\hline
+6 & 7 & 8 & 9 & 10\\
+\hline
+11 & 12 & 13 & 14 & 15\\
+\hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.46\textwidth}\centering
+表 2\par\medskip
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+1 & 4 & 7 & 10 & 13\\
+\hline
+2 & 5 & 8 & 11 & 14\\
+\hline
+3 & 6 & 9 & 12 & 15\\
+\hline
+\end{tabular}
+\end{minipage}
+\end{zxswsmalltable}
+
+这里介绍一种颇具特色的填法，它的优点你将在下面
+看到，它的填法是，先把 1 写在左上角，然后向右下方斜走一格（好比象棋中“士”的走法）填入数字 2，以下数字的填法都照此办理（表 3），人们叫它中国剩余定理编码法。
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|*{5}{c|}}
+\multicolumn{6}{c}{表 3}\\[4pt]
+\multicolumn{1}{c}{} & 1 & 2 & 3 & 4 & 5\\
+\cline{2-6}
+1 & 1 & 7 & 13 & 4 & 10\\
+\cline{2-6}
+2 & 11 & 2 & 8 & 14 & 5\\
+\cline{2-6}
+3 & 6 & 12 & 3 & 9 & 15\\
+\cline{2-6}
+\end{tabular}
+\end{zxswsmalltable}
+
+实际上，表 3 是由下面的那张“大表”（表 4）经过压缩而成的。
+
+\begin{zxswsmalltable}
+\begin{tabular}{c|*{10}{c|}}
+\multicolumn{11}{c}{表 4}\\[4pt]
+\multicolumn{1}{c}{} & 1 & 2 & 3 & 4 & 5 & 1 & 2 & 3 & 4 & 5\\
+\cline{2-11}
+1 & 1 & & & & & & & & &\\
+\cline{2-11}
+2 & & 2 & & & & & & & &\\
+\cline{2-11}
+3 & & & 3 & & & & & & &\\
+\cline{2-11}
+1 & & & & 4 & & & & & &\\
+\cline{2-11}
+2 & & & & & 5 & & & & &\\
+\cline{2-11}
+3 & & & & & & 6 & & & &\\
+\cline{2-11}
+1 & & & & & & & 7 & & &\\
+\cline{2-11}
+2 & & & & & & & & 8 & &\\
+\cline{2-11}
+3 & & & & & & & & & 9 & $\cdots$\\
+\cline{2-11}
+\end{tabular}
+\end{zxswsmalltable}
+
+如果再有更大的自然数时，例如 16～30，31～45，…，可以填成如下的表格：
+
+\begin{zxswsmalltable}
+\begin{minipage}{0.46\textwidth}\centering
+表 5\par\medskip
+\begin{tabular}{|ccccc|}
+\hline
+16 & 22 & 28 & 19 & 25\\
+26 & 17 & 23 & 29 & 20\\
+21 & 27 & 18 & 24 & 30\\
+\hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.46\textwidth}\centering
+表 6\par\medskip
+\begin{tabular}{|ccccc|}
+\hline
+31 & 37 & 43 & 34 & 40\\
+41 & 32 & 38 & 44 & 35\\
+36 & 42 & 33 & 39 & 45\\
+\hline
+\end{tabular}
+\end{minipage}\par\medskip
+\begin{minipage}{0.46\textwidth}\centering
+表 7\par\medskip
+\begin{tabular}{|ccccc|}
+\hline
+46 & 52 & 58 & 49 & 55\\
+56 & 47 & 53 & 59 & 50\\
+51 & 57 & 48 & 54 & 60\\
+\hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.46\textwidth}\centering
+$\cdots\cdots\cdots\cdots\cdots$
+\end{minipage}
+\end{zxswsmalltable}
+
+事实上，只要在表 3 的每个格子里，加上 15 的整倍数，就可得出以上任何一张表格。从这些表格中，你将观察到下面将要叙述的一项奇妙的性质。
+
+现在请观察表 3 的两列，例如第二列与第三列，从这两列中随便取任何两个数，例如 2 与 13，则其乘积 $2\times 13=26$ 必在第一列（见表 5）。不管取哪两个数，只要它们一个在第二列，一个在第三列，这总是对的。
+
+对其他的列来说，也同样具有类似的性质。对行来说，情况仍然如此。即使选取同一行或同一列中的两个数，这样的“奇妙性”依然能够保持。
+
+现在让我们用一种极简单的办法，把上述事实记录下来，即：
+
+\begin{center}
+（第二列）$\times$（第三列）$=$（第一列）。
+\end{center}
+
+说到这里，聪明的读者一定“跃跃欲试”了。诚然，你们可以自己动手，得出结果。例如：
+
+\begin{center}
+（第二行）$\times$（第二行）$=$（第一行）；\\
+（第一行）$\times$（第三行）$=$（第三行）；\\
+（第二行）$\times$（第三行）$=$（第三行）；\\
+（第三行）$\times$（第三行）$=$（第三行）；\\
+（第一列）$\times$（第二列）$=$（第二列）；\\
+$\cdots\cdots\cdots\cdots\cdots\cdots$
+\end{center}
+
+在这些现象里，究竟反映出什么规律呢？稍加观察，便不难发现，对行来说，就是将两数的积除以 3，它的余数就是积所在的行数（如余数是 0，即在第三行）；而对列来说，就是将两数的积除以 5，它的余数就是积所在的列数（余数为 0，即在第 5 列）。
+
+通过这种办法，电子计算机就可以利用它来执行算术运算了。例如我们要算 $6\times 7$，通过“中国剩余定理”编码法，计算机把这些数读为：
+
+\begin{center}
+6，第三行，第一列；\\
+7，第一行，第二列。
+\end{center}
+
+由于
+
+\begin{center}
+（第一行）$\times$（第三行）$=$（第三行）；\\
+（第一列）$\times$（第二列）$=$（第二列）。
+\end{center}
+
+所以我们可以判断，$6\times 7$ 的积 42 将在第三行第二列。请你查一查是否正确。
+
+然而，其他的填表法却是没有这些可贵性质的。
+
+是否我们非用 3 与 5 不可呢？当然并非如此，只要任取两个互质的数都可以。之所以要用 3 与 5，那不过是为了纪念中国剩余定理的原始提法：“今有物不知其数，三三数之余……，五五数之余……，七七数之余……”而已。
+
+这种编码法在计算机的数据库及“双倍精度”（Double Precision）运算中已经大显身手了。

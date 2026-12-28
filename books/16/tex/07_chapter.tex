@@ -1,0 +1,402 @@
+\zxswsec{五、二阶常系数线性非齐次递归方程的解法}
+
+若存在两个常数 $p_1, p_2$，对任意 $n \geqslant 2$，有
+\[ a_n + p_1 a_{n-1} + p_2 a_{n-2} = f(n), \tag{5.1} \]
+其中 $f(n) \neq 0$，则称方程(5.1)为二阶常系数线性非齐次递归方程. 它所对应的齐次递归方程的特征方程为
+\[ x^2 + p_1 x + p_2 = 0. \tag{5.2} \]
+为了求解方程(5.1)，我们先介绍它的有关基本性质和定理.
+
+基本性质：若 $a_{1n}$ 和 $a_{2n}$ 分别是
+\[ L_1(a_{1n}) = a_{1n} + p_1 a_{1n-1} + p_2 a_{1n-2} = f_1(n) \tag{5.3} \]
+和
+\[ L_2(a_{2n}) = a_{2n} + p_1 a_{2n-1} + p_2 a_{2n-2} = f_2(n) \tag{5.4} \]
+的解，那么，$a_n = a_{1n} + a_{2n}$ 是
+\[ L(a_n) = a_n + p_1 a_{n-1} + p_2 a_{n-2} = f_1(n) + f_2(n) \]
+的解.
+
+事实上，
+\[ \begin{aligned}
+L(a_{1n} + a_{2n}) &= (a_{1n} + a_{2n}) + p_1(a_{1n-1} + a_{2n-1}) \\
+&\quad + p_2(a_{1n-2} + a_{2n-2}) \\
+&= L_1(a_{1n}) + L_2(a_{2n}) = f_1(n) + f_2(n).
+\end{aligned} \]
+
+\textbf{定理}\quad 二阶常系数线性非齐次递归方程的通解等于对应的齐次方程的通解和非齐次方程的任何一个特解的和.
+
+这个定理告诉我们，假定 $a_n^*$ 是(5.1)的一个特解，即
+\[ L(a_n^*) = a_n^* + p_1 a_{n-1}^* + p_2 a_{n-2}^* = f(n), \]
+且 $\bar{a}_n$ 是(5.1)的齐次方程 $\bar{L}(a_n) = a_n + p_1 a_{n-1} + p_2 a_{n-2} = 0$ 的通解，即
+\[ \bar{L}(\bar{a}_n) = \bar{a}_n + p_1 \bar{a}_{n-1} + p_2 \bar{a}_{n-2} = 0, \]
+那么 $a_n = \bar{a}_n + a_n^*$ 一定是(5.1)的通解.
+
+有关这个定理的证明，读者可应用基本性质来推导，这里不作论证.
+
+根据这个定理可知，要求出二阶线性非齐次方程(5.1)的通解，关键是要找到(5.1)的一个特解. 下面就 $f(n)$ 的几种特殊类型函数，讨论(5.1)的特解的求法.
+
+(1) $f(n)$ 是关于 $n$ 的二次多项式，即 $f(n) = \alpha_2 n^2 + \alpha_1 n + \alpha_0$.
+
+(i) 若 $x=1$ 不是特征方程(5.2)的根，我们设(5.1)的特解为
+\[ a_n^* = A_2 n^2 + A_1 n + A_0,\quad (A_0, A_1, A_2\text{ 为待定常数}) \]
+代入(5.1)化简得
+\[ \begin{aligned}
+&(A_2 + p_1 A_2 + p_2 A_2)n^2 + [A_1 + p_1(A_1 - 2A_2) \\
+&\quad + p_2(A_1 - 4A_2)]n + [A_0 + p_1(A_2 - A_1 + A_0) \\
+&\quad + p_2(4A_2 - A_1 + A_0)] \\
+&= \alpha_2 n^2 + \alpha_1 n + \alpha_0.
+\end{aligned} \]
+比较系数得
+\[ \zxswcases{$A_2(1 + p_1 + p_2)$ & $= \alpha_2,$\\$A_1(1 + p_1 + p_2) - 2A_2(p_1 + 2p_2)$ & $= \alpha_1,$\\$A_0(1 + p_1 + p_2) - A_1(p_1 + p_2) + A_2(p_1 + 4p_2)$ & $= \alpha_0.$} \]
+由于 $x=1$ 不是 $x^2 + p_1 x + p_2 = 0$ 的根，即 $1 + p_1 + p_2 \neq 0$. 故 $A_2, A_1, A_0$ 可以确定. 则 $a_n^* = A_2 n^2 + A_1 n + A_0$ 是(5.1)的特解.
+
+(ii) 若 $x=1$ 是特征方程 \zxswerrata{$x^2+p_1x-p_2=0$}{应为 $x^2+p_1x+p_2=0$} 的单根，即 $1 + p_1 + p_2 = 0$.
+
+$\because \Delta = p_1^2 - 4p_2 > 0$，$\therefore$ 特征方程的另一根为 $x_2 = -(1+p_1) = p_2 \neq 1$，这样从方程组(1)就不能定出 $A_2$. 此时令(5.1)的特解为
+\[ a_n^* = n(A_2 n^2 + A_1 n + A_0), \]
+代入(5.1)，比较系数，且利用 $1 + p_1 + p_2 = 0$ 可得
+\[ \zxswcases{$A_2(-3p_1 - 6p_2)$ & $= \alpha_2,$\\$A_2(3p_1 + 12p_2) + A_1(-2p_1 - 4p_2)$ & $= \alpha_1,$\\$A_2(-p_1 - 8p_2) + A_1(p_1 + 4p_2) + A_0(-p_1 - 2p_2)$ & $= \alpha_0.$} \]
+由 $p_2 \neq 1, 1 + p_1 + p_2 = 0, p_1 + 2p_2 \neq 0$，可确定 $A_2, A_1, A_0$.
+
+(iii) 如果 $x=1$ 是特征方程 $x^2 + p_1 x + p_2 = 0$ 的重根，
+
+这时
+\[ \Delta = 0,\ x_1 = x_2 = -\frac{p_1}{2} = 1,\ \therefore p_1 = -2,\ p_2 = 1, \]
+\[ p_1 + 2p_2 = 0. \]
+这样从方程组(2)中确定不了 $A_2$. 此时我们设(5.1)的特解为
+\[ a_n^* = n^2(A_2 n^2 + A_1 n + A_0), \]
+代入(5.1)，用比较系数及重根的条件得
+\[ \zxswcases{$6A_2(p_1 + 4p_2)$ & $= \alpha_2,$\\$3A_1(p_1 + 4p_2) - 4A_2(p_1 + 8p_2)$ & $= \alpha_1,$\\$A_0(p_1 + 4p_2) - A_1(p_1 + 8p_2) + A_2(p_1 + 16p_2)$ & $= \alpha_3.$} \]
+这样可确定 $A_2, A_1, A_0$.
+
+因此，当 $f(n)$ 是二次多项式时，(5.1)的特解这样可以确定：
+
+i) 若 $x=1$ 不是特征方程的根，(5.1)的特解为
+\[ a_n^* = A_2 n^2 + A_1 n + A_0; \]
+ii) 若 $x=1$ 是特征方程的单根，则(5.1)的特解为
+\[ a_n^* = n(A_2 n^2 + A_1 n + A_0); \]
+iii) 若 $x=1$ 是特征方程的重根，则(5.1)的特解为
+\[ a_n^* = n^2(A_2 n^2 + A_1 n + A_0). \]
+
+(2) $f(n)$ 是指数函数，即 $f(n) = c \cdot k^n$.
+
+(i) 当 $x=k$ 不是特征方程 $x^2 + p_1 x + p_2 = 0$ 的根.
+
+设(5.1)的特解为 $a_n^* = B \cdot k^{n+2}$（$B$ 为待定常数），代入(5.1)得
+\[ B(k^2 + p_1 k + p_2) = c. \]
+\[ \because k^2 + p_1 k + p_2 \neq 0,\quad \therefore B = \frac{c}{k^2 + p_1 k + p_2}. \]
+
+(ii) 当 $x=k$ 是特征方程 $x^2 + p_1 x + p_2 = 0$ 的单根. 即 $k^2 + p_1 k + p_2 = 0$，设另一根为 $q, q \neq k$.
+\[ \because (x-k)(x-q) = 0, \]
+\[ \therefore \zxswcases{$p_1 = -(k+q),\quad p_1 \neq -2k$\\$p_2 = kq,\quad p_2 \neq k^2$} \]
+设(5.1)的特解为 $a_n^* = B \cdot n \cdot k^{n+2}$，代入(5.1)，得
+\[ -B(p_1 k + 2p_2) = c. \]
+由于 $k^2 + p_1 k + p_2 = 0$，$\therefore p_1 k + p_2 = -k^2$.
+\[ p_1 k + 2p_2 = -k^2 + p_2 \neq 0. \]
+\[ \therefore B = \frac{-c}{p_1 k + 2p_2},\quad B\text{ 可以确定}. \]
+
+(iii) 如果 $x=k$ 是特征方程 $x^2 + p_1 x + p_2 = 0$ 的重根，
+
+即 $k^2 + p_1 k + p_2 = 0, x_1 = x_2 = k$.
+
+于是 $k = -\dfrac{p_1}{2}, p_1 = -2k, p_2 = k^2$.
+
+此时令(5.1)的特解为 $a_n^* = B n^2 k^{n+2}$，
+
+代入(5.1)，得 $B(p_1 k + 4p_2) = c$.
+
+$\because p_1 k + 4p_2 \neq 0$. $\therefore B = \dfrac{c}{p_1 k + 4p_2}$，$B$ 可确定.
+
+因此，$f(n)$ 是指数函数时，(5.1)的特解可以这样来确定：
+
+i) 若 $x=k$ 不是特征方程的根，则
+\[ a_n^* = B \cdot k^{n+2},\quad \text{其中 } B = \frac{c}{k^2 + p_1 k + p_2}. \]
+ii) 若 $x=k$ 是特征方程的单根，则
+\[ a_n^* = Bnk^{n+2},\quad \text{其中 } B = \frac{-c}{p_1 k + 2p_2}. \]
+iii) 若 $x=k$ 是特征方程的重根，则
+\[ a_n^* = B \cdot n^2 k^{n+2},\quad \text{其中 } B = \frac{c}{p_1 k + 4p_2}. \]
+
+(3) $f(n)$ 是正弦或余弦函数时，即
+\[ f(n) = c \cdot \cos n\theta \quad \text{或} \quad f(n) = c \cdot \sin n\theta. \]
+方程(5.1)可以写为
+\[ a_{1n} + p_1 a_{1n-1} + p_2 a_{1n-2} = c\cos n\theta, \tag{5.5} \]
+\[ a_{2n} + p_1 a_{2n-1} + p_2 a_{2n-2} = c\sin n\theta. \tag{5.6} \]
+\[ (\text{其中 } p_1, p_2 \in R) \]
+将(5.6)乘以 $i$ 后与(5.5)相加，得
+\[ L(a_n) = a_n + p_1 a_{n-1} + p_2 a_{n-2} = c(e^{i\theta})^n, \tag{5.7} \]
+其中 $a_n = a_{1n} + ia_{2n}$.
+
+这问题可归结为 $f(n) = c \cdot k^n$ 的情形，由于是复数解，所以先证明下面定理.
+
+\textbf{定理}\quad 若 $a_n^* = u_n + iv_n$ 是(5.7)的一个解，则
+\[ L_1(u_n) = u_n + p_1 u_{n-1} + p_2 u_{n-2} = c\cos n\theta, \]
+\[ L_2(v_n) = v_n + p_1 v_{n-1} + p_2 v_{n-2} = c\sin n\theta. \]
+
+证明：$\because a_n^*$ 是(5.7)的解（$p_1, p_2 \in R$），
+\[ \begin{aligned}
+\therefore L(a_n^*) &= L(u_n + iv_n) = L(u_n) + iL(v_n) = c(e^{i\theta})^n \\
+&= c\cos n\theta + ic\sin n\theta.
+\end{aligned} \]
+
+根据复数相等的定义，得
+\[ L_1(u_n) = c\cos n\theta,\quad L_2(v_n) = c\sin n\theta. \]
+因此，我们只要讨论(5.7)的特解的求法就可以了，如果求得它的特解为 $a_n^* = u_n + iv_n$，那么(5.5)的特解为 $\mathrm{Re}(a_n^*)$，(5.6)的特解为 $\mathrm{Im}(a_n^*)$.
+
+关于(5.7)的特解求法完全类同于前面 $f(n)$ 为指数函数情况.
+
+(i) 当 $x = e^{i\theta}$ 不是特征方程 $x^2 + p_1 x + p_2 = 0$ 的根时，(5.7)的特解设为
+\[ a_n^* = B(e^{i\theta})^{n+2}. \]
+代入(5.7)得
+\[ B = \frac{c}{(e^{i\theta})^2 + p_1(e^{i\theta}) + p_2} = c_1 + ic_2, \]
+其中
+\[ c_1 = \mathrm{Re}\left(\frac{c}{(e^{i\theta})^2 + p_1 e^{i\theta} + p_2}\right), \]
+\[ c_2 = \mathrm{Im}\left(\frac{c}{(e^{i\theta})^2 + p_1 e^{i\theta} + p_2}\right). \]
+\[ \begin{aligned}
+\therefore a_n^* &= [c_1\cos(n+2)\theta - c_2\sin(n+2)\theta] \\
+&\quad + i[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta], \\
+&= u_n + iv_n.
+\end{aligned} \]
+其中
+\[ u_n = c_1\cos(n+2)\theta - c_2\sin n\theta; \]
+\[ v_n = c_1\sin(n+2)\theta + c_2\cos n\theta. \]
+$u_n, v_n$ 分别是(5.5)、(5.6)的特解.
+
+(ii) 当 $x = e^{i\theta}$ 是 $x^2 + p_1 x + p_2 = 0$ 的单根时，(5.7)的特解可以设为
+
+\[ a_n^* = Bn(e^{i\theta})^{n+2}. \]
+代入(5.7)得
+\[ B = \frac{-c}{p_1 e^{i\theta} + 2p_2} = c_1 + ic_2. \]
+其中
+\[ c_1 = \mathrm{Re}\left(\frac{-c}{p_1 e^{i\theta} + 2p_2}\right),\quad c_2 = \mathrm{Im}\left(\frac{-c}{p_1 e^{i\theta} + 2p_2}\right). \]
+\[ \begin{aligned}
+\therefore a_n^* &= n(c_1 + ic_2)(e^{i\theta})^{n+2} \\
+&= n[c_1\cos(n+2)\theta - c_2\sin(n+2)\theta] \\
+&\quad + in[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta] \\
+&= u_n + iv_n.
+\end{aligned} \]
+其中
+\[ u_n = n[c_1\cos(n+2)\theta - c_2\sin(n+2)\theta]; \]
+\[ v_n = n[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta]. \]
+$u_n, v_n$ 分别是(5.5)、(5.6)的特解.
+
+由于 $p_1, p_2 \in R$，$\therefore x = e^{i\theta}$ 不可能是特征方程的重根.
+
+因此，对于 $f(n) = c\cos n\theta$ 或 $f(n) = c\sin n\theta$ 时，(5.7)的特解为：
+
+i) 若 $x = e^{i\theta}$ 不是特征方程的根，则
+\[ a_n^* = c_1\cos(n+2)\theta - c_2\sin(n+2)\theta \]
+或
+\[ a_n^* = c_1\sin(n+2)\theta + c_2\cos(n+2)\theta. \]
+
+ii) 若 $x = e^{i\theta}$ 是特征方程的根，则
+\[ a_n^* = n[c_1\cos(n+2)\theta - c_2\sin(n+2)\theta] \]
+或
+\[ a_n^* = n[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta]. \]
+
+(4) 若 $f(n)$ 是一个指数函数与多项式的积. 即
+\[ f(n) = g(n)k^n \]
+（$k$ 为常数，$g(n)$ 是关于 $n$ 的 $m$ 次多项式）.
+
+可设(5.1)的特解为 $a_n^* = b_n k^n$（其中 $b_n$ 为待定数列通项），代入(5.1)，化简整理得
+\[ b_n + \frac{p_1}{k} b_{n-1} + \frac{p_2}{k^2} b_{n-2} = g(n). \]
+令
+\[ p_1 = \frac{p_1}{k},\quad p_2 = \frac{p_2}{k^2}. \]
+$\therefore b_n + p_1 b_{n-1} + p_2 b_{n-2} = g(n)$.
+
+这种情形的解与本章第一种 $f(n)$ 是多项式的情形一致. 设其特解为 $b_n^*$，则
+\[ a_n^* = b_n^* k^n. \]
+
+(5) 若 $f(n)$ 是指数函数与正弦函数（或余弦函数）之积.
+\[ f(n) = k^n\cos n\theta \quad \text{或} \quad f(n) = k^n\sin n\theta. \]
+可设(5.1)的特解为
+\[ a_n^* = b_n k^n. \]
+代入(5.1)化简，得
+\[ b_n + \frac{p_1}{k} b_{n-1} + \frac{p_2}{k^2} b_{n-2} = \cos n\theta. \]
+令
+\[ P_1 = \frac{p_1}{k},\quad P_2 = \frac{p_2}{k^2}, \]
+$\therefore b_n + P_1 b_{n-1} + P_2 b_{n-2} = \cos n\theta$.
+
+由前面讨论的 $f(n)$ 为余弦函数情形，
+\[ b_n^* = c_1\sin(n+2)\theta + c_2\cos(n+2)\theta \]
+或
+\[ b_n^* = n[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta]. \]
+则
+\[ a_n^* = k^n[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta] \]
+或
+\[ a_n^* = k^n \cdot n[c_1\sin(n+2)\theta + c_2\cos(n+2)\theta]. \]
+
+(6) 若 $f(n)$ 是多项式与正弦（或余弦）函数的乘积，即
+\[ f(n) = g(n)\cos n\theta \quad \text{或} \quad f(n) = g(n)\sin n\theta, \]
+其中 $g(n)$ 是 $n$ 的多项式.
+
+递归方程为
+\[ a_n + p_1 a_{n-1} + p_2 a_{n-2} = g(n)\cos n\theta \]
+或
+\[ a'_n + p_1 a'_{n-1} + p_2 a'_{n-2} = g(n)\sin n\theta. \]
+将后式乘以 $i$ 与前式相加得
+\[ \begin{aligned}
+(a_n &+ ia'_n) + p_1(a_{n-1} + ia'_{n-1}) + p_2(a_{n-2} + ia'_{n-2}) \\
+&= g(n) \cdot e^{in\theta}.
+\end{aligned} \]
+令 $b_n = a_n + ia'_n$，得
+\[ b_n + p_1 b_{n-1} + p_2 b_{n-2} = g(n)(e^{i\theta})^n. \]
+设特解为 $b_n^* = c_n(e^{i\theta})^n$，
+
+代入上式得 $c_n + \dfrac{p_1}{e^{i\theta}} c_{n-1} + \dfrac{p_2}{(e^{i\theta})^2} c_{n-2} = g(n)$.
+
+再令 $P_1 = \dfrac{p_1}{e^{i\theta}}, P_2 = \dfrac{p_2}{(e^{i\theta})^2}$，有
+\[ C_n + P_1 C_{n-1} + P_2 C_{n-2} = g(n). \]
+这个方程与前面第一种情形类似，由于系数为复系数，它的特解为
+\[ C_n^* = u_n^* + iv_n^*. \]
+由此得
+\[ b_n^* = C_n^*(e^{i\theta})^n. \]
+最后得到原递归方程的特解为
+\[ a_n^* = \mathrm{Re}(b_n^*) \quad \text{或} \quad a_n^* = \mathrm{Im}(b_n^*). \]
+
+至此，我们对线性非齐次的六种类型的特解作了详细的讨论. 下面我们举例来说明它的具体解法.
+
+\textbf{[例 1]}\quad 若 $a_{n+2} + 4a_{n+1} - 12a_n = \beta_1 \cdot 2^n$，且初始条件为 $a_1 = 2, a_2 = 4$，求递归数列 $\{a_n\}$ 的通项公式.
+
+\textbf{解}\quad 这个问题是前面讨论的第二种类型，先求齐次方程 $a_{n+2} + 4a_{n+1} - 12a_n = 0$ 的通解 $\bar{a}_n$.
+
+齐次方程的特征方程为 $x^2 + 4x - 12 = 0$.
+\[ x_1 = 2,\quad x_2 = -6. \]
+\[ \therefore \bar{a}_n = c_1 \cdot 2^n + c_2(-6)^n. \]
+由于 $x=2$ 是特征方程的单根，所以令非齐次方程 $a_{n+2} + 4a_{n+1} - 12a_n = \beta_1 \cdot 2^n$ 的特解为
+\[ a_n^* = B \cdot n \cdot 2^n, \]
+代入非齐次方程，得
+\[ B(n+2) \cdot 2^{n+2} + 4B(n+1)2^{n+1} - 12Bn2^n = \beta_1 \cdot 2^n, \]
+\[ B[n(4 + 8 - 12) + (8 + 8)] = \beta_1, \]
+\[ \therefore B = \frac{\beta_1}{16}, \]
+\[ a_n^* = \frac{\beta_1}{16} \cdot n \cdot 2^n. \]
+原方程的通解为
+\[ a_n = \bar{a}_n + a_n^* = c_1 \cdot 2^n + c_2(-6)^n + \frac{\beta_1}{16} \cdot n \cdot 2^n \]
+再由初始条件
+\[ \zxswcases{$c_1 \cdot 2 + c_2(-6) + \frac{\beta_1}{16} \cdot 2$ & $= 2,$\\$c_1 \cdot 4 + c_2 \cdot 36 + \frac{\beta_1}{2}$ & $= 4.$} \]
+
+解得
+\[ c_1 = 1 - \frac{5}{64}\beta_1,\quad c_2 = \frac{-\beta_1}{192}. \]
+\[ \begin{aligned}
+\therefore a_n ={}& \left(1 - \frac{5}{64}\beta_1\right) \cdot 2^n + \left(-\frac{\beta_1}{192}\right)(-6)^n \\
+&+ \frac{\beta_1}{16} n \cdot 2^n,
+\end{aligned} \]
+这就是所求数列的通项公式.
+
+\textbf{[例 2]}\quad 若 $a_{n+2} + 4a_{n+1} - 12a_n = \beta_2 \sin n\theta\ (\theta \neq k\pi)$，求数列 $\{a_n\}$ 的通项公式.
+
+\textbf{解}\quad 对于齐次方程的通解，由例 1 得
+\[ \bar{a}_n = c_1 \cdot 2^n + c_2(-6)^n, \]
+对于非齐次方程
+\[ a_{n+2} + 4a_{n+1} - 12a_n = \beta_2 \sin n\theta, \tag{1} \]
+它的特解可按本节类型(3)求得. 设
+\[ b_{n+2} + 4b_{n+1} - 12b_n = \beta_2 \cos n\theta, \tag{2} \]
+(1) $\times i$ + (2)得
+\[ \begin{aligned}
+&(b_{n+2} + ia_{n+2}) + 4(b_{n+1} + ia_{n+1}) - 12(b_n + ia_n) \\
+&\qquad = \beta_2(\cos n\theta + i\sin n\theta),
+\end{aligned} \]
+令 $x_n = b_n + ia_n$，
+\[ x_{n+2} + 4x_{n+1} - 12x_n = \beta_2(e^{i\theta})^n, \tag{3} \]
+设方程(3)特解为 $x_n^* = k(e^{i\theta})^n$（$k$ 待定），
+
+代入(3)，$k(e^{2i\theta} + 4e^{i\theta} - 12) = \beta_2$，
+
+由于对任何 $\theta\ (\theta \neq k\pi)$，有 $\cos 2\theta + 4\cos\theta - 12 \neq 0$，$\sin 2\theta + 4\sin\theta \neq 0$.
+\[ \begin{aligned}
+\therefore k &= \frac{\beta_2}{(\cos 2\theta + 4\cos\theta - 12) + i(\sin 2\theta + 4\sin\theta)} \\
+&= \frac{\beta_2(\cos 2\theta + 4\cos\theta - 12) - i\beta_2(\sin 2\theta + 4\sin\theta)}{(\cos 2\theta + 4\cos\theta - 12)^2 + (\sin 2\theta + 4\sin\theta)^2}.
+\end{aligned} \]
+\[ \begin{aligned}
+\therefore x_n^* ={}& \frac{\begin{array}{c}[\beta_2(\cos 2\theta + 4\cos\theta - 12)\cos n\theta \\ \quad + \beta_2(\sin 2\theta + 4\sin\theta)\sin n\theta]\end{array}}{(\cos 2\theta + 4\cos\theta - 12)^2 + (\sin 2\theta + 4\sin\theta)^2} \\
+&+ i\,\frac{\begin{array}{c}[\beta_2(\cos 2\theta + 4\cos\theta - 12)\sin n\theta \\ \quad - \beta_2(\sin 2\theta + 4\sin\theta)\cos n\theta]\end{array}}{(\cos 2\theta + 4\cos\theta - 12)^2 + (\sin 2\theta + 4\sin\theta)^2}.
+\end{aligned} \]
+$\because x_n^* = b_n^* + ia_n^*$，由复数性质知
+\[ a_n^* = \frac{\begin{array}{c} [\beta_2(\cos 2\theta + 4\cos\theta - 12)\sin n\theta] \\ -\beta_2(\sin 2\theta + 4\sin\theta)\cos n\theta \end{array}}{(\cos 2\theta + 4\cos\theta - 12)^2 + (\sin 2\theta + 4\sin\theta)^2}. \]
+由此得方程的通解为
+\[ \begin{aligned}
+a_n = \bar{a}_n + a_n^* ={}& c_1 \cdot 2^n + c_2(-6)^n \\
+&+ \frac{\begin{array}{c} [\beta_2(\cos 2\theta + 4\cos\theta - 12)\sin n\theta] \\ -\beta_2(\sin 2\theta + 4\sin\theta)\cos n\theta \end{array}}{(\cos 2\theta + 4\cos\theta - 12)^2 + (\sin 2\theta + 4\sin\theta)^2}.
+\end{aligned} \]
+（其中 $c_1, c_2$ 为待定常数，由方程的初始条件来确定.）
+
+\textbf{[例 3]}\quad 若 $a_{n+2} + 4a_{n+1} - 12a_n = 3n - 1$，求递归数列 $\{a_n\}$ 的通项.
+
+\textbf{解}\quad 对于齐次方程，由例 1 得
+\[ \bar{a}_n = c_1 \cdot 2^n + c_2(-6)^n. \]
+因为 $x=1$ 不是特征方程 $x^2 + 4x - 12 = 0$ 的根，由本节类型(1)的(i)知，我们可以设这个非齐次方程的特解为 $a_n^* = A_1 n + A_2$，代入原方程得，
+\[ \begin{aligned}
+&A_1(n+2) + A_2 + 4A_1(n+1) + 4A_2 - 12nA_1 - 12A_2 \\
+&\qquad = 3n - 1,
+\end{aligned} \]
+整理得
+\[ -7A_1 n + 6A_1 - 7A_2 = 3n - 1. \]
+我们取
+\[ \zxswcases{$-7A_1$ & $= 3,$\\$6A_1 - 7A_2$ & $= -1,$} \]
+可得
+\[ A_1 = -\frac{3}{7},\quad A_2 = -\frac{11}{49}. \]
+于是，有
+\[ a_n^* = -\frac{3}{7}n - \frac{11}{49}. \]
+原方程的通解为
+\[ a_n = \bar{a}_n + a_n^* = c_1 \cdot 2^n + c_2(-6)^n - \frac{3}{7}n - \frac{11}{49}. \]
+其中 $c_1, c_2$ 为待定常数，由方程的初始条件确定.
+
+\textbf{[例 4]}\quad 已知数列 $\{a_n\}$ 和 $\{b_n\}$，其中 $a_1 = p, b_1 = q$，且适合
+\[ \zxswcases{$a_n$ & $= p a_{n-1},$\\$b_n$ & $= q a_{n-1} + r b_{n-1}.$} \]
+$p, q, r$ 是已知常数，且 $q \neq 0, p > r > 0$. 用 $p, q, r, n$ 表示 $b_n$.
+
+\textbf{解}\quad 方程组
+\begin{align*}
+a_n &= p a_{n-1}, \tag{1}\\
+b_n &= q a_{n-1} + r b_{n-1} \tag{2}
+\end{align*}
+的初始条件 $a_1 = p, b_1 = q$.
+
+由(1)知 $\{a_n\}$ 为等比数列，又由 $a_1 = p$，$\therefore a_n = p^n$.
+
+将 $a_n = p^n$ 代入(2)得
+\[ b_n - r b_{n-1} = q p^{n-1}, \tag{3} \]
+这是个非齐次方程，它所对应的齐次方程为
+\[ b_n - r b_{n-1} = 0. \tag{4} \]
+(4)的通解为
+\[ \bar{b}_n = B \cdot r^{n-1},\quad (B\text{ 为待定常数}) \tag{5} \]
+对于(3)求其特解. 我们令 $b_n^* = c \cdot p^n$，
+
+代入(3)得 $c(p-r) = q$.
+
+$\because q \neq 0, p > r > 0$，$\therefore c = \dfrac{q}{p-r}$.
+
+得
+\[ b_n^* = \frac{q p^n}{p-r}. \tag{6} \]
+由(5)，(6)得(3)的通解为
+\[ b_n = \bar{b}_n + b_n^* = B \cdot r^{n-1} + \frac{q p^n}{p-r}. \]
+再由初始条件 $b_1 = q$ 确定 $B$，
+\[ \because q = B + \frac{qp}{p-r},\quad \therefore B = \frac{-qr}{p-r}. \]
+\[ b_n = \frac{-q r^n}{p-r} + \frac{q p^n}{p-r} = \frac{q(p^n - r^n)}{p-r}. \]
+这样，数列 $\{a_n\}, \{b_n\}$ 的通项都被确定了.
+
+\textbf{[例 5]}\quad 已知数列 $\{a_n\}$ 的第一项 $a_1 = \dfrac{3}{5}$，第二项 $a_2 = \dfrac{31}{100}$，并且数列 $\left(a_2 - \dfrac{1}{10}a_1\right)$，$\left(a_3 - \dfrac{1}{10}a_2\right)$，$\cdots$，$\left(a_{n+1} - \dfrac{1}{10}a_n\right)$，$\cdots$ 是公比为 $\dfrac{1}{2}$ 的等比数列. 而数列 $\lg\left(a_2 - \dfrac{1}{2}a_1\right)$，$\lg\left(a_3 - \dfrac{1}{2}a_2\right)$，$\cdots$，$\lg\left(a_{n+1} - \dfrac{1}{2}a_n\right)\cdots$ 是公差为 $-1$ 的等差数列，求数列 $\{a_n\}$ 的通项公式.
+
+\textbf{解}\quad $\because a_1 = \dfrac{3}{5}, a_2 = \dfrac{31}{100}$，$\therefore a_2 - \dfrac{1}{10}a_1 = \dfrac{1}{4}$，
+
+又 $\because \left\{\left(a_{n+1} - \dfrac{1}{10}a_n\right)\right\}$ 是公比为 $\dfrac{1}{2}$ 的等比数列；
+\[ \therefore a_{n+1} - \frac{1}{10}a_n = \frac{1}{4}\left(\frac{1}{2}\right)^{n-1}. \tag{1} \]
+它是个非齐次方程，且初始条件为 $a_1 = \dfrac{3}{5}$.
+
+$\because$ (1)所对应的齐次方程是
+\[ a_{n+1} - \frac{1}{10}a_n = 0. \]
+它的通解为
+\[ \bar{a}_n = A\left(\frac{1}{10}\right)^{n-1}, \tag{2} \]
+(1)的特解为 $a_n^* = c\left(\dfrac{1}{2}\right)^{n+1}$，
+
+代入(1)得 $c = \dfrac{5}{2}, a_n^* = 5 \cdot \left(\dfrac{1}{2}\right)^{n+2}$.
+
+这样(1)的通解为
+\[ a_n = \bar{a}_n + a_n^* = A\left(\frac{1}{10}\right)^{n-1} + 5\left(\frac{1}{2}\right)^{n+2}. \]
+由初始条件 $a_1 = \dfrac{3}{5}$，得 $A = -\dfrac{1}{40}$.
+\[ \therefore a_n = \left(-\frac{1}{4}\right)\left(\frac{1}{10}\right)^n + \frac{5}{4}\left(\frac{1}{2}\right)^n. \tag{3} \]
+
+这就是所求的通项公式，可以验证，(3)满足 $\left\{\lg\left(a_{n+1} - \dfrac{1}{2}a_n\right)\right\}$ 是公差为 $-1$ 的等差数列的条件. 事实上
+\[ a_{n+1} - \frac{1}{2}a_n = \left(\frac{1}{10}\right)^{n+1}, \]
+\[ \begin{aligned}
+\therefore\quad &\lg\left(a_{n+1} - \frac{1}{2}a_n\right) - \lg\left(a_n - \frac{1}{2}a_{n-1}\right) \\
+&= \lg \frac{a_{n+1} - \dfrac{1}{2}a_n}{a_n - \dfrac{1}{2}a_{n-1}} \\
+&= \lg \frac{\left(\dfrac{1}{10}\right)^{n+1}}{\left(\dfrac{1}{10}\right)^n} = \lg\frac{1}{10} = -1.
+\end{aligned} \]

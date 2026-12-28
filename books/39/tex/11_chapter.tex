@@ -1,0 +1,69 @@
+\zxswsec{附录 I\quad 从运动微分方程导出两个守恒定律}
+
+为了建立人造地球卫星的运动微分方程，先在轨道平面上建立直角坐标系 $O\text{-}xy$，如图 I·1，其中 $O$ 为地球中心，$Ox$ 与 $Oy$ 轴互相垂直。
+
+\zxswfig{0.56}{tikz/dig_p063_001}{图 I·1 轨道平面中的直角坐标系}
+
+设某时刻人造卫星处于 $W$ 点，其坐标为 $(x, y)$，此时地球对人造卫星的引力记为 $\boldsymbol{F}$。根据第二节中的万有引力定律，$\boldsymbol{F}$ 的大小为
+\[ F = \frac{\mu m}{r^2},\quad (r = |\overrightarrow{OW}| = \sqrt{x^2 + y^2}), \]
+其中 $m$ 为人造卫星的质量，$\mu$ 为地球引力常数。$\boldsymbol{F}$ 的方向是从卫星的位置 $W$ 指向地球中心 $O$，即与 $\overrightarrow{WO}$ 的方向相同，因此可将力 $\boldsymbol{F}$ 用向量的坐标形式表示如下：
+\[ \boldsymbol{F} = \left(-\frac{\mu m}{r^3} x,\ -\frac{\mu m}{r^3} y\right),\ \text{其中 } r = \sqrt{x^2 + y^2}. \tag{I$\cdot$1} \]
+设人造卫星的位置随时间 $t$ 的变化规律为
+\[ \zxswcases{$x$ & $= x(t),$\\$y$ & $= y(t),$} \tag{I$\cdot$2} \]
+我们知道，速度是位置关于时间的一阶导数，所以速度向量 $\boldsymbol{u}$ 的坐标形式为
+\[ \boldsymbol{u} = \left(\frac{dx}{dt},\ \frac{dy}{dt}\right), \tag{I$\cdot$3} \]
+而加速度又是位置关于时间的二阶导数，所以加速度向量 $\boldsymbol{a}$ 的坐标形式为
+\[ \boldsymbol{a} = \left(\frac{d^2 x}{dt^2},\ \frac{d^2 y}{dt^2}\right). \tag{I$\cdot$4} \]
+根据牛顿第二定律（即动力学基本定律），力等于质量与加速度之乘积，故必有
+\[ \boldsymbol{F} = m\boldsymbol{a}, \tag{I$\cdot$5} \]
+由（I·1）和（I·2）式就可得到上式在坐标轴上的投影方程，即人造卫星的运动方程：
+\[ \zxswcases{$-\dfrac{\mu m}{r^3} x$ & $= m\dfrac{d^2 x}{dt^2},$\\$[8pt] -\dfrac{\mu m}{r^3} y$ & $= m\dfrac{d^2 y}{dt^2},$} \tag{I$\cdot$6} \]
+即\[
+\begin{aligned}
+\frac{d^2 x}{dt^2} & = -\frac{\mu}{r^3} x,\qquad (I\cdot7)\\\frac{d^2 y}{dt^2} & = -\frac{\mu}{r^3} y.\qquad (I\cdot8)
+\end{aligned}
+\]现在，我们要从这两个方程出发，直接导出两个守恒定律来。先将（I·8）式乘以 $x$，将（I·7）式乘以 $y$，然后两式相减，可得
+\[ x\frac{d^2 y}{dt^2} - y\frac{d^2 x}{dt^2} = 0, \tag{I$\cdot$9} \]
+因为根据求导数的法则可得\footnote{原书此式左端微分记号分母误印为 $dx$，应为 $dt$。}
+\[ \begin{aligned} \frac{d}{dx}\left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) &= \frac{dx}{dt}\cdot\frac{dy}{dt} + x\frac{d^2 y}{dt^2} - \frac{dy}{dt}\cdot\frac{dx}{dt} - y\frac{d^2 x}{dt^2} \\ &= x\frac{d^2 y}{dt^2} - y\frac{d^2 x}{dt^2}, \end{aligned} \]
+所以（I·9）式就是
+\[ \frac{d}{dt}\left(x\frac{dy}{dt} - y\frac{dx}{dt}\right) = 0, \tag{I$\cdot$10} \]
+将上式积分一次就得
+\[ x\frac{dy}{dt} - y\frac{dx}{dt} = C_1, \tag{I$\cdot$11} \]
+其中 $C_1$ 是个积分常数。
+
+再将（I·7）式乘以 $\dfrac{dx}{dt}$，（I·8）式乘以 $\dfrac{dy}{dt}$，然后将两式相加，可得
+\[ \begin{aligned} \frac{dx}{dt}\cdot\frac{d^2 x}{dt^2} + \frac{dy}{dt}\cdot\frac{d^2 y}{dt^2} &= -\frac{\mu}{r^3}\left(x\frac{dx}{dt} + y\frac{dy}{dt}\right), \end{aligned} \tag{I$\cdot$12} \]
+我们知道
+\[ \begin{aligned} \frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] &= 2\frac{dx}{dt}\cdot\frac{d^2 x}{dt^2} + 2\frac{dy}{dt}\cdot\frac{d^2 y}{dt^2}, \\ \frac{d}{dt}(r^2) &= \frac{d}{dt}(x^2 + y^2) = 2x\frac{dx}{dt} + 2y\frac{dy}{dt}, \end{aligned} \]
+所以（I·12）式也就是
+
+\[ \frac{1}{2}\frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] + \frac{\mu}{2r^3}\cdot\frac{d}{dt}(r^2) = 0, \tag{I$\cdot$13} \]
+又由于
+\[ \begin{aligned} \frac{d}{dt}(r^2) &= 2r\frac{dr}{dt}, \\ \frac{\mu}{r^2}\,\frac{dr}{dt} &= \frac{d}{dt}\left(-\frac{\mu}{r}\right), \end{aligned} \]
+所以（I·13）式可进一步写成
+\[ \frac{1}{2}\frac{d}{dt}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] + \frac{d}{dt}\left(-\frac{\mu}{r}\right) = 0. \tag{I$\cdot$14} \]
+再对上式积分一次，便得
+\[ \frac{1}{2}\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right] - \frac{\mu}{r} = C_2, \tag{I$\cdot$15} \]
+其中 $C_2$ 也是一个积分常数。
+
+容易知道，（I·15）就是直角坐标下的能量守恒定律，因为动能
+\[ T = \frac{1}{2} m u^2 = \frac{1}{2} m\left[\left(\frac{dx}{dt}\right)^2 + \left(\frac{dy}{dt}\right)^2\right], \]
+而势能
+\[ V = -\frac{\mu m}{r} + \text{常数}. \]
+不过，在第四节中所列出的能量守恒定律采用极坐标的形式，因而速度 $u$ 的平方表示式应改写为
+\[ u^2 = \left(\frac{dr}{dt}\right)^2 + r^2\left(\frac{d\theta}{dt}\right)^2. \tag{I$\cdot$16} \]
+
+下面我们要说明（I·10）式实际上就是面积守恒定律在直角坐标下的形式。为此在轨道平面上引入极坐标，并以 $x$ 轴为极轴，设卫星位置 $W$ 的极坐标为 $(r, \theta)$，则两个坐标间的变换关系式为
+\[ \zxswcases{$x$ & $= r\cos\theta,$\\$y$ & $= r\sin\theta$} \tag{I$\cdot$17} \]
+将上两式对时间求导一次，即得
+\[ \zxswcases{$\dfrac{dx}{dt}$ & $= \dfrac{dr}{dt}\cos\theta - r\dfrac{d\theta}{dt}\sin\theta,$\\$[8pt] \dfrac{dy}{dt}$ & $= \dfrac{dr}{dt}\sin\theta + r\dfrac{d\theta}{dt}\cos\theta.$} \tag{I$\cdot$18} \]
+将（I·17）和（I·18）式代入（I·10）式，可得
+\[ \begin{aligned} &r\cdot\cos\theta\left(\frac{dr}{dt}\sin\theta + r\frac{d\theta}{dt}\cos\theta\right) \\ &\quad - r\cdot\sin\theta\left(\frac{dr}{dt}\cos\theta - r\frac{d\theta}{dt}\sin\theta\right) = C_1, \end{aligned} \]
+经整理便有
+\[ r^2\frac{d\theta}{dt} = C_1. \tag{I$\cdot$19} \]
+这就是第四节中的面积速度守恒定律。
+
+利用（I·18）式通过计算也可得到（I·16）式，这里从略。
+
+至此，我们可以说，从动力学基本定律与万有引力定律出发，就能导出卫星绕地球运动的开普勒三个定律，以及卫星运动规律。而行星绕太阳的运动规律实际上也是相同的。

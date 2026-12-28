@@ -1,0 +1,177 @@
+\zxswsec{1. 数学归纳法}
+
+在讲述本小节时，读者可能已经了解数学归纳法的原理了. 数学归纳法有如下的两种形式.
+
+第一类数学归纳法：
+
+i) 当 $n = 1$ 时，证明命题正确；\footnote{第一、二类数学归纳法的 i) 中，$n$ 不一定从 1 开始，也可以从它的起始值 $n_0$ 开始。}
+
+ii) 假设当 $n = k$ 时，命题正确，可以证出当 $n = k + 1$ 时，命题也正确，则此命题对一切自然数 $n \in N$ 都正确.
+
+第二类数学归纳法（或称强数学归纳法）：
+
+i) 当 $n = 1$ 时，证明命题正确；
+
+ii) 假设当 $n = 1, 2, 3, \cdots, k$ 时，即 $n \leqslant k$ 时，命题正确，证出当 $n = k + 1$ 时命题也正确. 则此命题对一切自然数 $n \in N$ 都正确.
+
+利用这两类数学归纳法，便可以证明所推得的递归数列的通项公式是正确的. 具体步骤是：
+
+(1) 利用已知的递归方程逐次推出前若干项 $a_1, a_2, \cdots, a_k$.
+
+(2) 根据推出的 $k$ 项数列的规律，推想出 $a_n$ 的一般表达式.
+
+(3) 用数学归纳法证明推想的表达式是正确的.
+
+[例 1] 已知实数 $a\ (a \neq 0)$，且关系式
+\[
+a_{n+1} = a_n(2 - a\cdot a_n).
+\]
+对一切自然数 $n$ 都成立，又设 $b = 1 - a\cdot a_1$，求数列 $\{a_n\}$ 的通项公式.
+
+解 这个递归方程是非线性的.
+\[
+\begin{aligned}
+\because\quad & b = 1 - a\cdot a_1, \\
+\therefore\quad & a_1 = \frac{1}{a}(1 - b).
+\end{aligned}
+\]
+
+利用方程的递推关系：
+
+当 $n = 1$ 时，$a_2 = a_1\cdot(2 - a\cdot a_1) = \dfrac{1}{a}\left(1 - b^{2^{2-1}}\right)$;
+
+当 $n = 2$ 时，$a_3 = a_2\cdot(2 - a\cdot a_2) = \dfrac{1}{a}\left(1 - b^{2^{3-1}}\right)$;
+
+当 $n = 3$ 时，$a_4 = a_3\cdot(2 - a\cdot a_3) = \dfrac{1}{a}\left(1 - b^{2^{4-1}}\right)$;
+
+$\cdots\cdots$
+
+由此推想：$\quad a_n = \dfrac{1}{a}\left(1 - b^{2^{n-1}}\right)$.
+
+下面用数学归纳法证明上述推想是正确的.
+
+i) 当 $n = 1$ 时，$a_1 = \dfrac{1}{a}\left(1 - b^{2^{1-1}}\right) = \dfrac{1}{a}(1 - b)$ 正确；
+
+ii) 假设当 $n = k$ 时，$a_k = \dfrac{1}{a}\left(1 - b^{2^{k-1}}\right)$ 正确，则当 $n = k + 1$ 时，
+\[
+\begin{aligned}
+a_{k+1} &= a_k(2 - a\cdot a_k) = \frac{1}{a}\left(1 - b^{2^{k-1}}\right)\left(2 - 1 + b^{2^{k-1}}\right) \\
+&= \frac{1}{a}\left(1 - b^{2^k}\right).
+\end{aligned}
+\]
+
+所以，由 i)，ii) 对一切自然数 $n$，$a_n = \dfrac{1}{a}\left(1 - b^{2^{n-1}}\right)$ 正确.
+
+[例 2] 已知 $a, b$ 为正数，数列 $\{x_n\}, \{y_n\}$ 满足：设直线 $y = b - \dfrac{b}{a}x$ 和直线 $y = \dfrac{b}{a}x$ 的交点为 $(x_1, y_1)$. 对 $n = 2, 3, \cdots$ 设通过两点 $(0, b)$ 和 $(x_{n-1}, 0)$ 的直线与直线 $y = \dfrac{b}{a}x$ 相交的交点为 $(x_n, y_n)$，求数列 $\{x_n\}, \{y_n\}$ 的通项.
+
+解 $\because$
+\[
+\zxswcases{$y$ & $= b - \dfrac{b}{a}x,$\\$y$ & $= \dfrac{b}{a}x,$}
+\quad\text{得}\quad
+\zxswcases{$x_1$ & $= \dfrac{a}{2},$\\$y_1$ & $= \dfrac{b}{2}.$}
+\]
+过 $(0, b)$，$(x_{n-1}, 0)$ 的直线为 $y - b = -\dfrac{b}{x_{n-1}}x$，
+
+$\therefore (x_n, y_n)$ 的点适合
+\[
+\zxswcases{$y$ & $= -\dfrac{b}{x_{n-1}}x + b,$\\$y$ & $= \dfrac{b}{a}x.$}
+\]
+解得
+\[
+x_n = \frac{ax_{n-1}}{x_{n-1} + a}, \tag{1}
+\]
+\[
+y_n = \frac{bx_{n-1}}{x_{n-1} + a}. \tag{2}
+\]
+这是两个非线性的递归方程，对于 $\{x_n\}$，由 (1) 可得
+\[
+x_1 = \frac{a}{2}, x_2 = \frac{a}{3}, x_3 = \frac{a}{4}, x_4 = \frac{a}{5}.
+\]
+对于 $\{y_n\}$，由 (2) 及 (1) 可逐次推得
+\[
+y_1 = \frac{b}{2}, y_2 = \frac{b}{3}, y_3 = \frac{b}{4}, y_4 = \frac{b}{5}.
+\]
+由此可推想出 $\quad x_n = \dfrac{a}{n+1},\ y_n = \dfrac{b}{n+1}$.
+
+用数学归纳法对上述推想加以证明.
+
+i) 当 $n = 1$ 时，$x_1 = \dfrac{a}{2}, y_1 = \dfrac{b}{2}$ 正确，
+
+ii) 设 $n = k$ 时，$x_k = \dfrac{a}{k+1}, y_k = \dfrac{b}{k+1}$ 正确，当 $n = k + 1$ 时，由方程 (1)
+\[
+x_{k+1} = \frac{ax_k}{x_k + a} = \frac{a\cdot\dfrac{a}{k+1}}{\dfrac{a}{k+1} + a} = \frac{a}{k+2},
+\]
+由方程 (2)
+\[
+y_{k+1} = \frac{bx_k}{x_k + a} = \frac{b\cdot\dfrac{a}{k+1}}{\dfrac{a}{k+1} + a} = \frac{b}{k+2}.
+\]
+
+即命题也正确.
+
+所以由 i)、ii) 对一切自然数 $n$，$x_n = \dfrac{a}{n+1}, y_n = \dfrac{b}{n+1}$ 成立.
+
+[例 3] 若 $(n+1)a_{n+1} - (b+n)a_n + ba_{n-1} = 0$，且 $a_0 = 1, a_1 = b$，求递归数列 $\{a_n\}$ 的通项公式.
+
+解 这是一个变系数递归方程，不能用特征方程求解. 现在用数学归纳法进行求解.
+
+由递归方程
+\[
+(n+1)a_{n+1} - (b+n)a_n + ba_{n-1} = 0, \tag{3}
+\]
+和已知条件
+\[
+a_0 = 1,\qquad a_1 = b,
+\]
+可得，当 $n = 1$ 时，有
+\[
+2a_2 - (b+1)a_1 + ba_0 = 0,
+\]
+则
+\[
+a_2 = \frac{b^2}{2\cdot 1};
+\]
+
+当 $n = 2$ 时，有
+\[
+3a_3 - (b+2)a_2 + ba_1 = 0,
+\]
+则
+\[
+a_3 = \frac{b^3}{3\cdot 2\cdot 1};
+\]
+当 $n = 3$ 时，有
+\[
+4a_4 - (b+3)a_3 + ba_2 = 0,
+\]
+则
+\[
+a_4 = \frac{b^4}{4\cdot 3\cdot 2\cdot 1}
+\]
+$\cdots\cdots$
+
+推想出递归数列 $\{a_n\}$ 的通项公式为
+\[
+a_n = \frac{b^n}{n!}\qquad (n = 0, 1, 2, \cdots) \tag{4}
+\]
+再用数学归纳法来证明 (4) 式是递归方程 (3) 的解.
+
+i) 当 $n = 0$ 时，由 (4) 得 $a_0 = 1$;
+
+当 $n = 1$ 时，$a_1 = \dfrac{b}{1!} = b$;
+
+显然满足所给的递归方程 (3) 的初始值.
+
+ii) 假设当 $n \leqslant k$ 时，(4) 式都适合递归方程 (3) 的解，则当 $n = k + 1$ 时，
+
+由 (3) 得，
+\[
+\begin{aligned}
+a_{k+2} &= \frac{b+k+1}{k+2}\,a_{k+1} - \frac{b}{k+2}\,a_k \\
+&= \frac{b+k+1}{k+2}\cdot\frac{b^{k+1}}{(k+1)!} - \frac{b}{k+2}\cdot\frac{b^k}{k!} \\
+&= \frac{b^{k+2}}{(k+2)!}.
+\end{aligned}
+\]
+
+显然，当 $n = k + 1$ 时，$a_{k+2} = \dfrac{b^{k+2}}{(k+2)!}$ 也适合递归方程 (3) 的解.
+
+所以由 i)、ii) 对一切自然数 $n$，(4) 皆是递归方程的解.

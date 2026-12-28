@@ -13,32 +13,6 @@
     16,
     20
   ],
-  "parts_source_pages": {
-    "part_00": {
-      "start_pdf_page": 1,
-      "end_pdf_page": 6
-    },
-    "part_01": {
-      "start_pdf_page": 7,
-      "end_pdf_page": 24
-    },
-    "part_02": {
-      "start_pdf_page": 25,
-      "end_pdf_page": 47
-    },
-    "part_03": {
-      "start_pdf_page": 48,
-      "end_pdf_page": 67
-    },
-    "part_04": {
-      "start_pdf_page": 68,
-      "end_pdf_page": 91
-    },
-    "part_05": {
-      "start_pdf_page": 92,
-      "end_pdf_page": 114
-    }
-  },
   "referenced_figures_source": {
     "dig_p015_001.png": {
       "source_pdf_page": 15,
@@ -237,6 +211,92 @@
         741.9,
         828.0
       ]
+    }
+  },
+  "files_source_pages": {
+    "00_front.tex": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 6
+    },
+    "01_chapter.tex": {
+      "start_pdf_page": 7,
+      "end_pdf_page": 12
+    },
+    "02_chapter.tex": {
+      "start_pdf_page": 13,
+      "end_pdf_page": 18
+    },
+    "03_chapter.tex": {
+      "start_pdf_page": 19,
+      "end_pdf_page": 24
+    },
+    "04_chapter.tex": {
+      "start_pdf_page": 25,
+      "end_pdf_page": 34
+    },
+    "05_chapter.tex": {
+      "start_pdf_page": 35,
+      "end_pdf_page": 42
+    },
+    "06_chapter.tex": {
+      "start_pdf_page": 43,
+      "end_pdf_page": 47
+    },
+    "07_chapter.tex": {
+      "start_pdf_page": 48,
+      "end_pdf_page": 52
+    },
+    "08_chapter.tex": {
+      "start_pdf_page": 53,
+      "end_pdf_page": 58
+    },
+    "09_chapter.tex": {
+      "start_pdf_page": 59,
+      "end_pdf_page": 63
+    },
+    "10_chapter.tex": {
+      "start_pdf_page": 64,
+      "end_pdf_page": 67
+    },
+    "11_chapter.tex": {
+      "start_pdf_page": 68,
+      "end_pdf_page": 73
+    },
+    "12_chapter.tex": {
+      "start_pdf_page": 74,
+      "end_pdf_page": 78
+    },
+    "13_chapter.tex": {
+      "start_pdf_page": 79,
+      "end_pdf_page": 85
+    },
+    "14_chapter.tex": {
+      "start_pdf_page": 86,
+      "end_pdf_page": 91
+    },
+    "15_chapter.tex": {
+      "start_pdf_page": 92,
+      "end_pdf_page": 95
+    },
+    "16_chapter.tex": {
+      "start_pdf_page": 96,
+      "end_pdf_page": 99
+    },
+    "17_chapter.tex": {
+      "start_pdf_page": 100,
+      "end_pdf_page": 102
+    },
+    "18_chapter.tex": {
+      "start_pdf_page": 103,
+      "end_pdf_page": 105
+    },
+    "19_chapter.tex": {
+      "start_pdf_page": 106,
+      "end_pdf_page": 109
+    },
+    "20_chapter.tex": {
+      "start_pdf_page": 110,
+      "end_pdf_page": 114
     }
   }
 }

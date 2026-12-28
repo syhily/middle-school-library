@@ -1,0 +1,74 @@
+\zxswsec{82. 挂在两根钉子中间的绳子}
+
+在两个钉子上挂着的一根绳子，由于它自己的重量而自然下垂，应该弯曲成什么形状？意大利物理学家伽里略就研究过这个问题，他认为绳子的形状是抛物线。另一位物理学家惠更斯用物理的推论证明，不对。正确的答案究竟是什么呢？莱布尼兹、惠更斯和约翰·贝努利找到了正确的答案，原来就是第 81 节中介绍的悬链线。下面我们就来证明这个事实。
+
+\zxswfig{0.36}{tikz/dig_p153_001}{图 82.1}
+
+如图 82.1，选取坐标系，使 $x$ 轴取水平方向，$y$ 轴的正半轴通过绳子的最低点 $A$，因而绳子在 $A$ 点的切线平行于 $x$ 轴。设 $M(x, y)$ 是绳子上的任意一点，绳子在 $M$ 处的切线 $MT$ 对 $x$ 轴的倾斜角是 $\alpha$。为了叙述方便，不妨设 $M$ 在 $A$ 的右侧。设曲线弧 $\overset{\frown}{AM}$ 的长度是 $s$，单位长度绳子的重量是 $\gamma$，那么从 $A$ 到 $M$ 这段绳子的重量是 $\gamma s$，它使这段绳子受到一个竖直向下的力 $\overrightarrow{\gamma} s$。$A$ 到 $M$ 这段绳子还受到另外两个力的作用：一个是在 $A$ 点沿水平切线指向左方的拉力 $\overrightarrow{AO}$，另一个是在 $M$ 点沿倾斜切线指向右上方的拉力 $\overrightarrow{MT}$。拉力 $\overrightarrow{MT}$ 分解成水平向右的分力 $\overrightarrow{MD}$ 和竖直向上的分力 $\overrightarrow{ME}$。因为绳子处于平衡状态，所以水平分力 $\overrightarrow{MD}$ 与 $A$ 点处的水平拉力 $\overrightarrow{AO}$ 大小相等、方向相反，竖直分力 $\overrightarrow{ME}$ 与重力 $\overrightarrow{\gamma} s$ 大小相等、方向相反，这样就得到
+\[
+\begin{aligned}
+|\overrightarrow{MT}|\cos\alpha & = |\overrightarrow{AO}|,\\|\overrightarrow{MT}|\sin\alpha & = |\overrightarrow{\gamma} s|.
+\end{aligned}
+\]
+用第二式除以第一式，得到
+\[
+\tg\alpha = \frac{|\overrightarrow{\gamma}|}{|\overrightarrow{AO}|} s.
+\]
+记 $\dfrac{|\overrightarrow{AO}|}{|\overrightarrow{\gamma}|} = a$，上式化为
+\[
+s = a\tg\alpha.
+\]
+用撇号表示对 $x$ 的导数，那么 $\tg\alpha = y'$，所以
+\[
+s = ay'.
+\]
+再对 $x$ 求导，并且利用 $s' = \sqrt{1 + y'^2}$（参考第 12 节），得到
+\[
+\sqrt{1 + y'^2} = ay''. \tag{1}
+\]
+为了从上式求出 $y$ 与 $x$ 的关系，我们令
+\[
+y' = p,
+\]
+那么
+\[
+y'' = (y')' = p' = \frac{dp}{dx},
+\]
+因而 (1) 式成为
+\[
+\sqrt{1 + p^2} = a\frac{dp}{dx},
+\]
+即
+\[
+dx = \frac{a\,dp}{\sqrt{1 + p^2}}.
+\]
+积分，得到
+\[
+x = a\ln(p + \sqrt{1 + p^2}) + C_1,
+\]
+其中 $C_1$ 为积分常数。因为选择坐标轴时，已经使得当 $x = 0$ 时的切线平行于 $x$ 轴，即这时的切线斜率 $p = y' = 0$，因而 $C_1 = 0$，上式化为
+\[
+\frac{x}{a} = \ln(p + \sqrt{1 + p^2}).
+\]
+\[
+\begin{aligned}
+\therefore\ e^{\frac{x}{a}} & = p + \sqrt{1 + p^2},\\e^{\frac{x}{a}} - p & = \sqrt{1 + p^2}.
+\end{aligned}
+\]
+两边平方后，整理，得到
+\[
+2pe^{\frac{x}{a}} = e^{\frac{2x}{a}} - 1.
+\]
+把 $p$ 仍换成 $y'$，两边同乘以 $\dfrac{1}{2}e^{-\frac{x}{a}}$，得到
+\[
+y' = \frac{1}{2}(e^{\frac{x}{a}} - e^{-\frac{x}{a}}).
+\]
+再积分一次，得到
+\[
+y = \frac{a}{2}(e^{\frac{x}{a}} + e^{-\frac{x}{a}}) + C_2,
+\]
+其中 $C_2$ 是积分常数。通过平移坐标轴，把原点移动到 $y$ 轴上的适当位置，可使 $C_2 = 0$，因而
+\[
+y = \frac{a}{2}(e^{\frac{x}{a}} + e^{-\frac{x}{a}}),
+\]
+这正是悬链线的方程。可见悬链线是问题的唯一解答。

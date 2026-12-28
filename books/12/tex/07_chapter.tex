@@ -1,0 +1,335 @@
+\zxswsec{七、加权平均、幂平均和加权幂平均}
+
+\zxswsub{1\quad 加权平均、幂平均和加权幂平均的意义和不等关系}
+
+在前面我们曾提到加权幂平均的概念，这里，我们对这些平均数之间的一些不等关系作一介绍和探讨，从中使我们进一步学习关于不等式证明的综合应用.
+
+定义：对于 $n$ 个正数 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 和 $n$ 个正数 $p_{1}$、$p_{2}$、$\cdots$、$p_{n}$ 来说，
+\[M(a,\ p)=\frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\]
+叫做 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 的加权平均数；
+\[M_{k}(a)=\left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}\]
+（这里 $k$ 为实数，$k \neq 0$）
+叫做 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 的幂平均数；
+\[M_{k}(a,\ p)=\left(\frac{p_{1}a_{1}^{k}+p_{2}a_{2}^{k}+\cdots+p_{n}a_{n}^{k}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{k}}\]
+（这里 $k$ 为实数，$k \neq 0$）
+叫做 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 的加权幂平均数.
+
+容易看出，加权平均数、幂平均数都是算术平均数的推广. 在加权平均数中，取 $p_{1}=p_{2}=\cdots=p_{n}=1$ 就成算术平均数，在幂平均数中，取 $k=1$ 也就成算术平均数. 而加权幂平均数是这两种平均数的结合推广，也可以说是平均数的最一般情形.
+
+同样，对于这三个平均数有着重要的大小关系，它也可以看成是基本不等式算术平均数大于等于几何平均数的推广. 这些大小关系（不等式）的证明需综合运用前面所说的证明方法. 证明过程一环扣一环，形成系统.
+
+（1）加权平均数
+
+对加权平均数，有不等式：
+\[\frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \geqslant \left(a_{1}^{p_{1}} \cdot a_{2}^{p_{2}} \cdot \cdots \cdot a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}.\]
+（当 $a_{1}=a_{2}=\cdots=a_{n}$ 时，等号成立）
+
+\textbf{分析}\quad 先从 $p_{1}$、$p_{2}$、$\cdots$、$p_{n}$ 是正整数着手，然后推广到有理数和无理数的情形. 这里，可以利用基本不等式进行推广.
+
+\textbf{证明}\quad i）若 $p_{i}(i=1,2,\cdots,n)$ 是正整数，则
+\[\begin{aligned}
+& \frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \\
+& = \frac{\overbrace{a_{1}+\cdots+a_{1}}^{p_{1}\text{ 个}}+\overbrace{a_{2}+\cdots+a_{2}}^{p_{2}\text{ 个}}+\cdots+\overbrace{a_{n}+\cdots+a_{n}}^{p_{n}\text{ 个}}}{p_{1}+p_{2}+\cdots+p_{n}}
+\end{aligned}\]
+（注意，分子是 $p_{1}+p_{2}+\cdots+p_{n}$ 个正数，对它们应用基本不等式）
+\[\begin{aligned}
+& \geqslant \sqrt[p_{1}+p_{2}+\cdots+p_{n}]{\underbrace{a_{1} \cdot a_{1} \cdots \cdots a_{1}}_{p_{1}\text{ 个}} \cdot \underbrace{a_{2} \cdot a_{2} \cdots \cdots a_{2}}_{p_{2}\text{ 个}} \cdots \cdots \underbrace{a_{n} \cdot a_{n} \cdots \cdots a_{n}}_{p_{n}\text{ 个}}} \\
+& = \left(a_{1}^{p_{1}} \cdot a_{2}^{p_{2}} \cdot \cdots \cdots a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}.
+\end{aligned}\]
+
+ii）若 $p_{i}(i=1,2,\cdots,n)$ 是有理数，设 $p_{i}=\dfrac{\beta_{i}}{\alpha_{i}}$（$\alpha_{i}$，$\beta_{i}$ 互质），
+
+设 $\alpha_{1}$，$\alpha_{2}$，$\cdots$，$\alpha_{n}$ 的最小公倍数为 $\alpha$，且
+\[\alpha = m_{1}\alpha_{1} = m_{2}\alpha_{2} = \cdots = m_{n}\alpha_{n}\]
+（$m_{i}$ 为正整数，$i=1,2,\cdots,n$），
+
+则
+\[\begin{aligned}
+& \frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \\
+& = \frac{\frac{\beta_{1}}{\alpha_{1}}a_{1}+\frac{\beta_{2}}{\alpha_{2}}a_{2}+\cdots+\frac{\beta_{n}}{\alpha_{n}}a_{n}}{\frac{\beta_{1}}{\alpha_{1}}+\frac{\beta_{2}}{\alpha_{2}}+\cdots+\frac{\beta_{n}}{\alpha_{n}}} \\
+& = \frac{\alpha\left(\frac{\beta_{1}}{\alpha_{1}}a_{1}+\frac{\beta_{2}}{\alpha_{2}}a_{2}+\cdots+\frac{\beta_{n}}{\alpha_{n}}a_{n}\right)}{\alpha\left(\frac{\beta_{1}}{\alpha_{1}}+\frac{\beta_{2}}{\alpha_{2}}+\cdots+\frac{\beta_{n}}{\alpha_{n}}\right)} \\
+& = \frac{m_{1}\beta_{1}a_{1}+m_{2}\beta_{2}a_{2}+\cdots+m_{n}\beta_{n}a_{n}}{m_{1}\beta_{1}+m_{2}\beta_{2}+\cdots+m_{n}\beta_{n}}
+\end{aligned}\]
+（$m_{i}\beta_{i}(i=1,2,\cdots,n)$ 都是正整数\footnote{下式第二行指数分母末项原书误印为 $\beta_{n}$，应为 $\alpha_{n}$.}）
+\[\begin{aligned}
+& \geqslant \left(a_{1}^{m_{1}\beta_{1}} a_{2}^{m_{2}\beta_{2}} \cdots \cdots a_{n}^{m_{n}\beta_{n}}\right)^{\frac{1}{m_{1}\beta_{1}+m_{2}\beta_{2}+\cdots+m_{n}\beta_{n}}} \\
+& = \left(a_{1}^{\frac{\alpha\beta_{1}}{\alpha_{1}}} \cdot a_{2}^{\frac{\alpha\beta_{2}}{\alpha_{2}}} \cdots \cdots a_{n}^{\frac{\alpha\beta_{n}}{\alpha_{n}}}\right)^{\frac{1}{\frac{\alpha\beta_{1}}{\alpha_{1}}+\frac{\alpha\beta_{2}}{\alpha_{2}}+\cdots+\frac{\alpha\beta_{n}}{\beta_{n}}}} \\
+& = \left(a_{1}^{p_{1}} \cdot a_{2}^{p_{2}} \cdots \cdots a_{n}^{p_{n}}\right)^{\alpha \cdot \frac{1}{\alpha(p_{1}+p_{2}+\cdots+p_{n})}} \\
+& = \left(a_{1}^{p_{1}} \cdot a_{2}^{p_{2}} \cdots \cdots a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}.
+\end{aligned}\]
+
+iii）若 $p_{1}$、$p_{2}$、$\cdots$、$p_{n}$ 是无理数，必可找到 $n$ 个有理数列 $\{p_{i}^{(1)}\}$，$\{p_{i}^{(2)}\}$，$\cdots$，$\{p_{i}^{(n)}\}$，使得
+\[\lim_{i \to \infty} p_{i}^{(1)} = p_{1},\quad \lim_{i \to \infty} p_{i}^{(2)} = p_{2},\quad \cdots,\quad \lim_{i \to \infty} p_{i}^{(n)} = p_{n}.\]
+对每一组 $p_{i}$ 来说，不等式
+\[\begin{aligned}
+& \frac{p_{i}^{(1)}a_{1}+p_{i}^{(2)}a_{2}+\cdots+p_{i}^{(n)}a_{n}}{p_{i}^{(1)}+p_{i}^{(2)}+\cdots+p_{i}^{(n)}} \\
+& \geqslant \left(a_{1}^{p_{i}^{(1)}} \cdot a_{2}^{p_{i}^{(2)}} \cdots \cdots a_{n}^{p_{i}^{(n)}}\right)^{\frac{1}{p_{i}^{(1)}+p_{i}^{(2)}+\cdots+p_{i}^{(n)}}} \\
+& \quad (i=1,2,\cdots,n,\cdots)
+\end{aligned}\]
+都正确，这已由上面证得.
+
+当 $i \to \infty$，由极限的性质和连续性可知，不等式仍正确，即得
+\[\frac{p_{1}a_{1}+p_{2}a_{2}+\cdots+p_{n}a_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \geqslant \left(a_{1}^{p_{1}}a_{2}^{p_{2}} \cdots a_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}.\]
+由此证得对于任意正实数 $p_{1}$，$p_{2}$，$\cdots$，$p_{n}$ 上述不等式的正确性.
+
+（2）幂平均数
+
+对幂平均数，若 $m>k$，有不等式：
+\[\left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m}} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}.\]
+也可记为：若 $m>k$，则
+\[M_{m}(a) \geqslant M_{k}(a).\]
+（$a_{1}=a_{2}=\cdots=a_{n}$ 时等号成立）
+
+\textbf{分析}\quad 设法利用加权平均数的不等式，取 $p_{i}$ 不同数值可以得到 $a_{i}^{m}$ 和 $a_{i}^{k}$，再找出它们的关系.（为避免字母重复，改用 $x_{i}$ 代替 $a_{i}$）由于 $m \neq 0$，先证 $m>0$ 的情形，再将 $m<0$ 的情形转化为已证的情形.
+
+\textbf{证明}\quad i）若 $m>0$，在
+\[\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \geqslant \left(x_{1}^{p_{1}} \cdot x_{2}^{p_{2}} \cdots \cdots x_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}\]
+中，取 $p_{i}=a_{i}^{k}$，$x_{i}=a_{i}^{m-k}$（$i=1,2,\cdots,n$），
+
+则得
+\[\begin{aligned}
+& \frac{a_{1}^{k} \cdot a_{1}^{m-k}+a_{2}^{k} \cdot a_{2}^{m-k}+\cdots+a_{n}^{k} \cdot a_{n}^{m-k}}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}} \\
+& \quad \geqslant \left[(a_{1}^{m-k})^{a_{1}^{k}} \cdot (a_{2}^{m-k})^{a_{2}^{k}} \cdots \cdots (a_{n}^{m-k})^{a_{n}^{k}}\right]^{\frac{1}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}},
+\end{aligned}\]
+即
+\[\begin{aligned}
+& \frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}} \\
+& \quad \geqslant \left(a_{1}^{a_{1}^{k}} \cdot a_{2}^{a_{2}^{k}} \cdots \cdots a_{n}^{a_{n}^{k}}\right)^{\frac{m-k}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}}.
+\end{aligned}\]
+\[\begin{aligned}
+& \therefore\ \left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}\right)^{\frac{1}{m-k}} \\
+& \quad \geqslant \left(a_{1}^{a_{1}^{k}} \cdot a_{2}^{a_{2}^{k}} \cdots \cdots a_{n}^{a_{n}^{k}}\right)^{\frac{1}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}}.
+\end{aligned}\tag{1}\]
+取 $p_{i}=a_{i}^{k}$，$x_{i}=a_{i}^{-k}$（$i=1,2,\cdots,n$）
+
+则得
+\[\begin{aligned}
+& \frac{a_{1}^{k} \cdot a_{1}^{-k}+a_{2}^{k} \cdot a_{2}^{-k}+\cdots+a_{n}^{k} \cdot a_{n}^{-k}}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}} \\
+& \quad \geqslant \left[(a_{1}^{-k})^{a_{1}^{k}} \cdot (a_{2}^{-k})^{a_{2}^{k}} \cdots \cdots (a_{n}^{-k})^{a_{n}^{k}}\right]^{\frac{1}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}},
+\end{aligned}\]
+即
+\[\frac{n}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}} \geqslant \left(a_{1}^{a_{1}^{k}} \cdot a_{2}^{a_{2}^{k}} \cdots \cdots a_{n}^{a_{n}^{k}}\right)^{\frac{-k}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}}.\]
+\[\begin{aligned}
+& \therefore\ \left(\frac{n}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}\right)^{\frac{1}{k}} \\
+& \quad \geqslant \left(a_{1}^{a_{1}^{k}} \cdot a_{2}^{a_{2}^{k}} \cdots \cdots a_{n}^{a_{n}^{k}}\right)^{\frac{-1}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}}.
+\end{aligned}\]
+两边取倒数，得
+\[\begin{aligned}
+& \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}} \\
+& \quad \leqslant \left(a_{1}^{a_{1}^{k}} \cdot a_{2}^{a_{2}^{k}} \cdots \cdots a_{n}^{a_{n}^{k}}\right)^{\frac{1}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}}.
+\end{aligned}\tag{2}\]
+由（1），（2）得
+\[\left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}\right)^{\frac{1}{m-k}} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}},\]
+\[\begin{aligned}
+& \therefore\ \left(a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}\right)^{\frac{1}{m-k}} \\
+& \quad \geqslant \frac{\left(a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}\right)^{\frac{1}{m-k}+\frac{1}{k}}}{n^{\frac{1}{k}}}.
+\end{aligned}\]
+两边同乘以 $\dfrac{1}{n^{\frac{1}{m-k}}}$，得
+\[\begin{aligned}
+& \left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m-k}} \\
+& \quad \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{m-k}+\frac{1}{k}},
+\end{aligned}\]
+即
+\[\left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m-k}} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{m}{(m-k)k}}.\]
+$\because m>k$，$\therefore m-k>0$.
+
+不等式两边 $(m-k)$ 次乘方，得
+\[\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{m}{k}}.\]
+$\because m>0$，两边进行 $\dfrac{1}{m}$ 次乘方，得
+\[\left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m}} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}.\]
+
+ii）若 $m<0$. 此时，由于 $m>k$，则 $k<0$.
+
+设 $m=-m'$，$k=-k'$，则 $k'>m'>0$.
+\[\begin{aligned}
+& \left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m}} \\
+& = \left(\frac{a_{1}^{-m'}+a_{2}^{-m'}+\cdots+a_{n}^{-m'}}{n}\right)^{\frac{1}{-m'}} \\
+& = \left[\frac{\left(\frac{1}{a_{1}}\right)^{m'}+\left(\frac{1}{a_{2}}\right)^{m'}+\cdots+\left(\frac{1}{a_{n}}\right)^{m'}}{n}\right]^{-\frac{1}{m'}} \\
+& = \frac{1}{\left[\frac{\left(\frac{1}{a_{1}}\right)^{m'}+\left(\frac{1}{a_{2}}\right)^{m'}+\cdots+\left(\frac{1}{a_{n}}\right)^{m'}}{n}\right]^{\frac{1}{m'}}}.
+\end{aligned}\]
+同理，
+\[\begin{aligned}
+& \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}} \\
+& = \frac{1}{\left[\frac{\left(\frac{1}{a_{1}}\right)^{k'}+\left(\frac{1}{a_{2}}\right)^{k'}+\cdots+\left(\frac{1}{a_{n}}\right)^{k'}}{n}\right]^{\frac{1}{k'}}}.
+\end{aligned}\]
+\[\because k'>m'>0,\]
+\[\begin{aligned}
+& \therefore\ \left[\frac{\left(\frac{1}{a_{1}}\right)^{k'}+\left(\frac{1}{a_{2}}\right)^{k'}+\cdots+\left(\frac{1}{a_{n}}\right)^{k'}}{n}\right]^{\frac{1}{k'}} \\
+& \quad \geqslant \left[\frac{\left(\frac{1}{a_{1}}\right)^{m'}+\left(\frac{1}{a_{2}}\right)^{m'}+\cdots+\left(\frac{1}{a_{n}}\right)^{m'}}{n}\right]^{\frac{1}{m'}}.
+\end{aligned}\]
+两边取倒数，得
+\[\begin{aligned}
+& \frac{1}{\left[\frac{\left(\frac{1}{a_{1}}\right)^{k'}+\left(\frac{1}{a_{2}}\right)^{k'}+\cdots+\left(\frac{1}{a_{n}}\right)^{k'}}{n}\right]^{\frac{1}{k'}}} \\
+& \quad \leqslant \frac{1}{\left[\frac{\left(\frac{1}{a_{1}}\right)^{m'}+\left(\frac{1}{a_{2}}\right)^{m'}+\cdots+\left(\frac{1}{a_{n}}\right)^{m'}}{n}\right]^{\frac{1}{m'}}}.
+\end{aligned}\]
+\[\therefore\ \left(\frac{a_{1}^{m}+a_{2}^{m}+\cdots+a_{n}^{m}}{n}\right)^{\frac{1}{m}} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}.\]
+
+（3）加权幂平均数
+
+对加权幂平均数，若 $m>k$，有不等式：
+\[\begin{aligned}
+& \left(\frac{p_{1}a_{1}^{m}+p_{2}a_{2}^{m}+\cdots+p_{n}a_{n}^{m}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{m}} \\
+& \quad \geqslant \left(\frac{p_{1}a_{1}^{k}+p_{2}a_{2}^{k}+\cdots+p_{n}a_{n}^{k}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{k}}.
+\end{aligned}\]
+也可记为，若 $m>k$，则
+\[M_{m}(a,\ p) \geqslant M_{k}(a,\ p).\]
+结合上面 1、2 的方法，很容易得到上述加权幂平均的不等式. 证明过程这里从略，读者自己可以试证之.
+
+\zxswsub{2\quad 利用加权平均、幂平均、加权幂平均证明不等式举例}
+
+[例1] 有五个球 $A$、$B$、$C$、$D$、$E$，其中球 $A$ 最大、球 $B$ 最小. 球 $C$ 的半径是球 $A$、球 $B$ 半径的算术平均数，球 $D$ 的面积是球 $A$、球 $B$ 面积的算术平均数，球 $E$ 的体积是球 $A$、球 $B$ 的算术平均数. 试比较这五个球的大小.
+
+解 由题设，
+\[r_{C}=\frac{r_{A}+r_{B}}{2},\]
+\[4\pi r_{D}^{2}=\frac{4\pi r_{A}^{2}+4\pi r_{B}^{2}}{2},\]
+\[\frac{4}{3}\pi r_{E}^{3}=\frac{\frac{4}{3}\pi r_{A}^{3}+\frac{4}{3}\pi r_{B}^{3}}{2}.\]
+\[\therefore\ r_{C}=\frac{r_{A}+r_{B}}{2},\]
+\[r_{D}=\left(\frac{r_{A}^{2}+r_{B}^{2}}{2}\right)^{\frac{1}{2}},\]
+\[r_{E}=\left(\frac{r_{A}^{3}+r_{B}^{3}}{2}\right)^{\frac{1}{3}}.\]
+
+根据幂平均数的不等式可知
+\[\begin{aligned}
+\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} & \leqslant \sqrt{\frac{a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}}{n}} \\
+& \leqslant \sqrt[3]{\frac{a_{1}^{3}+a_{2}^{3}+\cdots+a_{n}^{3}}{n}},
+\end{aligned}\]
+显然
+\[r_{E}>r_{D}>r_{C}.\]
+\[\therefore\ r_{A}>r_{E}>r_{D}>r_{C}>r_{B}.\]
+
+[例2] 已知 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数. 求证：
+\[\begin{aligned}
+& \frac{\left(a_{1}-\frac{1}{a_{1}}\right)^{2}+\left(a_{2}-\frac{1}{a_{2}}\right)^{2}+\cdots+\left(a_{n}-\frac{1}{a_{n}}\right)^{2}}{n} \\
+& \quad \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}-\frac{n}{a_{1}+a_{2}+\cdots+a_{n}}\right)^{2}.
+\end{aligned}\]
+
+证明 根据幂平均数不等式，有
+\[\begin{aligned}
+& \left[\frac{\left(a_{1}+\frac{1}{a_{1}}\right)^{2}+\left(a_{2}+\frac{1}{a_{2}}\right)^{2}+\cdots+\left(a_{n}+\frac{1}{a_{n}}\right)^{2}}{n}\right]^{\frac{1}{2}} \\
+& \quad \geqslant \frac{\left(a_{1}+\frac{1}{a_{1}}\right)+\left(a_{2}+\frac{1}{a_{2}}\right)+\cdots+\left(a_{n}+\frac{1}{a_{n}}\right)}{n}.
+\end{aligned}\]
+\[\begin{aligned}
+& \therefore\ \frac{\left(a_{1}+\frac{1}{a_{1}}\right)^{2}+\left(a_{2}+\frac{1}{a_{2}}\right)^{2}+\cdots+\left(a_{n}+\frac{1}{a_{n}}\right)^{2}}{n} \\
+& \quad \geqslant \left[\frac{(a_{1}+a_{2}+\cdots+a_{n})+\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}\right)}{n}\right]^{2}.
+\end{aligned}\]
+由 $H \leqslant A$，有
+\[\frac{n}{\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}} \leqslant \frac{a_{1}+a_{2}+\cdots+a_{n}}{n}.\]
+取倒数，得
+\[\frac{\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}}{n} \geqslant \frac{n}{a_{1}+a_{2}+\cdots+a_{n}}.\]
+\[\begin{aligned}
+& \therefore\ \frac{\left(a_{1}+\frac{1}{a_{1}}\right)^{2}+\left(a_{2}+\frac{1}{a_{2}}\right)^{2}+\cdots+\left(a_{n}+\frac{1}{a_{n}}\right)^{2}}{n} \\
+& \quad \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}+\frac{n}{a_{1}+a_{2}+\cdots+a_{n}}\right)^{2}
+\end{aligned}\]
+两边同减去 4，得
+\[\begin{aligned}
+& \frac{\left[\left(a_{1}+\frac{1}{a_{1}}\right)^{2}-4\right]+\cdots+\left[\left(a_{n}+\frac{1}{a_{n}}\right)^{2}-4\right]}{n} \\
+& \quad \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}+\frac{n}{a_{1}+a_{2}+\cdots+a_{n}}\right)^{2}-4.
+\end{aligned}\]
+即
+\[\begin{aligned}
+& \frac{\left(a_{1}-\frac{1}{a_{1}}\right)^{2}+\left(a_{2}-\frac{1}{a_{2}}\right)^{2}+\cdots+\left(a_{n}-\frac{1}{a_{n}}\right)^{2}}{n} \\
+& \quad \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}-\frac{n}{a_{1}+a_{2}+\cdots+a_{n}}\right)^{2}.
+\end{aligned}\]
+
+[例3] 若 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数，$k$ 是正整数.
+
+求证：$\dfrac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}$.
+
+证明 这也是幂平均数不等式.
+
+$\because k$ 是正整数，$\therefore k \geqslant 1$.
+\[\therefore\ \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}} \geqslant \left(\frac{a_{1}^{1}+a_{2}^{1}+\cdots+a_{n}^{1}}{n}\right)^{\frac{1}{1}}.\]
+即 $\dfrac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}$.
+
+此题为 $\dfrac{a^{n}+b^{n}}{2} \geqslant \left(\dfrac{a+b}{2}\right)^{n}$ 的一般情形. 它还可以推广到一般，就是 $k$ 取任意实数时，结论分成下列几种情形：
+
+i）若 $k \geqslant 1$，则有
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k};\]
+
+ii）若 $0<k<1$，则有
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \leqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k};\]
+
+iii）若 $k<0$，则仍有
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}.\]
+
+对于 i），ii）的证明同上面完全一样. 证明过程从略.
+
+对于 iii）证明如下：
+
+由幂平均数不等式，$\because 1>k$，
+\[\therefore\ \frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \geqslant \left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k}}.\]
+设 $k=-k'$（$\because k<0$，$\therefore k'>0$）
+
+代入得 $\left(\dfrac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{-\frac{1}{k'}} \leqslant \dfrac{a_{1}+a_{2}+\cdots+a_{n}}{n}$.
+
+两边取倒数，得
+\[\left(\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n}\right)^{\frac{1}{k'}} \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{-1}.\]
+
+两边 $k'(>0)$ 次乘方，得
+\[\begin{aligned}
+\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} & \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{-k'} \\
+& = \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}.
+\end{aligned}\]
+
+即 $\dfrac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}$.
+
+在第四节中，我们证明过不等式：
+
+若 $a$、$b$、$c$ 都是正数，则
+\[a^{a}b^{b}c^{c} \geqslant (abc)^{\frac{a+b+c}{3}}.\]
+
+如果我们应用加权平均数的不等式很容易证明它成立，而且能证明比它更强的不等式，并且可把字母个数推广到任意个数.
+
+[例4] 若 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 都是正数. 求证：
+\[a_{1}^{a_{1}} \cdot a_{2}^{a_{2}} \cdots \cdots a_{n}^{a_{n}} \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{a_{1}+a_{2}+\cdots+a_{n}}.\]
+
+（由于
+\[\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \geqslant (a_{1} \cdot a_{2} \cdots \cdots a_{n})^{\frac{1}{n}},\]
+所以这个不等式比
+\[a_{1}^{a_{1}} \cdot a_{2}^{a_{2}} \cdots \cdots a_{n}^{a_{n}} \geqslant (a_{1} \cdot a_{2} \cdots \cdots a_{n})^{\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}}\]
+更加强了.）
+
+证明 在加权平均数的不等式
+\[\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}} \geqslant \left(x_{1}^{p_{1}} \cdot x_{2}^{p_{2}} \cdots \cdots x_{n}^{p_{n}}\right)^{\frac{1}{p_{1}+p_{2}+\cdots+p_{n}}}\]
+中：
+
+设 $p_{1}=a_{1}$，$p_{2}=a_{2}$，$\cdots$，$p_{n}=a_{n}$；$x_{1}=\dfrac{1}{a_{1}}$，$x_{2}=\dfrac{1}{a_{2}}$，$\cdots$，$x_{n}=\dfrac{1}{a_{n}}$.
+
+得
+\[\begin{aligned}
+& \frac{a_{1} \cdot \frac{1}{a_{1}}+a_{2} \cdot \frac{1}{a_{2}}+\cdots+a_{n} \cdot \frac{1}{a_{n}}}{a_{1}+a_{2}+\cdots+a_{n}} \\
+& \quad \geqslant \left[\left(\frac{1}{a_{1}}\right)^{a_{1}} \cdot \left(\frac{1}{a_{2}}\right)^{a_{2}} \cdots \cdots \left(\frac{1}{a_{n}}\right)^{a_{n}}\right]^{\frac{1}{a_{1}+a_{2}+\cdots+a_{n}}},
+\end{aligned}\]
+即 $\dfrac{n}{a_{1}+a_{2}+\cdots+a_{n}} \geqslant \left(\dfrac{1}{a_{1}^{a_{1}} \cdot a_{2}^{a_{2}} \cdots \cdots a_{n}^{a_{n}}}\right)^{\frac{1}{a_{1}+a_{2}+\cdots+a_{n}}}$.
+
+两边取倒数，得
+\[\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \leqslant \left(a_{1}^{a_{1}} \cdot a_{2}^{a_{2}} \cdots \cdots a_{n}^{a_{n}}\right)^{\frac{1}{a_{1}+a_{2}+\cdots+a_{n}}},\]
+即 $a_{1}^{a_{1}} \cdot a_{2}^{a_{2}} \cdots \cdots a_{n}^{a_{n}} \geqslant \left(\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{a_{1}+a_{2}+\cdots+a_{n}}$.
+
+象上面这样，在已知不等式中，取字母代表各种不同的式子（包括某些特殊的数值），从而得到要证的不等式，是一种很有用的方法.
+
+\zxswsub{练习题七}
+
+1. 已知 $a$、$b$、$c$ 是正数. 求证：
+\[\left(\frac{a^{2}+b^{2}+c^{2}}{a+b+c}\right)^{a+b+c} \geqslant a^{a}b^{b}c^{c}.\]
+
+2. 已知 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数，$a_{1}^{2}+a_{2}^{2}+\cdots+a_{n}^{2}=A$，求证：
+\[A \leqslant (a_{1}+a_{2}+\cdots+a_{n})^{2} \leqslant n \cdot A.\]
+
+3. 已知 $p$、$q$、$r$ 是互不相等的正数，并且 $a \neq 1$. 求证：
+\[p \cdot a^{q-r}+q \cdot a^{r-p}+r \cdot a^{p-q}>p+q+r.\]
+
+4. 已知 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$，$b_{1}$、$b_{2}$、$\cdots$、$b_{n}$ 均为正数，求证：
+\[\begin{aligned}
+& (a_{1}b_{1}+a_{2}b_{2}+\cdots+a_{n}b_{n})\left(\frac{a_{1}}{b_{1}}+\frac{a_{2}}{b_{2}}+\cdots+\frac{a_{n}}{b_{n}}\right) \\
+& \quad \geqslant (a_{1}+a_{2}+\cdots+a_{n})^{2}.
+\end{aligned}\]
+
+5. 证明加权幂平均不等式：
+
+若 $m>k$，$a_{1}$、$a_{2}$、$\cdots$、$a_{n}$，$p_{1}$、$p_{2}$、$\cdots$、$p_{n}$ 均为正数.
+
+则
+\[\begin{aligned}
+& \left(\frac{p_{1}a_{1}^{m}+p_{2}a_{2}^{m}+\cdots+p_{n}a_{n}^{m}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{m}} \\
+& \quad \geqslant \left(\frac{p_{1}a_{1}^{k}+p_{2}a_{2}^{k}+\cdots+p_{n}a_{n}^{k}}{p_{1}+p_{2}+\cdots+p_{n}}\right)^{\frac{1}{k}}.
+\end{aligned}\]

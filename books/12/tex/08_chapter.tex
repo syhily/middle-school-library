@@ -1,0 +1,190 @@
+\zxswsec{八、利用凸函数性质证明不等式}
+
+下面我们先介绍一些凸函数的知识.
+
+\zxswsub{1\quad 定义}
+
+如果函数 $y=f(x)$ 在 $(a,b)$ 上连续，对于 $(a,b)$ 中任意两个不同的点 $x_{1}$、$x_{2}$，有不等式
+\[f\left(\frac{x_{1}+x_{2}}{2}\right) \geqslant \frac{f(x_{1})+f(x_{2})}{2}\]
+成立，那么称函数 $y=f(x)$ 在 $(a,b)$ 是“上凸”（或“下凹”）的.
+
+相反，若有不等式 $f\left(\dfrac{x_{1}+x_{2}}{2}\right) \leqslant \dfrac{f(x_{1})+f(x_{2})}{2}$，则称函数为“下凸”（或“上凹”）.
+
+\zxswfig{0.66}{tikz/dig_p127_001}{图 3}
+
+这个定义的几何意义是：连接上凸函数图象上任意两点的弦的中点总在图象的对应点下方[图 3（1）]；连接下凸函数图象上任意两点的弦的中点总在图象的对应点上方[图 3（2）].
+
+\zxswsub{2\quad 性质}
+
+若函数 $y=f(x)$ 在 $(a,b)$ 内上凸，$x_{1}$、$x_{2}$、$\cdots$、$x_{n}$ 都是 $(a,b)$ 内不全相同的值. 则
+\[\begin{aligned}
+& f\left(\frac{x_{1}+x_{2}+\cdots+x_{n}}{n}\right) \\
+& \quad \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{n})}{n}.
+\end{aligned}\]
+（下凸的情况下，不等号方向相反）
+
+证明（用逆推数学归纳法）
+
+i）先证 $n=2^{k}(k$ 为正整数）不等式成立
+
+① $k=1$ 时，
+\[f\left(\frac{x_{1}+x_{2}}{2}\right) \geqslant \frac{f(x_{1})+f(x_{2})}{2}\]
+即为上凸函数定义所规定条件，所以它成立.
+
+② 设 $k=m$ 时，
+\[\begin{aligned}
+& f\left(\frac{x_{1}+x_{2}+\cdots+x_{2^{m}}}{2^{m}}\right) \\
+& \quad \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{2^{m}})}{2^{m}}
+\end{aligned}\]
+成立.
+
+则 $k=m+1$ 时，
+\[\begin{aligned}
+& f\left(\frac{x_{1}+x_{2}+\cdots+x_{2^{m}}+x_{2^{m}+1}+\cdots+x_{2^{m+1}}}{2^{m+1}}\right) \\
+& = f\left(\frac{\frac{x_{1}+x_{2}+\cdots+x_{2^{m}}}{2^{m}}+\frac{x_{2^{m}+1}+\cdots+x_{2^{m+1}}}{2^{m}}}{2}\right) \\
+& \geqslant \frac{f\left(\frac{x_{1}+x_{2}+\cdots+x_{2^{m}}}{2^{m}}\right)+f\left(\frac{x_{2^{m}+1}+\cdots+x_{2^{m+1}}}{2^{m}}\right)}{2} \\
+& \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{2^{m}})+f(x_{2^{m}+1})+\cdots+f(x_{2^{m+1}})}{2\cdot 2^{m}} \\
+& = \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{2^{m}})+f(x_{2^{m}+1})+\cdots+f(x_{2^{m+1}})}{2^{m+1}}
+\end{aligned}\]
+即
+\[\begin{aligned}
+& f\left(\frac{x_{1}+x_{2}+\cdots+x_{2^{m}}+x_{2^{m}+1}+\cdots+x_{2^{m+1}}}{2^{m+1}}\right) \\
+& \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{2^{m}})+f(x_{2^{m}+1})+\cdots+f(x_{2^{m+1}})}{2^{m+1}}.
+\end{aligned}\]
+
+ii）其次，设 $n=k$ 时，有
+\[f\left(\frac{x_{1}+x_{2}+\cdots+x_{k}}{k}\right) \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{k})}{k}.\]
+取 $x_{k}=\dfrac{x_{1}+x_{2}+\cdots+x_{k-1}}{k-1}$，
+
+即 $(k-1)x_{k}=x_{1}+x_{2}+\cdots+x_{k-1}$.
+
+则
+\[\begin{aligned}
+& f\left(\frac{(x_{1}+x_{2}+\cdots+x_{k-1})+x_{k}}{k}\right) \\
+& \quad \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{k-1})+f(x_{k})}{k},
+\end{aligned}\]
+即
+\[kf(x_{k}) \geqslant f(x_{1})+f(x_{2})+\cdots+f(x_{k-1})+f(x_{k}).\]
+\[\therefore\ f(x_{k}) \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{k-1})}{k-1},\]
+即
+\[\begin{aligned}
+& f\left(\frac{x_{1}+x_{2}+\cdots+x_{k-1}}{k-1}\right) \\
+& \quad \geqslant \frac{f(x_{1})+f(x_{2})+\cdots+f(x_{k-1})}{k-1}.
+\end{aligned}\]
+
+所以 $n=k-1$ 时，不等式成立\footnote{上面“$\therefore$”与“即”两式左端原书均漏印因数 $(k-1)$.}.
+
+利用上面两步推得当 $n(\geqslant 2)$ 取一切正整数时不等式成立.
+
+这个性质解决了一个问题，就是在判明函数凸性的前提下，把对自变量的两个值成立的不等式推广到对自变量的任意有限个值仍成立. 当然，要判明函数的凸性，这本身就是进行不等式的证明.（如果利用二阶导数的方法去判定，那么解决这问题是非常容易的.）
+
+\zxswsub{3\quad 利用凸函数的性质来证明前面证过的某些不等式}
+
+[例1] 若 $0<A<\pi$，$0<B<\pi$，$0<C<\pi$. 求证：
+\[\sin\frac{A+B+C}{3} \geqslant \frac{\sin A+\sin B+\sin C}{3}.\]
+（此例在第三节有过）
+
+证明 设 $x_{1}$、$x_{2} \in (0,\pi)$，且 $x_{1} \neq x_{2}$.
+\[\begin{aligned}
+\because\ \frac{\sin x_{1}+\sin x_{2}}{2} & = \sin\frac{x_{1}+x_{2}}{2}\cos\frac{x_{1}-x_{2}}{2} \\
+& < \sin\frac{x_{1}+x_{2}}{2}.
+\end{aligned}\]
+（这里 $0<\cos\dfrac{x_{1}-x_{2}}{2}<1$，$\sin\dfrac{x_{1}+x_{2}}{2} \neq 0$）
+
+$\therefore\ \sin x$ 在 $(0,\pi)$ 为上凸函数.
+
+根据上凸函数性质，立即得知
+\[\sin\frac{A+B+C}{3} \geqslant \frac{\sin A+\sin B+\sin C}{3}.\]
+
+显然这个式子还可推广为
+\[\begin{aligned}
+& \sin\frac{\alpha_{1}+\alpha_{2}+\cdots+\alpha_{n}}{n} \\
+& \quad \geqslant \frac{\sin\alpha_{1}+\sin\alpha_{2}+\cdots+\sin\alpha_{n}}{n}.
+\end{aligned}\]
+（其中 $0<\alpha_{i}<\pi(i=1,2,\cdots,n)$）
+
+[例2] 对正数 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$，若 $k \geqslant 1$ 或 $k<0$，则
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \geqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k};\]
+若 $0<k<1$，则
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{n}^{k}}{n} \leqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k}.\]
+（此例为上一节例 3 的推广结论）
+
+证明 对于函数 $y=x^{k}$ 在第一象限内图象如图 4 所示.
+
+\noindent\begin{minipage}{\linewidth}
+\zxswfig{0.72}{tikz/dig_p132_001}{图 4}
+\end{minipage}
+
+显然当 $k>1$ 和 $k<0$ 时，函数下凸[图 4（1）、（3）]；而 $0<k<1$ 时，函数上凸[图 4（2）]. 用二阶导数证明如下：
+\[\because\ y''=k(k-1)x^{k-2},\]
+$\therefore$ 当 $k<0$ 或 $k>1$ 时，$y''>0$，$y=x^{k}$ 下凸；
+
+$0<k<1$ 时，$y''<0$，$y=x^{k}$ 上凸.
+
+据凸函数性质，即得要证的不等式.
+
+[例3] 在 $\triangle ABC$ 中，求证：
+\[\sin A \cdot \sin B \cdot \sin C \leqslant \frac{3\sqrt{3}}{8};\]
+\[\sin\frac{A}{2} \cdot \sin\frac{B}{2} \cdot \sin\frac{C}{2} \leqslant \frac{1}{8}.\]
+
+证明 设 $y=\lg x$，取 $x_{1}$、$x_{2}>0$ 且 $x_{1} \neq x_{2}$.
+\[\begin{aligned}
+\because\ \lg x_{1}+\lg x_{2} & = \lg x_{1} \cdot x_{2} = 2\lg\sqrt{x_{1}x_{2}} \\
+& < 2\lg\frac{x_{1}+x_{2}}{2},
+\end{aligned}\]
+\[\therefore\ \frac{\lg x_{1}+\lg x_{2}}{2} < \lg\frac{x_{1}+x_{2}}{2}.\]
+
+即 $\lg\dfrac{x_{1}+x_{2}}{2} > \dfrac{\lg x_{1}+\lg x_{2}}{2}$，
+
+$\therefore\ y=\lg x$ 在 $x>0$ 时是上凸函数.
+
+据凸函数性质，则
+\[\begin{aligned}
+& \frac{\lg(\sin A \cdot \sin B \cdot \sin C)}{3} \\
+& = \frac{\lg\sin A+\lg\sin B+\lg\sin C}{3} \\
+& \leqslant \lg\frac{\sin A+\sin B+\sin C}{3} \\
+& \leqslant \lg\left(\sin\frac{A+B+C}{3}\right).
+\end{aligned}\]
+（当 $A=B=C$ 时等号成立）
+
+而 $A+B+C=\pi$.
+\[\therefore\ \frac{\lg(\sin A\sin B\sin C)}{3} \leqslant \lg\sin\frac{\pi}{3},\]
+即 $\lg(\sin A\sin B\sin C) \leqslant \lg\left(\sin\dfrac{\pi}{3}\right)^{3}$.
+
+$\because\ y=\lg x$ 是增函数，
+\[\therefore\ \sin A \cdot \sin B \cdot \sin C \leqslant \left(\frac{\sqrt{3}}{2}\right)^{3} = \frac{3\sqrt{3}}{8}.\]
+即 $\sin A \cdot \sin B \cdot \sin C \leqslant \dfrac{3\sqrt{3}}{8}$.
+
+类似可证 $\sin\dfrac{A}{2} \cdot \sin\dfrac{B}{2} \cdot \sin\dfrac{C}{2} \leqslant \dfrac{1}{8}$，证明从略.
+
+如果将凸函数的定义、性质结合加权平均数作出推广，即把上凸条件改为
+
+\[f\left(\frac{p_{1}x_{1}+p_{2}x_{2}}{p_{1}+p_{2}}\right) \geqslant \frac{p_{1} \cdot f(x_{1})+p_{2} \cdot f(x_{2})}{p_{1}+p_{2}},\]
+其中 $p_{1}$，$p_{2}$ 为正数，此时性质也就推广成
+\[\begin{aligned}
+& f\left(\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\right) \\
+& \quad \geqslant \frac{p_{1}f(x_{1})+p_{2}f(x_{2})+\cdots+p_{n}f(x_{n})}{p_{1}+p_{2}+\cdots+p_{n}}.
+\end{aligned}\]
+
+这样，应用范围还可以进一步扩大. 实际上，我们前面讲到的许多重要不等式都成为上述结果的特例，利用凸函数性质，可以较容易地得到证明.
+
+\zxswsub{练习题八}
+
+1. 已知 $a>0$，且 $a \neq 1$，$x_{1}$、$x_{2}$、$x_{3} \in R$，且 $x_{1}$、$x_{2}$、$x_{3}$ 互不相同. 求证：
+\[(a^{x_{1}}+a^{x_{2}}+a^{x_{3}})^{3}>27 \cdot a^{x_{1}+x_{2}+x_{3}}.\]
+
+2. 求证：在锐角三角形中，
+\[\tg A+\tg B+\tg C \geqslant 3\sqrt{3}.\]
+
+3. 求证：在 $ABC$ 中，
+
+（1）$\cos\dfrac{A}{2}+\cos\dfrac{B}{2}+\cos\dfrac{C}{2} \leqslant \dfrac{3\sqrt{3}}{2}$；
+
+（2）$\cos\dfrac{A}{2} \cdot \cos\dfrac{B}{2} \cdot \cos\dfrac{C}{2} \leqslant \dfrac{3\sqrt{3}}{8}$.
+
+4. 利用凸函数性质证明 $n$ 个正数的算术平均数不小于它们的几何平均数.
+
+5. 试证明，若
+\[f\left(\frac{p_{1}x_{1}+p_{2}x_{2}}{p_{1}+p_{2}}\right)\geqslant\frac{p_{1}f(x_{1})+p_{2}f(x_{2})}{p_{1}+p_{2}}\]
+（$p_{1}$、$p_{2}$ 为正数），则
+\[f\left(\frac{p_{1}x_{1}+p_{2}x_{2}+\cdots+p_{n}x_{n}}{p_{1}+p_{2}+\cdots+p_{n}}\right)\geqslant\frac{p_{1}f(x_{1})+p_{2}f(x_{2})+\cdots+p_{n}f(x_{n})}{p_{1}+p_{2}+\cdots+p_{n}}.\]

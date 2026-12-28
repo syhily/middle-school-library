@@ -1,0 +1,25 @@
+\zxswsec{31. 利用三角板画蜗线}
+
+如图 31.1，先作一个半径为 $l$ 的辅助圆，设圆心为 $A$。再在平面内取一点 $O$，设 $OA = 2r$。让三角板的一条直角边与圆 $A$ 相切（切点为 $D$），另一条直角边通过 $O$ 点，则三角板的直角顶点 $M$ 就是蜗线 $\rho = 2r\cos\theta + l$ 上的一个点。继续这样求出若干点后，就可根据它们描出蜗线来了。
+
+\zxswfig{0.32}{tikz/dig_p057_001}{图 31.1}
+
+为了证明上述作法的正确性，可作 $AN \perp OM$，垂足为 $N$。设 $\angle AOM = \theta$。若 $N$ 在 $O$ 与 $M$ 之间，则
+\[
+\begin{aligned}
+\rho &= OM = ON + NM = OA\cos\theta + AD \\
+&= 2r\cos\theta + l,
+\end{aligned}
+\]
+所以 $M(\rho, \theta)$ 是蜗线 $\rho = 2r\cos\theta + l$ 上的点。若 $M_{1}$ 在 $O$ 与 $N$ 之间（图 31.1），则把 $M_{1}$ 的极角看成 $\theta_{1} = \theta + \pi$，因而它的极半径 $\rho_{1}$ 是负的：
+\[
+\begin{aligned}
+\rho_{1} &= -OM_{1} = -ON + M_{1}N = -OA\cos\theta + D_{1}A \footnotemark \\
+&= -2r\cos\theta + l = 2r\cos(\theta + \pi) + l \\
+&= 2r\cos\theta_{1} + l,
+\end{aligned}
+\]
+\footnotetext{原书此处 $-ON$ 误印为 $-QN$，已改正。}
+所以 $M_{1}(\rho_{1}, \theta_{1})$ 也是蜗线 $\rho = 2r\cos\theta + l$ 上的点。
+
+利用垂足曲线的概念（第 10 节），可以把上面证明的事实叙述成：定圆关于它所在平面内任一定点的垂足曲线是帕斯卡蜗线。当定点在圆外时（$2r > l$），得到有绕扣的蜗线；当定点在圆周上时（$2r = l$），得到有尖点的蜗线，即心脏线；当定点在圆内时（$2r < l$），得到无绕扣又无尖点的蜗线。当定点为圆心这一特殊情形时，$r = 0$，垂足曲线仍为原来的圆 $\rho = l$。

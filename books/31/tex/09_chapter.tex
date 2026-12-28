@@ -1,0 +1,245 @@
+\zxswsec{练习题解法概要}
+
+\textbf{1.}\quad 从 $\sin36^{\circ}=\cos54^{\circ}$，得
+\[2\sin18^{\circ}\cos18^{\circ}=4\cos^{3}18^{\circ}-3\cos18^{\circ},\]
+由 $\cos18^{\circ}\neq0$，得
+\[2\sin18^{\circ}=4\cos^{2}18^{\circ}-3,\]
+即
+\[2\sin18^{\circ}=4(1-\sin^{2}18^{\circ})-3,\]
+\[4\sin^{2}18^{\circ}+2\sin18^{\circ}-1=0,\]
+令 $\sin18^{\circ}=t$，解此二次方程得
+\[t=\frac{1}{4}(-1\pm\sqrt{5}).\]
+但 $\sin18^{\circ}>0$，负根应弃去，所以
+\[\sin18^{\circ}=\frac{1}{4}(\sqrt{5}-1).\]
+
+\textbf{2.}\quad 设 $I$ 是 $\triangle ABC$ 的内心，则从 $\triangle IBC$ 得到
+\[\angle BIC=\pi-\frac{B}{2}-\frac{C}{2}=\frac{\pi}{2}+\left(\frac{\pi}{2}-\frac{B}{2}-\frac{C}{2}\right)=\frac{\pi}{2}+\frac{A}{2}=\angle BMC,\]
+所以 $I$ 和 $M$ 在以 $BC$ 为弦的同一段弓形弧上. $I$ 和 $M$ 又都在 $\angle A$ 的平分线上，因而两点重合，即 $M$ 是 $\triangle ABC$ 的内心.
+
+\textbf{3.}\quad 答：$\varepsilon_{k}\beta$，其中 $k=0,1,2,\cdots,n-1$.
+
+\textbf{4.}\quad 若 $n=1$，则 $x=1$.
+
+若 $n=2$，条件化为 $\bar{x}=x$，$x$ 为一切实数.
+
+若 $n>2$，$x=0$ 显然是一解. 当 $x\neq0$ 时，条件化为
+\[x\bar{x}=x^{n}.\]
+令 $x=r(\cos\theta+i\sin\theta)$，可得
+\[r^{n-2}=1,\quad \sin n\theta=0.\]
+由此可知 $x$ 必为 $n$ 次单位根 $\varepsilon_{k}$.
+
+\textbf{5.}\quad 由于 $\omega^{3}=1$，$\omega+\omega^{2}=-1$，有
+
+1) 原式 $=(1-\omega)(1-\omega^{2})(1-\omega)(1-\omega^{2})=(1-\omega-\omega^{2}+1)^{2}=3^{2}=9$;
+
+2) 原式 $=1-(\omega-\omega^{2})^{2}=1-(\omega^{2}-2+\omega)=1-(-2-1)=4$.
+
+3) 原式 $=a^{2}\omega^{3}+b^{2}\omega^{3}+ab(\omega^{2}+\omega^{4})=a+b+ab(\omega+\omega^{2})=a+b-ab$.
+
+4) 原式 $=a^{3}+b^{3}$.
+
+5) 原式 $=(a+b\omega-c-c\omega)(a+b\omega^{2}-c-c\omega^{2})$
+\[\begin{aligned}
+&=[(a-c)+\omega(b-c)][(a-c)+\omega^{2}(b-c)]\\
+&=(a-c)^{2}+\omega^{3}(b-c)^{2}+(a-c)(b-c)(\omega+\omega^{2})\\
+&=a^{2}-2ac+c^{2}+b^{2}-2bc+c^{2}-ab-c^{2}+ac+bc\\
+&=a^{2}+b^{2}+c^{2}-ab-bc-ac.
+\end{aligned}\]
+
+\textbf{6.}\quad 由于
+\[\begin{aligned}
+&(x-\varepsilon)(x-\varepsilon^{2})(x-\varepsilon^{3})\cdots(x-\varepsilon^{n-1})=(x-\varepsilon_{1})(x-\varepsilon_{2})\cdots(x-\varepsilon_{n-1})\\
+={}&x^{n-1}+x^{n-2}+\cdots+x+1,
+\end{aligned}\]
+令 $x=1$，就得到
+\[(1-\varepsilon)(1-\varepsilon^{2})\cdots(1-\varepsilon^{n-1})=n.\]
+
+\textbf{7.}\quad 由于 $\varepsilon$ 是 $2n$ 次本原单位根，所以
+\[\varepsilon^{2n}=1,\quad \varepsilon^{n}\neq1.\]
+但是 $(\varepsilon^{n})^{2}=\varepsilon^{2n}=1$，所以只能是
+\[\varepsilon^{n}=-1.\]
+由此得到
+\[S=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}=\frac{1-\varepsilon^{n}}{1-\varepsilon}=\frac{2}{1-\varepsilon}.\]
+
+\textbf{8.}\quad 这就是第一节的性质3.
+
+\textbf{9.}\quad 先设 $\varepsilon\neq1$. 这时由表达式
+\[S=1+2\varepsilon+3\varepsilon^{2}+\cdots+n\varepsilon^{n-1},\tag{1}\]
+两边同乘以 $\varepsilon$，注意 $\varepsilon^{n}=1$，得
+\[\varepsilon S=\varepsilon+2\varepsilon^{2}+3\varepsilon^{3}+\cdots+(n-1)\varepsilon^{n-1}+n.\tag{2}\]
+从(1)式减去(2)式，得
+\[(1-\varepsilon)S=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}-n=-n,\]
+所以
+\[S=\frac{n}{\varepsilon-1}.\tag{3}\]
+又从(2)式和(3)式得
+\[T=\varepsilon+2\varepsilon^{2}+\cdots+(n-1)\varepsilon^{n-1}=\varepsilon S-n=\frac{\varepsilon n}{\varepsilon-1}-n=\frac{n}{\varepsilon-1}.\]
+如果 $\varepsilon=1$，那末
+\[S=1+2+3+\cdots+n=\frac{n(n+1)}{2},\]
+\[T=1+2+3+\cdots+(n-1)=\frac{(n-1)n}{2}.\]
+注意：
+\[S-T=1+\varepsilon+\varepsilon^{2}+\cdots+\varepsilon^{n-1}=\zxswcases{$0,$ & $\text{若 }\varepsilon\neq1;$\\$n,$ & $\text{若 }\varepsilon=1.$}\]
+
+\textbf{10.}\quad 由上题知道，若
+\[\varepsilon=\cos\frac{2\pi}{n}+i\sin\frac{2\pi}{n},\tag{1}\]
+则
+\[\varepsilon+2\varepsilon^{2}+\cdots+(n-1)\varepsilon^{n-1}=\frac{n}{\varepsilon-1}\tag{2}\]
+由于
+\[\begin{aligned}
+\frac{n}{\varepsilon-1}&=\frac{n}{\cos\frac{2\pi}{n}+i\sin\frac{2\pi}{n}-1}=\frac{n\left(\cos\frac{2\pi}{n}-1-i\sin\frac{2\pi}{n}\right)}{\left(\cos\frac{2\pi}{n}-1\right)^{2}+\sin^{2}\frac{2\pi}{n}}\\
+&=\frac{n\left(\cos\frac{2\pi}{n}-1-i\sin\frac{2\pi}{n}\right)}{2\left(1-\cos\frac{2\pi}{n}\right)}=-\frac{n}{2}\left(1+i\ctg\frac{\pi}{n}\right).
+\end{aligned}\]
+代入(2)式右端，并将(2)式左端的 $\varepsilon$ 用(1)式代入，应用棣美弗公式，然后分别考察实部和虚部，便得
+\[A=\cos\frac{2\pi}{n}+2\cos\frac{4\pi}{n}+\cdots+(n-1)\cos\frac{2(n-1)\pi}{n}=-\frac{n}{2},\]
+\[B=\sin\frac{2\pi}{n}+2\sin\frac{4\pi}{n}+\cdots+(n-1)\sin\frac{2(n-1)\pi}{n}=-\frac{n}{2}\ctg\frac{\pi}{n}.\]
+
+\textbf{11.}\quad 设
+\[\varepsilon_{k}=\cos\frac{2k\pi}{n}+i\sin\frac{2k\pi}{n},\]
+则
+\[\varepsilon_{n-k}=\bar{\varepsilon}_{k}=\cos\frac{2k\pi}{n}-i\sin\frac{2k\pi}{n}.\]
+因而
+\[(z-\varepsilon_{k})(z-\varepsilon_{n-k})=z^{2}-2z\cos\frac{2k\pi}{n}+1.\]
+令 $n=2m$，得
+\[\begin{aligned}
+z^{2m}-1&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2})\cdots(z-\varepsilon_{m-1})(z+1)\times\\
+&\quad\times(z-\varepsilon_{m+1})\cdots(z-\varepsilon_{2m-1})\\
+&=(z-1)(z+1)(z-\varepsilon_{1})(z-\varepsilon_{2m-1})\cdots(z-\varepsilon_{m-1})(z-\varepsilon_{m+1})\\
+&=(z^{2}-1)\left(z^{2}-2z\cos\frac{\pi}{m}+1\right)\cdots\left(z^{2}-2z\cos\frac{m-1}{m}\pi+1\right).
+\end{aligned}\]
+而当 $n=2m+1$ 时，则得到
+\[\begin{aligned}
+z^{2m+1}-1&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2})\cdots(z-\varepsilon_{2m})\\
+&=(z-1)(z-\varepsilon_{1})(z-\varepsilon_{2m})\cdots(z-\varepsilon_{m})(z-\varepsilon_{m+1})\\
+&=(z-1)\left(z^{2}-2z\cos\frac{2\pi}{2m+1}+1\right)\cdots\left(z^{2}-2z\cos\frac{2m\pi}{2m+1}+1\right).
+\end{aligned}\]
+当 $n=4m$ 时，利用 $z^{2l}-1$ 的分解式，$l=2m$，得：
+\[\begin{aligned}
+z^{4m}-1&=(z^{2}-1)\prod_{r=1}^{4m-1}\left(z^{2}-2z\cos\frac{r\pi}{2m}+1\right)\\
+&=(z^{2}-1)\prod_{j=1}^{m-1}\left(z^{2}-2z\cos\frac{2j\pi}{2m}+1\right)\cdot\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right)\\
+&=(z^{2m}-1)\cdot\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right),
+\end{aligned}\]
+而 $z^{4m}-1=(z^{2m}-1)(z^{2m}+1)$.
+
+所以得到
+\[z^{2m}+1=\prod_{k=0}^{m-1}\left(z^{2}-2z\cos\frac{2k+1}{2m}\pi+1\right).\]
+类似地取 $n=4m+2$\footnote{原书此处“$n=4m+2$”误印为“$z=4m+2$”。}可得 $z^{2m+1}+1$ 的分解式.
+
+\textbf{12.}\quad 在11题1)，2)中两边除以 $z^{2}-1$ 或 $z-1$ 后令 $z=1$.
+
+\textbf{13.}\quad $(a+b\omega+c\omega^{2})^{3}+(a+b\omega^{2}+c\omega)^{3}$
+\[\begin{aligned}
+&=[(a-c)+\omega(b-c)]^{3}+[(a-c)+\omega^{2}(b-c)]^{3}\\
+&=2(a-c)^{3}+3(a-c)^{2}(b-c)(\omega+\omega^{2})\\
+&\quad+3(a-c)(b-c)^{2}(\omega^{2}+\omega)+2(b-c)^{3}\\
+&=2[(a-c)+(b-c)][(a-c)^{2}-(a-c)(b-c)+(b-c)^{2}]\\
+&\quad-3(a-c)(b-c)[(a-c)+(b-c)]
+\end{aligned}\]
+
+\[\begin{aligned}
+&=(a+b-2c)[2(a-c)^{2}-5(a-c)(b-c)+2(b-c)^{2}]\\
+&=(a+b-2c)[2(a-c)-(b-c)][(a-c)-2(b-c)]\\
+&=(a+b-2c)(2a-b-c)(a+c-2b).
+\end{aligned}\]
+
+\textbf{14.}\quad 由于 $a$ 和 $b$ 的模都等于1，故可设
+\[a=\cos\alpha+i\sin\alpha,\quad b=\cos\beta+i\sin\beta.\]
+由条件 $a+b+1=0$，分离实部和虚部，得
+\[\sin\alpha+\sin\beta=0,\tag{1}\]
+\[\cos\alpha+\cos\beta+1=0.\tag{2}\]
+由(1)式得
+\[\alpha=-\beta+2m\pi\tag{3}\]
+或
+\[\alpha=2(m+1)\pi+\beta.\tag{4}\]
+但(4)式与(2)式矛盾，此解应弃去. 将(3)式代入(2)式得
+\[\cos\alpha=\cos\beta=-\frac{1}{2}.\]
+因而 $\sin\alpha$ 和 $\sin\beta$ 分别等于 $\pm\dfrac{\sqrt{3}}{2}$，即 $a$ 和 $b$ 是1的两个三次虚根.
+
+\textbf{15.}\quad 利用二项式定理，得到
+\[(1+1)^{n}=1+C_{n}^{1}+C_{n}^{2}+C_{n}^{3}+\cdots+C_{n}^{n-1}+1,\tag{1}\]
+\[(1+\omega)^{n}=1+C_{n}^{1}\omega+C_{n}^{2}\omega^{2}+C_{n}^{3}+C_{n}^{4}\omega+\cdots\tag{2}\]
+\[(1+\omega^{2})^{n}=1+C_{n}^{1}\omega^{2}+C_{n}^{2}\omega+C_{n}^{3}+C_{n}^{4}\omega^{2}+\cdots\tag{3}\]
+与例题7类似，将(2)式乘以 $\omega^{2}$，(3)式乘以 $\omega$，所得两式与(1)式相加再除以3，可得
+\[C_{n}^{1}+C_{n}^{4}+C_{n}^{7}+\cdots=\frac{1}{3}\left(2^{n}+2\cos\frac{n-2}{3}\pi\right).\]
+而若将(2)式乘以 $\omega$，(3)式乘以 $\omega^{2}$，再与(1)式相加，可得
+\[C_{n}^{2}+C_{n}^{5}+C_{n}^{8}+\cdots=\frac{1}{3}\left(2^{n}+2\cos\frac{n-4}{3}\pi\right).\]
+
+\textbf{16.}\quad 原式 $=x^{1979}(1+x^{10}+x^{20})$，既能被 $x^{7}$ 整除，又能被 $1+x+x^{2}$ 整除，因而被 $x^{7}(1+x+x^{2})$ 整除.
+
+\textbf{17.}\quad 用第二节法则4的推论，把十次单位根代入.
+
+\textbf{18.}\quad 设被除式为 $f(x)$，并设 $\varepsilon_{k}$ 是任一个五次虚单位根，则 $\varepsilon_{k}^{5}=1$，因而
+\[\begin{aligned}
+f(\varepsilon_{k})&=\varepsilon_{k}^{1978}+\varepsilon_{k}^{9781}+\varepsilon_{k}^{7819}+\varepsilon_{k}^{8197}=\varepsilon_{k}^{3}+\varepsilon_{k}+\varepsilon_{k}^{4}+\varepsilon_{k}^{2}\\
+&=(\varepsilon_{k}^{3}+\varepsilon_{k}+\varepsilon_{k}^{4}+\varepsilon_{k}^{2}+1)-1=-1.
+\end{aligned}\]
+可见 $f(x)+1$ 能被 $x^{4}+x^{3}+x^{2}+x+1$ 整除，因而 $f(x)$ 被除得的余式为 $-1$.
+
+\textbf{19.}\quad 设原式为 $f(x)$，则
+\[f(\omega)=(\omega+1)^{m}+\omega^{m}+1=(-\omega^{2})^{m}+\omega^{m}+1=(-1)^{m}\omega^{2m}+\omega^{m}+1.\]
+若 $m$ 是3的倍数，则 $\omega^{m}=\omega^{2m}=1$，因而 $f(\omega)$ 为1或3，都不为0. 若 $m$ 不是3的倍数，即 $m$ 具有 $3k+1$ 或 $3k+2$ 的形状，则 $\omega^{m}$ 和 $\omega^{2m}$ 两者之中有一个等于 $\omega$，一个等于 $\omega^{2}$，还要添上 $(-1)^{m}=1$ 的条件才能保证 $f(\omega)=0$，所以答案是 $m=6k+2$ 或 $6k+4$，$k$ 为非负整数.
+
+\textbf{20.}\quad 设余式为
+\[r(x)=ax^{3}+bx^{2}+cx+d,\]
+仿照第二节例3，得到
+\[d-b=0,\quad c-a=0,\quad a+d-\frac{b}{2}-\frac{c}{2}=-\frac{3}{2},\quad \frac{\sqrt{3}}{2}(c-b)=-\frac{\sqrt{3}}{2}.\]
+由此解出 $a=c=-2$，$b=d=-1$，
+
+答：余式为 $-2x^{3}-x^{2}-2x-1$.
+
+\textbf{21.}\quad 令 $x=\omega$，得
+\[P(1)+\omega Q(1)=0.\]
+以 $\omega$ 的值代入，分离实部和虚部，得
+\[P(1)-\frac{1}{2}Q(1)=0,\quad \frac{\sqrt{3}}{2}Q(1)=0,\]
+由此 $P(1)=Q(1)=0$，
+
+所以 $P(x)$ 和 $Q(x)$ 都被 $x-1$ 整除.
+
+\textbf{22.}\quad $x^{16}+x^{12}+x^{8}+x^{4}+1$
+\[\begin{aligned}
+&=(x^{8}+x^{6}+x^{4}+x^{2}+1)(x^{8}-x^{6}+x^{4}-x^{2}+1)\\
+&=(x^{4}+x^{3}+x^{2}+x+1)(x^{4}-x^{3}+x^{2}-x+1)\times(x^{8}-x^{6}+x^{4}-x^{2}+1).
+\end{aligned}\]
+
+\textbf{23.}\quad 将方程左端方幂和乘积展开，得
+\[z^{4}+z^{2}+\frac{1}{z^{2}}+\frac{1}{z^{4}}+4-\left(z^{7}+z^{5}+z^{3}+z+\frac{1}{z}+\frac{1}{z^{3}}+\frac{1}{z^{5}}+\frac{1}{z^{7}}\right)=3.\]
+去分母并按降幂排列，得
+\[-z^{14}-z^{12}+z^{11}-z^{10}+z^{9}-z^{8}+z^{7}-z^{6}+z^{5}-z^{4}+z^{3}-z^{2}-1=0,\]
+即
+\[\begin{aligned}
+&(-z^{14}+z^{13}-z^{12}+z^{11}-z^{10}+z^{9}-z^{8}+z^{7}-z^{6}\\
+&\quad+z^{5}-z^{4}+z^{3}-z^{2}+z-1)-(z^{13}+z)=0.
+\end{aligned}\]
+易知 $z\neq-1$，因而此方程可变形为
+\[-\frac{z^{15}+1}{z+1}-(z^{13}+z)=0,\]
+即
+\[z^{15}+1+(z+1)(z^{13}+z)=0,\]
+\[\begin{aligned}
+z^{13}(z^{2}+z+1)+(z^{2}+z+1)&=0,\\
+(z^{2}+z+1)(z^{13}+1)&=0.
+\end{aligned}\]
+由方程 $z^{2}+z+1=0$，得
+\[z_{1}=-\frac{1}{2}+i\frac{\sqrt{3}}{2},\quad z_{2}=-\frac{1}{2}-i\frac{\sqrt{3}}{2}.\]
+由方程 $z^{13}+1=0$，即 $z^{13}=-1$，得
+\[z_{k}=\cos\varphi_{k}+i\sin\varphi_{k},\]
+式中 $\varphi_{k}=\dfrac{(2k+1)\pi}{13}$，$k=0,1,2,\cdots,12$\footnote{其中 $k=6$ 给出 $z=-1$，与上面 $z\neq-1$ 不符，应舍去。}.
+
+\textbf{24.}\quad 取 $M$ 作为复平面的零点，并设正三角形 $ABC$ 是逆时针走向的，则点 $A(a)$，$B(b)$，$C(c)$ 满足等式
+\[a+\omega b+\omega^{2}c=0.\]
+由此
+\[\begin{aligned}
+|a|&=|-\omega b-\omega^{2}c|=|\omega|\cdot|b+\omega c|=|b+\omega c|\\
+&\leqslant|b|+|\omega c|=|b|+|c|.
+\end{aligned}\]
+即 $MA\leqslant MB+MC$.
+
+同理 $MB\leqslant MC+MA$，$MC\leqslant MA+MB$.
+
+现在考虑等号成立的条件，例如设
+\[|a|=|b|+|c|.\tag{1}\]
+由 $|\omega|=1$，$a+b\omega+c\omega^{2}=0$，知这等价于
+\[|b+\omega c|=|b|+|\omega c|,\]
+即点 $b$ 和 $\omega c$ 位于从点 $M(0)$ 引出的同一条射线上（图18）. 也就是说射线 $MC$ 逆时针旋转 $120^{\circ}$ 后落到 $MB$ 位置，所以
+\[\angle CMB=120^{\circ}=180^{\circ}-\angle CAB,\]
+\zxswfig{0.30}{tikz/dig_p068_001}{图 18}
+并且 $M$ 和 $A$ 点分居 $CB$ 两侧. 所以四点 $M$，$A$，$B$，$C$ 共圆. 反之，若 $M$ 在 $\triangle ABC$ 的外接圆上，则由上列过程逆推，可得(1)式，即等式 $MA=MB+MC$.
+
+% PDF p69 原扫描件为「原书缺页」提示页；PDF p70 为原书封面图版（与 p1 封面相同，封面已由 part_00 绘制），均不重复排入正文。

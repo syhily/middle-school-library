@@ -1,0 +1,136 @@
+\zxswsec{十一、利用面积关系作几何计算}
+
+计算题和证明题是相通的。有些证明题，特别是应用面积关系来做的时候，其证明过程就很象在计算。而一个计算题，如果题目中预先给出了计算的结果，便成了证明题。
+
+利用面积关系作计算，基本方法仍然是列出面积方程。以下略举数例，读者不难触类旁通。
+
+\textbf{[例 1]}\quad 菱形 $BFDE$ 的三顶点 $D$、$E$、$F$ 分别在 $\triangle ABC$ 的 $AC$、$AB$、$BC$ 边上。已知 $AB = c$、$BC = a$。求菱形的周长。（图 38）
+
+\zxswblockr{0.41}{tikz/dig_p065_001}{图 38}{\textbf{解}\quad 设菱形边长为 $x$，列出面积方程
+\[\triangle ABC = \triangle AED + \triangle DFC + S_{BFDE},\]
+由于 $\angle AED = \angle DFC = \angle B$，所以}\noindent
+\[\begin{aligned}
+\frac{1}{2}ac\sin B &= \frac{1}{2}x(c-x)\sin B\\
+&\quad + \frac{1}{2}x(a-x)\sin B + x^2\sin B,\\
+ac &= x(c-x) + x(a-x) + 2x^2\\
+&= (a+c)x,\\
+\therefore\quad x &= \frac{ac}{a+c}.
+\end{aligned}\]
+所以菱形周长为 $\dfrac{4ac}{a+c}$。$\square$
+
+有些题目，未知量涉及的三角形比较多，在列面积方程时就应当有所选择，尽可能把那些同时联系着未知量和已知量的三角形列入方程。
+
+\textbf{[例 2]}\quad $\square ABCD$ 对角线的交点为 $O$。在 $AB$ 的延长线上任取一点 $E$，连结 $OE$ 交 $BC$ 于 $F$。已知 $AB = a$，$AD = c$，$BE = b$，求 $BF$。（图 39）
+
+\zxswfig{0.44}{tikz/dig_p066_001}{图 39}
+
+\textbf{分析}\quad 和未知量 $x = BF$ 相联系的三角形颇多。有 $\triangle BFE$、$\triangle BOF$、$\triangle BOE$，而其中 $\triangle BOE$ 既有已知边 $b$，又和有已知边 $a$ 的 $\triangle OAB$ 共顶点；同时，$\triangle BOE$ 和 $\triangle COE$ 共底 $OE$，且已知线段 $BC = c$ 是它们的共线斜高的和。因此，我们可从 $\triangle OBE$ 入手。
+
+\textbf{解}
+\[\frac{\triangle OBE}{\triangle OCE} = \frac{BF}{FC} = \frac{x}{c-x},\]
+又
+\[\because\quad AO = CO,\]
+\[\therefore\quad \frac{\triangle OCE}{\triangle OBE} = \frac{\triangle AOE}{\triangle OBE} = \frac{AE}{BE} = \frac{a+b}{b},\]
+\[\therefore\quad \frac{x}{c-x} = \frac{b}{a+b}.\]
+解得
+\[x = \frac{bc}{a+2b}. \qquad \square\]
+
+下面的例题，初看似颇难下手，但用面积关系来做，却特别简便。
+
+\textbf{[例 3]}\quad 已知 $D$、$E$ 是 $AB$ 的三分点，即 $AD = DE = EB$；以 $DE$ 为直径作半圆，在半圆上任取一点 $C$。求证：
+\[\tg\angle ACD \cdot \tg\angle BCE = \frac{1}{4}.\]（图 40）
+
+\zxswfig{0.47}{tikz/dig_p067_001}{图 40}
+
+\textbf{证明}\quad 令 $\angle ACD = \alpha$，$\angle BCE = \beta$，由于
+\[\triangle CAD = \frac{1}{2}AC \cdot DC\sin\alpha,\]
+\[\triangle CAE = \frac{1}{2}AC \cdot CE\sin(\alpha+90^{\circ}),\]
+又 $AE = 2AD$，所以 $\triangle CAE = 2\triangle CAD$，
+两式相比，得
+\[\begin{aligned}
+\frac{1}{2} = \frac{\triangle CAD}{\triangle CAE} &= \frac{DC\sin\alpha}{CE\sin(\alpha+90^{\circ})}\\
+&= \frac{DC\sin\alpha}{CE\cos\alpha} = \frac{DC}{CE}\tg\alpha.
+\end{aligned}\]
+同理
+\[\frac{1}{2} = \frac{\triangle CBE}{\triangle CDB} = \frac{CE}{DC}\tg\beta.\]
+两式相乘，得
+\[\frac{1}{4} = \frac{DC}{CE} \cdot \frac{CE}{DC}\tg\alpha \cdot \tg\beta = \tg\alpha \cdot \tg\beta. \qquad \square\]
+
+\textbf{[例 4]}\quad 在 $\triangle ABC$ 中，$\angle BAC = 60^{\circ}$。$\angle A$ 的平分线交对边 $BC$ 于 $D$。$AD$ 为 $BD$、$CD$ 的比例中项，求 $\angle ADB$、$\angle ADC$。（图 41）
+
+\zxswblockl{0.35}{tikz/dig_p068_001}{图 41}{\textbf{解}\quad 令 $\angle ADC = t$，由面积公式}\noindent
+\[\begin{aligned}
+2\triangle ABD &= AB \cdot AD \cdot \sin 30^{\circ}\\
+&= AB \cdot BD\sin B,\\
+2\triangle ACD &= AC \cdot AD\sin 30^{\circ}\\
+&= AC \cdot DC\sin C.
+\end{aligned}\]
+两式相乘，得
+\[\begin{aligned}
+&AB \cdot AC \cdot AD^2 \cdot \sin^2 30^{\circ}\\
+={}& AB \cdot AC \cdot BD \cdot DC \cdot \sin B\sin C.
+\end{aligned}\]
+由题设 $AD^2 = BD \cdot DC$，又 $B = t - 30^{\circ}$，$C = 180^{\circ} - (t + 30^{\circ})$，
+\[\begin{aligned}
+\therefore\quad \sin^2 30^{\circ} &= \sin(t-30^{\circ})\sin(t+30^{\circ})\\
+&= \sin^2 t \cdot \cos^2 30^{\circ} - \cos^2 t \cdot \sin^2 30^{\circ},
+\end{aligned}\]\[\therefore\quad \sin^2 t - \frac{1}{4} = \frac{1}{4}.\]
+解得 $\sin t = \dfrac{\sqrt{2}}{2}$。由此可见，$\angle ADC$ 与 $\angle ADB$ 中，一角为 $45^{\circ}$，另一角为 $135^{\circ}$，看 $AB$、$AC$ 谁大谁小而确定角的大小。$\square$
+
+下面的例题是 1960 年国际数学竞赛的试题，用面积关系来解似乎并不难。
+
+\textbf{[例 5]}\quad 已知直角 $\triangle ABC$ 斜边 $BC$ 被分成 $n$ 等分，$n$ 为奇数。$A$ 点对着含有斜边中点那一小段的张角为 $\alpha$，$h$ 为 $BC$ 上的高，斜边的长为 $a$。求证：$\tg\alpha = \dfrac{4nh}{(n^2-1)a}$。
+
+\zxswblockr{0.41}{tikz/dig_p068_002}{图 42}{\textbf{解}\quad 我们先解如图 42 所示更为一般的问题：“已知 $\triangle APQ$ 的中线 $AM = l$，高 $AD = h$，以及 $PQ = 2d$，求 $\tg\angle PAQ$。”由面积公式，得}\noindent
+\[2\triangle APQ = AP \cdot AQ\sin\angle PAQ = 2dh,\tag{1}\]
+再先后对 $\triangle APQ$、$\triangle APM$、$\triangle AQM$ 使用余弦定理，得
+\[\begin{aligned}
+&2AP \cdot AQ\cos\angle PAQ = AP^2 + AQ^2 - PQ^2\\
+={}& d^2 + l^2 - 2dl\cos\beta\\
+&\quad + d^2 + l^2 + 2dl\cos\beta - 4d^2\\
+={}& 2(l^2 - d^2),
+\end{aligned}\tag{2}\]
+由 (1)、(2) 相比，得
+\[\tg\angle PAQ = \frac{2dh}{l^2 - d^2}.\tag{3}\]
+把原题条件 $l = \dfrac{a}{2}$，$d = \dfrac{a}{2n}$ 代入 (3)，得
+\[\tg\alpha = \frac{\dfrac{a}{n} \cdot h}{\left(\dfrac{a}{2}\right)^2 - \dfrac{a^2}{4n^2}} = \frac{4ahn}{a^2(n^2-1)} = \frac{4nh}{a(n^2-1)}. \qquad \square\]
+
+下面，我们利用上节习题第 3 题的结果，导出关于三角形内心与外心距离的公式——欧拉 (Euler) 公式。
+
+设 $\triangle ABC$ 外接圆圆心为 $O$，内切圆圆心为 $I$，外接圆和内切圆的半径分别为 $R$、$r$。求证：$OI^2 = R^2 - 2Rr$。
+
+\textbf{解}\quad 设 $\odot I$ 切 $\triangle ABC$ 三边于 $Q$、$P$、$S$，则 $I$ 关于 $\triangle ABC$ 的垂足三角形为 $\triangle QPS$。由面积公式得
+\[\begin{aligned}
+\triangle QPS &= \frac{1}{2}r^2\sin(180^{\circ}-A) + \frac{1}{2}r^2\sin(180^{\circ}-B)\\
+&\quad + \frac{1}{2}r^2\sin(180^{\circ}-C)\\
+&= \frac{1}{2}r^2(\sin A + \sin B + \sin C)\\
+&= \frac{1}{2}r^2 \cdot \frac{1}{2R}(2R\sin A + 2R\sin B + 2R\sin C)\\
+&= \frac{r}{2R} \cdot \frac{r}{2}(a + b + c) = \frac{r}{2R}\triangle ABC.
+\end{aligned}\]
+将上述结果代入垂足三角形面积公式（练习题九第 3 题）得
+\[\triangle QPS = \frac{1}{4R^2}|R^2 - d^2| \cdot \triangle ABC.\]
+这里，$d^2 = OI^2$，而且显然 $R^2 - OI^2 > 0$，所以
+\[\frac{r}{2R} = \frac{1}{4R^2}(R^2 - OI^2),\]
+\[\therefore\quad OI^2 = R^2 - 2Rr. \qquad \square\]
+
+\zxswsub{练习题十}
+
+1. 在 $\triangle ABC$ 中，$BO$ 为 $\angle ABC$ 的平分线，在 $AB$ 的延长线上任取一点 $E$，连结 $OE$ 交 $BC$ 于 $F$。已知 $AB = c$，$BC = a$，$BE = d$。求 $BF$。
+
+2. 在 $\triangle ABC$ 中，已知 $\angle A$ 和 $a$。又 $BC$ 边上的中线 $AD$ 是 $AB$、$AC$ 的比例中项。试求 $AD$ 的长和 $\sin\angle ADC$。
+
+3. $ABCD$ 为等腰梯形。$\odot O$ 与梯形的上底及两腰相切。已知梯形的高为 $5$，下底为 $4$，$\odot O$ 的半径为 $1$。求梯形的腰与下底夹角的余弦。
+
+4. 在 $\triangle ABC$ 三边上分别取点 $D$、$E$、$F$，使 $BD = 2CD$、$CE = 2AE$、$AF = 2FB$，连结 $AD$、$BE$、$CF$ 分别交于 $P$、$Q$、$R$ 三点，求证：
+\[\triangle PQR = \frac{1}{7}\triangle ABC.\]
+
+\zxswfig{0.44}{tikz/dig_p070_001}{（第 4 题图）}
+
+5. 在上题中，设 $BD = \lambda CD$，$CE = \mu AE$，$AF = \rho BF$，求证：
+\[\triangle PQR = \frac{(1-\lambda\mu\rho)^2\triangle ABC}{(1+\mu+\lambda\mu)(1+\rho+\mu\rho)(1+\lambda+\lambda\rho)}.\]
+
+6. 在矩形 $ABCD$ 中，对角线 $BD$ 的延长线上取一点 $P$。已知 $\tg\angle APC = 0.6$，$AB = 1$，$AD = 2$，求 $PD$。
+
+7. 梯形对角线 $AC$ 与 $BD$ 相交于 $O$ 点，$AB$ 是梯形的一腰。如果 $\triangle AOD$ 和 $\triangle BOC$ 的面积分别为 $p^2$、$q^2$，求梯形的面积。
+
+8. 求 $\triangle ABC$ 的傍心到外心的距离。

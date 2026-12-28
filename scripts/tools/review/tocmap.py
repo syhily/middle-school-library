@@ -380,16 +380,19 @@ def linked_from_map(tex_toc, toc_map, auto):
 
 
 def source_parts(book_dir):
-    """{part_name: {"start", "end", "chapter"}} from source_map.json and the part files."""
+    """{file stem: {"start", "end", "chapter"}} from source_map.json and the chapter files."""
     book_dir = Path(book_dir)
     try:
-        ranges = json.loads((book_dir / "source_map.json").read_text(encoding="utf-8")).get("parts_source_pages", {})
+        ranges = json.loads((book_dir / "source_map.json").read_text(encoding="utf-8")).get("files_source_pages", {})
     except (OSError, json.JSONDecodeError):
         ranges = {}
     parts = {}
-    for name, rng in ranges.items():
-        if not isinstance(rng, dict) or not rng.get("start_pdf_page"):
+    files = sorted((p for p in (book_dir / "tex").glob("*.tex") if re.match(r"^\d{2,3}_", p.stem)),
+                   key=lambda p: int(p.stem.split("_", 1)[0]))
+    for path in files:
+        rng = ranges.get(path.name) or {}
+        if not rng.get("start_pdf_page"):
             continue
-        parts[name] = {"start": rng["start_pdf_page"], "end": rng.get("end_pdf_page"),
-                       "chapter": first_chapter_title(book_dir / "tex" / f"{name}.tex")}
+        parts[path.stem] = {"start": rng["start_pdf_page"], "end": rng.get("end_pdf_page"),
+                            "chapter": first_chapter_title(path)}
     return parts

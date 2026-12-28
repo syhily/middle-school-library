@@ -1,0 +1,166 @@
+\zxswsec{五、等积变形}
+
+前面四节的变换都不改变线段长度和角的大小，而仅仅改变它们的位置。但在有关面积的一些问题中，往往只考虑面积的大小，而不计较图形的形状。这时对于变换的限制条件更弱，只要能保持面积的大小就行了。这样的几何变换就叫做等积变形。初等几何中主要研究的是多边形的等积变形。
+
+有两种不同类型的等积变形问题。一种是将一个已知多边形剖分成若干较小的多边形，然后用这些小多边形重新拼合成另一图形。这类问题可以叫做拼图问题，它的要求比较严格，虽然就整个图形而言形状改变了，但是剖分得到的每个小多边形都不能改变形状和大小，而只能改变它们的相对位置。另一类问题不需要剖分和重新拼合，只要简单地进行保持面积的变形，我们把这类问题不妨叫做变形问题，以区别于拼图问题。
+
+在面积理论和数学游戏中，拼图问题比较多见。而在一般的初等几何习题中，则是变形问题较为常见。现在我们先讨论变形问题。
+
+有一个基本性质最常用到。这就是：两个等底等高的三角形，它们的面积相等。
+
+由此产生出一种基本的解题法则：让一个三角形的一边保持不动，而让这边所对的顶点沿着平行于这一边的直线移动，由于移动过程中三角形的底和高都保持不变，所以其面积也保持不变。这种方法有时叫做顶点平移法。
+
+\textbf{[例 1]}\quad 过 $\zxswpgram ABCD$ 的顶点 $D$ 引一直线交 $BC$ 于 $E$，交 $AB$ 的延长线于 $F$，则 $\triangle ABE$ 与 $\triangle CEF$ 等积。
+
+\textbf{分析}\quad 本题图形中包含两对平行直线（平行四边形的对边），可以连续运用两次顶点平移法。
+
+\textbf{证明}\quad 如图 5.1，连 $BD$，则因 $AD \parallel BE$，$\triangle ABE$ 和 $\triangle DBE$ 同底等高，其面积相等。
+
+\zxswfig{0.29}{tikz/dig_p040_001}{图 5.1}
+
+其次，又因 $DC \parallel BF$，$\triangle DBF$ 与 $\triangle CBF$ 等积。从中减去 $\triangle BEF$ 的面积，便知 $\triangle DBE$ 与 $\triangle CEF$ 等积。由此推出 $\triangle ABE$ 与 $\triangle CEF$ 等积。
+
+\textbf{[例 2]}\quad 如图 5.2，$\zxswpgram ABCD$ 中，平行于对角线 $BD$ 的一条直线交 $BC$ 边于 $P$，交 $CD$ 边于 $Q$，则 $\triangle ABP$ 与 $\triangle ADQ$ 等积。
+
+\textbf{分析}\quad 本题有三组平行线，故可作三次顶点平移：沿着两条邻边 $AD, AB$ 和沿着对角线 $BD$。
+
+\zxswfig{0.34}{tikz/dig_p040_002}{图 5.2}
+
+\textbf{证明}\quad 连 $PD$，则因 $AD \parallel BP$，$\triangle ABP$ 与 $\triangle DBP$ 等积。再连 $BQ$，由于 $PQ \parallel BD$，$\triangle DBP$ 与 $\triangle DBQ$ 等积。又由于 $AB \parallel DQ$，$\triangle DBQ$ 又与 $\triangle DAQ$ 等积。所以最后得到 $\triangle ABP$ 与 $\triangle DAQ$ 等积。
+
+\textbf{[例 3]}\quad 过 $\triangle ABC$ 底边 $BC$ 上一点 $P$ 作两条直线，将三角形的面积三等分。
+
+\textbf{分析}\quad 如图 5.3，设直线 $PX$ 和 $PY$ 即为所求。$\triangle PXB$ 的面积等于 $\triangle ABC$ 面积 $S$ 的三分之一。由于 $\triangle PXB$ 与 $\triangle PXA$ 的面积之和等于 $\triangle PAB$ 的面积，将 $X$ 点沿 $AP$ 方向平移到 $BP$ 上的点 $M$，那末 $\triangle MAP$ 与 $\triangle XAP$ 等积，因而 $\triangle ABM$ 与 $\triangle BXP$ 等积，即等于 $\triangle ABC$ 面积的三分之一。但 $\triangle ABM$ 与 $\triangle ABC$ 的高相等，所以它们的底边之间有关系 $BM = \frac{1}{3} BC$，故 $M$ 点可作，因而 $PX$ 可作。类似地可作出 $PY$。
+
+\textbf{作法}\quad 将 $BC$ 三等分，设分点为 $M$ 和 $N$。连 $AP$，过 $M$ 和 $N$ 分别作 $AP$ 的平行线，交 $\triangle ABC$ 的另两边于点 $X, Y$。连 $PX, PY$，就得到所求的两条直线。
+
+\zxswfigpair{tikz/dig_p041_001}{图 5.3}{tikz/dig_p041_002}{图 5.4}
+
+注意：当 $P$ 在 $M$ 与 $N$ 之间时，两点 $X$ 和 $Y$ 分别在边 $AB$ 和 $AC$ 上（图 5.3）。当 $P$ 在 $N$ 与 $C$ 之间时，$X$ 和 $Y$ 都在边 $AB$ 上（图 5.4）。当 $P$ 在 $B$ 与 $M$ 之间时，$X$ 和 $Y$ 都在边 $AC$ 上。
+
+现在讨论拼图问题。关于这类问题，有一个重要定理：如果两个多边形的面积相等，就一定能将其中的一个划分成有限多个较小的多边形，用它们拼成另一个多边形。这个定理保证了解的存在性。至于怎样把解答实际找出来，除去机智和毅力而外，还需要正确的计算，下面举两个例子说明这类问题的解法。
+
+\textbf{[例 4]}\quad 史坦因豪斯的《数学万花镜》旧版中有这样的命题：从图 5.5 这样的四块小板，可以拼成一个正方形或者一个正三角形，就看我们是向上面转还是向下面转\footnote{史坦因豪斯《数学万花镜》，裘光明译，开明书店 1951 年版，第 1 页“四块小板”问题。}。
+
+\zxswfig{0.38}{tikz/dig_p042_001}{图 5.5}
+
+这个命题对吗？
+
+\textbf{分析}\quad 解这类问题，必须充分利用已知条件：若两块小板能沿某一边拼合，则这两边必定相等；若几个小多边形拼合时有一公共角顶在大多边形的某条边上，则它们在这公共角顶处的内角之和为一百八十度。利用四块小板向上面转动得到正方形，向下面转动得到正三角形，我们可将四块小板的各边各角都算出来。如果计算结果出现矛盾，就表明命题是错的；如果计算结果恰好相符，就表明命题正确。
+
+\textbf{解}\quad 将图 5.5 中的四块小板标上字母，成为图 5.6。向上面旋转得到正方形，如图 5.7；向下面旋转得正三角形，如图 5.8。
+
+\begin{center}
+\begin{minipage}[b]{0.37\linewidth}\centering
+\zxswfiggraphic{\linewidth}{tikz/dig_p042_002}\\*[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.6}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.29\linewidth}\centering
+\zxswfiggraphic{\linewidth}{tikz/dig_p042_003}\\*[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.7}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.3\linewidth}\centering
+\zxswfiggraphic{\linewidth}{tikz/dig_p042_004}\\*[2bp]
+{\fontsize{7.5bp}{10bp}\selectfont 图 5.8}
+\end{minipage}
+\end{center}
+\addvspace{4bp}
+
+首先计算四块小板的各个角。从图 5.8 中的 $\triangle ABC$ 为
+正三角形，得 $\angle A = \angle B = \angle C = 60^\circ$，因而这三个角恰好可按图 5.7 方式拼成一个平角. 又从图 5.7 中 $EFGH$ 是正方形，得 $\angle E = \angle F = \angle G = \angle H = 90^\circ$，因而这四个角可以如图 5.8 那样拼合成一个周角. 剩下的几个角，只需满足条件
+\begin{align*}
+\angle ALH + \angle BLG &= \angle BMG + \angle CMF \\
+&= \angle CNF + \angle DNE = \angle NDE + \angle AKH = 180^\circ,
+\end{align*}
+就能同时满足图 5.7 和图 5.8 的要求，成对地拼合成平角. 从这方面看来，“四块小板”的命题似乎是对的.
+
+现在还需计算各条边. 由于图 5.6 的四块小块的直角能象图 5.8 那样拼合起来，所以\[
+\begin{aligned}
+LH & = LG,\quad MG = MF,\\NF & = NE,\quad DE = KH.
+\end{aligned}
+\]因此，在图 5.7 中，$L, M, N$ 和 $K$ 是四边形 $EFGH$ 各边的中点. 因而四号小板 $NED$ 是等腰直角三角形，$\angle N = \angle D = 45^\circ$. 又从图 5.7 的拼合方式知道
+\[ AL = BL,\quad BM = CM,\quad AK + NC = ND. \]
+由此知道，图 5.8 中，$L$ 和 $N$ 分别是 $AB$ 和 $BC$ 的中点. 由此可见，若 $\triangle ABC$ 为正三角形，$AK$ 必须等于 $NC$，否则 $\angle MKO$ 与 $\angle LNA$ 就不会相等，而与四号小板为等腰直角三角形的要求矛盾. 从 $AK$ 等于 $NC$，又推出图 5.7 中 $A$ 是 $NK$ 的中点，所以三点 $E, A, G$ 在一直线上，并且正方形 $EFGH$ 的对角线 $EG$ 既垂直于 $NK$，又平分 $\angle MAL$. 结合图 5.8，知道 $EG$ 等于正三角形 $ABC$ 边 $AC$ 上的高. 但是另一方面，从图 5.8 得到（注意 $AK + NC = KN$）
+\[ AC = AK + NC + KN = 2KN, \]
+而从图 5.7 知道，$KN$ 是 $\triangle EFH$ 的中位线，应有
+\[ 2KN = FH, \]
+所以正三角形 $ABC$ 的一边 $AC$ 又应该等于正方形 $EFGH$ 的对角线 $FH$. 于是 $\triangle ABC$ 的一边 $AC$ 和 $AC$ 边上的高都等于正方形 $EFGH$ 的对角线，$\triangle ABC$ 就不可能是正三角形，引出矛盾. 所以“四块小板”的命题是错误的.
+
+事实上，按照“四块小板”问题规定的拼合方式，如果要保证图 5.7 中的四边形 $EFGH$ 是边长为 $a$ 的正方形，图 5.8 中的 $\triangle ABC$ 就不会是正三角形，而是底边 $AC$ 和 $AC$ 边上的高都等于 $\sqrt{2}a$ 的等腰三角形. 反之，如果要保证图 5.8 中的 $\triangle ABC$ 是边长为 $4b$ 的正三角形，那末图 5.8 中
+\[ AK = NC = b,\quad KN = AL = 2b. \]
+记 $\angle KNH = \theta$，那末在 $\triangle ANL$ 中应用正弦定理\footnote{下式分母原书印作 $3b$，与上文边长 $4b$ 及 $KN=2b$ 不一致，照录原书.}，得到
+\[ \frac{\sin\theta}{2b} = \frac{\sin(60^\circ+\theta)}{3b}, \]
+即
+\[ \frac{3}{2}\sin\theta = \frac{\sqrt{3}}{2}\cos\theta + \frac{1}{2}\sin\theta, \]
+由此 $\tg\theta = \dfrac{\sqrt{3}}{2} = 0.86603$，$\theta = 40^\circ 54'$，因而
+\[ \angle KHN = 180^\circ - 2\theta = 98^\circ 12'. \]
+可见这时图 5.7 中的四边形 $EFGH$ 中，$\angle E$ 和 $\angle G$ 等于 $98^\circ 12'$，另两个角等于 $81^\circ 48'$，已经不能是正方形了.
+
+拼图游戏通常只是用眼睛大致看看，并不认真去算. 上面的例子表明，这类问题如不认真计算到底，就可能被视觉的误差欺骗，得出错误的结论.
+
+\textbf{[例 5]}\quad 将图 5.9 中的正方形按图中线条切割成五块小板后再按图 5.10 方式拼合，结果能否得到正三角形？
+
+\zxswfigpair{tikz/dig_p045_001}{图 5.9}{tikz/dig_p045_002}{图 5.10}
+
+在图 5.10 中，四和五这两个字反写，表明图 5.9 中的四号和五号小三角形应该翻转过来，然后才可以拼合到图 5.10 位置.
+
+\textbf{分析}\quad 要能将正方形切割后拼成正三角形，就对切成的五个小三角形的边和角带来很多限制条件，远远超过了确定这些三角形所必需的条件. 我们可分两步来解题：第一步，先从这些限制条件中挑选出尽可能少的一部分，利用它们可以完全确定图 5.9 中各条切割线的作法；第二步，再论证按上述作法切割得到的小三角形能否确实按图 5.10 方式拼合，拼合成的图形是否确实是正三角形.
+
+\textbf{解}\quad 从四号三角形在图 5.9 和图 5.10 中的不同位置，得到
+\[ \triangle CHG \cong \triangle PQM, \]
+因而
+\begin{align*}
+\angle CGH &= \angle PMQ = 60^\circ, \tag{1} \\
+CH &= PQ, \tag{2} \\
+CG &= PM. \tag{3}
+\end{align*}
+又从一号三角形得 $\triangle CGD \cong \triangle NPR$，因而
+\begin{align*}
+CG &= NP, \tag{4} \\
+\angle CGD &= \angle NPR. \tag{5}
+\end{align*}
+从 (3) 式和 (4) 式得 $MP = NP$，所以 $LP$ 是正三角形 $LMN$ 底边 $MN$ 上的中线和高. 因而从 (5) 式又得 $CG \perp GD$.
+
+设正方形边长为 $a$，正三角形边长为 $2b$，则从两形面积相等，得
+\[ a^2 = \frac{1}{2}\cdot 2b \cdot \sqrt{3}\,b. \]
+由此 $a = \sqrt[4]{3}\,b$，因而
+\[ LP = \sqrt{3}\,b = \sqrt[4]{3}\,a = \sqrt{(\sqrt{3}\,a)\cdot a}. \tag{6} \]
+再从五号三角形得 $\triangle DFE \cong \triangle PLQ$，所以
+\begin{align*}
+DF &= PL = \sqrt{(\sqrt{3}\,a)\cdot a}, \tag{7} \\
+DE &= PQ. \tag{8}
+\end{align*}
+根据 (7) 式可确定 $F$ 点，由 (5) 式确定 $G$ 点，(1) 式确定 $H$ 点，(8) 式和 (2) 式联合可确定 $E$ 点. 故得图 5.9 的作图步骤如下.
+
+如图 5.11，以 $C$ 为圆心，$2CD$ 为半径画弧交 $DA$ 延长线于 $X$，则 $DX = \sqrt{3}\,a$. 再以 $DX$ 为直径作半圆，交 $AB$ 边于 $F$，则
+\[ DF = \sqrt{(\sqrt{3}\,a)\cdot a}. \]
+
+\zxswfig{0.32}{tikz/dig_p047_001}{图 5.11}
+
+连 $DF$，作 $CG \perp DF$，垂足为 $G$. 分别以 $C$ 和 $G$ 为圆心，$CG$ 长为半径向 $B$ 点所在一侧画弧，两弧交于点 $Y$. 连 $GY$，交 $BC$ 边于点 $H$. 在 $DA$ 边上截取 $DE = CH$，连 $EF$，就将正方形 $ABCD$ 切割成图 5.9 所示的五个小三角形.
+
+现在验证切得的五个小三角形确实能拼成正三角形.
+
+如图 5.12 所示，首先，从作图得 $DF = \sqrt[4]{3}\,a$. 再从 $\angle CDG = \angle AFD$（同位角），知道直角三角形 $CGD$ 与 $DAF$ 相似，因而
+\[ \frac{CG}{CD} = \frac{DA}{DF}, \]
+由此得
+\[ CG = \frac{CD\cdot DA}{DF} = \frac{a^2}{\sqrt[4]{3}\,a} = \frac{a}{\sqrt[4]{3}}. \]
+
+延长 $FD$ 到 $U$，使 $DU = FG$，并且连结 $CU$，则在直角三角形 $CGU$ 中，两直角边之比为
+\[ \frac{GU}{CG} = \frac{\sqrt[4]{3}\,a}{\dfrac{a}{\sqrt[4]{3}}} = \sqrt{3}, \]
+因而 $\angle GUC = 30^\circ$. 又由作法知
+\[ \angle CGH = 60^\circ, \]
+
+\zxswfig{0.3}{tikz/dig_p048_001}{图 5.12}
+
+因此 $\angle FGH = 30^\circ = \angle GUC$，$GH \parallel CU$. 故可将四边形 $BFGH$ 沿直线 $FD$ 平移，使 $FG$ 落在 $DU$ 位置，$B$ 点落在 $CD$ 上一点 $W$，$H$ 落在 $CU$ 上一点 $V$. 这时 $VW = HB = EA$，$CW = CD - DW = AB - FB = AF$，因而直角三角形 $CVW$ 与 $FEA$ 全等. 这就证明了，一号、二号和三号这三个小三角形可以拼合成一个直角三角形，它包含一个六十度的内角，因而是一个正三角形的一半.
+
+其次，直角三角形 $CWV$ 可由 $FAE$ 平移而得到，所以 $FE \parallel CV$. 上面又证得 $CV \parallel HG$，所以 $FE \parallel HG$. 因而将 $\triangle CHG$ 沿 $CD$ 方向平移，使 $CH$ 落在 $DE$ 位置时，$G$ 点将落在 $FE$ 延长线上的一点 $Z$ 处，因而四号和五号小三角形可拼合成三角形 $FDZ$，它的角 $Z$ 等于 $60^\circ$，$\angle FDZ$ 为直角，并且 $FD = GU$. 所以三角形 $FDZ$ 是正三角形的另外一半.
+
+$\triangle FDZ$ 与 $\triangle UCG$ 同向，将它翻转 $180^\circ$ 后再与 $\triangle UCG$ 拼合，就得到如图 5.10 所示的正三角形. 这就表明，问题的答案是肯定的.
+
+拼图问题不但在面积理论中有重要意义，而且在装饰建筑物时有其实际应用. 拼图又是一种锻炼机智和毅力的智力游戏. 我国民间广泛流传的“七巧板”，就是用正方形的硬纸板按照图 5.13 方式剪成七块小板，然后拼成各种有趣的图形，还有一种类似的智力游戏，叫做“十五巧图”，是将一个正方形的硬纸板按图 5.14 所示剪成十五块小板，然后拼成各种有趣图形. 图 5.15 是用七巧板拼成的图形的例子（上）和用十五巧板拼成的图形的例子（下）.
+
+\zxswfigpair{tikz/dig_p049_001}{图 5.13}{tikz/dig_p049_002}{图 5.14}
+
+\zxswfig{0.74}{tikz/dig_p049_003}{图 5.15}

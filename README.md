@@ -34,17 +34,17 @@ All file and directory names are ASCII-only.
 ```text
 .
 ├── books/<id>/            # One directory per volume (01 .. 48)
-│   ├── book.json          # Volume metadata (id, catalog_id, old_id, parts, typeset_pages)
+│   ├── book.json          # Volume metadata (id, catalog_id, old_id, chapters, typeset_pages)
 │   ├── source_map.json    # Source PDF page ranges per part and per figure
 │   ├── toc_original.json  # OCR'd table of contents of the scan (used by the review tool)
 │   ├── toc_map.json        # Verified link between the scan's TOC and the typeset TOC (original page per typeset entry)
-│   ├── tex/               # Proofread LaTeX parts; part_00.tex is the front matter
+│   ├── tex/               # Proofread LaTeX sources in reading order: 00_front.tex, 01_chapter.tex, 02_chapter.tex, ...
 │   ├── tikz/              # Vector TikZ figure sources (dig_p<page>_<n>.tex, same name as the crop they replace)
 │   └── figures/           # Original cropped raster figures (dig_p<page>_<n>.png: page in the scan, n-th figure on that page)
 ├── fonts/                 # Bundled MiSans and OPPO Serif SC + licenses
 ├── pipeline/              # Archived OCR / figure-cropping / swarm proofreading scripts + guide
 ├── scripts/
-│   ├── build/             # Book builder (build_book.py: merge parts, page breaks, xelatex, compression) + TikZ figure cache (figcache.py)
+│   ├── build/             # Book builder (build_book.py: concatenate the source files, page breaks, xelatex, compression) + TikZ figure cache (figcache.py)
 │   └── tools/             # review/ (side-by-side review tool), vectorize/ (figure vectorization toolkit), layout audit and helper scripts
 ├── template/              # Series template: zxsw.sty package + emblem (zxsw_logo.tex/.pdf)
 ├── .github/workflows/     # CI smoke build; tag pushes publish all PDFs as a Release
@@ -76,7 +76,7 @@ make help                  # all targets and options (PASSES, COMPRESS, FIGCACHE
 make clean                 # remove build/ and output/
 ```
 
-Each book is built in `build/<id>/`. `scripts/build/build_book.py` merges the parts listed in `book.json` (`part_00.tex` is the front matter: cover, title page, imprint, prefaces and table of contents), normalizes headings, joins sentences and formulas split across parts, and starts every chapter and top-level section on a new page (sub-sections flow continuously). The book's TikZ figures are pre-rendered once into `build/<id>/figcache/` and re-rendered only when a figure, `zxsw.sty` or a font changes (`FIGCACHE=0` typesets them inline instead); `xelatex` then runs until `.aux`/`.toc`/`.out` stop changing (at most `PASSES` passes), the log is checked for errors and missing characters, and Ghostscript compresses the result into `output/<id>.pdf`.
+The TeX sources of a book are complete units in reading order: `00_front.tex` (cover, title page, imprint, prefaces, table of contents) and one file per chapter, `01_chapter.tex`, `02_chapter.tex`, …, following the table of contents (`\zxswchapter`, or `\zxswsec` in books without chapters). Each book is built in `build/<id>/`: `scripts/build/build_book.py` concatenates the files in name order (nothing else is needed at the seams; the one-time split that baked the old merge repairs into the files is `scripts/tools/split_chapters.py`), strips document-level commands, and starts every chapter and top-level section on a new page (sub-sections flow continuously). The book's TikZ figures are pre-rendered once into `build/<id>/figcache/` and re-rendered only when a figure, `zxsw.sty` or a font changes (`FIGCACHE=0` typesets them inline instead); `xelatex` then runs until `.aux`/`.toc`/`.out` stop changing (at most `PASSES` passes), the log is checked for errors and missing characters, and Ghostscript compresses the result into `output/<id>.pdf`.
 
 ### Reviewing against the original scans
 
@@ -87,7 +87,7 @@ make review                         # side-by-side viewer at http://127.0.0.1:87
 make review PORT=9000 NO_BROWSER=1  # another port (busy ports are skipped); do not open a browser
 ```
 
-`scripts/tools/review/server.py` (Python standard library only, bundled [pdf.js](https://mozilla.github.io/pdf.js/)) shows the original scan next to the typeset PDF with linked scrolling, anchored on the entries of the scan's table of contents (**目录** panel; extra anchors via **添加锚点**). You can draw rectangle annotations on the typeset page and copy them as prompts for an AI assistant (**导出 Markdown** writes them to `review/prompts/<id>.md`), reload the PDF, rebuild the book in the background, or open the `part_XX.tex` behind the current page. `books/<id>/toc_original.json` holds the OCR'd table of contents of each scan and `books/<id>/toc_map.json` the verified link to the typeset TOC (for every typeset entry the page of the scan where its heading starts, with how that page was found and checked: every page was OCR'd for the heading, the rest confirmed visually); both are committed like `source_map.json`, and the typeset entries are looked up in the map by title, so a rebuilt book gets its new page numbers automatically; annotations, anchors, exports and build logs live under `review/` (git-ignored).
+`scripts/tools/review/server.py` (Python standard library only, bundled [pdf.js](https://mozilla.github.io/pdf.js/)) shows the original scan next to the typeset PDF with linked scrolling, anchored on the entries of the scan's table of contents (**目录** panel; extra anchors via **添加锚点**). You can draw rectangle annotations on the typeset page and copy them as prompts for an AI assistant (**导出 Markdown** writes them to `review/prompts/<id>.md`), reload the PDF, rebuild the book in the background, or open the chapter file behind the current page. `books/<id>/toc_original.json` holds the OCR'd table of contents of each scan and `books/<id>/toc_map.json` the verified link to the typeset TOC (for every typeset entry the page of the scan where its heading starts, with how that page was found and checked: every page was OCR'd for the heading, the rest confirmed visually); both are committed like `source_map.json`, and the typeset entries are looked up in the map by title, so a rebuilt book gets its new page numbers automatically; annotations, anchors, exports and build logs live under `review/` (git-ignored).
 
 ## Vector TikZ figures
 

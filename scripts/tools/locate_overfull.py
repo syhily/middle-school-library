@@ -4,7 +4,7 @@
 Reads build/NN/main.log, lists every Overfull \\hbox / \\vbox beyond --min pt,
 and shows the corresponding lines of build/NN/merged_body.tex together with
 the part file they come from (the merged file carries a
-"% ===== part_NN =====" header per part).
+"% ===== NN_name =====" header per source file).
 
 Note: the "at lines A--B" of a warning refer to whichever file TeX was
 reading when the paragraph ended. For body text that is merged_body.tex even
@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 OVERFULL_RE = re.compile(r"Overfull \\([hv])box \(([0-9.]+)pt too (?:wide|high)\)(.*)")
 LINES_RE = re.compile(r"(?:at lines (\d+)--(\d+)|at line (\d+))")
-PART_RE = re.compile(r"^% =+ (part_\w+) =+")
+PART_RE = re.compile(r"^% =+ (\S+) =+")
 
 
 def find_warnings(log_lines):

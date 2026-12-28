@@ -94,7 +94,7 @@ def main():
     ap.add_argument('--per-page', type=int, default=2)
     ap.add_argument('--dpi', type=int, default=160)
     ap.add_argument('--only-part', default=None)
-    ap.add_argument('--parts', default=None, help='comma-separated part names, e.g. part_01,part_02')
+    ap.add_argument('--parts', default=None, help='comma-separated source files, e.g. 01_chapter,02_chapter')
     args = ap.parse_args()
 
     bid = args.bid.zfill(2)
@@ -160,9 +160,9 @@ def main():
 
     part_defs = {}
     all_items = []
-    for pf in sorted((ROOT / 'books' / bid / 'tex').glob('part_*.tex')):
+    for pf in common.source_files(ROOT / 'books' / bid):
         part = pf.stem
-        if part == 'part_00':
+        if part.endswith('_front'):
             continue
         if allowed_parts is not None and part not in allowed_parts:
             continue

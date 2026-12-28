@@ -1,0 +1,149 @@
+\zxswsec{四、单位根与高次方程}
+
+利用单位根，可以很容易地导出三次方程的求根公式。
+
+设 $\omega$ 是三次虚单位根（见第 3 页），则
+\[ \omega+\omega^{2}=-1,\quad \omega^{3}=1. \]
+容易验证
+\[ (x+\omega y+\omega^{2}z)(x+\omega^{2}y+\omega z)=x^{2}+y^{2}+z^{2}-xy-yz-zx, \]
+因而
+\[
+\begin{aligned}
+&(x+y+z)(x+\omega y+\omega^{2}z)(x+\omega^{2}y+\omega z) \\
+&\quad =x^{3}+y^{3}+z^{3}-3xyz.
+\end{aligned}
+\]
+由此可见，关于 $x$ 的三次方程
+\[ x^{3}-3yz\cdot x+(y^{3}+z^{3})=0 \]
+具有根
+\[
+\begin{aligned}
+x_{1}&=-(y+z),\quad x_{2}=-(\omega y+\omega^{2}z), \\
+x_{3}&=-(\omega^{2}y+\omega z).
+\end{aligned}
+\tag{1}
+\]
+因此，如果已知一个三次方程
+\[ x^{3}+px+q=0, \tag{2} \]
+为了解这个方程，只须令
+\[ -3yz=p, \tag{3} \]
+\[ y^{3}+z^{3}=q. \tag{4} \]
+从 (3) 式得到
+\[ y^{3}\cdot z^{3}=-\frac{p^{3}}{27}. \tag{5} \]
+从 (4) 式和 (5) 式知道，$y^{3}$ 和 $z^{3}$ 是下述一元二次方程的两个根：
+\[ X^{2}-qX-\frac{p^{3}}{27}=0. \]
+这个方程的根是
+\[ X=\frac{q}{2}\pm\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}. \tag{6} \]
+由于 (1) 式中 $y$ 和 $z$ 是对称的，所以 (6) 式中可取任一个为 $y^{3}$，另一个为 $z^{3}$。因此，可取
+\[ y=\sqrt[3]{\frac{q}{2}+\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}}, \tag{7} \]
+\[ z=\sqrt[3]{\frac{q}{2}-\sqrt{\frac{q^{2}}{4}+\frac{p^{3}}{27}}}. \tag{8} \]
+这里 $y$、$z$ 可以各取三次方根中的一个，只须保证 $yz=-\dfrac{p}{3}$ 即可。将 (7) 式和 (8) 式代入 (1) 式，就得到三次方程 (2) 的求根公式，就是所谓卡丹公式。下面举例说明这个公式的应用。
+
+[例 1] 解方程：$x^{3}-12x+16=0$。
+
+\textbf{解}\quad 在本题中 $p=-12$，$q=16$，所以
+\[ \frac{q^{2}}{4}+\frac{p^{3}}{27}=\left(\frac{q}{2}\right)^{2}+\left(\frac{p}{3}\right)^{3}=8^{2}+(-4)^{3}=0. \]
+因而
+\[ y=z=\sqrt[3]{\frac{q}{2}}=\sqrt[3]{8}=2. \]
+代入 (1) 式，得到三个根为
+\[
+\begin{aligned}
+x_{1}&=-(2+2)=-4,\quad x_{2}=-(2\omega+2\omega^{2})=2, \\
+x_{3}&=-(2\omega^{2}+2\omega)=2.
+\end{aligned}
+\]
+容易验证，原三次方程的左端确实可分解为乘积 $(x+4)(x-2)^{2}$。
+
+关于应用卡丹公式解三次方程，还有一些细致的问题需要讨论，但已超出本书话题，有兴趣者可参考关于高次方程的小册子，这里就不去说它了。
+
+利用单位根不但可以解三次方程，还能解某些特殊形状的其它高次方程。
+
+[例 2] 解方程：
+\[ x^{8}+x^{6}+x^{4}+x^{2}+1=0. \]
+
+\textbf{解法 1}\quad 将方程左端因式分解（第三节例 1），化为
+\[ P(x)\cdot Q(x)=0, \]
+这里
+\[
+\begin{aligned}
+P(x)&=x^{4}+x^{3}+x^{2}+x+1, \\
+Q(x)&=x^{4}-x^{3}+x^{2}-x+1.
+\end{aligned}
+\]
+当 $P(x)=0$，得到四个根
+\[ x_{j}=\varepsilon_{j}=\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5},\quad (j=1,\ 2,\ 3,\ 4) \]
+其中 $\varepsilon_{j}$ 是五次虚单位根。
+
+另一方面，由于
+\[
+\begin{aligned}
+Q(-x)&=(-x)^{4}-(-x)^{3}+(-x)^{2}-(-x)+1 \\
+&=x^{4}+x^{3}+x^{2}+x+1=P(x),
+\end{aligned}
+\]
+所以
+\[ Q(-\varepsilon_{j})=P(\varepsilon_{j})=0.\quad (j=1,\ 2,\ 3,\ 4) \]
+因而当 $Q(x)=0$ 时得到另外四个解
+\[ x_{j}^{\prime}=-x_{j}=-\varepsilon_{j}.\quad (j=1,\ 2,\ 3,\ 4) \]
+总之，得到原方程的八个解为
+\[ x=\pm\left(\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5}\right).\quad (j=1,\ 2,\ 3,\ 4) \]
+
+\textbf{解法 2}\quad 令
+\[ x^{2}=y, \]
+原方程化为
+\[ y^{4}+y^{3}+y^{2}+y+1=0. \]
+由此得到它的四个根 $y_{j}$ 为
+\[ y_{j}=\varepsilon_{j}=\cos\frac{2j\pi}{5}+i\sin\frac{2j\pi}{5},\quad (j=1,\ 2,\ 3,\ 4) \]
+式中 $\varepsilon_{j}$ 为五次虚单位根。将每个 $y_{j}$ 开平方，得到原方程的八个根为
+\[ x_{\pm j}=\pm\left(\cos\frac{j\pi}{5}+i\sin\frac{j\pi}{5}\right).\quad (j=1,\ 2,\ 3,\ 4) \]
+
+注意，本例解法 1 的八个根与解法 2 的八个根，表达式似乎大不相同，其实完全一致，因为两者可以统一写成形状
+\[ x=\cos\frac{2k\pi}{10}+i\sin\frac{2k\pi}{10}.\quad (k=1,\ 2,\ 3,\ 4,\ 6,\ 7,\ 8,\ 9) \]
+就是八个十次虚单位根（除 $\pm 1$ 而外的十次单位根）。几何解释如图 2 所示。
+
+\zxswfig{0.72}{tikz/dig_p033_001}{图 2}
+
+[例 3] 求一个有理系数方程，使它的根等于 $\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}$，其中 $\alpha$ 是方程 $\alpha^{13}-1=0$ 的根。
+
+\textbf{解}\quad 若 $\alpha=\varepsilon_{0}=1$，则
+\[ s=\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}=4, \]
+所求方程为
+\[ y-4=0. \tag{1} \]
+若 $\varepsilon_{k}$ 为其余十二个 13 次单位根，$k$ 取值 1 至 12，并且
+\[ \varepsilon_{k}=\cos\frac{2k\pi}{13}+i\sin\frac{2k\pi}{13}. \]
+再顺次以 $\alpha=\varepsilon_{1},\ \varepsilon_{2},\ \cdots,\ \varepsilon_{12}$ 代入和式
+\[ s=\alpha^{4}+\alpha^{6}+\alpha^{7}+\alpha^{9}, \]
+结果只得到三个不同的 $s$ 值，它们是：
+
+当 $k=1,5,8,12$ 时，得到
+\[ s_{1}=\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9}; \]
+当 $k=4,6,7,9$ 时，得到
+\[ s_{2}=\varepsilon_{2}+\varepsilon_{3}+\varepsilon_{10}+\varepsilon_{11}; \]
+当 $k=2,3,10,11$ 时，得到
+\[ s_{3}=\varepsilon_{1}+\varepsilon_{5}+\varepsilon_{8}+\varepsilon_{12}. \]
+由第一节单位根性质 2 推论 5
+\[ \varepsilon_{13-k}=\bar{\varepsilon}_{k},\quad (k=1,\ 2,\ \cdots,\ 12) \]
+知道 $s_{1}$，$s_{2}$ 和 $s_{3}$ 都是实数，由所有 13 个十三次单位根的总和为 $0$，可得到
+\[ s_{1}+s_{2}+s_{3}=-1. \tag{2} \]
+又根据单位根的性质，$\varepsilon_{j}\cdot\varepsilon_{k}=\varepsilon_{j+k}$，$\varepsilon_{13+k}=\varepsilon_{k}$，得到
+\[
+\begin{aligned}
+s_{1}s_{2}&=(\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9})(\varepsilon_{2}+\varepsilon_{3}+\varepsilon_{10}+\varepsilon_{11}) \\
+&=\varepsilon_{6}+\varepsilon_{8}+\varepsilon_{9}+\varepsilon_{11}+\varepsilon_{7}+\varepsilon_{9}+\varepsilon_{10}+\varepsilon_{12} \\
+&\quad +\varepsilon_{1}+\varepsilon_{3}+\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{2}+\varepsilon_{4}+\varepsilon_{5}+\varepsilon_{7} \\
+&=(\varepsilon_{1}+\varepsilon_{2}+\varepsilon_{3}+\cdots+\varepsilon_{12})+(\varepsilon_{4}+\varepsilon_{6}+\varepsilon_{7}+\varepsilon_{9}) \\
+&=-1+s_{1}.
+\end{aligned}
+\]
+类似地得到
+\[ s_{2}s_{3}=-1+s_{2},\quad s_{3}s_{1}=-1+s_{3}. \]
+所以利用 (2) 式，得
+\[ s_{1}s_{2}+s_{2}s_{3}+s_{3}s_{1}=-4. \tag{3} \]
+进而
+\[ s_{1}s_{2}s_{3}=(-1+s_{1})s_{3}=-s_{3}+s_{1}s_{3}=-1, \]
+所以根据韦达定理，以 $s_{1}$，$s_{2}$，$s_{3}$ 为根的方程是
+\[ y^{3}+y^{2}-4y+1=0. \tag{4} \]
+总之，和式 $s$ 共计可有四个不同的实数值，以这四个值为根的一个方程是
+\[ (y-4)(y^{3}+y^{2}-4y+1)=0. \tag{5} \]
+
+说明：单独以 4 为根可作出有理系数方程 (1)；以 $s_{1}$，$s_{2}$，$s_{3}$ 为根可得有理系数方程 (4)，以这四者为根得方程 (5)。这三个方程都满足问题要求。但若以 $s_{1}$，$s_{2}$，$s_{3}$ 三者中任何一个或两个为根，不能得到有理系数方程。

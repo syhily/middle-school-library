@@ -1,0 +1,1110 @@
+\zxswsec{练习题解答概要}
+
+仅给出一种三角证法，供参考。
+
+\zxswsub{练习题一解答}
+
+1. $2\cos\alpha\cos\beta\cos(\alpha+\beta)=\cos^{2}(\alpha+\beta)+\cos^{2}\alpha-\sin^{2}\beta$。
+
+2. 先证 (1)，再 (2)，(3) 降次化为 (1)。
+
+3. 积化和差。
+
+4. 和差化积。
+
+5. 令 $x=\alpha+\beta$，$\tg x=\dfrac{\tg\alpha+\tg\beta}{1-\tg\alpha\tg\beta}$，代入 $\tg(x+\gamma)=\dfrac{\tg x+\tg\gamma}{1-\tg x\tg\gamma}$。
+
+6. $2\sin\dfrac{d}{2}\cdot$ 左，积化和差。
+
+7. $2\cdot$ 左积化和差，集项，再用 6。
+
+8. (1) 由 $\tg\alpha=\tg[n\alpha-(n-1)\alpha]$，有
+\[ \tg(n-1)\alpha\tg n\alpha=\frac{\tg n\alpha-\tg(n-1)\alpha}{\tg\alpha}-1,\ \cdots. \]
+
+(2) $\because\ \ctg 2\alpha=\dfrac{1-\tg^{2}\alpha}{2\tg\alpha}=\dfrac{1}{2}(\ctg\alpha-\tg\alpha)$，
+
+$\therefore\ \tg\alpha=\ctg\alpha-2\ctg 2\alpha,\ \cdots.$
+
+9. 在 $\prod_{k=1}^{n}\left(x^{2}-2x\cos\dfrac{2k\pi}{2n+1}+1\right)=x^{2n}+x^{2n-1}+\cdots+x+1$ 中令 $x=1$，有
+\[ 2n+1=2^{2n}\prod_{k=1}^{n}\sin^{2}\frac{k\pi}{2n+1}. \]
+
+10. 令 $\alpha=\dfrac{\pi}{9}$，$\tg\alpha=\sqrt{x}$，则
+\[ \tg 3\alpha=\frac{3\tg\alpha-\tg^{3}\alpha}{1-3\tg^{2}\alpha}=\frac{(3-x)\sqrt{x}}{1-3x}=\sqrt{3}. \]
+$\therefore\ x^{3}-33x^{2}+27x-3=0$，有根 $\tg^{2}\alpha$，同理有根 $\tg^{2}4\alpha$，$\tg^{2}7\alpha=\tg^{2}2\alpha$。由根与系数关系得证。
+
+11. $(1+i)^{n}=1-C_{n}^{2}+C_{n}^{4}-C_{n}^{6}+\cdots+i(C_{n}^{1}-C_{n}^{3}+C_{n}^{5}-C_{n}^{7}+\cdots)$
+
+又 $(1+i)^{n}=\left[\sqrt{2}\left(\cos\dfrac{\pi}{4}+i\sin\dfrac{\pi}{4}\right)\right]^{n}=2^{\frac{n}{2}}\left(\cos\dfrac{n\pi}{4}+i\sin\dfrac{n\pi}{4}\right)$，
+
+比较虚实部得证。
+
+12. 令 $x=\cos 2\theta+i\sin 2\theta$，
+\[ a=\cos 2\alpha+i\sin 2\alpha,\quad b=\cos 2\beta+i\sin 2\beta,\quad c=\cos 2\gamma+i\sin 2\gamma. \]
+则
+\[ \begin{aligned}
+\frac{(x-b)(x-c)}{(a-b)(a-c)}&=\frac{\sin(\theta-\beta)\sin(\theta-\gamma)}{\sin(\alpha-\beta)\sin(\alpha-\gamma)}\\
+&\quad\times[\cos 2(\theta-\alpha)+i\sin 2(\theta-\alpha)]
+\end{aligned} \]
+\[ \begin{aligned}
+\therefore\quad B+Ai&=\frac{(x-b)(x-c)}{(a-b)(a-c)}+\frac{(x-c)(x-a)}{(b-c)(b-a)}\\
+&\quad+\frac{(x-a)(x-b)}{(c-a)(c-b)}=1.
+\end{aligned} \]
+（$\because$ 有三根 $a$、$b$、$c$）$\therefore\ A=0$，$B=1$。
+
+\zxswsub{练习题二解答}
+
+1. $\dfrac{\tg[(\alpha+\beta)/2]-\tg[(\gamma+\alpha)/2]}{\tg[(\gamma+\alpha)/2]-\tg[(\beta+\gamma)/2]}=\cdots=\dfrac{\sin\beta-\sin\gamma}{\sin\alpha-\sin\beta}=1$。
+
+2. (1) $\text{左}=\dfrac{\ctg\beta\ctg\alpha+1}{\ctg\alpha-\ctg\beta}-\dfrac{\ctg\beta\ctg\gamma+1}{\ctg\beta-\ctg\gamma}$
+\[ =\frac{\ctg\beta(\ctg\alpha-\ctg\gamma)}{\ctg\alpha-\ctg\beta}=\frac{2\ctg\beta(\ctg\alpha-\ctg\gamma)}{2\ctg\alpha-(\ctg\alpha+\ctg\gamma)}=\text{右}. \]
+
+(2) $\dfrac{\sin(\alpha+\beta)}{\sin\gamma}=\dfrac{\sin(\alpha+\beta+\gamma-\gamma)}{\sin\gamma}$
+\[ =\sin(\alpha+\beta+\gamma)\ctg\gamma-\cos(\alpha+\beta+\gamma) \]
+$\therefore\ \text{左}=\sin(\alpha+\beta+\gamma)(\ctg\gamma+\ctg\alpha)-2\cos(\alpha+\beta+\gamma)$
+\[ =\sin(\alpha+\beta+\gamma)\cdot 2\ctg\beta-2\cos(\alpha+\beta+\gamma)=\text{右}. \]
+
+(3) $2\ctg\beta=\ctg\alpha+\ctg\gamma=\dfrac{\sin(\alpha+\gamma)}{\sin\alpha\sin\gamma}$。
+\[ \begin{aligned}
+\sin\beta\sin(\alpha+\gamma)&=2\sin\alpha\sin\gamma\cos\beta\\
+&=[\cos(\alpha-\gamma)-\cos(\alpha+\gamma)]\cos\beta.
+\end{aligned} \]
+\[ \begin{aligned}
+\cos(\alpha-\beta+\gamma)-\cos(\alpha+\beta+\gamma)&=\cos(\alpha+\beta-\gamma)\\
+&\quad+\cos(-\alpha+\beta+\gamma)-\cos(\alpha+\beta+\gamma)\\
+&\quad-\cos(\alpha-\beta+\gamma).
+\end{aligned} \]
+
+3. 令 $\dfrac{x}{\sin^{3}\varphi}=\dfrac{y}{\cos^{3}\varphi}=k$。
+
+由 $\begin{cases}\dfrac{x}{\sin\varphi}=k\sin^{2}\varphi\\[4pt]\dfrac{y}{\cos\varphi}=k\cos^{2}\varphi\end{cases}$ 得
+\[ \frac{x}{\sin\varphi}+\frac{y}{\cos\varphi}=k \tag{①} \]
+
+由 $\begin{cases}x^{1/3}=k^{1/3}\sin\varphi\\y^{1/3}=k^{1/3}\cos\varphi\end{cases}$ 得
+\[ x^{2/3}+y^{2/3}=k^{2/3} \tag{②} \]
+
+由①、②得证。
+
+4. 令 $\sin^{2}\alpha=x$，$\sin^{2}\beta=y$，有 $\dfrac{(1-x)^{2}}{1-y}+\dfrac{x^{2}}{y}=1$。
+
+$(1-2x+x^{2})y+x^{2}(1-y)=y(1-y)$，$\therefore\ (x-y)^{2}=0$，$x=y$，得证。
+
+5. ① $\sin\beta-$ ② $\sin\alpha$ 消 $b$；① $\cos\beta-$ ② $\cos\alpha$ 消 $a$。
+
+6. $\dfrac{1}{1\mp\tg\alpha\tg\dfrac{\beta}{2}}+\dfrac{1}{1\mp\tg\beta\tg\dfrac{\alpha}{2}}=1$，去分母移项得
+\[ \tg\alpha\tg\beta\tg\frac{\alpha}{2}\tg\frac{\beta}{2}=1,\quad \therefore\ \cos\alpha\cos\beta=4\sin^{2}\frac{\alpha}{2}\sin^{2}\frac{\beta}{2} \]
+\[ =(1-\cos\alpha)(1-\cos\beta)=1-\cos\alpha-\cos\beta+\cos\alpha\cos\beta. \]
+消 $\cos\alpha\cos\beta$ 得证。
+
+7. 设法运用
+\[ x^{3}+y^{3}+z^{3}-3xyz=(x+y+z)(x^{2}+y^{2}+z^{2}-xy-yz-zx). \]
+
+8.
+\[ \sin x+\sin y=\pm\sin z \tag{①} \]
+\[ \cos x+\cos y=\pm\cos z \tag{②} \]
+①$^{2}+$②$^{2}$：$\cos(x-y)=-\dfrac{1}{2}$，$\dfrac{\text{①}}{\text{②}}$：$\tg z=\tg\dfrac{x+y}{2}$。
+\[ \begin{aligned}
+\text{左}&=(\cos x+\cos y)^{2}-2\cos x\cos y+\cos^{2}z\\
+&=2\cos^{2}z-[\cos(x+y)-\cos(x-y)]\\
+&=2\cos^{2}z-\frac{1-\tg^{2}z}{1+\tg^{2}z}+\frac{1}{2}=1+\cos 2z-\cos 2z+\frac{1}{2}=\frac{3}{2}.
+\end{aligned} \]
+
+9. $\begin{aligned}[t]
+x^{2}+y^{2}&=r^{2}(1-\cos\theta\cos\alpha),\\
+2xy\cos\alpha&=r^{2}(\cos^{2}\alpha-\cos\theta\cos\alpha).
+\end{aligned}$
+
+10. 可令 $x=k\tg(\theta+\alpha)$，$y=k\tg(\theta+\beta)$，$z=k\tg(\theta+\gamma)$，
+
+$\dfrac{x+y}{x-y}\sin^{2}(\alpha-\beta)=\cdots=\dfrac{1}{2}[\cos(2\theta+2\beta)-\cos(2\theta+2\alpha)]$。
+
+同理…。
+
+11. $\tg\theta+\tg\varphi=\dfrac{\sin(\alpha+\beta)[\cos(\alpha-\beta)\sin 2\gamma-1]}{(\cos\alpha\cos\gamma-\cos\beta\sin\gamma)(\cos\alpha\sin\gamma-\cos\beta\cos\gamma)}$
+
+$=k\sin(\alpha+\beta)$，$1-\tg\theta\tg\varphi=k\cos(\alpha+\beta)$。两式相除得证。
+
+12. $x=\cos\alpha+i\sin\alpha$。$x^{n}+x^{-n}=\cos n\alpha+i\sin n\alpha+\cos n\alpha-i\sin n\alpha$。
+
+13. 左 $\Leftrightarrow\cos 2\gamma-\cos 2\beta=1-\cos 2\alpha\Leftrightarrow\cos 2\alpha+\cos 2\gamma$
+\[ =1+\cos 2\beta\Leftrightarrow\text{右}. \]
+
+14. $f(\sin x)=f\left[\cos\left(\dfrac{\pi}{2}-x\right)\right]=\cos 17\left(\dfrac{\pi}{2}-x\right)=\sin 17x$。
+
+15. 由练习题一、4、5 和一、1、例 12 得证。
+
+\zxswsub{练习题三解答}
+
+1. 例 1. (1) $\times\ctg nA\ctg nB\ctg nC$，(2) $\times\tg\dfrac{nA}{2}\tg\dfrac{nB}{2}\tg\dfrac{nC}{2}$。
+
+2. 在练习题一、4 中令 $\alpha=nA$，$\beta=nB$，\zxswerrata{$\gamma=nA$}{原书误印，应为 $\gamma=nC$}，$\alpha+\beta+\gamma=n\pi$。
+
+3. 在练习题一、4 中令 $\alpha=\dfrac{A}{2}$，$\beta=\dfrac{B}{2}$，$\gamma=\dfrac{C}{2}$，$\alpha+\beta+\gamma=\dfrac{\pi}{2}$。
+
+4. 先降次，再和差化积。
+
+5. 在练习题一、4 中令
+\[ \alpha=A+\frac{B}{2},\quad \beta=B+\frac{C}{2},\quad \gamma=C+\frac{A}{2},\quad \alpha+\beta+\gamma=\frac{3\pi}{2}. \]
+
+6. 左每项分子提出 $\ctg A\ctg B$，有
+\[ \ctg A\ctg B+\ctg B\ctg C+\ctg C\ctg A=1. \]
+
+\zxswsub{练习题四解答}
+
+1. (1) $\triangle=\dfrac{1}{2}ab\sin C$，用正弦定理去 $a$，$b$。
+
+(2) $\ctg\dfrac{A}{2}=\dfrac{s-a}{r}$，$rs=\triangle$，$\triangle^{2}=s(s-a)(s-b)(s-c)$。
+
+(3) $\tg\dfrac{A}{2}=\dfrac{r}{s-a}$，$rs=\triangle$，$\triangle^{2}=s(s-a)(s-b)(s-c)$。
+
+(4) $\triangle=\dfrac{1}{2}ab\sin C$，用正弦定理去 $\dfrac{b}{a}$。
+
+(5) 用正弦定理去 $a$、$b$。用平方差公式约去分母可得 (1)。
+
+(6) 先化倍角为单角，用正弦定理化出公因子 $\sin B$，再由射影定理得 $\dfrac{1}{2}ac\sin B$。
+
+(7) $\tg\dfrac{A}{2}=\dfrac{r}{s-a}$，$\triangle=rs$。
+
+(8) $\ctg\dfrac{A}{2}=\dfrac{s}{r_{a}}$，$\triangle=rs$。
+
+(9) $r_{a}=s\tg\dfrac{A}{2}$，$s-a=r\ctg\dfrac{A}{2}$，$\triangle=rs$。
+
+(10) 由 $r_{a}=s\tg\dfrac{A}{2}$，$rs=\triangle$，(3)。
+
+(11) $\cos\dfrac{A}{2}=\sqrt{\dfrac{s(s-a)}{bc}}$。$\triangle=\dfrac{abc}{4R}$。$\triangle=rs$。
+
+$\triangle=\sqrt{s(s-a)(s-b)(s-c)}$。
+
+(12) $\ctg A=\dfrac{b^{2}+c^{2}-a^{2}}{2bc\sin A}=\dfrac{b^{2}+c^{2}-a^{2}}{4\triangle}$。
+
+(13) $a^{2}\ctg A=2R^{2}\sin 2A$。和化积后用 (1)。
+
+2. 用正弦定理去边，用平方差公式约去 $\sin C$。
+
+3. (1) 化成本节例 3。
+
+(2) 分母和化积，约去一部分，用模尔外德公式去角。
+
+4. 用模尔外德公式去边，再积化和。
+
+5. 用正弦定理去边，用 $\sin^{2}x+\cos^{2}x=1$ 去正弦、约去分母得证。
+
+6. 降次后，去括号，用余弦定理。
+
+7. 用正弦定理去边，约去分母，再积化和差。
+
+8. (1) 降次后用射影定理。
+
+(2) 用 $\sin^{2}x+\cos^{2}x=1$ 化为 (1)。
+
+(3) $s=\dfrac{\triangle}{r}$，由 1，(11) 得证。
+
+(4) $s=\dfrac{\triangle}{r}$，1 之 (2)，
+\[ \ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}=\ctg\frac{A}{2}+\ctg\frac{B}{2}+\ctg\frac{C}{2}. \]
+
+9. (1) 8 之 (3) 代入 (2)。
+
+(2) $rs=\triangle$，1 之 (3)。
+
+(3) 练习题一，4 之 (1)。
+
+(4) $\begin{aligned}[t]
+r_{a}+r_{b}+r_{c}-r&=\frac{\triangle}{s-a}+\frac{\triangle}{s-b}+\frac{\triangle}{s-c}-\frac{\triangle}{s}\\
+&=\triangle\left[\frac{c}{(s-a)(s-b)}+\frac{c}{s(s-c)}\right]\\
+&=\frac{c}{\triangle}[2s^{2}-s(a+b+c)+ab]=\frac{abc}{\triangle}=4R.
+\end{aligned}$
+
+10. (1) $h_{a}=\dfrac{r\cdot 2s}{a}$。
+
+(2) $\dfrac{1}{h_{a}}=\dfrac{a}{2rs}$，$\dfrac{1}{r_{a}}=\dfrac{1}{s}\ctg\dfrac{A}{2}$，8 之 (3)。
+
+(3) 本题 (1) $\times$ (2)。
+
+(4) $\text{左}=\dfrac{(b+c)\sin A}{s\tg\dfrac{A}{2}}+\dfrac{(c+a)\sin B}{s\tg\dfrac{B}{2}}+\dfrac{(a+b)\sin C}{s\tg\dfrac{C}{2}}$
+\[ \therefore\ \frac{1}{s}\left[(b+c)\cdot 2\cos^{2}\frac{A}{2}+(c+a)\cdot 2\cos^{2}\frac{B}{2}+(a+b)\cdot 2\cos^{2}\frac{C}{2}\right] \]
+降次后由射影定理得证。
+
+\zxswsub{练习题五解答}
+
+1. $A=40^{\circ}$，$B=60^{\circ}$，$C=80^{\circ}$。用正弦定理去边，
+\[ \frac{a+c}{2b}=\cdots=\frac{\cos\dfrac{A-C}{2}}{2\sin\dfrac{B}{2}}=\cos 20^{\circ}. \]
+
+2. 用正弦定理去边，约去 $\cos\dfrac{B}{2}$，得 $\sin\dfrac{B}{2}=\dfrac{1}{2}\cos\dfrac{A-C}{2}=\dfrac{\sqrt{2}}{4}$。
+\[ \cos\frac{B}{2}=\frac{\sqrt{7}}{2\sqrt{2}},\quad \sin B=\frac{\sqrt{7}}{4}.\quad B+2C=\frac{\pi}{2}, \]
+\[ \cos 2C=\sin B=\frac{\sqrt{7}}{4},\quad \sin C=\cdots,\quad \sin A=2\sin B-\sin C=\cdots. \]
+
+3. $\triangle^{2}=s\cdot\dfrac{z}{x}\cdot\dfrac{x}{y}\cdot\dfrac{y}{z}=s$。
+
+4. $BD+CD=a$，$BD\cdot CD=\dfrac{a^{2}bc}{(b+c)^{2}}$。
+
+5. $c$，$d$ 是 $x^{2}-(2b\cos A)x+b^{2}-a^{2}=0$ 的根。
+
+6. 令 $t_{a}$ 在 $c$ 与 $h_{a}$ 之间，$\theta=\dfrac{C-B}{2}$，用正切定理。
+
+\zxswsub{练习题六解答}
+
+1. 用 $t_{a}=\dfrac{2bc}{b+c}\cos\dfrac{A}{2}$。
+
+2. 中 $\Leftrightarrow\sin^{2}A+\sin^{2}B+\sin^{2}C=2\Leftrightarrow$ 左
+\[ \Leftrightarrow\cos A\cos B\cos C=0\Leftrightarrow\text{右}. \]
+
+3. ① $\Leftrightarrow 1-\sin A=1-\cos B\Leftrightarrow\sin A=\cos B$
+\[ \Leftrightarrow A+B=\frac{\pi}{2}\Leftrightarrow\text{⑦}, \]
+② $\Leftrightarrow 2\sin\dfrac{A+B}{2}\cos\dfrac{A+B}{2}=\dfrac{2\sin\dfrac{A+B}{2}\cdot\cos\dfrac{A-B}{2}}{2\cos\dfrac{A+B}{2}\cdot\cos\dfrac{A-B}{2}}$，
+\[ \Leftrightarrow 2\cos^{2}\frac{A+B}{2}-1=0\Leftrightarrow\cos(A+B)=0\Leftrightarrow\text{⑦}, \]
+③ $\Leftrightarrow R=R\sin C\Leftrightarrow\sin C=1\Leftrightarrow$ ⑦，
+
+④ $\Leftrightarrow(s-c)\tg\dfrac{C}{2}=s-c\Leftrightarrow\tg\dfrac{C}{2}=1\Leftrightarrow$ ⑦，
+
+⑤ $\Leftrightarrow ab=ab\sin C\Leftrightarrow\sin C=1\Leftrightarrow$ ⑦，
+
+⑥ $\Leftrightarrow b\sin A\cdot a\sin B=ab\cos A\cos B\Leftrightarrow\cos(A+B)=0\Leftrightarrow$ ⑦。
+
+4. 左 $\Leftrightarrow 2\sin\dfrac{A+B}{2}\cos\dfrac{A+B}{2}=2\cos\dfrac{A+B}{2}\cos\dfrac{A-B}{2}$
+\[ \Leftrightarrow\sin\frac{A+B}{2}=\cos\frac{A-B}{2}\Leftrightarrow\frac{A+B}{2}=\frac{\pi\pm(A-B)}{2}\Leftrightarrow\text{右}. \]
+
+5. 中 $\Leftrightarrow\dfrac{4R^{2}(\sin^{2}A+\sin^{2}B)}{(4R^{2}\sin A\sin B)^{2}}=\dfrac{1}{h_{c}^{2}}=\dfrac{1}{b\sin A\cdot a\sin B}\Leftrightarrow$ 左
+\[ \Leftrightarrow\cos^{2}B-\sin^{2}A=0\Leftrightarrow\cos(B+A)\cos(B-A)=0\Leftrightarrow\text{右}. \]
+
+6. ① $\Leftrightarrow\sin A=\sin B\Leftrightarrow$ ②，$\because\ ah_{a}=bh_{b}$，$\therefore\ $② $\Leftrightarrow$ ③。
+
+$\because\ 4m_{a}^{2}=2b^{2}+2c^{2}-a^{2}$，$4m_{b}^{2}=2c^{2}+2a^{2}-b^{2}$，$\therefore\ $② $\Leftrightarrow$ ④。
+
+$\because\ r_{a}=s\tg\dfrac{A}{2}$，$r_{b}=s\tg\dfrac{B}{2}$，$\therefore\ $① $\Leftrightarrow$ ⑤
+
+$\because\ t_{a}=\dfrac{c\sin B}{\cos\dfrac{B-C}{2}}$，$t_{b}=\dfrac{c\sin A}{\cos\dfrac{A-C}{2}}$，$\therefore\ $① $\Leftrightarrow$ ⑥
+
+⑦ $\Leftrightarrow\sin C=\sin(A+B)+\sin(A-B)\Leftrightarrow\sin(A-B)=0\Leftrightarrow$ ①。
+
+⑧ $\Leftrightarrow 1+\cos C=\cos(A-B)-\cos(A+B)\Leftrightarrow$ ①。
+
+7. ② $\Leftrightarrow 3B=A+B+C=\pi$，$\sin A+\sin C=2\sin B$
+\[ \begin{aligned}
+&\Leftrightarrow B=\frac{\pi}{3},\quad 2\sin\frac{A+C}{2}\cos\frac{A-C}{2}=\sqrt{3}\\
+&\Leftrightarrow B=\frac{\pi}{3},\quad \cos\frac{A-C}{2}=1\Leftrightarrow\text{①}.
+\end{aligned} \]
+
+③ $\Leftrightarrow\dfrac{1}{2}=\cos B=\dfrac{a^{2}+c^{2}-b^{2}}{2ac}=\dfrac{a^{2}+c^{2}-ac}{2ac}$
+\[ \Leftrightarrow(a-c)^{2}=0,\quad b^{2}=ac\Leftrightarrow\text{①}. \]
+
+④ $\Leftrightarrow B=\dfrac{\pi}{3}$，$\dfrac{4}{\sqrt{3}}=\dfrac{1}{\sin A}+\dfrac{1}{\sin C}$
+\[ \begin{aligned}
+&=\frac{\sin A+\sin C}{\sin A\sin C}=\frac{4\sin\dfrac{A+C}{2}\cos\dfrac{A-C}{2}}{\cos(A-C)-\cos(A+C)}\\
+&=\frac{4\sqrt{3}\cos\dfrac{A-C}{2}}{2\cos(A-C)+1}=\frac{4\sqrt{3}\cos\dfrac{A-C}{2}}{4\cos^{2}\dfrac{A-C}{2}-1}\Leftrightarrow
+\end{aligned} \]
+\[ \begin{aligned}
+&B=\frac{\pi}{3},\quad 4\cos^{2}\frac{A-C}{2}-3\cos\frac{A-C}{2}-1=0\Leftrightarrow\\
+&B=\frac{\pi}{3},\quad \cos\frac{A-C}{2}=1,\Leftrightarrow\text{①}.
+\end{aligned} \]
+
+⑤ $\Leftrightarrow$ ①：由练习题一、4 和本节例 9。
+
+⑥ $\Leftrightarrow$ ①：“$\Leftarrow$”显然。“$\Rightarrow$”：
+\[ \begin{aligned}
+\frac{1}{8}&=-\frac{1}{2}[\cos(A+B)+\cos(A-B)]\cos(A+B)\\
+&=-\frac{1}{2}\left[\cos(A+B)+\frac{1}{2}\cos(A-B)\right]^{2}+\frac{1}{8}\cos^{2}(A-B).
+\end{aligned} \]
+$\therefore\ \dfrac{1}{8}\sin^{2}(A-B)+\dfrac{1}{2}\left[\cos(A+B)+\dfrac{1}{2}\cos(A-B)\right]^{2}=0$。
+
+$\therefore\ \sin(A-B)=0$，且 $\cos(A+B)+\dfrac{1}{2}\cos(A-B)=0$，
+
+$\therefore\ A=B$，$\cos 2A=-\dfrac{1}{2}$，$\therefore\ A=B=\dfrac{\pi}{3}=C$。得证！
+
+由练习题三、4：⑦ $\Leftrightarrow$ ⑥。
+
+降次后可知：⑧ $\Leftrightarrow$ ⑤。
+
+由练习题四、9 和例 9：⑨ $\Leftrightarrow$ ①。
+
+8. 由正弦定理① $\Leftrightarrow$ ②。
+
+② $\Leftrightarrow 2\sin\dfrac{A+C}{2}\cos\dfrac{A-C}{2}=2\cdot 2\sin\dfrac{A+C}{2}\cos\dfrac{A+C}{2}\Leftrightarrow$ ③。
+
+③ $\Leftrightarrow\sin^{2}\dfrac{A}{2}+\sin^{2}\dfrac{C}{2}=\dfrac{1-\cos A}{2}+\dfrac{1-\cos C}{2}$
+\[ \begin{aligned}
+&=1-\cos\frac{A+C}{2}\cos\frac{A-C}{2}=1-2\cos^{2}\frac{A+C}{2}\\
+&=1-2\sin^{2}\frac{B}{2}=\cos B\Leftrightarrow\text{④}.
+\end{aligned} \]
+
+⑤ $\Leftrightarrow 2\sin\dfrac{C}{2}\sin\dfrac{A}{2}\cos\dfrac{B}{2}=\sin\dfrac{C}{2}\sin\dfrac{B}{2}\cos\dfrac{A}{2}$
+\[ \begin{aligned}
+&\quad+\sin\frac{A}{2}\sin\frac{B}{2}\cos\frac{C}{2}\Leftrightarrow\sin\frac{C}{2}\sin\frac{A-B}{2}=\sin\frac{A}{2}\sin\frac{B-C}{2}\\
+&\Leftrightarrow\sin\frac{A-B}{2}\cos\frac{A+B}{2}=\sin\frac{B-C}{2}\cos\frac{B+C}{2}\Leftrightarrow\text{②}.
+\end{aligned} \]
+
+⑥ $\Leftrightarrow\cos\dfrac{A}{2}\cos\dfrac{C}{2}=3\sin\dfrac{A}{2}\sin\dfrac{C}{2}\Leftrightarrow\cos\dfrac{A+C}{2}$
+\[ =2\sin\frac{A}{2}\sin\frac{C}{2}=\cos\frac{A-C}{2}-\cos\frac{A+C}{2}\Leftrightarrow\text{③}. \]
+
+降次后由射影定理可知⑦ $\Leftrightarrow$ ①。
+
+$\because\ r\cdot 2s=bh_{b}$，$\therefore\ $⑧ $\Leftrightarrow 2s=3b\Leftrightarrow$ ①。
+
+⑨ $\Leftrightarrow 2\cos\dfrac{A+C}{2}\cos\dfrac{A-C}{2}=4\cos^{2}\dfrac{A+C}{2}\Leftrightarrow$ ③。
+
+⑩ $\Leftrightarrow(b-c)x^{2}+(c-a)x+a-b=0$ 有等根 $1\Leftrightarrow\dfrac{a-b}{b-c}=1\Leftrightarrow$ ①。
+
+9. $\because\ \ctg\dfrac{A}{2}=\dfrac{s-a}{r}$，$\therefore\ \ctg^{2}\dfrac{A}{2}+\ctg^{2}\dfrac{C}{2}-2\ctg^{2}\dfrac{B}{2}$
+\[ =\frac{abc}{r^{2}}\left(\frac{1}{a}+\frac{1}{c}-\frac{2}{b}\right)\quad\therefore\ \text{①}\Leftrightarrow\text{②}. \]
+
+$\because\ \ctg^{2}\dfrac{x}{2}+1=\csc^{2}\dfrac{x}{2}+1$，$\therefore\ $② $\Leftrightarrow$ ③。
+
+④ $\Leftrightarrow 2\sin A\sin C=(\sin A+\sin C)\sin B$
+\[ \Leftrightarrow(a+c)b=2ac\Leftrightarrow\text{①}. \]
+
+10. 左 $\Leftrightarrow\sin^{2}A-\sin^{2}B=\sin^{2}B-\sin^{2}C$。
+\[ \begin{aligned}
+&\Leftrightarrow\sin C\sin(A-B)=\sin A\sin(B-C)\quad(\text{平方差公式})\\
+&\Leftrightarrow 2\sin C\sin A\cos B=\sin C\cos A\sin B\\
+&\qquad\quad+\sin A\sin B\cos C\Leftrightarrow\text{右}.
+\end{aligned} \]
+
+\zxswsub{练习题七解答}
+
+1. 令半径 $1$，$\because\ A$、$D$、$B$、$O$ 共圆，$A$、$E$、$O$、$C$ 共圆，可如图标 $\alpha$。
+
+$\therefore\ OE=\dfrac{1}{\sin\alpha}=OD$，$\therefore\ AE=\sqrt{OE^{2}-OA^{2}}=AD$。
+
+\zxswfigpair{tikz/dig_p130_001}{(第1题)}{tikz/dig_p130_002}{(第2题)}
+
+2. $\because\ AE^{2}=AC\cdot AD=AF^{2}$。
+
+$\therefore\ AE=AF=\dfrac{1}{2}EF=\dfrac{1}{2}GH=BG=BH$。
+
+$\therefore\ AC(AC+CD)=AE^{2}=BG^{2}=BD(BD+CD)$
+
+$\therefore\ (AC-BD)(AC+CD+BD)=0$，$\therefore\ AC=BD$。
+
+$\therefore\ CD^{2}+EF^{2}=CD^{2}+4AE^{2}=CD^{2}+4AC\cdot AD$
+\[ =CD^{2}+4AC(AC+CD)=(CD+2AC)^{2}=AB^{2}. \]
+
+3. 可如图标 $\alpha$，$\therefore\ J$、$E$、$F$、$G$、$H$ 共圆 $Q$。
+
+可如图标 $\beta$，$\therefore\ G$、$H$、$I$、$J$、$E$、$F$ 共在圆 $Q$ 上。
+
+\zxswfigpair{tikz/dig_p131_001}{(第3题)}{tikz/dig_p131_002}{(第4题)}
+
+4. $CF^{2}=(CP\sin P)^{2}=PA\sin P\cdot PB\sin P=AD\cdot BE$。
+
+5. 令 $AB$ 交 $\odot O$ 于 $G$。
+\[ AE^{2}=AD^{2}=AG\cdot AB=AC\cdot\cos\angle GAC\cdot AB=AC\cdot\frac{AE}{AF}\cdot AB. \]
+
+\zxswfigpair{tikz/dig_p131_003}{(第5题)}{tikz/dig_p131_004}{(第6题)}
+
+6. $\because\ P$、$A$、$O$、$B$ 共圆，$A$、$D$、$B$、$C$ 共圆，
+
+$\therefore\ MC\cdot MD=MA\cdot MB=MO\cdot MP$。
+
+$\therefore\ P$、$D$、$O$、$C$ 共圆，又 $OC=OD$。
+
+$\therefore\ \angle CPO=\angle DPO$。
+
+7. $\because\ B$、$P$、$D$、$F$ 共圆，$P$、$E$、$C$、$D$ 共圆，
+
+$\therefore\ \angle PBF=\angle PDE=\angle PCE$，
+
+$\therefore\ \angle BDF=\angle BPF=\angle CPE=\angle CDE$。
+
+\zxswfig{0.36}{tikz/dig_p131_005}{(第7题)}
+
+\zxswsub{练习题八解答}
+
+1. (1) $pq=h\ctg A\cdot h\tg A=h^{2}$。\quad (2) $pc=b\cos A\cdot c=b\cdot b$。
+
+(3) $ab=a\cdot c\sin B=ch$。
+
+\zxswfigpair{tikz/dig_p132_001}{(第1题)}{tikz/dig_p132_002}{(第2题)}
+
+2. 令高 $AE$，
+\[ \begin{aligned}n\ctg B-m\ctg C&=n\cdot\frac{BE}{AE}-m\frac{CE}{AE}\\
+&=\frac{n(BD+DE)-m(DC-DE)}{AE}=\frac{DE}{AE}=\ctg\angle ADC.\end{aligned} \]
+
+3. $AD=a\sin C=BD$。
+
+\zxswfigpair{tikz/dig_p132_003}{(第3题)}{tikz/dig_p132_004}{(第4题)}
+
+4. $BG=\dfrac{FD}{\sin B}=\dfrac{AD\tg\dfrac{A}{2}}{\sin B}=\dfrac{b\cos A\tg\dfrac{A}{2}}{\sin B}$
+\[ =b\tg\frac{A}{2}=CE. \]
+
+5. $PM+PN=BP\tg B+PC\tg C=BC\tg B$
+\[ =2\cdot\frac{BC}{2}\tg B=2h_{a}. \]
+
+\zxswfigpair{tikz/dig_p133_001}{(第5题)}{tikz/dig_p133_002}{(第6题)}
+
+6. $\tg A'=\dfrac{BC}{A'C}=\dfrac{mB'C}{mAC}=\tg A$。$\therefore\ A=A'$，$B=B'$。
+
+7. $\sin\dfrac{\theta}{2}=\dfrac{R-r}{R+r}$，$\cos\dfrac{\theta}{2}=\sqrt{1-\sin^{2}\dfrac{\theta}{2}}$。
+\[ \sin\theta=2\sin\frac{\theta}{2}\cos\frac{\theta}{2}. \]
+
+\zxswfigpair{tikz/dig_p133_003}{(第7题)}{tikz/dig_p133_004}{(第8题)}
+
+8. $AC^{2}=AM\cdot AN$（题 1）$=AB\cdot\ctg M\cdot AD\tg D=AB\cdot AD$。
+
+9. $\tg\beta=\dfrac{1}{2}$，$\tg 2\beta=\dfrac{4}{3}$；$\tg\alpha=\dfrac{4}{3}$，$\therefore\ \alpha=2\beta$。
+
+\zxswfigpair{tikz/dig_p133_005}{(第9题)}{tikz/dig_p133_006}{(第10题)}
+
+10. $AF\cdot BE=AB\cos\alpha\cdot\dfrac{BC}{\cos\alpha}=AB\cdot BC$。
+
+11. $BH\cdot BE=\dfrac{BD}{\sin C}\cdot a\sin C=BD\cdot a$。
+
+$CH\cdot CF=\dfrac{CD}{\sin B}\cdot a\sin B=CD\cdot a$，$\therefore\ BH\cdot BE+CH\cdot CF=a^{2}$。
+
+同理 $CH\cdot CF+AH\cdot AD=b^{2}$，$AH\cdot AD+BH\cdot BE=c^{2}$
+
+三式相加得证。
+
+\zxswfig{0.74}{tikz/dig_p134_001}{}
+
+12. 作 $BE\parallel CP$ 交 $AP$ 于 $E$，$CF\parallel BP$ 交 $DP$ 于 $F$，令大、小圆半径 $R$，$r$
+\[ \begin{aligned}
+\tg\angle APB\tg\angle CPD&=\frac{BE}{BP}\cdot\frac{CF}{CP}=\frac{AB}{AC}\cdot\frac{CD}{BD}\quad(\text{相似定理})\\
+&=\left(\frac{R-r}{R+r}\right)^{2}=\left(\frac{P-1}{P+1}\right)^{2}.
+\end{aligned} \]
+
+13. $\dfrac{r}{a-r}=\sin\dfrac{\theta}{2}=\dfrac{b}{a}$。
+
+\zxswfigpair{tikz/dig_p134_002}{(第13题)}{tikz/dig_p134_003}{(第14题)}
+
+14. $BD\cdot DC=BI\cos\dfrac{B}{2}\cdot CI\cos\dfrac{C}{2}=BI\sin\dfrac{A+B}{2}\cdot CI\sin\dfrac{A+C}{2}$
+\[ =BE\cdot CF. \]
+
+15. $AD^{2}=AB\cdot 2AO$（题 1）$=AB\cdot 2(AB+OB)=2AB^{2}+2AB\cdot OB$
+\[ =2AB^{2}+2BC^{2}\ (\text{题 1})=2AC^{2}. \]
+
+\zxswfigpair{tikz/dig_p135_002}{(第15题)}{tikz/dig_p135_003}{(第16题)}
+
+16. 令 $O_{1}O_{2}$ 与 $AB$ 夹角 $\theta$，$R_{1}>R_{2}$ 则
+\[ \frac{R_{1}-d}{R_{1}}=\sin\theta=\frac{d-R_{2}}{R_{2}}.\qquad \frac{d}{R_{1}}+\frac{d}{R_{2}}=2. \]
+
+17. $\left(\dfrac{h}{p_{1}}\right)^{2}+\left(\dfrac{h}{p_{2}}\right)^{2}=\cos^{2}18^{\circ}+\sin^{2}18^{\circ}=1$。
+
+18. (1) $\dfrac{AC}{AB}=\sin B=\dfrac{AD}{AC}$。
+
+(2) $DE^{2}=DB\cdot DC=DH\tg C\cdot DA\ctg C=DH\cdot DA$。
+
+\zxswfig{0.66}{tikz/dig_p135_001}{(第18题)}
+
+19. 令 $AB=1$。
+\[ DK+BM=\tg\alpha+\ctg 2\alpha=\frac{\cos(2\alpha-\alpha)}{\sin 2\alpha\cos\alpha}=\frac{1}{\sin 2\alpha}=AM. \]
+
+\zxswfig{0.68}{tikz/dig_p136_001}{}
+
+20. (1) $\text{右}=\dfrac{AC}{\cos A}\cdot AD\cos A\cdot BD\sin A$
+\[ =AC\sin A\cdot AD\cdot BD=CD\cdot AD\cdot BD=CD\cdot CD^{2}\ (\text{题 1}). \]
+
+(2) $\text{左}=DF^{2}\cos^{2}B$（题 1）
+\[ =DC^{2}\sin^{2}B\cos^{2}B=DC^{2}\cos^{2}A\sin^{2}A=DE^{2}\cos^{2}A=\text{右}. \]
+
+\zxswsub{练习题九解答}
+
+1. $\triangle=\dfrac{1}{2}bc\sin A=b\sin\dfrac{A}{2}\cdot c\cos\dfrac{A}{2}=AQ\cdot AP$。
+
+\zxswfigpair{tikz/dig_p136_002}{(第1题)}{tikz/dig_p136_003}{(第2题)}
+
+2. $\dfrac{CD}{BD}=\dfrac{\triangle ACD}{\triangle ABD}=\dfrac{CA^{2}}{BA^{2}}$（练习题四，1 之 (4)）
+
+3. (1) $\text{左}=\dfrac{\triangle PBC}{\triangle ABC}+\dfrac{\triangle PCA}{\triangle ABC}+\dfrac{\triangle PAB}{\triangle ABC}=1$。
+
+(2) $\text{左}=\dfrac{h_{a}-x_{a}}{h_{a}}+\dfrac{h_{b}-x_{b}}{h_{b}}+\dfrac{h_{c}-x_{c}}{h_{c}}=2$。
+
+(3) $\text{左}=\dfrac{BC-DE}{BC}+\dfrac{CA-FG}{CA}+\dfrac{AB-KH}{AB}=1$。
+
+(4) $\dfrac{\text{左}}{\text{右}}=\dfrac{BH}{BC}+\dfrac{HF}{BC}+\dfrac{FC}{BC}=1$（练习题四，1 之 (4)）
+
+4. $\triangle AOD+\triangle ODC=2(\triangle ODC+\triangle OBC-\triangle OBD)$
+\[ \begin{aligned}
+\therefore\quad &\frac{1}{2}\sin(\pi-2A)+\frac{1}{2}\sin A\\
+&=\sin A+\sin A-\sin 2A.
+\end{aligned} \]
+$\therefore\ \sin 2A=\sin A$，
+
+$\therefore\ A+2A=\pi$，$A=\dfrac{\pi}{3}$ 得证。
+
+\zxswfig{0.36}{tikz/dig_p137_001}{(第4题)}
+
+5. (1) $s=\dfrac{1}{2}(ad\sin A+bc\sin C)$。
+\[ \begin{aligned}
+4s^{2}&=a^{2}d^{2}\sin^{2}A+2abcd\sin A\sin C+b^{2}c^{2}\sin^{2}C\\
+&=a^{2}d^{2}+b^{2}c^{2}-a^{2}d^{2}\cos^{2}A-b^{2}c^{2}\cos^{2}C\\
+&\quad+2abcd\cos A\cos C-2abcd\cos(A+C)\\
+&=a^{2}d^{2}+b^{2}c^{2}-(ad\cos A-bc\cos C)^{2}-2abcd\cos(A+C)\\
+&=a^{2}d^{2}+b^{2}c^{2}-\frac{1}{4}[(a^{2}+d^{2}-BD^{2})-(b^{2}+c^{2}-BD^{2})]^{2}\\
+&\quad-2abcd\cos(A+C)\quad(\text{余弦定理})
+\end{aligned} \]
+\[ 16s^{2}=4(a^{2}d^{2}+b^{2}c^{2})-(a^{2}+d^{2}-b^{2}-c^{2})^{2}-8abcd\cos(A+C). \]
+
+(2) $\begin{aligned}[t]16s^{2}&=4(a^{2}d^{2}+b^{2}c^{2})-(a^{2}+d^{2}-b^{2}-c^{2})^{2}\\
+&\quad+8abcd-16abcd\cos^{2}\dfrac{A+C}{2}\end{aligned}$
+\[ \begin{aligned}
+&=4(ad+bc)^{2}-(a^{2}+d^{2}-b^{2}-c^{2})^{2}-16abcd\cos^{2}\frac{A+C}{2}\\
+&=(2ad+2bc+a^{2}+d^{2}-b^{2}-c^{2})(2ad+2bc-a^{2}-d^{2}+b^{2}+c^{2})\\
+&\quad-16abcd\cos^{2}\frac{A+C}{2}\\
+&=[(a+d)^{2}-(b-c)^{2}][(b+c)^{2}-(a-d)^{2}]-16abcd\cos^{2}\frac{A+C}{2}\\
+&=(a+b-c+d)(a-b+c+d)(a+b+c-d)(-a+b+c+d)\\
+&\quad-16abcd\cos^{2}\frac{A+C}{2}\\
+&=16\left[(P-a)(P-b)(P-c)(P-d)-abcd\cos^{2}\frac{A+C}{2}\right].
+\end{aligned} \]
+
+6. (1) $\because\ \dfrac{1}{2}ax\sin B=\dfrac{1}{2}ax'\sin C$。
+\[ \begin{aligned}
+\therefore\quad x&=x'\Leftrightarrow\sin B=\sin C\\
+&\Leftrightarrow B=C\ \text{或}\ B+C=\pi.
+\end{aligned} \]
+
+(2) 令高为 $h$，$\dfrac{1}{2}MP\cdot h=\triangle APB=\triangle DQC=\dfrac{1}{2}QN\cdot h$。
+
+\zxswfig{0.36}{tikz/dig_p138_001}{(第6题)}
+
+7. 令圆心 $O$，半径为 $r$，注意 $AOB+COD=\pi$。
+
+则 $\dfrac{OA\cdot OB}{OC\cdot OD}=\dfrac{\dfrac{1}{2}OA\cdot OB\sin AOB}{\dfrac{1}{2}OC\cdot OD\sin COD}=\dfrac{\triangle AOB}{\triangle COD}=\dfrac{\dfrac{1}{2}ar}{\dfrac{1}{2}cr}=\dfrac{a}{c}$。
+
+$OA\sin\dfrac{A}{2}\cdot OB\sin\dfrac{B}{2}=r^{2}=OC\sin\dfrac{C}{2}\cdot OD\sin\dfrac{D}{2}$
+
+$\therefore\ \dfrac{\sin\dfrac{A}{2}\sin\dfrac{B}{2}}{\sin\dfrac{C}{2}\sin\dfrac{D}{2}}=\dfrac{OC\cdot OD}{OA\cdot OB}=\dfrac{c}{a}=\dfrac{DC}{AB}$。
+
+\zxswfigpair{tikz/dig_p138_002}{(第7题)}{tikz/dig_p138_003}{(第8题)}
+
+8. 令 $2R=1$，$\text{右}=\dfrac{\dfrac{1}{2}(DA\cdot AB+BC\cdot CD)\sin A\sin B}{\dfrac{1}{2}(AB\cdot BC+CD\cdot DA)\sin A\sin B}$
+\[ =\frac{(\triangle DAB+\triangle BCD)\sin B}{(\triangle ABC+\triangle CDA)\sin A}=\frac{\sin B}{\sin A}=\frac{AC}{BD}. \]
+
+\zxswsub{练习题十解答}
+
+1. 可如图标 $\alpha$，$\beta$，$\dfrac{c}{2}$。
+
+\[ \frac{AG}{\sin\beta}=\frac{c}{\sin\alpha}=\frac{2\cdot\dfrac{c}{2}}{\sin\alpha}=\frac{2GD}{\sin\beta}. \]
+
+\zxswfigpair{tikz/dig_p139_001}{（第1题）}{tikz/dig_p139_002}{（第2题）}
+
+2. $\triangle BEF$ 中 $\dfrac{EF}{\cos A}=\dfrac{BE}{\sin C}=a$。
+
+3. $2R'=\dfrac{DE}{\sin 2C}=\dfrac{c\cos C}{\sin 2C}=\dfrac{c}{2\sin C}=R$。
+
+4. 用第 2 题图，$R''=\dfrac{a}{2\sin(\pi-A)}=\dfrac{a}{2\sin A}=R$。
+
+5. $\dfrac{a}{AH}=\dfrac{2R\sin A}{2R''\sin\left(\dfrac{\pi}{2}-A\right)}=\tg A$。
+
+6. $DA'=BD\ctg C=c\cos B\ctg C=\dfrac{c}{\sin C}\cos B\cos C$
+\[ =\frac{a}{\sin A}\cos B\cos C,\quad \therefore\ \frac{a}{DA'}=\frac{\sin(B+C)}{\cos B\cos C}=\tg B+\tg C. \]
+
+7. (1)
+\begin{align*}
+\frac{AB}{AE}&=\frac{\sin\left(\dfrac{A}{2}+B\right)}{\sin B}
+=\frac{\sin\left(\dfrac{A}{2}+E'\right)}{\sin E'}=\frac{AE'}{AC}.\\
+\frac{AB}{AF}&=\frac{\sin\left(\dfrac{\pi-A}{2}-B\right)}{\sin B}
+=\frac{\sin\left(\dfrac{\pi-A}{2}-F'\right)}{\sin F'}=\frac{AF'}{AC}.
+\end{align*}
+
+(2) 右 $=AE\dfrac{\sin E}{\sin B}\cdot AE\dfrac{\sin E}{\sin C}-AE\dfrac{\sin\dfrac{A}{2}}{\sin B}\cdot AE\dfrac{\sin\dfrac{A}{2}}{\sin C}$
+\begin{align*}
+&=AE^{2}\frac{\sin^{2}E-\sin^{2}\dfrac{A}{2}}{\sin B\sin C}
+=AE^{2}\frac{\sin\left(E+\dfrac{A}{2}\right)\sin\left(E-\dfrac{A}{2}\right)}{\sin B\sin C}\\
+&=\text{左}.
+\end{align*}
+
+\zxswfig{0.38}{tikz/dig_p140_001}{（第7题）}
+
+(3) $\dfrac{\text{右}}{\text{左}}$
+\begin{align*}
+&=\frac{\sin^{2}\dfrac{\pi-A}{2}-\sin^{2}F}{\sin B\sin C}
+=\frac{\sin\left(\dfrac{\pi-A}{2}+F\right)\sin\left(\dfrac{\pi-A}{2}-F\right)}{\sin B\sin C}\\
+&=1.
+\end{align*}
+
+8. (1) $\dfrac{BE}{BM}=\dfrac{\sin M}{\sin\dfrac{A}{2}}=\dfrac{CF}{CM}$，$\therefore\ BE=CF=x$，
+\[ AB-x=AE=AF=x-AC,\quad x=\frac{1}{2}(AB+AC). \]
+
+(2) 不妨令 $AB>AC$。
+\[ \frac{BE}{BM}=\frac{\sin M}{\sin\dfrac{\pi-A}{2}}=\frac{CF}{CM},\quad \therefore\ BE=CF=y. \]
+
+\zxswfig{0.82}{tikz/dig_p140_002}{}
+
+\[ AB-y=AE=AF=AC+y,\quad y=\frac{1}{2}(AB-AC). \]
+
+9. $\dfrac{BG}{DF}=\dfrac{BE\sec\dfrac{B}{2}}{AE\sin\dfrac{A}{2}}=\dfrac{\sin A\sec\dfrac{B}{2}}{\sin\dfrac{B}{2}\sin\dfrac{A}{2}}=\dfrac{2\cos\dfrac{A}{2}}{\sin\dfrac{B}{2}\cos\dfrac{B}{2}}=\dfrac{4\cos\dfrac{A}{2}}{\sin B}=4$。
+
+\zxswfigpair{tikz/dig_p141_001}{（第9题）}{tikz/dig_p141_002}{（第10题）}
+
+10. $\because\ \dfrac{DF}{BD}=\dfrac{\sin B}{\sin F}=\dfrac{\sin C}{\sin F}=\dfrac{EF}{CE}$。
+\[ \therefore\ DF=EF\Longleftrightarrow BD=CE. \]
+
+11. $\dfrac{CE}{\sin\dfrac{A}{2}}=\dfrac{a}{\sin\left(\dfrac{A}{2}+C\right)}=\dfrac{a}{\sin\left(\dfrac{A}{2}+B\right)}=\dfrac{BF}{\sin\dfrac{A}{2}}$。
+
+\zxswfigpair{tikz/dig_p141_003}{（第11题）}{tikz/dig_p141_004}{（第12题）}
+
+12. 右 $=\dfrac{1}{2}BF\cdot FD\sin A\cdot\dfrac{1}{2}CE\cdot ED\sin A$
+\begin{align*}
+&=\frac{1}{2}FD\cdot DE\sin A\cdot\frac{1}{2}BF\cdot CE\sin A\\
+&=\triangle AEF\cdot\frac{1}{2}\frac{DF}{\sin B}\sin C\cdot\frac{DE}{\sin C}\sin B\cdot\sin A=\triangle AEF^{2}.
+\end{align*}
+
+13. $\dfrac{FD}{FC}=\dfrac{FA}{FC}=\dfrac{\sin(B+F)}{\sin B}=\dfrac{FB}{FA}=\dfrac{FB}{FD}$。
+
+\zxswfigpair{tikz/dig_p142_001}{（第13题）}{tikz/dig_p142_002}{（第14题）}
+
+14. $\dfrac{FB}{BD}=\dfrac{\sin D}{\sin F}$，\quad ① \qquad $\dfrac{DC}{EC}=\dfrac{\sin E}{\sin D}$，\quad ②
+
+①$\times$②：$\dfrac{FB}{EC}=\dfrac{\sin E}{\sin F}=\dfrac{AF}{AE}$。
+
+15. $\dfrac{\text{左}}{\text{右}}=\dfrac{\sin x}{\sin B}\cdot\dfrac{\sin y'}{\sin B'}+\dfrac{\sin y}{\sin B}\cdot\dfrac{\sin x'}{\sin B'}$
+\begin{align*}
+&=\frac{\cos(x-y')-\cos(x+y')+\cos(x'-y)-\cos(x'+y)}{2\sin B\sin B'}\\
+&=\frac{\cos(x-y')+\cos(x'-y)}{2\sin B\sin B'}
+=\frac{\cos\dfrac{x+x'-y-y'}{2}\cos\dfrac{x+y-x'-y'}{2}}{\sin B\sin B'}\\
+&=\frac{\cos\dfrac{B'-(\pi-B')}{2}\cos\dfrac{\pi-B-B'}{2}}{\sin B\sin B'}=1.
+\end{align*}
+
+\zxswfig{0.82}{tikz/dig_p142_003}{}
+
+16. $2DM=2\left(\dfrac{a}{2}-BD\right)=a-2c\cos B=2R(\sin A-2\sin C\cos B)$
+\begin{align*}
+&=2R[\sin A-\sin(B+C)+\sin(B-C)]\\
+&=2R\sin(B-C)=2R\sin C=c.
+\end{align*}
+
+17. $\dfrac{EC}{CD}=\dfrac{\sin\dfrac{\pi}{4}}{\sin\left(B+\dfrac{\pi}{4}\right)}=\dfrac{\sin\dfrac{\pi}{4}}{\sin\left(A+\dfrac{\pi}{4}\right)}=\dfrac{CF}{CD}$。
+
+\zxswfig{0.84}{tikz/dig_p143_002}{}
+
+18. $CF:\sin\alpha=CE:\sin\left(\alpha+\dfrac{\pi}{3}\right)=CD:\sin\left(\alpha+\dfrac{\pi}{3}\right)=CG:\sin\alpha$。
+\[ \therefore\ CF=CG,\quad \text{又}\quad \angle GCF=\frac{\pi}{3}\ \text{得证。} \]
+
+19. 在 $\triangle BMD$ 中 $BM=\dfrac{2a\sin D}{\sin\left(\dfrac{\pi}{3}+D\right)}=\dfrac{4a\tg D}{\sqrt{3}+\tg D}$，
+
+在 $\triangle CND$ 中 $CN=\dfrac{a\sin D}{\sin\left(\dfrac{2\pi}{3}+D\right)}=\dfrac{2a\tg D}{\sqrt{3}-\tg D}$。
+
+\zxswfig{0.80}{tikz/dig_p143_001}{（第19题）\qquad\qquad（第20题）}
+
+20. $\triangle ABE$ 中 $\dfrac{1}{\sin\left(\dfrac{\pi}{4}-\alpha\right)}=\dfrac{\sqrt{2}}{\sin\dfrac{3\pi}{4}}$，$\sin\left(\dfrac{\pi}{4}-\alpha\right)=\dfrac{1}{2}$。
+
+\[ \frac{\pi}{4}-\alpha=\frac{\pi}{6},\quad \alpha=\frac{\pi}{12}.\quad \angle DFE=\frac{\pi}{2}-\frac{\pi}{12}=\frac{5\pi}{12}. \]
+\[ \angle DBE=\frac{\pi}{4}-\frac{\pi}{12}=\frac{\pi}{6},\quad \angle DEB=\frac{1}{2}\cdot\frac{5\pi}{6}=\frac{5\pi}{12}. \]
+
+21. 左 $=\left[\sin\left(\dfrac{\pi}{2}+\alpha\right)-\sin\alpha\right]:\left[\sin\left(\dfrac{\pi}{2}+\beta\right)-\sin\beta\right]$
+\[ :\left[\sin\left(\dfrac{\pi}{2}+\alpha\right)+\sin\alpha\right]:\left[\sin\left(\dfrac{\pi}{2}+\beta\right)+\sin\beta\right] \]
+\begin{align*}
+&=\cos\left(\frac{\pi}{4}+\alpha\right):\cos\left(\frac{\pi}{4}+\beta\right):\sin\left(\frac{\pi}{4}+\alpha\right):\sin\left(\frac{\pi}{4}+\beta\right)\\
+&=\sin\beta:\sin\alpha:\sin\left(\frac{\pi}{4}+\alpha\right):\sin\left(\frac{\pi}{4}+\beta\right)=\text{右}.
+\end{align*}
+
+\zxswfig{0.78}{tikz/dig_p144_001}{（第21题）\qquad\qquad（第22题）}
+
+22. 右 $=\sin\left(\dfrac{2\pi}{3}+\alpha\right)+\sin\beta+\sin\alpha+\sin\left(\dfrac{2\pi}{3}+\beta\right)$
+\begin{align*}
+&=2\sin\left(\frac{\pi}{3}+\alpha\right)\cos\frac{\pi}{3}+2\sin\left(\frac{\pi}{3}+\beta\right)\cos\frac{\pi}{3}\\
+&=\sin\left(\alpha+\frac{\pi}{3}\right)+\sin\left(\beta+\frac{\pi}{3}\right)=\text{左}.
+\end{align*}
+
+23. 令 $2R=1$。在正 $ABCDEFG$ 中，考察 $\triangle ACD$：
+\[ AD=x=\sin\frac{4\pi}{7},\quad AC=y=\sin\frac{2\pi}{7},\quad CD=a=\sin\frac{\pi}{7}. \]
+由二、2 的例 1 得证。
+
+24. 令 $2R=1$。$x-y=\sin\dfrac{4\pi}{9}-\sin\dfrac{2\pi}{9}=2\sin\dfrac{\pi}{9}\cos\dfrac{\pi}{3}=\sin\dfrac{\pi}{9}=a$。
+
+25. $\dfrac{AB}{\sin\alpha}=\dfrac{AC}{\sin B}=\dfrac{AC}{\sin D}=\dfrac{AD}{\sin\alpha'}$，
+\[ \therefore\ \sin\alpha=\sin\alpha',\quad \alpha+\alpha'<\pi,\quad \therefore\ \alpha=\alpha'. \]
+\[ \therefore\ \frac{BC}{\sin(\alpha+B)}=\frac{AC}{\sin B}=\frac{AC}{\sin D}=\frac{DC}{\sin(\alpha'+D)},\quad \therefore\ BC=DC. \]
+
+\zxswfig{0.78}{tikz/dig_p145_001}{}
+
+26. 右 $=\dfrac{AB\sin\beta}{\sin(\alpha+\beta)}\cdot AB\cos\alpha+\dfrac{AB\sin\alpha}{\sin(\alpha+\beta)}\cdot AB\cos\beta=AB^{2}$。
+
+27. 左 $=AP\sin A+CP\sin C=AC\sin A=2R\sin A\sin B$
+\[ =BD\sin B=BP\sin B+DP\sin D=\text{右}. \]
+
+28. $\dfrac{EF}{FA}=\dfrac{\sin A}{\sin B}=\dfrac{FD}{EF}$。$\therefore\ EF^{2}=FA\cdot FD=FG^{2}$。
+
+\zxswfig{0.72}{tikz/dig_p145_002}{（第28题）}
+
+29. $\dfrac{DF}{BF}=\dfrac{\sin\angle DBC}{\sin\angle DAB}=\dfrac{CD}{BC}=\dfrac{AC}{BC}=\sin\angle ABC=\dfrac{EF}{BF}$。
+
+30. $\dfrac{\cos(\alpha+\beta)}{\cos\beta}=\dfrac{\sin\angle ACB}{\sin\angle ABC}=\dfrac{AB}{AC}=\dfrac{2r'\cos\beta}{2r\cos(\alpha+\beta)}$，
+
+\zxswfig{0.78}{tikz/dig_p146_001}{}
+
+\[ \therefore\ \frac{\cos(\alpha+\beta)}{\cos\beta}=\sqrt{\frac{r'}{r}}.\quad \therefore\ 2R=\frac{AC}{\sin\angle ABC} \]
+\[ =\frac{AC}{\cos\beta}=\frac{2r\cos(\alpha+\beta)}{\cos\beta}=2r\sqrt{\frac{r'}{r}}=2\sqrt{rr'}. \]
+
+\zxswsub{练习题十一解答}
+
+1. 考察 $\triangle CAA'$，$\triangle CBB'$，$\triangle ABB'$，$\triangle ACC'$。
+\begin{align*}
+AA'^{2}&=a^{2}+b^{2}-2ab\cos\left(\frac{\pi}{3}+C\right)=BB'^{2}\\
+&=b^{2}+c^{2}-2bc\cos\left(\frac{\pi}{3}+A\right)=CC'^{2}.
+\end{align*}
+考察 $\triangle AQR$，$QR^{2}=\left(\dfrac{b}{\sqrt{3}}\right)^{2}+\left(\dfrac{c}{\sqrt{3}}\right)^{2}-2\dfrac{b}{\sqrt{3}}\cdot\dfrac{c}{\sqrt{3}}$
+\[ \times\cos\left(\frac{\pi}{3}+A\right)=\frac{1}{3}\left(\frac{a^{2}+b^{2}+c^{2}}{2}+2\sqrt{3}\triangle\right)=RP^{2}=PQ^{2}. \]
+
+2. 
+\[ PB^{2}+PA^{2}-2PB\cdot PA\cos P=c^{2},\qquad ① \]
+\[ PC^{2}+PA^{2}+2PC\cdot PA\cos P=b^{2},\qquad ② \]
+①$\cdot PC+$②$\cdot PB$ 得证。
+
+3. 左 $=\left(\dfrac{c}{2\triangle}\right)^{2}=\dfrac{a^{2}+b^{2}-2ab\cos C}{4\triangle^{2}}$
+\[ =\left(\frac{a}{2\triangle}\right)^{2}+\left(\frac{b}{2\triangle}\right)^{2}-2\frac{a}{2\triangle}\cdot\frac{b}{2\triangle}\cos C=\text{右}. \]
+
+4. 
+\begin{align*}
+AC^{2}&=AB^{2}+BC^{2}\\
+&\quad +2AB\cdot BC\cos A, &&①\\
+BD^{2}&=AB^{2}+AD^{2}\\
+&\quad -2AB\cdot AD\cos A, &&②\\
+AC^{2}&=AD^{2}+DC^{2}\\
+&\quad +2AD\cdot DC\cos C, &&③
+\end{align*}
+\[ BD^{2}=BC^{2}+CD^{2}-2BC\cdot CD\cos C,\qquad ④ \]
+$AD\times$① $+BC\times$② $+BC\times$③ $+AD\times$④：约去 $AD+BC$ 得证。
+
+\zxswfig{0.36}{tikz/dig_p147_001}{}
+
+5. $FH^{2}=b^{2}+c^{2}+2bc\cos A=2b^{2}+2c^{2}-a^{2}=4m_{a}^{2}$。
+
+\zxswsub{练习题十二解答}
+
+1. $\because\ \sin\alpha+\cos\alpha\geqslant 1$。
+\[ \therefore\ (\cos\alpha-1)^{2}+(1-\sin\alpha)^{2}=\cdots=3-2(\cos\alpha+\sin\alpha)\leqslant 1. \]
+由例 1，方程有虚根。$\because$ 虚根成对，$\therefore$ 有唯一实根。
+
+2. 令 $x=\tg A$，$y=\tg B$，$z=\tg C$。有 $\tg A+\tg B+\tg C=\tg A\tg B\tg C$，$\therefore\ A+B+C=k\pi$（练习题一，5），$\therefore\ 3A+3B+3C=n\pi$，$\therefore\ \tg 3A+\tg 3B+\tg 3C=\tg 3A\cdot\tg 3B\tg 3C$（练习题一，5），把 $\tg 3A=\dfrac{3x-x^{3}}{1-3x^{2}}\cdots$ 代入得证。
+
+3. 当 $ac\geqslant 0$，则 $\dfrac{4ac}{b^{2}}\leqslant 1$，可令 $x=-\dfrac{b}{2a}\left(1-\sqrt{1-\sin^{2}\theta}\right)$
+\[ =-\frac{b}{2a}(1-\cos\theta)=-\frac{b}{a}\sin^{2}\frac{\theta}{2}. \]
+当 $ac<0$，可令 $x=-\dfrac{b}{2a}\left(1-\sqrt{1+\tg^{2}\theta}\right)=-\dfrac{b}{2a}(1-\sec\theta)$
+
+\[ =\frac{b}{2a}\cdot\frac{1-\cos\theta}{\cos\theta}=\frac{b\sin^{2}\dfrac{\theta}{2}}{a\cos\theta}. \]
+
+4. 可令 $x=r\cos\alpha$，$y=r\sin\alpha$。左 $=r^{2}|a\cos 2\alpha+b\sin 2\alpha|$
+\[ =r^{2}\sqrt{a^{2}+b^{2}}|\cos(2\alpha-\beta)|\leqslant r^{2}\sqrt{a^{2}+b^{2}}=\text{右}. \]
+
+5. 可令 $a=r\cos\alpha$，$b=r\sin\alpha$，$x=R\cos\beta$，$y=R\sin\beta$，
+\[ \text{右}=R^{2}r^{2}\cos^{2}(\alpha-\beta)\leqslant R^{2}r^{2}=\text{左}. \]
+
+6. 当 $n=2$，$\ctg^{2}\dfrac{\pi}{5}$，$\ctg^{2}\dfrac{2\pi}{5}$ 是 $x^{2}-2x+\dfrac{1}{5}=0$ 的根。\[
+\begin{aligned}
+\therefore\ \ctg^{2}\frac{\pi}{5}+\ctg^{2}\frac{2\pi}{5} & =2,\quad \ctg\frac{\pi}{5}\ctg\frac{2\pi}{5}=\frac{1}{\sqrt{5}}.\\\tg\frac{\pi}{5}\tg\frac{2\pi}{5} & =\sqrt{5},\quad \ctg^{2}\frac{\pi}{5}=1+\frac{2}{\sqrt{5}},\quad \ctg^{2}\frac{2\pi}{5}=1-\frac{2}{\sqrt{5}}.\\\csc^{2}\frac{\pi}{5}+\csc^{2}\frac{2\pi}{5} & =4.
+\end{aligned}
+\]当 $n=3$，$\ctg^{2}\dfrac{\pi}{7}$，$\ctg^{2}\dfrac{2\pi}{7}$，$\ctg^{2}\dfrac{3\pi}{7}$ 是 $x^{3}-5x^{2}+3x-\dfrac{1}{7}=0$ 的根。$\tg^{2}\dfrac{\pi}{7}$，$\tg^{2}\dfrac{2\pi}{7}$，$\tg^{2}\dfrac{3\pi}{7}$ 是 $y^{3}-21y^{2}+35y-7=0$ 的根（令 $\dfrac{1}{y}=x$）。\[
+\begin{aligned}
+\therefore\ \ctg^{2}\frac{\pi}{7}+\ctg^{2}\frac{2\pi}{7}+\ctg^{2}\frac{3\pi}{7} & =5,\quad \ctg\frac{\pi}{7}\ctg\frac{2\pi}{7}\ctg\frac{3\pi}{7}=\frac{1}{\sqrt{7}},\\\tg^{2}\frac{\pi}{7}+\tg^{2}\frac{2\pi}{7}+\tg^{2}\frac{3\pi}{7} & =21,\quad \tg\frac{\pi}{7}\tg\frac{2\pi}{7}\tg\frac{3\pi}{7}=\sqrt{7}.\\\csc^{2}\frac{\pi}{7}+\csc^{2}\frac{2\pi}{7}+\csc^{2}\frac{3\pi}{7} & =8,\\\sec^{2}\frac{\pi}{7}+\sec^{2}\frac{2\pi}{7}+\sec^{2}\frac{3\pi}{7} & =24,\ \cdots.
+\end{aligned}
+\]\zxswsub{练习题十三解答}
+
+1. (1) 令 $BC$ 中点 $D$，在 $\triangle AOD$ 中，$AO=R$，$OD=\sqrt{R^{2}-\dfrac{a^{2}}{4}}$，
+\[ AD=\sqrt{\frac{b^{2}}{2}+\frac{c^{2}}{2}-\frac{a^{2}}{4}},\quad AG=\frac{2}{3}AD,\quad GD=\frac{1}{3}AD, \]
+由三、5、例 6 算得。
+
+(6) 令 $BC$ 中点 $D$，$AG=2GD$（练习题十，1）
+
+\[ AH=a\ctg A\ (\text{练习题十，5})=2R\cos A=2DO. \]
+\[ \angle HAG=\angle GDO=\alpha. \]
+\begin{align*}
+HG^{2}&=AG^{2}+AH^{2}-2AG\cdot AH\cos\alpha=4(GD^{2}+DO^{2}-2GD\\
+&\quad \times DO\cos\alpha)=4GO^{2}.
+\end{align*}
+\[ \therefore\ HG=2GO. \]
+\[ \therefore\ \cos\angle AGH=\cdots=\cos\angle DGO, \]
+\[ \therefore\ \angle AGH=\angle DGO. \]
+即有 Euler 线 $OGH$。
+
+\zxswfig{0.50}{tikz/dig_p149_001}{}
+
+(2) 由(6)之证，$OH=3GO$。
+
+(3) 由(6)之证，$GH=2GO$。
+
+(4) 令 $BC$ 中点 $D$，在 $\triangle AID$ 中，$AI^{2}=r^{2}+(s-a)^{2}$，
+\[ DI^{2}=r^{2}+\left(\frac{c-b}{2}\right)^{2},\quad AD^{2}=\frac{b^{2}}{2}+\frac{c^{2}}{2}-\frac{a^{2}}{4}, \]
+$AG=\dfrac{2}{3}AD$，$GD=\dfrac{1}{3}AD$，由三、5、例 6 算得。
+
+(5) 在 $\triangle AHI$ 中，$AH=2R\cos A$，
+\[ AI=\frac{r}{\sin\dfrac{A}{2}}=4R\sin\frac{B}{2}\sin\frac{C}{2}.\quad (\text{练习题四，9}) \]
+$\angle HAI=\dfrac{A}{2}-\left(\dfrac{\pi}{2}-C\right)=\dfrac{C-B}{2}$。
+\begin{align*}
+HI^{2}&=4R^{2}\cos^{2}A+16R^{2}\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}\\
+&\quad -16R^{2}\sin\frac{B}{2}\sin\frac{C}{2}\cos A\cos\frac{C-B}{2}\\
+&=4R^{2}\left[\cos^{2}A+4\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}\right.\\
+&\quad \left.-4\cos A\sin\frac{B}{2}\sin\frac{C}{2}\left(\cos\frac{B}{2}\cos\frac{C}{2}+\sin\frac{B}{2}\sin\frac{C}{2}\right)\right]\\
+&=4R^{2}\left[\cos^{2}A+4\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}(1-\cos A)-\cos A\sin B\sin C\right]\\
+&=4R^{2}\left\{8\sin^{2}\frac{A}{2}\sin^{2}\frac{B}{2}\sin^{2}\frac{C}{2}-\cos A[\cos(B+C)+\sin B\sin C]\right\}\\
+&=2r^{2}-4R^{2}\cos A\cos B\cos C\quad (\text{练习题四，9})\\
+&=\text{右}\quad (\text{练习题三，4}).
+\end{align*}
+
+(7) 在 $\triangle OAP_{A}$ 中，$OA=R$，$\angle OAP_{A}=\dfrac{|B-C|}{2}$。
+\[ AP_{A}=\frac{s}{\cos\dfrac{A}{2}}=4R\cos\frac{B}{2}\cos\frac{C}{2}\quad (\text{练习题四，8}) \]
+\begin{align*}
+PO^{2}&=R^{2}+16R^{2}\cos^{2}\frac{B}{2}\cos^{2}\frac{C}{2}-8R^{2}\cos\frac{B}{2}\cos\frac{C}{2}\cos\frac{B-C}{2}\\
+&=R^{2}+8R^{2}\cos\frac{B}{2}\cos\frac{C}{2}\left(2\cos\frac{B}{2}\cos\frac{C}{2}-\cos\frac{B-C}{2}\right)\\
+&=R^{2}+8R^{2}\cos\frac{B}{2}\cos\frac{C}{2}\left(\cos\frac{B+C}{2}+\cos\frac{B-C}{2}-\cos\frac{B-C}{2}\right)\\
+&=R^{2}+8R^{2}\cos\frac{B}{2}\cos\frac{C}{2}\sin\frac{A}{2}\\
+&=R^{2}+2Rs\tg\frac{A}{2}\quad (\text{练习题四，8})\quad =R^{2}+2Rr_{a}.
+\end{align*}
+
+(8) $IP_{A}=\dfrac{IB}{\cos\dfrac{A+B}{2}}=\dfrac{c\sin\dfrac{A}{2}}{\sin\dfrac{A+B}{2}\cos\dfrac{A+B}{2}}$
+\[ =\frac{2c\sin\dfrac{A}{2}}{\sin C}=\frac{2a}{\sin A}\sin\frac{A}{2}=\frac{a}{\cos\dfrac{A}{2}}. \]
+
+(9) $P_{B}P_{C}=P_{B}A+AP_{C}=\dfrac{r_{b}}{\sin\dfrac{\pi-A}{2}}+\dfrac{r_{c}}{\sin\dfrac{\pi-A}{2}}=\dfrac{r_{b}+r_{c}}{\cos\dfrac{A}{2}}$
+\begin{align*}
+&=\frac{s\left(\tg\dfrac{B}{2}+\tg\dfrac{C}{2}\right)}{\cos\dfrac{A}{2}}
+=\frac{s}{\cos\dfrac{B}{2}\cos\dfrac{C}{2}}=4R\cos\frac{A}{2}\\
+&\quad (\text{练习题四，8})\qquad =\frac{a}{\sin\dfrac{A}{2}}.
+\end{align*}
+
+(10) $\triangle P_{A}P_{B}P_{C}=\triangle ABC+\triangle P_{A}BC+\triangle P_{B}CA+\triangle P_{C}AB$
+\begin{align*}
+&=\triangle+\frac{1}{2}ar_{a}+\frac{1}{2}br_{b}+\frac{1}{2}cr_{c}
+=\triangle+\frac{1}{2}a\frac{\triangle}{s-a}\\
+&\quad +\frac{1}{2}b\frac{\triangle}{s-b}+\frac{1}{2}c\frac{\triangle}{s-c}.\quad (\text{练习题四，1(9)})
+\end{align*}
+
+(11) 左 $=\dfrac{r}{\sin\dfrac{A}{2}}\cdot\dfrac{r}{\sin\dfrac{B}{2}}\cdot\dfrac{r}{\sin\dfrac{C}{2}}=\text{右}$。（练习题四，9）
+
+(12) 右 $=2R\cos A+2R\cos B+2R\cos C$。（练习题四，9(3)）
+\[ =a\ctg A+b\ctg B+c\ctg C=\text{左}.\quad (\text{练习题十，5}) \]
+
+(13) $HA^{2}=a^{2}\ctg^{2}A$（练习题十，5）
+\[ =a^{2}\left(\frac{1}{\sin^{2}A}-1\right)=4R^{2}-a^{2}. \]
+
+(14) $HA^{2}+a^{2}=(2R\cos A)^{2}+(2R\sin A)^{2}=4R^{2}$。（练习题十，5）
+
+(15) 令中线 $AD$、$BE$、$CF$。由三、5、例 6，
+\begin{align*}
+PD^{2}&=\frac{1}{2}PB^{2}+\frac{1}{2}PC^{2}-\frac{1}{4}a^{2}, &&①\\
+PE^{2}&=\frac{1}{2}PC^{2}+\frac{1}{2}PA^{2}-\frac{1}{4}b^{2}, &&②
+\end{align*}
+
+\zxswfig{0.46}{tikz/dig_p151_001}{}
+
+\begin{align*}
+PF^{2}&=\frac{1}{2}PA^{2}+\frac{1}{2}PB^{2}-\frac{1}{4}c^{2}, &&③\\
+PG^{2}&=\frac{1}{3}PA^{2}+\frac{2}{3}PD^{2}-\frac{2}{9}AD^{2}, &&④\\
+PG^{2}&=\frac{1}{3}PB^{2}+\frac{2}{3}PE^{2}-\frac{2}{9}BE^{2}, &&⑤\\
+PG^{2}&=\frac{1}{3}PC^{2}+\frac{2}{3}PF^{2}-\frac{2}{9}CF^{2}, &&⑥
+\end{align*}
+\[ \frac{2}{3}(①+②+③)+④+⑤+⑥: \]
+
+\[ PA^{2}+PB^{2}+PC^{2}=\frac{2}{9}(AD^{2}+BE^{2}+CF^{2}) \]
+\begin{align*}
+&\quad +\frac{1}{6}(a^{2}+b^{2}+c^{2})+3PG^{2}
+=\frac{2}{9}(AD^{2}+BE^{2}+CF^{2})\\
+&\quad +\frac{1}{6}\times\frac{4}{3}(AD^{2}+BE^{2}+CF^{2})+3PG^{2}\\
+&=\frac{4}{9}(AD^{2}+BE^{2}+CF^{2})+3PG^{2}=\text{原式右}.\quad (\text{练习题十，1})
+\end{align*}
+
+2. (1) $AH\cdot HD=AH\cdot BH\cos C=4R^{2}\cos A\cos B\cos C$\mbox{（练习题十，5）}
+\[ =4R^{2}\left(\frac{\sin^{2}A+\sin^{2}B+\sin^{2}C}{2}-1\right).\quad (\text{练习题三，4}) \]
+
+(2) $\triangle AEF=\dfrac{EF^{2}\sin B\sin C}{2\sin A}$（练习题四，1(4)）
+\[ =\frac{a^{2}\sin B\sin C}{2\sin A}\cos^{2}A\quad (\text{练习题十，2}) \]
+\[ =\text{右}.\quad (\text{练习题四，1(4)}) \]
+
+(3) 左 $=a\cos A+b\cos B+c\cos C$（练习题十，2）
+\[ =\frac{1}{2R}(a^{2}\ctg A+b^{2}\ctg B+c^{2}\ctg C)=\frac{2\triangle}{R} \]
+（练习题四，1之(13)）\qquad $=\dfrac{ab\sin C}{R}=\dfrac{abc}{2R^{2}}$。
+
+3. 左 $=2(\tg A+\tg B+\tg C)$（练习题十，6）$=$ 右。
+
+4. (1) 左 $\Longleftrightarrow\cos A=\dfrac{r}{R}\Longleftrightarrow$ 右（练习题四，9(3)）；
+
+(2) 左 $\Longleftrightarrow h_{b}=3r\Longleftrightarrow$ 右（练习题六，8(8)）。
+
+5. 左 $=\tg\angle ACP\ctg\angle BDC=\dfrac{AD}{AC}\cdot\dfrac{BD}{BC}$
+\[ =\frac{AD}{BC}\cdot\frac{BD}{AC}=\frac{PD}{PB}\cdot\frac{PB}{PC}=\frac{PD}{PC}=\text{右}. \]
+
+\zxswfigpair{tikz/dig_p152_001}{}{tikz/dig_p152_002}{}
+
+6. $IP\cdot IQ=(R+OI)(R-OI)$
+\[ =R^{2}-OI^{2}=R^{2}-R(R-2r)=2Rr\quad (\text{例3}) \]
+
+7. (1) 左 $=(2a+2b+2c)\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$（练习题四，9(1)）
+\[ =4s\cdot\frac{r}{2c}=\frac{2\triangle}{c}=\frac{ch_{c}}{c}=h_{c}. \]
+
+(2) $1=\dfrac{\triangle BDC}{\triangle ABC}+\dfrac{\triangle ADC}{\triangle ABC}=\dfrac{r_{1}^{2}}{r^{2}}+\dfrac{r_{2}^{2}}{r^{2}}=\dfrac{s_{1}^{2}}{s}+\dfrac{s_{2}^{2}}{s}$。\[
+\begin{aligned}
+\therefore\ r_{1}^{2}+r_{2}^{2} & =r^{2},\qquad ①\\s_{1}^{2}+s_{2}^{2} & =s^{2},\qquad ②\\r_{1}s_{1}+r_{2}s_{2} & =rs,\qquad ③
+\end{aligned}
+\]①$+$②$\pm 2$③ 得证。
+
+8. 令 $\angle AOP=\alpha$，
+\begin{align*}
+&(x-r)^{2}+(y-r)^{2}+(z-r)^{2}\\
+&\quad =r^{2}\cos^{2}\alpha+r^{2}\cos^{2}\left(\frac{\pi}{3}-\alpha\right)+r^{2}\cos^{2}\left(\frac{\pi}{3}+\alpha\right)\\
+&\quad =\frac{3}{2}r^{2}\quad (\text{练习题一，2(2)})
+\end{align*}
+\[ \therefore\ x^{2}+y^{2}+z^{2}=2(x+y+z)r-\frac{3}{2}r^{2}=2(R+r)r-\frac{3}{2}r^{2} \]
+\[ (\text{练习题九，3(1)})\qquad =\frac{9}{2}r^{2}=\frac{9}{2}\left(\frac{a}{2}\tg\frac{\pi}{6}\right)^{2}=\frac{3}{8}a^{2}. \]
+\[ 2(xy+yz+zx)=(x+y+z)^{2}-(x^{2}+y^{2}+z^{2}) \]
+\[ =(R+r)^{2}-\frac{3}{8}a^{2}=\left(\frac{\sqrt{3}}{2}a\right)^{2}-\frac{3}{8}a^{2}=\frac{3}{8}a^{2}. \]
+
+\zxswfig{0.45}{tikz/dig_p153_001}{}
+
+9. $AM=2MD=2DB$，
+\[ \tg\frac{2C}{3}=\frac{3c}{4h_{c}}=3\tg\frac{C}{3}, \]
+解之得 $C=\dfrac{\pi}{2}$，
+\[ \therefore\ B=\frac{\pi}{3},\quad A=\frac{\pi}{6}, \]
+
+\zxswfig{0.46}{tikz/dig_p153_002}{}
+
+$\therefore\ a:b:c=\sin A:\sin B:\sin C=1:\sqrt{3}:2$。
+
+10. $BF=\dfrac{\sin\alpha}{\sin\left(\alpha+\dfrac{\pi}{4}\right)}=\dfrac{\sqrt{2}\sin\alpha}{\sin\alpha+\cos\alpha}=\dfrac{2\sqrt{2}}{3}$，
+\[ \frac{AF}{AD}=\frac{\sin\alpha'}{\sin\left(\alpha'+\dfrac{\pi}{4}\right)}=\frac{\sqrt{2}\sin\alpha'}{\sin\alpha'+\cos\alpha'}=\frac{\sqrt{2}}{1+\ctg\alpha'}, \]
+\[ \therefore\ \ctg\alpha'=\frac{1}{2}=\ctg\alpha,\quad \therefore\ \alpha=\alpha'. \]
+
+\zxswfig{0.46}{tikz/dig_p154_001}{}
+
+11. (1) $\because\ \ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}=\ctg\dfrac{A}{2}\ctg\dfrac{B}{2}\ctg\dfrac{C}{2}$，
+（二、1 中例 1）$\therefore\ \text{左}\Longleftrightarrow r\left(\ctg\dfrac{A}{2}+\ctg\dfrac{B}{2}+\ctg\dfrac{C}{2}\right)$
+\[ =r^{3}\ctg\frac{A}{2}\ctg\frac{B}{2}\ctg\frac{C}{2}\Longleftrightarrow\text{右}. \]
+
+(2) $\triangle D'E'F'=2\cos D\cos E\cos F\,\triangle DEF$（三、3 中例 9）
+\begin{align*}
+&=2\cos\frac{B+C}{2}\cos\frac{C+A}{2}\cos\frac{A+B}{2}\triangle DEF\\
+&=2\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}\cdot\frac{r}{2R}\triangle ABC\quad (\text{三、3 中例 9})\\
+&=\frac{r}{4R^{2}}\triangle.\quad (\text{练习题四，9})
+\end{align*}
+
+(3) $AD\cdot DB=(b-r)(a-r)=ab-r(a+b-r)=ab-rs=\triangle$。
+
+12. 由三、5 中例 6，
+\begin{align*}
+&m_{a}^{2}+m_{b}^{2}+m_{c}^{2}=\frac{3}{4}(a^{2}+b^{2}+c^{2}), &&①\\
+&m_{a}^{4}+m_{b}^{4}+m_{c}^{4}=\frac{9}{16}(a^{4}+b^{4}+c^{4}), &&②
+\end{align*}
+①$^{2}-$②：
+\[ m_{a}^{2}m_{b}^{2}+m_{b}^{2}m_{c}^{2}+m_{c}^{2}m_{a}^{2}=\frac{9}{16}(a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2}), \qquad ③ \]
+
+$\triangle=\dfrac{1}{4}\sqrt{2(a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2})-a^{4}-b^{4}-c^{4}}$
+\begin{align*}
+&=\frac{1}{3}\sqrt{2(m_{a}^{2}m_{b}^{2}+m_{b}^{2}m_{c}^{2}+m_{c}^{2}m_{a}^{2})-m_{a}^{4}-m_{b}^{4}-m_{c}^{4}}
+=\frac{4}{3}\triangle'.
+\end{align*}
+
+13. 令 $2R=1$，则 $ah_{a}=ab\sin C=abc$，$x=\dfrac{a}{bc}$，$y=\dfrac{b}{ca}$，$z=\dfrac{c}{ab}$，
+\[ \triangle=\frac{abc}{4R}=\frac{abc}{2},\quad \triangle^{2}=\frac{a^{2}b^{2}c^{2}}{4}=\frac{1}{16}[2(a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2})-a^{4}-b^{4}-c^{4}], \]
+\[ x^{2}+y^{2}+z^{2}-2(xy+yz+zx)+4 \]
+\[ =\frac{a^{4}+b^{4}+c^{4}-2(a^{2}b^{2}+b^{2}c^{2}+c^{2}a^{2})}{a^{2}b^{2}c^{2}}+4=\frac{-4a^{2}b^{2}c^{2}}{a^{2}b^{2}c^{2}}+4=0. \]
+
+14. $EF=\dfrac{CE}{\sin\left(A+\dfrac{B}{2}\right)}\sin\dfrac{\pi}{4}=\dfrac{b\sin\dfrac{A}{2}}{\cos\dfrac{B}{2}}\sin\dfrac{C}{2}$
+\[ =4R\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}=r.\quad (\text{练习题四，9}) \]
+
+\zxswfig{1.0}{tikz/dig_p155_001}{}
+
+15. $\dfrac{PD^{2}}{PC^{2}}=\dfrac{\triangle PDM}{\triangle PCN}=\dfrac{\triangle PDN}{\triangle PCM}=\dfrac{\triangle MND}{\triangle MNC}=\dfrac{DM\cdot DN}{CM\cdot CN}$
+\[ =\frac{AD\sin A\cdot DB\sin B}{CD\sin A\cdot CD\sin B}=\frac{AD\cdot DB}{CD^{2}}=\frac{DE^{2}}{DC^{2}}. \]
+
+16. $AH=a\ctg A$（练习题十，5），高 $AD=\dfrac{a}{2}\ctg\dfrac{A}{2}$。
+\[ r=\frac{a}{2}\left(\frac{1}{2}\ctg\frac{A}{2}-\ctg A\right),\quad AO=\frac{a}{2}\left(\frac{1}{2}\ctg\frac{A}{2}+\ctg A\right). \]
+\[ \sin\frac{A}{2}=\frac{r}{AO}=\frac{\dfrac{1}{2}\ctg\dfrac{A}{2}-\ctg A}{\dfrac{1}{2}\ctg\dfrac{A}{2}+\ctg A}
+=\frac{\cos\dfrac{A}{2}\sin A-2\cos A\sin\dfrac{A}{2}}{\cos\dfrac{A}{2}\sin A+2\cos A\sin\dfrac{A}{2}} \]
+\[ =\frac{\cos^{2}\dfrac{A}{2}-\cos A}{\cos^{2}\dfrac{A}{2}+\cos A}\quad \left(\text{约去 }2\sin\frac{A}{2}\right) \]
+\[ =\frac{\cos^{2}\dfrac{A}{2}-\left(2\cos^{2}\dfrac{A}{2}-1\right)}{\cos^{2}\dfrac{A}{2}+\left(2\cos^{2}\dfrac{A}{2}-1\right)}
+=\frac{\sin^{2}\dfrac{A}{2}}{2-3\sin^{2}\dfrac{A}{2}}. \]
+\[ \therefore\ 3\sin^{2}\frac{A}{2}+\sin\frac{A}{2}-2=0,\quad \sin\frac{A}{2}=\frac{2}{3}.\quad A=2\arcsin\frac{2}{3}. \]
+
+\zxswfig{1.0}{tikz/dig_p156_001}{}
+
+17. 右 $\Longleftrightarrow\dfrac{BE+EA}{BC}=\dfrac{BE+EA}{2AB\cos B}$
+\begin{align*}
+&=\frac{\cos\left(\dfrac{A}{2}-\dfrac{B}{4}\right)}{2\sin\dfrac{3B}{4}\cos B}\quad (\text{模尔外德公式})
+=\frac{\sin\dfrac{5B}{4}}{2\sin\dfrac{3B}{4}\cos B}=1\\
+&\Longleftrightarrow\sin\frac{5B}{4}=\sin\frac{7B}{4}-\sin\frac{B}{4}
+\Longleftrightarrow\sin\frac{B}{4}=2\sin\frac{B}{4}\cos\frac{3B}{2}\\
+&\Longleftrightarrow\cos\frac{3B}{2}=\frac{1}{2}\Longleftrightarrow B=40^{\circ}\Longleftrightarrow A=100^{\circ}.
+\end{align*}
+
+18. $\tg\angle PBH=\dfrac{PH}{BH}=\dfrac{2PH\cdot HC}{2BH\cdot HC}=\dfrac{MH\cdot HC}{2MH^{2}}=\dfrac{HC}{2MH}=\dfrac{1}{2}\ctg C$
+\begin{align*}
+\tg\angle AHM&=\frac{\sin\angle AHM}{\cos\angle AHM}
+=\frac{AM}{AH}\sin\left(\frac{\pi}{2}+C\right)+\sin\angle AHC\\
+&=\frac{AM}{AH}\cos C+\frac{2AM}{AH}\sin C=\frac{1}{2}\ctg C
+\end{align*}
+\[ \therefore\ \tg\angle PBH=\tg\angle AHM.\quad \therefore\ \angle PBH=\angle AHM. \]
+
+\zxswfig{1.0}{tikz/dig_p157_001}{}
+
+19. (1) $PB+PC=\dfrac{PA}{\sin(\alpha+\beta)}\sin\beta+\dfrac{PA}{\sin(\alpha+\beta)}\sin(2\alpha+\beta)$
+\[ =PA\frac{2\sin(\alpha+\beta)\cos\alpha}{\sin(\alpha+\beta)}=2PA\cos\alpha. \]
+
+(2) $QB-QC=\dfrac{QA}{\sin(\alpha-\gamma)}\sin(\pi-2\alpha+\gamma)-\dfrac{QA}{\sin(\alpha-\gamma)}\sin\gamma$
+\[ =QA\frac{\sin(2\alpha-\gamma)-\sin\gamma}{\sin(\alpha-\gamma)}=2QA\cos\alpha. \]
+
+(3) 左 $=\dfrac{1}{2\cos B}=\text{右}$。
+
+20. $\dfrac{PD}{PO}-\dfrac{PC}{PO}=\dfrac{\sin\left(\dfrac{\pi}{4}+C\right)}{\sin C}-\dfrac{\sin\left(\dfrac{\pi}{4}-C\right)}{\sin C}$
+\[ =\frac{2\sin C\cos\dfrac{\pi}{4}}{\sin C}=\sqrt{2},\quad PD-PC=\sqrt{2}PO. \]
+\[ 2R^{2}=PC^{2}+PO^{2}+2PC\cdot PO\cos\frac{\pi}{4}+PD^{2}+PO^{2}-2PD\cdot PO\cos\frac{\pi}{4} \]
+\[ =PC^{2}+PD^{2}+2PO^{2}-\sqrt{2}PO(PD-PC)=PC^{2}+PD^{2}. \]
+
+\zxswfig{1.0}{tikz/dig_p157_002}{}
+
+21. 考察 $\triangle OPE$：$\left(b\cos A+r-\dfrac{c}{2}\right)^{2}+r^{2}=\left(\dfrac{c}{2}-r\right)^{2}$
+\[ b^{2}\cos^{2}A+2b\cos A\left(r-\frac{c}{2}\right)+r^{2}=0 \]
+\[ AE^{2}=(b\cos A+r)^{2}=bc\cos A=b^{2}. \]
+
+22. $1=\dfrac{AF}{FB}\cdot\dfrac{BC}{CD}\cdot\dfrac{DQ}{QA}$（梅尼劳思定理）$\therefore\ \dfrac{DQ}{QA}=\dfrac{1}{r(p+1)}$
+\begin{align*}
+\therefore\ \triangle AQC&=\frac{r(p+1)}{r(p+1)+1}\triangle ADC=\frac{r(p+1)}{r(p+1)+1}\\
+&\quad \times\frac{1}{p+1}\triangle ABC=\frac{r}{rp+r+1}\triangle ABC.
+\end{align*}
+\[ \frac{\triangle PQR}{\triangle ABC}=\frac{\triangle ABC-\triangle AQC-\triangle ARB-\triangle BPC}{\triangle ABC}=\text{右}. \]
+
+\zxswfig{1.0}{tikz/dig_p158_001}{}
+
+23. $\dfrac{xB}{xC}\cdot\dfrac{C'C}{C'O}\cdot\dfrac{B'O}{B'B}=1$，\quad ①（梅尼劳思定理）
+\[ \frac{yC}{yA}\cdot\frac{A'A}{A'O}\cdot\frac{C'O}{C'C}=1,\qquad ② \]
+\[ \frac{zA}{zB}\cdot\frac{B'B}{B'O}\cdot\frac{A'O}{A'A}=1,\qquad ③ \]
+①$\times$②$\times$③ 由梅尼劳思定理得证。
+
+24. (1) $\Longleftrightarrow 2b^{2}+2c^{2}-a^{2}=2b^{2}+2c^{2}-a'^{2}\Longleftrightarrow(2)$。
+\begin{align*}
+(1)&\Longleftrightarrow A=A'\Longleftrightarrow\frac{c}{\sin C}=\frac{b}{\sin B}=\frac{a}{\sin A}=\frac{a'}{\sin A'}=\frac{b}{\sin B'}\\
+&=\frac{c}{\sin C'}\Longleftrightarrow B=B',\ C=C'\Longleftrightarrow b\sin B=b\sin B',\\
+&\qquad c\sin C=c\sin C'\Longleftrightarrow(3).
+\end{align*}
+
+(1) $\Longleftrightarrow A=A'\Longleftrightarrow\dfrac{2bc}{b+c}\cos\dfrac{A}{2}=\dfrac{2bc}{b+c}\cos\dfrac{A'}{2}\Longleftrightarrow(4)$。
+
+(1) $\Longleftrightarrow A=A'\Longleftrightarrow B=B'$，$C=C'\Longleftrightarrow\dfrac{b}{\sin B}=\dfrac{b}{\sin B'}$，
+\[ \frac{c}{\sin C}=\frac{c}{\sin C'}\Longleftrightarrow(5). \]
+
+(1) $\Longleftrightarrow A=A'\Longleftrightarrow\dfrac{1}{2}bc\sin A=\dfrac{1}{2}bc\sin A'\Longleftrightarrow(6)$。
+
+25. $EG^{2}=EH^{2}+HG^{2}=(EA+AH)^{2}+(HD+DG)^{2}$
+\begin{align*}
+&=EA^{2}+DG^{2}+AH^{2}+HD^{2}+2EA\cdot AH+2HD\cdot DG\\
+&=AB^{2}+BC^{2}+2AB\cos\frac{\pi-A}{2}\cdot BC\cos\frac{\pi-A}{2}\\
+&\quad +2BC\cos\frac{\pi-D}{2}\cdot AB\cos\frac{\pi-D}{2}\\
+&=AB^{2}+BC^{2}+2AB\cdot BC\left(\sin^{2}\frac{A}{2}+\sin^{2}\frac{D}{2}\right)=(AB+BC)^{2}.
+\end{align*}
+
+\zxswfig{1.0}{tikz/dig_p159_001}{}
+
+26. 设 $\angle FPA=\gamma$，$\angle EPD=\delta$。则
+\[ \frac{PF^{2}+PO^{2}-R^{2}}{PE^{2}+PO^{2}-R^{2}}=\frac{OF^{2}-R^{2}}{OE^{2}-R^{2}}=\frac{FA\cdot FB}{EC\cdot ED} \]
+\[ =\frac{\dfrac{PF}{\sin\alpha}\sin\gamma\cdot\dfrac{PF}{\sin\beta}\sin\delta}{\dfrac{PE}{\sin\beta}\sin\gamma\cdot\dfrac{PE}{\sin\alpha}\sin\delta}
+=\frac{PF^{2}}{PE^{2}}=\frac{R^{2}-PO^{2}}{R^{2}-PO^{2}}=1. \]
+
+27. $AE^{2}=AC\cdot AD=BD\cdot BC=BF^{2}$，$AE=BF$。
+\[ \frac{AG}{\sin E}=\frac{AE}{\sin G}=\frac{BF}{\sin G}=\frac{BG}{\sin F}=\frac{BG}{\sin E}. \]
+
+\zxswfig{1.0}{tikz/dig_p160_001}{}
+
+28. $\dfrac{AB}{BD}=\dfrac{\sin ADB}{\sin BAD}=\dfrac{\sin ADB}{\sin DBF}=\dfrac{BF}{DF}$，① \qquad $\dfrac{AC}{CD}=\dfrac{CF}{DF}$，②
+\[ \text{①}:\text{②}:\ \frac{AB}{AC}=\frac{BF}{CF},\quad \therefore\ \frac{AB^{2}}{AC^{2}}=\frac{AB}{AC}\cdot\frac{BF}{CF} \]
+\[ =\frac{\triangle ABF}{\triangle ACF}=\frac{\dfrac{1}{2}AF\cdot BE\sin E}{\dfrac{1}{2}AF\cdot CE\sin E}=\frac{BE}{CE}. \]
+
+29. $(d^{2}-a^{2})(d^{2}-c^{2})=BD^{2}\cdot AC^{2}=(ac+bd)^{2}$（托勒密定理）去括号，
+消 $a^{2}c^{2}$，约 $d$ 得证。
+
+30. 令外直径 $1$，$\angle PA_{2n+1}A_{1}=x$，
+\[ \frac{\pi}{2n+1}=\alpha. \]
+左 $=\sin x+\sin(x+2\alpha)+\cdots+\sin(x+2n\alpha)$
+\[ =\frac{\sin(n+1)\alpha\sin(x+n\alpha)}{\sin\alpha}\quad (\text{练习题一，6}) \]
+\begin{align*}
+&=\frac{\sin n\alpha\sin(x+\alpha+(n-1)\alpha)}{\sin\alpha}
+=\sin(x+\alpha)+\sin(x+\alpha+2\alpha)\\
+&\quad +\cdots+\sin(x+\alpha+(n-1)2\alpha)\quad (\text{练习题一，6})\\
+&=\text{右}.
+\end{align*}
+
+\zxswfig{0.40}{tikz/dig_p160_002}{}\par

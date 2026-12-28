@@ -1,0 +1,121 @@
+\zxswsec{五、它可以导出许多基本定理}
+
+为了说明以上所举的例子并非偶然碰巧，在这一节里，我们用面积公式导出一系列最基本的几何定理和三角关系式。
+
+从面积公式 (II) 可得下面的定理。
+
+\textbf{正弦定理}\quad 在任意三角形 $ABC$ 中，有
+\[\frac{\sin A}{a} = \frac{\sin B}{b} = \frac{\sin C}{c} = \frac{2\triangle ABC}{abc}.\]
+证明请读者自己完成。
+
+在上一节例 3、例 4、例 5 中，我们已经采用把一个三角形分为两个小三角形，分别求面积，令其相等的手段来证明一些命题。这是今后常用的一种方法。为使用方便起见，我们把这个方法所获得的结论写成命题的形式，称它为张角关系\footnote{这个命题是关于视点 $P$ 对 $A$、$B$、$C$ 三点的张角数量关系的描述。}，即：
+
+\zxswblockl{0.50}{tikz/dig_p026_001}{图 11}{\textbf{[命题 1]}\quad 由点 $P$ 发出的三射线 $PA$、$PB$、$PC$；$\angle APC = \alpha$，$\angle CPB = \beta$，$\angle APB = \alpha + \beta < 180^{\circ}$。那末 $A$、$B$、$C$ 三点在一直线上的充分必要条件是}\noindent
+\[\frac{\sin(\alpha+\beta)}{PC} = \frac{\sin\alpha}{PB} + \frac{\sin\beta}{PA}. \tag{1}\]
+
+\textbf{证明}\quad 如果 $A$、$B$、$C$ 三点共线，那末
+\[\triangle PAB = \triangle I + \triangle II.\]
+\[
+\begin{aligned}
+\therefore\quad &\frac{1}{2}PA\cdot PB\sin(\alpha+\beta)\\
+={}&\frac{1}{2}PA\cdot PC\sin\alpha + \frac{1}{2}PB\cdot PC\sin\beta.
+\end{aligned}
+\]
+两边同除以 $\dfrac{1}{2}PA\cdot PB\cdot PC$，即得所要证的等式。
+
+反之，如果命题中等式成立，那末反推可得面积方程
+\[\triangle PAB = \triangle I + \triangle II,\]
+这说明：
+\[\triangle ABC = |\triangle PAB - \triangle I - \triangle II| = 0,\]
+即 $A$、$B$、$C$ 三点共线。\zxswqed
+
+在命题 1（张角关系）中，取特殊情况可以证明下面的定理。
+
+\textbf{正弦加法定理}\quad 如果 $\alpha$、$\beta$ 均为锐角，那末
+\[\sin(\alpha+\beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta.\]
+
+\textbf{证明}\quad 在命题 1 中，取 $PC \perp AB$ 的特殊情形，那末当 $C$ 为垂足时，有
+\[\frac{PC}{PB} = \cos\beta, \qquad \frac{PC}{PA} = \cos\alpha, \tag{2}\]
+将 (1) 式乘以 $PC$，并将 (2) 式代入 (1) 式，即得加法定理。\zxswqed
+
+正弦加法定理是三角关系式中最基本的一个恒等式。常见的书上的证法不仅比这里复杂，而且将 $\alpha + \beta$ 限在 $90^{\circ}$ 的范围内，这里只要 $\alpha$、$\beta$ 分别是锐角就可以了。当然，应用了任意角三角函数定义及诱导公式后，不难把和角公式推广到任意角。
+
+还可以直接从面积关系出发导出正弦减法定理。
+
+\textbf{正弦减法定理}\quad 如果 $0 \leqslant \beta \leqslant \alpha < 90^{\circ}$，那末有
+\[\sin(\alpha-\beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta.\]
+
+\zxswblockr{0.49}{tikz/dig_p028_001}{图 12}{\textbf{证明}\quad 作 $\triangle PAC$ 使 $\angle C = 90^{\circ}$，令 $\angle APC = \alpha$；在 $AC$ 上取点 $B$，令 $\angle BPC = \beta$。列出面积方程
+\[\triangle I = \triangle APC - \triangle II.\]}\noindent
+\[
+\begin{aligned}
+\therefore\quad &\frac{1}{2}PA\cdot PB\sin(\alpha-\beta)\\
+={}&\frac{1}{2}PA\cdot PC\sin\alpha - \frac{1}{2}PB\cdot PC\sin\beta,
+\end{aligned}
+\]
+两边同除以 $\dfrac{1}{2}PA\cdot PB$，得
+\[\sin(\alpha-\beta) = \frac{PC}{PB}\sin\alpha - \frac{PC}{PA}\sin\beta,\]
+再以 $\dfrac{PC}{PB} = \cos\beta$、$\dfrac{PC}{PA} = \cos\alpha$ 代入上式，即得减法定理。\zxswqed
+
+容易把正弦减法定理推广到 $\alpha$、$\beta$ 为任意角的情形。这里不再赘述。
+
+按照通常的方法，可以从正弦加法及减法定理导出和差化积、积化和差、倍角公式、半角公式以及余弦与正切的加法定理和减法定理。总之，一整套关于三角函数的基本恒等式，可以从面积关系出发而推得。
+
+我们从命题 1（张角关系）出发，还可以得到一个比加法定理更广泛的三角恒等式\footnote{后面将看到，从这个恒等式可以轻易地导出著名的托勒密定理。}，即：
+
+如果 $\alpha + \beta + \gamma + \delta = 180^{\circ}$，求证：
+\[\sin(\alpha+\beta)\sin(\beta+\gamma) = \sin\alpha\sin\gamma + \sin\beta\sin\delta.\]
+
+\textbf{证明}\quad 在图 11 中，令 $\angle PAB = \delta$，$\angle PBA = \gamma$，$\angle PCA = t$，利用正弦定理
+\[\frac{PC}{PB} = \frac{\sin\gamma}{\sin t}, \qquad \frac{PC}{PA} = \frac{\sin\delta}{\sin t}\]
+代入张角关系式，得
+\[\sin(\alpha+\beta) = \frac{\sin\gamma}{\sin t}\sin\alpha + \frac{\sin\delta}{\sin t}\sin\beta,\]
+再用 $t = \beta + \gamma$ 代入上式，即得所要证的等式。\zxswqed
+
+这个恒等式也可以用加法定理来验证。有兴趣的读者不妨一试。
+
+前面已用面积关系导出了勾股定理。从勾股定理可以推出广勾股定理——余弦定理。但是，余弦定理还可以从其它途径得到。下面介绍一种运用面积关系证明余弦定理的方法。
+
+\zxswblockr{0.42}{tikz/dig_p029_001}{图 13}{\textbf{余弦定理}\quad 在 $\triangle ABC$ 中，有
+\[c^{2} = a^{2} + b^{2} - 2ab\cos C.\]
+\textbf{证明}\quad 如图 13，把 $\triangle ABC$ 绕 $C$ 点旋转一个小角度 $\delta$，得到 $\triangle A'B'C \cong \triangle ABC$。}
+
+写出面积方程
+\[S_{AA'BB'} = \triangle AA'C + \triangle BB'C + \triangle A'BC - \triangle AB'C,\]
+利用四边形面积公式（第三节命题 2）得
+\[
+\begin{aligned}
+&\frac{1}{2}AB\cdot A'B'\sin\delta = \frac{1}{2}AC\cdot A'C\sin\delta + \frac{1}{2}BC\cdot B'C\sin\delta\\
+&\quad + \frac{1}{2}A'C\cdot BC\sin(C-\delta) - \frac{1}{2}AC\cdot B'C\sin(C+\delta).
+\end{aligned}
+\]
+这里，$AB = A'B' = c$，$AC = A'C = b$，$BC = B'C = a$，
+\[
+\begin{aligned}
+\therefore\quad c^{2}\sin\delta ={}& b^{2}\sin\delta + a^{2}\sin\delta + ab(\sin C\cos\delta\\
+&-\cos C\sin\delta) - ab(\sin C\cos\delta + \cos C\sin\delta),
+\end{aligned}
+\]
+整理后约去 $\sin\delta$，即得所要证的结果。\zxswqed
+
+这种证法颇为有趣，但实际上 $AA'BB'$ 可能不是凸四边形而是凹四边形，甚至可能是非简单四边形。但不论哪种情形，上面的推理都行得通，这里不再一一分析。
+
+此外，证明中有一个角度 $\delta$ 可以任取。每取一个特殊的 $\delta$，只要 $\sin\delta \neq 0$，便可得到一个证法。取 $\delta = 90^{\circ}$ 或 $\delta = C$ 时，证明变得更为简单。这留给读者作为习题。
+
+上面，我们应用面积关系导出了正弦定理、加法定理、余弦定理等一系列基本定理。由此不但可以建立一整套三角恒等式，而且轻而易举地可得到两三角形全等及相似的各判别条件。因为平面几何中相当一部分问题，最后归结为研究三角形性质的问题。正弦定理、余弦定理，反映了一个三角形内部的边角关系，而全等与相似反映了两三角形之间的边角关系。所有这些，都是几何解题中不可缺少的工具。由此可见，运用面积关系解平面几何题，决不是偶然的，它是平面几何中一种重要的基本方法。
+
+\zxswsub{练习题五}
+
+1. 应用正弦定理和余弦定理导出两三角形全等、相似的判别条件.
+
+2. 在命题 2 中，如果 $\alpha$、$\beta$ 为任意角，结论是否成立？成立时如何证明？
+
+3. 直接用面积关系证明：正弦和角公式当 $\alpha$、$\beta$ 中有一钝角时仍成立。
+
+4. 直接用面积关系证明倍角公式
+\[\sin 2\alpha = 2\sin\alpha\cos\alpha.\]
+
+5. 直接用面积关系证明和差化积的公式
+\[\sin\alpha + \sin\beta = 2\sin\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2}.\]
+
+6. 从正弦定理、加法定理以及三角形内角和定理出发，导出余弦定理（不需画图）。

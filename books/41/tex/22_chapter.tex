@@ -1,0 +1,174 @@
+\zxswsec{冯塔那与卡尔达诺的三次方程}
+
+“三次方程 $x^3+px+q=0$ 的解的公式为
+\[x=\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}+\sqrt[3]{-\frac{q}{2}-\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}.\ \text{”}\]
+
+意大利数学家冯塔那（Fonana，1500～1557），是一位自学成材的数学家，写过不少有关数学、筑城术、火药制法、商业算术等著作。由于幼年正逢意、法战争，他的家乡被法军占领，脸部被法军砍伤，引起说话口吃，于是人们都叫他塔塔利亚（Tartaglia），意思是“口吃者”。从此他就以塔塔利亚得名。
+
+求三次方程解的路程是漫长而曲折的。据数学史记载，中国约七世纪就有唐朝数学家王孝通解三次方程的实例，发表在他所编的《缉古算经》一书中。后来，宋朝数学家秦九韶（1202～1261），在他所著的《数书九章》的“正负开方术”里对数字高次方程求正根法作了充分的研究，但所有这些方法都是求数字系数方程根的近似值的，并未归纳出一般系数方程的求根公式。最早解一般三次方程的是波仑亚数学家菲洛（Ferro），但具体解法没有公开，却于 1510 年左右秘传给费俄（Fior）。当时，冯塔那宣称三次方程 $x^3+px+q=0$ 类型的公式早已解决，引起费俄向冯塔那公开挑战。
+
+1535 年 2 月 22 日，竞赛在威尼斯城举行，冯塔那在两小时内解完了所有 30 道方程题，而对方却一道也没有解出来。冯塔那获胜后并不满足，进一步对三次方程的解进行探索，终于找到了三次方程的一般解法。冯塔那竞赛获胜引起意大利米兰地区数学家卡尔达诺（Cardano，1501～1576）的注意。当冯塔那研究得到三次方程解的公式后，卡尔达诺再三要求将解法告诉他，冯塔那在卡尔达诺发誓保密的情况下，将解法秘传给卡尔达诺。后来卡尔达诺将三次方程解法发表在自己的著作里，解三次方程的公式也就叫卡尔达诺公式。
+
+对于 $x^3+px+q=0$ 类型的三次方程，当时冯塔那是通过两个参变量来求解的，主要步骤如下：
+
+移项，得
+\[x^3+px=-q. \tag{1}\]
+
+令
+\begin{align}
+m-n&=-q, \tag{2}\\
+m\cdot n&=\left(\frac{p}{3}\right)^3, \tag{3}
+\end{align}
+
+则方程的解为 $x=\sqrt[3]{m}-\sqrt[3]{n}$。
+
+因为
+\[\begin{aligned}
+x^3+px&=(\sqrt[3]{m}-\sqrt[3]{n})^3+p(\sqrt[3]{m}-\sqrt[3]{n})\\
+&=m-3(\sqrt[3]{m})^2\sqrt[3]{n}+3\sqrt[3]{m}(\sqrt[3]{n})^2-n+p(\sqrt[3]{m}-\sqrt[3]{n})\\
+&=-q-3\sqrt[3]{m}\sqrt[3]{n}(\sqrt[3]{m}-\sqrt[3]{n})+p(\sqrt[3]{m}-\sqrt[3]{n})\\
+&=-q-p(\sqrt[3]{m}-\sqrt[3]{n})+p(\sqrt[3]{m}-\sqrt[3]{n})\\
+&=-q.
+\end{aligned}\]
+
+所以 $x=\sqrt[3]{m}-\sqrt[3]{n}$ 为方程的解。
+
+现求 $m$ 与 $n$：
+
+由 $(2)^2+4\cdot(3)$，得
+\[\begin{array}{rcl}
+m^2-2mn+n^2&=&q^2,\\
+4mn&=&4\left(\dfrac{p}{3}\right)^3,\\ \hline
+m^2+2mn+n^2&=&q^2+4\left(\dfrac{p}{3}\right)^3,
+\end{array}\]
+\[(m+n)^2=q^2+\frac{4p^3}{27},\]
+\[\therefore\quad m+n=\sqrt{q^2+\frac{4p^3}{27}}. \tag{4}\]
+
+$(2)+(4)$，得
+\[2m=-q+\sqrt{q^2+\frac{4p^3}{27}},\]
+\[\therefore\quad m=-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}.\]
+
+$(2)-(4)$，得
+\[-2n=-q-\sqrt{q^2+\frac{4p^3}{27}},\]
+\[\therefore\quad n=\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}.\]
+
+于是，得方程的解
+\[\begin{aligned}
+x&=\sqrt[3]{m}-\sqrt[3]{n}\\
+&=\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}-\sqrt[3]{\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}},
+\end{aligned}\]
+即
+\[x=\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}+\sqrt[3]{-\frac{q}{2}-\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}.\]
+
+一般地，对于形为 $ax^3+bx^2+cx+d=0\ (a\neq 0)$ 的三次方程，卡尔达诺是这样解的：先化为最高次项系数为 $1$ 的三次方程，即两边同除以 $a$，得三次方程
+\[x^3+b_1x^2+c_1x+d_1=0. \tag{5}\]
+
+为了消去二次项系数，令 $x=y-s$ 代入 (5)，得
+\[\begin{aligned}
+&(y-s)^3+b_1(y-s)^2+c_1(y-s)-d_1=0,\\
+&y^3-3sy^2+3ys^2-s^3+b_1(y^2-2ys+s^2)+(c_1y-c_1s)+d_1\\
+&\quad=0,\\
+&y^3+(b_1-3s)y^2+(3s^2-2b_1s+c_1)y\\
+&\quad+(b_1s^2-c_1s-s^3+d_1)=0.
+\end{aligned}\tag{6}\]
+
+要使二次项系数为零，可令 $s=\dfrac{b_1}{3}$，将 $s$ 值代入 (6) 即可消去二次项。这样，方程 (6) 可写成
+\[y^3+py+q=0, \tag{7}\]
+其中 $p=c_1-\dfrac{b_1^2}{3}$，$q=\dfrac{2b_1^3}{27}-\dfrac{b_1c_1}{3}+d_1$。
+
+令 $y=u+v$，代入 (7)，得
+\[\begin{aligned}
+&(u+v)^3+p(u+v)+q=0,\\
+&u^3+3u^2v+3uv^2+v^3+pu+pv+q=0,\\
+&(u^3+v^3+q)+(3uv+p)(u+v)=0.
+\end{aligned}\]
+
+设 $u^3+v^3+q=0$ 及 $3uv+p=0$，
+即
+\[\zxswcases{$u^3+v^3$ & $=-q,$\\$u\cdot v$ & $=-\dfrac{p}{3},$}\qquad
+\zxswcases{$u^3+v^3$ & $=-q,$\\$u^3\cdot v^3$ & $=-\dfrac{p^3}{27}.$}\]
+
+将 $u^3$ 和 $v^3$ 作为二次方程 $t^2+qt-\dfrac{p^3}{27}=0$ 的两根，从而求出 $u$ 和 $v$，得到 $y$，通过 $x=y-\dfrac{b_1}{3}$ 得到方程 (5) 的解，即三次方程 $ax^3+bx^2+cx+d=0$ 的解。
+
+冯塔那在解三次方程 $x^3+px+q=0$ 中除了得出一个根外，并未对这个根的存在与否进行讨论，因为当时还不承认虚数的存在。卡尔达诺把虚数取名为“虚构的”，但是在欧洲的数学家中，还是卡尔达诺第一个允许三次方程的虚数根存在，并把这些虚根称为“诡辩的”，认为方程只有虚根就没有解，那时他已知道，如果方程有一个虚根，就应该有一个与它共轭的另一个虚根，但是卡尔达诺不承认诡辩的根是属于真实的根。
+
+事实上，对于三次方程 $x^3+px+q=0$ 的根应为
+\[x_1=\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}+\sqrt[3]{-\frac{q}{2}-\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}},\]
+\[x_2=\omega\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}+\omega^2\sqrt[3]{-\frac{q}{2}-\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}},\]
+\[x_3=\omega^2\sqrt[3]{-\frac{q}{2}+\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}+\omega\sqrt[3]{-\frac{q}{2}-\sqrt{\frac{q^2}{4}+\frac{p^3}{27}}}.\]
+
+这里 $\omega=\dfrac{-1+\sqrt{3}\,i}{2}$ 是 $x^3-1=0$ 的一个虚根。
+
+如果以 $\Delta=\dfrac{q^2}{4}+\dfrac{p^3}{27}$ 为方程的判别式，那么
+
+当 $\Delta<0$ 时，有三个实数根，即
+\[x_1=\sqrt[3]{-\frac{q}{2}+\sqrt{\Delta}}+\sqrt[3]{-\frac{q}{2}-\sqrt{\Delta}},\]
+\[x_2=\omega\sqrt[3]{-\frac{q}{2}+\sqrt{\Delta}}+\omega^2\sqrt[3]{-\frac{q}{2}-\sqrt{\Delta}},\]
+\[x_3=\omega^2\sqrt[3]{-\frac{q}{2}+\sqrt{\Delta}}+\omega\sqrt[3]{-\frac{q}{2}-\sqrt{\Delta}},\]
+
+其中，当 $\Delta=0$ 时，三个根中出现一组重根，即
+\[x_1=2\sqrt[3]{-\frac{q}{2}},\quad x_2=x_3=\sqrt[3]{\frac{q}{2}};\]
+
+当 $\Delta>0$ 时，只有一个实数根
+\[x_1=\sqrt[3]{-\frac{q}{2}+\sqrt{\Delta}}+\sqrt[3]{-\frac{q}{2}-\sqrt{\Delta}},\]
+其余两个根为共轭复数根。
+
+〔例〕\quad 解三次方程：$2x^3+18x^2+66x+104=0$。
+
+解\quad 两边同除以 2，得
+\[x^3+9x^2+33x+52=0,\]
+则
+\[b_1=9,\quad c_1=33,\quad d_1=52.\]
+
+将 $x=y-\dfrac{b_1}{3}=y-3$ 代入方程，使二次项系数为零，求出 $p$ 和 $q$：
+\[p=c_1-\frac{b_1^2}{3}=33-27=6,\]
+\[\begin{aligned}
+q&=\frac{2b_1^3}{27}-\frac{b_1c_1}{3}+d_1=\frac{b_1}{3}\left(\frac{2b_1^2}{9}-c_1\right)+d_1\\
+&=3(18-33)+52=7,
+\end{aligned}\]
+即
+\[y^3+6y+7=0.\]
+
+由 $y=u+v$ 代入上式，得
+\[\zxswcases{$u^3+v^3$ & $=-q=-7,$\\$u^3\cdot v^3$ & $=-\dfrac{p^3}{27}=-\dfrac{6^3}{27}=-8.$}\]
+
+$u^3$ 和 $v^3$ 是方程 $t^2+7t-8=0$ 的根，于是解得 $u^3$ 和 $v^3$ 的值分别为 $1$ 和 $-8$，即
+\[\zxswcases{$u^3$ & $=1,$\\$v^3$ & $=-8$}
+\text{或}
+\zxswcases{$u^3$ & $=-8,$\\$v^3$ & $=1.$}\]
+
+下面，求 $u$ 和 $v$。
+
+$\because\quad 1=\cos 0+i\sin 0,$
+
+$\therefore\quad u=\sqrt[3]{1}\left(\cos\dfrac{2k\pi}{3}+i\sin\dfrac{2k\pi}{3}\right).\ (k=0,1,2)$
+
+$\therefore\quad u_1=1,\ u_2=\cos\dfrac{2\pi}{3}+i\sin\dfrac{2\pi}{3}=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i=\omega,$
+\[u_3=\cos\frac{4\pi}{3}+i\sin\frac{4\pi}{3}=-\frac{1}{2}-\frac{\sqrt{3}}{2}i=\omega^2.\]
+
+同样，可求得 $v^3=-8$ 的三个根为
+\[v_1=-2,\quad v_2=-2\omega,\quad v_3=-2\omega^2.\]
+
+在 $u_1$、$u_2$、$u_3$ 和 $v_1$、$v_2$、$v_3$ 中，取每一组值都要适合
+\[\zxswcases{$u^3+v^3$ & $=-7,$\\$u^3\cdot v^3$ & $=-8;$}\]
+
+然后将每一组值代入 $y=u+v$ 中，得
+\[y=-1,\quad -2\omega+\omega^2,\quad -2\omega^2+\omega.\]
+
+由 $x=y-3$，得到三次方程的三个根为
+\[x_1=-4,\quad x_2=-2\omega+\omega^2-3,\]
+\[x_3=-2\omega^2+\omega-3,\]
+其中 $\omega=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i$。
+
+在上述求解过程中，要求一个数的三次方根，其一般方法是应用棣莫佛公式，即
+\[[r(\cos\varphi+i\sin\varphi)]^n=r^n(\cos n\varphi+i\sin n\varphi),\]
+其中 $r$ 是复数的模，$\varphi$ 是复数的辐角，$n$ 是任意实数。
+
+于是 $r(\cos\varphi+i\sin\varphi)$ 的三次方根可以表示为
+\[\sqrt[3]{r}\left(\cos\frac{2k\pi+\varphi}{3}+i\sin\frac{2k\pi+\varphi}{3}\right).\ (k=0,1,2)\]
+
+如果复数是代数形式 $a+bi$，那么它总可以化为三角形式
+\[r(\cos\varphi+i\sin\varphi),\]
+其中 $r=\sqrt{a^2+b^2}$，$\varphi$ 为 $x$ 轴逆时针旋转到点 $(a,b)$ 与原点 $O$ 连线所成的角（图 1-18）。
+
+\zxswfig{0.3}{tikz/dig_p118_001}{图 1-18}

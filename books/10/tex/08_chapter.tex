@@ -1,0 +1,263 @@
+\zxswsec{八、无穷小之谜}
+
+（怎样理解极限和无穷小）
+
+无论是在中国、外国，自古以来都有过一些涉及无穷小和极限过程的怪论。
+
+在中国，有“一尺之棰，日取其半，万世不竭”的说法。
+
+在西方，有“勇士追不上乌龟”的奇谈。
+
+但是，无穷小与极限过程，也帮了人们的大忙。
+
+曲线包围的面积，是靠了把它分割成无穷多的三角形或矩形才计算出来的。其中最有名的例子是圆面积的计算和抛物线弓形面积的计算。
+
+许多无理数，象 $\sqrt{2}$、$\pi$，它们的计算只能用有理数一步一步逼近，也就是通过极限过程才能掌握它。
+
+牛顿和莱布尼兹创立微积分，用崭新的数学方法解决了一大批物理上和几何上的问题。这中间，无穷小量是立了汗马功劳的。
+
+但是，直到牛顿死后二百多年，数学家才揭去了蒙着无穷小量真面目的面纱，弄明白了极限过程的来龙去脉。
+
+一说起极限，说起无穷小，有的同学就会产生一种不可捉摸的感觉。好象是田野上的远处的地平线，可望而不可及。不象证平面几何题，解一次代数方程那样，有根有据，放心大胆，这并不奇怪，微积分建立初期，许多数学家，也是这样。
+
+现在，关于无穷小和极限，完全可以讲得清清楚楚，毫不含糊。
+
+让我们来试一试。
+
+你已经知道什么叫无穷数列了吧？无穷数列就是排好了顺序的一串数：$a_{1}, a_{2}, a_{3}, \cdots, a_{n}, a_{n+1}, \cdots$，对应于每个自然数 $n$，有一个实数 $a_{n}$。$a_{n}$ 叫做数列的第 $n$ 项。
+
+如果有一个正数 $A$，它比每个 $|a_{n}|$ 都大，就说数列 $\{a_{n}\}$ 有界，否则，就说它无界。
+
+例如，数列\[
+\begin{aligned}
+1, 0, 1, 0, 1, 0, 1, \cdots\\\sin 1, \sin 2, \sin 3, \sin 4, \cdots, \sin n, \cdots
+\end{aligned}
+\]都是有界的。而\[
+\begin{aligned}
+1, 2, 3, \cdots, n, n+1, \cdots\\\sqrt{1}, 0, \sqrt{2}, 0, \sqrt{3}, 0, \cdots, \sqrt{n}, 0, \cdots\\-1, 1, -2, 2, -3, 3, \cdots, -n, n, \cdots
+\end{aligned}
+\]都是无界的。
+
+如果数列中的数，一个比一个大或至少相等，就说它是递增的。也就是说，满足 $a_{1}\leqslant a_{2}\leqslant a_{3}\leqslant\cdots\leqslant a_{n}\leqslant a_{n+1}\leqslant\cdots$ 的数列，叫做递增的。例如，$a_{n}=n$，或 $a_{n}=1-\dfrac{1}{n}$，都是递增的。
+
+有界与无界，是不是递增，这些概念都是不含糊的。如果你觉得确实不含糊，我们可要定义什么是无穷小列了：
+
+\noindent\textbf{〔定义 1〕}\quad 设 $\{\alpha_{n}\}$ 是无穷数列\footnote{用 $\{\alpha_{n}\}$ 表示整个数列，$\alpha_{n}$ 表示它的第 $n$ 项。}。如果有一个递增而无界的正数列 $L_{n}$，使 $|\alpha_{n}|\leqslant\dfrac{1}{L_{n}}$，就称 $\{\alpha_{n}\}$ 是无穷小列。
+
+这个定义是毫不含糊的。用它可以直接验证一些数列是不是无穷小列。
+
+\noindent\textbf{〔例 1〕}\quad 数列 $\{\alpha_{n}\}$：$1, -\dfrac{1}{2}, \dfrac{1}{3}, -\dfrac{1}{4}, \cdots, \dfrac{(-1)^{n+1}}{n}, \cdots$ 是无穷小列。
+
+\textbf{解}\quad 因为可取 $L_{n}=n$，$\{L_{n}\}$ 是递增无界的。而
+\[\left|\frac{(-1)^{n+1}}{n}\right|\leqslant\frac{1}{L_{n}}=\frac{1}{n}.\]
+
+\noindent\textbf{〔例 2〕}\quad 数列 $\{q^{n}\}$，当 $|q|<1$ 时是无穷小列。
+
+\textbf{解}\quad 因为 $|q|<1$，所以 $\dfrac{1}{|q|}>1$，$\dfrac{1}{|q|}-1=a>0$。取 $L_{n}=na$，则 $\{L_{n}\}$ 是递增无界的。而\footnote{这里用到了 $(1+a)^{n}\geqslant 1+na$，可用二项式展开公式证明。也可以对 $n$ 用数学归纳法来直接证明。}
+\[|q^{n}|=\frac{1}{(1+a)^{n}}\leqslant\frac{1}{1+na}<\frac{1}{na}=\frac{1}{L_{n}}.\]
+
+\noindent\textbf{〔例 3〕}\quad 数列 $\{\alpha_{n}\}$：$1, 0, \dfrac{1}{2}, 0, \dfrac{1}{4}, 0, \dfrac{1}{8}, 0, \cdots, \dfrac{1}{2^{n}}, 0, \cdots$ 是无穷小列。
+
+\textbf{解}\quad 取 $\{L_{n}\}$：
+\[1, 1, 2, 2, 4, 4, 8, 8, \cdots, 2^{n}, 2^{n}, \cdots\]
+$\{L_{n}\}$ 显然是递增无界的。易验证 $|\alpha_{n}|\leqslant\dfrac{1}{L_{n}}$。
+
+\noindent\textbf{〔例 4〕}\quad 取 $\alpha_{n}=\sqrt[n]{100}-1$，证明 $\{\alpha_{n}\}$ 是无穷小列。
+
+\textbf{证明}\quad 由于 $\sqrt[n]{100}>1$，所以\[
+\begin{aligned}
+1<(1+\alpha_{n}) & =\sqrt[n]{100},\\1<(1+\alpha_{n})^{n} & =100,\\1<1+n\alpha_{n}\leqslant(1+\alpha_{n})^{n} & =100,
+\end{aligned}
+\]\[\therefore\quad |\alpha_{n}|\leqslant\frac{99}{n}.\]
+
+于是，只要取 $L_{n}=\dfrac{n}{99}$，$\{L_{n}\}$ 是递增无界的。
+
+应用这个定义，还可以方便地证明关于无穷小列运算的一系列性质。
+
+无穷小列的性质：
+
+(1) 若 $\{\alpha_{n}\}$ 是无穷小列，改变 $\{\alpha_{n}\}$ 中的某有限项之后，它仍是无穷小列。
+
+(2) 若 $\{\alpha_{n}\}$、$\{\beta_{n}\}$ 都是无穷小列，$\{\alpha_{n}+\beta_{n}\}$、$\{\alpha_{n}-\beta_{n}\}$ 也是无穷小列。
+
+(3) 若 $\{\alpha_{n}\}$ 是无穷小列，$\{A_{n}\}$ 是有界数列，则 $\{\alpha_{n}A_{n}\}$ 也是无穷小列。
+
+(4) 若 $\{\alpha_{n}\}$ 是无穷小列，$|\beta_{n}|\leqslant|\alpha_{n}|$，则 $\{\beta_{n}\}$ 也是无穷小列。
+
+(5) 若 $\{\alpha_{n}\}$ 是无穷小列，从 $\{\alpha_{n}\}$ 中取出无穷多的一部分，按原来次序排成的数列（这叫做 $\{\alpha_{n}\}$ 的子列）也是无穷小列。
+
+(6) 把 $\{\alpha_{n}\}$ 的次序打乱重排得到数列 $\{\beta_{n}\}$。若 $\{\alpha_{n}\}$ 是无穷小列，则 $\{\beta_{n}\}$ 也是无穷小列。
+
+(7) 若 $\{\alpha_{n}\}$ 的各项相等，$\{\alpha_{n}\}$ 是无穷小列，则必有
+\[\alpha_{1}=\alpha_{2}=\cdots=\alpha_{n}=\cdots=0.\]
+
+(8) 无穷小列是有界列。
+
+这些性质证起来都不难，作为练习题，请读者自己证明。
+
+有了无穷小列的概念，数列极限的概念就容易建立了。
+
+\noindent\textbf{〔定义 2〕}\quad $a$ 是一个实数，$\alpha_{n}$ 是无穷小列，若 $a_{n}=a+\alpha_{n}$，则 $\{a_{n}\}$ 叫做以 $a$ 为极限的数列。记作 $\lim\limits_{n\to+\infty}a_{n}=a$。
+
+这样看，有极限的数列不是别的，不过是常数列再加上个无穷小列而已！也就是说，如果 $\{a_{n}-a\}$ 是无穷小列，那么 $\{a_{n}\}$ 的极限就是 $a$。
+
+利用这个定义，能够求一些简单的极限。
+
+\noindent\textbf{〔例 5〕}\quad 求数列 $\left\{\dfrac{n}{n+1}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{n}{n+1}=\dfrac{n+1-1}{n+1}=1+\left(-\dfrac{1}{n+1}\right)$，
+
+因为 $-\dfrac{1}{n+1}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{n}{n+1}=1.\]
+
+\noindent\textbf{〔例 6〕}\quad 求数列 $\left\{\dfrac{2n^{2}+5n+4}{n^{2}+1}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{2n^{2}+5n+4}{n^{2}+1}=2+\dfrac{5n+2}{n^{2}+1}$，
+
+因为 $\left|\dfrac{5n+2}{n^{2}+1}\right|\leqslant\left|\dfrac{5n+2n}{n^{2}}\right|=\dfrac{7}{n}$，而 $\dfrac{7}{n}$ 是无穷小列，那么 $\left\{\dfrac{5n+2}{n^{2}+1}\right\}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{2n^{2}+5n+4}{n^{2}+1}=2.\]
+
+\noindent\textbf{〔例 7〕}\quad 求数列 $\left\{\dfrac{2^{n}+n^{2}}{2^{n}}\right\}$ 的极限。
+
+\textbf{解}\quad $\dfrac{2^{n}+n^{2}}{2^{n}}=1+\dfrac{n^{2}}{2^{n}}$。
+
+我们来分析一下，$\left\{\dfrac{n^{2}}{2^{n}}\right\}$ 是不是无穷小列？根据二项式定理\footnote{这个不等式是这样证的：当 $n=1,2,3$ 时，右端不大于 $1$，当然对。当 $n\geqslant 4$ 时，$(n-1)(n-2)\geqslant\dfrac{n^{2}}{4}$，故 $\dfrac{n(n-1)(n-2)}{6}\geqslant\dfrac{n^{3}}{24}>\dfrac{n^{3}}{27}$。}
+\begin{align*}
+2^{n}&=(1+1)^{n}=1+n+\frac{n(n-1)}{2}+\frac{n(n-1)(n-2)}{6}+\cdots \\
+&\geqslant\frac{n^{3}}{27}.
+\end{align*}
+
+这样就有
+\[\left|\frac{n^{2}}{2^{n}}\right|\leqslant\frac{n^{2}}{\left(\dfrac{n^{3}}{27}\right)}=\frac{27}{n},\]
+于是 $\left\{\dfrac{n^{2}}{2^{n}}\right\}$ 是无穷小列，所以
+\[\lim_{n\to+\infty}\frac{2^{n}+n^{2}}{2^{n}}=1.\]
+
+\noindent\textbf{〔例 8〕}\quad 求证 $\lim\limits_{n\to+\infty}\sqrt[n]{n}=1$。
+
+\textbf{分析}\quad 按定义，只要证明 $\{\sqrt[n]{n}-1\}$ 是无穷小列就可以了，我们用类似于例 4 的方法来证明。
+
+\textbf{证明}\quad 记 $\sqrt[n]{n}-1=\alpha_{n}$，则\[
+\begin{aligned}
+1\leqslant 1+\alpha_{n} & =\sqrt[n]{n},\\\therefore\quad 1\leqslant(1+\alpha_{n})^{n} & =n.
+\end{aligned}
+\]用二项式定理展开得
+\[1\leqslant 1+n\alpha_{n}+\frac{n(n-1)}{2}\alpha_{n}^{2}\leqslant(1+\alpha_{n})^{n}=n.\]
+
+当 $n=1$ 时，$\alpha_{n}=0$；$n\geqslant 2$ 时，$(n-1)\geqslant\dfrac{n}{2}$，于是
+\[\frac{n^{2}}{4}\alpha_{n}^{2}\leqslant n,\]
+\[\therefore\quad |\alpha_{n}|\leqslant\frac{2}{\sqrt{n}}.\]
+
+因为 $\dfrac{1}{2}\sqrt{n}$ 是递增无界的，所以 $\{\alpha_{n}\}$ 是无穷小列。证毕。
+
+这样求极限，毕竟还有点麻烦，再建立一些关于数列极限的运算规律就方便得多了，利用无穷小列的性质和数列极限的定义，可以毫不费事地推出下列规律。
+
+关于数列极限的运算规律：
+
+(1) 若 $\{a_{n}\}$ 以 $a$ 为极限，改变 $\{a_{n}\}$ 中的某有限项之后，它仍以 $a$ 为极限。
+
+(2) 若 $\{a_{n}\}$、$\{b_{n}\}$ 分别以 $a$、$b$ 为极限，则 $\{a_{n}\pm b_{n}\}$ 以 $a\pm b$ 为极限，$\{a_{n}\cdot b_{n}\}$ 以 $a\cdot b$ 为极限。
+\begin{align*}
+\lim_{n\to+\infty}(a_{n}\pm b_{n})&=\lim_{n\to+\infty}a_{n}\pm\lim_{n\to+\infty}b_{n}=a\pm b; \\
+\lim_{n\to+\infty}(a_{n}b_{n})&=\left(\lim_{n\to+\infty}a_{n}\right)\left(\lim_{n\to+\infty}b_{n}\right)=a\cdot b.
+\end{align*}
+
+(3) 若 $\{a_{n}\}$ 以 $a$ 为极限，$a\neq 0$，则 $\left\{\dfrac{1}{a_{n}}\right\}$ 以 $\dfrac{1}{a}$ 为极限。
+
+(4) 若 $\{a_{n}\}$、$\{b_{n}\}$ 都以 $a$ 为极限，$a_{n}\leqslant c_{n}\leqslant b_{n}$ 对一切 $n$ 成立，则 $\{c_{n}\}$ 也以 $a$ 为极限。
+
+(5) 若 $\{a_{n}\}$ 以 $a$ 为极限，则 $\{a_{n}\}$ 的无穷子列也以 $a$ 为极限。
+
+(6) 若 $\{a_{n}\}$ 以 $a$ 为极限，打乱重排后得到 $\{b_{n}\}$，则 $b_{n}$ 也以 $a$ 为极限。
+
+(7) 若 $\{a_{n}\}$ 以 $a$ 为极限，又以 $b$ 为极限，则 $a=b$。
+
+(8) 有极限的数列是有界列。
+
+这些性质的证明，留作练习题。
+
+利用以上的性质，求极限就方便多了。
+
+\noindent\textbf{〔例 9〕}\quad 求数列 $\{\sqrt[n]{n^{2}}\}$ 的极限。
+
+\textbf{解}\quad 在例 8 中我们求出了 $\{\sqrt[n]{n}\}$ 极限为 $1$；是不是可以用类似方法求 $\{\sqrt[n]{n^{2}}\}$ 的极限呢？当然也可以。只要利用二项式定理展开到第四项就可以了。但用不着那样麻烦。利用极限运算性质 (2)，就可得到
+\[\lim_{n\to+\infty}\sqrt[n]{n^{2}}=\left(\lim_{n\to+\infty}\sqrt[n]{n}\right)\left(\lim_{n\to+\infty}\sqrt[n]{n}\right)=1\times 1=1.\]
+
+用类似的方法，可以证明 $\lim\limits_{n\to+\infty}\sqrt[n]{n^{k}}=1$。这里 $k$ 是任意的实数。
+
+\noindent\textbf{〔例 10〕}\quad 求证
+\[\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}=1.\]
+
+\textbf{证明}\quad 因为
+\[1\leqslant\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}\leqslant\sqrt[n]{n}.\]
+
+把 $1$ 看成常数列 $1, 1, 1, \cdots$；利用极限运算性质 (4)，可知\[
+\begin{aligned}
+1 & =\lim_{n\to+\infty}1\leqslant\lim_{n\to+\infty}\sqrt[n]{1+\sin\frac{\pi}{3}+\sin\frac{\pi}{4}+\cdots+\sin\frac{\pi}{n}}\\\leqslant\lim_{n\to+\infty}\sqrt[n]{n} & =1.
+\end{aligned}
+\]求极限，还有不少巧妙的方法。利用数列各项之间的递推关系，先证明极限满足一个方程，再把它解出来，这是常用的重要方法之一。
+
+\noindent\textbf{〔例 11〕}\quad 求数列 $\{a_{n}\}$ 的极限。\[
+\begin{aligned}
+a_{1} & =\sqrt{2},\quad a_{2}=\sqrt{2+\sqrt{2}},\quad a_{3}=\sqrt{2+\sqrt{2+\sqrt{2}}},\\a_{n+1} & =\sqrt{2+a_{n}},\quad \cdots
+\end{aligned}
+\]\textbf{解}\quad 因为 $a_{n}$ 和 $a_{n+1}$ 之间有关系
+\[a_{n+1}^{2}=2+a_{n},\]如果 $\{a_{n}\}$ 有极限 $a$，根据极限的运算性质 (2)，可得
+\[\left(\lim_{n\to+\infty}a_{n+1}\right)^{2}=2+\lim_{n\to+\infty}a_{n}.\]
+
+但 $\{a_{n+1}\}$ 和 $\{a_{n}\}$ 极限是一样的，都是 $a$，所以
+\[a^{2}=a+2.\]
+
+解出 $a=2$ 或 $-1$，$a=-1$ 不合理，所以如果 $\{a_{n}\}$ 有极限，必定以 $2$ 为极限。
+
+\noindent\textbf{〔例 12〕}\quad 设\[
+\begin{aligned}
+a_{1} & =1,\quad a_{2}=1+\frac{1}{2},\quad a_{3}=1+\frac{1}{2+\dfrac{1}{2}},\quad \cdots\\a_{n+1} & =1+\frac{1}{1+a_{n}},\quad \cdots
+\end{aligned}
+\]求 $\{a_{n}\}$ 的极限。
+
+\textbf{解}\quad 类似上题的方法可知，如果 $\{a_{n}\}$ 有极限 $a$，那么
+\[a=1+\frac{1}{1+a},\]
+解出正根 $a=\sqrt{2}$。所以如果 $\{a_{n}\}$ 有极限，必定以 $\sqrt{2}$ 为极限。
+
+这两个题，都要先假定 $\{a_{n}\}$ 的极限存在等于 $a$，否则就不能应用极限的运算性质。那么，这两个极限是不是存在呢？确实是存在的。利用一个重要的基本定理，即
+
+递增（减）有界数列必有极限。
+
+可以证明上述两个极限的存在。而这个基本定理，可以利用实数的构造性定义来证明（定义实数是有理数的分割，或是无穷小数，等），也可以利用实数公理证明，也可以干脆把它作为一条实数公理，用它代换上一节所说的最后一条“完备公理”。
+
+有的同学觉得，没有必要先证明上述两例极限的存在，如果把它们的极限求出来，不就说明极限存在吗？请看下例。
+
+\noindent\textbf{〔例 13〕}\quad 设\[
+\begin{aligned}
+a_{1} & =1,\ a_{2}=1+2=3,\ a_{3}=1+2\times 3=7,\\a_{4} & =1+2\times 7=15,\ \cdots,\ a_{n+1}=1+2a_{n},
+\end{aligned}
+\]求 $\{a_{n}\}$ 的极限。
+
+\textbf{解}\quad 设 $\{a_{n}\}$ 的极限为 $a$，利用
+\[a_{n+1}=1+2a_{n},\]
+两端取极限，得 $a=1+2a$，所以 $a=-1$。
+
+这当然错了！错的原因，是毫无根据地假定了极限的存在。
+
+\zxswsub{练习题八}
+
+1. 从本节的定义出发，证明无穷小列的那些基本性质。
+
+2. 利用无穷小列的性质，推出数列极限的运算规律。
+
+3. 你能够利用实数公理来证明“递增有界数列必有极限”这个命题吗？
+
+4. 求证，数列\[
+\begin{aligned}
+\frac{1}{1},\ \frac{1}{2},\ \frac{2}{3},\ \frac{3}{5},\ \frac{5}{8},\ \cdots,\ \frac{P_{n-1}}{P_{n}},\ \frac{P_{n}}{P_{n+1}},\ \cdots\\(P_{n+1} & =P_{n}+P_{n-1})
+\end{aligned}
+\]的极限是方程 $x^{2}+x=1$ 的正根，即 $0.618\cdots$。
+
+5. 证明例 11 中 $\{a_{n}\}$ 的极限存在。
+
+6. 求证：若 $\{a_{n}\}$、$\{b_{n}\}$ 都以 $a$ 为极限，把两列数排成一列之后，新数列的极限仍是 $a$。
+
+7. 证明例 12 中 $\{a_{n}\}$ 的极限存在。
+
+8. 求证：数列 $\{\alpha_{n}\}$ 是无穷小列的充分必要条件是：任意给一个正数 $\varepsilon$，在 $\{\alpha_{n}\}$ 中只有有限项的绝对值大于 $\varepsilon$。也就是说，只有有限个号码 $n_{1}, n_{2}, \cdots, n_{k}$，使
+\[|\alpha_{n_{i}}|>\varepsilon\quad (i=1, 2, \cdots, k).\]

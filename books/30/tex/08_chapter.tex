@@ -1,0 +1,212 @@
+\zxswsec{练\quad 习\quad 题}
+
+1. 求下列矩阵的 $\min\limits_{j}\max\limits_{i}a_{ij}$ 以及 $\max\limits_{i}\min\limits_{j}a_{ij}$：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 0 & 2 & 4 \\ 1 & 0 & 2 \\ 5 & 1 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 3 & 1 & 6 \\ 1 & 2 & 3 \\ 2 & 7 & 1 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 0 & 1 & 2 \\ 2 & 0 & 1 \\ 1 & 2 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 1 & -1 & 7 \\ 3 & -2 & 9 \\ 0 & 1 & 0 \end{pmatrix}.$
+\end{minipage}
+
+2. 求给定矩阵对策的最优策略与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 27 & 10 & 31 \\ 30 & 1 & 5 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 11 & 12 & 12 \\ 10 & 32 & 9 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 4 & 5 & 4 \\ 2 & 20 & 10 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} -6 & 2 & 0 & 19 \\ 4 & 4 & 3 & 5 \\ -5 & -3 & -1 & -6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(5)\quad $A=\begin{pmatrix} 1 & 1 & 1 & 1 \\ 1 & 1 & 2 & 3 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(6)\quad $A=\begin{pmatrix} 1 & 3 \\ -2 & 6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(7)\quad $A=\begin{pmatrix} 3 & 6 & 2 & 4 \\ 2 & 9 & 1 & 1 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(8)\quad $A=\begin{pmatrix} 4 & 5 & 2 & 7 \\ 2 & 4 & 1 & 3 \end{pmatrix}.$
+\end{minipage}
+
+3. 假定要用某台机床加工大、中、小三种零件，每一种工件都有两道工序。现在要考虑如何进行加工，能使消耗费用最省？
+
+这个问题可以看成一个矩阵对策，假定局中人 I 是机床，局中人 II 是加工零件。局中人 I 有两个策略 $x_1$ 与 $x_2$：
+
+\hspace{2em}$x_1$：每一个工件两道工序都加工完后，再加工另一个工件；
+
+\hspace{2em}$x_2$：将所有工件的第一道工序都加工完，再加工所有工件的第二道工序。
+
+局中人 II 有三个策略：
+
+\hspace{2em}$y_1$：加工大工件；
+
+\hspace{2em}$y_2$：加工中等工件；
+
+\hspace{2em}$y_3$：加工小工件。
+
+按如下的矩阵表示 I 的赢得：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{cc} x_1 & x_2 \end{array} \\
+\begin{array}{c} y_1 \\ y_2 \\ y_3 \end{array} &
+\begin{pmatrix} -100 & -200 \\ -85 & -98 \\ -95 & -90 \end{pmatrix}
+\end{array}
+\]
+
+求这个对策的值并求最优策略。
+
+4. 设甲乙两国进行乒乓球团体赛，每队由三个人组成一个队参加比赛。甲的人员可组成 $4$ 个队，乙的人员可组成 $3$ 个队。根据以往的比赛记录，可知各种组成队法，相遇会反映在下面的矩阵里（代表甲的得分）：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{ccc} \text{第一队} & \text{第二队} & \text{第三队（乙）} \end{array} \\
+\begin{array}{c} \text{第 1 队} \\ \text{第 2 队} \\ \text{第 3 队} \\ \text{第 4 队} \end{array} &
+\left(\text{甲}\right)\begin{pmatrix} -6 & 1 & -8 \\ 3 & 2 & 4 \\ 9 & -1 & -9 \\ -3 & -1 & 6 \end{pmatrix}
+\end{array}
+\]
+问双方由哪个队上场是不冒风险的作法？
+
+5. 求给定矩阵对策在混合扩充后的最优策略和值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 0 & 1 & 2 \\ 2 & 0 & 1 \\ 1 & 2 & 0 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 0 & 5 & -4 \\ 3 & 9 & -6 \\ 3 & -1 & 2 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 2 & -2 & -2 \\ -2 & -2 & 6 \\ -2 & 4 & -2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 2 & 1 & -4 \\ 0 & -3 & 2 \\ 4 & 0 & 0 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(5)\quad $A=\begin{pmatrix} 10 & 0 & -8 \\ 18 & 6 & -12 \\ -2 & 6 & 4 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(6)\quad $A=\begin{pmatrix} 1 & 0 & 1 & 8 & 2 \\ 6 & 4 & 2 & 13 & 7 \\ 5 & 6 & 1 & 8 & 6 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(7)\quad $A=\begin{pmatrix} 6 & 2 & 2 \\ 2 & 2 & 10 \\ 2 & 8 & 2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(8)\quad $A=\begin{pmatrix} 2 & 2 & 6 \\ 2 & 10 & 2 \\ 8 & 2 & 2 \end{pmatrix}.$
+\end{minipage}
+
+（注意：(7) 与 (8) 的解之间有何关系）
+
+6. 用简便方法，求给定矩阵对策的解与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} -1 & -1 & 2 & 2 & 5 \\ 1 & 8 & 4 & 4 & -1 \\ 8 & 8 & 4 & 6 & 3 \\ 7 & 5 & 6 & 3 & 6 \\ 7 & 2 & 7 & 5 & -1 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 4 & 8 & 6 & 0 \\ 8 & 4 & 6 & 8 \\ 4 & 8 & 8 & 0 \\ 8 & 0 & 0 & 16 \end{pmatrix};$
+\end{minipage}
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(3)\quad $A=\begin{pmatrix} 1 & 7 & 4 \\ 6 & 2 & 6 \\ 5 & 1 & 6 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(4)\quad $A=\begin{pmatrix} 0 & 4 & 1 & 3 \\ -1 & 3 & 0 & 2 \\ -1 & -1 & 4 & 1 \end{pmatrix}.$
+\end{minipage}
+
+7. 某厂加工一批控制柜，想在包装、发运上节省些时间。按往常情况下可有四种包装方法，分①②③④四种；运输上也有三种运输的方法，分①②③三种。由于包装的简易关系，运输的损坏程度，统计规律可见下表：
+
+\begin{center}
+\begin{tabular}{c|ccc}
+ & ① & ② & ③ \\ \hline
+① & $2$ & $3$ & $4$ \\
+② & $1$ & $-7$ & $-8$ \\
+③ & $-1$ & $16$ & $-9$ \\
+④ & $0$ & $-3$ & $5$
+\end{tabular}
+\end{center}
+
+有的人向调度提议采用③种包装法，希望能得到②种运输方法。可是调度没有采纳这种意见，而是采用了①的包装法。问①包装法好的理由何在？
+
+8. 证明下列各题：
+
+（1）如果给定对策的赢得矩阵为
+\[ A=\begin{pmatrix} 0 & 1 & 2 \\ -1 & 0 & 3 \\ -2 & -3 & 0 \end{pmatrix}, \]
+求证：$1^{\circ}$ 对策的值是 $0$；$2^{\circ}$ 如 $(X^{*},\ Y^{*})$ 是解，那么 $(Y^{*},\ X^{*})$ 也是其解。
+
+（2）把上题的结论推广到一般：如果赢得矩阵 $A$ 是主对角线为 $0$ 的反对称矩阵，即 $a_{ii}=0$，当 $i \neq j$ 时 $a_{ij}=-a_{ji}$，求证：$1^{\circ}$ 对策的值是 $0$；$2^{\circ}$ 如 $(X^{*},\ Y^{*})$ 是解，那么 $(Y^{*},\ X^{*})$ 也是其解。
+
+（3）给定两个对策，其赢得矩阵分别为 $A_{m\times n}=(a_{ij})$ 和 $B_{m\times n}=(ka_{ij})$，其中 $k>0$。证明：这两个对策具有相同的最优策略，且它们的值之间具有关系 $kV_A=V_B$。
+
+9. 用线性规划的方法，求下列矩阵对应的对策的解与值：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 8 & 2 & 4 \\ 2 & 6 & 6 \\ 6 & 4 & 4 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 0 & 2 & 2 \\ 3 & 0 & 1 \\ 2 & 1 & 1 \end{pmatrix}.$
+\end{minipage}
+
+10. 用图解法，求给定矩阵对策的解与值，已知赢得矩阵是：
+
+\noindent\begin{minipage}[t]{0.48\linewidth}
+(1)\quad $A=\begin{pmatrix} 2 & 3 & 11 \\ 7 & 5 & 2 \end{pmatrix};$
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\linewidth}
+(2)\quad $A=\begin{pmatrix} 2 & 4 & 11 \\ 7 & 4 & 2 \end{pmatrix}.$
+\end{minipage}
+
+11. 证明下列各题：
+
+（1）给定一矩阵对策，其赢得矩阵为
+\[ A=\begin{pmatrix} a & 0 & 0 \\ 0 & b & 0 \\ 0 & 0 & c \end{pmatrix}, \]
+证明这一对策有解，且其解是唯一确定的；然后求出其解与值。其中 $a>b>c>0$。
+
+（2）给定一矩阵对策，其赢得矩阵为
+\[ A=\begin{pmatrix} a & 0 & 1 \\ 1 & a & 0 \\ 0 & 1 & a \end{pmatrix}, \]
+证明这一对策有唯一解。其中 $a>0$。
+
+（3）给定两个矩阵对策，其赢得矩阵分别为
+\[ A_1=\begin{pmatrix} a & 0 & 0 \\ 0 & a & 0 \\ 0 & 0 & a \end{pmatrix},\qquad A_2=\begin{pmatrix} 0 & a & 0 \\ 0 & 0 & a \\ a & 0 & 0 \end{pmatrix}, \]
+这两对策是否有相同的解？为什么？
+
+（4）一个 $m$ 阶方阵，它的每一行与每一列的元素都是由 $1$ 到 $m$ 的正整数组成的，这样的矩阵称为拉丁方阵。证明：如果一个矩阵对策的赢得矩阵为 $m$ 阶拉丁方阵时，这一对策的值就是 $V=\dfrac{m+1}{2}$。
+
+12. 设 $K$ 方用两个步兵营去夺取 $C$ 方的某个据点，每一个营都可以沿道路 $\mathrm{I}$ 与 $\mathrm{II}$ 中任何一条去攻取，$C$ 方用三个步兵营守自己的据点，可以用任何方式将三个营分配于道路 $\mathrm{I}$ 与 $\mathrm{II}$ 上去。如果在道路上 $K$ 方一个营与 $C$ 方一个营相遇，经过战斗，这时 $K$ 方胜 $C$ 方占领据点的概率为 $p_1$，败于 $C$ 方而撤退的概率为 $1-p_1$。如果在道路上 $K$ 方两个营与 $C$ 方两个营相遇开战，这时 $K$ 方胜 $C$ 方攻取据点的概率为 $p_2$，败的概率为 $1-p_2$。如果 $K$ 方被 $C$ 方三个营在同一处挡住，则 $K$ 方是当然败退。这样一来，$K$ 方有三个策略：$K_1$——两个营都沿 $\mathrm{I}$ 攻 $C$，$K_2$——两个营都沿 $\mathrm{II}$ 攻 $C$，$K_3$——每条道路上各配一个营攻。而 $C$ 方有四个策略，$C_1$——全部兵力守在 $\mathrm{I}$ 上，$C_2$——全部兵力守在 $\mathrm{II}$ 上，$C_3$——在 $\mathrm{I}$ 上部署一个营，在 $\mathrm{II}$ 上部署两个营，$C_4$——在 $\mathrm{I}$ 上部署两个营，在 $\mathrm{II}$ 上部署一个营。于是对策的
+
+矩阵为
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{cccc} C_1 & C_2 & C_3 & C_4 \end{array} \\
+\begin{array}{c} K_1 \\ K_2 \\ K_3 \end{array} &
+\begin{pmatrix} 0 & 1 & 1 & p_2 \\ 1 & 0 & p_2 & 1 \\ 1 & 1 & p_1 & p_1 \end{pmatrix}
+\end{array}
+\]
+求双方的最优策略以及对策的值。
+
+13. $K$ 方派出两架轰炸机去袭击 $C$ 方的某个设施，每一架轰炸机都带有巨大的杀伤武器。只要有一架飞到目的地，这个设施就肯定被摧毁。轰炸机可以从 $\mathrm{I}$、$\mathrm{II}$、$\mathrm{III}$ 三个方向任选一个方向接近目标。$C$ 方可以将高射炮配置在三个方面中的任何一个方面。$K$ 方有两个策略：$K_1$——两轰炸机各从一方接近目标；$K_2$——两架轰炸机从同一个方向接近目标。$C$ 方有三个策略，$C_1$——三个方面各配置一门炮；$C_2$——一个方面配置两门炮，另一个方面配置一门炮，第三个方面不配置炮；$C_3$——三门炮全配置在同一个方面上。其对策矩阵如下：
+\[
+\begin{array}{c@{\quad}c}
+ & \begin{array}{ccc} C_1 & C_2 & C_3 \end{array} \\
+\begin{array}{c} K_1 \\ K_2 \end{array} &
+\begin{pmatrix} 0 & \dfrac{2}{3} & 1 \\[4pt] 1 & \dfrac{2}{3} & \dfrac{2}{3} \end{pmatrix}
+\end{array}
+\]
+求双方的最优策略。

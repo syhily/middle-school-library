@@ -1,0 +1,168 @@
+\zxswsec{八、证明比例式或复杂的比例式}
+
+因为比例式可化成线段乘积之间的等式，而线段的乘积常可用面积公式表示。因此，运用面积关系证明比例式常常是比较方便的。
+
+\textbf{[证题术 3]}\quad 在证明比例关系时，可用面积比代替线段的比，反之亦然；并注意应用比例定理以简化证明。
+
+\textbf{[例 1]}\quad 在 $\triangle ABC$ 内任取一点 $P$，直线 $AP$、$BP$、$CP$ 分别交 $BC$、$CA$、$AB$ 于 $D$、$E$、$F$。求证：$\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1$。（图 21）
+
+\zxswfig{0.4}{tikz/dig_p043_001}{图 21}\textbf{证明}\quad 由比例定理，得
+\[\frac{AF}{BF} = \frac{\triangle APC}{\triangle BPC},\qquad \frac{BD}{CD} = \frac{\triangle APB}{\triangle APC},\qquad \frac{CE}{AE} = \frac{\triangle BPC}{\triangle APB}.\]
+\[\therefore\quad \frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = \frac{\triangle APC}{\triangle BPC} \cdot \frac{\triangle APB}{\triangle APC} \cdot \frac{\triangle BPC}{\triangle APB} = 1. \qquad \square\]
+
+在例 1 中，如果点 $P$ 在 $\triangle ABC$ 的外部，结论仍成立。证明过程与上述相同。请读者自己推证。
+
+\textbf{[例 2]}\quad $\odot O_1$、$\odot O_2$ 外切于点 $C$。外公切线 $AB$ 切 $\odot O_1$、$\odot O_2$ 于 $A$、$B$；设两圆的直径分别为 $d_1$、$d_2$，求证：$AB$ 为 $d_1$、$d_2$ 的比例中项。（图 22）
+
+\zxswfig{0.42}{tikz/dig_p044_001}{图 22}\textbf{证明}\quad 过 $C$ 点作公切线交 $AB$ 于 $D$，那末
+
+\[AD = BD = CD = \frac{AB}{2},\]
+且 $O_2D$ 平分 $\angle BDC$，
+\[\angle DAC = \frac{1}{2}\angle BDC,\]
+\[\therefore\quad O_2D \parallel AC,\]
+从而
+\[\triangle DAC = \triangle O_2AC.\]
+\[\therefore\quad \frac{1}{2}DA \cdot DC\sin\angle ADC = \frac{1}{2}AO_1 \cdot CO_2\sin\angle AO_1C.\]
+（斜高公式）
+\[\begin{aligned}
+&\because\quad \angle AO_1C + \angle ADC = 180^{\circ},\\
+&\therefore\quad \sin\angle ADC = \sin\angle AO_1C.\\
+&\therefore\quad DA \cdot DC = AO_1 \cdot CO_2.
+\end{aligned}\]
+即
+\[\left(\frac{AB}{2}\right)^2 = \left(\frac{d_1}{2}\right)\left(\frac{d_2}{2}\right). \qquad \square\]
+
+下面的例题，如果不用面积关系证，也是颇难入手的。
+
+\textbf{[例 3]}\quad $ABCD$ 为凸四边形，在 $AB$、$BC$、$CD$、$DA$ 边上顺次取 $F$、$G$、$H$、$E$，使
+\[\frac{FB}{FA} = \frac{HC}{HD} = \lambda,\]
+\[\frac{GC}{GB} = \frac{ED}{EA} = \mu,\]
+而 $P$ 点为 $FH$、$EG$ 的交点。求证：$PG:PE = \lambda$，$PH:PF = \mu$。（图 23）
+
+\zxswfig{0.38}{tikz/dig_p044_002}{图 23}
+\textbf{分析}\quad 要求比值 $\frac{PG}{PE}$，可把它化为面积的比
+\[\frac{\triangle FGH}{\triangle FEH} = \frac{PG}{PE}\]
+来求得。
+
+\textbf{证明}\quad 令 $\triangle FBH = x$，$\triangle FCH = y$，四边形 $BCHF$ 的面积为 $\omega$，那末
+\[\triangle GCH = \frac{\mu}{1+\mu}(\omega - x),\quad \triangle GBF = \frac{1}{1+\mu}(\omega - y),\]
+\[\begin{aligned}
+\therefore\quad \triangle FGH &= \omega - \frac{\mu}{1+\mu}(\omega - x) - \frac{1}{1+\mu}(\omega - y)\\
+&= \frac{\mu x + y}{1+\mu} = \frac{\mu}{1+\mu}\triangle FBH + \frac{1}{1+\mu}\triangle FCH.
+\end{aligned}\]
+
+同理可得
+\[\triangle FEH = \frac{\mu}{1+\mu}\triangle FAH + \frac{1}{1+\mu}\triangle FDH.\]
+\[\because\quad \triangle FBH = \lambda\triangle FAH,\quad \triangle FCH = \lambda\triangle FDH,\]
+\[\begin{aligned}
+\therefore\quad \triangle FGH &= \lambda\left(\frac{\mu}{1+\mu}\triangle FAH + \frac{1}{1+\mu}\triangle FDH\right)\\
+&= \lambda\triangle FEH,
+\end{aligned}\]
+\[\therefore\quad \frac{PG}{PE} = \frac{\triangle FGH}{\triangle FEH} = \lambda.\]
+
+同理可证 $PH:PF = \mu$。$\square$
+
+以上所讨论的比例式，两端仅含有乘除运算。如果同时含有加减运算，那末称它为复杂比例式。利用面积关系证明复杂比例式，也是相当有效的。
+
+\textbf{[证题术 4]}\quad 证明复杂比例式，可找寻与要证等式中线段有关的面积，分块计算再加减以列出等式，经适当变形而求得所要证明的比例式，有时可运用张角关系以简化证明。
+
+\textbf{[例 4]}\quad 如图 24 所示，$CD$ 是直角 $\triangle ABC$ 斜边 $AB$ 上的高，求证：
+\[\frac{1}{CB^2} + \frac{1}{AC^2} = \frac{1}{CD^2}.\]
+
+\zxswblockl{0.36}{tikz/dig_p046_001}{图 24}{\textbf{证明}\quad 由张角关系
+\[\begin{aligned}
+\frac{\sin 90^{\circ}}{CD} &= \frac{\sin\angle ACD}{CB} + \frac{\sin\angle BCD}{CA}\\
+&= \frac{\sin B}{CB} + \frac{\sin A}{AC}\\
+&= \frac{1}{CB} \cdot \frac{CD}{CB} + \frac{1}{AC} \cdot \frac{CD}{AC}
+\end{aligned}\]}\noindent
+
+两端除以 $CD$，得
+\[\frac{1}{CB^2} + \frac{1}{AC^2} = \frac{1}{CD^2}. \qquad \square\]
+
+\textbf{[例 5]}\quad 设 $AM$ 是 $\triangle ABC$ 的边 $BC$ 上的中线，任作一直线顺次交 $AB$、$AC$、$AM$ 于 $P$、$Q$、$N$。求证：$\frac{AB}{AP}$、$\frac{AM}{AN}$、$\frac{AC}{AQ}$ 成等差数列。（图 25）
+
+\zxswblockr{0.40}{tikz/dig_p046_002}{图 25}{\textbf{证明}\quad 由张角关系}\noindent
+\[\frac{\sin(\alpha+\beta)}{AN} = \frac{\sin\beta}{AP} + \frac{\sin\alpha}{AQ},\tag{1}\]\[\frac{\sin(\alpha+\beta)}{AM} = \frac{\sin\beta}{AB} + \frac{\sin\alpha}{AC}.\tag{2}\]
+又 $\because\quad MB = MC$，$\therefore\quad \triangle ABM = \triangle ACM$，
+即 $\quad AB \cdot AM\sin\alpha = AC \cdot AM\sin\beta$，
+
+\[\therefore\quad AB\sin\alpha = AC\sin\beta,\]
+\[\frac{\sin\beta}{AB} + \frac{\sin\alpha}{AC} = \frac{2\sin\beta}{AB} = \frac{2\sin\alpha}{AC}.\tag{3}\]
+
+(1)$\div$(2)，并利用 (3)，得
+\[\frac{AM}{AN} = \frac{\frac{\sin\beta}{AP} + \frac{\sin\alpha}{AQ}}{\frac{2\sin\beta}{AB} + \frac{2\sin\alpha}{AC}} = \frac{1}{2}\left(\frac{AB}{AP} + \frac{AC}{AQ}\right).\]
+\[\therefore\quad 2\frac{AM}{AN} = \frac{AB}{AP} + \frac{AC}{AQ}.\]
+
+即
+\[\frac{AM}{AN} - \frac{AB}{AP} = \frac{AC}{AQ} - \frac{AM}{AN}. \qquad \square\]
+
+\textbf{[例 6]}\quad 在圆内接四边形 $ABCD$ 中，$BC = CD$。求证：$AC^2 = AB \cdot AD + BC^2$。（图 26）
+
+\zxswblockr{0.37}{tikz/dig_p047_001}{图 26}{\textbf{证明}\quad 列出面积方程}
+
+\[S_{ABCD} = \triangle ABD + \triangle BCD,\tag{1}\]
+
+利用面积公式，(1) 式的右边得
+\[\begin{aligned}
+&\triangle ABD + \triangle BCD\\
+={}&\frac{1}{2}(AB \cdot AD + BC^2)\sin\angle BCD,
+\end{aligned}\]
+
+令圆的直径为 $d$，(1) 式的左边得
+\[\begin{aligned}
+S_{ABCD} &= \frac{1}{2}AC \cdot BD\sin\theta\\
+&= \frac{1}{2}AC \cdot d\sin\angle BCD \cdot \sin\theta\\
+&= \frac{1}{2}AC \cdot (d\sin(\angle 1 + \angle 2)) \cdot \sin\angle BCD\\
+&= \frac{1}{2}AC \cdot d \cdot \sin(\angle 1 + \angle 4) \cdot \sin\angle BCD\\
+&= \frac{1}{2}AC^2 \cdot \sin\angle BCD.
+\end{aligned}\]
+
+$\because\quad$ 左边 $=$ 右边，
+\[\therefore\quad AC^2 = AB \cdot AD + BC^2. \qquad \square\]
+
+下面一个例题，是人们熟知的托勒密（Ptolemaeus）定理，这里的证法与常见的不同。
+
+\textbf{[例 7]}\quad 设 $ABCD$ 是圆内接四边形，求证：$AC \cdot BD = AB \cdot CD + AD \cdot BC$。
+
+\zxswblockl{0.42}{tikz/dig_p048_001}{图 27}{\textbf{证明}\quad 设圆的直径为 $d$；过 $A$ 作圆的切线，切线与 $AB$、$AD$ 的夹角为 $\alpha$、$\delta$，令 $\angle BAC = \beta$、$\angle CAD = \gamma$（图 27）。由直径与弦的关系，得}
+
+\[AB = d\sin\alpha,\quad BC = d\sin\beta,\]
+\[CD = d\sin\gamma,\quad AD = d\sin\delta,\]
+\[AC = d\sin(\alpha+\beta),\quad BD = d\sin(\beta+\gamma),\]
+
+于是所要证的等式等价于
+\[d^2\sin(\alpha+\beta)\sin(\beta+\gamma) = d^2\sin\alpha\sin\gamma + d^2\sin\beta\sin\delta.\]
+
+由于 $\alpha + \beta + \gamma + \delta = 180^{\circ}$，可直接应用第 23 页三角恒等式的结论证得命题成立。$\square$
+
+可见用面积关系证明托勒密定理步骤极其简单。
+
+\zxswsub{练习题七}
+
+1. 在例 1 中，如果点 $P$ 在 $\triangle ABC$ 的外部，试证明有同样的结论。
+
+\zxswblockr{0.37}{tikz/dig_p048_002}{（第 2 题图）}{2. 直线 $FE$ 和 $\triangle ABC$ 的两边 $AB$、$AC$ 分别交于 $F$、$E$，并和 $BC$ 边的延长线交于 $D$。求证：
+\[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1.\]}\noindent
+3. 过 $\triangle ABC$ 的 $AC$ 边中点 $E$ 任作直线交 $AB$ 于 $F$，交 $BC$ 的延长线于 $D$。求证：$\frac{AF}{BF} = \frac{CD}{BD}$。
+
+4. 在 $\triangle ABC$ 内任取一点 $P$，连结 $AP$、$BP$、$CP$ 并且延长，分别交三边于 $D$、$E$、$F$。求证：$\frac{AP}{AD} + \frac{BP}{BE} + \frac{CP}{CF} = 2$。
+
+5. 求证：圆外切梯形的高是上、下底的比例中项。
+
+6. 在例 3 中，如果四边形 $ABCD$ 退化为三角形，结论如何？如果 $ABCD$ 是凹四边形或非简单四边形呢？
+
+7. 试应用本节例 3 的结果证明下列有趣的命题：设凸四边形 $ABCD$ 各边的三等分点顺次为 $G$、$H$、$L$、$K$、$F$、$E$、$I$、$J$；连结对边上两点的直线分别交于 $P$、$Q$、$R$、$S$；则四边形 $PQRS$ 的面积恰为四边形 $ABCD$ 面积的 $\frac{1}{9}$。（参看书末附图）
+
+8. 由 $P$ 点作四条射线，与直线 $l_1$、$l_2$ 分别交于 $A$、$B$、$C$、$D$ 和 $A'$、$B'$、$C'$、$D'$。求证：$\frac{A'B'}{C'B'}:\frac{A'D'}{C'D'} = \frac{AB}{CB}:\frac{AD}{CD}$。
+
+9. 在 $\square ABCD$ 的边 $AB$ 上取点 $P$，使 $AB = 3AP$，边 $AD$ 上取点 $Q$，使 $AD = 4AQ$。$PQ$ 交对角线 $AC$ 于 $M$。求证：$AC = 7AM$。
+
+10. 在 $\angle P$ 的一边上取两点 $A$、$D$，另一边上取两点 $B$、$C$，$AB$、$CD$ 交于 $Q$，而 $PQ$ 平分 $\angle APB$。求证：$\frac{AD}{BC} = \frac{AP \cdot DP}{CP \cdot BP}$。
+
+11. $M$ 是 $\triangle ABC$ 边 $BC$ 上任一点。任作一直线分别交 $AB$、$AM$、$AC$ 于 $P$、$N$、$Q$。如果 $MB:MC = \lambda:\mu$。求证：
+\[(\lambda + \mu)\frac{AM}{AN} = \lambda\frac{AB}{AP} + \mu\frac{AC}{AQ}.\]
+
+12. 设 $AE$ 是 $\triangle ABC$ 的角平分线，$AC = \lambda AB$。以 $AC$ 为直径作圆交直线 $AE$ 于 $D$。求证：$\frac{AE}{AD} = \frac{2}{1+\lambda}$。
+
+13. 四边形 $ABCD$ 内接于圆。求证：
+\[\frac{AC}{BD} = \frac{DC \cdot BC + AB \cdot AD}{BA \cdot BC + DC \cdot AD}.\]

@@ -1,0 +1,278 @@
+\zxswsec{七、佩尔方程}
+
+考察不定方程
+\begin{equation}
+x^2 - dy^2 = 1, \tag{1}
+\end{equation}
+其中 $d$ 为正整数。如果 $d$ 是某一整数 $p$ 的平方，即 \zxswerrata{$d = p^3$}{原书此处误植为 $p^3$，应为 $p^2$。}，则方程(1)可以写为
+\begin{equation}
+(x - py)(x + py) = 1. \tag{2}
+\end{equation}
+当 $x$、$y$ 为方程(1)的整数解时，$x - py$ 和 $x + py$ 都是整数，故由(2)式推出
+\[
+\zxswcases{$x - py$ & $= 1,$\\$x + py$ & $= 1,$}
+\qquad \text{和} \qquad
+\zxswcases{$x - py$ & $= -1,$\\$x + py$ & $= -1.$}
+\]
+由此推得
+\[
+\zxswcases{$x$ & $= 1,$\\$y$ & $= 0,$}
+\qquad \text{和} \qquad
+\zxswcases{$x$ & $= -1,$\\$y$ & $= 0.$}
+\]
+所以，当 $d$ 是一平方数时，方程(1)只有整数解 $(1, 0)$ 和 $(-1, 0)$。
+
+在 $d$ 不等于某一自然数的平方的条件下，方程(1)称为佩尔方程。读者自然要问，佩尔方程除了显然的解 $(1, 0)$ 和 $(-1, 0)$ 之外，还有没有其他的整数解？
+
+答案是肯定的。
+
+本节通过初等但冗长的计算和推理，证明佩尔方程有无穷多整数解，并求出它的全部整数解的表达式。
+
+\textbf{定理一}\quad 当 $d$ 不是某一自然数的平方数时，有无穷多对整数 $(x_i, y_i)$，适合
+\[
+|x_i^2 - dy_i^2| < 2\sqrt{d} + 1, \quad (i = 1, 2, 3, \cdots)
+\]
+
+\textbf{证明}\quad 首先，由于 $d$ 是一个非平方的整数，由第五节的定理一得知，$\sqrt{d}$ 是一个无理数。依第五节的定理三，对于任意给定的自然数 $n_1$，有一对整数 $(x_1, y_1)$，使
+\[
+|x_1 - \sqrt{d}y_1| < \frac{1}{n_1},
+\]
+其中 $1 \leqslant y_1 \leqslant n_1$，因此
+\[
+\begin{aligned}
+|x_1^2 - dy_1^2| &= |x_1 - \sqrt{d}y_1| \cdot |x_1 + \sqrt{d}y_1|\\
+&< \frac{1}{n_1}|x_1 + \sqrt{d}y_1|\\
+&= \frac{1}{n_1}|(x_1 - \sqrt{d}y_1) + 2\sqrt{d}y_1|\\
+&\leqslant \frac{1}{n_1}(|x_1 - \sqrt{d}y_1| + 2\sqrt{d}y_1) < \frac{1}{n_1}\left(\frac{1}{n_1} + 2\sqrt{d}y_1\right)\\
+&= \frac{1}{n_1^2} + 2\sqrt{d}\frac{y_1}{n_1} \leqslant 1 + 2\sqrt{d}.
+\end{aligned}
+\]
+由于 $\sqrt{d}$ 为无理数，$x_1 - \sqrt{d}y_1 \neq 0$，所以
+\[
+|x_1 - \sqrt{d}y_1| > 0,
+\]
+可取自然数 $n_2$ 适当大，使得
+\begin{equation}
+\frac{1}{n_2} < |x_1 - \sqrt{d}y_1|, \tag{3}
+\end{equation}
+对于这个 $n_2$，又依第五节的定理三，可求得一对整数 $(x_2, y_2)$，使
+\begin{equation}
+|x_2 - \sqrt{d}y_2| < \frac{1}{n_2}, \tag{4}
+\end{equation}
+其中 $1 \leqslant y_2 \leqslant n_2$。仿前，仍可推出
+\[
+|x_2^2 - dy_2^2| < 2\sqrt{d} + 1.
+\]
+由(3)式和(4)式，知
+\[
+|x_1 - \sqrt{d}y_1| > |x_2 - \sqrt{d}y_2|.
+\]
+续行此法以至无穷，可知有 $(x_i, y_i)$，使得：
+\[
+|x_i^2 - dy_i^2| < 2\sqrt{d} + 1, \qquad (i = 1, 2, 3, \cdots)
+\]
+其中 $y_i \geqslant 1$。并且，还有
+\begin{equation}
+|x_1 - \sqrt{d}y_1| > |x_2 - \sqrt{d}y_2| > |x_3 - \sqrt{d}y_3| > \cdots. \tag{5}
+\end{equation}
+由(5)式可见，只要 $i \neq j$，就有
+\[
+(x_i, y_i) \neq (x_j, y_j).
+\]
+这就是说，适合条件的整数对 $(x_i, y_i)$，$i = 1, 2, 3, \cdots$，确有无穷多，证完。
+
+\textbf{定理二}\quad 存在一个非零的整数 $k$，使不定方程
+\begin{equation}
+x^2 - dy^2 = k \tag{6}
+\end{equation}
+有无穷多整数解。
+
+\textbf{证明}\quad 由定理一得知，有无穷多对整数 $(x_i, y_i)$ 适合不等式
+\[
+-(2\sqrt{d} + 1) < x_i^2 - dy_i^2 < 2\sqrt{d} + 1, \quad (i = 1, 2, 3, \cdots)
+\]
+但是，在 $-(2\sqrt{d} + 1)$ 与 $2\sqrt{d} + 1$ 之间，只隔着有穷个整数，依原则三，在整数列
+\[
+x_1^2 - dy_1^2, \quad x_2^2 - dy_2^2, \quad x_3^2 - dy_3^2, \quad \cdots
+\]
+中，必有无穷项实际上是同一个整数，我们用 $k$ 来记它。$k$ 是一定不会等于零的，这是因为，假若 $k = 0$，将得出 $\sqrt{d}$ 为有理数。正是这个 $k$ 值，使得方程(6)有无穷多解，证完。
+
+\textbf{定理三}\quad 佩尔方程(1)除了显然解 $(\pm 1, 0)$ 之外，还有其他整数解。
+
+\textbf{证明}\quad 如果 $(x, y)$ 是方程(6)的解，显然 $(|x|, |y|)$ 也是方程(6)的解。所以，定理二实际上可以说成：存在无穷多对正整数 $(\xi_l, \eta_l)$ 和非零整数 $k$，使
+\[
+\xi_l^2 - d\eta_l^2 = k. \qquad (l = 1, 2, \cdots)
+\]
+遵照证明第四节例 2 时采用过的办法，把整数对 $(x, y)$ 按其各个坐标关于模 $|k|$ 的剩余分类，可把全部整数对分成 $|k| \times |k| = k^2$ 个互不相交的集合。无穷多个正整数对 $(\xi_l, \eta_l)$ 被分配在有限个集合之中，依抽屉原则三，一定至少有两对不同的正整数，如 $(\xi_i, \eta_i)$ 和 $(\xi_j, \eta_j)$，属于同一集合，即有
+\begin{equation}
+\left\{
+\begin{aligned}
+\xi_i &\equiv \xi_j \pmod{|k|},\\
+\eta_i &\equiv \eta_j \pmod{|k|}
+\end{aligned}
+\right\} \tag{7}
+\end{equation}
+同时成立。这时
+\[
+\begin{aligned}
+k^2 &= (\xi_i^2 - d\eta_i^2)(\xi_j^2 - d\eta_j^2)\\
+&= (\xi_i\xi_j - d\eta_i\eta_j)^2 - d(\xi_i\eta_j - \xi_j\eta_i)^2.
+\end{aligned}
+\]
+由于 $k \neq 0$，即得
+\begin{equation}
+\left(\frac{\xi_i\xi_j - d\eta_i\eta_j}{k}\right)^2 - d\left(\frac{\xi_i\eta_j - \xi_j\eta_i}{k}\right)^2 = 1. \tag{8}
+\end{equation}
+下面来证明两件事
+
+(i) $\dfrac{\xi_i\xi_j - d\eta_i\eta_j}{k}$ 和 $\dfrac{\xi_i\eta_j - \xi_j\eta_i}{k}$ 都是整数；
+
+(ii) $\dfrac{\xi_i\eta_j - \xi_j\eta_i}{k} \neq 0$。
+
+这两件事与(8)式合在一起，正好表明找到了佩尔方程的非显然解。
+
+先来证(i)。利用(7)式以及第四节中提到的同余式的性质，便可得到
+\[
+\begin{aligned}
+\xi_i\xi_j - d\eta_i\eta_j &\equiv \xi_i\xi_i - d\eta_i\eta_i \equiv \xi_i^2 - d\eta_i^2\\
+&\equiv k \equiv 0 \pmod{|k|},
+\end{aligned}
+\]
+以及
+\[
+\xi_i\eta_j - \xi_j\eta_i \equiv 0 \pmod{|k|}.
+\]
+这样就证完了(i)。再来证(ii)，假若
+\[
+\frac{\xi_i\eta_j - \xi_j\eta_i}{k} = 0,
+\]
+由此得到
+\[
+\frac{\xi_i}{\xi_j} = \frac{\eta_i}{\eta_j}.
+\]
+用 $\lambda$ 来记这个公共值，于是有
+\[
+\xi_i^2 - d\eta_i^2 = \lambda^2(\xi_j^2 - d\eta_j^2),
+\]
+此即 $k = \lambda^2 k$。由于 $k \neq 0$，故 $\lambda^2 = 1$，从而 $\lambda = \pm 1$。但因 $\xi_i$、$\xi_j$ 均为正数，只能是 $\lambda = 1$，由此得 $\xi_i = \xi_j$ 和 $\eta_i = \eta_j$，这与 $(\xi_i, \eta_i)$ 和 $(\xi_j, \eta_j)$ 是两对不同的正整数的事实相矛盾，这样就证完了(ii)。
+
+注意到(8)式，即知我们已经获得了佩尔方程的异于 $(\pm 1, 0)$ 的整数解。定理三到此证毕。
+
+下面求佩尔方程通解的表示法。
+
+\textbf{定理四}\quad 若 $(x_1, y_1)$ 和 $(x_2, y_2)$ 都是佩尔方程(1)的整数解，那么，由等式
+\begin{equation}
+x_3 + y_3\sqrt{d} = (x_1 + y_1\sqrt{d})(x_2 + y_2\sqrt{d}) \tag{9}
+\end{equation}
+所确定的整数对 $(x_3, y_3)$ 也是方程(1)的整数解。
+
+\textbf{证明}\quad 事实上，由(9)可得
+\[
+\begin{aligned}
+x_3 &= x_1x_2 + dy_1y_2,\\
+y_3 &= x_1y_2 + x_2y_1.
+\end{aligned}
+\]
+所以有
+\begin{equation}
+x_3 - y_3\sqrt{d} = (x_1 - y_1\sqrt{d})(x_2 - y_2\sqrt{d}). \tag{10}
+\end{equation}
+由(9)式和(10)式，可得
+\[
+\begin{aligned}
+x_3^2 - dy_3^2 &= (x_3 + y_3\sqrt{d})(x_3 - y_3\sqrt{d})\\
+&= (x_1 + y_1\sqrt{d})(x_1 - y_1\sqrt{d})\\
+&\quad \times (x_2 + y_2\sqrt{d})(x_2 - y_2\sqrt{d})\\
+&= (x_1^2 - dy_1^2)(x_2^2 - dy_2^2) = 1 \times 1 = 1.
+\end{aligned}
+\]
+这就证得了 $(x_3, y_3)$ 也是佩尔方程(1)的整数解，证毕。
+
+如果 $(x, y)$ 是佩尔方程(1)的整数解，并且 $x > 0$，$y > 0$，则称 $(x, y)$ 是方程(1)的正解。设 $(x_0, y_0)$ 是一切正解 $(x, y)$ 中使得数 $x + y\sqrt{d}$ 为最小的那个正解，我们有
+
+\textbf{定理五}\quad 佩尔方程的全部正解 $(x, y)$ 中的 $x$ 和 $y$，由公式
+\begin{equation}
+x + y\sqrt{d} = (x_0 + y_0\sqrt{d})^n \tag{11}
+\end{equation}
+确定（其中 $n = 1, 2, 3, \cdots$）。
+
+\textbf{证明}\quad 因为 $(x_0, y_0)$ 是方程(1)的一个正解，反复运用定理四，便可知由公式(11)确定的 $(x, y)$ 是方程(1)的正解。
+
+反过来，设 $(x, y)$ 是方程(1)的任何一个正解。因为 $x_0 \geqslant 1$，$y_0 \geqslant 1$，所以 $x_0 + y_0\sqrt{d} > x_0 \geqslant 1$，从而数列
+\begin{equation}
+x_0 + y_0\sqrt{d}, \quad (x_0 + y_0\sqrt{d})^2, \quad (x_0 + y_0\sqrt{d})^3, \quad \cdots \tag{12}
+\end{equation}
+严格上升而趋向于正无穷大。现在，由于
+\[
+x + y\sqrt{d} \geqslant x_0 + y_0\sqrt{d},
+\]
+可知 $x + y\sqrt{d}$ 一定会夹在数列(12)中的某两项之间，亦即有一自然数 $n$，使得
+\[
+(x_0 + y_0\sqrt{d})^n \leqslant x + y\sqrt{d} < (x_0 + y_0\sqrt{d})^{n+1},
+\]
+也就是
+\begin{equation}
+1 \leqslant \frac{x + y\sqrt{d}}{(x_0 + y_0\sqrt{d})^n} < x_0 + y_0\sqrt{d}. \tag{13}
+\end{equation}
+将上式中间那一项改写为
+\[
+\begin{aligned}
+&(x + y\sqrt{d})[(x_0 + y_0\sqrt{d})^{-1}]^n\\
+&= (x + y\sqrt{d})(x_0 - y_0\sqrt{d})^n,
+\end{aligned}
+\]
+并记之为 $x' + y'\sqrt{d}$。由于 $(x_0, -y_0)$ 和 $(x, y)$ 是方程(1)的整数解，反复运用定理四，可以得知 $(x', y')$ 也是方程(1)的整数解。在新的记号下，(13)式就是
+\begin{equation}
+1 \leqslant x' + y'\sqrt{d} < x_0 + y_0\sqrt{d}. \tag{14}
+\end{equation}
+在(14)式中，取倒数，得
+\begin{equation}
+0 < x_0 - y_0\sqrt{d} < x' - y'\sqrt{d} \leqslant 1. \tag{15}
+\end{equation}
+由(14)式和(15)式，可以推出
+\[
+2x' = (x' + y'\sqrt{d}) + (x' - y'\sqrt{d}) > 1 + 0 = 1,
+\]
+\[
+2y'\sqrt{d} = (x' + y'\sqrt{d}) - (x' - y'\sqrt{d}) \geqslant 1 - 1 = 0.
+\]
+由上述两式可见：$x' > 0$，$y' \geqslant 0$。如果 $y' > 0$，那么 $(x', y')$ 是方程(1)的正解，由(14)式可见，这与 $x_0$ 及 $y_0$ 为使 $x + y\sqrt{d}$ 最小的那个正解相矛盾。因此只能是 $y' = 0$；由(14)式与(15)式又得 $x' \geqslant 1 \geqslant x'$，这只能是 $x' = 1$，这也就是说(13)式的中间那一项实际上等于 $1$，即
+\[
+x + y\sqrt{d} = (x_0 + y_0\sqrt{d})^n.
+\]
+定理五证完。
+
+\textbf{定理六}\quad 佩尔方程的全部整数解 $(x, y)$，由方程
+\[
+x + y\sqrt{d} = \pm(x_0 + y_0\sqrt{d})^n \qquad (n = 0, \pm 1, \pm 2, \cdots)
+\]
+所确定。
+
+这一定理的证明是很明显的。$n = 0$ 时，决定着佩尔方程的显然解 $(\pm 1, 0)$，而当 $n$ 为自然数时，
+\[
+\begin{array}{r l}
++(x_0 + y_0\sqrt{d})^n & \text{决定着方程(1)的全部正解；}\\
+-(x_0 + y_0\sqrt{d})^n & \text{决定着方程(1)的全部负解；}
+\end{array}
+\]
+当 $n$ 为负整数时，由等式
+\[
+(x_0 + y_0\sqrt{d})^n = [(x_0 + y_0\sqrt{d})^{-n}]^{-1}
+\]
+可见，$(x_0 + y_0\sqrt{d})^n$ 决定着第四象限中双曲线(1)上的全部整点，$-(x_0 + y_0\sqrt{d})^n$ 则决定着第二象限中双曲线(1)上的全部整点。
+
+最后，看一个例子：佩尔方程
+\[
+x^2 - 3y^2 = 1
+\]
+有正解 $(x_0, y_0) = (2, 1)$，按定理六，其全部整数解 $(x, y)$ 由等式
+\[
+x + y\sqrt{3} = \pm(2 + \sqrt{3})^n \quad (n = 0, \pm 1, \pm 2, \cdots)
+\]
+所确定。
+
+例如，令 $n = 4$，因为
+\[
+(2 + \sqrt{3})^4 = 97 + 56\sqrt{3},
+\]
+所以 $(97, 56)$ 就是原方程的一个整数解，这是可以直接代入原方程来验证的。

@@ -1,0 +1,81 @@
+\zxswsec{牛顿的椭圆问题}
+
+“求内切于已知四边形的所有椭圆的中心的轨迹.”
+
+牛顿为了确定内切于已知四边形的所有椭圆的中心的轨迹，首先提出下面的定理并给予证明，即
+
+“一切外切于圆的四边形，它们的对角线中点的连线都通过该圆的中心.”
+
+要证明这一定理还需先证明一个辅助定理：“具有固定底边及面积之和不变的两个三角形的公共顶点的轨迹是一条直线.”
+
+\textbf{证明}\quad 假设 $\triangle ABC$ 和 $\triangle ADE$ 的两固定底边分别在 $Oy$、$Ox$ 轴上（图 2-66），则公共顶点到两底边的距离就是点 $A$ 的坐标 $x$ 和 $y$，设两三角形面积之和为定值 $k$，则
+\[
+\frac{1}{2}\cdot a\cdot x+\frac{1}{2}\cdot b\cdot y=k,
+\]
+
+\zxswfig{0.4}{tikz/dig_p254_001}{图 2-66}
+
+\[
+ax+by=2k.
+\]
+
+这是一条直线的方程.
+
+如果两三角形的固定底边不在坐标轴上，也可证明公共顶点的轨迹是直线. 因此，具有固定底边及面积之和不变的两个三角形公共顶点的轨迹是一条直线.
+
+下面证明“一切外切于圆的四边形，它们的对角线中点的连线都通过该圆的中心.”
+
+\zxswfig{0.42}{tikz/dig_p255_001}{图 2-67}
+
+已知：如图 2-67，四边形 $BCDE$ 外切于圆 $O$，$A$、$A_{1}$ 分别为对角线 $BD$ 和 $CE$ 的中点.
+
+求证：$A$ 与 $A_{1}$ 的连线通过圆心 $O$.
+
+\textbf{证明}\quad 设 $S_{BCDE}=2k$. 连结 $AC$ 与 $AE$.
+
+\[
+S_{\triangle ABC}=\frac{1}{2}S_{\triangle BCD},\qquad S_{\triangle ADE}=\frac{1}{2}S_{\triangle BED}.
+\]
+
+两式相加，得
+\[
+\begin{aligned}
+S_{\triangle ABC}+S_{\triangle ADE}&=\frac{1}{2}S_{\triangle BCD}+\frac{1}{2}S_{\triangle BED}\\
+&=\frac{1}{2}S_{BCDE}=\frac{1}{2}\cdot 2k=k.
+\end{aligned}
+\]
+
+同理，可证
+\[
+S_{\triangle A_{1}BC}+S_{\triangle A_{1}DE}=k.
+\]
+
+根据辅助定理，可知 $A$ 与 $A_{1}$ 都是具备相同条件的两三角形的公共顶点，所以都在同一条直线上，即 $A$ 与 $A_{1}$ 的连线上.
+
+\zxswfig{0.42}{tikz/dig_p256_001}{图 2-68}
+
+如图 2-68，连结 $OB$、$OC$、$OD$ 与 $OE$，并设 $BC=a$，$CD=c$，$DE=b$，$BE=d$，则
+\[
+\begin{aligned}
+&S_{\triangle OBC}+S_{\triangle ODE}\\
+=&\frac{1}{2}a\cdot r+\frac{1}{2}b\cdot r\\
+=&\frac{r}{2}(a+b),
+\end{aligned}
+\]
+\[
+\begin{aligned}
+&S_{\triangle OCD}+S_{\triangle OBE}\\
+=&\frac{1}{2}c\cdot r+\frac{1}{2}d\cdot r=\frac{r}{2}(c+d),
+\end{aligned}
+\]
+
+这里 $a+b=c+d$（圆外切四边形对边之和相等）.
+
+于是
+\[
+S_{\triangle OBC}+S_{\triangle ODE}=S_{\triangle OCD}+S_{\triangle OBE}=\frac{1}{2}\cdot 2k=k.
+\]
+
+$O$ 为 $\triangle OBC$ 与 $\triangle ODE$ 的公共顶点，且固定边为 $BC$、$DE$，$S_{\triangle OBC}+S_{\triangle ODE}=k$，根据辅助定理，公共顶点的轨迹是一条过点 $O$ 的直线，也就是连结点 $A$、$A_{1}$ 的直线，于是证得点 $A$ 与 $A_{1}$ 的连线通过点 $O$.
+
+有了这定理作基础，就能解决牛顿的椭圆问题. 我们把内切于已知四边形的任意椭圆作为一个圆的法向投影，由于外切于圆的四边形，它的法向投影仍为四边形，\zxswerrata{平分}{应为“中点”}在法向投影中是保持不变的，圆的中心法向投影为椭圆的中心，根据外切于圆的四边形，它的对角线中点的连线通过圆的中心，所以经法向投影后椭圆的中心仍在四边形的对角线中点的连线上，为此得到内切于已知四边形的所有椭圆中心的轨迹是一条直线，是一条连接四边形对角线中点的直线.

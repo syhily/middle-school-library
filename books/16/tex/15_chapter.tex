@@ -1,0 +1,34 @@
+\zxswsec{1. $a_{n+1}-A(n)a_{n}=0$ 型}
+
+这种类型的方程，我们可用递推的方法求解，即通过
+\[
+a_{n+1}=A(n)a_{n}=A(n)A(n-1)a_{n-1}=\cdots
+=A(n)A(n-1)\cdots A(1)a_{1}
+\]
+的递推关系，得出
+\[
+a_{n}=\prod_{i=1}^{n-1}A(i)a_{1}.
+\]
+
+[例1] 若 $a_{n+1}-(n+1)a_{n}=0$，求 $a_{n}$.
+
+解
+\[
+\begin{aligned}
+\because\quad a_{n+1}&=(n+1)a_{n}=(n+1)n a_{n-1}=\cdots\\
+&=(n+1)!\,a_{0},\\
+\therefore\quad a_{n}&=n!\,a_{0}.
+\end{aligned}
+\]
+
+[例2] 若 $(n+1)a_{n+1}-(m-n)a_{n}=0$，且 $m$ 为常数，$m\in N$，$a_{0}=K$. 求数列 $\{a_{n}\}$ 的通项.
+
+解
+\[
+\begin{aligned}
+\because\quad a_{n+1}&=\frac{m-n}{n+1}a_{n}=\frac{(m-n)(m-n+1)}{(n+1)n}a_{n-1}=\cdots\\
+&=\frac{(m-n)(m-n+1)(m-n+2)\cdots(m-1)}{(n+1)n(n-1)\cdots 2}a_{1}\\
+&=C_{m}^{n+1}a_{0}=K\cdot C_{m}^{n+1},\\
+\therefore\quad a_{n}&=KC_{m}^{n}.
+\end{aligned}
+\]

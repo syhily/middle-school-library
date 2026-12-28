@@ -1,0 +1,203 @@
+\zxswsec{六、莫雷定理}
+
+1899 年，F. 莫雷（Morley，1860—1937）发现了一个有趣的初等几何定理：如图 13，若
+\[ \angle 1=\angle 2=\angle 3,\quad \angle 4=\angle 5=\angle 6,\quad \angle 7=\angle 8=\angle 9, \]
+则 $\triangle PQT$ 是正三角形。
+
+从角的顶点引出的两条射线，如果将角分成相等的三部
+分，就叫做这个角的三等分角线。如图 13 中的 $AQ$ 和 $AT$ 就是 $\angle CAB$ 的三等分角线。而 $AT$、$BT$ 叫做相邻的三等分角线。利用这样的术语，上述定理可以叙述成：
+
+\zxswfig{0.45}{tikz/dig_p045_001}{图 13}
+
+\textbf{莫雷定理}\quad 任意三角形的内角的相邻三等分角线的三个交点是一个正三角形的顶点。
+
+这个定理已经有了很多证法。这里介绍三种不同类型的证明方法：证法 1 是三角法，基本思路是算出三角形 $PQT$ 三条边的长度，证明它们相等。证法 2 是几何法，基本思路是作一个正三角形出来，证明它与 $\triangle PQT$ 重合。证法 3 是代数法，基本想法是利用单位根和上节的法则 3。
+
+\textbf{证法 1}\quad 如图 13，在 $\triangle AQC$ 中，
+\[ \frac{AQ}{\sin\dfrac{C}{3}}=\frac{CA}{\sin\dfrac{C+A}{3}}. \]
+但
+\[ \sin\frac{C+A}{3}=\sin\frac{\pi-B}{3}=\sin\left(\frac{\pi}{3}-\frac{B}{3}\right), \]
+因而
+\[ AQ=\frac{CA\sin\dfrac{C}{3}}{\sin\left(\dfrac{\pi}{3}-\dfrac{B}{3}\right)}=\frac{2R\sin B\sin\dfrac{C}{3}}{\sin\left(\dfrac{\pi}{3}-\dfrac{B}{3}\right)}, \]
+$R$ 为 $\triangle ABC$ 的外接圆半径。因为有恒等式
+\[
+\begin{aligned}
+\sin 3\varphi&=\sin\varphi(3\cos^{2}\varphi-\sin^{2}\varphi) \\
+&=4\sin\varphi\left(\frac{\sqrt{3}}{2}\cos\varphi-\frac{1}{2}\sin\varphi\right)\left(\frac{\sqrt{3}}{2}\cos\varphi+\frac{1}{2}\sin\varphi\right) \\
+&=4\sin\varphi\sin\left(\frac{\pi}{3}-\varphi\right)\sin\left(\frac{\pi}{3}+\varphi\right),
+\end{aligned}
+\]
+由此
+\[ AQ=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{\pi+B}{3}. \]
+类似地得到
+\[ AT=8R\sin\frac{C}{3}\sin\frac{B}{3}\sin\frac{\pi+C}{3}. \]
+但
+\[ QT^{2}=AQ^{2}+AT^{2}-2AQ\cdot AT\cos\frac{A}{3}, \]
+所以
+\[
+\begin{aligned}
+QT^{2}&=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left[\sin^{2}\frac{\pi+B}{3}+\sin^{2}\frac{\pi+C}{3}\right. \\
+&\quad \left.+2\sin\frac{\pi+B}{3}\sin\frac{\pi+C}{3}\cos\left(\pi-\frac{\pi-B-C}{3}\right)\right] \\
+&=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\left(\sin^{2}\frac{\pi+B}{3}+\sin^{2}\frac{\pi+C}{3}\right. \\
+&\quad \left.+2\sin\frac{\pi+B}{3}\sin\frac{\pi+C}{3}\cos\frac{2\pi+B+C}{3}\right).
+\end{aligned}
+\]
+利用恒等式
+\[
+\begin{aligned}
+&\sin^{2}u+\sin^{2}v+2\sin u\sin v\cos(u+v) \\
+&\quad =\sin^{2}u+\sin^{2}v-2\sin u\sin v\cos(\pi-u-v) \\
+&\quad =\sin^{2}(\pi-u-v)=\sin^{2}(u+v),
+\end{aligned}
+\]
+（其中借助余弦定律，考虑单位圆的一个内接三角形，其三个角为 $u$，$v$，$\pi-u-v$。）我们有
+\[ QT^{2}=64R^{2}\sin^{2}\frac{B}{3}\sin^{2}\frac{C}{3}\sin^{2}\frac{2\pi+B+C}{3}, \]
+\[ QT=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{2\pi+\pi-A}{3}. \]
+所以
+\[ QT=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{A}{3}. \]
+利用循环置换，得到
+\[ QT=TP=PQ=8R\sin\frac{B}{3}\sin\frac{C}{3}\sin\frac{A}{3}, \]
+所以 $\triangle PQT$ 是正三角形，证完。
+
+上面的三角证法，基本思路虽然简单，只要算出 $\triangle PQT$ 的三边，并且证明这三边的表达式相等，但是为了导出一个具有轮换形状的边长表达式，也费了不少周折。但是，三角证法兜的圈子，比起几何证法来，又是小巫见大巫了。因为如果用几何方法直接证明原来的命题非常困难，通常只能采取间接证法，绕一个很大的大圈子，才能达到所需的结论。下面介绍的证法，比较而言，在几何证法中算得上是简单易懂的一种了。它是文卡塔查连伽首先提出的。
+
+\textbf{证法 2}\quad 如图 14，设 $ABC$ 为已知三角形。首先作 $\triangle P'BC$，使
+\[ \angle P'BC=\frac{2}{3}\angle ABC,\quad \angle P'CA=\frac{2}{3}\angle ACB, \]
+并设 $P$ 是 $\triangle P'BC$ 的内心。在 $CP'$ 和 $BP'$ 上分别确定点 $Q$ 和 $R$，使
+\[ \angle P'PQ=\angle P'PR=\frac{\pi}{6}. \]
+
+\zxswfig{0.42}{tikz/dig_p047_001}{图 14}
+
+由此不难推出，$\triangle PQR$ 是正三角形。设 $O$ 是 $\triangle PQR$ 的中心。分别引 $QO$ 和 $RO$，对应地交 $CP$ 延长线和 $BP$ 延长线于点 $Q'$ 和 $R'$，再设 $Q'R$ 与 $QR'$ 两直线交于点 $X$。我们将证明 $X$ 与 $A$ 重合，并且 $\triangle PQR$ 是 $\triangle ABC$ 的“莫雷三角形”。
+从图 14 看出，
+\[
+\begin{aligned}
+\angle XRB&=\angle P'RQ'=\angle P'RQ+\angle QRQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\angle QPQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\angle QPP'+\angle P'PQ' \\
+&=\frac{\pi}{2}-\angle RP'O+\frac{\pi}{6}+(\angle P'CP+\angle PP'O) \\
+&=\frac{2\pi}{3}+\frac{C}{3},
+\end{aligned}
+\]
+以及
+\[
+\begin{aligned}
+\angle XR'B&=2\angle RR'P=2\left(\pi-\frac{\pi}{6}-\angle RPR'\right) \\
+&=2\left[\frac{5\pi}{6}-\left(\frac{\pi}{6}+\angle P'PR'\right)\right] \\
+&=\frac{4\pi}{3}-2\left(\frac{B}{3}+\angle BP'P\right) \\
+&=\frac{4\pi}{3}-\frac{2B}{3}-\left(\pi-\frac{2B}{3}-\frac{2C}{3}\footnotemark\right) \\
+&=\frac{\pi}{3}+\frac{2C}{3}.
+\end{aligned}
+\]
+\footnotetext{校订注：上式倒数第二行括号内的“$\dfrac{2C}{3}$”系原书误植，应为“$\dfrac{C}{3}$”（由 $2\angle BP'P=\angle BP'C=\pi-\dfrac{2B}{3}-\dfrac{C}{3}$ 可知），末行结果无误。}
+
+所以
+\[ \angle XRB=\frac{1}{2}\pi+\frac{1}{2}\angle XR'B. \tag{1} \]
+因为 $RR'$ 平分 $\angle XR'B$，从 (1) 式可知 $R$ 是 $\triangle XR'B$ 的内心，所以
+\[ \angle XBR=\frac{1}{3}\angle ABC,\quad \angle BXR=\angle RXR', \]
+并且 $X$ 在边 $AB$ 上。同理可证 $Q$ 是 $\triangle XQ'C$ 的内心，因而
+\[ \angle XCQ=\frac{1}{2}\angle ACB,\quad \angle CXQ=\angle QXR, \]
+并且 $X$ 在 $AC$ 上，因为 $X$ 既在 $AB$ 上，又在 $AC$ 上，所以 $X$ 与 $A$ 重合。由此推出 $AR$，$AQ$ 是 $\angle BAC$ 的三等分角线，并且 $\triangle PQR$ 是 $\triangle ABC$ 的“莫雷三角形”。前面又已证明 $\triangle PQR$ 是正三角形，因而定理得到完全的证明。
+
+在证法 2 中，关键的一步是从 (1) 式和 $RR'$ 平分 $\angle XR'B$ 推出 $R$ 是 $\triangle XR'B$ 的内心。文卡塔查连伽的证明过程写得很精炼，写到这一步时，只是轻描淡写地一带而过，其实这一步不是很明显的，有兴趣的读者可作为练习题自己补出证明（参考本书末尾练习题第 2 题）。
+
+在转入证法 3 以前，先介绍一个很有用的法则，它在利用复数解几何题时常被用到。将它补充到上一节的三个法则之后，编号为法则 4。
+
+法则 4\quad 设 $A(a)$，$B(b)$，$C(c)$，$D(d)$ 是复平面单位圆 $z\bar{z}=1$ 上的四个点，直线 $AB$ 和 $CD$ 交于点 $S(s)$，则
+\[ \bar{s}=\frac{a+b-c-d}{ab-cd}. \]
+
+\textbf{证}\quad 因为交点 $S$ 在直线 $AB$ 上，所以
+\[ \frac{s-a}{s-b}=\lambda \quad \text{（实数）}. \tag{1} \]
+又因为交点 $S$ 也在直线 $CD$ 上，所以
+\[ \frac{s-c}{s-d}=\mu \quad \text{（实数）}. \tag{2} \]
+由于 $A$，$B$，$C$，$D$ 是单位圆上的四点，所以
+\[ a\bar{a}=b\bar{b}=c\bar{c}=d\bar{d}=1, \tag{3} \]
+并且当交点 $S$ 在圆内时 $\lambda<0$，$\mu<0$，当 $S$ 在圆外时 $\lambda>0$，$\mu>0$。总之，$\lambda$ 与 $\mu$ 同号。
+
+又根据圆的性质，无论交点 $S$ 在圆内或圆外，都有 $SA\cdot SB=SC\cdot SD$，即
+\[|s-a|\cdot|s-b|=|s-c|\cdot|s-d|.\tag{4}\]
+但由(1)式得
+\[|s-a|=\pm\lambda|s-b|=\pm\frac{s-a}{s-b}|s-b|,\tag{5}\]
+由(2)式得
+\[|s-c|=\pm\mu|s-d|=\pm\frac{s-c}{s-d}|s-d|,\tag{6}\]
+将(5)式和(6)式代入(4)式，并注意 $\lambda$ 与 $\mu$ 同号，得到
+\[\frac{s-a}{s-b}|s-b|^{2}=\frac{s-c}{s-d}|s-d|^{2},\]
+即
+\[\begin{aligned}
+\frac{s-a}{s-b}\cdot(s-b)(\bar{s}-\bar{b})&=\frac{s-c}{s-d}\cdot(s-d)(\bar{s}-\bar{d}),\\
+(s-a)(\bar{s}-\bar{b})&=(s-c)(\bar{s}-\bar{d}).
+\end{aligned}\]
+展开后化简，得
+\[s(\bar{b}-\bar{d})+\bar{s}(a-c)=a\bar{b}-c\bar{d}.\tag{7}\]
+(7)式取共轭，得
+\[s(\bar{a}-\bar{c})+\bar{s}(b-d)=\bar{a}b-\bar{c}d.\tag{8}\]
+我们来解(7)、(8)这两个方程以获得 $\bar{s}$. 注意
+\[\bar{a}=\frac{1}{a},\quad \bar{b}=\frac{1}{b},\quad \bar{c}=\frac{1}{c},\quad \bar{d}=\frac{1}{d}\]
+等等.
+\[\bar{s}=\frac{\left|\begin{array}{cc}\bar{b}-\bar{d}&a\bar{b}-c\bar{d}\\\bar{a}-\bar{c}&\bar{a}b-\bar{c}d\end{array}\right|}{\left|\begin{array}{cc}\bar{b}-\bar{d}&a-c\\\bar{a}-\bar{c}&b-d\end{array}\right|}=\frac{\Delta_{2}}{\Delta}.\]
+而其中
+\[\begin{aligned}
+\Delta_{2}&=(\bar{b}-\bar{d})(\bar{a}b-\bar{c}d)-(a\bar{b}-c\bar{d})(\bar{a}-\bar{c})\\
+&=\left(\frac{1}{b}-\frac{1}{d}\right)\left(\frac{b}{a}-\frac{d}{c}\right)-\left(\frac{a}{b}-\frac{c}{d}\right)\left(\frac{1}{a}-\frac{1}{c}\right)\\
+&=\frac{(bc-ad)(d-b)}{abcd}-\frac{(ad-bc)(c-a)}{abcd}\\
+&=\frac{(bc-ad)(d-b+a-c)}{abcd},\\
+\Delta&=(\bar{b}-\bar{d})(b-d)-(a-c)(\bar{a}-\bar{c})\\
+&=b\bar{b}-\bar{d}b-\bar{b}d+d\bar{d}-a\bar{a}+a\bar{c}+c\bar{a}-c\bar{c}\\
+&=-\frac{b}{d}-\frac{d}{b}+\frac{a}{c}+\frac{c}{a}=\frac{ad-bc}{dc}+\frac{bc-ad}{ab}\\
+&=\frac{(bc-ad)(dc-ab)}{abcd}.
+\end{aligned}\]
+所以最后得到
+\[\bar{s}=\frac{\Delta_{2}}{\Delta}=\frac{a+b-c-d}{ab-cd}.\]
+
+必须注意，公式左端是 $s$ 的共轭复数 $\bar{s}$，而右端的每个复数却都不带共轭记号.
+
+法则4不但可应用于问题中包含圆周的情形，而且问题中本来没有圆时还可作一个辅助圆出来. 在证明莫雷定理时就是这样的.
+
+现在回到莫雷定理的证明.
+
+\textbf{证法 3}\quad 作 $\triangle ABC$ 的外接圆，并将它取成单位圆 $z\bar{z}=1$. 又令 $a=\beta^{3}$，$b=\beta^{3}\gamma^{3}$，$c=\alpha^{3}\beta^{3}\gamma^{3}=1$（图15）. 这时，点 $\beta$，$\beta^{2}$ 将 $\overset{\frown}{CA}$ 三等分，因而这两点与 $B$ 点的连线是 $\angle ABC$ 的三等分角线. 同样地，点 $\beta^{3}\gamma$，$\beta^{3}\gamma^{2}$ 与 $C$ 点的连线是 $\angle BCA$ 的三等分角线；点 $\alpha\beta^{3}\gamma^{3}$，$\alpha^{2}\beta^{3}\gamma^{3}$ 与 $A$ 点的连线是 $\angle CAB$ 的三等分角线. 因而，设 $P$，$Q$，$R$ 对应的复数为 $p$，$q$，$r$，则由法则4，
+\zxswfig{0.38}{tikz/dig_p052_001}{图 15}
+并且注意 $\alpha^{3}\beta^{3}\gamma^{3}=1$，得到
+\[\begin{aligned}
+\bar{p}&=\frac{1+\beta^{3}\gamma^{2}-\beta-\beta^{3}\gamma^{3}}{\beta^{3}\gamma^{2}-\beta^{4}\gamma^{3}}\\
+&=\frac{(1-\beta^{3}\gamma^{3})-\beta(1-\beta^{2}\gamma^{2})}{\beta^{3}\gamma^{2}(1-\beta\gamma)}\cdot\alpha^{3}\beta^{3}\gamma^{3}\\
+&=[(1+\beta\gamma+\beta^{2}\gamma^{2})-\beta(1+\beta\gamma)]\alpha^{3}\gamma;\\
+\bar{q}&=\frac{\alpha^{3}\beta^{3}\gamma^{3}+\beta^{3}\gamma-\beta^{3}-\alpha^{2}\beta^{3}\gamma^{3}}{\beta^{3}\gamma-\alpha^{2}\beta^{6}\gamma^{3}}\\
+&=\frac{\beta^{3}(\alpha^{3}\gamma^{3}+\gamma-1-\alpha^{2}\gamma^{3})}{\beta^{3}(\gamma-\alpha^{2}\beta^{3}\gamma^{3})}\cdot\frac{\alpha}{\alpha}\\
+&=\frac{(\alpha^{3}\gamma^{3}-1)-\gamma(\alpha^{2}\gamma^{2}-1)}{\alpha\gamma-1}\cdot\alpha\\
+&=\alpha[(\alpha^{2}\gamma^{2}+\alpha\gamma+1)-\gamma(\alpha\gamma+1)]\\
+\bar{r}&=\frac{\beta^{2}+\beta^{3}\gamma^{3}-\beta^{3}-\alpha\beta^{3}\gamma^{3}}{\beta^{5}\gamma^{3}-\alpha\beta^{6}\gamma^{3}}\\
+&=\frac{\beta^{2}(\alpha^{3}\beta^{3}\gamma^{3}+\beta\gamma^{3}-\alpha^{3}\beta^{4}\gamma^{3}-\alpha\beta\gamma^{3})}{\beta^{5}\gamma^{3}(1-\alpha\beta)}\cdot\alpha^{3}\beta^{3}\gamma^{3}\\
+&=\frac{\beta\gamma^{3}(1-\alpha^{3}\beta^{3})-\alpha\beta\gamma^{3}(1-\alpha^{2}\beta^{2})}{1-\alpha\beta}\cdot\alpha^{3}\\
+&=\alpha^{3}\beta\gamma^{3}[(1+\alpha\beta+\alpha^{2}\beta^{2})-\alpha(1+\alpha\beta)].
+\end{aligned}\]
+
+注意到
+\[\alpha\beta\gamma=\omega,\]
+$\omega$ 是三次虚单位根，我们有
+\[\begin{aligned}
+&\bar{p}+\bar{\omega}\bar{q}+\overline{\omega^{2}}\bar{r}=\bar{p}+\omega^{2}\bar{q}+\omega\bar{r}=\bar{p}+\alpha^{2}\beta^{2}\gamma^{2}\bar{q}+\alpha\beta\gamma\bar{r}\\
+={}&\alpha^{3}\gamma(1+\beta\gamma+\beta^{2}\gamma^{2}-\beta-\beta^{2}\gamma)\\
+&+\alpha^{3}\beta^{2}\gamma^{2}(\alpha^{2}\gamma^{2}+\alpha\gamma+1-\alpha\gamma^{2}-\gamma)\\
+&+\alpha^{4}\beta^{2}\gamma^{4}(1+\alpha\beta+\alpha^{2}\beta^{2}-\alpha-\alpha^{2}\beta)\\
+={}&\alpha^{2}\gamma(\alpha\beta\gamma+\alpha^{2}\beta^{2}\gamma^{2}+1)=\alpha^{2}\gamma(\omega+\omega^{2}+1)=0.
+\end{aligned}\]
+取共轭，得到
+\[p+\omega q+\omega^{2}r=0,\]
+所以由法则3，知道 $\triangle PQR$ 是正三角形，证完.
+
+注意，从证法3的证明过程看出，关键在于 $\alpha\beta\gamma$ 是三次虚单位根，如果把证明过程中的 $\beta$ 全部换成 $\beta_{1}$，使 $\beta_{1}=\omega\beta$，则
+\[\alpha\beta_{1}\gamma=\alpha\beta\gamma\cdot\omega=\omega^{2},\]
+即 $\alpha\beta_{1}\gamma$ 仍然是\zxswerrata{三次复单位根}{原文如此，应为“三次虚单位根”}，同时将条件中角 $ABC$ 的三等分角线换成点 $B(\beta_{1}^{3}\gamma^{3})$ 分别与点 $\beta_{1}$，$\beta_{1}^{2}$ 的连线（图16），其余不变，则点 $P$，$Q$，$R$ 的表达式仍然有效（$\beta$ 换成 $\beta_{1}$），并且仍有
+\[\bar{p}+\alpha^{2}\beta_{1}^{2}\gamma^{2}\bar{q}+\alpha\beta_{1}\gamma\bar{r}=0,\]
+即 $\bar{p}+\omega\bar{q}+\omega^{2}\bar{r}=0$，因而 $p+\omega r+\omega^{2}q=0$，
+\zxswfig{0.36}{tikz/dig_p053_001}{图 16}
+所以这时得到的 $\triangle PQR$ 也是正三角形（图16）.
+
+一般地，可以将 $\alpha$，$\beta$，$\gamma$ 各乘上一个三次单位根（1，$\omega$ 或 $\omega^{2}$），得到 $\alpha_{1}$，$\beta_{1}$，$\gamma_{1}$，使
+\[\alpha_{1}\beta_{1}\gamma_{1}\neq1,\]
+则仍有
+\[\alpha_{1}^{3}\beta_{1}^{3}\gamma_{1}^{3}=1\]
+和
+\[1+\alpha_{1}\beta_{1}\gamma_{1}+\alpha_{1}^{2}\beta_{1}^{2}\gamma_{1}^{2}=0,\]
+结果，证法3的论证过程仍能搬用过来，因而得到的新三角形 $PQR$ 还是正三角形. 由于 $\alpha_{1}$ 可有三种不同情况（等于 $\alpha$，$\alpha\omega$ 或 $\alpha\omega^{2}$），$\beta_{1}$ 和 $\gamma_{1}$ 也各有三种类似的不同情况，三者搭配共有27种不同情况，其中剔除乘积 $\alpha_{1}\beta_{1}\gamma_{1}=1$ 的9种情况，最后得到18种不同情况. 由此可见，采用证法3，不但证明了莫雷定理所断言的正三角形，而且一举发现了18个正三角形.

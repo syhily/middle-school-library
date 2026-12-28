@@ -1,0 +1,46 @@
+\zxswsec{43. 两个旋转运动的合成}
+
+设有动点 $A$ 绕定点 $O$ 逆时针匀速旋转，角速度为 $\omega$，同时有一个以 $A$ 为圆心的圆盘绕 $A$ 顺时针匀速旋转，角速度为 $\dfrac{\omega}{m}$，$m > 0$。求圆盘边缘上一点 $M$ 的轨迹。
+
+选取计时起点，使当 $t = 0$ 时 $M$ 在线段 $OA$ 的延长线上。再选取坐标系，使 $O$ 为原点，并使 $x$ 轴的正半轴与圆 $O$ 的交点 $D$ 恰好是 $t = 0$ 时动点 $A$ 所占据的位置。设在时刻 $t$，点 $A$ 和 $M$ 运动到图 43.1 中的位置，这时 $OA$ 延长线与圆 $A$ 的交点为 $E$。设 $OA = l$，$AM = h$，在这段时间内 $M$ 点顺时针转过的角 $\angle EAM = \theta$，则从 $\theta = \dfrac{\omega}{m}t = \dfrac{1}{m}\angle DOA$ 得 $\angle DOA = m\theta$，$\overrightarrow{AM}$ 的幅角 $\alpha = m\theta - \theta$。由 $\overrightarrow{OM} = \overrightarrow{OA} + \overrightarrow{AM}$ 得向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x, y) &= (l\cos m\theta,\ l\sin m\theta) + (h\cos\alpha,\ h\sin\alpha) \\
+&= (l\cos m\theta + h\cos(\theta - m\theta),\ l\sin m\theta \\
+&\qquad - h\sin(\theta - m\theta)).
+\end{aligned}
+\]
+所以 $M$ 点的坐标为
+\[
+\begin{aligned}
+x & = l\cos m\theta + h\cos(\theta - m\theta),\\y & = l\sin m\theta - h\sin(\theta - m\theta).
+\end{aligned}
+\]
+在图 43.1 中画出的是 $m > 1$ 的情形（$\angle AOD > \angle EAM$），容易验证当 $0 < m \leqslant 1$ 时仍有同样结果。
+
+\zxswfig{0.32}{tikz/dig_p081_001}{图 43.1}
+
+若 $m = 1$，则
+\[ x = l\cos\theta + h,\quad y = l\sin\theta, \]
+即
+\[ (x - h)^{2} + y^{2} = l^{2}, \]
+这时 $M$ 的轨迹是以点 $(h, 0)$ 为圆心、$l$ 为半径的圆。
+
+若 $m < 1$，则可令 $l = R - mR$，得
+\[
+\begin{aligned}
+x & = (R - mR)\cos m\theta + h\cos(\theta - m\theta),\\y & = (R - mR)\sin m\theta - h\sin(\theta - m\theta),
+\end{aligned}
+\]
+式中 $R$、$h$ 为正数，$0 < m < 1$，因而轨迹为内摆线或变幅内摆线，视 $h = mR$ 或 $h \neq mR$ 而定（参考第 35 节）。
+
+若 $m > 1$，则可令
+\[ m - 1 = m_{1},\quad l = h_{1},\quad h = R + m_{1}R, \]
+这里 $R$、$h_{1}$ 和 $m_{1}$ 都是正数，并且曲线方程化成
+\[
+\begin{aligned}
+x & = h_{1}\cos(\theta + m_{1}\theta) + (R + m_{1}R)\cos m_{1}\theta,\\y & = h_{1}\sin(\theta + m_{1}\theta) + (R + m_{1}R)\sin m_{1}\theta,
+\end{aligned}
+\]
+
+所以这时轨迹是外摆线族曲线（参考第34节）。

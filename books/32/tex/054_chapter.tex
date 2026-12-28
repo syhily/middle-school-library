@@ -1,0 +1,44 @@
+\zxswsec{54. 伸展渐开线}
+
+当一条动直线 $l$ 沿着一个定圆 $O$ 的圆周无滑动地滚动时，平面上与直线 $l$ 固定连结但不一定在 $l$ 上的点 $M$ 的轨迹叫做伸展渐开线，又叫做圆的广义渐伸线。
+
+在凸轮设计和金属切削加工中，常会遇到伸展渐开线形状的轨迹。
+
+如图 54.1，选取坐标系，使定圆的圆心 $O$ 为原点，并且使得当 $l$ 与圆 $O$ 的切点在 $x$ 轴正半轴上时，点 $M$ 落在 $x$ 轴上。设直线 $l$ 滚动到图中任意位置时，与圆 $O$ 的切点为 $N$，并且这时 $M$ 的坐标为 $(x,\ y)$。设圆 $O$ 的半径为 $a$，$PM=b$，$\angle xON=t$，则 $NP=at$，向量 $\overrightarrow{NP}$ 的幅角为 $t-\dfrac{\pi}{2}$，向量 $\overrightarrow{PM}$ 的幅角为 $t-\pi$。由 $\overrightarrow{OM}=\overrightarrow{ON}+\overrightarrow{NP}+\overrightarrow{PM}$ 得向量 $\overrightarrow{OM}$ 的坐标表示式为
+\[
+\begin{aligned}
+(x,\ y) & = (a\cos t,\ a\sin t) + \left(at\cos\left(t-\frac{\pi}{2}\right),\ at\sin\left(t-\frac{\pi}{2}\right)\right) \\
+& \quad + (b\cos(t-\pi),\ b\sin(t-\pi)) \\
+& = ((a-b)\cos t + at\sin t,\ (a-b)\sin t - at\cos t),
+\end{aligned}
+\]
+
+\zxswfig{0.36}{tikz/dig_p103_001}{图 54.1}
+
+所以伸展渐开线的参数方程为
+\[
+\begin{aligned}
+x & = (a-b)\cos t + at\sin t,\\y & = (a-b)\sin t - at\cos t.
+\end{aligned}
+\]
+若 $b=0$，即 $M$ 在 $l$ 上时，方程化为
+\[
+\begin{aligned}
+x & = a(\cos t + t\sin t),\\y & = a(\sin t - t\cos t),
+\end{aligned}
+\]
+这时曲线是圆的渐伸线，圆 $O$ 是基圆。
+
+另一种重要特殊情形是
+\[
+b = a.
+\]
+这时曲线方程简化成
+\[
+x = at\sin t,\quad y = -at\cos t.
+\]
+从而
+\[
+\rho^{2} = x^{2} + y^{2} = a^{2}t^{2},\quad \rho = \pm at,
+\]
+所以这时曲线为阿基米德螺线。

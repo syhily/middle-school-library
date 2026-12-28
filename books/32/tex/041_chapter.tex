@@ -1,0 +1,32 @@
+\zxswsec{41. 利用滚动得到玫瑰线}
+
+玫瑰线是变幅内摆线和变幅外摆线的特殊情形。要证明这个事实并不困难。先看变幅内摆线。在第 35 节的推导过程中，我们取 $h = R - mR = R - r$ 的特殊情形。如图 41.1，设定圆半径为 $R$，动圆半径为 $r$，$\dfrac{r}{R} = m$。$O_{1}M = OO_{1} = R - r = h$，$\angle MO_{1}N = t$，$\angle xON = mt$，若设 $O$ 点为极点，$Ox$ 轴为极轴，$M$ 点的极坐标为 $(\rho, \theta)$，则
+\[
+\begin{aligned}
+\rho &= OM = 2OO_{1}\cos\angle O_{1}OM \\
+&= 2(R - r)\cos\frac{t}{2} = 2h\cos\frac{t}{2}.
+\end{aligned}
+\]
+
+\zxswfig{0.32}{tikz/dig_p077_001}{图 41.1}
+
+因为 $\theta = \angle xOM = mt - \dfrac{t}{2}$，所以 $\dfrac{t}{2} = \dfrac{\theta}{2m - 1}$。记 $b = \dfrac{1}{2m - 1}$，得 $\rho = 2h\cos b\theta$。再旋转极轴，使新坐标系中的极角 $\theta_{1}$ 由下式决定：
+\[ \theta_{1} = \theta + \frac{\pi}{2b}, \]
+就使曲线方程化成
+\[ \rho = 2h\sin b\theta_{1}, \]
+可见曲线是玫瑰线。由于这时 $0 < m < 1$，所以从 $b = \dfrac{1}{2m - 1}$ 得到对应的 $|b| > 1$。
+
+再看变幅外摆线，在第 34 节的推导过程中，我们取 $h = R + mR = R + r$ 的特殊情形。如图 41.2，$O_{1}M = OO_{1} = R + r = h$，$\angle MO_{1}O = t$，$\dfrac{r}{R} = m$，$\angle xOO_{1} = mt$，若设 $O$ 为极点，$Ox$ 为极轴，$M$ 点的极坐标为 $(\rho, \theta)$，则
+\[ \rho = OM = 2OO_{1}\sin\frac{t}{2} = 2h\sin\frac{t}{2}. \]
+
+\zxswfig{0.32}{tikz/dig_p077_002}{图 41.2}
+
+因为 $mt - \theta = \dfrac{\pi}{2} - \dfrac{t}{2}$，所以
+\[ \theta = mt + \frac{t}{2} - \frac{\pi}{2},\quad \frac{t}{2} = \frac{\pi + 2\theta}{2(2m + 1)}, \]
+记 $b = \dfrac{1}{2m + 1}$，得 $\rho = 2h\sin\left(\dfrac{b\pi}{2} + b\theta\right)$，再旋转极轴，使新坐标系中的极角 $\theta_{1} = \dfrac{\pi}{2} + \theta$，就使曲线方程化成
+\[ \rho = 2h\sin b\theta_{1}, \]
+所以这时也得到玫瑰线。由于现在 $m > 0$，所以从 $b = \dfrac{1}{2m + 1}$ 得到 $0 < b < 1$。
+
+因而最后结论是：玫瑰线 $\rho = a\sin b\theta$，当 $0 < b < 1$ 时是变幅外摆线，$b > 1$ 时是变幅内摆线。当 $b = 1$ 时曲线化为圆周 $\rho = a\sin\theta$。
+
+例如，最常见的三叶玫瑰线（$b = 3$）和四叶玫瑰线（$b = 2$）都是变幅内摆线。

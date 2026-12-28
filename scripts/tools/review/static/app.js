@@ -779,12 +779,10 @@ function sortAnnotations() {
 }
 
 function sourceFileFor(leftPage) {
-  const parts = state.book.source_map?.parts_source_pages;
-  if (!parts || !leftPage) return null;
-  for (const [part, range] of Object.entries(parts)) {
-    if (leftPage >= range.start_pdf_page && leftPage <= range.end_pdf_page) {
-      return `books/${state.book.id}/tex/${part}.tex`;
-    }
+  const files = state.book.source_map?.files_source_pages;
+  if (!files || !leftPage) return null;
+  for (const [file, range] of Object.entries(files)) {
+    if (leftPage >= range.start_pdf_page && leftPage <= range.end_pdf_page) return `books/${state.book.id}/tex/${file}`;
   }
   return null;
 }
@@ -804,7 +802,7 @@ function annBlock(ann, index) {
     ``,
     `- 原书 PDF：${b.original.path} 第 ${ann.leftPage} 页`,
     `- 重排版 PDF：${b.typeset.path} 第 ${ann.rightPage} 页`,
-    `- LaTeX 源文件：${src ? `${src}（按原书页码查 books/${b.id}/source_map.json 推断）` : "未在 source_map.json 中找到对应 part"}`,
+    `- LaTeX 源文件：${src ? `${src}（按原书页码对应 books/${b.id}/source_map.json 的 files_source_pages）` : "未在 source_map.json 的 files_source_pages 中找到对应源文件"}`,
     `- 圈选位置：重排版第 ${ann.rightPage} 页，左上 (${pct(ann.rect.x)}, ${pct(ann.rect.y)})，右下 (${pct(ann.rect.x + ann.rect.w)}, ${pct(ann.rect.y + ann.rect.h)})，相对页面宽高的比例`,
     `- 圈选文字（自动提取，可能有误）：${text}`,
     `- 圈选截图：${ann.image || "（无）"}`,
@@ -1233,19 +1231,19 @@ function renderCompareMeta() {
 /* ------------------------------------------------------------------ source files */
 
 function currentPartName(leftPage) {
-  const parts = state.book?.parts || [];
-  return parts.find((p) => p.start && leftPage >= p.start && leftPage <= p.end)?.name
-    ?? parts[0]?.name
+  const sources = state.book?.sources || [];
+  return sources.find((p) => p.start && leftPage >= p.start && leftPage <= p.end)?.name
+    ?? sources[0]?.name
     ?? null;
 }
 
 function renderSourceSelect(selected) {
   const sel = $("#source-part");
-  const parts = state.book?.parts || [];
-  sel.innerHTML = parts.map((p) => `<option value="${esc(p.name)}"${p.exists ? "" : " disabled"}>${esc(p.name)}.tex${p.start ? `（原书 p.${p.start}–${p.end}）` : ""}</option>`).join("");
+  const sources = state.book?.sources || [];
+  sel.innerHTML = sources.map((p) => `<option value="${esc(p.name)}">${esc(p.name)}${p.start ? `（原书 p.${p.start}–${p.end}）` : ""}</option>`).join("");
   sel.value = selected
     ?? currentPartName(state.views.original?.pageAtReferenceLine() ?? 1)
-    ?? parts[0]?.name
+    ?? sources[0]?.name
     ?? "";
 }
 
@@ -1269,7 +1267,7 @@ async function initEditors() {
 
 function selectedPart() {
   const name = $("#source-part")?.value;
-  return state.book?.parts?.find((p) => p.name === name) ?? null;
+  return state.book?.sources?.find((p) => p.name === name) ?? null;
 }
 
 async function openSource(app) {
@@ -1278,7 +1276,7 @@ async function openSource(app) {
   try {
     await api("/api/open", jsonBody({ path: part.path, app }));
     const label = app === "finder" ? "Finder" : $("#editor-select").selectedOptions[0]?.textContent ?? "应用";
-    toast(`已在 ${label} 中打开 ${part.name}.tex`);
+    toast(`已在 ${label} 中打开 ${part.name}`);
   } catch (err) {
     toast(`打开失败：${err.message}`);
   }

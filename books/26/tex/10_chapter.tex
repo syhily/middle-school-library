@@ -1,0 +1,430 @@
+\zxswsec{练习题解答概要}
+
+\textbf{1.}\quad 把每一个人用一个点代表。若某两个人是互相认识的，则在其“代表点”之间用红边相联；若某两人是互相不认识的，则在其“代表点”之间用蓝边相联。然后，运用第二节例 2 的结论，即可得证。
+
+\textbf{2.}\quad 每列中只有三个小方格，每个小方格只有两种不同的涂色方法，因此，每一列只可能有 $2 \times 2 \times 2 = 8$ 种不同的涂色方式。今有 $9$ 列这样的格子，根据原则一，必至少有两列的涂色方式相同。
+
+\textbf{3.}\quad 把这个圆周分成 $n$ 等份。根据原则一，至少有两个点在同一段小弧上。显然，这两点之间距离小于圆内接正 $n$ 边形的边长，即 $2\sin\dfrac{\pi}{n}$。
+
+\textbf{4.}\quad 把重量在 $a$ 克到 $(a + 0.1)$ 克的盘子，依重量来分类，使得重量不到 $(a + 0.005)$ 克的为第一类，重量不小于 $(a + 0.005)$ 克但又不到 $(a + 0.005 \times 2)$ 克的为第二类，如此等等，这样一共可分为 $20$ 类。依抽屉原则一，$21$ 个盘子中必至少有两个属于同一类中，它们的重量即相差不超过 $0.005$ 克，用它们即可装配一架天平。
+
+\textbf{5.}\quad 从 $N$ 中任取一点 $(x_0, y_0)$，把 $N$ 中的每一个点 $(x, y)$ 按照下列条件
+\begin{align*}
+&\text{(1)}\quad x > x_0, \quad y > y_0;\\
+&\text{(2)}\quad x > x_0, \quad y \leqslant y_0;\\
+&\text{(3)}\quad x \leqslant x_0, \quad y > y_0;\\
+&\text{(4)}\quad x \leqslant x_0, \quad y \leqslant y_0
+\end{align*}
+分在四个互不相交的类中。
+
+如果第(1)类中至少有 $N$ 的一个点 $(\xi, \eta)$，则取 $\alpha = x_0$，$\beta = y_0$，那么适合要求的两点 $(\alpha, \beta)$ 和 $(\xi, \eta)$ 就被找到了。同理，若第(4)类中至少有 $N$ 的一个点 $(\alpha, \beta)$，则取 $\xi = x_0$，$\eta = y_0$，适合要求的两点又被找到了。
+
+所以，只须考察 $N$ 的一切点全部在第(2)类和第(3)类中的情况。
+
+首先，把第(2)类中的点 $(x, y)$ 按下列条件：
+\[
+\begin{aligned}
+&x > x_0, &&y = 1;\\
+&x > x_0, &&y = 2;\\
+&\cdots\cdots\cdots &&\cdots\cdots\\
+&x > x_0, &&y = y_0
+\end{aligned}
+\]
+分成 $y_0$ 个更小的类。同样，再把第(3)类中的点 $(x, y)$ 按下列条件：
+\[
+\begin{aligned}
+&x = 1, &&y > y_0;\\
+&x = 2, &&y > y_0;\\
+&\cdots\cdots\cdots &&\cdots\cdots\\
+&x = x_0, &&y > y_0
+\end{aligned}
+\]
+分成 $x_0$ 个更小的类。这样一来，$N$ 中的点被分配在这 $x_0 + y_0$ 个互不相交的小类之中。$N$ 中的点的个数是无穷的，而小类的个数是有穷的，因此，按原则三，必有一个小类中含有 $N$ 中的无穷个点，显然，其中任何两个点都适合要求。
+
+\textbf{6.}\quad 试与第 5 题比较。
+
+\textbf{7.}\quad 参考第 5 题之解法。
+
+\textbf{8.}\quad 把 $1, 2, \cdots, n$ 分解为
+\[
+i = 2^{l_i} p_i \qquad (i = 1, 2, \cdots, n)
+\]
+的形式，其中 $p_i$ 为奇数，整数 $l_i \geqslant 0$。令 $l$ 是 $l_1, l_2, \cdots, l_n$ 中的最大者，$p = p_1 p_2 \cdots p_n$。设法证明 $l_1, l_2, \cdots, l_n$ 中只有一个数为 $l$，其余数均小于 $l$，于是
+\[
+2^{l - 1} p\left(1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n}\right) = \text{整数} + \frac{1}{2} \times \text{奇数},
+\]
+故 $1 + \dfrac{1}{2} + \cdots + \dfrac{1}{n}$ 必不能为整数。
+
+\textbf{9.}\quad (i) 由定义，有
+\[
+[x] \leqslant x, \quad [y] \leqslant y,
+\]
+据此，得 $[x] + [y] \leqslant x + y$。故 $[x] + [y]$ 是一个不超过 $x + y$ 的整数，自然不大于 $[x + y]$。
+
+(ii) 由(i)，用数学归纳法即得。
+
+(iii) 先设 $0 \leqslant \alpha < 1$，于是 $0 \leqslant n\alpha < n$，从而有
+\[
+\begin{aligned}
+&[n\alpha] \leqslant n\alpha < n,\\
+&0 \leqslant \frac{[n\alpha]}{n} < 1.
+\end{aligned}
+\]
+故
+\[
+\left[\frac{[n\alpha]}{n}\right] = 0 = [\alpha].
+\]
+再令 $[x] = m$，于是 $x = m + \alpha$，其中 $0 \leqslant \alpha < 1$。于是
+\[
+\begin{aligned}
+&nx = nm + n\alpha,\\
+&[nx] = nm + [n\alpha],\\
+&\frac{[nx]}{n} = m + \frac{[n\alpha]}{n}.
+\end{aligned}
+\]
+故得
+\[
+\left[\frac{[nx]}{n}\right] = \left[m + \frac{[n\alpha]}{n}\right] = m + \left[\frac{[n\alpha]}{n}\right] = m + 0 = m = [x].
+\]
+
+(iv) 令 $[x] = m$，$[y] = n$，故
+\[
+x = m + \alpha, \quad 0 \leqslant x < 1;
+\]
+\[
+y = n + \beta, \quad 0 \leqslant \beta < 1.
+\]
+于是
+\[
+\begin{aligned}
+&[x + y] = [m + n + \alpha + \beta] = m + n + [\alpha + \beta],\\
+&[2x] = [2m + 2\alpha] = 2m + [2\alpha],\\
+&[2y] = 2n + [2\beta].
+\end{aligned}
+\]
+故原不等式等价于
+\[
+[\alpha + \beta] \leqslant [2\alpha] + [2\beta],
+\]
+其中 $0 \leqslant \alpha < 1$，$0 \leqslant \beta < 1$\footnote{原书在上方 $x = m + \alpha$ 后的不等式印作「$0 \leqslant x < 1$」，系误植，应为 $0 \leqslant \alpha < 1$。}。而这个不等式是显然的。
+
+\textbf{10.}\quad 设 $[x] = m$，$x = m + \alpha$，其中 $0 \leqslant \alpha < 1$，因此
+\[
+\begin{aligned}
+&[x] = m,\\
+&\left[x + \frac{1}{n}\right] = m + \left[\alpha + \frac{1}{n}\right],\\
+&\left[x + \frac{2}{n}\right] = m + \left[\alpha + \frac{2}{n}\right],\\
+&\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\\
+&\left[x + \frac{n - 1}{n}\right] = m + \left[\alpha + \frac{n - 1}{n}\right].
+\end{aligned}
+\]
+而 $[nx] = nm + [n\alpha]$，故原等式等价于等式
+\[
+\left[\alpha + \frac{1}{n}\right] + \left[\alpha + \frac{2}{n}\right] + \cdots + \left[\alpha + \frac{n - 1}{n}\right] = [n\alpha],
+\]
+其中 $0 \leqslant \alpha < 1$，由于
+\[
+0 < \frac{1}{n} \leqslant \alpha + \frac{1}{n} < \alpha + \frac{n - 1}{n} < 1 + \frac{n - 1}{n} < 2,
+\]
+故前述等式左边每一个整数非 $0$ 即 $1$。
+
+分两种情况继续讨论。首先，若 $\alpha + \dfrac{1}{n} \geqslant 1$，则上式左边 $= n - 1$，而此时又有 $n - 1 \leqslant n\alpha < n$，故：上式右边 $= n - 1$。
+
+其次，若有自然数 $k$，使
+\[
+\alpha + \frac{k}{n} < 1, \quad \text{但} \quad \alpha + \frac{k + 1}{n} \geqslant 1.
+\]
+于是，上等式左边 $= n - k - 1$；而此时又有
+\[
+n - k - 1 \leqslant n\alpha < n - k,
+\]
+故上式右边为：$[n\alpha] = n - k - 1$。
+
+\textbf{11.}\quad 任何奇数均可表为 $2k + 1$ 的形式，其中 $k$ 为整数。因为
+\[
+(2k + 1)^2 = 4k(k + 1) + 1,
+\]
+由于 $k(k + 1)$ 可被 $2$ 整除，因此 $4k(k + 1) \equiv 0 \pmod{8}$。于是
+\[
+(2k + 1)^2 \equiv 1 \pmod{8}.
+\]
+
+\textbf{12.}\quad 假若此数列中有平方数，那么它必为奇数之平方，由前题可知，它关于模 $4$ 也与 $1$ 同余。但是，对任意大于 $2$ 的自然数 $p$，有
+\[
+\underbrace{11\cdots111}_{p \text{ 个 } 1} = \underbrace{11\cdots100}_{p - 2 \text{ 个 } 1} + 11 = \underbrace{11\cdots1}_{p - 2 \text{ 个 } 1} \times 25 \times 4 + 11,
+\]
+所以
+\[
+11\cdots11 \equiv 11 \equiv 3 \pmod{4},
+\]
+这是矛盾的。
+
+\textbf{13.}\quad 设此数为 $m$，且
+\[
+m = \underbrace{\square\cdots\square}_{s \text{ 位}} 2,
+\]
+把 $m$ 去掉个位数字 $2$ 后所得到的数记为 $a$，于是
+\[
+m = a \times 10 + 2.
+\]
+设新数为 $n$，依条件 $n = 2 \times 10^s + a$，并且 $n = 2m$，即
+\[
+\begin{aligned}
+&2 \times 10^s + a = 20 \times a + 4,\\
+&19a = 2 \times (10^s - 2).
+\end{aligned}
+\]
+由此可知，必须有 $19 \mid (10^s - 2)$，即应选取 $s$，使
+\[
+10^s \equiv 2 \pmod{19}.
+\]
+由于
+\[
+10^2 \equiv 5 \pmod{19},
+\]
+故
+\[
+\begin{aligned}
+10^4 &\equiv 25 \equiv 6 \pmod{19},\\
+10^8 &\equiv 36 \equiv -2 \pmod{19},\\
+10^{16} &\equiv 4 \pmod{19},\\
+10^{17} &\equiv 40 \equiv 2 \pmod{19}.
+\end{aligned}
+\]
+故 $s = 17$ 是一个解，所以，原数为 $105263157894736842$。
+
+\textbf{14.}\quad 只证(ii)
+
+设 $m = a_0 10^n + a_1 10^{n - 1} + \cdots + a_{n - 1} 10 + a_n$，其中 $a_0 \geqslant 1$，$0 \leqslant a_i \leqslant 9$，$i = 1, 2, \cdots, n$。
+
+由于
+\[
+10 \equiv 1 \pmod{9},
+\]
+故对任何正整数 $k$，有
+\[
+10^k \equiv 1 \pmod{9}.
+\]
+因此
+\[
+m \equiv a_0 + a_1 + a_2 + \cdots + a_n \pmod{9},
+\]
+故 $9 \mid m$ 必须且只须 $9 \mid (a_0 + a_1 + \cdots + a_n)$。
+
+\textbf{15.}\quad 由于 $3^2 = 9 < 10$，故
+\[
+3^{10000} = 9^{5000} < 10^{5000},
+\]
+我们知道，$10^{5000}$ 是最小的五千零一位数。可见 $3^{10000}$ 至多是一个五千位数，所以
+\[
+\begin{aligned}
+&a \leqslant 9 \times 5000 = 45000 < 99999,\\
+&b < 5 \times 9 = 45 < 99,\\
+&c < 2 \times 9 = 18,
+\end{aligned}
+\]
+由于 $3^{10000}$ 可被 $9$ 整除，因此，反复用 14 题(ii)之结果，得知 $c$ 是一个能被 $9$ 整除的正数，故只能是 $c = 9$。
+
+\textbf{16.}\quad 由于 $3 \equiv -2 \pmod{5}$，$4 \equiv -1 \pmod{5}$，故
+\[
+p_n \equiv 1^n + 2^n + (-2)^n + (-1)^n \pmod{5}.
+\]
+当 $n$ 为奇数的时候，显然 $p_n \equiv 0 \pmod{5}$。今设 $n$ 为偶数：$n = 2s$，此时
+\[
+p_{2s} \equiv 2(1 + 2^{2s}) \equiv 2(1 + 4^s) \equiv 2(1 + (-1)^s) \pmod{5},
+\]
+由此可见，当 $s$ 为奇数时，$5 \mid p_{2s}$；当 $s$ 为偶数时，
+\[
+p_{2s} \equiv 4 \pmod{5}.
+\]
+综合上两结果，可知当 $n$ 不是 $4$ 的整倍数时，$5 \mid p_n$。
+
+\textbf{17.}\quad 七个数分成奇数、偶数两类时，按原则二，必有一类至少有四个数。因而，在乘积 $A$ 的七个因数中，至少有一个因数，它的相减的两数在同一类中（即同奇偶），这一因数即是偶数，从而可推知 $A$ 为偶数。
+
+\textbf{18.}\quad 令 $A = 1234567890$，考察数列
+\[
+A, \quad AA, \quad AAA, \quad AAAA, \quad \cdots, \quad \underbrace{AA\cdots A}_{m + 1 \text{ 个}}
+\]
+于是，对任何自然数 $m$，上数列中必至少有两数属于关于模 $m$ 的同一剩余类。而这两数之差，即为 $m$ 的整倍数，它包含 $0, 1, 2, \cdots, 9$ 中每一数字。
+
+\textbf{19.}\quad 考察数列 $\{m_i\}$：
+\[
+m_1 = M, \; m_2 = MM, \; \cdots, \; M_i = \underbrace{MM\cdots M}_{i \text{ 个}}, \; \cdots, \; M_{1979} = \underbrace{MM\cdots M}_{1979 \text{ 个}}.
+\]
+上述 $1979$ 个数中，假若有一为 $1979$ 的倍数，那么结论便得证了；如果无一被 $1979$ 整除，则必有两数，它们关于模 $1979$ 同余（设为 $M_k, M_l$，并设 $k > l$）。那么 $1979 \mid (M_k - M_l)$，其中
+\[
+M_k - M_l = \underbrace{MM\cdots M}_{k - l \text{ 个}}\underbrace{00\cdots00}_{30l \text{ 个}},
+\]
+把 $M_k - M_l$ 的尾数的 $30l$ 个零截去，又得一新数 $X$，可以证明 $X$ 具有所要求的性质。这是因为 $1979 \mid (M_k - M_l)$，即 $1979 \mid X \times 10^{30l}$，而 $1979$ 与 $10^{30l}$ 互素，故 $1979 \mid X$。
+
+\textbf{20.}\quad 不妨设这 $n + 1$ 个自然数已排成上升数列：
+\[
+a_0 < a_1 < a_2 < \cdots < a_n.
+\]
+令 $b_i = a_i - a_0$（其中 $i = 1, 2, \cdots, n$）。那么，显然有
+\[
+0 < b_1 < b_2 < \cdots < b_n < a_n < 2n.
+\]
+考察 $2n$ 个自然数：$a_1, a_2, \cdots, a_n, b_1, b_2, \cdots, b_n$。显然它们都小于 $2n$。由原则一，其中必有两数相等，即有 $a_k = b_l$。于是有 $a_l = a_0 + a_k$，并由此可知 $l \neq k$。故三个不同的数 $a_0, a_k, a_l$ 符合题目要求。
+
+\textbf{21.}\quad 如果在以 $3$ 为模的三个不同的剩余类中，每一类都有这五个整数中的某些数，那么从各类都抽一个数出来，三数之和当然能被 $3$ 整除。若五个整数只分布在两个剩余类中，那么根据原则二，必有一类中至少含三个整数，而此三数之和必定是 $3$ 的整倍数。
+
+\textbf{22.}\quad 令
+\[
+s_1 = a_1, \quad s_2 = a_1 + a_2, \quad \cdots, \quad s_m = a_1 + a_2 + \cdots + a_m = 2m,
+\]
+又作一整数 $(a_1 - a_m)$，考察下列 $m + 1$ 个整数
+\[
+s_1, s_2, \cdots, s_m, (a_1 - a_m),
+\]
+根据抽屉原则，它们之中一定有两个数关于模 $m$ 同余。分两种情况来讨论。
+
+(1) 如果有整数足标 $i, j$ 适合 $1 \leqslant i < j \leqslant m$ 并使得 $s_j \equiv s_i \pmod{m}$，即
+\[
+m \mid (s_j - s_i),
+\]
+由于 $1 \leqslant (s_j - s_i) < s_j \leqslant s_m = 2m$，所以 $m \mid (s_j - s_i)$ 只能是 $s_j - s_i = m$，亦即
+\[
+a_{i + 1} + \cdots + a_j = m,
+\]
+由此可见，把 $\{a_{i + 1}, a_{i + 2}, \cdots, a_j\}$ 当成一组，余下的整数全归为另一组，那么这两组中数字之和将都是 $m$；
+
+(2) 假如某一个 $s_i$（$i = 1, 2, \cdots, m$）与 $(a_1 - a_m)$ 同余，即 $m \mid (s_i - a_1 + a_m)$，这时再细分为三种情况。
+
+(i) 如果 $i = 1$，就是 $m \mid a_m$，但因 $1 \leqslant a_m \leqslant m$，故只能是 $a_m = m$，这时两组数
+\[
+\{a_1, a_2, \cdots, a_{m - 1}\}, \quad \{a_m\}
+\]
+有相同的和数；
+
+(ii) 如果 $i = m$，这时 $s_i - a_1 + a_m = s_m - a_1 + a_m = 2m + a_m - a_1$，而 $m \mid (2m + a_m - a_1)$ 相当于 $m \mid (a_m - a_1)$，但因 $0 \leqslant a_m - a_1 < a_m \leqslant m$，故只能是 $a_m - a_1 = 0$，即 $a_1 = a_m$，由题设条件知
+\[
+a_1 = a_2 = \cdots = a_m = 2,
+\]
+这时从中任取 $\dfrac{m}{2}$ 个数为一组，其余 $\dfrac{m}{2}$ 个数为另一组，显然这两组数的和相等；
+
+(iii) 设 $2 \leqslant i \leqslant m - 1$，于是
+\[
+s_i - a_1 + a_m = a_2 + \cdots + a_i + a_m,
+\]
+但因 $1 < a_2 + \cdots + a_i + a_m < s_m = 2m$，故只能得
+\[
+a_2 + \cdots + a_i + a_m = m,
+\]
+这时取 $\{a_2, \cdots, a_i, a_m\}$ 为一组，其余各数归为另一组，显然这两组数符合题目的要求（证完）。
+
+顺便指出，在本题中，即使 $m$ 为一奇数，只要排除 $a_1 = a_2 = \cdots = a_m = 2$ 这一极特殊的情况，本题的结论仍然是成立的。
+
+\textbf{23.}\quad 移动 $n$ 次，共走过
+\[
+1 + 2 + 3 + \cdots + n = \frac{n(n + 1)}{2} \quad \text{（格）},
+\]
+实际上，棋子所在的位置应是此数关于模 $7$ 的余数。设
+\[
+n \equiv r \pmod{7}, \qquad 0 \leqslant r \leqslant 6,
+\]
+易证：
+\[
+\frac{n(n + 1)}{2} \equiv \frac{r(r + 1)}{2} \pmod{7}.
+\]
+对于 $r = 0, 1, 2, \cdots, 6$，直接算出停棋位置，可以发现正好不停在第 $2$、$4$、$5$ 号格。
+
+\textbf{24.}\quad 容易知道，如果 $a_1, a_2, \cdots, a_{2n + 1}$ 具有题中所描述性质，那么对任何整数 $c$，数列
+\[
+a_1 + c, \quad a_2 + c, \quad \cdots, \quad a_{2n + 1} + c
+\]
+以及
+\[
+ca_1, \quad ca_2, \quad \cdots, \quad ca_{2n + 1}
+\]
+也将具有题中所述性质。
+
+不妨设数列 $a_1, a_2, \cdots, a_{2n + 1}$ 已按从小到大的顺序排列：
+\[
+a_1 \leqslant a_2 \leqslant a_3 \leqslant \cdots \leqslant a_{2n + 1},
+\]
+由于它们都是有理数，用它们的分母的正的最小公倍数遍乘各项，得出的数列
+\[
+b_1 \leqslant b_2 \leqslant b_3 \leqslant \cdots \leqslant b_{2n + 1}
+\]
+是一整数列，并具有同一性质。将 $(-b_1)$ 加到每一项上，又得到数列
+\[
+0 \leqslant c_2 \leqslant c_3 \leqslant \cdots \leqslant c_{2n + 1},
+\]
+它仍是一整数列，还具有同一性质，可以证明，这时 $c_2, c_3, \cdots, c_{2n + 1}$ 必须全为偶数。因此，数列
+\[
+0 \leqslant \frac{c_2}{2} \leqslant \frac{c_3}{2} \leqslant \cdots \leqslant \frac{c_{2n + 1}}{2}
+\]
+为整数列，并且具有同一性质；再由此推得
+\[
+\begin{aligned}
+&0, \quad \frac{c_2}{2}, \quad \frac{c_3}{2}, \quad \cdots, \quad \frac{c_{2n + 1}}{2};\\
+&0, \quad \frac{c_2}{2^2}, \quad \frac{c_3}{2^2}, \quad \cdots, \quad \frac{c_{2n + 1}}{2^2}
+\end{aligned}
+\]
+都是偶数，这样反复推断下去，自然可知
+\[
+c_2 = c_3 = \cdots = c_{2n + 1} = 0.
+\]
+于是
+\[
+b_1 = b_2 = \cdots = b_{2n + 1},
+\]
+亦即
+\[
+a_1 = a_2 = \cdots = a_{2n + 1}.
+\]
+
+\textbf{25.}\quad 若方程 $x^2 - 4y^2 = 3$ 有整数解 $(x, y)$，那么
+\[
+x^2 \equiv 3 \pmod{4}.
+\]
+显然，$x$ 不能是偶数；再由第 11 题，任何奇数的平方关于模 $4$ 与 $1$ 同余，故知 $x$ 也不能是奇数，这是矛盾的。
+
+\textbf{26.}\quad 若方程 \zxswerrata{$x^2 + 1 = 5y^n$}{原书此处误植为 $5y^n$，应为 $3y^n$。} 有整数解 $(x, y)$，那么
+\[
+x^2 + 1 \equiv 0 \pmod{3}.
+\]
+上述同余式是不能被任何整数 $x$ 所满足的。
+
+\textbf{27.}\quad 因为有恒等式
+\[
+x^3 + y^3 + z^3 - 3xyz = (x + y + z)(x^2 + y^2 + z^2 - yz - zx - xy),
+\]
+于是，当 $x + y + z = 0$ 时，就有
+\[
+x^3 + y^3 + z^3 = 3xyz.
+\]
+但 $x^3 + y^3 + z^3 = -18$，故 $xyz = -6$，因此只能是如下六种情况：
+\[
+\left.\begin{array}{c} x \\ y \\ z \end{array}\right\}
+= \left\{
+\begin{array}{c} 1 \\ 2, \\ -3 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 1 \\ -3, \\ 2 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 2 \\ 1, \\ -3 \end{array}
+\right\}
+\left\{
+\begin{array}{c} 2 \\ -3, \\ 1 \end{array}
+\right\}
+\left\{
+\begin{array}{c} -3 \\ 1, \\ 2 \end{array}
+\right\}
+\left\{
+\begin{array}{c} -3 \\ 2. \\ 1 \end{array}
+\right\}
+\]
+
+\textbf{28.}\quad 每一个圆的面积为 $\pi\left(\dfrac{\sqrt{2}}{2}\right)^2 = \dfrac{1}{2}\pi$，$66$ 个小圆的面积的总和为
+\[
+66 \times \frac{1}{2}\pi = 33 \times \pi = 33 \times 3.1415\cdots > 33 \times 3.1 = 102.3.
+\]
+这个数字大于正方形的面积 $10 \times 10 = 100$。由面积的重迭原则，知必有两个圆有公共点。
+
+\textbf{29.}\quad 证明的思想方法和第八节中例 2 的证法完全相同。可用反证法。假若在大圆中放下 $6$ 个小圆之后再也找不到放另外一个小圆的地方，那么 $6$ 个半径等于 $1 + 1 = 2$ 的圆将完全盖住一个半径等于 $6 - 1 = 5$ 的圆。这是不可能的，因为
+\[
+6\pi \times 2^2 = 24\pi < 25\pi = \pi \times 5^2.
+\]

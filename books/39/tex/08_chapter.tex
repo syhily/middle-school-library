@@ -1,0 +1,107 @@
+\zxswsec{八、人造卫星的经纬度}
+
+地面上的任一点都可通过经纬度来表示它在地球上的确切位置。人造卫星是在空中飞行的，怎样来确定它在空中的位置呢？据《人民日报》报道，1970 年 4 月 20 日傍晚八点零一分，北京、天津、石家庄、济南、旅大等地同时可以观察到我国“东方红一号”卫星，而这些地方的地理坐标当然是不同的，从济南到北京即使乘特快火车也需要将近六个小时呢！因此不能简单地以观察到卫星的地点来代表卫星在空中的位置。但如果我们把卫星在空中的位置与地球中心之间作一条连线，那末它与地面的交点是唯一的，这个交点叫做卫星的星下点。我们就把这星下点的经纬度作为人造卫星的经纬度。知道了人造卫星的经纬度就可以确切地知道人造卫星在什么时候经过什么地区，到达什么城市。
+
+不妨假设初始时（$t=0$），人造卫星位于降交点（卫星轨道与地球赤道平面交于两点，在轨道降段的交点就叫做降交点，见第 15 页），这时经度设为 $\sigma_0$，纬度为零，且设这时卫星在其轨道平面内的转角 $\theta=0$（即轨道平面内极轴通过降交点），而经过时间 $t$ 后，卫星轨道平面内矢径（地球中心到卫星的联线）的转角为 $\theta$，那末，这时人造卫星的经度 $\sigma$ 和纬度 $\varphi$ 将由下式给出：
+\[ \varphi = -\operatorname{arc\,sin}(\sin A\cdot\sin\theta), \tag{8$\cdot$1} \]
+\[ \begin{aligned} \sigma =\ &\sigma_0 - \omega t + \operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \zxswcases{$0^\circ,$ & $-90^\circ < \theta < 90^\circ,$\\$180^\circ,$ & $90^\circ < \theta < 270^\circ.$} \end{aligned} \tag{8$\cdot$2} \]
+其中，$A$ 为卫星轨道平面与地球赤道平面的交角，$\omega$ 为地球自转角速度，$\sigma_0$ 为降交点的经度。公式（8·1）和（8·2）给出了卫星的经纬度依赖于轨道平面内的转角 $\theta$ 及时间 $t$ 的表达式。下面先说明公式（8·1）和（8·2）的导出，然后举例说明应用。
+
+\zxswfig{0.60}{tikz/dig_p046_001}{图~8·1 轨道平面与直角坐标系}
+
+先不考虑地球自转这个因素。如图~8·1，轨道平面与地球表面的交线是一个大圆，卫星的星下点就在这个圆上运动，设它从初始时刻的 $P$ 点即降交点，经过时间 $t$ 运动到 $Q$ 点，$\angle POQ = \theta$，弧 $\overset{\frown}{PQ}$ 就是假想地球不自转时卫星的星下点的运动轨迹。设 $Q$ 点的经度为 $\sigma_1$、纬度为 $\varphi_1$，我们要设法求出 $\sigma_1$、$\varphi_1$ 的表示式。
+
+以地球中心 $O$ 为坐标原点建立直角坐标系 $O\text{-}xyz$，使 $Oz$ 轴指向北极，$Ox$ 轴通过赤道上 $P$ 点，$Oy$ 轴与 $Ox$ 轴、$Oz$ 轴相垂直。过 $Q$ 点作 $QQ_1$ 平行于 $Ox$ 轴，与 $O\text{-}yz$ 平面交于 $Q_1$，$OQ_1 = R\sin\theta$，这样进一步可求出 $OQ$ 在 $Ox$、$Oy$、$Oz$ 各个轴上的投影，因此在已知 $A$、$\theta$ 后，$Q$ 点在座标系 $O\text{-}xyz$ 中的坐标为\[
+\begin{aligned}
+x_Q & = R\cos\theta,\\y_Q & = R\sin\theta\cos A,\\z_Q & = -R\sin\theta\sin A.
+\end{aligned}
+\]另一方面，根据第七节中经纬度与直角坐标之间的换算关系，可得另一种表达式：\[
+\begin{aligned}
+x_Q & = R\cos\varphi_1\cos(\sigma_1 - \sigma_0),\\y_Q & = R\cos\varphi_1\sin(\sigma_1 - \sigma_0),\\z_Q & = R\sin\varphi_1.
+\end{aligned}
+\]这两种直角坐标表达式代表同一个点，应该是一致的，因此可得：
+\begin{align}
+R\cos\theta &= R\cos\varphi_1\cos(\sigma_1 - \sigma_0), \tag{8$\cdot$3} \\
+R\sin\theta\cos A &= R\cos\varphi_1\sin(\sigma_1 - \sigma_0), \tag{8$\cdot$4} \\
+-R\sin\theta\sin A &= R\sin\varphi_1. \tag{8$\cdot$5}
+\end{align}
+这样，就把经度 $\sigma$、纬度 $\varphi$ 与 $A$、$\theta$ 联系了起来，而这种联系是通过选取的直角坐标系 $O\text{-}xyz$ 达到的。
+
+由（8·5）式就得
+\[ \varphi_1 = -\operatorname{arc\,sin}(\sin\theta\cdot\sin A), \tag{8$\cdot$6} \]
+将（8·4）式的两边除以（8·3）式的两边可得
+\[ \tg(\sigma_1 - \sigma_0) = \cos A\cdot\tg\theta. \]
+由此式并考虑到 $\sigma_1 - \sigma_0$ 与 $\theta$ 所在的象限是一致的（对正方向卫星适用），可得
+\[ \begin{aligned} \sigma_1 - \sigma_0 =\ &\operatorname{arc\,tg}(\cos A\cdot\tg\theta) \\ &+ \zxswcases{$0^\circ,$ & $\text{当 } -90^\circ < \theta < 90^\circ \text{（卫星在降段）},$\\$180^\circ,$ & $\text{当 } 90^\circ < \theta < 270^\circ \text{（卫星在升段）}.$} \end{aligned} \tag{8$\cdot$7} \]
+在上式右端加上 $0$ 或 $180^\circ$ 是由于 $\operatorname{arc\,tg}$ 取主值（其范围是 $-90^\circ$ 到 $90^\circ$）。
+
+现在再补充考虑地球自转这个因素。在时间 $t$，卫星的经度记为 $\sigma$，纬度记为 $\varphi$，如图~8·2，这时卫星的星下点将不是 $Q$ 点，而是 $Q$ 点以西的 $W$ 点；该 $W$ 点的纬度和 $Q$ 点的纬度相同，但 $W$ 点的经度要比 $Q$ 点的经度减少 $\omega t$（$\omega$ 为地球自转的角速度）。所以卫星的经纬度 $\sigma$、$\varphi$ 与 $\sigma_1$、$\varphi_1$ 的关系如下：
+\begin{align}
+\varphi &= \varphi_1, \tag{8$\cdot$8} \\
+\sigma &= \sigma_1 - \omega t. \tag{8$\cdot$9}
+\end{align}
+\zxswfig{0.36}{tikz/dig_p048_001}{图~8·2 考虑地球自转}
+
+将（8·6）、（8·7）式代入（8·8）、（8·9）式，便可得到 $\sigma$、$\varphi$ 的表达式（8·1）和（8·2）。
+
+有了人造卫星的经纬度公式，就可方便地算出卫星在什么时间处于什么地方的上空。下面就举例说明卫星经纬度公式的应用。
+
+\textbf{[例1]}\quad 我国“东方红一号”卫星的轨道平面与地球赤道平面的夹角为 $A = 68.5^\circ$，试说明它经过从南纬 $-68.5^\circ$ 至北纬 $68.5^\circ$ 之间的地区。
+
+\textbf{解}\quad 我们先从直观上考虑一下。如果地球不自转，则倾角为 $A$ 的卫星所经过的区域就局限于轨道平面与地球相交的一圈上空。由于地球还在绕通过南北极的地轴自转，卫星就要经过地球上较大一个区域的上空，而且卫星的倾角越大，卫星所经过的地球上的区域也就越广。下面从数学上加以说明。
+
+根据卫星的纬度表达式（8·1），有
+\[ \sin\varphi = -\sin A\cdot\sin\theta, \]
+因 $\sin\theta$ 的变化范围是 $[-1, +1]$，所以 $\sin\varphi$ 的变化范围是 $[-\sin A, \sin A]$，相应地 $\varphi$ 的变化范围也就是 $[-A, A]$，这说明卫星经过的地区，其纬度范围是 $[-A, A]$，这里认为 $0 < A < \dfrac{\pi}{2}$。这对正方向卫星来说是成立的。
+
+对于我国第一颗人造地球卫星来说，$A = 68.5^\circ$，因此它可飞经地球上从南纬 $-68.5^\circ$ 到北纬 $68.5^\circ$ 之间的广大地区，这个范围是相当大的，又因卫星是在离地面几百公里的高空飞行，所以实际上全世界绝大部分地区都可观测到它。
+
+\textbf{[例2]}\quad 根据 1970 年 4 月 29 日《人民日报》报道，当天 19 时 34 分，我国第一颗人造地球卫星从西北往东南方向（降段）飞经青岛上空。问经过一个周期 $\tau = 114$ 分钟后，即 21 时 28 分，卫星在何处上空？
+
+\textbf{解}\quad 从普通地图上可以查得青岛的经纬度（近似值）为：\[
+\begin{aligned}
+\varphi & = 36.1^\circ,\\\sigma & = 120.4^\circ.
+\end{aligned}
+\]如图~8·3，在轨道平面内看来，卫星从地面 $Q$ 点的上空出发，运行一个周期 $\tau$ 后仍然飞至空中同一位置，然而由于地球的自转，卫星的星下点却不再回到 $Q$ 点，而是 $Q$ 点以西的 $W$ 点。该 $W$ 点的纬度与 $Q$ 点的纬度相同，而 $W$ 点经度的数值要比 $Q$ 点减少 $\omega\tau$，其中 $\omega$ 为地球的自转角速度，即 $\omega = 0.25069$ 度/分，$\tau$ 为卫星的周期即 $\tau = 114.031$ 分（第 32 页），代入计算后可得
+
+\zxswfig{0.36}{tikz/dig_p049_001}{图~8·3 卫星的位置}
+\[ \omega\tau = 28.5864^\circ, \]
+故在 21 时 28 分卫星的纬度 $\bar{\varphi}$ 与经度 $\bar{\sigma}$ 如下：\[
+\begin{aligned}
+\bar{\varphi} & = \varphi = 36.1^\circ,\\\bar{\sigma} & = \sigma - \omega\tau = 91.8^\circ.
+\end{aligned}
+\]查地图可知，这时，卫星所处的位置在乌鲁木齐与拉萨之间某地的上空。
+
+\textbf{[例3]}\quad 已知我国第一颗人造地球卫星在 1970 年 4 月 29 日 19 时 43.8 分，从西北往东南方向飞过赤道某地 $P$ 点的上空（降交点），它恰为近地点（见本节末的说明），其经度约为 $\sigma_0 = 134.6^\circ$，问在轨道平面内转过角度 $\theta = 37.15^\circ$ 后，是什么时间？处于何地上空？
+
+\textbf{解}\quad 首先根据第六节中时间关于转角的表达式，可以算出，当 $\theta = 37.15^\circ$，该处相对于近地点的时间为
+\[ \begin{aligned} t = t(\theta) =\ &36.2972\operatorname{arc\,tg}\left(0.8821\tg\frac{\theta}{2}\right) \\ &- 2.2481\frac{\sin\theta}{1 + 0.12485\cdot\cos\theta} = 9.2\ \text{分}. \end{aligned} \]
+因此，实际时间为 4 月 29 日 19 时 53 分。
+
+再以 $A = 68.5^\circ$，$\omega = 0.25069^\circ/\text{分}$，$\sigma_0 = 134.6^\circ$，$\theta = 37.15^\circ$ 及 $t = 9.2$ 分，代入卫星经纬度表达式（8·1）、（8·2），可以得到
+\begin{gather*} \varphi = -\operatorname{arc\,sin}(\sin 68.5^\circ\cdot\sin 37.15^\circ) = -34.2^\circ, \\ \begin{aligned} \sigma =\ &134.6^\circ - 0.25069^\circ \times 9.2 + \operatorname{arc\,tg}(\cos 68.5^\circ\cdot \\ &\tg 37.15^\circ) = 147.8^\circ. \end{aligned} \end{gather*}
+这就是 4 月 29 日 19 时 53 分卫星的经纬度，从地图上可查出此点附近的大城市有墨尔本（$\sigma = 144.9^\circ$，$\varphi = -37.8^\circ$），因此在 19 时 53 分卫星将通过墨尔本附近上空。
+
+\textbf{[例4]}\quad 根据 1970 年 4 月 29 日《人民日报》报道，当天 19 时 24 分我国第一颗人造地球卫星飞经青岛上空，另外已知近地点约处于降交点，问从青岛至近地点需多少时间？近地点的经度 $\sigma_0$ 为多少？
+
+\textbf{解}\quad 青岛的纬度约为 $\varphi = 36.1^\circ$，经度约为 $\sigma = 120.4^\circ$，根据公式（8·1）和（8·2），本题就是要在已知 $\varphi$、$\sigma$ 的情况下反过来确定 $\theta$，$t$ 和 $\sigma_0$。
+
+先根据（8·1）式，可得\[
+\begin{aligned}
+36.1^\circ & = -\operatorname{arc\,sin}(\sin 68.5^\circ\cdot\sin\theta),\\\therefore\ \sin\theta & = -\frac{\sin 36.1^\circ}{\sin 68.5^\circ} = -0.6333,
+\end{aligned}
+\]于是可得轨道平面内从近地点到青岛上空的转角为
+\[ \theta = -39.3^\circ. \]
+在第六节的时间关于转角的表达式中以 $\theta = -39.3^\circ$ 代入，可得青岛相对于近地点的时间为
+\[ \begin{aligned} t = t(\theta) =\ &36.2972\operatorname{arc\,tg}\left(0.8821\tg\frac{\theta}{2}\right) \\ &- 2.2481\cdot\frac{\sin\theta}{1 + 0.12485\cos\theta} = -9.77\ \text{分}, \end{aligned} \]
+因此从青岛上空至近地点共需 9.77 分钟，即卫星在近地点（现恰为降交点）的实际时间为 19 时 43.77 分。
+
+再将 $t$ 代入（8·2）式，可得
+\begin{gather*} \begin{aligned} 120.4^\circ =\ &\sigma_0 - 0.25069^\circ \times (-9.77) \\ &+ \operatorname{arc\,tg}[\cos 68.5^\circ\cdot\tg(-39.3^\circ)] \\ =\ &\sigma_0 - 14.2^\circ. \end{aligned} \end{gather*}
+于是可得近地点的经度 $\sigma_0 = 134.6^\circ$。
+
+有了 $\sigma_0$ 以后，在下一节中以近地点（降交点）出发对我国“东方红一号”卫星作出短时间预报就比较方便了。
+
+现在说明一下，为什么在这里把近地点与降交点看作同一点。根据我国第一颗人造地球卫星报道中的有关数据，经过计算，轨道近地点的当天位置约在降段南纬接近于赤道处的上空，见图~8·4，即在图 8.4 中 $\theta_0 \approx 0$，这里为使本书内容比较简化一些，就取近地点的位置为降交点，对下一节的短时间预报影响不大。在第十节中我们将要给出近地点位置的估算方法及说明当近地点与降交点不一致时如何进行计算。顺便指出，一般应根据实际观测数据的处理结果预先确定近地点的位置。
+
+\zxswfig{0.34}{tikz/dig_p052_001}{图~8·4 我国“东方红一号”卫星的近地点位置}

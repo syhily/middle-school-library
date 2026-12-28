@@ -1,0 +1,479 @@
+\zxswsec{八、用配方法化简二元二次方程}
+
+在解析几何里，我们已经学过二元二次方程的化简和二次曲线的分类。就是：
+
+对于一般的二元二次方程
+\[
+Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0, \tag{1}
+\]
+其中 $A$、$B$、$C$ 至少有一个不是零，可以应用坐标变换来化简。
+
+如果 $B = 0$，那么可以应用坐标轴的平移把它化简；如果 $B \neq 0$，那么可以先应用坐标轴的旋转消去 $xy$ 项，然后再应用坐标轴的平移把它化简。
+
+然而，应用配方法，我们也可以化简二元二次方程。
+
+对于 $B = 0$ 的情形，方程（1）变形成为
+\[
+Ax^2 + Cy^2 + Dx + Ey + F = 0, \tag{2}
+\]
+其中 $A$、$C$ 不同时等于零。在这种情形下，可以通过配方来进行坐标轴的平移，从而把方程（2）化简。
+
+这里，可以分成下面两种情形：
+
+（1）$A$、$C$ 都不是零。
+
+把方程（2）左边含有 $x$、$y$ 的项分别配方，得
+\[
+\begin{aligned}
+&A\left[x^2 + \frac{D}{A}x + \left(\frac{D}{2A}\right)^2\right] + C\left[y^2 + \frac{E}{C}y + \left(\frac{E}{2C}\right)^2\right] \\
+&\quad = \frac{D^2}{4A} + \frac{E^2}{4C} - F.
+\end{aligned}
+\]
+就是
+\[
+A\left(x + \frac{D}{2A}\right)^2 + C\left(y + \frac{E}{2C}\right)^2 = \frac{CD^2 + AE^2 - 4ACF}{4AC}. \tag{3}
+\]
+设
+\[
+x' = x + \frac{D}{2A},
+\]
+\[
+y' = y + \frac{E}{2C},
+\]
+\[
+F' = \frac{CD^2 + AE^2 - 4ACF}{4AC}.
+\]
+那么，方程（3）可以变形成为
+\[
+Ax'^2 + Cy'^2 = F'. \tag{4}
+\]
+
+（2）$A$、$C$ 中有一个是零。
+
+（i）如果 $A = 0$，$C \neq 0$，那么，方程（2）变成为
+\[
+Cy^2 + Dx + Ey + F = 0. \tag{5}
+\]
+把方程（5）左边含有 $y$ 的项配方，得
+\[
+C\left[y^2 + \frac{E}{C}y + \left(\frac{E}{2C}\right)^2\right] = -Dx - F + \frac{E^2}{4C}.
+\]
+就是
+\[
+C\left(y + \frac{E}{2C}\right)^2 = -D\left(x + \frac{4CF - E^2}{4CD}\right). \tag{6}
+\]
+设
+\[
+x' = x + \frac{4CF - E^2}{4CD},
+\]
+\[
+y' = y + \frac{E}{2C}.
+\]
+那么，方程（6）可以变形成为
+\[
+Cy'^2 = -Dx'. \tag{7}
+\]
+如果 $D = 0$，那么方程（5）可以变形成为
+\[
+C\left(y + \frac{E}{2C}\right)^2 = \frac{E^2 - 4CF}{4C}. \tag{8}
+\]
+设
+\[
+x' = x,
+\]
+\[
+y' = y + \frac{E}{2C},
+\]
+\[
+F' = \frac{E^2 - 4CF}{4C}.
+\]
+那么，方程（8）可以变形成为
+\[
+Cy'^2 = F'. \tag{9}
+\]
+
+（ii）如果 $A \neq 0$，$C = 0$，那么，方程（2）变成为
+\[
+Ax^2 + Dx + Ey + F = 0. \tag{10}
+\]
+通过配方可以把它变形成为
+\[
+Ax'^2 = -Ey'. \tag{11}
+\]
+如果 $E = 0$，那么方程（10）可以变形成为
+\[
+Ax'^2 = F'. \tag{12}
+\]
+
+对于 $B \neq 0$ 的情形，我们也可以应用配方法来直接化简。这里也可以分成 $B^2 - 4AC = 0$ 和 $B^2 - 4AC \neq 0$ 两种情形。下面，我们只讨论 $B^2 - 4AC = 0$ 这种情形。至于 $B^2 - 4AC \neq 0$ 的情形，因为化简过程比较繁复，我们在这里不去讨论它了。
+
+在方程（1）中，设 $A > 0$，因为 $B^2 - 4AC = 0$，所以
+\[
+Ax^2 + Bxy + Cy^2
+\]
+是完全平方式，并且
+\[
+C > 0,
+\]
+\[
+B = \pm 2\sqrt{AC} = \pm 2\sqrt{A} \cdot \sqrt{C}.
+\]
+我们先来讨论 $B > 0$ 的情形。
+
+设 $\sqrt{A} = \alpha$，$\sqrt{C} = \beta$。那么方程（1）可以变形成为
+\[
+(\alpha x + \beta y)^2 + Dx + Ey + F = 0. \tag{13}
+\]
+选取适当的系数 $\lambda$ 和 $\mu$，通过配方把方程（13）变形成为
+\[
+(\alpha x + \beta y)^2 + 2\lambda(\alpha x + \beta y) + \lambda^2 - \mu(\beta x - \alpha y) + F - \lambda^2 = 0. \tag{14}
+\]
+这里
+\[
+\zxswcases{$2\alpha\lambda - \beta\mu$ & $= D,$\\$2\beta\lambda + \alpha\mu$ & $= E.$}
+\]
+解这个方程组，得
+\[
+\zxswcases{$\lambda$ & $= \dfrac{\alpha D + \beta E}{2(\alpha^2 + \beta^2)},$\\$\mu$ & $= \dfrac{\alpha E - \beta D}{\alpha^2 + \beta^2}.$}
+\]
+方程（14）可以变形成为
+\[
+(\alpha x + \beta y + \lambda)^2 - \mu(\beta x - \alpha y) + F - \lambda^2 = 0,
+\]
+就是
+\[
+(\alpha x + \beta y + \lambda)^2 = -\mu\left(-\beta x + \alpha y - \frac{\lambda^2 - F}{\mu}\right). \tag{15}
+\]
+作直角坐标变换：
+\[
+\zxswcases{$x'$ & $= \dfrac{\alpha x + \beta y + \lambda}{\sqrt{\alpha^2 + \beta^2}},$\\[8pt]$
+y'$ & $= \dfrac{-\beta x + \alpha y - \dfrac{\lambda^2 - F}{\mu}}{\sqrt{\alpha^2 + \beta^2}}.$}
+\]
+方程（15）就变形成为
+\[
+(\alpha^2 + \beta^2)x'^2 = -\mu\sqrt{\alpha^2 + \beta^2}\,y'.
+\]
+就是
+\[
+x'^2 = -\frac{\mu}{\sqrt{A + C}}\,y'. \tag{16}
+\]
+
+同样地，如果 $B < 0$，设 $\sqrt{A} = \alpha$，$\sqrt{C} = \beta$，那么 $B = -2\sqrt{A} \cdot \sqrt{C} = -2\alpha\beta$。方程（1）可以变形成为
+\[
+(\alpha x - \beta y)^2 + Dx + Ey + F = 0. \tag{17}
+\]
+选取适当的系数 $\lambda$ 和 $\mu$，通过配方把方程（17）变形成为
+\[
+(\alpha x - \beta y)^2 + 2\lambda(\alpha x - \beta y) + \lambda^2 - \mu(\beta x + \alpha y) + F - \lambda^2 = 0. \tag{18}
+\]
+这里
+\[
+\zxswcases{$2\alpha\lambda - \beta\mu$ & $= D,$\\$-2\beta\lambda - \alpha\mu$ & $= E.$}
+\]
+解这个方程组，得
+\[
+\zxswcases{$\lambda$ & $= \dfrac{\alpha D - \beta E}{2(\alpha^2 + \beta^2)},$\\$\mu$ & $= \dfrac{-\alpha E - \beta D}{\alpha^2 + \beta^2}.$}
+\]
+方程（18）可以变形成为
+\[
+(\alpha x - \beta y + \lambda)^2 - \mu(\beta x + \alpha y) + F - \lambda^2 = 0,
+\]
+就是
+\[
+(\alpha x - \beta y + \lambda)^2 = \mu\left(\beta x + \alpha y + \frac{\lambda^2 - F}{\mu}\right). \tag{19}
+\]
+作直角坐标变换：
+\[
+\zxswcases{$x'$ & $= \dfrac{\beta x + \alpha y + \dfrac{\lambda^2 - F}{\mu}}{\sqrt{\alpha^2 + \beta^2}},$\\[8pt]$
+y'$ & $= \dfrac{-\alpha x + \beta y - \lambda}{\sqrt{\alpha^2 + \beta^2}}.$}
+\]
+方程（19）可以变形成为
+\[
+(\alpha^2 + \beta^2)y'^2 = \mu\sqrt{\alpha^2 + \beta^2}\,x'.
+\]
+就是
+\[
+y'^2 = \frac{\mu}{\sqrt{A + C}}\,x'.
+\]
+
+[例1] 已知方程
+\[
+y^2 - x + (2m + 1)y + m^2 - 1 = 0,\quad (m\text{ 是实数}) \tag{I}
+\]
+（1）求证：不论 $m$ 是什么数值，这个方程所表示的曲线是抛物线，并且它们的顶点都在一条直线 $l_1$ 上。
+
+（2）求证：任意一条平行于 $l_1$，而和抛物线相交的直线，被各抛物线截得的线段都相等。
+
+\textbf{证明}\quad （1）把方程（I）左边含有 $y$ 的项配方，得
+\[
+\begin{aligned}
+&y^2 + (2m + 1)y + \left(\frac{2m + 1}{2}\right)^2 \\
+&\quad = x + \left(\frac{2m + 1}{2}\right)^2 - m^2 + 1.
+\end{aligned}
+\]
+就是
+\[
+\left(y + \frac{2m + 1}{2}\right)^2 = x + \frac{4m + 5}{4}. \tag{II}
+\]
+所以，方程（I）所表示的曲线是抛物线。
+
+由方程（II）可以知道，抛物线的顶点的坐标是：
+\[
+x = -\frac{4m + 5}{4},
+\]
+\[
+y = -\frac{2m + 1}{2}.
+\]
+消去 $m$，就得到顶点的坐标所满足的方程
+\[
+x - y + \frac{3}{4} = 0. \tag{III}
+\]
+方程（III）表示一条直线 $l_1$。
+
+因为方程（III）中不含有 $m$，所以不论 $m$ 是什么数值，抛物线的顶点都在直线 $l_1$ 上。
+
+（2）设 $l$ 是任意一条平行于 $l_1$，并且和抛物线相交的直线，它的方程是：
+\[
+x - y + a = 0. \tag{IV}
+\]
+解方程组：
+\[
+\zxswcases{$y^2 - x + (2m + 1)y + m^2 - 1$ & $= 0,$ $\text{（I）}$\\
+$x - y + a$ & $= 0.$ $\text{（IV）}$}
+\]
+由（IV），得
+\[
+x = y - a. \tag{V}
+\]
+代入（I），得
+\[
+y^2 + 2my + m^2 - 1 + a = 0.
+\]
+设直线 $l$ 和抛物线的交点坐标是 $(x_1, y_1)$、$(x_2, y_2)$。那么
+\[
+\begin{aligned}
+y_1 + y_2 & = -2m,\\y_1 \cdot y_2 & = m^2 - 1 + a.
+\end{aligned}
+\]
+设直线 $l$ 被抛物线截得的线段的长是 $d$。那么
+\[
+\begin{aligned}
+d &= \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2} \\
+&= \sqrt{[(y_1 - a) - (y_2 - a)]^2 + (y_1 - y_2)^2} \\
+&= \sqrt{2(y_1 - y_2)^2} = \sqrt{2(y_1^2 - 2y_1 y_2 + y_2^2)}.
+\end{aligned}
+\]
+配方，得
+\[
+\begin{aligned}
+d &= \sqrt{2(y_1 + y_2)^2 - 8y_1 y_2} \\
+&= \sqrt{2(-2m)^2 - 8(m^2 - 1 + a)} \\
+&= \sqrt{8 - 8a} = 2\sqrt{2(1 - a)}.
+\end{aligned}
+\]
+由此可知，$d$ 是与 $m$ 无关的常数。所以，直线 $l$ 被抛物线所截得的线段都相等。
+
+[例2] 化简方程 $x^2 + 2xy + y^2 + x + 3y = 0$。
+
+\textbf{解}\quad 原方程可以变形成为
+\[
+(x + y)^2 + x + 3y = 0.
+\]
+选取适当的系数 $\lambda$ 和 $\mu$，通过配方，把方程变形成为
+\[
+(x + y)^2 + 2\lambda(x + y) + \lambda^2 - \mu(x - y) - \lambda^2 = 0.
+\]
+这里
+\[
+\zxswcases{$2\lambda - \mu$ & $= 1,$\\$2\lambda + \mu$ & $= 3.$}
+\]
+解这个方程组，得
+\[
+\zxswcases{$\lambda$ & $= 1,$\\$\mu$ & $= 1.$}
+\]
+原方程可以变形成为
+\[
+(x + y + 1)^2 - (x - y) - 1 = 0,
+\]
+就是 $(x + y + 1)^2 = -(-x + y - 1)$。
+
+作直角坐标变换：
+\[
+\zxswcases{$x'$ & $= \dfrac{x + y + 1}{\sqrt{2}},$\\[6pt]$
+y'$ & $= \dfrac{-x + y - 1}{\sqrt{2}}.$}
+\]
+代入，得 $2x'^2 = -\sqrt{2}\,y'$，
+
+就是 $x'^2 = -\dfrac{\sqrt{2}}{2}\,y'$。
+
+如果不要求把方程（I）化为标准方程，而只要确定方程（I）所表示的曲线是什么形状，那么，我们也可以通过配方直接得到结果。下面我们举例来加以说明。
+
+[例3] 试确定下列方程表示什么曲线：
+
+（1）$3x^2 + 6xy + 5y^2 + 6x + 22y + 5 = 0$；
+
+（2）$4x^2 - 8xy + y^2 + 16x - 10y + 13 = 0$；
+
+（3）$x^2 - 2xy + 3y^2 + 2x - 10y + 9 = 0$。
+
+\textbf{解}\quad （1）先把方程的左边看作 $x$ 的二次三项式，进行配方，得
+\[
+3x^2 + (6y + 6)x + 5y^2 + 22y + 5 = 0,
+\]
+\[
+\begin{aligned}
+&3\left[x^2 + 2(y + 1)x + (y + 1)^2 - (y + 1)^2\right] \\
+&\quad + (5y^2 + 22y + 5) = 0.
+\end{aligned}
+\]
+就是 $3(x + y + 1)^2 - 3(y + 1)^2 + 5y^2 + 22y + 5 = 0$，
+\[
+3(x + y + 1)^2 + 2y^2 - 16y + 2 = 0.
+\]
+再就 $2y^2 + 16y$ 进行配方，得到：
+\[
+3(x + y + 1)^2 + 2(y + 4)^2 - 30 = 0.
+\]
+设
+\[
+\zxswcases{$x'$ & $= x + y + 1,$\\$y'$ & $= y + 4.$}
+\]
+原方程就可以变形成为
+\[
+3x'^2 + 2y'^2 = 30,
+\]
+就是
+\[
+\frac{x'^2}{10} + \frac{y'^2}{15} = 1.
+\]
+这就是说，原方程所表示的曲线是一个椭圆。
+
+（2）用同样的方法进行配方，得
+\[
+\begin{aligned}
+4(x - y + 2)^2 - 3y^2 + 6y - 3 & = 0,\\4(x - y + 2)^2 - 3(y - 1)^2 & = 0.
+\end{aligned}
+\]
+分解因式，得
+\[
+\begin{aligned}
+&[2(x - y + 2) + \sqrt{3}(y - 1)][2(x - y + 2) \\
+&\quad - \sqrt{3}(y - 1)] = 0,
+\end{aligned}
+\]
+\[
+\begin{aligned}
+&[2x - (2 - \sqrt{3})y - (4 - \sqrt{3})][2x - (2 + \sqrt{3})y \\
+&\quad + (1 + \sqrt{3})] = 0.
+\end{aligned}
+\]
+所以 $2x - (2 - \sqrt{3})y + (1 - \sqrt{3}) = 0$，
+
+或者 $2x - (2 + \sqrt{3})y + (4 + \sqrt{3}) = 0$。
+
+这就是说，原方程所表示的是两条相交直线。
+
+（3）把方程的左边看作 $x$ 的二次三项式，进行配方，得
+\[
+\begin{aligned}
+(x - y + 1)^2 + 2y^2 - 8y + 8 & = 0,\\(x - y + 1)^2 + 2(y - 2)^2 & = 0.
+\end{aligned}
+\]
+所以
+\[
+\zxswcases{$x - y + 1$ & $= 0,$\\$y - 2$ & $= 0.$}
+\]
+解这个方程组，得
+\[
+\zxswcases{$x$ & $= 1,$\\$y$ & $= 2.$}
+\]
+这就是说，原方程所表示的是一个点（1，2）。
+
+在上面这个例子中，我们通过逐次配方，从多项式中分出变量的平方项，从而把它化成平方和的形式，这种方法叫做拉格朗日（Lagrange）配方法。它不仅适用于二元二次多项式，而且适用于多元二次多项式。
+
+[例4] 把多项式 $x^2 + 2xy + 4y^2 - 2xz - z^2$ 化为平方和的形式。
+
+\textbf{解}\quad 设 $f = x^2 + 2xy + 4y^2 - 2xz - z^2$。
+
+应用拉格朗日配方法，先把多项式按 $x$ 的次数降幂排列，然后进行配方，得
+\[
+\begin{aligned}
+f &= x^2 + 2(y - z)x + 4y^2 - z^2 \\
+&= [x^2 + 2(y - z)x + (y - z)^2] - (y - z)^2 + 4y^2 - z^2 \\
+&= (x + y - z)^2 + 3y^2 + 2yz - 2z^2.
+\end{aligned}
+\]
+然后从余下的项中，把含有 $y$ 的项放在一起，再进行第二次配方，得
+\[
+\begin{aligned}
+f &= (x + y - z)^2 + (3y^2 + 2yz) - 2z^2 \\
+&= (x + y - z)^2 + 3\left(y^2 + \frac{2}{3}yz + \frac{1}{9}z^2\right) - \frac{1}{3}z^2 - 2z^2 \\
+&= (x + y - z)^2 + 3\left(y + \frac{1}{3}z\right)^2 - \frac{7}{3}z^2.
+\end{aligned}
+\]
+设
+\[
+\zxswcases{$u_1$ & $= x + y - z,$\\$u_2$ & $= y + \dfrac{1}{3}z,$\\$u_3$ & $= z.$}
+\]
+那么，原多项式 $f$ 就变形成为
+\[
+f = u_1^2 + 3u_2^2 - \frac{7}{3}u_3^2.
+\]
+
+一般地，在高等代数中，我们把 $x_1$、$x_2$、$\cdots$、$x_n$ 的 $n$ 元多项式
+\[
+\begin{aligned}
+&a_{11}x_1^2 + 2a_{12}x_1x_2 + \cdots + 2a_{1n}x_1x_n \\
+&\quad + a_{22}x_2^2 + \cdots + 2a_{2n}x_2x_n + \cdots + a_{nn}x_n^2,
+\end{aligned}
+\]
+叫做 $x_1$、$x_2$、$\cdots$、$x_n$ 的 $n$ 元二次型。
+
+运用数学归纳法，通过配方可以证明：任何一个 $n$ 元二次型都可以化成平方和
+\[
+b_1 y_1^2 + b_2 y_2^2 + \cdots + b_n y_n^2
+\]
+的形式。
+
+这个平方和的形式，我们把它叫做二次型的标准形。
+
+如果其中 $b_1$、$b_2$、$\cdots$、$b_n$ 都是正数，我们把它叫做正定二次型。
+
+可以证明，$n$ 元 $x_1$、$x_2$、$\cdots$、$x_n$ 的实二次型是正定二次型的充要条件是：对 $x_1$、$x_2$、$\cdots$、$x_n$ 的任意一组不都是零的实数，它的值都大于零。
+
+二次型不但在解析几何的二次曲线和二次曲面的理论中占着重要地位，而且在数学的其他分支、物理和力学中应用都很广泛。
+
+读者如需要进一步了解这方面的知识，可以阅读有关的高等代数的书籍。
+
+\zxswsub{练\quad 习\quad 八}
+
+1. 求证：方程
+\[
+4x^2 + 9y^2 - 8x\cos\theta - 18y\sin\theta + 5\sin^2\theta - 32 = 0
+\]
+所表示的曲线是椭圆。
+
+2. 求证：不论 $m$ 是什么实数，方程
+\[
+x^2 + y^2 - 2m^2 y - 2(m - 2)x + m^4 - 4m + 4 = 0
+\]
+所表示的圆的圆心在同一条抛物线上。
+
+3. 用配方法化简方程
+\[
+x^2 - 6xy + 9y^2 - 40x + 20y - 75 = 0.
+\]
+
+4. 下列方程表示什么曲线？
+
+（1）$2x^2 + 8xy + 7y^2 + 4x + 14y - 11 = 0$；
+
+（2）$2x^2 - 12xy + 18y^2 + 8x - 19y + 3 = 0$；
+
+（3）$3x^2 - 6xy + y^2 - 6x - 6y - 15 = 0$。
+
+5. 把下列二次型化为标准形：
+
+（1）$2x^2 - 2y^2 - 4xz - 8yz$；
+
+（2）$x^2 + 6y^2 + 3z^2 - 4xy - 8xz - 4yz$。

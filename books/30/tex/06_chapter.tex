@@ -1,0 +1,94 @@
+\zxswsec{五、线性规划法}
+
+我们已经知道，对于扩充后的矩阵对策来说，求最优解就是去解下述两不等式组：
+\[ 1^{\circ}\quad \sum_{i=1}^{m}a_{ij}x_i \geqslant V,\ (j=1,\ 2,\ \cdots,\ n); \]
+\[ x_i \geqslant 0,\quad \sum_{i=1}^{m}x_i=1. \]
+\[ 2^{\circ}\quad \sum_{j=1}^{n}a_{ij}y_j \leqslant V,\ (i=1,\ 2,\ \cdots,\ m); \]
+\[ y_j \geqslant 0,\quad \sum_{j=1}^{n}y_j=1. \]
+
+这里的 $V$ 是：
+\[ V=\max_{X^{*}\in S_1^{*}}\ \min_{1 \leqslant j < n}\ \sum_{i=1}^{m}a_{ij}x_i, \]
+也有如下的
+\[ V=\min_{Y^{*}\in S_2^{*}}\ \max_{1 \leqslant i < m}\ \sum_{j=1}^{n}a_{ij}y_j. \]
+
+如果作如下的变换：对于 $1^{\circ}$ 来说，
+\[ x_i'=\frac{x_i}{V},\quad (i=1,\ 2,\ \cdots,\ m). \]
+于是，$1^{\circ}$ 就成为：
+\[ \sum_{i=1}^{m}a_{ij}x_i' \geqslant 1,\quad (j=1,\ 2,\ \cdots,\ n); \]
+\[ \sum_{i=1}^{m}x_i'=\frac{1}{V}, \]
+\[ x_i' \geqslant 0,\quad i=1,\ 2,\ \cdots,\ m. \]
+这样，就把问题归结为求一组满足约束条件：
+\[ 1^{\circ\prime}\quad \begin{aligned}
+&\sum_{i=1}^{m}a_{ij}x_i' \geqslant 1,\quad (j=1,\ 2,\ \cdots,\ n); \\
+&x_i' \geqslant 0\quad (i=1,\ 2,\ \cdots,\ m)
+\end{aligned} \]
+的解 $x_i^{*}(i=1,\ 2,\ \cdots,\ m)$，使得目标函数
+\[ S(X'^{*})=\sum_{i=1}^{m}x_i'^{*} \]
+达到最小。
+
+同样，对于局中人 II 来说，求最优策略问题可化为求满足约束条件：
+\[ 2^{\circ\prime}\quad \begin{aligned}
+&\sum_{j=1}^{n}a_{ij}y_j' \leqslant 1,\quad (i=1,\ 2,\ \cdots,\ m); \\
+&y_j' \geqslant 0\quad (j=1,\ 2,\ \cdots,\ n)
+\end{aligned} \]
+的一组解 $y_j'^{*}$，使得目标函数
+\[ S(Y'^{*})=\sum_{j=1}^{n}y_j'^{*} \]
+达到最大。这里
+\[ y_j'=\frac{y_j}{V},\quad (j=1,\ 2,\ \cdots,\ n); \]
+\[ V=\min_{Y\in S_2^{*}}\ \max_{1 \leqslant i < m}\ \sum_{j=1}^{n}a_{ij}y_j. \]
+我们知道，这就是线性规划的典型问题。
+
+[例 1] 给定矩阵对策的赢得矩阵是
+\[ A=\begin{pmatrix} 1 & 3 & 3 \\ 4 & 2 & 1 \\ 3 & 2 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 用刚才讲过的理论，把它化为以下的两个线性规划问题：
+\[ \text{i)}\quad \left\{
+\begin{array}{l@{\qquad}r}
+x_1'+4x_2'+3x_3' \geqslant 1,\\
+3x_1'+2x_2'+2x_3' \geqslant 1,\\
+3x_1'+x_2'+2x_3' \geqslant 1;\\
+x_i' \geqslant 0,\ i=1,\ 2,\ 3.
+\end{array}
+\right. \]
+解这一组不等式，使得目标函数
+\[ S(X'^{*})=x_1'^{*}+x_2'^{*}+x_3'^{*} \]
+达到极小。
+
+解 i)，得到一组解
+\[ x_1'^{*}=\frac{1}{7},\quad x_2'^{*}=0,\quad x_3'^{*}=\frac{2}{7}; \]
+\[ S(X'^{*})=\frac{1}{7}+0+\frac{2}{7}=\frac{3}{7}=\frac{1}{V}. \]
+所以对策的值是
+\[ V=\frac{7}{3}. \]
+又代回原式，求得
+\[ x_1^{*}=Vx_1'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ x_2^{*}=Vx_2'^{*}=\frac{7}{3}\times 0=0, \]
+\[ x_3^{*}=Vx_3'^{*}=\frac{7}{3}\cdot\frac{2}{7}=\frac{2}{3}. \]
+因此，局中人 I 的最优策略是
+\[ X^{*}=\left(\frac{1}{3},\ 0,\ \frac{2}{3}\right). \]
+
+同样，解另一组不等式
+\[ \text{ii)}\quad \left\{
+\begin{array}{l@{\qquad}r}
+y_1'+3y_2'+3y_3' \leqslant 1,\\
+4y_1'+2y_2'+y_3' \leqslant 1,\\
+3y_1'+2y_2'+2y_3' \leqslant 1;\\
+y_j' \geqslant 0,\ j=1,\ 2,\ 3.
+\end{array}
+\right. \]
+解得
+\[ y_1'^{*}=\frac{1}{7},\quad y_2'^{*}=\frac{1}{7},\quad y_3'^{*}=\frac{1}{7}. \]
+目标函数
+\[ S(Y'^{*})=\frac{1}{7}+\frac{1}{7}+\frac{1}{7}=\frac{3}{7}=\frac{1}{V}, \]
+所以有
+\[ V=\frac{7}{3}. \]
+又因为
+\[ y_1^{*}=V\cdot y_1'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ y_2^{*}=V\cdot y_2'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+\[ y_3^{*}=V\cdot y_3'^{*}=\frac{7}{3}\cdot\frac{1}{7}=\frac{1}{3}, \]
+因此局中人 II 的最优策略为
+\[ Y^{*}=\left(\frac{1}{3},\ \frac{1}{3},\ \frac{1}{3}\right). \]
+综合上述结果，即知给定这个矩阵对策的解是
+\[ X^{*}=\left(\frac{1}{3},\ 0,\ \frac{2}{3}\right), \]
+\[ Y^{*}=\left(\frac{1}{3},\ \frac{1}{3},\ \frac{1}{3}\right). \]
+\[ V=E(X^{*},\ Y^{*})=\frac{7}{3}. \]

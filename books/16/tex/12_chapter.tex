@@ -1,0 +1,155 @@
+\zxswsec{3. 变量代换法}
+
+变量代换法通常也叫换元法. 这种方法的主要思想是原方程经过换元后，使方程简化. 若原方程是非线性的则可转化为是线性的；若是变系数的则可转化为常系数的；把不能迭加的也可转化为能够迭加的. 换元法在解递归方程中也是重要的方法之一.
+
+[例 7] 已知两数列 $\{a_n\}, \{b_n\}$，$a_1 = p, b_1 = q$，且
+\[
+\zxswcases{$a_n$ & $= p a_{n-1},$\\$b_n$ & $= q a_{n-1} + r b_{n-1},$}
+\qquad \text{（$p$、$q$、$r$ 是常数，且 } q \neq 0,\ p > r > 0\text{）}
+\]
+求数列 $\{a_n\}, \{b_n\}$ 的通项表达式.
+
+解 $\because a_n = p a_{n-1}$，$\therefore a_n$ 是等比数列，公比为 $p$，又 $a_1 = p$，
+\[\therefore\ a_n = p^n,\ b_n - r b_{n-1} = q p^{n-1}.\]
+令 $b_n = r^n c_n$.（$\{c_n\}$ 为待定数列）
+\[\because\ b_1 = r c_1 = q,\ \therefore\ c_1 = \frac{q}{r}.\]
+\[c_n - c_{n-1} = \frac{q p^{n-1}}{r^n}.\]
+对 $c_n$ 可用逐差法来求，
+\[c_2 - c_1 = \frac{q}{r}\left(\frac{p}{r}\right)^1,\]
+\[c_3 - c_2 = \frac{q}{r}\left(\frac{p}{r}\right)^2,\]
+\[c_4 - c_3 = \frac{q}{r}\left(\frac{p}{r}\right)^3,\]
+\[\cdots\cdots\]
+\[c_n - c_{n-1} = \frac{q}{r}\left(\frac{p}{r}\right)^{n-1}.\]
+相加，得 $c_n - c_1 = \dfrac{q}{r}\left[\dfrac{p}{r} + \left(\dfrac{p}{r}\right)^2 + \cdots + \left(\dfrac{p}{r}\right)^{n-1}\right]$，
+\[\begin{aligned}
+c_n &= \frac{q}{r}\left[1 + \frac{p}{r} + \left(\frac{p}{r}\right)^2 + \cdots + \left(\frac{p}{r}\right)^{n-1}\right] \\
+&= \frac{q(p^n - r^n)}{r^n(p - r)},
+\end{aligned}\]
+由代换得
+\[b_n = \frac{q(p^n - r^n)}{p - r}.\]
+这样 $a_n = p^n$，$b_n = \dfrac{q(p^n - r^n)}{p - r}$ 为所求的通项公式.
+
+[例 8] 若递归数列 $\{a_n\}$ 满足 $a_{n+1} \cdot a_n = \left(\dfrac{1}{3}\right)^n$，且 $a_1 = \dfrac{1}{9}$，求 $\{a_n\}$ 的通项表达式.
+
+解 原方程是非线性方程，下面我们用换元法来解此方程.
+
+由于方程对 $n \in N$ 都成立，$a_n$ 与 $a_{n+1}$ 同号，
+
+又 $\because a_1 = \dfrac{1}{9} > 0$，$\therefore\ a_n > 0\ (n \in N)$.
+
+对方程两边取以 $\dfrac{1}{3}$ 为底的对数，得
+\[\log_{\frac{1}{3}} a_{n+1} + \log_{\frac{1}{3}} a_n = n.\]
+令 $b_n = \log_{\frac{1}{3}} a_n$，$b_1 = 2$，
+\[\therefore\quad b_{n+1} + b_n = n. \tag{1}\]
+这是一阶常系数线性非齐次方程，先求其特解.
+\[b_n^* = An + B.\quad (\text{$A$、$B$ 待定})\]
+代入 (1) 解出 $b_n^* = \dfrac{1}{2}n - \dfrac{1}{4}$.
+
+$\because$ 齐次方程 $b_{n+1} + b_n = 0$ 的通解是
+\[\bar{b}_n = k(-1)^{n-1},\]
+$\therefore$ 方程 (1) 的通解为
+\[b_n = \bar{b}_n + b_n^* = k(-1)^{n-1} + \frac{1}{2}n - \frac{1}{4},\]
+则
+\[a_n = \left(\frac{1}{3}\right)^{k(-1)^{n-1} + \frac{1}{2}n - \frac{1}{4}}.\]
+再由初始条件 $a_1 = \dfrac{1}{9}$，得 $k = \dfrac{7}{4}$.
+\[\therefore\quad a_n = \left(\frac{1}{3}\right)^{\frac{7}{4}(-1)^{n-1} + \frac{1}{2}n - \frac{1}{4}}.\]
+此题我们还可以用递推法或数学归纳法求解，不妨作为练习，请读者自己完成.
+
+[例 9] 已知数列 $\{x_n\}$ 的通项适合 $x_1 = a$，$x_n = \dfrac{x_{n-1}}{1 + (n-1)^2 x_{n-1}}\ (a > 0)$. 试用 $a_1, n$ 表示 $x_n$ 的表达式.
+
+解 $\because\ x_n = \dfrac{x_{n-1}}{1 + (n-1)^2 x_{n-1}}$，
+\[\therefore\ \frac{1}{x_n} = \frac{1}{x_{n-1}} + (n-1)^2.\]
+令 $a_n = \dfrac{1}{x_n}$，$a_1 = \dfrac{1}{a}$. 原方程化为
+\[a_n - a_{n-1} = (n-1)^2,\]
+这是常系数线性非齐次方程.
+\[\sum_{k=2}^{n} (a_k - a_{k-1}) = \sum_{k=2}^{n} (k-1)^2,\]
+相加，得 $a_n - a_1 = 1^2 + 2^2 + 3^2 + \cdots + (n-1)^2$，
+\[a_n = \frac{1}{a} + \frac{1}{6}n(n-1)(2n-1),\]
+\[\therefore\quad x_n = \frac{1}{\dfrac{1}{a} + \dfrac{1}{6}n(n-1)(2n-1)},\]
+即为所求的表达式.
+
+[例 10] 若 $a_{n+1} \cdot a_n - 2n^2(a_{n+1} - a_n) + 1 = 0$，$a_1 = 1$，求 $\{a_n\}$ 的表达式.
+
+解 这是一个变系数的非线性方程，我们可以设法通过一系列变量代换把方程的解找出来.
+
+将原方程整理得
+\[\frac{a_{n+1} - a_n}{1 + a_{n+1} \cdot a_n} = \frac{1}{2n^2},\]
+此式左边与 $\tg(\alpha - \beta) = \dfrac{\tg\alpha - \tg\beta}{1 + \tg\alpha \tg\beta}$ 相类似，因此启发了我们作如下变量代换，令 $a_n = \tg b_n$，则 $b_1 = \arctg a_1 = \dfrac{\pi}{4}$.
+\[\frac{\tg b_{n+1} - \tg b_n}{1 + \tg b_{n+1} \cdot \tg b_n} = \frac{1}{2n^2},\]
+\[\tg(b_{n+1} - b_n) = \frac{1}{2n^2},\]
+\[b_{n+1} - b_n = \arctg \frac{1}{2n^2},\]
+用逐差法，$\displaystyle\sum_{k=1}^{n}(b_{k+1} - b_k) = \sum_{k=1}^{n} \arctg \frac{1}{2k^2}$，
+
+得
+\[\begin{aligned}
+b_n - b_1 &= \arctg \frac{1}{2\cdot 1^2} + \arctg \frac{1}{2\cdot 2^2} \\
+&\quad + \cdots + \arctg \frac{1}{2(n-1)^2}.
+\end{aligned}\]
+又 $\because\ \arctg \dfrac{1}{2\cdot n^2} = \arctg \dfrac{(2n+1) - (2n-1)}{1 + (2n+1)(2n-1)}$
+\[\begin{aligned}
+&= \arctg \frac{\dfrac{1}{2n-1} - \dfrac{1}{2n+1}}{1 + \dfrac{1}{(2n-1)(2n+1)}} \\
+&= \arctg \frac{1}{2n-1} - \arctg \frac{1}{2n+1}.
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\ b_n - b_1 &= \left(\arctg 1 - \arctg \frac{1}{3}\right) \\
+&\quad + \left(\arctg \frac{1}{3} - \arctg \frac{1}{5}\right) + \cdots \\
+&\quad + \left(\arctg \frac{1}{2n-3} - \arctg \frac{1}{2n-1}\right) \\
+&= \frac{\pi}{4} - \arctg \frac{1}{2n-1},
+\end{aligned}\]
+\[\therefore\ b_n = \frac{\pi}{2} - \arctg \frac{1}{2n-1}.\]
+
+代入代换式，得
+\[\begin{aligned}
+a_n &= \tg\left(\frac{\pi}{2} - \arctg \frac{1}{2n-1}\right) \\
+&= \ctg\left(\arctg \frac{1}{2n-1}\right) = 2n - 1.
+\end{aligned}\]
+容易验证，$a_n = 2n - 1$ 是原方程的解.
+
+[例 11] 若 $a_{n+1} - 2a_n^2 + 1 = 0$，且 $a_1 = \dfrac{1}{2}$. 求 $\{a_n\}$ 的通项表达式.
+
+解 原方程是非线性方程. 我们发现 $a_{n+1} = 2a_n^2 - 1$ 与 $\cos 2\theta = 2\cos^2\theta - 1$ 相类似，故作如下变换.
+
+令 $a_n = \cos b_n$，$b_1 = \dfrac{\pi}{3}$.
+
+则
+\[\begin{aligned}
+&\cos b_{n+1} = 2\cos^2 b_n - 1, \\
+&\cos b_{n+1} - \cos 2b_n = 0. \\
+-2\sin\frac{b_{n+1} - 2b_n}{2} &\sin\frac{b_{n+1} + 2b_n}{2} = 0.
+\end{aligned}\]
+
+它有两种可能
+\[\frac{b_{n+1} - 2b_n}{2} = k\pi \quad \text{或} \quad \frac{b_{n+1} + 2b_n}{2} = k\pi.\]
+\[(k = 1, 2, \cdots, n)\]
+
+i) 当 $b_{n+1} - 2b_n = 2k\pi$ 时，
+
+令 $b_n = 2^n c_n$，则 $b_1 = 2c_1$，$c_1 = \dfrac{\pi}{6}$.
+\[c_{n+1} - c_n = \frac{k\pi}{2^n}.\]
+\[\begin{aligned}
+\because\quad &c_2 - c_1 = \frac{k\pi}{2}, \\
+&c_3 - c_2 = \frac{k\pi}{2^2}, \\
+&\cdots\cdots \\
+&c_n - c_{n-1} = \frac{k\pi}{2^n}\footnotemark,
+\end{aligned}\]
+\footnotetext{校订注：分母应为 $2^{n-1}$}
+以上各式相加，得
+\[c_n - c_1 = k\pi\left(\frac{1}{2} + \frac{1}{2^2} + \cdots + \frac{1}{2^{n-1}}\right),\]
+\[\therefore\ c_n = \zxswerrata{\frac{k\pi}{2}}{系数应为 $k\pi$}\cdot\frac{1 - \dfrac{1}{2^{n-1}}}{1 - \dfrac{1}{2}} + c_1 = k\pi\left(1 - \frac{1}{2^{n-1}}\right) + \frac{\pi}{6}.\]
+\[b_n = k\pi(2^n - 2) + \frac{\pi}{6}\cdot 2^n.\]
+\[\therefore\ a_n = \cos\left[k\pi(2^n - 2) + \frac{\pi}{6}\cdot 2^n\right].\ (k \in Z)\]
+
+ii) 当 $b_{n+1} + 2b_n = 2k\pi$ 时，
+
+令 $b_n = 2^n d_n$，则 $b_1 = 2d_1$，$d_1 = \dfrac{\pi}{6}$.
+\[d_{n+1} + d_n = \frac{k\pi}{2^n}.\]
+这是非齐次方程，其特解为 $d_n^* = \dfrac{B}{2^n}$（$B$ 待定），代入上式
+\[\frac{B}{2^{n+1}} + \frac{B}{2^n} = \frac{k\pi}{2^n},\ \therefore\ B = \frac{2k\pi}{3}.\]
+\[\therefore\ d_n^* = \frac{k\pi}{3\cdot 2^{n-1}}.\]
+对于齐次方程 $d_{n+1} + d_n = 0$，其通解为 $\bar{d}_n = c_1(-1)^n$，则原方程的通解
+\[d_n = \bar{d}_n + d_n^* = c_1(-1)^n + \frac{k\pi}{3\cdot 2^{n-1}},\]
+由 $d_1 = \dfrac{\pi}{6}$，有 $c_1 = \dfrac{(2k-1)\pi}{6}$，
+\[\therefore\ b_n = \frac{(2k-1)\pi}{6}(-1)^n\cdot 2^n + \frac{2k\pi}{3}.\]
+\[\therefore\ a_n = \cos\left[\frac{(2k-1)\pi}{6}\cdot 2^n(-1)^n + \frac{2k\pi}{3}\right].\]
+
+以上我们介绍了解递归方程的三种方法. 对于同一个方程，有时可以采用不同的方法来解，有时在同一求解过程中需要交叉地使用不同的方法.

@@ -1,0 +1,724 @@
+\zxswsec{二、证明不等式的基本思想方法}
+
+我们知道，不等式题目本身的情形是多种多样的，对同一题目的证明也可采用多种方法。所以不可能建立统一适用的证明方法，而只能抓住一些特征去寻求证题方法。但从原则一点说，有两点必须遵循的：一、既是证明不等式，就必须紧紧抓住“不等”的有关概念和性质；二、证明不等式与证明一般命题一样，就其思考途径来说，可采取直接证法或间接证法，如果问题与自然数有关，还可以采用数学归纳法。
+
+\zxswsub{1\quad 较简单不等式的证明}
+
+前面介绍了证明不等式的依据，这是证明不等式的基础。结合初等数学各种恒等变形的知识和技巧，并加以灵活运用，就构成了证明较简单不等式的各种方法。下面给予适当分类，分别加以说明。
+
+（1）有一些不等式的证明题，只要从题设不等式（一个或几个）出发，经过若干次不等式的变形或运算即可推得所要证的不等关系成立。这时要仔细分析题设与结论所给的不等关系，正确地应用不等式的性质证题。
+
+[例 1]\quad 已知：$a<b<0$，$m$ 是奇数。
+
+求证：$\dfrac{1}{\sqrt[m]{a}}>\dfrac{1}{\sqrt[m]{b}}$。
+
+\textbf{分析}\quad 显然从题设不等关系着手，应用不等式的性质，施行取倒数、开方等变形就可推得结论。但要注意，原不等式需先转化为正数的不等关系才能应用不等式的一些性质，最后再回复到两个负数的不等式。
+
+\textbf{证明}\quad $\because\ a<b<0$，$\therefore\ -a>-b>0$，
+
+两边开方，得
+\[
+\sqrt[m]{-a}>\sqrt[m]{-b}>0.
+\]
+两边取倒数，得
+\[
+\frac{1}{\sqrt[m]{-a}}<\frac{1}{\sqrt[m]{-b}}.
+\]
+$\because\ m$ 为奇数，
+\[
+\therefore\ \sqrt[m]{-a}=-\sqrt[m]{a},\quad \sqrt[m]{-b}=-\sqrt[m]{b}.
+\]
+\[
+\therefore\ \frac{1}{-\sqrt[m]{a}}<\frac{1}{-\sqrt[m]{b}},
+\]
+两边乘以 $(-1)$，得
+\[
+\frac{1}{\sqrt[m]{a}}>\frac{1}{\sqrt[m]{b}}.
+\]
+
+注：从本题可以看到，当 $m$ 为奇数时，不等式两边即使是负数，也可同时开 $m$ 次方而不等关系保持不变。如果直接应用这一结论，证明过程就可大大地简化。
+
+[例 2]\quad 求证：若 $|x-1|<\dfrac{2\varepsilon}{\varepsilon+1}$（$\varepsilon>0$），则
+
+\[
+\left|\frac{x-1}{x+1}\right|<\varepsilon.
+\]
+
+\textbf{分析}\quad 结论中不等式左边 $\left|\dfrac{x-1}{x+1}\right|$ 可由题设不等式左边的 $|x-1|$ 除以 $|x+1|$ 得到；右边的 $\varepsilon$ 可由题设不等式右边的 $\dfrac{2\varepsilon}{\varepsilon+1}$ 除以 $\dfrac{2}{\varepsilon+1}$ 得到。如能证得 $|x+1|>\dfrac{2}{\varepsilon+1}$，那么问题就解决了。怎样从 $|x-1|<\dfrac{2\varepsilon}{\varepsilon+1}$ 得到 $|x+1|>\dfrac{2}{\varepsilon+1}$ 呢？需将含有绝对值的不等式转化为不含绝对值的不等式，通过运算，从 $x-1$ 的范围求出 $x+1$ 的范围，从而得出 $|x+1|$ 的范围。
+
+\textbf{证明}\quad $\because\ |x-1|<\dfrac{2\varepsilon}{\varepsilon+1}$（$\varepsilon>0$），
+\[
+\therefore\ -\frac{2\varepsilon}{\varepsilon+1}<x-1<\frac{2\varepsilon}{\varepsilon+1},
+\tag{1}
+\]
+两边加 $2$，得
+\[
+2-\frac{2\varepsilon}{\varepsilon+1}<x+1<2+\frac{2\varepsilon}{\varepsilon+1},
+\]
+即
+\[
+\frac{2}{\varepsilon+1}<x+1<\frac{4\varepsilon+2}{\varepsilon+1},
+\]
+\[
+\because\ \varepsilon>0,\qquad \therefore\ \frac{2}{\varepsilon+1}>0,
+\]
+而
+\[
+x+1>\frac{2}{\varepsilon+1},
+\]
+\[
+\therefore\ x+1>0,\quad \text{即有}\quad |x+1|=x+1,
+\]
+\[
+\therefore\ |x+1|>\frac{2}{\varepsilon+1}.
+\tag{2}
+\]
+
+最后将（1）、（2）两个异向不等式相除，得
+\[
+\left|\frac{x-1}{x+1}\right|<\varepsilon.
+\]
+
+（2）有些不等式命题，它的两边分别是几个实数的和与乘积组成的代数式，这时往往可以从最简的基本不等式出发，结合上面（1）中的方法加以证明。
+
+[例 3]\quad 已知 $a$、$b$ 是不相等的正数。
+
+求证：$a^{3}+b^{3}>a^{2}b+ab^{2}$。
+
+\textbf{分析}\quad 所要证的不等式为
+\[
+(a+b)(a^{2}-ab+b^{2})>(a+b)\cdot ab.
+\]
+因为 $a+b>0$，\zxswerrata{所此}{应为“所以”}只要证 $a^{2}-ab+b^{2}>ab$ 成立。这从不等式 $a^{2}+b^{2}>2ab$ 变形就可得到。
+
+\textbf{证明}\quad $\because\ a^{2}+b^{2}>2ab$，（$a\neq b$，故等号不成立）
+\[
+\therefore\ a^{2}-ab+b^{2}>ab.
+\]
+而
+\[
+a+b>0,
+\]
+\[
+\therefore\ (a+b)(a^{2}-ab+b^{2})>(a+b)\cdot ab,
+\]
+即
+\[
+a^{3}+b^{3}>a^{2}b+ab^{2}.
+\]
+
+[例 4]\quad 已知 $a$、$b$、$c$ 是实数。
+
+求证：$a^{2}+b^{2}+c^{2}\geqslant ab+bc+ac$。
+
+\textbf{分析}\quad 所要证的不等式的左边为三数平方和，而右边为三数两两乘积之和，均为轮换式，可从两数的不等关系轮换得出有关的式子，再运算而得。
+
+\textbf{证明}
+\[
+\begin{aligned}
+\because\ &a^{2}+b^{2}\geqslant 2ab,\\
+&b^{2}+c^{2}\geqslant 2bc,\\
+&c^{2}+a^{2}\geqslant 2ca.
+\end{aligned}
+\]
+
+三同向不等式相加，得
+\[
+2(a^{2}+b^{2}+c^{2})\geqslant 2(ab+bc+ac),
+\]
+\[
+\therefore\ a^{2}+b^{2}+c^{2}\geqslant ab+bc+ac.
+\]
+
+象本例这样，先从几个成立的不等式出发，将这几个同向不等式相加，然后推得要证明的不等式成立，是不等式证明常用的途径之一。
+
+有时要证的不等式中含有三角运算或指、对数运算，证明这种不等式时，一方面要注意这些运算的特有性质，即注意它们的“个性”；另一方面，也要注意抓住命题中出现的不等关系的实质，即注意不等式的“共性”，设法找出这类问题的证明方法。
+
+[例 5]\quad 求证：
+\[
+\sin^{2}\alpha+\sin^{2}\beta\geqslant\sin\alpha+\sin\beta+\sin\alpha\sin\beta-1.
+\]
+
+\textbf{分析}\quad 如果把 $-1$ 从不等式右边移至左边，此例同上例相比，只是形式上带有三角函数符号而已，所以证法实质上与上例相类似。
+
+\textbf{证明}
+\[
+\begin{aligned}
+\because\ &\sin^{2}\alpha+\sin^{2}\beta\geqslant 2\sin\alpha\sin\beta,\\
+&\sin^{2}\alpha+1\geqslant 2\sin\alpha\cdot 1,\\
+&\sin^{2}\beta+1\geqslant 2\sin\beta\cdot 1.
+\end{aligned}
+\]
+
+三个同向不等式相加，得
+\[
+2(\sin^{2}\alpha+\sin^{2}\beta+1)\geqslant 2(\sin\alpha\sin\beta+\sin\alpha+\sin\beta),
+\]
+\[
+\therefore\ \sin^{2}\alpha+\sin^{2}\beta+1\geqslant\sin\alpha\sin\beta+\sin\alpha+\sin\beta,
+\]
+即
+\[
+\sin^{2}\alpha+\sin^{2}\beta\geqslant\sin\alpha+\sin\beta+\sin\alpha\sin\beta-1.
+\]
+
+由于 $\sin\alpha$、$\sin\beta$ 同样表示实数，它符合例 4 的条件，所以我们可以采用证明例 4 的方法去证。关键在于能否观察出 $\sin^{2}\alpha$、$\sin^{2}\beta$、$1$ 分别相当于例 4 中的 $a^{2}$、$b^{2}$、$c^{2}$，这就是上面所说的“共性”问题。
+
+但 $\sin\alpha$、$\sin\beta$ 毕竟有它的特殊意义，从数值范围考虑，有 $|\sin\alpha|\leqslant 1$、$|\sin\beta|\leqslant 1$ 的性质。我们遇到这类问题往往也可以从这个特性出发来考虑证法，由此又有下面的另一种证法。
+
+\textbf{证明}\quad $\because\ |\sin\alpha|\leqslant 1$、$|\sin\beta|\leqslant 1$，
+\[
+\therefore\ (\sin\alpha-1)(\sin\beta-1)\geqslant 0.
+\]
+展开，得
+\[
+\sin\alpha\sin\beta-\sin\alpha-\sin\beta+1\geqslant 0,
+\]
+即
+\[
+\sin\alpha\sin\beta\geqslant\sin\alpha+\sin\beta-1.
+\]
+两边加 $\sin\alpha\sin\beta$，得
+\[
+2\sin\alpha\sin\beta\geqslant\sin\alpha+\sin\beta+\sin\alpha\sin\beta-1.
+\]
+而
+\[
+\sin^{2}\alpha+\sin^{2}\beta\geqslant 2\sin\alpha\sin\beta,
+\]
+\[
+\therefore\ \sin^{2}\alpha+\sin^{2}\beta\geqslant\sin\alpha+\sin\beta+\sin\alpha\sin\beta-1.
+\]
+
+这里，运用了不等式的传递性，即要证明“$A>C$”，先证得“$A>B$”，再证得“$B>C$”，从而证得“$A>C$”。这是证明不等式的又一常用途径。
+
+[例 6]\quad 已知：分数 $\dfrac{a_{1}}{b_{1}}<\dfrac{a_{2}}{b_{2}}<\cdots<\dfrac{a_{n}}{b_{n}}$，其中 $a_{i}$、$b_{i}$ 都是正数（$i=1$、$2$、$\cdots$、$n$）。
+
+求证：$\dfrac{a_{1}}{b_{1}}<\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{b_{1}+b_{2}+\cdots+b_{n}}<\dfrac{a_{n}}{b_{n}}$。
+
+\textbf{分析}\quad 分式 $\dfrac{a_{1}+a_{2}+\cdots+a_{n}}{b_{1}+b_{2}+\cdots+b_{n}}$ 无法拆成几个式子的和，不妨试试去分母后所得的关系式。为表达方便，记 $\dfrac{a_{1}}{b_{1}}=K_{1}$、$\dfrac{a_{n}}{b_{n}}=K_{2}$，去分母，得
+\[
+\begin{aligned}
+&K_{1}(b_{1}+b_{2}+\cdots+b_{n})<a_{1}+a_{2}+\cdots+a_{n}\\
+<{}&K_{2}(b_{1}+b_{2}+\cdots+b_{n}).
+\end{aligned}
+\]
+只须找出 $K_{1}b_{i}$、$a_{i}$、$K_{2}b_{i}$（$i=1$、$2$、$\cdots$、$n$）之间的不等关系，再将这几个不等式相加，即可证得。
+
+\textbf{证明}\quad 设 $\dfrac{a_{1}}{b_{1}}=K_{1}$、$\dfrac{a_{n}}{b_{n}}=K_{2}$，
+
+由 $K_{1}=\dfrac{a_{1}}{b_{1}}<\dfrac{a_{2}}{b_{2}}<\cdots<\dfrac{a_{n}}{b_{n}}=K_{2}$，得
+\[
+\begin{aligned}
+K_{1}b_{1} & =a_{1}<K_{2}b_{1},\\K_{1}b_{2}<a_{2}<K_{2}b_{2},\\\cdots\cdots\\K_{1}b_{n-1}<a_{n-1}<K_{2}b_{n-1},\\K_{1}b_{n}<a_{n} & =K_{2}b_{n}.
+\end{aligned}
+\]
+
+各式相加，得
+\[
+\begin{aligned}
+&K_{1}(b_{1}+b_{2}+\cdots+b_{n})<a_{1}+a_{2}+\cdots+a_{n}\\
+<{}&K_{2}(b_{1}+b_{2}+\cdots+b_{n}).
+\end{aligned}
+\]
+\[
+K_{1}<\frac{a_{1}+a_{2}+\cdots+a_{n}}{b_{1}+b_{2}+\cdots+b_{n}}<K_{2}
+\]
+即
+\[
+\frac{a_{1}}{b_{1}}<\frac{a_{1}+a_{2}+\cdots+a_{n}}{b_{1}+b_{2}+\cdots+b_{n}}<\frac{a_{n}}{b_{n}}.
+\]
+
+本题如果以三角不等式的形式出现，如，
+
+已知：$0<\alpha_{1}<\alpha_{2}<\cdots<\alpha_{n}<\dfrac{\pi}{2}$，
+
+求证：
+\[
+\tg\alpha_{1}<\frac{\sin\alpha_{1}+\sin\alpha_{2}+\cdots+\sin\alpha_{n}}{\cos\alpha_{1}+\cos\alpha_{2}+\cdots+\cos\alpha_{n}}<\tg\alpha_{n},
+\]
+同样可仿照本例的证法来证。这里记
+\[
+\tg\alpha_{i}=\frac{a_{i}}{b_{i}}\quad (i=1,2,\cdots,n).
+\]
+
+（3）有一些不等式的证明题，在结论中不等式的两边不易直接比较，分别变形也有困难。这时可考虑把不等式两边相减，应用不等式的基本性质转化为比较差与 $0$ 的大小，可采用相减比较法。
+
+[例 7]\quad 求证：若 $a>0$、$b>0$、$n>1$（$n\in N$），则
+\[
+a^{n}+b^{n}\geqslant a^{n-1}b+ab^{n-1}.
+\]
+
+\textbf{分析}\quad 本题是例 3 的一般情形，但不能象例 3 那样去证，可将不等式的两边相减，所得差式易于进行因式分解，从而与 $0$ 比较大小，可采用相减比较法试试。
+
+\textbf{证明}
+\[
+\begin{aligned}
+&(a^{n}+b^{n})-(a^{n-1}b+ab^{n-1})\\
+={}&a^{n-1}(a-b)-b^{n-1}(a-b)\\
+={}&(a-b)(a^{n-1}-b^{n-1}).
+\end{aligned}
+\]
+
+i）若 $a>b$，则 $a^{n-1}>b^{n-1}$（$a$、$b$ 是正数）。
+\[
+\therefore\ a-b>0,\quad a^{n-1}-b^{n-1}>0,
+\]
+\[
+\therefore\ (a-b)(a^{n-1}-b^{n-1})>0.
+\]
+
+ii）若 $a<b$，则 $a^{n-1}<b^{n-1}$（$a$、$b$ 是正数）。
+\[
+\therefore\ (a-b)<0,\quad a^{n-1}-b^{n-1}<0,
+\]
+\[
+\therefore\ (a-b)(a^{n-1}-b^{n-1})>0.
+\]
+
+iii）若 $a=b$，则 $a-b=0$，
+\[
+\therefore\ (a-b)(a^{n-1}-b^{n-1})=0.
+\]
+
+综合上述三种情形，有
+\[
+\begin{aligned}
+&(a^{n}+b^{n})-(a^{n-1}b+ab^{n-1})\\
+={}&(a-b)(a^{n-1}-b^{n-1})\geqslant 0.\\
+\therefore\ &a^{n}+b^{n}\geqslant a^{n-1}b+ab^{n-1}.
+\end{aligned}
+\]
+
+有时也可把不等式两边相除，转化为证明所得的商式与 $1$ 的大小关系，这种方法叫做相除比较法，就是
+\[
+\frac{a}{b}\zxswcases{$>1$\\$=1$\\$<1$}\quad \Leftrightarrow \quad a\zxswcases{$>b$\\$=b$\\$<b$}\quad (b>0)
+\]
+
+[例 8]\quad 求证：$260^{10}>10^{18}\cdot 13^{10}$。
+
+\textbf{分析}\quad 两边都是指数形式的运算，如将两边相除，有些公因数可约去，就便于比较大小了。
+
+\textbf{证明}
+\[
+\begin{aligned}
+\frac{260^{10}}{10^{18}\cdot 13^{10}}
+&=\frac{2^{10}\cdot 10^{10}\cdot 13^{10}}{10^{18}\cdot 13^{10}}=\frac{2^{10}}{10^{8}}\\
+&=\frac{1024}{1000}>1,
+\end{aligned}
+\]
+\[
+\therefore\ 260^{10}>10^{18}\cdot 13^{10}.
+\]
+
+从上面两个例题可以看出，“比较法”是以实数大小比较的基本性质为依据的。应用“比较法”证明不等式，需具备两个条件：
+
+i）“比较”后的式子能分解因式或进行其它运算，如约分、合并等。
+
+ii）“比较”后的式子，经过分解或运算，其结果能较容易地判断出它的正、负（“相减比较”的情形），或者它的比值能与 $1$ 比较大小（“相除比较”的情形）。有时这个方法不容易直接判断结果，而需要进行必要的分析、讨论才能作出判断。
+
+[例 9]\quad 在 $\triangle ABC$ 中，求证：
+\[
+2(\ctg A+\ctg B+\ctg C)\geqslant\csc A+\csc B+\csc C.
+\]
+
+\textbf{分析}\quad 求证的不等式两边都是轮换式结构，不难想到，将 $\ctg A+\ctg B$ 与 $\csc C$ 相比较，同理可轮换得出 $\ctg B+\ctg C$ 与 $\csc A$、$\ctg C+\ctg A$ 与 $\csc B$ 相比较的结果，再将比较所得的结果进行运算、讨论。
+
+比较 $\ctg A+\ctg B$ 与 $\csc C$：
+\[
+\begin{aligned}
+\ctg A+\ctg B-\csc C
+&=\frac{\cos A}{\sin A}+\frac{\cos B}{\sin B}-\frac{1}{\sin C}\\
+&=\frac{\cos A\sin B+\cos B\sin A}{\sin A\sin B}-\frac{1}{\sin C}\\
+&=\frac{\sin(A+B)}{\sin A\sin B}-\frac{1}{\sin C}\\
+&=\frac{\sin^{2}C-\sin A\sin B}{\sin A\sin B\sin C}.
+\end{aligned}
+\]
+（$\sin(A+B)=\sin C$）
+
+分母显然为正，但分子 $\sin^{2}C-\sin A\sin B$ 无法断定其正、负。如果联想到还有类似的两项，将三项合并起来就可进行比较了。
+
+\textbf{证明}
+\[
+\begin{aligned}
+&2(\ctg A+\ctg B+\ctg C)-(\csc A+\csc B+\csc C)\\
+={}&\frac{\sin^{2}C-\sin A\sin B}{\sin A\sin B\sin C}+\frac{\sin^{2}A-\sin B\sin C}{\sin A\sin B\sin C}\\
+&+\frac{\sin^{2}B-\sin A\sin C}{\sin A\sin B\sin C}\\
+={}&\frac{\left\{\begin{array}{l}(\sin^{2}A+\sin^{2}B+\sin^{2}C)\\-(\sin A\sin B+\sin B\sin C+\sin A\sin C)\end{array}\right\}}{\sin A\sin B\sin C}
+\end{aligned}
+\]
+
+由例 4 可知
+\[
+\sin^{2}A+\sin^{2}B+\sin^{2}C\geqslant\sin A\sin B+\sin B\sin C+\sin A\sin C.
+\]
+
+而 $\sin A$、$\sin B$、$\sin C$ 都是正数，所以最后分式的分子、分母均为正值（分子可为 $0$）。
+
+即
+\[
+2(\ctg A+\ctg B+\ctg C)-(\csc A+\csc B+\csc C)\geqslant 0,
+\]
+\[
+\therefore\ 2(\ctg A+\ctg B+\ctg C)\geqslant\csc A+\csc B+\csc C.
+\]
+
+\zxswsub{2\quad 几种常用证明方法的运用}
+
+在数学中，我们可以用综合法、分析法、反证法、数学归纳法等等来证明一个命题的正确性，证明不等式同样可以采用这些方法。我们在前一节中所举的一些例子，都是用综合法来论证的。本节我们将进一步分析、介绍这些证法用于证明不等式时的特点和具体方法以及应该注意的问题。（用数学归纳法证明不等式将在后面单独列节介绍。）
+
+\zxswsub{（1）综合法与分析法}
+
+综合法与分析法都属于直接证法。综合法是从已知条件或已知成立的不等式逐步推理论证，直至得出要证的不等式，是一种由因导果的思考方法和证明方式。分析法却是从要证的不等式（也可结合已知条件或一部分已知条件）着手，逐步推求能使它成立的条件，直至所需条件为已知正确的不等式或所需条件为已知条件，从而得知要证的不等式成立，是一种执果溯因的思考方法和证明方式。通常用分析法思考而用综合法叙述、表达整个证明过程最为合适。
+
+[例 1]\quad 求证：$\sqrt{5}+\sqrt{3}>\sqrt{6}+\sqrt{2}$。
+
+\textbf{证一}\quad 用综合法证。
+\[
+\begin{aligned}
+\because\ &15>12,\\
+\therefore\ &\sqrt{15}>\sqrt{12},\\
+&2\sqrt{15}>2\sqrt{12},\\
+\therefore\ &8+2\sqrt{15}>8+2\sqrt{12},
+\end{aligned}
+\]
+即
+\[
+(\sqrt{5}+\sqrt{3})^{2}>(\sqrt{6}+\sqrt{2})^{2},
+\]
+\[
+\therefore\ \sqrt{5}+\sqrt{3}>\sqrt{6}+\sqrt{2}.
+\]
+
+本题从“$15>12$”开始，推证所要证的命题成立。“$15>12$”的条件，是用分析法寻求所得的结果。
+
+\textbf{证二}\quad 用分析法证。
+
+要证\quad $\sqrt{5}+\sqrt{3}>\sqrt{6}+\sqrt{2}$，
+
+只要证\quad $(\sqrt{5}+\sqrt{3})^{2}>(\sqrt{6}+\sqrt{2})^{2}$，
+
+即\quad $8+2\sqrt{15}>8+2\sqrt{12}$，
+
+这只需\quad $\sqrt{15}>\sqrt{12}$。
+
+由 $15>12$，显然有 $\sqrt{15}>\sqrt{12}$。
+
+$\therefore\ \sqrt{5}+\sqrt{3}>\sqrt{6}+\sqrt{2}$ 成立。
+
+实际上，在思考数学命题时，“执果溯因”和“由因导果”总是不断交替地出现在思维过程中的。特别是有些问题（如例 1），一时看不出综合推理的出发点，若从要证的结果着手，却可较方便地逐步推求使之成立所需的条件，可用分析法来解决问题。但必须注意，推演过程中每一步都是寻求使这一步的不等式成立的充分条件，这时又需从综合推理来考虑如何使这一步的不等式成立。这样反复推演直到找出起始的条件，就完成了证明的思考过程。但分析法叙述往往显得冗长，不如综合法叙述那样简练。
+
+[例 2]\quad 求证：若 $a$、$b$ 为正数，则
+\[
+\frac{2}{\dfrac{1}{a}+\dfrac{1}{b}}\leqslant\sqrt{ab}.
+\]
+
+\textbf{证明}\quad 要证
+\[
+\frac{2}{\dfrac{1}{a}+\dfrac{1}{b}}\leqslant\sqrt{ab},
+\]
+即证
+\[
+\frac{2ab}{a+b}\leqslant\sqrt{ab}.
+\]
+$\because\ \sqrt{ab}>0$，只要证
+\[
+\frac{2\sqrt{ab}}{a+b}\leqslant 1.
+\]
+$\because\ a+b>0$，又只要证
+\[
+2\sqrt{ab}\leqslant a+b,
+\]
+即
+\[
+\frac{a+b}{2}\geqslant\sqrt{ab}.
+\]
+
+最后的不等式即为最简基本不等式，已知是正确的，所以
+\[
+\frac{2}{\dfrac{1}{a}+\dfrac{1}{b}}\leqslant\sqrt{ab}
+\]
+成立，本题得证。
+
+本题中出现的 $\dfrac{2}{\dfrac{1}{a}+\dfrac{1}{b}}$ 叫做正数 $a$ 和 $b$ 的调和平均数。联系到前面的基本不等式 $\dfrac{a+b}{2}\geqslant\sqrt{ab}$，不等号左边的式子称为算术平均数，右边的式子称为几何平均数。
+
+一般地说，$n$ 个正数 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 的算术平均数是指
+\[
+A=\frac{a_{1}+a_{2}+\cdots+a_{n}}{n},
+\]
+它们的几何平均数是指
+\[
+G=\sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}},
+\]
+它们的调和平均数是指
+\[
+H=\frac{n}{\dfrac{1}{a_{1}}+\dfrac{1}{a_{2}}+\cdots+\dfrac{1}{a_{n}}}.
+\]
+
+这三种平均的关系是 $H\leqslant G\leqslant A$，当 $n=2$ 时的正确性已得到了证明。
+
+\zxswsub{（2）反证法}
+
+先假设所要证的不等式不成立，也就是说不等式的反面成立（可能包含一种或多种情况），以此为出发点，结合已知条件，进行推理论证，最后推导出和已知条件（指前面未用过的已知条件）或已知不等式相矛盾的结果，从而断定原先的假设是错误的，因而确定要证的不等式成立。这种思考方法和证明方式称为反证法。
+
+[例 3]\quad 已知 $a$、$b$、$c$ 为实数，$a+b+c>0$，$ab+bc+ac>0$，$abc>0$。
+
+求证：$a>0$、$b>0$、$c>0$。
+
+\textbf{分析}\quad 由 $a>0$、$b>0$、$c>0$ 能很容易地推出题设条件
+$a+b+c>0$、$ab+bc+ac>0$、$abc>0$。但这个推理不可逆，从后三式中任何一个都不能直接得出 $a>0$、$b>0$、$c>0$ 的结果，所以不能用分析法证明。由此联想到，若否定了要证的结论，假设 $a$、$b$、$c$ 的正、负，就能方便地讨论 $a+b+c$、$ab+bc+ac$ 和 $abc$ 的正、负，因此可用反证法进行证明。
+
+\textbf{证明}\quad 假设 $a$、$b$、$c$ 不同时都为正数。不妨先考虑 $a$ 不是正数的情形，那么有 $a=0$ 和 $a<0$ 两种可能。
+
+i）设 $a=0$，则 $abc=0$，与已知 $abc>0$ 相矛盾，$\therefore\ a=0$ 是不可能的。
+
+ii）设 $a<0$，
+\[
+\because\ abc>0,\qquad \therefore\ bc<0,
+\]
+又因为 $a+b+c>0$，$\therefore\ b+c>-a>0$。
+\[
+\therefore\ ab+bc+ac=a(b+c)+bc<0.
+\]
+这和已知 $ab+bc+ac>0$ 相矛盾。
+
+$\therefore\ a<0$ 也不可能。
+
+综上所述知 $a>0$ 成立。
+
+同理可知 $b>0$、$c>0$ 成立，原命题得证。
+
+应用反证法证明数学命题，实际上是用证明逆否命题成立来代替证明原命题成立。有的题目从命题的已知条件出发不易推理或运算，而从结论的反面着手，相反地容易推理、论证，这就可试用反证法来证（如上例）。用反证法证明不等式须注意一点，就是否定了原命题的不等关系后，所得的数量关系一般不止一种情形（因为“$>$”的反面是“$\leqslant$”，而不单是“$<$”），在证明时切勿遗漏。
+
+\textbf{上例的别证}\quad 本题还可从另一个角度考虑而得到证明。
+
+作以 $a$、$b$、$c$ 为根的三次方程
+\[
+x^{3}+px^{2}+qx+r=0.
+\]
+其中
+\[
+\zxswcases{$a+b+c$ & $=-p,$\\$ab+bc+ac$ & $=q,$\\$abc$ & $=-r.$}
+\]
+\[
+\begin{aligned}
+\because\ a+b+c>0,\quad ab+bc+ac>0,\quad abc>0,\\\therefore\ p<0,\quad q>0,\quad r<0.
+\end{aligned}
+\]
+
+由此可知，方程 $x^{3}+px^{2}+qx+r=0$ 不会有负根。这是因为：若 $x<0$，则 $x^{3}$、$px^{2}$、$qx$、$r$ 均为负值，
+\[
+\therefore\ x^{3}+px^{2}+qx+r<0.
+\]
+
+此外，因为 $r<0$，所以方程 $x^{3}+px^{2}+qx+r=0$ 的根 $a$、$b$、$c$ 不能为 $0$。
+
+因此，方程的三根 $a$、$b$、$c$ 不能为负值或 $0$，即 $a>0$、$b>0$、$c>0$ 成立。
+
+这种证法把反证法的思想和综合法揉在一起，是两种证明方法的综合运用，读者值得重视。
+
+\zxswsub{（3）步进法}
+
+在证明不等式时，先在某些特殊条件下（或式中变量取某些特殊数值范围）加以证明，再逐步将所得结论发展、推广，直到在一般情况下证得不等式成立，我们把这种方法称之为“步进法”。
+
+应用这种方法，可将许多不等式的适用范围加以扩展，得出更一般性的结论。下面试举一例。
+
+[例 4] 已知：$a>b>0$，$a$、$b$、$m$ 是正实数。
+
+求证：$a^{m}>b^{m}$。
+
+当 $m$ 是正整数时，它就是不等式的性质 (ii) $5^{\circ}$，现在要证这个不等式对 $m$ 为正实数时仍成立，可以从不等式在 $m$ 是正整数时成立，先推广到 $m$ 是正有理数时成立，再从 $m$ 是正有理数成立过渡到 $m$ 为正无理数时成立。前一步比较容易，后一步需运用有理数逼近无理数的知识，在此，先作些这方面的介绍。
+
+无理数就是无限不循环小数，如果取它小数表示法中的任意有限位数，而把后面的小数部分舍去，那么得到的有理数就是它的不足近似值；如果把某一位之后的小数部分进为这个位上的一个单位值，那么得到的有理数就是它的过剩近似值。
+
+例如，$\sqrt{2}=1.4142\cdots$
+
+它的不足近似值分别是
+
+$1.4,\ 1.41,\ 1.414,\ 1.4142,\ \cdots$
+
+它的过剩近似值分别是
+
+$1.5,\ 1.42,\ 1.415,\ 1.4143,\ \cdots$
+
+由于这里的有限位的位数可以任意选取，所以逼近也可以达到任意的精确程度。
+
+此外，还可以证明由上述这种不足近似值组成的数列以无理数 $\sqrt{2}$ 为它的极限，同样由过剩近似值组成的数列的极限也是 $\sqrt{2}$。
+
+据此，在证明某些关于实数的不等关系时，若能先证得对有理数的情形不等式成立，就可设法用极限的方法证明对无理数的情形不等式也成立。从而证明了不等式对于任意实数都成立。
+
+现在回到我们要证的例 4。
+
+\textbf{证明}\quad i) 当 $m$ 为正整数时，从 $a>b>0$ 直接得 $a^{m}>b^{m}$。
+
+ii) 当 $m$ 为正有理数时，设 $m=\dfrac{q}{p}$。其中 $p$、$q \in N$ 且 $p$、$q$ 互质。
+
+\[\because a>b>0,\quad \therefore a^{q}>b^{q}>0.\]
+
+两边开方，得
+\[\sqrt[p]{a^{q}}>\sqrt[p]{b^{q}},\]
+即
+\[a^{\frac{q}{p}}>b^{\frac{q}{p}}.\]
+\[\therefore a^{m}>b^{m}.\]
+
+iii) 当 $m$ 为正无理数时，设有理数数列：
+
+$m_{1}$、$m_{2}$、$\cdots$、$m_{n}$、$\cdots$ 满足条件
+\[\lim_{n \to \infty} m_{n}=m.\]
+
+由 ii) 可知
+\[
+\begin{aligned}
+a^{m_{1}}>b^{m_{1}},\\a^{m_{2}}>b^{m_{2}},\\\cdots\cdots\\a^{m_{n}}>b^{m_{n}},\\\cdots\cdots
+\end{aligned}
+\]
+
+由指数函数连续性知
+\[\lim_{m_{n} \to m} a^{m_{n}}=a^{m},\ \lim_{m_{n} \to m} b^{m_{n}}=b^{m}.\]
+
+再由极限性质
+\[\begin{aligned}
+&\because a^{m_{i}}>b^{m_{i}},\ (i=1,\ 2,\ \cdots,\ n,\ \cdots)\\
+&\therefore \lim_{n \to \infty} a^{m_{n}} \geqslant \lim_{n \to \infty} b^{m_{n}},
+\end{aligned}\]
+即
+\[a^{m} \geqslant b^{m}.\]
+
+但这里等号不可能成立，否则由 $a^{m}=b^{m}$ 可得 $a=b$，这与已知 $a>b$ 相矛盾。
+\[\therefore a^{m}>b^{m}.\]
+
+综上所述，对于任意正实数 $m$，都有 $a^{m}>b^{m}$ 成立。
+
+注：以上证明中用到了极限和连续的有关性质，为以后使用方便，在此罗列几条：
+
+i) 函数 $y=f(x)$ 在点 $x=x_{0}$ 连续是指下列等式成立：
+\[\lim_{x \to x_{0}} f(x)=f(x_{0}).\]
+
+ii) 如果两数列 $\{x_{n}\}$ 和 $\{y_{n}\}$ 的对应项有不等关系：$x_{n}>y_{n}$，且 $\lim\limits_{n \to \infty} x_{n}=a$、$\lim\limits_{n \to \infty} y_{n}=b$，
+
+则
+\[a \geqslant b.\]
+
+iii) 如果数列 $\{x_{n}\}$、$\{y_{n}\}$、$\{z_{n}\}$ 的对应项有不等关系：
+
+$x_{n} \leqslant z_{n} \leqslant y_{n}$，且 $\lim\limits_{n \to \infty} x_{n}=\lim\limits_{n \to \infty} y_{n}=A$，
+
+则
+\[\lim_{n \to \infty} z_{n}=A.\]
+
+到此为止，我们对于较简单的不等式的各种证明方法都作了些介绍，下面再小结一下必须注意的几点。
+
+(i) 不等式的证明（不论不等式两边是什么样的解析式），归根结底总是讨论两个实数的大小关系。因此，证明时必须紧紧抓住“不等”的基本概念。应用比较法，应用不等式的基本性质，对不等式进行代数运算等，都是体现这一思想。对于一些超越不等式（如指、对数不等式），它们的基本关系仍然离不开上述思想。当然还应考虑它们的特殊性，特别是超越函数的增减性，对这一点后面还将列节讨论。
+
+(ii) 证明一个不等式，倒底应该选用什么方法？这个问题没有一个简单的答案。首先，仔细分析求证的不等式两边解析式的特点，然后对它进行变形或运算，转化为已知的不等式。其次，要熟悉各种证明方法的特点，以及在应用这些方法证题时，题目所需具备的条件，根据题目的特点选用适当的证题方法。有些较复杂的变形技巧，将在下一节中介绍。此外，应注意基本不等式的运用，许多不等式的证明可归结为对基本不等式进行变形或运算，转化为要证的不等式，这构成了证明不等式的一种重要方法。
+
+(iii) 一个不等式的证明往往不只是采用一种方法所能奏效的，而需要几种方法穿插、结合运用，防止思考方式的单一化。
+
+上面各种证法在证题中如何灵活选用和综合运用，我们再来剖析、证明两例。
+
+[例 5] 已知：$0<x<y$，求证：$\dfrac{x}{1+x}<\dfrac{y}{1+y}$。
+
+我们用四种方法加以证明。
+
+\textbf{证法 1}\quad 分析法、综合法。
+
+\textbf{分析}\quad 将 $\dfrac{x}{1+x}<\dfrac{y}{1+y}$ 去分母，转化为
+\[x(1+y)<y(1+x),\]
+即 $x+xy<y+xy$，也即 $x<y$，为已知条件。
+
+\textbf{证明}\quad $\because x<y,\ \therefore x+xy<y+xy$。
+
+两边除以 $(1+x)(1+y)$，得
+\[\frac{x(1+y)}{(1+x)(1+y)}<\frac{y(1+x)}{(1+x)(1+y)}.\]
+即
+\[\frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 2}\quad 用相减比较法。
+\[\begin{aligned}
+\frac{x}{1+x}-\frac{y}{1+y} &= \frac{x(1+y)-y(1+x)}{(1+x)(1+y)}\\
+&= \frac{x-y}{(1+x)(1+y)}<0.
+\end{aligned}\]
+\[\therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 3}\quad 用相除比较法。
+\[\frac{\dfrac{x}{1+x}}{\dfrac{y}{1+y}}=\frac{x(1+y)}{y(1+x)}=\frac{x+xy}{y+xy}.\]
+\[\because 0<x<y,\quad \therefore 0<x+xy<y+xy,\]
+\[\therefore \frac{x+xy}{y+xy}<1,\quad \therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+\textbf{证法 4}\quad 用反证法。
+
+若
+\[\frac{x}{1+x} \geqslant \frac{y}{1+y},\]
+则
+\[\frac{x}{1+x}-1 \geqslant \frac{y}{1+y}-1,\]
+即
+\[\frac{-1}{1+x} \geqslant \frac{-1}{1+y}.\]
+$\because \dfrac{-1}{1+x}$ 与 $\dfrac{-1}{1+y}$ 同号，利用倒数关系，得
+\[-(1+x) \leqslant -(1+y),\quad \text{即}\quad -x \leqslant -y.\]
+$\therefore x \geqslant y$，与已知 $x<y$ 相矛盾。
+\[\therefore \frac{x}{1+x}<\frac{y}{1+y}.\]
+
+[例 6] 已知：$x$、$y$、$a$、$b$、$c$、$d$ 是正数，且 $x^{2}=a^{2}+b^{2}$、$y^{2}=c^{2}+d^{2}$。
+
+求证：$xy \geqslant \sqrt{(ac+bd)(ad+bc)}$。
+
+\textbf{分析}\quad 要证 $xy \geqslant \sqrt{(ac+bd)(ad+bc)}$，
+
+就要证 $x^{2}y^{2} \geqslant (ac+bd)(ad+bc)$。
+
+若直接用 $\begin{cases} x^{2}=a^{2}+b^{2},\\ y^{2}=c^{2}+d^{2} \end{cases}$ 代入相乘，得
+\[(a^{2}+b^{2})(c^{2}+d^{2}) \geqslant (ac+bd)(ad+bc),\]
+这一不等式不易证得。
+
+若能证得 $xy \geqslant ac+bd$、$xy \geqslant ad+bc$，则两式相乘即可证得所需证的不等式。这两式相类似，只要找出证其中一个的方法就行了。
+
+要证 $xy \geqslant ac+bd$，只要证 $x^{2}y^{2} \geqslant (ac+bd)^{2}$，这时若将 $\begin{cases} x^{2}=a^{2}+b^{2},\\ y^{2}=c^{2}+d^{2} \end{cases}$ 代入，再用比较法和基本不等式就可证得了。
+
+\textbf{证明}
+\[\begin{aligned}
+&x^{2}y^{2}-(ac+bd)^{2}\\
+={}&(a^{2}+b^{2})(c^{2}+d^{2})-(ac+bd)^{2}\\
+={}&(a^{2}c^{2}+b^{2}c^{2}+a^{2}d^{2}+b^{2}d^{2})\\
+&-(a^{2}c^{2}+2abcd+b^{2}d^{2})\\
+={}&b^{2}c^{2}+a^{2}d^{2}-2abcd \geqslant 0.
+\end{aligned}\]
+$(\because b^{2}c^{2}+a^{2}d^{2} \geqslant 2(bc)(ad)=2abcd)$
+\[\therefore x^{2}y^{2} \geqslant (ac+bd)^{2},\quad \therefore xy \geqslant ac+bd.\]
+
+同理可得
+\[xy \geqslant ad+bc.\]
+\[\therefore x^{2}y^{2} \geqslant (ac+bd)(ad+bc),\]
+即得
+\[xy \geqslant \sqrt{(ac+bd)(ad+bc)}.\]
+
+这个题是分析法、比较法和基本不等式的一个综合应用例子。
+
+\zxswsub{练习题二}
+
+1. 已知 $a>0$，求证：$1+a^{2}+a^{4}+a^{6} \geqslant 4a^{3}$。
+
+2. 已知 $a$、$b$ 是正数，求证：$\dfrac{b^{n-1}}{a^{n}}+\dfrac{a^{n-1}}{b^{n}} \geqslant \dfrac{1}{a}+\dfrac{1}{b}$。
+
+3. 已知 $A$、$B$、$C$ 是小于 $180^{\circ}$ 的正角，求证：$\sin A+\sin B+\sin C>\sin(A+B+C)$。
+
+4. 已知 $a$、$b$、$x$、$y$ 是正数，$a+b=1$。求证：
+\[(ax+by)(ay+bx) \geqslant xy.\]
+
+5. 已知 $x>0$。求证：
+\[1+x+x^{2}+\cdots+x^{2n} \geqslant (2n+1)x^{n}.\]
+
+6. 设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，三内角为 $A$、$B$、$C$。求证：$\dfrac{\pi}{3} \leqslant \dfrac{a\cdot A+b\cdot B+c\cdot C}{a+b+c} \leqslant \dfrac{\pi}{2}$。
+
+7. 设 $\triangle ABC$ 的三边为 $a$、$b$、$c$，三内角为 $A$、$B$、$C$。求证：$\dfrac{1}{2}\left(\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}\right) \leqslant \dfrac{\cos A}{a}+\dfrac{\cos B}{b}+\dfrac{\cos C}{c}<\dfrac{1}{a}+\dfrac{1}{b}+\dfrac{1}{c}$。
+
+8. 已知 $a$、$b$ 为正数，且 $a>b$、$\theta$ 为锐角。
+
+求证：$a\sec\theta-b\tg\theta \geqslant \sqrt{a^{2}-b^{2}}$。
+
+9. 已知 $a>0$、$a^{2}-2ab+c^{2}=0$、$bc>a^{2}$。求证：$b>c>a$。
+
+10. 用反证法证明：
+
+(1) 若对任意正数 $\varepsilon$ 总有 $a \leqslant b+\varepsilon$，则 $a \leqslant b$；
+
+(2) 若 $x$、$y$ 是正数，且 $x+y>2$，则 $\dfrac{1+y}{x}<2$ 和 $\dfrac{1+x}{y}<2$ 至少有一个成立。

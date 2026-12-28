@@ -1,0 +1,506 @@
+\zxswsec{七、用配方法求函数的极值}
+
+我们曾经学过用配方法求二次函数 $y = ax^2 + bx + c$（$a \neq 0$）的极值，就是：
+\[
+y = ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 - \frac{4ac - b^2}{4a}.
+\]
+如果 $a > 0$，那么，当 $x = -\dfrac{b}{2a}$ 时，$y_{\text{极小}} = \dfrac{4ac - b^2}{4a}$。
+
+如果 $a < 0$，那么，当 $x = -\dfrac{b}{2a}$ 时，$y_{\text{极大}} = \dfrac{4ac - b^2}{4a}$。
+
+此外，应用配方法还可以求出其他一些函数的极值。
+
+[例1] 求函数 $y = \sqrt{4\lg x - \lg^2 x}$ 的极值。
+
+\textbf{解}\quad $y = \sqrt{4\lg x - \lg^2 x} = \sqrt{-(\lg^2 x - 4\lg x + 4 - 4)}$
+\[= \sqrt{-(\lg x - 2)^2 + 4}.\]
+当 $\lg x - 2 = 0$，就是 $x = 100$ 时，$y_{\text{极大}} = 2$。
+
+当 $\lg x - 2 = \pm 2$，就是 $x = 10000$，或者 $x = 1$ 时，$y_{\text{极小}} = 0$。
+
+[例2] 求函数 $y = \log_{\frac{1}{2}}(2 + 4x - 2x^2)$ 的极值。
+
+\textbf{解}\quad 把 $2 + 4x - 2x^2$ 配方，得
+\[
+y = \log_{\frac{1}{2}}(2 + 4x - 2x^2) = \log_{\frac{1}{2}}[-2(x - 1)^2 + 4]
+\]
+当 $x = 1$ 时，$-2(x - 1)^2 + 4$ 有极大值 $4$。这时，
+\[
+y_{\text{极小}} = \log_{\frac{1}{2}} 4 = -2.
+\]
+
+[例3] 求函数
+\[
+y = \sin^2 x + 4\cos x - 2
+\]
+的最大值和最小值。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+y &= 1 - \cos^2 x + 4\cos x - 2 \\
+&= -(\cos^2 x - 4\cos x + 4) + 3 \\
+&= -(\cos x - 2)^2 + 3.
+\end{aligned}
+\]
+因为 $-1 \leqslant \cos x \leqslant 1$，所以
+
+当 $\cos x = -1$，就是 $x = (2k + 1)\pi$（$k$ 是整数）时，$y_{\text{极小}} = -6$。
+
+当 $\cos x = 1$，就是 $x = 2k\pi$（$k$ 是整数）时，$y_{\text{最大}} = 2$。
+
+[例4] 在平面上求一点，使它与 $n$ 个已知点的距离的平方和最小。
+
+\textbf{解}\quad 设这 $n$ 个已知点的坐标分别是 $(x_1, y_1)$，$(x_2, y_2)$，$\cdots$，$(x_n, y_n)$，所求点 $M$ 的坐标是 $(x, y)$，点 $M$ 到 $n$ 个已知点的距离的平方和是 $s$，那么
+\[
+\begin{aligned}
+s &= (x - x_1)^2 + (y - y_1)^2 + (x - x_2)^2 + (y - y_2)^2 + \cdots \\
+&\quad + (x - x_n)^2 + (y - y_n)^2 \\
+&= nx^2 - 2(x_1 + x_2 + \cdots + x_n)x + x_1^2 + x_2^2 + \cdots + x_n^2 \\
+&\quad + ny^2 - 2(y_1 + y_2 + \cdots + y_n)y + y_1^2 + y_2^2 + \cdots + y_n^2 \\
+&= n\left[x^2 - 2\left(\frac{x_1 + x_2 + \cdots + x_n}{n}\right)x + \left(\frac{x_1 + x_2 + \cdots + x_n}{n}\right)^2\right. \\
+&\quad \left. - \left(\frac{x_1 + x_2 + \cdots + x_n}{n}\right)^2\right] \\
+&\quad + n\left[y^2 - 2\left(\frac{y_1 + y_2 + \cdots + y_n}{n}\right)y\right. \\
+&\quad \left. + \left(\frac{y_1 + y_2 + \cdots + y_n}{n}\right)^2 - \left(\frac{y_1 + y_2 + \cdots + y_n}{n}\right)^2\right] \\
+&\quad + x_1^2 + x_2^2 + \cdots + x_n^2 + y_1^2 + y_2^2 + \cdots + y_n^2 \\
+&= n\left(x - \frac{x_1 + x_2 + \cdots + x_n}{n}\right)^2 + n\left(y - \frac{y_1 + y_2 + \cdots + y_n}{n}\right)^2 \\
+&\quad + x_1^2 + x_2^2 + \cdots + x_n^2 + y_1^2 + y_2^2 + \cdots + y_n^2 \\
+&\quad - \frac{(x_1 + x_2 + \cdots + x_n)^2}{n} - \frac{(y_1 + y_2 + \cdots + y_n)^2}{n}.
+\end{aligned}
+\]
+当 $x = \dfrac{x_1 + x_2 + \cdots + x_n}{n}$，$y = \dfrac{y_1 + y_2 + \cdots + y_n}{n}$，就是所求的点是以这 $n$ 个已知点为顶点的 $n$ 边形的重心时，它与这 $n$ 个点的距离的平方和是最小。
+
+类似地，我们可以得出，对于 $n$ 个数 $x_1, x_2, \cdots, x_n$，当 $x = \dfrac{x_1 + x_2 + \cdots + x_n}{n}$ 时，
+\[
+s^2 = \frac{1}{n}\left[(x - x_1)^2 + (x - x_2)^2 + \cdots + (x - x_n)^2\right]
+\]
+达到最小值。怎样求出 $x$ 的值，这是一个参数的最小二乘法问题，但我们应用配方法也求得了 $x$ 的值。
+
+这里，$\dfrac{x_1 + x_2 + \cdots + x_n}{n}$ 是 $x_1, x_2, \cdots, x_n$ 的平均数，
+\[
+s^2 = \frac{1}{n}\left[(x - x_1)^2 + (x - x_2)^2 + \cdots + (x - x_n)^2\right]
+\]
+是 $n$ 个数 $x_1, x_2, \cdots, x_n$ 的方差。
+
+最小二乘法是一种常用的数学方法，在工程技术和科学研究中经常应用它来处理数据和导出经验公式。对此有兴趣的读者可参阅有关概率论的书籍。
+
+用配方法还可以求双二次函数 $y = ax^4 + bx^2 + c$（$a \neq 0$）的极值，就是：
+\[
+\begin{aligned}
+y &= ax^4 + bx^2 + c \\
+&= a\left(x^4 + \frac{b}{a}x^2 + \frac{c}{a}\right) \\
+&= a\left[x^4 + \frac{b}{a}x^2 + \left(\frac{b}{2a}\right)^2 - \left(\frac{b}{2a}\right)^2 + \frac{c}{a}\right] \\
+&= a\left[\left(x^2 + \frac{b}{2a}\right)^2 + \frac{4ac - b^2}{4a^2}\right] \\
+&= a\left(x^2 + \frac{b}{2a}\right)^2 + \frac{4ac - b^2}{4a}.
+\end{aligned}
+\]
+
+我们先来讨论 $a > 0$ 的情形。
+
+（1）如果 $b > 0$，那么 $x^2 + \dfrac{b}{2a} > 0$。
+
+当 $x = 0$ 时，$y_{\text{极小}} = c$。
+
+（2）如果 $b = 0$，那么 $y = ax^4 + c$。
+
+当 $x = 0$ 时，$y_{\text{极小}} = c$。
+
+（3）如果 $b < 0$，那么
+\[
+y = a\left(x^2 - \frac{|b|}{2a}\right)^2 + \frac{4ac - b^2}{4a}.
+\]
+当 $x = 0$ 时，$y_{\text{极大}} = c$。
+
+当 $x = \pm \sqrt{\dfrac{|b|}{2a}}$ 时，$y_{\text{极小}} = \dfrac{4ac - b^2}{4a}$。
+
+为了直观起见，画出这个函数的图象的大致形状，如图 3。
+
+\zxswfig{0.7}{tikz/dig_p070_001}{图 3}
+
+对于 $a < 0$ 的情形，有
+
+（1）如果 $b > 0$，那么
+\[
+y = a\left(x^2 - \frac{b}{2|a|}\right)^2 + \frac{4ac - b^2}{4a}.
+\]
+当 $x = 0$ 时，$y_{\text{极小}} = c$，
+
+当 $x = \pm \sqrt{\dfrac{b}{2|a|}}$ 时，$y_{\text{极大}} = \dfrac{4ac - b^2}{4a}$。
+
+（2）如果 $b = 0$，那么 $y = ax^4 + c$。
+
+当 $x = 0$ 时，$y_{\text{极大}} = c$。
+
+（3）如果 $b < 0$，那么 $x^2 - \dfrac{b}{2|a|} > 0$。
+
+当 $x = 0$ 时，$y_{\text{极大}} = c$。
+
+这时，函数的图象的大致形状，如图 4。
+
+\zxswfig{0.7}{tikz/dig_p071_001}{图 4}
+
+[例5] 求函数 $y = 3 - 8x^2 - 2x^4$ 的极值。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+y &= -2x^4 - 8x^2 + 3 \\
+&= -2\left(x^4 + 4x^2 - \frac{3}{2}\right) \\
+&= -2\left(x^4 + 4x^2 + 4 - 4 - \frac{3}{2}\right) \\
+&= -2\left[(x^2 + 2)^2 - \frac{11}{2}\right] = -2(x^2 + 2)^2 + 11.
+\end{aligned}
+\]
+这里，$a = -2 < 0$，$b = -8 < 0$，由此可得：
+
+当 $x = 0$ 时，$y_{\text{极大}} = 3$。
+
+[例6] 求函数 $y = \tg^4 x - 2\tg^2 x + 3$ 的极值。
+
+\textbf{解}\quad
+\[
+\begin{aligned}
+y &= \tg^4 x - 2\tg^2 x + 3 \\
+&= \tg^4 x - 2\tg^2 x + 1 + 2 \\
+&= (\tg^2 x - 1)^2 + 2.
+\end{aligned}
+\]
+这里，$a = 1 > 0$，$b = -2 < 0$，由此可得：
+
+当 $\tg x = 0$ 时，就是 $x = k\pi$（$k$ 是整数）时，$y_{\text{极大}} = 3$。
+
+当 $\tg x = \pm 1$ 时，就是 $x = k\pi \pm \dfrac{\pi}{4}$（$k$ 是整数）时，$y_{\text{极小}} = 2$。
+
+关于二元二次函数 $u = ax^2 + bxy + cy^2 + dx + ey + f$ 的极值问题，一般要应用数学分析中的二元函数的偏导数的知识来解决，但是我们也可以用配方法来求出二元二次函数的极值。
+
+下面我们来看一个例子。
+
+[例7] 求函数 $u = x^2 + 2xy + 5y^2 + 2x - 6y + 7$ 的极值。
+
+\textbf{解}\quad 可以分两步来求：
+
+第一步，把 $y$ 当作常数，就可以把这个函数看作是 $x$ 的一元二次函数，再通过配方，求出它的极值。
+\[
+\begin{aligned}
+u &= x^2 + 2xy + 5y^2 + 2x - 6y + 7 \\
+&= x^2 + 2(y + 1)x + 5y^2 - 6y + 7 \\
+&= x^2 + 2(y + 1)x + (y + 1)^2 - (y + 1)^2 + 5y^2 - 6y + 7 \\
+&= (x + y + 1)^2 + 4y^2 - 8y + 6.
+\end{aligned}
+\]
+当 $x = -y - 1$ 时，$\bar{u}_{\text{极小}} = 4y^2 - 8y + 6$。
+
+第二步，再应用配方法求一元二次函数 $\bar{u}_{\text{极小}} = 4y^2 - 8y + 6$ 的极值。
+\[
+\begin{aligned}
+\bar{u}_{\text{极小}} &= 4y^2 - 8y + 6 \\
+&= 4\left(y^2 - 2y + 1 - 1 + \frac{3}{2}\right) \\
+&= 4(y - 1)^2 + 2.
+\end{aligned}
+\]
+当 $y = 1$ 时，$(\bar{u}_{\text{极小}})_{\text{最小}} = 2$。
+
+所以，当 $x = -2$，$y = 1$ 时 $u_{\text{极小}} = 2$。
+
+在解这个问题的过程中，第一步求出的 $\bar{u}_{\text{极小}} = 4y^2 - 8y + 6$，它是 $y$ 的二次函数，我们暂且把这个函数叫做极值函数。极值函数不是二元二次函数 $u$ 的极值。所以，我们还必须通过第二步，求出这个极值函数的极值，这才是所求二元二次函数的极值。
+
+这里还必须注意：例 7 的第一步求出的是极小值函数，第二步求出的是这个极小值函数的极小值，那么这个求出的值就是二元二次函数 $u$ 的极小值。同样，如果第一步求出的是极大值函数，第二步求出的是这个极大值函数的极大值，那么这个求出的值就是二元二次函数 $u$ 的极大值。
+
+但是，如果第一步求出的是极大值函数，而第二步求出的却是这个极大值函数的极小值，那么这个二元二次函数 $u$ 就没有极值。同样，如果第一步求出的是极小值函数，而第二步求出的却是这个极小值函数的极大值，那么这个二元二次函数 $u$ 也就没有极值。
+
+[例8] 求函数 $u = x^2 + 4xy + y^2 - 2x + 2y - 3$ 的极值。
+
+\textbf{解}\quad （1）先把 $y$ 当作常数，通过配方，求出 $u$ 的极值函数。
+\[
+\begin{aligned}
+u &= x^2 + 4xy + y^2 - 2x + 2y - 3 \\
+&= x^2 + 2(2y - 1)x + (2y - 1)^2 - (2y - 1)^2 + y^2 + 2y - 3 \\
+&= (x + 2y - 1)^2 - 3y^2 + 6y - 4.
+\end{aligned}
+\]
+当 $x = -2y + 1$ 时，$\bar{u}_{\text{极小}} = -3y^2 + 6y - 4$。
+
+（2）再应用配方法求极值函数 $\bar{u}_{\text{极小}} = -3y^2 + 6y - 4$ 的极值。
+\[
+\begin{aligned}
+\bar{u}_{\text{极小}} &= -3y^2 + 6y - 4 \\
+&= -3(y^2 - 2y + 1) - 1 = -3(y - 1)^2 - 1.
+\end{aligned}
+\]
+当 $y = 1$ 时，$(\bar{u}_{\text{极小}})_{\text{极大}} = -1$。
+
+所以，函数 $u$ 没有极值。
+
+用配方法还可以求一些对自变量有附加条件的函数的极值（也就是条件极值）。
+
+[例9] 已知 $a$、$b$、$k$ 都是常数，并且 $ax + by = k$，求 $x^2 + y^2$ 的极值。
+
+\textbf{解法一}\quad 由 $ax + by = k$，得
+\[
+y = \frac{k - ax}{b}.
+\]
+\[
+\begin{aligned}
+\therefore\quad x^2 + y^2 &= x^2 + \left(\frac{k - ax}{b}\right)^2 \\
+&= x^2 + \frac{a^2}{b^2}x^2 - \frac{2ak}{b^2}x + \frac{k^2}{b^2} \\
+&= \frac{a^2 + b^2}{b^2}x^2 - \frac{2ak}{b^2}x + \frac{k^2}{b^2} \\
+&= \frac{a^2 + b^2}{b^2}\left[x^2 - \frac{2ak}{a^2 + b^2}x + \left(\frac{ak}{a^2 + b^2}\right)^2\right. \\
+&\qquad \left. - \left(\frac{ak}{a^2 + b^2}\right)^2\right] + \frac{k^2}{b^2} \\
+&= \frac{a^2 + b^2}{b^2}\left(x - \frac{ak}{a^2 + b^2}\right)^2 - \frac{a^2 k^2}{b^2(a^2 + b^2)} + \frac{k^2}{b^2} \\
+&= \frac{a^2 + b^2}{b^2}\left(x - \frac{ak}{a^2 + b^2}\right)^2 + \frac{k^2}{a^2 + b^2}.
+\end{aligned}
+\]
+所以，当 $x = \dfrac{ak}{a^2 + b^2}$，$y = \dfrac{bk}{a^2 + b^2}$ 时，$x^2 + y^2$ 有极小值 $\dfrac{k^2}{a^2 + b^2}$。
+
+\textbf{解法二}\quad 根据拉格朗日恒等式，可以得到：
+\[
+(a^2 + b^2)(x^2 + y^2) = (ax + by)^2 + (bx - ay)^2.
+\]
+两边同除以 $a^2 + b^2$，得
+\[
+x^2 + y^2 = \frac{(ax + by)^2}{a^2 + b^2} + \frac{(bx - ay)^2}{a^2 + b^2}
+\]
+\[
+= \frac{k^2}{a^2 + b^2} + \frac{(bx - ay)^2}{a^2 + b^2}.
+\]
+由这个等式可以得到：当 $bx - ay = 0$ 时，$x^2 + y^2$ 取得极小值。而 $ax + by = k$。
+
+解方程组：
+\[
+\zxswcases{$bx - ay$ & $= 0,$\\$ax + by$ & $= k,$}
+\]
+得 $x = \dfrac{ak}{a^2 + b^2}$，$y = \dfrac{bk}{a^2 + b^2}$。
+
+所以，当 $x = \dfrac{ak}{a^2 + b^2}$，$y = \dfrac{bk}{a^2 + b^2}$ 时，$x^2 + y^2$ 取得极小值 $\dfrac{k^2}{a^2 + b^2}$。
+
+我们可以把上面这个题目推广到三个变量，就是：已知 $a$、$b$、$c$、$k$ 都是常数，并且 $ax + by + cz = k$，求 $x^2 + y^2 + z^2$ 的极值。这个问题也可以用同样的方法来解。
+
+根据拉格朗日恒等式，可以得到：
+\[
+\begin{aligned}
+&(a^2 + b^2 + c^2)(x^2 + y^2 + z^2) \\
+&\quad = (ax + by + cz)^2 + (bx - ay)^2 \\
+&\quad\quad + (cx - az)^2 + (cy - bz)^2.
+\end{aligned}
+\]
+两边同除以 $a^2 + b^2 + c^2$，得
+\[
+\begin{aligned}
+x^2 + y^2 + z^2 &= \frac{k^2}{a^2 + b^2 + c^2} \\
+&\quad + \frac{(bx - ay)^2 + (cx - az)^2 + (cy - bz)^2}{a^2 + b^2 + c^2}.
+\end{aligned}
+\]
+当 $\dfrac{x}{a} = \dfrac{y}{b} = \dfrac{z}{c}$ 时，$bx - ay = cx - az = cy - bz = 0$。这时，$x^2 + y^2 + z^2$ 取得极小值 $\dfrac{k^2}{a^2 + b^2 + c^2}$。
+
+一般地，已知 $a_1$、$a_2$、$a_3$、$\cdots$、$a_n$、$k$ 都是常数，并且 $a_1 x_1 + a_2 x_2 + \cdots + a_n x_n = k$。根据拉格朗日恒等式，可以得到：
+\[
+\begin{aligned}
+&(a_1^2 + a_2^2 + \cdots + a_n^2)(x_1^2 + x_2^2 + \cdots + x_n^2) \\
+&\quad = (a_1 x_1 + a_2 x_2 + \cdots + a_n x_n)^2 \\
+&\quad\quad + (a_1 x_2 - a_2 x_1)^2 + (a_1 x_3 - a_3 x_1)^2 + \cdots \\
+&\quad\quad + (a_{n-1} x_n - a_n x_{n-1})^2.
+\end{aligned}
+\]
+两边同除以 $a_1^2 + a_2^2 + \cdots + a_n^2$，得
+\[
+\begin{aligned}
+&x_1^2 + x_2^2 + \cdots + x_n^2 = \frac{k^2}{a_1^2 + a_2^2 + \cdots + a_n^2} \\
+&\quad + \frac{(a_1 x_2 - a_2 x_1)^2 + (a_1 x_3 - a_3 x_1)^2 + \cdots + (a_{n-1} x_n - a_n x_{n-1})^2}{a_1^2 + a_2^2 + \cdots + a_n^2}.
+\end{aligned}
+\]
+当 $\dfrac{x_1}{a_1} = \dfrac{x_2}{a_2} = \cdots = \dfrac{x_n}{a_n}$ 时，
+\[
+a_1 x_2 - a_2 x_1 = a_1 x_3 - a_3 x_1 = \cdots = a_{n-1} x_n - a_n x_{n-1} = 0.
+\]
+这时，$x_1^2 + x_2^2 + \cdots + x_n^2$ 取得极小值 $\dfrac{k^2}{a_1^2 + a_2^2 + \cdots + a_n^2}$。
+
+[例10] 已知 $a$、$b$ 都是正数，并且 $\dfrac{a}{x} + \dfrac{b}{y} = 1$，求 $x + y$ 的极值。
+
+\textbf{解}\quad $\because \dfrac{a}{x} + \dfrac{b}{y} = 1$，
+\[
+\therefore x + y = (x + y)\left(\frac{a}{x} + \frac{b}{y}\right).
+\]
+根据拉格朗日恒等式，可以得到：
+\[
+\begin{aligned}
+x + y &= \left(\sqrt{x} \cdot \sqrt{\frac{a}{x}} + \sqrt{y} \cdot \sqrt{\frac{b}{y}}\right)^2 \\
+&\quad + \left(\sqrt{x} \cdot \sqrt{\frac{b}{y}} - \sqrt{y} \cdot \sqrt{\frac{a}{x}}\right)^2 \\
+&= (\sqrt{a} + \sqrt{b})^2 + \left(\sqrt{\frac{bx}{y}} - \sqrt{\frac{ay}{x}}\right)^2.
+\end{aligned}
+\]
+
+当 $\dfrac{\sqrt{x}}{\sqrt{\dfrac{a}{x}}} = \dfrac{\sqrt{y}}{\sqrt{\dfrac{b}{y}}}$，就是 $\dfrac{x}{\sqrt{a}} = \dfrac{y}{\sqrt{b}}$ 时，$\sqrt{\dfrac{bx}{y}} = \sqrt{\dfrac{ay}{x}}$。这时，$x + y$ 取得极小值 $a + b + 2\sqrt{ab}$。
+
+类似地，这个题目中的变量也可以推广到 $n$ 个变量，请读者自己试试看。
+
+[例11] 已知 $\triangle ABC$ 的三边长分别是 $a$、$b$、$c$，并且 $a < b < c$。在三角形的两边上分别取点 $P$、$Q$，连结 $PQ$，$PQ$ 把 $\triangle ABC$ 分成面积相等的两部分，求 $PQ$ 长度的最小值。
+
+\textbf{解}\quad 设点 $P$、$Q$ 分别在 $BC$ 和 $AC$ 上，$CP = x$，$CQ = y$（图 5），那么
+\[
+\triangle CPQ = \frac{1}{2}\triangle ABC.
+\]
+就是
+\[
+\frac{1}{2}xy\sin C = \frac{1}{2} \cdot \frac{1}{2}ab\sin C.
+\]
+\zxswfig{0.24}{tikz/dig_p077_001}{图 5}
+\[
+\therefore\quad xy = \frac{1}{2}ab.
+\]
+而
+\[
+PQ = \sqrt{x^2 + y^2 - 2xy\cos C}.
+\]
+配方，得
+\[
+\begin{aligned}
+PQ &= \sqrt{(x - y)^2 + 2xy - 2xy\cos C} \\
+&= \sqrt{(x - y)^2 + 2xy(1 - \cos C)} \\
+&= \sqrt{(x - y)^2 + ab(1 - \cos C)}.
+\end{aligned}
+\]
+所以，如果 $P$、$Q$ 分别在 $BC$ 和 $AC$ 上，那么，当 $x = y$ 时，$PQ$ 的值是最小。这时，
+\[
+PQ = \sqrt{ab(1 - \cos C)},
+\]
+由余弦定理，可得
+\[
+ab\cos C = \frac{a^2 + b^2 - c^2}{2}.
+\]
+代入上式，得
+\[
+\begin{aligned}
+PQ &= \sqrt{ab - \frac{a^2 + b^2 - c^2}{2}} = \sqrt{\frac{1}{2}(c^2 - a^2 - b^2 + 2ab)} \\
+&= \sqrt{\frac{1}{2}[c^2 - (a - b)^2]} = \sqrt{\frac{1}{2}(c + a - b)(c - a + b)}.
+\end{aligned}
+\]
+设 $p = \dfrac{1}{2}(a + b + c)$。那么
+\[
+c + a - b = 2(p - b),
+\]
+\[
+c - a + b = 2(p - a).
+\]
+代入，得
+\[
+PQ = \sqrt{2(p - a)(p - b)}.
+\]
+同理，如果 $P$、$Q$ 分别在 $AC$ 和 $AB$ 上，那么
+\[
+PQ = \sqrt{2(p - b)(p - c)}.
+\]
+如果 $P$、$Q$ 分别在 $AB$ 和 $BC$ 上，那么
+\[
+PQ = \sqrt{2(p - c)(p - a)}.
+\]
+$\because a < b < c$，
+\[
+\begin{aligned}
+\therefore\quad &\sqrt{2(p - b)(p - c)} < \sqrt{2(p - c)(p - a)} \\
+&< \sqrt{2(p - a)(p - b)}.
+\end{aligned}
+\]
+也就是说，$PQ$ 长度的最小值是 $\sqrt{2(p - b)(p - c)}$。
+
+[例12] 已知 $a$、$b$、$c$、$d$、$e$ 是实数，并且满足下列两个等式：
+\[
+a + b + c + d + e = 8,
+\]
+\[
+a^2 + b^2 + c^2 + d^2 + e^2 = 16.
+\]
+试确定 $e$ 的最大值。
+
+\textbf{解法一}\quad
+\[
+\begin{aligned}
+&4(a^2 + b^2 + c^2 + d^2) - (a + b + c + d)^2 \\
+&\quad = 3(a^2 + b^2 + c^2 + d^2) \\
+&\quad\quad - 2(ab + ac + ad + bc + bd + cd) \\
+&\quad = a^2 - 2ab + b^2 + a^2 - 2ac + c^2 \\
+&\quad\quad + a^2 - 2ad + d^2 + b^2 - 2bc + c^2 + b^2 \\
+&\quad\quad - 2bd + d^2 + c^2 - 2cd + d^2 \\
+&\quad = (a - b)^2 + (a - c)^2 + (a - d)^2 \\
+&\quad\quad + (b - c)^2 + (b - d)^2 + (c - d)^2.
+\end{aligned}
+\]
+\[
+\therefore\quad 4(a^2 + b^2 + c^2 + d^2) - (a + b + c + d)^2 \geqslant 0.
+\]
+当 $a = b = c = d$ 时，等号成立。
+
+而 $a^2 + b^2 + c^2 + d^2 = 16 - e^2$，
+\[
+a + b + c + d = 8 - e.
+\]
+\[
+\therefore\quad 4(16 - e^2) - (8 - e)^2 \geqslant 0,
+\]
+就是
+\[
+5e^2 - 16e \leqslant 0.
+\]
+解这个不等式，得
+\[
+0 \leqslant e \leqslant \frac{16}{5}.
+\]
+所以，$e$ 的最大值是 $\dfrac{16}{5}$。
+
+\textbf{解法二}\quad 根据柯西不等式，可以得到：
+\[
+\begin{aligned}
+&(a_1 b_1 + a_2 b_2 + \cdots + a_n b_n)^2 \\
+&\quad \leqslant (a_1^2 + a_2^2 + \cdots + a_n^2)(b_1^2 + b_2^2 + \cdots + b_n^2).
+\end{aligned}
+\]
+使 $b_1 = b_2 = b_3 = b_4 = 1$，$a_1 = a$，$a_2 = b$，$a_3 = c$，$a_4 = d$，那么
+\[
+(a + b + c + d)^2 \leqslant 4(a^2 + b^2 + c^2 + d^2).
+\]
+当 $a = b = c = d$ 时，等号成立。
+\[
+\begin{aligned}
+\because\quad &a + b + c + d = 8 - e, \\
+&a^2 + b^2 + c^2 + d^2 = 16 - e^2,
+\end{aligned}
+\]
+\[
+\therefore\quad (8 - e)^2 \leqslant 4(16 - e^2),
+\]
+\[
+5e^2 - 16e \leqslant 0.
+\]
+解这个不等式，得
+\[
+0 \leqslant e \leqslant \frac{16}{5}.
+\]
+所以，$e$ 的最大值是 $\dfrac{16}{5}$。
+
+\zxswsub{练\quad 习\quad 七}
+
+求下列各函数的极值。
+
+1. $y = 2 - \dfrac{5}{\sqrt{x^2 - 2x + 6}}$。
+
+2. $y = 2\log_2^2 x - 4\log_2 x + 3$，
+
+3. $y = x\sqrt{1 - x^2}$（$x \geqslant 0$）。
+
+4. $y = 3x^4 + 6x^2 + 8$。
+
+5. $y = -\sin^2 x + 3\sin x + 10$。
+
+6. （1）$z = x^2 - xy + y^2 - 2x + 2y$。
+
+（2）$z = -4x^2 - 4xy + 3y^2 + 8x + 6y - 7$。
+
+7. 已知 $a > 0$，并且 $x + y = 2a$，求 $\sqrt{x} + \sqrt{y}$ 的极值。
+
+8. 已知 $x + y + z = 3$，$x - y + 5z = 1$，求 $x^2 + y^2 + z^2$ 的最小值。
+
+9. 求函数 $y = \sin^8 x + \sin^2 x\cos^2 x + \cos^8 x$ 的最大值和最小值。
+
+10. 已知 $A + B + C = \pi$，求 $\ctg^2 A + \ctg^2 B + \ctg^2 C$ 的最小值。
+
+11. 半径是 $r$ 的球内切于圆锥，圆锥母线和底面的夹角是 $2\theta$，问：$\theta$ 是什么数值时，圆锥的全面积最小？并且求出这个最小值。
+
+12. 已知线段 $AB$ 的长是 $l$，$C$ 是 $AB$ 的内分点，以 $AC$ 为边作正三角形，以 $CB$ 为边作正方形。当点 $C$ 在什么位置上时，正三角形的面积与正方形的面积的和最小？并且求出这个最小值。

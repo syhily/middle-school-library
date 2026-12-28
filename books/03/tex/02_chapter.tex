@@ -1,0 +1,78 @@
+\zxswsec{二、同一个面积的多种表示}
+
+上面介绍的勾股定理的古老证法一虽然简单，但它已体现了用面积关系证题的基本思想：用不同的方法计算同一块面积，从而得到一个等式——这样的等式我们把它叫做“面积方程”；再对这个“面积方程”进行整理或变换，以获得我们所要的结果。
+
+为了能够列出各种各样的面积方程，就要熟悉面积的计算方法。平面几何中许多图形，都可以分割成若干个三角形。于是，我们应当熟悉三角形面积的各种表示法。
+
+按习惯，用 $a$、$b$、$c$ 分别表示 $\triangle ABC$ 的三个角 $A$、$B$、$C$ 所对的边，$h_{a}$、$h_{b}$、$h_{c}$ 顺次表示为 $a$、$b$、$c$ 三边上的高。我们最熟悉的三角形面积公式是
+\[\text{三角形面积} = \frac{1}{2} \times \text{底} \times \text{高},\]
+以后，为方便起见，我们同时用记号“$\triangle ABC$”表示三角形 $ABC$ 本身和它的面积。这样做，记号的意义可由上下文看出，并不至于混淆。上述公式便可清楚地记作
+\[\triangle ABC = \frac{1}{2}ah_{a} = \frac{1}{2}bh_{b} = \frac{1}{2}ch_{c}. \tag{I}\]
+对公式 (I) 略加改变，利用关系式
+\[h_{a} = b\sin C\]
+等代入，便得到了与角、边都有联系的公式
+\[\triangle ABC = \frac{1}{2}bc\sin A = \frac{1}{2}ac\sin B = \frac{1}{2}ab\sin C. \tag{II}\]
+
+\zxswblockr{0.50}{tikz/dig_p013_001}{图 4}{这个公式，往往不被人们重视。其实，它的用处很大。因为它把平面几何中三种最重要的度量——长度、角度、面积——紧密地联系在一起了。下面，我们很快可以看到公式 (II) 的重要性。}
+
+还有一个大家所熟知的海伦公式，即已知三角形三边求面积的公式\footnote{$s = \dfrac{1}{2}(a+b+c)$ 表示 $\triangle ABC$ 的周长的一半。}
+\[\triangle ABC = \sqrt{s(s-a)(s-b)(s-c)}. \tag{III}\]
+我们利用勾股定理可从 (I) 导出这个公式。事实上，在图 4 中令 $BD = x$，那末 $DC = a-x$。由勾股定理列出方程
+\[c^{2} - x^{2} = b^{2} - (a-x)^{2},\]
+展开后解得
+\[x = \frac{a^{2}+c^{2}-b^{2}}{2a}.\]
+\[
+\begin{aligned}
+\therefore\quad h_{a}^{2} &= c^{2} - x^{2} = \frac{1}{4a^{2}}\left[4a^{2}c^{2} - (a^{2}+c^{2}-b^{2})^{2}\right]\\
+&= \frac{1}{4a^{2}}(2ac+a^{2}+c^{2}-b^{2})(2ac-a^{2}-c^{2}+b^{2})\\
+&= \frac{1}{4a^{2}}\left[(a+c)^{2}-b^{2}\right]\left[b^{2}-(a-c)^{2}\right]\\
+&= \frac{1}{4a^{2}}(a+b+c)(a-b+c)(a+b-c)(-a+b+c)\\
+&= \frac{4}{a^{2}}s(s-a)(s-b)(s-c).
+\end{aligned}
+\]
+由此即得公式 (III)。\zxswqed
+
+三角形的面积公式远远不只以上三个，还可以导出已知三条高、或三条中线、或三条角平分线、或两角一边、或一边及另两边上的高、或一角一对边及这边上的中线等等求面积的公式。这样的公式至少也有几十种。但是，在应用面积关系解题时，有了这三个，也就足够用了。其它多种多样的三角形面积公式，都可以直接或间接地由这三个基本公式导出。请看以下的两个例子：
+
+\textbf{[例 1]}\quad 已知 $\triangle ABC$ 两边 $b$、$c$ 上的高为 $h_{b}$、$h_{c}$，及另一边 $a$，求它的面积。
+
+\textbf{解}\quad 利用面积公式 (I)，得到
+\[b = \frac{2\triangle}{h_{b}}, \qquad c = \frac{2\triangle}{h_{c}},\]
+这里简记 $\triangle ABC$ 为 $\triangle$，代入海伦公式，得
+\[
+\begin{aligned}
+\triangle ={}& \frac{1}{4}\left[a+\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\left[-a+\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\\
+&\times\left[a+\left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}\left[a-\left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)2\triangle\right]^{\frac{1}{2}}.
+\end{aligned}
+\]
+\[\therefore\quad 16\triangle^{2} = \left[\left(\frac{1}{h_{b}}+\frac{1}{h_{c}}\right)^{2}4\triangle^{2} - a^{2}\right]\left[a^{2} - \left(\frac{1}{h_{b}}-\frac{1}{h_{c}}\right)^{2}4\triangle^{2}\right].\]
+展开后得方程
+\[16\left(\frac{1}{h_{b}^{2}}-\frac{1}{h_{c}^{2}}\right)^{2}\triangle^{4} - 8\left[a^{2}\left(\frac{1}{h_{b}^{2}}+\frac{1}{h_{c}^{2}}\right)-2\right]\triangle^{2} + a^{4} = 0.\]
+
+解这个方程，它的唯一的正实数根即为 $\triangle ABC$ 的面积。以下从略。\zxswqed
+
+\zxswfig{0.52}{tikz/dig_p015_001}{图 5}
+\textbf{[例 2]}\quad 已知 $\triangle ABC$ 的三条中线为 $m_{a}$、$m_{b}$、$m_{c}$，求它的面积。
+
+\textbf{解}\quad 如图 5 所示，设三条中线 $AD$、$BE$、$CF$ 交于 $P$ 点，由于
+\[AP = \frac{2}{3}AD,\]
+\[\therefore\quad \triangle APF = \frac{1}{2}\triangle ABP = \frac{1}{6}\triangle ABC.\]
+
+取 $AP$ 的中点 $M$，那末
+\[MP = \frac{1}{3}m_{a}, \quad PF = \frac{1}{3}m_{c}, \quad FM = \frac{1}{3}m_{b}.\]
+而
+\[\triangle MPF = \frac{1}{2}\triangle APF = \frac{1}{12}\triangle ABC.\]
+于是由海伦公式可得
+\[\frac{1}{12}\triangle ABC = \triangle MPF = \frac{1}{9}\sqrt{m(m-m_{a})(m-m_{b})(m-m_{c})}\]
+\[\left(m = \frac{1}{2}(m_{a}+m_{b}+m_{c})\right).\]
+\[\therefore\quad \triangle ABC = \frac{4}{3}\sqrt{m(m-m_{a})(m-m_{b})(m-m_{c})}. \qquad \square\]
+
+在上面的解法中，用到了中线的性质：这些性质也可以独立地由面积关系导出。请读者参看第九节的例 1。
+
+\zxswsub{练习题二}
+
+1. 已知 $\triangle ABC$ 的三条高为 $h_{a}$、$h_{b}$、$h_{c}$，求它的面积和三边。
+
+2. 已知 $\triangle ABC$ 的周长和内切圆的半径，求它的面积。
+
+3. 已知 $\triangle ABC$ 的 $a$ 边及 $B$、$C$ 两角，求它的面积。

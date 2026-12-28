@@ -10,40 +10,6 @@
   "toc_pdf_pages": [
     4
   ],
-  "parts_source_pages": {
-    "part_00": {
-      "start_pdf_page": 1,
-      "end_pdf_page": 4
-    },
-    "part_01": {
-      "start_pdf_page": 5,
-      "end_pdf_page": 27
-    },
-    "part_02": {
-      "start_pdf_page": 28,
-      "end_pdf_page": 49
-    },
-    "part_03": {
-      "start_pdf_page": 50,
-      "end_pdf_page": 77
-    },
-    "part_04": {
-      "start_pdf_page": 78,
-      "end_pdf_page": 97
-    },
-    "part_05": {
-      "start_pdf_page": 98,
-      "end_pdf_page": 120
-    },
-    "part_06": {
-      "start_pdf_page": 121,
-      "end_pdf_page": 138
-    },
-    "part_07": {
-      "start_pdf_page": 139,
-      "end_pdf_page": 160
-    }
-  },
   "referenced_figures_source": {
     "dig_p008_001.png": {
       "source_pdf_page": null
@@ -554,6 +520,32 @@
     },
     "dig_p160_002.png": {
       "source_pdf_page": null
+    }
+  },
+  "files_source_pages": {
+    "00_front.tex": {
+      "start_pdf_page": 1,
+      "end_pdf_page": 4
+    },
+    "01_chapter.tex": {
+      "start_pdf_page": 5,
+      "end_pdf_page": 27
+    },
+    "02_chapter.tex": {
+      "start_pdf_page": 28,
+      "end_pdf_page": 49
+    },
+    "03_chapter.tex": {
+      "start_pdf_page": 50,
+      "end_pdf_page": 97
+    },
+    "04_chapter.tex": {
+      "start_pdf_page": 98,
+      "end_pdf_page": 120
+    },
+    "05_chapter.tex": {
+      "start_pdf_page": 121,
+      "end_pdf_page": 160
     }
   }
 }

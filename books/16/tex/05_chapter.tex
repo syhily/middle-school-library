@@ -1,0 +1,147 @@
+\zxswsec{2. 行列式法}
+
+对于方程组
+\[
+\zxswcases{$a_{n+1}$ & $= p_1 a_n+q_1 b_n,$\\$b_{n+1}$ & $= p_2 a_n+q_2 b_n,$} \tag{3.3}
+\]
+首先我们讨论(3.3)的特殊情况，若
+\[
+\begin{vmatrix}
+p_1 & q_1 \\
+p_2 & q_2
+\end{vmatrix}=0.
+\]
+即
+\[
+\frac{p_1}{p_2}=\frac{q_1}{q_2}=\lambda.\quad p_1=\lambda p_2,\quad q_1=\lambda q_2.
+\]
+则 $a_{n+1}=\lambda b_{n+1}$，或 $a_n=\lambda b_n$，代入(3.3)的第一个方程，得 $\lambda b_{n+1}=p_1\lambda b_n+q_1 b_n$，
+\[
+b_{n+1}=\frac{p_1\lambda+q_1}{\lambda}b_n.
+\]
+因此 $\{b_n\}$ 为等比数列。
+\[
+b_n=b_1\left(\frac{p_1\lambda+q_1}{\lambda}\right)^{n-1}.
+\]
+\[
+a_n=\lambda b_1\left(\frac{p_1\lambda+q_1}{\lambda}\right)^{n-1}.
+\]
+这就是(3.3)的通解。
+
+对于 $\begin{vmatrix} p_1 & p_2 \\ q_1 & q_2 \end{vmatrix}\neq 0$，我们求形如 $a_n=Ax^n,\ b_n=Bx^n$ 形式的特解（$A, B$ 为待定常数）。将 $a_n=Ax^n,\ b_n=Bx^n$ 代入(3.3)，得
+\[
+\zxswcases{$(p_1-x)A+q_1 B$ & $= 0,$\\$Ap_2+(q_2-x)B$ & $= 0.$} \tag{3.4}
+\]
+要使(3.4)中 $A, B$ 有非零解的充要条件是
+\[
+\begin{vmatrix}
+p_1-x & +q_1 \\
+p_2 & q_2-x
+\end{vmatrix}=0, \tag{3.5}
+\]
+展开得
+\[
+x^2-(p_1+q_2)x+(p_1 q_2+p_2 q_1)=0. \tag{3.6}
+\]
+这就是方程组(3.3)的特征方程，它是一元二次方程，现讨论如下：
+
+(1) 若(3.6)有两个相异的实根，即 $x=x_1,\ x=x_2$。则当 $x=x_1$ 时，在(3.4)中可以定出一组非零解，$A=A_1,\ B=B_1$。
+\[
+\therefore a_n=A_1 x_1^n,\quad b_n=B_1 x_1^n; \tag{3.7}
+\]
+同样，当 $x=x_2$ 时，在(3.4)中也可定出另一组非零解，$A=A_2,\ B=B_2$。
+\[
+\therefore a_n=A_2 x_2^n,\quad b_n=B_2 x_2^n. \tag{3.8}
+\]
+于是方程组(3.3)的通解为
+\[
+\zxswcases{$a_n$ & $= c_1 A_1 x_1^n+c_2 A_2 x_2^n,$\\$b_n$ & $= c_1 B_1 x_1^n+c_2 B_2 x_2^n.$} \tag{3.9}
+\]
+如果给出(3.3)的初始条件 $a_1=\alpha,\ b_1=\beta$，且 $\alpha\cdot\beta\neq 0$，我们一定可以确定 $c_1,\ c_2$ 的值。
+
+事实上，由
+\[
+\zxswcases{$c_1 A_1 x_1+c_2 A_2 x_2$ & $= \alpha,$\\$c_1 B_1 x_1+c_2 B_2 x_2$ & $= \beta.$} \tag{3.10}
+\]
+它的系数行列式
+\[
+D=\begin{vmatrix} A_1 x_1 & A_2 x_2 \\ B_1 x_1 & B_2 x_2 \end{vmatrix} = x_1 x_2 \begin{vmatrix} A_1 & A_2 \\ B_1 & B_2 \end{vmatrix}.
+\]
+又由(3.4)得 $\dfrac{A_1}{B_1}=\dfrac{q_1}{x_1-p_1},\ \dfrac{A_2}{B_2}=\dfrac{q_1}{x_2-p_1}$。
+\[
+\because x_1\neq x_2,\quad \therefore \frac{A_1}{B_1}\neq\frac{A_2}{B_2},\quad \begin{vmatrix} A_1 & A_2 \\ B_1 & B_2 \end{vmatrix}\neq 0.
+\]
+$\therefore$ 方程组(3.10)必有一组非零解 $c_1,\ c_2$。
+
+这样我们证明了(3.9)是(3.3)的通解。
+
+(2) 若特征方程(3.6)有两个相等的实根，$x=x_1=x_2$。即二次方程(3.6)的判别式
+\[
+\Delta=(p_1+q_2)^2-4(p_1 q_2+p_2 q_1)=0,
+\]
+即
+\[
+(p_1-q_2)^2-4p_2 q_1=0. \tag{3.11}
+\]
+此时 $x=x_1=x_2=\dfrac{p_1+q_2}{2}$。
+
+代入(3.4)得
+\[
+A=\frac{2q_1}{q_2-p_1}B. \tag{3.12}
+\]
+设 $A_1, B_1$ 均不为零，且满足式(3.12)，
+\[
+\therefore a_{1n}=A_1 x_1^n,\quad b_{1n}=B_1 x_1^n.
+\]
+为了寻找(3.3)的另一组解，令
+\[
+a_n=(S_1+A_1 n)x_1^n,\quad b_n=(S_2+B_1 n)x_1^n.
+\]
+代入方程组(3.3)，得
+\[
+\zxswcases{$[S_1+A_1(n+1)]x_1$ & $= p_1(S_1+A_1 n)+q_1(S_2+B_1 n),$\\$[S_2+B_1(n+1)]x_1$ & $= p_2(S_1+A_1 n)+q_2(S_2+B_1 n),$}
+\]
+$\because A_1,\ B_1$ 满足(3.11)和(3.12)，化简得
+\[
+\left\{ S_1(x_1-p_1)-q_1 S_2=-A_1 x_1, \right. \tag{3.13}
+\]
+\[
+\left\{ -p_2 S_1+(x_1-q_2)S_2=-B_1 x_1. \right. \tag{3.14}
+\]
+其中 $S_1, S_2$ 为待定。
+
+(3.13)、(3.14)是同一个方程。事实上，因为 $x_1=\dfrac{p_1+q_2}{2}$，又由(3.11)，这两个方程的系数
+\[
+\frac{x_1-p_1}{-p_2}=\frac{-q_1}{x_1-q_2}=k.
+\]
+并且 $A_1,\ B_1$ 适合(3.12)
+\[
+\therefore \frac{A_1 x_1}{B_1 x_1}=\frac{2q_1}{q_2-p_1}=k.
+\]
+$\therefore$(3.13)，(3.14)的系数及常数项都成比例。因此 $S_1, S_2$ 只须由其中一个方程确定就可以了。这样就得到了(3.3)的另一组解：
+\[
+a_{2n}=(S_1+A_1 n)x_1^n,\quad b_{2n}=(S_2+B_1 n)x_1^n.
+\]
+$\therefore$(3.3)的通解为
+\[
+\zxswcases{$a_n$ & $= c_1 A_1 x_1^n+c_2(S_1+A_1 n)x_1^n,$\\$b_n$ & $= c_1 B_1 x_1^n+c_2(S_2+B_1 n)x_1^n.$} \tag{3.15}
+\]
+如果给出(3.3)的初始条件 $a_1=\alpha,\ b_1=\beta$，其中 $\alpha, \beta\neq 0$，我们一定可以从通解(3.15)中确定出符合初始条件的特解。
+
+事实上，由初始条件得
+\[
+\zxswcases{$c_1 A_1 x_1+c_2(S_1+A_1)x_1$ & $= \alpha,$\\$c_1 B_1 x_1+c_2(S_2+B_1)x_1$ & $= \beta.$} \tag{3.16}
+\]
+它的系数行列式为
+\[
+D=\begin{vmatrix} A_1 x_1 & (S_1+A_1)x_1 \\ B_1 x_1 & (S_2+B_1)x_1 \end{vmatrix} = x_1^2 \begin{vmatrix} A_1 & S_1 \\ B_1 & S_2 \end{vmatrix}.
+\]
+注意到 $A_1, B_1$ 是由方程(3.12)得到，$S_1, S_2$ 是由(3.13)、(3.14)得到，
+\[
+\therefore \begin{vmatrix} A_1 & S_1 \\ B_1 & S_2 \end{vmatrix}\neq 0.
+\]
+由于 $D\neq 0$，可以从(3.16)定出 $c_1, c_2$，因此证明了(3.15)是(3.3)的通解。
+
+(3) 若特征方程有复根，这个问题可归结为没有重根的情况去讨论，但应注意要在复数集中讨论。
+
+对于由 $m$ 个数列 $\{a_n\},\ \{b_n\},\ \{c_n\},\ \cdots,\ \{w_n\}$ 所组成的方程组，讨论它们的解的情况，需要用到线性代数知识，这里不作介绍了。

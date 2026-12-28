@@ -23,7 +23,7 @@ def sh(cmd):
 def main():
     bid = sys.argv[1].zfill(2)
     tex = ROOT / 'books' / bid / 'tex'
-    parts = sorted(tex.glob('part_*.tex'))
+    parts = sorted(sorted((p for p in tex.glob('*.tex') if re.match(r'^\d{2,3}_', p.stem)), key=lambda p: int(p.stem.split('_', 1)[0])))
 
     code, msg = sh(['make', bid])
     print('build#1:', msg)

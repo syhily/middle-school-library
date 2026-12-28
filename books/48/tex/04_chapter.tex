@@ -1,0 +1,839 @@
+\zxswchapter{第四章\quad 特殊的还原问题}
+
+在本章中，我们还要介绍两个特殊的还原问题：一个是$180^\circ$的还原问题；另一个是中心块方向的还原问题。
+
+\zxswsec{第1节\quad $180^\circ$还原问题}
+
+原始状态的魔方，如果只用$180^\circ$的旋转动作把它打乱，然后也只用$180^\circ$的旋转动作使其还原，这就是通常所说的$180^\circ$还原问题。
+
+只用$180^\circ$旋转法把魔方打乱时，必然会出现相对两个面的颜色相互夹杂的状态，这就是说每个面上只包含两种颜色：一种是中心块的颜色；另一种是对面的中心块颜色。
+
+反过来说，如果魔方的每个面上都只出现两种颜色：一种是中心块的颜色，另一种是对面中心块的颜色的话，那么，它可以用本节介绍的方法还原。当然，魔方呈现上述状态时，也可以用第三章中介绍的六面还原的方法使其还原。但是，用六面还原的方法按步就班地旋转，很可能多走弯路。
+
+为此，我们建议用参数法来解$180^\circ$还原问题。
+
+在介绍这种方法以前，我们先引进几个新的动作及其符号。
+
+\zxswsub{一、整体旋转动作与符号}
+
+如图4-1所示，从右面向左看魔方，把整个魔方绕$x$—$x$轴、沿顺时针方向旋转$90^\circ$——用符号“$\text{整}_{\text{右}}$”表示；
+
+如图4-2所示，从右面向左看魔方，把整个魔方绕$x$—$x$轴、沿逆时针方向旋转$90^\circ$——用符号“$\text{整}_{\text{右}}^{-1}$”表示；
+
+如图4-2所示，把整个魔方绕$x$—$x$轴旋转$180^\circ$，用符号“$\text{整}_{\text{右}}^{2}$”表示；
+
+\zxswfig{0.85}{tikz/dig_p079_001}{}
+
+如图4-3所示，从下面朝上看魔方，把整个魔方绕$y$—$y$轴，沿顺时针方向旋转$90^\circ$，用符号“$\text{整}_{\text{下}}$”表示；
+
+如图4-4所示，从下面朝上看魔方，把整个魔方绕$y$—$y$轴，沿逆时针方向旋转$90^\circ$，用符号“$\text{整}_{\text{下}}^{-1}$”表示；
+
+如图4-4所示，把整个魔方绕$y$—$y$轴旋转$180^\circ$，用符号“$\text{整}_{\text{下}}^{2}$”表示；
+
+\zxswfig{0.84}{tikz/dig_p079_002}{}
+
+如图4-5所示，从前面朝后看魔方，把整个魔方绕$z$—$z$轴，沿顺时针方向旋转$90^\circ$，用符号“$\text{整}_{\text{前}}$”表示；
+
+如图4-6所示，从前面朝后看魔方，把整个魔方绕$z$—$z$轴沿逆时针方向旋转$90^\circ$，用符号“$\text{整}_{\text{前}}^{-1}$”表示。
+
+如图4-6所示，把整个魔方绕$z$—$z$轴旋转$180^\circ$，用符号“$\text{整}_{\text{前}}^{2}$”表示；
+
+\zxswfig{0.85}{tikz/dig_p080_001}{}
+
+\zxswsub{二、角块还原}
+
+\zxswsub{（1）上面的角块还原}
+
+假设上面的中心块为黑色，那么，我们的目的是要把“角黑面”都转到上面来。为此，使用的程序是$\alpha_{1}=[\text{右}^{2a}\text{下}^{2b}\text{前}^{2c}\text{后}^{2d}]$。
+
+程序中的动作符号与以前介绍的动作符号不同，它的右上方不是具体的数，而是2分别与$a$、$b$、$c$的乘积，字母$a$、$b$、$c$我们称之为参数。所谓参数还原法就是按照不同的情况确定参数值，把它们代到程序中去，然后按程序进行还原的方法。
+
+下面按四种情况来确定参数值：
+
+（A）如图4-7所示，四个“角黑面”都在下面，这时参数$a=0$、$b=0$、$c=1$、$d=1$；
+
+（B）如图4-8所示，有两个“角黑面”在下面的后边，这
+时参数$a=0$、$b=0$、$c=0$、$d=1$；
+
+\zxswfig{0.86}{tikz/dig_p081_001}{}
+
+（C）如图4-9所示，有两个“角黑面”在下面的前边，这时参数$a=0$、$b=1$、$c=0$、$d=1$；
+
+（D）如图4-10所示，有两个“角黑面”分别在下面的前左角和后右角，这时参数$a=1$、$b=1$、$c=0$、$d=1$。
+
+\zxswfig{0.79}{tikz/dig_p081_002}{}
+
+例如，对于第四种情况，把$a=1$、$b=1$、$c=0$、$d=1$代入$\alpha_{1}$，得$\alpha_{1}=[\text{右}^{2}\text{下}^{2}\text{后}^{2}]$，按这程序旋转，即可完成上面的四个角块还原。
+
+如果不能直接套用以上四种情况，则做动作$[\text{整}_{\text{下}}]$或者$[\text{整}_{\text{下}}^{-1}]$或者$[\text{整}_{\text{下}}^{2}]$，使魔方的“角黑面”符合上述四种情况，以便确定参数值。
+
+上面的四个角块还原之后，再还原前面的角块。
+
+\zxswsub{（2）前面的角块还原}
+
+假设前面的中心块是“$\times$面”，那么，我们的目的是要把“角$\times$面”都转到前面来。为此，使用的程序是$\alpha_{2}=[(\text{前}^{2}\text{右}^{2}\text{前}^{2})^{c}\text{下}^{2b}\text{上}^{2c}]$。
+
+下面按四种情况来确定参数值：
+
+（A）如图4-11所示，四个“角$\times$面”都在后面，这时，参数$a=0$、$b=1$、$c=1$；
+
+（B）如图4-12所示，有两个“角$\times$面”在后面的上边，这时，参数$a=0$、$b=0$、$c=1$；
+
+\zxswfig{0.96}{tikz/dig_p082_001}{}
+
+（C）如图4-13所示，有两个“角$\times$面”在后面的右边，这时，参数$a=1$、$b=0$、$c=0$；
+
+（D）如图4-14所示，有两个“角$\times$面”分别在后面的左下角和右上角，这时，参数$a=1$、$b=1$、$c=0$。
+
+\zxswfig{0.85}{tikz/dig_p082_002}{}
+
+例如，对于第四种情况，把$a=1$、$b=1$、$c=0$代入$\alpha_{2}$，得$\alpha_{2}=[\text{前}^{2}\text{右}^{2}\text{前}^{2}\text{下}^{2}]$，按此程序旋转，即可完成前面的四个角块还原。
+
+前面的角块还原以后，做动作$[\text{整}_{\text{下}}^{-1}]$，将右面作为前面，再按上述方法进行角块还原。
+
+\zxswsub{三、边块还原}
+
+\zxswsub{（1）“前上”边块还原}
+
+在作边块还原时，通常总是先对前上位置的边块作还原，我们用“▲”表示“前上”位置，它可按顺序$\alpha_{3}=[\text{前}^{2(a+c)}\allowbreak\text{上}^{2b}\allowbreak\text{右}^{2}\allowbreak\text{左}^{2}\allowbreak\text{后}^{2a}\allowbreak\text{下}^{2b}\allowbreak\text{右}^{2}\allowbreak\text{左}^{2}\allowbreak\text{前}^{2c}]$旋转。
+
+程序$\alpha_{3}$中的参数值按图4-15所示三种情况确定：
+
+如果要使“1”进入“▲”的位置，参数$a=1$、$b=0$、$c=0$；
+
+如果要使“2”进入“▲”的位置，参数$a=0$、$b=1$、$c=1$；
+
+如果要使“3”进入“▲”的位置，参数$a=0$、$b=1$、$c=0$。
+
+按顺序$\alpha_{3}$旋转一遍之后，做动作$[\text{整}_{\text{下}}]$或者$[\text{整}_{\text{右}}]$或者$[\text{整}_{\text{前}}]$，再按图4-15确定参数值。
+
+假如用程序$\alpha_{3}$不能使图4-15所示“1”或“2”进入“▲”，则按程序$\alpha_{4}=[(\text{下}^{2a}\text{右}^{2}\text{前}^{2}\text{右}^{2}\text{下}^{2b})^{2}]$旋转。其参数值的确定仍参照图4-15，
+
+如果要使“1”进入“▲”的位置，参数$a=1$、$b=0$；
+
+如果要使“2”进入“▲”的位置，参数$a=0$、$b=1$；
+
+一般情况下，交替地使用程序$\alpha_{3}$和$\alpha_{4}$以后，魔方会出现至少有四个边块需要对换位置的情况。
+
+\zxswsub{（2）边块对换位置}
+
+边块对换位置用程序$\alpha_{5}=[\text{整}_{\allowbreak\text{右}}^{a}\allowbreak\text{整}_{\allowbreak\text{前}}^{b}\allowbreak\text{整}_{\allowbreak\text{下}}^{c}(\allowbreak\text{前}^{2}\allowbreak\text{上}^{2})^{8}(\allowbreak\text{右}^{2}\allowbreak\text{前}^{2}\allowbreak\text{上}^{2}\allowbreak\text{前}^{2})^{8}]$。程序中的参数值按下列三种情况确定：
+
+（A）如图4-16所示，前面的左右边块和右面的上下边块需要对换位置，这时，参数$a=0$、$b=0$、$c=0$；
+
+\zxswfig{0.76}{tikz/dig_p084_001}{}
+
+（B）如图4-17所示，前面的左右边块和下面的前后边块需要对换位置，这时，参数$a=1$、$b=1$、$c=0$；
+
+（C）如图4-18所示，下面的前后边块和右面的上下边块需要对换位置，这时，参数$a=-1$、$b=0$、$c=-1$。
+
+例如，对于第三种情况，把$a=-1$、$b=0$、$c=-1$代入$\alpha_{5}$，得$\alpha_{5}=[\text{整}_{\text{右}}^{-1}\text{整}_{\text{下}}^{-1}(\text{前}^{2}\text{上}^{2})^{8}(\text{右}^{2}\text{前}^{2}\text{上}^{2}\text{前}^{2})^{8}]$，按此程序旋转，则可以使图4-18所示“1”、“2”边块和“3”、“4”边块分别对换位置，从而使魔方恢复原始状态。
+
+如果碰到图4-19所示的情况，则先做动作$[\text{下}]$，使需要对换位置的边块符合图4-17的情况，然后再确定参数值，代入$\alpha_{5}$，最后按程序$\alpha_{5}$旋转。
+
+\zxswfig{0.94}{tikz/dig_p084_002}{}
+
+总之，我们要灵活地运用魔方整体旋转动作和某个面的旋转动作，使魔方上需要还原的角块或边块位置和方向符合本节插图所示的位置和方向，然后正确地确定参数值，代入程序，并按程序正确地旋转。
+
+\zxswsec{第2节\quad 中心块方向还原问题}
+
+\zxswsub{一、中心块方向还原的概念}
+
+当我们旋转魔方的各面时，边角块的位置和方向在不断地变化。可是中心块的位置不变，它只是绕着中心轴在旋转。
+
+假如，我们在魔方上面的中心块上画一个箭头，箭头的方向指向后面，然后按图4-20所示，旋转魔方的上面，这时，上面的中心块就绕$y$—$y$轴旋转，中心块上的箭头也随之不断地改变方向。
+
+这里，我们假设魔方原始状态时，上面中心块上的箭头指向后面，然后把魔方打乱，再把它恢复到原始状态，那末，这时的箭头是否仍旧向后呢？我们的回答是不一定。
+
+\zxswfig{0.28}{tikz/dig_p085_001}{}
+
+下面举例说明之：
+
+\textbf{例1}\quad 取原始状态的魔方白色面作为上面，在上面的中心块和中心块旁某一边块上，各画一个方向向后的箭头，如图4-21所示。
+
+然后，按程序$S=[\text{前}\text{上}\text{右}\text{上}\text{右}\text{下}\text{前}]$旋转，旋转结果，上面中心块的箭头方向旋转了$180^\circ$，如图4-22所示。
+
+接着，在不改变魔方前后左右方向的条件下，按程序$S$的逆程序$S^{-1}=[\text{前}^{-1}\text{下}^{-1}\text{右}^{-1}\text{上}^{-1}\text{右}^{-1}\text{上}^{-1}\text{前}^{-1}]$旋转，旋转结果，魔方恢复到原始状态，同时，中心块的箭头方向也恢复到了原来的方向。
+
+\zxswfig{0.79}{tikz/dig_p086_001}{}
+
+为什么按程序$S$和程序$S^{-1}$旋转，魔方上面中心块的箭头方向会旋转了$180^\circ$之后，又恢复到原来方向呢？
+
+这是因为程序$S$中有2个动作$[\text{上}]$，它使上面的中心块顺时针旋转了$180^\circ$；而程序$S^{-1}$中有2个动作$[\text{上}^{-1}]$，它使上面的中心块逆时针旋转了$180^\circ$。
+
+总之，使魔方打乱的程序（程序$S$）中包含的上面旋转动作与使魔方还原的程序（程序$S^{-1}$）中包含的上面旋转动作的幂次数之和为零，则上面中心块的箭头可恢复到原来方向。
+
+例1中上面旋转动作的幂次数相加，即$1+1+(-1)+(-1)=0$，因此，上面中心块的箭头方向恢复到原来方向。
+
+\textbf{例2}\quad 取原始状态的魔方，其六面的方向和上面中心块的箭头方向同图4-21。按程序$S$旋转以后，结果如图4-22所示。
+
+然后用第三章介绍的第一层还原的方法进行还原，结果，仅管使魔方第一层的颜色面恢复到了原始状态，但是上面中心块上的箭头跟图4-21相比，偏转了$180^\circ$（图4-23）。
+
+在这基础上，把魔方的六面全部还原，其结果，上面中心块上的箭头，当然还是象图4-23那样，方向向前。
+
+\zxswfig{0.27}{tikz/dig_p087_001}{}
+
+必须指出，假如采用的还原方法不同，那末，魔方还原以后，中心块上的箭头方向也会不同，可能向右、向左、向前，也可能恢复原来的方向，即向后。但是，上面中心块的箭头恢复到原来方向的可能性只有四分之一。
+
+以上两个例子只是说明了魔方的一个面的中心块箭头方向是否还原的情况。如果将魔方的六个面的中心块，和中心块旁某一边块上都象图4-21那样画上两个方向相同的箭头，（由于边块还原以后方向是不变的，因此，中心箭头方向的变化情况，可以跟边块上的箭头相比较来判别。）然后任意旋转魔方各面，把它打乱，再进行六面还原，结果魔方六面的颜色都恢复成每面单色的原始状态，六个面上的边块上的箭头也恢复到了原来的方向，而六个面中心块上的箭头总有几个不能恢复到原来方向。这是因为，把魔方打乱的程序变化多端、难以确定；而使魔方还原的程序也是千变万化，极为复杂，因此要使还原过程中每个面的旋转动作的幂次数与打乱魔方的程序中每个面的旋转动作的幂次数之和都等于零，是很难办到的。只是碰巧有几个面的中心块箭头方向恢复到原来方向。
+
+这一节我们就是要介绍魔方六面还原之后，怎样使六面的中心块箭头方向全部恢复到原来方向，即中心块方向还原问题。
+
+\zxswsub{二、中心块方向还原程序}
+
+中心块方向还原的方法与$180^\circ$还原的方法相似，是用参数法。首先，介绍程序$AZ_{1}$：
+
+\[
+\begin{aligned}
+AZ_{1}=[&\text{前}^{(W_{\text{右}}-1)}\text{左}^{(W_{\text{下}}-1)}\text{上}^{-(W_{\text{上}}+1)}\text{后}^{-(W_{\text{后}}+2)}\text{中}_{\text{前}}\text{中}_{\text{下}} \\
+&\text{中}_{\text{前}}^{-1}\text{中}_{\text{下}}^{-1} \\
+&\text{后}^{(W_{\text{后}}+2)}\text{上}^{(W_{\text{上}}+1)}\text{左}^{-(W_{\text{下}}-1)}\text{前}^{-(W_{\text{右}}-1)} \\
+&\text{中}_{\text{下}}^{-1}\text{中}_{\text{右}}\text{中}_{\text{下}}\text{左}^{(W_{\text{下}}+W_{\text{后}}+W_{\text{左}}+2)} \\
+&\text{中}_{\text{前}}\text{中}_{\text{右}}^{-1}\text{中}_{\text{前}}^{-1}\text{左}^{-(W_{\text{下}}+W_{\text{后}}+W_{\text{左}}+2)}]
+\end{aligned}
+\]
+
+式中$W_{\text{前}}$、$W_{\text{后}}$、$W_{\text{上}}$、$W_{\text{下}}$、$W_{\text{左}}$、$W_{\text{右}}$分别表示六个面的中心块参数，参数值的确定方法将在后面介绍。
+
+按顺序$AZ_{1}$旋转，可以使魔方后、上、下、左、右五个面的中心块方向还原。这时，前面中心块方向则可能有两种情况，一种情况是与其它五个面的中心块方向一起还原了；另一种情况是与原来的方向偏转了$180^\circ$。
+
+如果遇到后一种情况，则再按程序$AZ_{2}$旋转，便可使前面的中心块方向也还原。
+
+\[
+AZ_{2}=[(\text{前}\text{右}\text{左}\text{前}^{2}\text{右}^{-1}\text{左}^{-1})^{2}]
+\]
+
+\zxswsub{（1）中心块参数的确定}
+
+如前所述，把原始状态的魔方六面中心块和中心块旁的边块上各画一个彼此方向相同的箭头，打乱以后再还原成原始状态。结果，六个面的中心块方向总有几个跟原来的方向不同，其偏转的角度是跟相邻边块的箭头方向比较而定的，因为边块的方向就是中心块的原始方向。
+
+这里，以前面为例来说明参数的定法：
+
+如图4-24所示，中心块的方向跟原始状态的方向一致，这时，取参数$W_{\text{前}}=0$；
+
+如图4-25所示，中心块的方向跟原始状态的方向相比，顺时针偏转了$90^\circ$，这时，取参数$W_{\text{前}}=1$；
+
+如图4-26所示，中心块的方向跟原始状态的方向相比，偏转了$180^\circ$，这时取参数$W_{\text{前}}=2$；
+
+如图4-27所示，中心块的方向跟原始状态的方向相比，逆时针偏转了$90^\circ$，这时取参数$W_{\text{前}}=-1$。
+
+\zxswfig{0.86}{tikz/dig_p089_001}{}
+
+$W_{\text{后}}$、$W_{\text{左}}$、$W_{\text{右}}$、$W_{\text{上}}$、$W_{\text{下}}$等中心块参数值的确定方法，同理类推。
+
+\zxswsub{（2）中心块方向还原的步骤}
+
+我们通过一个例子来介绍中心块方向还原的步骤：
+
+假如打乱的魔方六面还原以后，各面中心块参数值如下：
+
+\[
+W_{\text{下}}=W_{\text{上}}=W_{\text{前}}=1,\quad W_{\text{后}}=W_{\text{左}}=2,\quad W_{\text{右}}=-1
+\]
+
+①参数值代入动作符号的右上角标
+
+在程序$AZ_{1}$中，有10个动作符号的右上角标是含有参数的，因此，首先要把参数值代入到这些动作符号的右上角标数学式里，并进行加减运算。
+
+依此代入后得：
+
+\[
+\begin{aligned}
+&\text{前}^{(W_{\text{右}}-1)}=\text{前}^{-2},\quad \text{左}^{(W_{\text{下}}-1)}=\text{左}^{0},\quad \text{上}^{-(W_{\text{上}}+1)}=\text{上}^{-2}, \\
+&\text{后}^{-(W_{\text{后}}+2)}=\text{后}^{-4},\quad \text{后}^{(W_{\text{后}}+2)}=\text{后}^{4},\quad \text{上}^{W_{\text{上}}+1}=\text{上}^{2}, \\
+&\text{左}^{-(W_{\text{下}}-1)}=\text{左}^{0},\quad \text{前}^{-(W_{\text{右}}-1)}=\text{前}^{2}, \\
+&\text{左}^{(W_{\text{下}}+W_{\text{后}}+W_{\text{左}}+2)}=\text{左}^{7}, \\
+&\text{左}^{-(W_{\text{下}}+W_{\text{后}}+W_{\text{左}}+2)}=\text{左}^{-7}
+\end{aligned}
+\]
+
+接着，还要将以上动作符号进一步简化，简化的方法参考图4-28的$(a)$和$(b)$。
+
+图4-28表示魔方的前面旋转到某一位置时，对应的旋转动作是无穷多个。假如前面是以“前上”方向作为原始方向，动作符号$[\text{前}^{0}]$表示不旋转，$[\text{前}^{1}]$表示顺时针旋转$90^\circ$、$[\text{前}^{2}]$表示顺时针旋转$180^\circ$、$[\text{前}^{3}]$表示顺时针旋转$270^\circ$……，总之，动作符号的右上角数字（幂次数）加1，则旋转的角度顺时针增加$90^\circ$（图4-28$(a)$）。同理，动作符号的右上角数字减1，则旋转的角度逆时针增加$90^\circ$（图4-28$(b)$）。如$[\text{前}^{-1}]$、$[\text{前}^{-2}]$、$[\text{前}^{-3}]$……。
+
+\zxswfig{0.88}{tikz/dig_p090_001}{图 4-28}
+
+可见，做动作$[\text{前}^{1}]$、$[\text{前}^{5}]$、$[\text{前}^{-3}]$、$[\text{前}^{-7}]$等，都使前面顺时针旋转$90^\circ$，因此，这些动作都可以用$[\text{前}]$表示。
+
+同理可得，$[\text{前}^{-5}]$、$[\text{前}^{3}]$、$[\text{前}^{7}]$等都使前面逆时针旋转$90^\circ$，可用$[\text{前}^{-1}]$表示；
+
+$[\text{前}^{-2}]$、$[\text{前}^{-6}]$、$[\text{前}^{6}]$等，都使前面旋转了$180^\circ$，可用$[\text{前}^{2}]$表示；$[\text{前}^{0}]$、$[\text{前}^{4}]$、$[\text{前}^{8}]$、$[\text{前}^{-4}]$、$[\text{前}^{-8}]$等，都使前面保持原始状态，即等于不做旋转动作。
+
+于是，我们又将$AZ_{1}$里10个带右上角标的动作符号作如下简化：
+
+$\text{前}^{-2}=\text{前}^{2}$，$\text{左}^{0}$—不旋转，$\text{上}^{-3}=\text{上}^{3}$，$\text{后}^{-4}$—不旋转，$\text{后}^{4}$—不旋转，$\text{上}^{3}$—仍旧是$\text{上}^{3}$，$\text{左}^{0}$—不旋转，$\text{前}^{2}$—仍旧是$\text{前}^{2}$，$\text{左}^{7}=\text{左}^{-1}$，$\text{左}^{-7}=\text{左}$。
+
+\zxswsub{②简化后的动作符号代入程序 $AZ_{1}$}
+
+将简化后的动作符号，按照它们原来的位置，代入到程序$AZ_{1}$中去，得：
+\[
+\begin{aligned}
+AZ_{1}=[&\text{前}^{2}\text{上}^{3}\text{中}_{\text{前}}\text{中}_{\text{下}}\text{中}_{\text{前}}^{-1}\text{中}_{\text{下}}^{-1}\text{上}^{3}\text{前}^{2}\text{中}_{\text{下}}^{-1}\text{中}_{\text{右}}\text{中}_{\text{下}}\text{左}^{-1}\\
+&\text{中}_{\text{前}}\text{中}_{\text{右}}^{-1}\text{中}_{\text{前}}^{-1}\text{左}]
+\end{aligned}
+\]。
+
+由于，$[\text{左}^{0}]$、$[\text{后}^{-4}]$、$[\text{后}^{4}]$表示不做旋转动作，因此，在程序$AZ_{1}$中不再出现。于是，程序$AZ_{1}$包含16个动作。
+
+\zxswsub{③按程序 $AZ_{1}$ 旋转}
+
+当我们在确定魔方六面中心块参数值时，魔方的前后左右上下方向已定，因此在按程序$AZ_{1}$旋转魔方各面时不可变动魔方前后左右上下的方向。
+
+完成此程序后，魔方的后、左、右、上、下五个面中心块方向还原。
+
+如果，这时前面中心块方向也还原了，则魔方中心块方向还原全部完成。如果，前面中心块方向尚未还原，则还需进行第4步。
+
+\zxswsub{④按程序 $AZ_{2}$ 旋转}
+
+\zxswsub{三、减少动作的方法}
+
+由上述例子可见，如果把参数值代入到程序$AZ_{1}$动作符号的右上角数学式中去，通过加减运算结果为零，则该动作符号可以消去。也就是说，减少了一个动作。
+
+因而，减少动作的关键是选定适当的中心块参数。这里，在选定中心块参数时，不是先确定魔方前后左右上下的方向，再参照图4-24、4-25、4-26、4-27确定参数值；而是先参照图4-24、4-25、4-26、4-27确定各面中心块参数值，然后再按照下列三项法则，确定这些参数值属于哪一面。
+
+（1）如果魔方六个面的中心块参数值有一个是等于2的话，则使中心块参数为2的面作为后面，即$W_{\text{后}}=2$。
+
+由于，$W_{\text{后}}=2$，程序$AZ_{1}$中$\text{后}^{-(W_{\text{后}}+2)}=\text{后}^{-4}=\text{后}^{0}$，$\text{后}^{(W_{\text{后}}+2)}=\text{后}^{4}=\text{后}^{0}$，因此减少了两个旋转动作。
+
+（2）如果魔方六个面的中心块参数值里，有一个是等于1的话，则使中心块参数为1的面作为下面，即$W_{\text{下}}=1$。
+
+由于，$W_{\text{下}}=1$，程序$AZ_{1}$中$\text{左}^{(W_{\text{下}}-1)}=\text{左}^{0}$，$\text{左}^{-(W_{\text{下}}-1)}=\text{左}^{0}$，因此，也可减少两个旋转动作。
+
+（3）如果魔方六个面的中心块参数值里，有一个是等于$-1$的话，则使中心块参数为$-1$的面作为上面，即$W_{\text{上}}=-1$。
+
+由于$W_{\text{上}}=-1$，程序$AZ_{1}$中$\text{上}^{-(W_{\text{上}}+1)}=\text{上}^{0}$，$\text{上}^{(W_{\text{上}}+1)}=\text{上}^{0}$，因此，又可省去两个旋转动作。
+
+实践证明，按照上述三项法则确定魔方的后面、下面或上面，则至少可减少两个旋转动作，最多可减少六个旋转动作。总之，在最不利的情况下，要完成魔方中心块方向还原，必需做程序$AZ_{1}$中18个动作，还需做程序$AZ_{2}$中12个动作，一共30个动作。
+
+\zxswfig{0.32}{tikz/dig_p092_001}{}
+
+\zxswsec{附表 I\quad 图案变化程序总表}
+
+\zxswsub{1. 六点式（图2-3）}
+\[
+\begin{aligned}
+AT_{1}&=[\text{右}\text{左}^{-1}\text{前}\text{后}^{-1}\text{上}\text{下}^{-1}\text{右}\text{左}^{-1}]\\
+AT_{1}^{-1}&=[\text{左}\text{右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左}\text{右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{2. 四斜式（图2-4）}
+\[
+\begin{aligned}
+AT_{2}&=[(\text{前后右左})^{2}]\\
+AT_{2}^{-1}&=[(\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{3. 二号四斜式（图2-5）}
+\[
+\begin{aligned}
+AT_{3}&=[(\text{前后上下})^{2}]\\
+AT_{3}^{-1}&=[(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{4. 前后IC式（图2-6）}
+\[
+\begin{aligned}
+AT_{4}&=[(\text{右}\text{左}^{-1}\text{上下})^{2}]\\
+AT_{4}^{-1}&=[(\text{下}^{-1}\text{上}^{-1}\text{左}\text{右}^{-1})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{5. 夹花式（图2-7）}
+\[
+\begin{aligned}
+AT_{5}&=[\text{右}^{2}\text{左}^{2}\text{前}^{3}\text{后}^{2}\text{上}^{2}\text{下}^{2}]\\
+AT_{5}^{-1}&=[\text{下}^{2}\text{上}^{3}\text{后}^{2}\text{前}^{2}\text{左}^{2}\text{右}^{3}]
+\end{aligned}
+\]
+
+\zxswsub{6. 四面角尺围心式（图2-8）}
+\[
+\begin{aligned}
+AT_{6}&=[\text{右}\text{左}\text{前}\text{后}\text{上}\text{下}\text{右}\text{左}]\\
+AT_{6}^{-1}&=[\text{左}^{-1}\text{右}^{-1}\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{7. 鸳鸯底六“十”字式（图2-9）}
+\[
+\begin{aligned}
+AT_{7}&=[(\text{右上}\text{右}^{-1}\text{上}^{-1})^{8}(\text{下左}\text{下}^{-1}\text{左}^{-1})^{8}]\\
+AT_{7}^{-1}&=[(\text{左下}\text{左}^{-1}\text{下}^{-1})^{8}(\text{上右}\text{上}^{-1}\text{右}^{-1})^{8}]
+\end{aligned}
+\]
+
+\zxswsub{8. 两国互访式（图2-10）}
+\[
+\begin{aligned}
+AT_{8}&=[(\text{前}^{2}\text{下}^{2})^{3}]\\
+AT_{8}^{-1}&=[(\text{下}^{2}\text{前}^{2})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{9. 三缺一式（图2-11）}
+\[
+\begin{aligned}
+AT_{9}&=[\text{右}^{2}\text{下}^{-1}\text{左}^{-1}\text{右上}^{2}\text{左右}^{-1}\text{前}^{2}\text{下}\text{右}^{2}]\\
+AT_{9}^{-1}&=[\text{右}^{2}\text{下}^{-1}\text{前}^{2}\text{右}\text{左}^{-1}\text{上}^{2}\text{右}^{-1}\text{左下}\text{右}^{2}]
+\end{aligned}
+\]
+
+\zxswsub{10. 四缺一式（图2-12）}
+\[
+\begin{aligned}
+AT_{10}&=[\text{右}\text{左}^{-1}\text{前}^{2}\text{左右}^{-1}\text{下}^{2}]\\
+AT_{10}^{-1}&=[\text{下}^{2}\text{右}\text{左}^{-1}\text{前}^{2}\text{左右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{11. 三色十字式（图2-13）}
+\[
+\begin{aligned}
+AT_{11}&=[(\text{右}\text{左}^{-1}\text{上}\text{下}^{-1})^{2}]\\
+AT_{11}^{-1}&=[(\text{下}\text{上}^{-1}\text{左右}^{-1})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{12. 六缺一式（图2-14）}
+\[
+\begin{aligned}
+AT_{12}&=[\text{左}^{-1}\text{右}^{2}\text{前}^{-1}\text{左}^{-1}\text{后}^{-1}\text{上}\text{后}\text{左}\text{前}\text{右}\text{上}^{-1}\text{右}\text{左}]\\
+AT_{12}^{-1}&=[\text{左}^{-1}\text{右}^{-1}\text{上}\text{右}^{-1}\text{前}^{-1}\text{左}^{-1}\text{后}^{-1}\text{上}^{-1}\text{后}\text{左}\text{前}\text{右}^{2}\text{左}]
+\end{aligned}
+\]
+
+\zxswsub{13. 四面夹花式（图2-15）}
+\[
+\begin{aligned}
+AT_{13}&=[(\text{下}^{2}\text{前}^{2}\text{左}^{2}\text{后}^{3})^{2}\text{前}^{-1}\text{后}\text{上}^{2}\text{前后}^{-1}\text{右}^{3}]\\
+AT_{13}^{-1}&=[\text{右}^{2}\text{后}\text{前}^{-1}\text{上}^{3}\text{后}^{-1}\text{前}(\text{后}^{3}\text{左}^{2}\text{前}^{3}\text{下}^{2})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{14. 上下马蹄式（图2-16）}
+\[
+\begin{aligned}
+AT_{14}&=[\text{下}^{2}\text{前}^{3}\text{左}^{3}\text{后}^{3}]\\
+AT_{14}^{-1}&=[\text{后}^{3}\text{左}^{3}\text{前}^{3}\text{下}^{3}]
+\end{aligned}
+\]
+
+\zxswsub{15. 二军对阵式（图2-17）}
+\[
+\begin{aligned}
+AT_{15}&=[\text{下}^{3}\text{右}\text{左}^{-1}\text{前}^{3}\text{左右}^{-1}\text{左}^{3}]\\
+AT_{15}^{-1}&=[\text{左}^{3}\text{右}\text{左}^{-1}\text{前}^{3}\text{左右}^{-1}\text{下}^{3}]
+\end{aligned}
+\]
+
+\zxswsub{16. 六“T”式（图2-18）}
+\[
+\begin{aligned}
+AT_{16}&=[(\text{右}\text{左}^{-1}\text{上}^{3})^{3}(\text{下}^{2}\text{后}^{3})^{3}]\\
+AT_{16}^{-1}&=[(\text{后}^{3}\text{下}^{3})^{3}(\text{上}^{3}\text{左右}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{17. 四柱式（图2-19）}
+\[
+\begin{aligned}
+AT_{17}&=[\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{上下}^{-1}\text{前后}^{-1}]\\
+AT_{17}^{-1}&=[\text{后}\text{前}^{-1}\text{下}\text{上}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{18. 彩链围心式（图2-20）}
+\[
+\begin{aligned}
+AT_{18}&=[\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}]\\
+AT_{18}^{-1}&=[\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左}\text{右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{19. 口工一字式（图2-21）}
+\[
+\begin{aligned}
+AT_{19}&=[\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{右}\text{左}^{-1}\text{上下}^{-1}\text{前后}^{-1}\text{左}\text{右}^{-1}]\\
+AT_{19}^{-1}&=[\text{右}\text{左}^{-1}\text{后}\text{前}^{-1}\text{下}\text{上}^{-1}\text{左右}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{20. X四条式（图2-22）}
+\[
+\begin{aligned}
+AT_{20}&=[\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{上下}^{-1}\text{前后}^{-1}\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}]\\
+AT_{20}^{-1}&=[\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}\text{后}\text{前}^{-1}\text{下}\text{上}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{21. H围心式（图2-23）}
+\[
+\begin{aligned}
+AT_{21}&=[\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{上下}^{-1}\text{前后}^{-1}\text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}\text{上下}^{-1}]\\
+AT_{21}^{-1}&=[\text{下}\text{上}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}\text{后}\text{前}^{-1}\text{下}\text{上}^{-1}\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{22. “S”“Z”式（图2-24）}
+\[
+\begin{aligned}
+AT_{22}&=[(\text{前后右左})^{3}\text{上}^{2}\text{下}^{3}]\\
+AT_{22}^{-1}&=[\text{下}^{3}\text{上}^{3}(\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{23. 四“十”字式（图2-25）}
+\[
+\begin{aligned}
+AT_{23}&=[(\text{前后右左})^{3}(\text{右左前后})^{3}]\\
+AT_{23}^{-1}&=[(\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1})^{3}(\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{24. “SI”双菱式（图2-26）}
+\[
+\begin{aligned}
+AT_{24}&=[(\text{前后右左})^{3}\text{右}^{3}\text{左}^{3}\text{上}^{3}\text{下}^{3}]\\
+AT_{24}^{-1}&=[\text{下}^{3}\text{上}^{3}\text{左}^{3}\text{右}^{3}(\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{25. S斜条式（图2-27）}
+\[
+\begin{aligned}
+AT_{25}&=[(\text{前后上下})^{3}\text{上}^{3}\text{下}^{3}]\\
+AT_{25}^{-1}&=[\text{下}^{3}\text{上}^{3}(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{26. SZ夹花式（图2-28）}
+\[
+\begin{aligned}
+AT_{26}&=[(\text{前后上下})^{3}\text{上}^{3}\text{下}^{3}\text{前}^{3}\text{后}^{3}]\\
+AT_{26}^{-1}&=[\text{后}^{3}\text{前}^{3}\text{下}^{3}\text{上}^{3}(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{27. 双菱夹花式（图2-29(a)）}
+\[
+\begin{aligned}
+AT_{27}&=[(\text{前后上下})^{3}\text{上}^{3}\text{下}^{3}\text{前}^{3}\text{后}^{3}\text{右}^{3}\text{左}^{3}]\\
+AT_{27}^{-1}&=[\text{左}^{3}\text{右}^{3}\text{后}^{3}\text{前}^{3}\text{下}^{3}\text{上}^{3}(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{28. YZ式（图2-30）}
+\[
+\begin{aligned}
+AT_{28}&=[(\text{前后上下})^{3}\text{上}^{3}\text{下}^{3}\text{右左前后上下前后}^{-1}]\\
+AT_{28}^{-1}&=[\text{后}\text{前}^{-1}\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1}\text{下}^{3}\text{上}^{3}(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{29. Z凹字式（图2-31）}
+\[
+\begin{aligned}
+AT_{29}&=[(\text{右}\text{左}^{-1}\text{上下})^{3}\text{左}^{3}\text{前}^{3}\text{后}^{3}]\\
+AT_{29}^{-1}&=[\text{后}^{3}\text{前}^{3}\text{左}^{3}(\text{下}^{-1}\text{上}^{-1}\text{左右}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{30. T字双菱式（图2-32）}
+\[
+\begin{aligned}
+AT_{30}&=[(\text{右}\text{左}^{-1}\text{上下})^{3}\text{左}^{3}\text{前}^{3}\text{后}^{3}\text{上}^{3}\text{下}^{3}\text{右}^{3}]\\
+AT_{30}^{-1}&=[\text{右}^{3}\text{下}^{3}\text{上}^{3}\text{后}^{3}\text{前}^{3}\text{左}^{3}(\text{下}^{-1}\text{上}^{-1}\text{左右}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{31. 四凸式（图2-33）}
+\[
+\begin{aligned}
+AT_{31}&=[(\text{右}\text{左}^{-1}\text{上下})^{3}(\text{前后}^{-1}\text{右左})^{3}\text{右}^{2}\text{左}^{2}]\\
+AT_{31}^{-1}&=[\text{左}^{2}\text{右}^{2}(\text{左}^{-1}\text{右}^{-1}\text{后}\text{前}^{-1})^{3}(\text{下}^{-1}\text{上}^{-1}\text{左右}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{32. 六面围心式（图2-34）}
+\[
+\begin{aligned}
+AT_{32}&=[(\text{前后上下})^{3}\text{上}^{3}\text{下}^{3}\text{右左前后上下右左}\text{前}^{2}\text{后}^{2}]\\
+AT_{32}^{-1}&=[\text{后}^{2}\text{前}^{2}\text{左}^{-1}\text{右}^{-1}\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1}\\
+&\quad \text{下}^{2}\text{上}^{2}(\text{下}^{-1}\text{上}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{33. 六U式（图2-35）}
+\[
+\begin{aligned}
+AT_{33}&=[\text{左}^{-1}\text{右}^{2}\text{前}^{-1}\text{左}^{-1}\text{后}^{-1}\text{上}\text{后}\text{左}\text{前}\text{右}\text{上}^{-1}\text{右}\text{左}\\
+&\quad \text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}]\\
+AT_{33}^{-1}&=[\text{左右}^{-1}\text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}\text{左}^{-1}\text{右}^{-1}\text{上}\text{右}^{-1}\text{前}^{-1}\\
+&\quad \text{左}^{-1}\text{后}^{-1}\text{上}^{-1}\text{后}\text{左}\text{前}\text{右}^{2}\text{左}]
+\end{aligned}
+\]
+
+\zxswsub{34. U个字式（图2-36）}
+\[
+\begin{aligned}
+AT_{34}&=[\text{左}^{-1}\text{右}^{2}\text{前}^{-1}\text{左}^{-1}\text{后}^{-1}\text{上}\text{后}\text{左}\text{前}\text{右}\text{上}^{-1}\text{右}\text{左}\\
+&\quad \text{右}\text{左}^{-1}\text{前后}^{-1}\text{上下}^{-1}\text{右}\text{左}^{-1}(\text{前后右左})^{3}(\text{右左前后})^{3}]\\
+AT_{34}^{-1}&=[(\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1})^{3}(\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}\text{左}\text{右}^{-1}\\
+&\quad \text{下}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左右}^{-1}\text{左}^{-1}\text{右}^{-1}\text{上}\text{右}^{-1}\text{前}^{-1}\text{左}^{-1}\text{后}^{-1}\text{上}^{-1}\\
+&\quad \text{后}\text{左}\text{前}\text{右}^{2}\text{左}]
+\end{aligned}
+\]
+
+\zxswsub{35. 四箭头式（图2-37）}
+\[
+\begin{aligned}
+AT_{35}&=[(\text{右上}\text{右}^{-1}\text{上}^{-1})^{3}(\text{下左}\text{下}^{-1}\text{左}^{-1})^{3}(\text{右左上下})^{3}]\\
+AT_{35}^{-1}&=[(\text{下}^{-1}\text{上}^{-1}\text{左}^{-1}\text{右}^{-1})^{3}(\text{左}\text{下}\text{左}^{-1}\text{下}^{-1})^{3}(\text{上}\text{右}\text{上}^{-1}\text{右}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{36. HK式（图2-38）}
+\[
+\begin{aligned}
+AT_{36}&=[\text{前}\text{右}\text{左}^{-1}\text{上}\text{右}\text{左}^{-1}\text{后}\text{右}\text{左}^{-1}\text{下}\text{左}^{-1}\text{，}\text{下}\text{前后}^{-1}\text{左}\\
+&\quad \text{前后}^{-1}\text{上}\text{前后}^{-1}\text{右}\text{前后}^{-1}\text{右}]\\
+AT_{36}^{-1}&=[\text{右}^{-1}\text{后}\text{前}^{-1}\text{右}^{-1}\text{后}\text{前}^{-1}\text{上}^{-1}\text{后}\text{前}^{-1}\text{左}^{-1}\text{后}\text{前}^{-1}\\
+&\quad \text{下}^{-1}\text{，}\text{左}\text{下}^{-1}\text{左右}^{-1}\text{后}^{-1}\text{左右}^{-1}\text{上}^{-1}\text{左右}^{-1}\text{前}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{37. 四“凹”字式（图2-39）}
+\[
+\begin{aligned}
+AT_{37}&=[(\text{前}^{-1}\text{右}\text{前}\text{右}^{-1})^{2}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\text{前})^{2}\text{前}^{2}\text{后}^{2}\text{右}^{2}\\
+&\quad \text{左}^{2}]\\
+AT_{37}^{-1}&=[\text{左}^{2}\text{右}^{2}\text{后}^{2}\text{前}^{2}(\text{前}^{-1}\text{右}\text{前}\text{右}^{-1})^{2}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\\
+&\quad \text{前})^{2}]
+\end{aligned}
+\]
+
+\zxswsub{38. 古币式（图2-40）}
+\[
+\begin{aligned}
+AT_{38}&=[(\text{前后右左前后}\text{右}^{2}\text{左}^{2})^{3}\text{上}^{2}]\\
+AT_{38}^{-1}&=[\text{上}^{2}(\text{左}^{2}\text{右}^{2}\text{后}^{-1}\text{前}^{-1}\text{左}^{-1}\text{右}^{-1}\text{后}^{-1}\text{前}^{-1})^{3}]
+\end{aligned}
+\]
+
+\zxswsub{39. 2号古币式（图2-41）}
+\[
+\begin{aligned}
+AT_{39}&=[\text{前}^{2}\text{后}^{2}\text{右}^{2}\text{左}^{3}(\text{前}^{-1}\text{右}\text{前}\text{右}^{-1})^{3}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\\
+&\quad \text{前})^{2}]\\
+AT_{39}^{-1}&=[(\text{前}^{-1}\text{右}\text{前}\text{右}^{-1})^{3}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\text{前})^{2}\text{左}^{2}\text{右}^{2}\text{后}^{2}\\
+&\quad \text{前}^{2}]
+\end{aligned}
+\]
+
+\zxswsub{40. 花朵相连式（图2-42）}
+\[
+\begin{aligned}
+AT_{40}&=[\text{前}^{2}\text{后}^{2}\text{右}^{2}\text{左}^{3}(\text{前}^{-1}\text{右}\text{前}\text{右}^{-1})^{3}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\text{前})^{2}\\
+&\quad (\text{后}^{-1}\text{右}\text{后}\text{右}^{-1})^{2}\text{下}^{2}(\text{右}\text{后}^{-1}\text{右}^{-1}\text{后})^{2}]\\
+AT_{40}^{-1}&=[(\text{后}^{-1}\text{右}\text{后}\text{右}^{-1})^{3}\text{下}^{2}(\text{右}\text{后}^{-1}\text{右}^{-1}\text{后})^{3}(\text{前}^{-1}\text{右}\text{前}\\
+&\quad \text{右}^{-1})^{2}\text{上}^{2}(\text{右}\text{前}^{-1}\text{右}^{-1}\text{前})^{2}\text{左}^{2}\text{右}^{2}\text{后}^{2}\text{前}^{2}]
+\end{aligned}
+\]
+
+\zxswsub{41. 环龙带式（图2-43）}
+\[
+\begin{aligned}
+AT_{41}&=[\text{下}^{2}\text{右}\text{左}^{-1}\text{前}^{2}\text{左右}^{-1}\text{左}^{3}(\text{下}^{3}\text{前}^{3})^{2}\text{左}^{2}]\\
+AT_{41}^{-1}&=[\text{左}^{3}(\text{前}^{3}\text{下}^{3})^{3}\text{左}^{2}\text{右}\text{左}^{-1}\text{前}^{2}\text{左右}^{-1}\text{下}^{2}]
+\end{aligned}
+\]
+
+\zxswsub{42. 大小魔方式（图2-44）}
+\[
+\begin{aligned}
+AT_{42}&=[\text{后}\text{左}^{-1}\text{下}^{2}\text{左}\text{下}\text{前}^{-1}\text{下}^{2}\text{前}\text{下}^{-1}\text{后}^{-1}\text{，}\text{前}^{-1}\text{右上}^{2}\text{右}^{-1}\\
+&\quad \text{上}^{-1}\text{后}\text{上}^{2}\text{后}^{-1}\text{上前}]\\
+AT_{42}^{-1}&=[\text{前}^{-1}\text{上}^{-1}\text{后}\text{上}^{2}\text{后}^{-1}\text{上}\text{右}\text{上}^{2}\text{右}^{-1}\text{前}\text{，}\text{后}\text{下}\text{前}^{-1}\text{下}^{2}\\
+&\quad \text{前}\text{下}^{-1}\text{左}^{-1}\text{下}^{2}\text{左}\text{后}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{43. 十二曲桥式（图2-45）}
+\[
+\begin{aligned}
+AT_{43}&=[\text{右}\text{上前}^{2}\text{下}^{-1}\text{右}\text{左}^{-1}\text{前后}^{-1}\text{下}^{-1}\text{前}^{-1}\text{右}^{-1}\text{前}^{3}\text{右上}^{2}\\
+&\quad \text{前}\text{右}^{2}\text{前}^{-1}\text{右}^{-1}\text{上}^{-1}\text{前}^{-1}\text{上}^{2}\text{前}\text{右}]\\
+AT_{43}^{-1}&=[\text{右}^{-1}\text{前}^{-1}\text{上}^{2}\text{前}\text{上}\text{右}\text{前}\text{右}^{2}\text{前}^{-1}\text{上}^{2}\text{右}^{-1}\text{前}^{2}\text{右前下}\\
+&\quad \text{后}\text{前}^{-1}\text{左右}^{-1}\text{下}\text{前}^{2}\text{上}^{-1}\text{右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{44. 十曲桥式（图2-46）}
+\[
+\begin{aligned}
+AT_{44}&=[\text{后}\text{右}\text{左}^{-1}\text{下}^{-1}\text{右}^{3}\text{，}\text{下}\text{右}^{-1}\text{左}\text{后}^{-1}\text{右}^{2}\text{上}^{-1}\text{下}\text{右}^{3}\\
+&\quad \text{下}^{-1}]\\
+AT_{44}^{-1}&=[\text{下}\text{右}\text{下}^{-1}\text{上}\text{右}^{3}\text{，}\text{后}\text{左}^{-1}\text{右}\text{下}^{-1}\text{右}^{2}\text{下}\text{左右}^{-1}\text{后}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{45. 三代魔方式（图2-47）}
+\[
+\begin{aligned}
+AT_{45}&=[\text{后}\text{右}\text{左}^{-1}\text{下}^{-1}\text{右}^{3}\text{，}\text{下}\text{右}^{-1}\text{左}\text{后}^{-1}\text{右}^{3}\text{上}\text{后}^{2}\text{上}^{-1}\text{下}\\
+&\quad \text{后}^{3}\text{，}\text{右}\text{左}^{-1}\text{上}^{2}\text{右}^{-1}\text{左}\text{，}\text{后}^{3}\text{下}^{-1}]\\
+AT_{45}^{-1}&=[\text{下}\text{后}^{3}\text{左}^{-1}\text{右}\text{上}^{3}\text{，}\text{左右}^{-1}\text{后}^{3}\text{下}^{-1}\text{上}\text{，}\text{后}^{2}\text{上}^{-1}\text{右}^{3}\\
+&\quad \text{后}\text{左}^{-1}\text{，}\text{右}\text{下}^{-1}\text{右}^{3}\text{下}\text{左}\text{，}\text{右}^{-1}\text{后}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{46. 彩带与大小魔方式（图2-48）}
+\[
+\begin{aligned}
+AT_{46}=[&\text{（1）右}\text{上}(\text{前}\text{上}\text{下}^{-1})^{3}\text{左}\text{上}\text{下}^{-1}\text{后}\text{上}\text{下}^{-1}\text{右}\text{前}^{-1}\text{，}\\
+&\text{（2）下}\text{前}^{-1}\text{上下}^{-1}\text{左}^{3}\text{下}\text{上}^{-1}\text{前}^{-1}\text{上}^{-1}\text{下}^{-1}\text{右}^{-1}\\
+&\text{（3）下}^{-1}(\text{后}^{3}\text{左}^{3})^{2}\text{后}^{3}\\
+&\text{（4）左}^{-1}\text{前}^{-1}\text{左}^{-1}\text{前}\text{左}\text{前}^{-1}\text{左}^{-1}\text{前}\text{下}(\text{前}^{-1}\text{左}\text{前}\\
+&\quad \text{左}^{-1})^{2}\\
+&\text{（5）前}^{3}\text{上}\text{前}^{2}\text{左}^{3}\text{上}^{-1}\text{前}\text{上}^{2}\text{前}^{3}\text{上}^{2}\text{前}^{-1}\text{上}\text{左}^{2}]
+\end{aligned}
+\]
+\[
+\begin{aligned}
+AT_{46}^{-1}=[&\text{（1）左}^{3}\text{上}^{-1}\text{前}\text{上}^{2}\text{前}^{3}\text{上}^{2}\text{前}^{-1}\text{上}\text{左}^{3}\text{前}^{3}\text{上}^{-1}\text{前}^{3}\\
+&\text{（2）}(\text{左}\text{前}^{-1}\text{左}^{-1}\text{前})^{3}\text{下}^{-1}\text{前}^{-1}\text{左}\text{前}\text{左}^{-1}\text{前}^{-1}\text{左}\text{前}\text{左}\\
+&\text{（3）后}^{3}(\text{左}^{2}\text{后}^{2})^{3}\text{下}\\
+&\text{（4）右}\text{下}\text{上}\text{前}\text{上下}^{-1}\text{左}^{3}\text{下}\text{上}^{-1}\text{前}\text{下}^{-1}\\
+&\text{（5）前}\text{右}^{-1}\text{下}\text{上}^{-1}\text{后}^{-1}\text{下}\text{上}^{-1}\text{左}^{-1}(\text{下}\text{上}^{-1}\text{前}^{-1})^{3}\\
+&\quad \text{上}^{-1}\text{右}^{-1}]
+\end{aligned}
+\]
+
+\zxswsub{47. 四条式（图2-50）}
+\[
+\begin{aligned}
+AT_{47}&=[\text{前}^{3}\text{右}^{2}\text{左}^{3}\text{后}^{2}\text{右}^{3}\text{前}^{3}\text{后}^{2}\text{右}^{3}]\\
+AT_{47}^{-1}&=[\text{右}^{3}\text{后}^{2}\text{前}^{3}\text{右}^{2}\text{后}^{3}\text{左}^{2}\text{右}^{3}\text{前}^{2}]
+\end{aligned}
+\]
+
+\zxswsub{48. 十二条式（图2-51）}
+\[
+\begin{aligned}
+AT_{48}&=[\text{前}^{3}\text{右}^{2}\text{左}^{3}\text{后}^{2}\text{右}^{3}\text{前}^{3}\text{后}^{2}\text{左}^{3}]\\
+AT_{48}^{-1}&=[\text{左}^{3}\text{后}^{2}\text{前}^{3}\text{右}^{2}\text{后}^{2}\text{左}^{2}\text{右}^{3}\text{前}^{3}]
+\end{aligned}
+\]
+
+\zxswsec{附表 II\quad “二十式”还原法程序表}
+
+{\small
+\renewcommand{\arraystretch}{1.5}
+\setlength{\tabcolsep}{4bp}
+
+\noindent\textbf{第一层边块还原}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{001}=[\text{右}]$ & $1\to\bigstar$ & \multirow{3}{*}{\zxswfiggraphic{1.6cm}{tikz/dig_p010_013}} \\
+\cline{1-2}
+$AY_{002}=[\text{下}\text{右}\text{前}^{-1}\text{右}^{-1}]$ & $2\to\bullet$ & \\
+\cline{1-2}
+$AY_{003}=[\text{前}^{2}]$ & $3\to\bullet$ & \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第一层角块还原}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{004}=[\text{下}^{-1}\text{右}^{-1}\text{下}\text{右}]$ \newline 或$[\text{前}\text{下}\text{前}^{-1}]$ & $1\to\bigstar$ & \multirow{4}{*}{\zxswfiggraphic{1.9cm}{tikz/dig_p010_014}} \\
+\cline{1-2}
+$AY_{005}=[\text{下}\text{左}\text{下}^{-1}\text{左}^{-1}]$ \newline 或$[\text{前}^{-1}\text{下}^{-1}\text{前}]$ & $2\to\blacktriangle$ & \\
+\cline{1-2}
+$AY_{006}=[\text{右}^{-1}\text{下}^{2}\text{右}\text{前}$ \newline $\text{下}^{2}\text{前}^{-1}]$ & $3\to\bigstar$ & \\
+\cline{1-2}
+$AY_{007}=[\text{右}^{-1}\text{下}\text{右}\text{前}\text{下}^{2}$ \newline $\text{前}^{-1}]$ & $4\to\bigstar$ & \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第二层还原}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{008}=[\text{上}\text{右}\text{上}^{-1}\text{右}^{-1}$ \newline $\text{上}^{-1}\text{前}^{-1}\text{上前}]$ & $1\to\star$ & \multirow{2}{*}{\zxswfiggraphic{1.9cm}{tikz/dig_p010_015}} \\
+\cline{1-2}
+$AY_{009}=[\text{上}^{-1}\text{左}^{-1}\text{上}\text{左}$ \newline $\text{上前}\text{上}^{-1}\text{前}^{-1}]$ & $1\to\blacktriangle$ & \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第三层边块翻身}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{010}=[\text{右}^{-1}\text{上}^{-1}\text{前}^{-1}$ \newline $\text{上前右}]$ & 1、2原地翻身 & \zxswfiggraphic{1.9cm}{tikz/dig_p010_016} \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第三层角块调位}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{011}=[\text{左}\text{上}^{-1}\text{右}^{-1}\text{上}$ \newline $\text{左}^{-1}\text{上}^{-1}\text{右上}]$ & $1\to2$\newline $2\to3$\newline $3\to1$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_003} \\
+\hline
+$AY_{012}=[\text{上}^{-1}\text{右}^{-1}\text{上}\text{左}$ \newline $\text{上}^{-1}\text{右上}\text{左}^{-1}]$ & $1\to2$\newline $2\to3$\newline $3\to1$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_004} \\
+\hline
+$AY_{013}=[\text{前}\text{下}\text{前}^{-1}\text{下}^{2}\text{前}^{2}$ \newline $\text{下}^{-1}\text{前}^{-1}\text{上}^{2}\text{前}\text{下}\text{前}^{2}\text{下}^{2}\text{前}^{2}$ \newline $\text{下}^{-1}\text{前}^{-1}\text{上}^{2}]$ & 1和2对换\newline 3和4对换 & \zxswfiggraphic{1.9cm}{tikz/dig_p010_005} \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第三层角块扭转}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{014}=[\text{右}^{-1}\text{上}^{2}\text{右上}$ \newline $\text{右}^{-1}\text{上}\text{右}\text{上}^{2}]$ & 1、2、3\ $\curvearrowright$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_006} \\
+\hline
+$AY_{015}=[\text{上}^{2}\text{右}^{-1}\text{上}^{-1}\text{右}$ \newline $\text{上}^{-1}\text{右}^{-1}\text{上}^{2}\text{右}]$ & 1、2、3\ $\curvearrowleft$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_007} \\
+\hline
+$AY_{016}=[\text{前}\text{下}^{-1}\text{前}^{-1}\text{右}^{-1}$ \newline $\text{下}^{-1}\text{右上}^{-1}\text{右}^{-1}\text{下}\text{右}\text{前}\text{下}$ \newline $\text{前}^{-1}\text{上}]$ & $1\curvearrowright$\newline $2\curvearrowright$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_008} \\
+\hline
+$AY_{017}=[\text{右}^{-1}\text{下}\text{右}\text{前}\text{下}$ \newline $\text{前}^{-1}\text{上}^{-1}\text{前}\text{下}^{-1}\text{前}^{-1}\text{右}^{-1}$ \newline $\text{下}^{-1}\text{右上}]$ & $1\curvearrowleft$\newline $2\curvearrowleft$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_009} \\
+\hline
+\end{tabular}
+\end{center}
+
+\noindent\textbf{第三层边块调位}
+\begin{center}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{0.47\linewidth}|>{\centering\arraybackslash}p{0.17\linewidth}|c|}
+\hline
+\centering 程\quad 序 & 动作结果 & 示意图 \\
+\hline
+$AY_{018}=[\text{右}^{2}\text{下}^{-1}\text{左}^{-1}\text{右}$ \newline $\text{上}^{2}\text{左右}^{-1}\text{前}^{2}\text{下}\text{右}^{2}]$ & $1\to2$\newline $2\to3$\newline $3\to1$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_010} \\
+\hline
+$AY_{019}=[\text{右}^{2}\text{下}^{-1}\text{前}^{2}\text{右}$ \newline $\text{左}^{-1}\text{上}^{2}\text{右}^{-1}\text{左下}\text{右}^{2}]$ & $1\to2$\newline $2\to3$\newline $3\to1$ & \zxswfiggraphic{1.9cm}{tikz/dig_p010_011} \\
+\hline
+$AY_{020}=[\text{右}^{2}\text{左}^{2}\text{上}^{2}\text{右}^{2}$ \newline $\text{左}^{2}\text{上}\text{右}^{2}\text{左}^{2}\text{上}^{2}\text{右}^{2}\text{左}^{2}\text{上}^{-1}]$ & 1和2对换\newline 3和4对换 & \zxswfiggraphic{1.9cm}{tikz/dig_p010_012} \\
+\hline
+\end{tabular}
+\end{center}
+}

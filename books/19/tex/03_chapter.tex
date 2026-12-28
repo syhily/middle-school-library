@@ -1,0 +1,159 @@
+\zxswsec{三、平移}
+
+如果一图形 $F$ 从一位置移动到另一位置时，任何一双对应线段都保持平行，这样的几何变换叫做平行移动，简称平移.
+
+任一平行四边形 $ABCD$ 的一双对边 $AB$ 和 $CD$ 可看成一对平行的轨道，边 $BC$ 的端点分别沿着 $CD$、$BA$ 平移可得到边 $AD$. 另一方面，也可将 $BC$ 和 $AD$ 看成平行轨道，$AB$ 沿 $BC$、$AD$ 平移得到 $DC$（图 3.1）. 所以平移变换常与平行线有关，并且往往要利用平行四边形的性质.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.58}{tikz/dig_p026_001}{图 3.1}
+\end{minipage}
+
+\textbf{法则}\quad 若问题中有一对平行直线或一组定向直线，则可尝试利用平移来解决.
+
+\textbf{[例 1]}\quad 已知 $\triangle ABC$ 中，$\angle A$ 为直角，$\angle B$ 的分角线 $BD$ 与 $BC$ 边上的高 $AE$ 交于点 $F$，过 $F$ 作 $BC$ 的平行线，交 $AC$ 于 $G$. 求证 $AD=GC$.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.32}{tikz/dig_p026_002}{图 3.2}
+\end{minipage}
+
+\textbf{分析}\quad 如果将 $GC$ 沿 $GF$ 平移到图 3.2 中的 $FH$ 位置，则由对称性看出 $FH=FA$. 如果再能证明 $FA=DA$，问题就可解决了.
+
+\textbf{证明}\quad 过 $F$ 作 $AC$ 的平行线，交 $AB$ 于 $K$，交 $BC$ 于 $H$，则 $FHCG$ 是平行四边形，所以 $FH=GC$.
+
+又因 $CA\perp AB$，所以 $HK\perp AB$. $F$ 点在 $\angle BAC$ 的分角线上，$FE$ 和 $FK$ 是由 $F$ 向角的两边所引的垂线，因而两直线 $FE$ 和 $FK$ 关于直线 $BF$ 对称，由此推出点 $A$ 和 $H$ 关于 $BF$ 对称，所以 $FA=FH$.
+
+最后，由于
+\[\angle ADF=90^\circ-\angle ABD,\]
+\[\angle AFD=\angle EFB=90^\circ-\angle DBC,\]
+而 $\angle ABD=\angle DBC$，所以 $\angle ADF=\angle AFD$，由此
+\[FA=DA.\]
+
+综合以上各步，便得
+\[GC=FH=FA=DA.\]
+
+\textbf{[例 2]}\quad 从等腰三角形 $ABC$ 底边 $BC$ 上任意一点 $P$ 作两腰的垂线 $PM$ 和 $PN$，证明 $PM+PN$ 为定长.
+
+\textbf{分析}\quad 如图 3.3，令 $P$ 点沿底边 $BC$ 趋近 $B$ 点，则 $PM$ 趋于 $0$，$PN$ 趋近 $AC$ 边上的高 $BE$. 从这个特殊位置可知定长应为 $BE$. 因而可试将 $PN$ 平移到图中 $QE$ 位置，然后问题转化为要证明 $PM=BQ$.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.26}{tikz/dig_p027_001}{图 3.3}
+\end{minipage}
+
+\textbf{证明}\quad 如图 3.3，作 $AC$ 边上的高 $BE$，又过 $P$ 作 $AC$ 的平行线，交 $BE$ 于 $Q$，则 $PQEN$ 为平行四边形，所以 $PN=QE$.
+
+进而，$\triangle PQB$ 和 $\triangle BMP$ 都是直角三角形，它们有公共的斜边 $BP$，并且
+\[\angle BPQ=\angle C=\angle PBM,\]
+所以 $\triangle BPQ\cong\triangle PBM$，由此 $PM=BQ$. 所以
+\[PM+PN=BQ+QE=BE\text{（定长）}.\]
+
+\textbf{[例 3]}\quad 从正三角形 $ABC$ 内部一点 $P$ 到三边 $BC, CA, AB$ 作垂线，垂足分别为 $D, E, F$. 求证 $BD+CE+AF$ 为定长.
+
+\textbf{分析}\quad 若 $P$ 点在 $BC$ 边的高线上（图 3.4），则记边长为 $a$，由对称性立刻得到
+\[BD+CE+AF=BD+CE+AE=\frac{a}{2}+a=\frac{3}{2}a.\]
+若 $P$ 不在 $BC$ 边的高上，则可将直线 $AC$ 平移，得到一个新的正三角形 $GBL$，使 $P$ 点在 $BL$ 的高线上，这时 $GF$ 是 $AF$ 的一部分（图 3.5），而 $LH$ 是由 $CE$ 的一部分平移得到的，不妨试一试.
+
+\begin{minipage}{\linewidth}
+\zxswfigpair{tikz/dig_p028_001}{图 3.4}{tikz/dig_p028_002}{图 3.5}
+\end{minipage}
+
+\textbf{证明}\quad 若 $D$ 为 $BC$ 边的中点（图 3.4），则由对称性，知道 $PF=PE$，故若设边长为 $a$，便有
+\[BD+CE+AF=BD+CE+AE=\frac{3}{2}a\text{（定长）}.\]
+
+若 $D$ 不是 $BC$ 的中点，不妨设 $BD<DC$（图 3.5）. 在 $DC$ 上取点 $L$，使 $DL=BD$. 过 $L$ 作 $AC$ 的平行线，交 $AB$ 于 $G$，交 $PE$ 于 $H$，则 $\triangle GBL$ 也是正三角形，设其边长 $BL=b$. 由于 $D$ 是 $BL$ 边的中点，利用上面刚证明的结果，有
+\[BD+LH+GF=\frac{3}{2}b.\]
+又过 $H$ 作 $HK\parallel BC$，交 $AC$ 于 $K$，则 $HKCL$ 是平行四边形，所以
+\[LH=CK,\quad HK=LC=a-b.\]
+但在直角三角形 $HEK$ 中，$\angle HKE=\angle C=60^\circ$，所以
+\[EK=\frac{1}{2}HK=\frac{1}{2}(a-b).\]
+由此得到
+\begin{align*}
+BD+CE+AF&=BD+CK+KE+AG+GF\\
+&=BD+LH+\frac{1}{2}(a-b)+(a-b)+GF\\
+&=\frac{3}{2}b+\frac{3}{2}(a-b)=\frac{3}{2}a\text{（定长）}.
+\end{align*}
+
+\textbf{[例 4]}\quad 有一圆周绕其上一定点 $A$ 旋转，对在各位置的圆作定向的切线，求切点的轨迹.
+
+\textbf{分析}\quad 由于过切点的半径垂直于切线，所以切线平行于定直线 $l$，等价于过切点的半径垂直于 $l$. 可见切点是将两个特殊位置的圆心平移得到的（图 3.6）.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.3}{tikz/dig_p029_001}{图 3.6}
+\end{minipage}
+
+\textbf{解}\quad 设圆 $O$ 的半径为 $r$，则圆心 $O$ 的轨迹是以 $A$ 为圆心、$r$ 为半径的圆 $A$. 再设定向切线应平行于直线 $l$，过 $A$ 作 $l$ 的垂线，在垂线上向 $A$ 点两侧取 $AP=AQ=r$. 对于动圆 $O$ 的任一位置，作平行于 $l$ 的两条切线，设切点为 $M$ 和 $N$（图 3.6）. 连 $OM, ON$，则它们都垂直于 $l$，且有定长 $r$. 所以 $AOMP$ 和 $AONQ$ 都是平行四边形，因而 $PM=QN=AO=r$，切点 $M$ 和 $N$ 的轨迹是分别以 $P$ 和 $Q$ 为圆心、$r$ 为半径的两个圆.
+
+\textbf{[例 5]}\quad 已知两平行直线 $a, b$ 和不在它们上面的一点 $A$，试过 $A$ 点作一直线，使它被 $a$ 和 $b$ 截得的线段等于定长 $l$.
+
+\textbf{分析}\quad 如放弃过 $A$ 点的条件，就很容易作，并且只要将作出的直线平移，便可移到过 $A$ 的位置.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.45}{tikz/dig_p030_001}{图 3.7}
+\end{minipage}
+
+\textbf{作法}\quad 如图 3.7，在直线 $b$ 上任取一点 $B$，以 $B$ 为圆心，定长 $l$ 为半径画弧，交直线 $a$ 于点 $C$. 连 $BC$，过 $A$ 作 $MN\parallel BC$，则直线 $MN$ 即为所求.
+
+\textbf{法则 2}\quad 若问题中关于线段或角的已知条件位置分散，不便讨论，可尝试用平移线段的办法将一部分条件转移到同一个三角形中.
+
+\textbf{[例 6]}\quad 证明有两条角平分线相等的三角形是等腰三角形.
+
+\textbf{分析}\quad 设在 $\triangle ABC$ 中，已知 $\angle B$ 的分角线 $BD$ 等于 $\angle C$ 的分角线 $CE$（图 3.8）. 现在设法平移线段，将两条相等的线段 $BD$ 和 $CE$ 转移到同一个三角形中去. 由于问题中没有现成的平行直线，所以选择适当的平移方向非常重要. 最容易想到的是沿 $BC$ 平移，但由于不知道 $ED$ 是否平行于 $BC$，所以沿 $BC$ 平移后不知 $E$ 点能否落在 $D$ 点位置，此路不通. 如果沿 $ED$ 方向平移，那末又不知道 $C$ 点平移后能否落在 $BC$ 的延长线上，因而难以应用角的条件. 所以尝试将 $BD$ 沿 $BA$ 方向平移.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.3}{tikz/dig_p031_001}{图 3.8}
+\end{minipage}
+
+\textbf{证明}\quad 如图 3.8，将 $BD$ 平移到 $EF$，并且连 $CF$，则 $EF=EC$，所以 $\angle ECF=\angle EFC$.
+
+记 $\angle B=2\beta$，$\angle C=2\gamma$，则由分角线的条件和平行四边形 $BDFE$ 对角相等，得
+\[\angle EFD=\angle EBD=\angle CBD=\beta,\]
+\[\angle ECD=\angle BCE=\gamma,\]
+因而
+\[\beta+\angle DFC=\gamma+\angle DCF.\tag{1}\]
+我们想证 $\beta=\gamma$，用反证法.
+
+设 $\beta>\gamma$，则从 (1) 式得 $\angle DFC<\angle DCF$，因而从 $\triangle DFC$ 得 $DC<DF$，而 $DF=BE$，所以将有
+\[DC<BE.\tag{2}\]
+但在另一方面，$\triangle BCD$ 与 $\triangle CBE$ 中，$BC=CB$，$BD=CE$，$\angle CBD>\angle BCE$，所以又有
+\[DC>BE,\tag{3}\]
+这与 (2) 式矛盾，所以 $\beta$ 不能大于 $\gamma$.
+
+同理，若设 $\beta<\gamma$，则从 $\triangle DFC$ 得 $DC>BE$，而从 $\triangle BCD$ 和 $\triangle CBE$ 得 $DC<BE$，也导致矛盾. 所以 $\beta$ 也不能小于 $\gamma$，因而 $\beta=\gamma$，即 $\angle B=\angle C$. 这就证明了 $AC=AB$，即 $\triangle ABC$ 是等腰三角形.
+
+\textbf{[例 7]}\quad 已知四边长及一双对边中点连线的长，求作四边形.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.34}{tikz/dig_p032_001}{图 3.9}
+\end{minipage}
+
+\textbf{分析}\quad 如图 3.9，设四边形 $ABCD$ 即为所求，$E$ 是 $AB$ 的中点，$F$ 是 $CD$ 的中点，并且
+\[DA=a,\ AB=b,\ BC=c,\]
+
+\def\zxswpgram{\tikz[baseline=-0.55ex, line width=0.55pt]\draw (0,0) -- (1.15ex,0) -- (1.62ex,1.05ex) -- (0.47ex,1.05ex) -- cycle;}
+
+\[ CD=d,\quad EF=e. \]
+为了将一部分已知线段平移到同一个三角形中，可将 $AD$ 平移到 $EP$，$BC$ 平移到 $EQ$，则
+\[ DP \parallel AB \parallel CQ,\quad DP=CQ=\frac{b}{2}. \]
+由于 $F$ 是 $CD$ 的中点，所以 $C$ 和 $D$ 关于 $F$ 对称，因而线段 $DP$ 和 $CQ$ 也关于 $F$ 对称. 因而对称中心 $F$ 是一双对应点 $P$ 和 $Q$ 连线的中点. 问题归结为在 $\triangle EPQ$ 中已知两边 $EP, EQ$ 及第三边上中线 $EF$ 的长，求作三角形. 这个问题不难解决.
+
+\textbf{作法}\quad 1. 作 $\triangle EQG$，使 $EQ=c$，$QG=a$，$EG=2e$.
+
+2. 取 $EG$ 的中点 $F$. 以 $FQ$ 为一边作 $\triangle FQC$，使
+\[ FC=\frac{d}{2},\quad QC=\frac{b}{2}. \]
+
+3. 作 $\zxswpgram EQCB$.
+
+4. 作 $C$ 关于 $F$ 的对称点 $D$，$B$ 关于 $E$ 的对称点 $A$，则四边形 $ABCD$ 即为所求（图 3.9）.
+
+参考分析过程的思路，不难证明上列作法的正确性.
+
+\textbf{[例 8]}\quad 在一圆中已知两弦 $AB$ 和 $CD$，在圆周上求一点 $X$，使两弦 $XA$ 和 $XB$ 在 $CD$ 上截取的线段 $FG$ 等于定长 $a$.
+
+\textbf{分析}\quad 如图 3.10，设点 $X$ 已求得. 线段 $FG$ 在定弦 $CD$ 上且有定长 $a$，将它平移到图中 $AH$ 位置，则因 $A$ 为定点，$H$ 的位置也可确定. 但 $HGFA$ 为平行四边形，所以 $\angle BGH = \angle BXA$（同位角相等）. 又设 $AH$ 交圆周于 $E$，则由圆周角性质，又得到 $\angle BXA = \angle BEA$，所以 $\angle BGH = \angle BEH$. 因而 $B, E, G, H$ 四点共圆，$G$ 点可由此作出.
+
+\zxswfig{0.3}{tikz/dig_p033_001}{图 3.10}
+
+\textbf{作法}\quad 1. 作弦 $AE \parallel CD$，并在 $AE$ 上取 $H$ 点，使 $AH$ 等于定长 $a$.
+
+2. 过 $B, H, E$ 三点作圆，交 $CD$ 于 $G$.
+
+3. 连 $BG$ 并延长，交已知圆于 $X$，则点 $X$ 即为所求（图 3.10）.

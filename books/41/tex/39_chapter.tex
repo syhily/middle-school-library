@@ -1,0 +1,153 @@
+\zxswsec{海伦公式}
+
+“三角形的三边分别为 $a$、$b$、$c$（图 2-35），三角形的面积公式为
+
+\[S_{\triangle}=\sqrt{s(s-a)(s-b)(s-c)},\]
+
+其中 $s=\dfrac{a+b+c}{2}$。”
+
+\zxswfig{0.36}{tikz/dig_p210_001}{图 2-35}
+
+海伦生活在约公元一世纪，是希腊亚历山大时期著名的数学家、测量学家和机械发明家，他有许多发明和大地测量的著作，以关于几何测量问题的数学著作而闻名。在《测量学》一书中，有根据三角形的三条边求三角形面积的公式，人们都把它叫做海伦公式，其实，阿基米得已经掌握了
+这个公式。下面来论述这公式的推导过程。
+
+在 $\triangle ABC$ 内作内切圆，圆心为 $O$，切点为 $D$、$E$、$F$（图 2-36），于是有
+
+\[
+\begin{aligned}
+BC\cdot OD & =2S_{\triangle BOC},\quad AC\cdot OE=2S_{\triangle AOC},\\AB\cdot OF & =2S_{\triangle AOB}.
+\end{aligned}
+\]
+
+$\because\ OD=OE=OF,$
+
+$\therefore$
+
+\[\begin{aligned}
+& BC\cdot OD+AC\cdot OE+AB\cdot OF\\
+&\quad=(BC+AC+AB)\cdot OD\\
+&\quad=(a+b+c)\cdot OD\\
+&\quad=2S_{\triangle ABC}.
+\end{aligned}\]
+
+\[\begin{aligned}
+S_{\triangle ABC}&=\frac{a+b+c}{2}\cdot OD\\
+&=s\cdot OD.
+\end{aligned}\tag{\text{①}}\]
+
+\zxswfig{0.48}{tikz/dig_p211_001}{图 2-36}
+
+（以下 $\triangle ABC$ 简记为 $\triangle$）
+
+延长 $CB$ 到 $H$，取 $BH=AF$，则
+
+\[\begin{aligned}
+CH&=CD+DB+BH\\
+&=CD+DB+AF=\frac{a+b+c}{2}=s.
+\end{aligned}\]
+
+代入①式，得 $S_{\triangle}=CH\cdot OD$，$\therefore\ S_{\triangle}^{2}=CH^{2}\cdot OD^{2}$。
+
+下面他通过作图继续推导：
+
+作 $OL\perp OC$ 交 $BC$ 于 $K$，作 $BL\perp BC$ 交 $OL$ 于 $L$，连结 $CL$。
+
+由于 $\angle COL$、$\angle CBL$ 都是直角，可推出四边形 $COBL$ 内接于一个圆，于是得到
+
+\[\angle COB+\angle CLB=180^\circ.\]
+
+又 $AO$、$BO$、$CO$ 分别是 $\angle EOF$、$\angle DOF$、$\angle DOE$ 的角平分线，即
+
+\[
+\begin{aligned}
+\angle AOF & =\angle AOE,\\\angle COE & =\angle COD,\\\angle DOB & =\angle FOB.
+\end{aligned}
+\]
+
+于是 $\angle AOF+\angle COD+\angle DOB=180^\circ$，从而 $\angle AOF+\angle COB=180^\circ$。
+
+因为上面证得 $\angle COB+\angle CLB=180^\circ$，$\therefore\ \angle AOF=\angle CLB$，$\therefore\ \triangle AOF\backsim\triangle CLB$，
+
+\[\frac{BC}{BL}=\frac{AF}{FO}=\frac{BH}{OD}.\]
+
+由更比定理，得
+
+\[\frac{BC}{BH}=\frac{BL}{OD}=\frac{BK}{DK},\]
+
+由合比定理，得
+
+\[\frac{BC+BH}{BH}=\frac{BK+DK}{DK},\]
+
+即
+
+\[\frac{CH}{BH}=\frac{BD}{DK}.\]
+
+又
+
+\[\frac{CH\cdot CH}{CH\cdot BH}=\frac{BD\cdot OD}{OD\cdot DK},\]
+
+即
+
+\[\frac{CH^{2}}{CH\cdot BH}=\frac{BD\cdot OD}{OD^{2}},\]
+
+\[\begin{aligned}
+\therefore\ S_{\triangle}^{2}&=CH^{2}\cdot OD^{2}\\
+&=CH\cdot BH\cdot BD\cdot OD\\
+&=s(s-a)(s-b)(s-c).
+\end{aligned}\]
+
+于是，得海伦公式
+
+\[S_{\triangle}=\sqrt{s(s-a)(s-b)(s-c)}.\]
+
+中国的秦九韶（生活于十三世纪前中期），在他的著名著作《数书九章》中也提到一个已知三边 $a$、$b$、$c$，求三角形面积的公式：
+
+\[S_{\triangle}=\sqrt{\frac{1}{4}\left[a^{2}b^{2}-\left(\frac{a^{2}+b^{2}-c^{2}}{2}\right)^{2}\right]}.\]
+
+虽然秦九韶在《数书九章》中对这公式没有写出推导过程，但应用勾股定理来推导是非常简洁的，并且具有中国特色。
+
+如图 2-37 所示，
+
+\zxswfig{0.28}{tikz/dig_p214_001}{图 2-37}
+
+\[S_{\triangle}=\frac{1}{2}ah.\]
+
+\[S_{\triangle}^{2}=\frac{1}{4}a^{2}h^{2}=\frac{1}{4}a^{2}(b^{2}-p^{2}),\]
+
+\[\begin{aligned}
+q^{2}&=c^{2}-h^{2}=c^{2}-(b^{2}-p^{2})\\
+&=c^{2}-b^{2}+p^{2}.
+\end{aligned}\tag{1}\]
+
+如图 2-38 所示\footnote{此图图注原书误印为“图 2-35”。}，
+
+\zxswfig{0.34}{tikz/dig_p214_002}{图 2-38}
+
+\[q^{2}=p^{2}+a^{2}-2ap.\tag{2}\]
+
+由（1）、（2）消去 $q^{2}$，得
+
+\[2ap=a^{2}+b^{2}-c^{2},\]
+
+\[p=\frac{a^{2}+b^{2}-c^{2}}{2a}.\]
+
+代入 $S_{\triangle}^{2}=\dfrac{1}{4}a^{2}(b^{2}-p^{2})$ 中，得
+
+\[S_{\triangle}^{2}=\frac{1}{4}\left[a^{2}b^{2}-\left(\frac{a^{2}+b^{2}-c^{2}}{2}\right)^{2}\right],\]
+
+\[\therefore\ S_{\triangle}=\sqrt{\frac{1}{4}\left[a^{2}b^{2}-\left(\frac{a^{2}+b^{2}-c^{2}}{2}\right)^{2}\right]}.\]
+
+对这公式进行适当变形便得海伦公式：
+
+\[\begin{aligned}
+S_{\triangle}&=\sqrt{\frac{1}{4}\left[a^{2}b^{2}-\left(\frac{a^{2}+b^{2}-c^{2}}{2}\right)^{2}\right]}\\
+&=\sqrt{\frac{4a^{2}b^{2}-(a^{2}+b^{2}-c^{2})^{2}}{16}}\\
+&=\sqrt{\frac{(2ab-a^{2}-b^{2}+c^{2})(2ab+a^{2}+b^{2}-c^{2})}{16}}\\
+&=\sqrt{\frac{[c^{2}-(a-b)^{2}][(a+b)^{2}-c^{2}]}{16}}\\
+&=\sqrt{\frac{(c-a+b)(c+a-b)(a+b-c)(a+b+c)}{16}}\\
+&=\sqrt{s(s-a)(s-b)(s-c)},
+\end{aligned}\]
+
+其中 $s=\dfrac{a+b+c}{2}$。
+
+由此可见，秦九韶推导的公式与海伦公式是等价的。

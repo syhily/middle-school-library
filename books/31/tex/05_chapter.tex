@@ -1,0 +1,221 @@
+\zxswsec{五、有关正三角形的证明题}
+
+用单位根来解几何题，特别是用来证某些有关正三角形的题目，显得很有成效。
+
+先介绍用复数解几何题的某些一般法则。
+
+熟知复数 $z=x+yi$ 可以直观地用平面上的点来表示，表示方法是在平面上引进直角坐标系，并且横轴上的单位仍取为实数单位，纵轴上的单位取为虚数单位。这时，平面上直角坐标为 $(x,y)$ 的点 $Z$ 就表示复数 $z=x+yi$（图 3）。当采取这种解释时，横轴叫做实轴，纵轴叫做虚轴，整个平面叫做复平面。为了方便，复平面上的点可记为 $Z(z)$，$A(a)$ 等，这些记号的意思是 $Z$ 是复平面上表示复数 $z$ 的点，$A$ 是复平面上表示复数 $a$ 的点，等等。在不致引起混淆时，甚至干脆把复数 $z$ 与表示它的点当成一回事。在这种表示下，点 $z$ 关于 $x$ 轴的对称点是点 $\bar{z}$，点 $z$ 关于 $O$ 的中心对称点是点 $-z$，等等（图 3）。
+
+\zxswfigpair{tikz/dig_p035_001}{图 3}{tikz/dig_p035_002}{图 4}
+
+在普通坐标平面上，若设 $x$ 轴是极轴，原点 $O$ 是极点，则直角坐标为 $(x,y)$ 的点也可用极坐标表示成 $(r,\theta)$，这时的极半径 $r$，恰好就是点 $z=x+yi$ 的模，而极角 $\theta$ 则等于复数 $z$ 的幅角，也就是说，$z$ 可写成三角函数表达式
+\[ z=r(\cos\theta+i\cos\theta)\footnotemark. \]
+\footnotetext{校订注：上式中第二个“$\cos\theta$”系原书误植，应为“$\sin\theta$”，即 $z=r(\cos\theta+i\sin\theta)$。}
+
+从 $A(a)$ 指向 $B(b)$ 的线段叫做有向线段 $AB$（图 4）。复数 $b-a$ 的模 $|b-a|$ 等于线段 $AB$ 的长度，而 $b-a$ 的幅角等于从实轴正方向旋转到 $AB$ 方向所经过的角度。
+
+由此立刻得到
+
+法则 1\quad 设 $a$，$b$ 为不相等的复数，$\lambda$ 为实数，并且
+\[ p=\frac{a+\lambda b}{1+\lambda}, \tag{1} \]
+则 $P(p)$ 在点 $A(a)$ 和 $B(b)$ 决定的直线上，而且当 $\lambda>0$ 时 $AP$ 与 $PB$ 同向且 $\dfrac{AP}{PB}=\lambda$，当 $\lambda<0$ 时 $AP$ 与 $PB$ 反向且 $\dfrac{AP}{PB}=|\lambda|$。特别，线段 $AB$ 的中点 $M(m)$ 由下式决定：
+\[ m=\frac{1}{2}(a+b). \tag{2} \]
+证明时只需注意 (1) 式等价于 $\dfrac{p-a}{b-p}=\lambda$（图 5）。
+
+法则 2\quad 如果点 $A(a)$，$B(b)$，$C(c)$ 满足
+\[ \frac{a-c}{c-b}=r(\cos\theta+i\sin\theta), \tag{3} \]
+
+\zxswfig{0.62}{tikz/dig_p036_001}{图 5}
+那末线段 $CA$ 与 $BC$ 长度之比为 $r$，且 $\angle BCA$ 的补角等于 $\theta$：
+\[ \frac{CA}{BC}=r,\quad \angle BCA=\pi-\theta. \]
+而且反过来也对（参考图 6）。
+
+\zxswfigpair{tikz/dig_p037_001}{图 6}{tikz/dig_p037_002}{图 7}
+
+法则 3\quad 若三点 $A(a)$，$B(b)$ 和 $C(c)$ 满足关系式
+\[ a+\omega b+\omega^{2}c=0, \tag{4} \]
+则 $\triangle ABC$ 是正三角形，并且沿三角形周界按 $ABC$ 方向是逆时针的。反过来，若 $\triangle ABC$ 是正三角形，并且 $ABC$ 方向是逆时针的，则 (4) 式成立。
+
+\textbf{证}\quad 如图 7，若 $\triangle ABC$ 是逆时针走向的正三角形，则
+\[ \frac{CA}{BC}=1, \]
+\[ \angle BCA=\frac{\pi}{3}=\pi-\frac{2\pi}{3}. \]
+因而由法则 2，应有
+\[ \frac{a-c}{c-b}=\cos\frac{2\pi}{3}+i\sin\frac{2\pi}{3}=\omega, \]
+所以
+\[ a-c=\omega(c-b),\quad a+\omega b-c(1+\omega)=0. \]
+而 $1+\omega+\omega^{2}=0$，所以推出 (4) 式，即
+\[ a+\omega b+\omega^{2}c=0. \]
+上列各步都是可逆的，因而从 (4) 式也能推出三角形 $ABC$ 是逆时针走向的正三角形，证完。
+
+[例 1] 在复平面上已知点 $B(1)$，$C(2+i)$。求以 $BC$ 为一边的正三角形的第三个顶点。
+
+\textbf{解}\quad 本题 $b=1$，$c=2+i$。设点 $A(a)$ 使 $ABC$ 为逆时针走向的正三角形，则由 (4) 式有
+\[
+\begin{aligned}
+a&=-\omega b-\omega^{2}c=-\left(-\frac{1}{2}+i\frac{\sqrt{3}}{2}\right)\cdot 1 \\
+&\quad -\left(-\frac{1}{2}-i\frac{\sqrt{3}}{2}\right)(2+i)
+=\frac{3-\sqrt{3}}{2}+\frac{1+\sqrt{3}}{2}i.
+\end{aligned}
+\]
+又设点 $D(d)$ 使 $\triangle DCB$ 为逆时针走向的正三角形，则
+\[
+\begin{aligned}
+d&=-\omega c-\omega^{2}b \\
+&=-\left(-\frac{1}{2}+i\frac{\sqrt{3}}{2}\right)(2+i)
+-\left(-\frac{1}{2}-i\frac{\sqrt{3}}{2}\right)\cdot 1 \\
+&=\frac{3+\sqrt{3}}{2}+\frac{1-\sqrt{3}}{2}i.
+\end{aligned}
+\]
+
+\zxswfigpair{tikz/dig_p038_002}{图 8}{tikz/dig_p038_001}{图 9}
+
+[例 2] 如图 9，在三角形 $ABC$ 的三边上向形外作正三角形 $BCA'$，$CAB'$，$ABC'$。设 $A_{0}$，$B_{0}$，$C_{0}$ 分别是线段 $AA'$，$BB'$，$CC'$ 的中点，求证 $\triangle A_{0}B_{0}C$，$\triangle B_{0}C_{0}A$ 和 $\triangle C_{0}A_{0}B$ 都是正三角形。
+
+\textbf{证}\quad 由于 $BCA'$，$CAB'$，$ABC'$ 都是具有相同走向的正三角形（图中为逆时针走向），所以由法则 3，与它们的顶点对应的复数满足关系式
+\begin{align}
+b+\omega c+\omega^{2}a'&=0, \tag{1} \\
+c+\omega a+\omega^{2}b'&=0, \tag{2} \\
+a+\omega b+\omega^{2}c'&=0. \tag{3}
+\end{align}
+将 (3) 式乘以 $\omega^{2}$，并利用 $\omega^{3}=1$，得到
+\[ b+\omega c'+\omega^{2}a=0. \tag{4} \]
+将 (1) 式与 (4) 式相加，然后除以 2，得到
+\[ b+\omega\cdot\frac{c+c'}{2}+\omega^{2}\cdot\frac{a+a'}{2}=0. \tag{5} \]
+又因为 $A_{0}$，$B_{0}$，$C_{0}$ 分别是 $AA'$，$BB'$ 和 $CC'$ 的中点，所以由法则 2，得到
+\[ a_{0}=\frac{a+a'}{2},\quad b_{0}=\frac{b+b'}{2},\quad c_{0}=\frac{c+c'}{2}. \]
+所以 (5) 式化为
+\[ b+\omega c_{0}+\omega^{2}a_{0}=0, \]
+即 $\triangle C_{0}A_{0}B$ 是正三角形。同理 $\triangle A_{0}B_{0}C$，$\triangle B_{0}C_{0}A$ 都是正三角形。
+
+本例图形线条很多，如果从几何上考虑，觉得很难下手。但是利用单位根来解就很简便，只要做一些运算，求出三角形三个顶点所对应的复数，然后验证它们确实满足法则 3 中的等式就行了。
+
+[例 3] 如图 10，在 $\triangle ABC$ 的三边上向形外作正三角形 $BCA_{1}$，$CAB_{1}$，$ABC_{1}$。设这三个正三角形的中心分别为 $A_{0}$，$B_{0}$，$C_{0}$，又设线段 $AA_{0}$，$BB_{0}$，$CC_{0}$ 的中点分别是 $A'$，$B'$，$C'$。求证 $\triangle A_{0}B_{0}C_{0}$ 和 $\triangle A'B'C'$ 都是正三角形。
+
+\zxswfig{0.45}{tikz/dig_p040_001}{图 10}
+
+\textbf{证}\quad 由法则 2 容易证明，正三角形的中心所对应的复数，等于三个顶点对应复数的算术平均值。因而有
+\[ a_{0}=\frac{b+c+a_{1}}{3},\quad b_{0}=\frac{c+a+b_{1}}{3},\quad c_{0}=\frac{a+b+c_{1}}{3}. \]
+所以
+\[
+\begin{aligned}
+&3(a_{0}+\omega c_{0}+\omega^{2}b_{0}) \\
+&\quad =b+c+a_{1}+\omega(a+b+c_{1})+\omega^{2}(c+a+b_{1}) \\
+&\quad =(a_{1}+\omega b+\omega^{2}c)+(b+\omega c_{1}+\omega^{2}a)+(c+\omega a+\omega^{2}b_{1}).
+\end{aligned}
+\]
+但因 $\triangle A_{1}BC$，$\triangle BC_{1}A$ 和 $\triangle CAB_{1}$ 都是具有相同走向的正三角形，所以
+\begin{align}
+a_{1}+\omega b+\omega^{2}c&=0, \tag{1} \\
+b+\omega c_{1}+\omega^{2}a&=0, \tag{2} \\
+c+\omega a+\omega^{2}b_{1}&=0. \tag{3}
+\end{align}
+由此推出
+\[ a_{0}+\omega c_{0}+\omega^{2}b_{0}=0, \]
+所以 $\triangle A_{0}C_{0}B_{0}$ 是正三角形。
+
+进而，由于 $A'$，$B'$，$C'$ 分别是 $AA_{0}$，$BB_{0}$ 和 $CC_{0}$ 的中点，得到
+\[
+a'=\frac{1}{2}\left[a+\frac{1}{3}(b+c+a_{1})\right]=\frac{1}{6}(3a+b+c+a_{1}).
+\]
+利用 (1) 式消去 $a_{1}$，得到
+\[ a'=\frac{1}{6}(3a+b+c-\omega b-\omega^{2}c). \]
+类似地可得
+\[
+\begin{aligned}
+b'&=\frac{1}{6}(3b+c+a-\omega c-\omega^{2}a), \\
+c'&=\frac{1}{6}(3c+a+b-\omega a-\omega^{2}b).
+\end{aligned}
+\]
+因而
+\[
+\begin{aligned}
+6(a'+\omega b'+\omega^{2}c')&=3a+b+c-\omega b-\omega^{2}c+\omega(3b+c+a) \\
+&\quad -\omega^{2}c-a+\omega^{2}(3c+a+b)-a-\omega b \\
+&=(a+b+c)(1+\omega+\omega^{2})=0.
+\end{aligned}
+\]
+所以 $\triangle A'B'C'$ 也是正三角形，证完。
+
+[例 4] 已知圆内接六边形 $ABCDEF$ 的边满足关系
+\[ AB=CD=EF=r, \]
+$r$ 为圆半径，又设 $G$，$H$，$K$ 分别是边 $BC$，$DE$，$FA$ 的中点，求证 $\triangle GHK$ 是正三角形。
+
+\zxswfig{0.42}{tikz/dig_p041_001}{图 11}
+
+本题是 1979 年扬州地区数学竞赛的一条试题（原匈牙利数学竞赛题），这里介绍两种解法。
+
+\textbf{证法 1}\quad 本题结论显然与圆半径 $r$ 的大小无关，为叙述简单起见，不妨令 $r=1$。因而可将已知圆取成复平面上的单位圆，并且使 $A$ 点对应于复数 1。从条件 $AB=CD=EF=r$，得到
+\[ \angle AOB=\angle COD=\angle EOF=\frac{\pi}{3}. \]
+不妨假定顶点 $A$，$B$，$C$，$D$，$E$，$F$ 在圆周上是按逆时针顺序排列的，设 $C$ 点和 $E$ 点对应的复数是
+\[ c=\cos\alpha+i\sin\alpha,\quad e=\cos\beta+i\sin\beta, \]
+则点 $B$，$D$，$F$ 对应的复数为
+\[ b=\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}=-\omega^{2},\quad d=-c\omega^{2},\quad f=-e\omega^{2}. \]
+因而中点 $G(g)$，$H(h)$，$K(k)$ 由下列等式决定：
+\[
+\begin{aligned}
+2g&=b+c=-\omega^{2}+c, \\
+2h&=d+e=-c\omega^{2}+e, \\
+2k&=f+1=1-e\omega^{2}.
+\end{aligned}
+\]
+由此算出
+\[
+\begin{aligned}
+2k\omega&=\omega-e\omega^{2}\cdot\omega=\omega-e, \\
+2g\omega^{2}&=(-\omega^{2}+c)\omega^{2}=-\omega+c\omega^{2}.
+\end{aligned}
+\]
+利用这些表达式，立刻得到
+\[ 2h+2k\omega+2g\omega^{2}=(-c\omega^{2}+e)+(\omega-e)+(-\omega+c\omega^{2})=0. \]
+即 $h+\omega k+\omega^{2}g=0$，因而证得 $\triangle HKG$ 是正三角形。
+
+\textbf{证法 2}\quad 仍设圆半径为 1。将圆心 $O$ 与点 $A$，$B$，$C$，$D$，$E$，$F$，$G$，$H$，$K$ 分别相连（图 12），则 $\triangle OAB$ 为正三角形，因而 $\angle AOB=\dfrac{\pi}{3}$。又记 $\angle OBC=\alpha$，$\angle ODE=\beta$，$\angle OFA=\gamma$，则 $\angle OAF=\angle OFA=\gamma$。
+
+\zxswfig{0.45}{tikz/dig_p042_001}{图 12}
+
+又因 $G$ 是 $BC$ 的中点，$K$ 是 $FA$ 的中点，得到
+\[ \angle BOG=\frac{\pi}{2}-\alpha,\quad \angle AOK=\frac{\pi}{2}-\gamma. \]
+所以
+\[
+\begin{aligned}
+\angle KOG&=\angle KOA+\angle AOB+\angle BOG \\
+&=\frac{\pi}{2}-\alpha+\frac{\pi}{3}+\frac{\pi}{2}-\gamma=\frac{4}{3}\pi-(\alpha+\gamma).
+\end{aligned}
+\]
+另一方面，计算六边形 $ABCDEF$ 的内角和，得到
+\[ 2(\alpha+\beta+\gamma)+\frac{\pi}{3}\cdot 6=(6-2)\pi, \]
+因而
+\[ \alpha+\beta+\gamma=\pi, \tag{1} \]
+代入 $\angle KOG$ 的表达式，得
+\[ \angle KOG=\beta+\frac{\pi}{3}. \tag{2} \]
+又从直角三角形 $OBG$ 得到
+\[ OG=OB\cdot\sin\alpha=\sin\alpha. \]
+从直角三角形 $OAK$ 得到
+\[ OK=OA\cdot\sin\gamma=\sin\gamma. \]
+在 $\triangle OGK$ 中，根据两边 $OG$，$OK$ 及其夹角，利用余弦定律计算第三边，得到
+\[ GK^{2}=\sin^{2}\alpha+\sin^{2}\gamma-2\sin\alpha\sin\gamma\cos\left(\beta+\frac{\pi}{3}\right). \tag{3} \]
+类似地得到
+\[ GH^{2}=\sin^{2}\alpha+\sin^{2}\beta-2\sin\alpha\sin\beta\cos\left(\gamma+\frac{\pi}{3}\right). \tag{4} \]
+又从 (1) 式得
+\[ \sin\alpha=\sin(\pi-\beta-\gamma)=\sin(\beta+\gamma). \tag{5} \]
+将 (4) 式和 (3) 式相减，并利用 (5) 式，得
+\[
+\begin{aligned}
+&GH^{2}-GK^{2} \\
+&\quad =\sin^{2}\beta-\sin^{2}\gamma-2\sin\alpha\left[\sin\beta\cos\left(\gamma+\frac{\pi}{3}\right)-\sin\gamma\cos\left(\beta+\frac{\pi}{3}\right)\right] \\
+&\quad =(\sin^{2}\beta-\sin^{2}\gamma)-\sin\alpha\left[\sin\left(\beta+\gamma+\frac{\pi}{3}\right)+\sin\left(\beta-\gamma-\frac{\pi}{3}\right)\right. \\
+&\qquad \left.-\sin\left(\gamma+\beta+\frac{\pi}{3}\right)-\sin\left(\gamma-\beta-\frac{\pi}{3}\right)\right] \\
+&\quad =(\sin^{2}\beta-\sin^{2}\gamma)-\sin\alpha\cdot 2\cos\left(-\frac{\pi}{3}\right)\sin(\beta-\gamma) \\
+&\quad =\sin(\beta+\gamma)\sin(\beta-\gamma)-\sin(\beta+\gamma)\cdot 2\cdot\frac{1}{2}\cdot\sin(\beta-\gamma) \\
+&\quad =0\footnotemark.
+\end{aligned}
+\]
+\footnotetext{这里利用了 $\sin^{2}\beta-\sin^{2}\gamma=\sin(\beta+\gamma)\sin(\beta-\gamma)$ 这个三角恒等式，不熟悉此恒等式者可试行推导。}
+
+所以得到 $GH=GK$。
+
+同理可证 $GH=HK$，因而
+\[ GH=GK=HK, \]
+所以三角形 $GHK$ 是正三角形，证完。
+
+下面我们还要利用法则 3 来讨论一个很别致的几何定理。由于问题比较复杂，我们另列一节专门讨论这个定理。

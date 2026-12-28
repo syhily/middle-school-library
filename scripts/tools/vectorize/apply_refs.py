@@ -18,7 +18,7 @@ import common
 def remaining_raster_refs(bid):
     tdir = common.ROOT / "books" / bid / "tex"
     cnt = 0
-    for fp in tdir.glob("part_*.tex"):
+    for fp in common.source_files(tdir.parent):
         t = fp.read_text(encoding="utf-8")
         t = "\n".join("" if l.lstrip().startswith("%") else l.split("%")[0] for l in t.splitlines())
         for slot in common.iter_figure_slots(t):

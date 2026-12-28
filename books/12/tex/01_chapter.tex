@@ -1,0 +1,287 @@
+\zxswsec{一、证明不等式的意义和依据}
+
+我们知道，用不等号“$>$”或者“$<$”（包括“$\geqslant$”或“$\leqslant$”）连接两个代数式（或其它解析式）所成的式子叫做不等式。通常根据不等式对其字母成立的范围，分为以下几种：
+
+绝对不等式：如不等式 $x^{3}+1>0$、$x+5>x+3$、$(a-b)^{2}\geqslant 0$ 等，不论取什么数值代替不等式中的字母，它都能成立，叫绝对不等式。
+
+条件不等式：如不等式 $a+1<0$、$3x\geqslant 6$ 等，只能用某些范围内的数值代替不等式中的字母，它才能成立，叫条件不等式。
+
+矛盾不等式：如不等式 $x^{2}+1<x^{2}$、$5<3$，不论用什么数值代替不等式中的字母，它都不能成立，叫矛盾不等式。
+
+对于条件不等式的研究，通常是求不等式的解。对于绝对不等式的研究，通常是证明这个不等式成立，也就是要证明给出的不等式对于式中字母的一切允许值一定成立，或是论证所给出的不等式在某些给定的条件下成立，这就是所谓“证明不等式”。
+
+证明不等式和解不等式是有区别的。在解不等式的过程中，每次对不等式进行变形都要注意变形前后的同解问题，它的着眼点是求出能使不等式成立的变量的取值范围。而证明不等式，只要设法从已知条件出发推证出所需的结果，不必考虑不等式变形前后的同解关系。但所证得的结论需对变量所取的一切允许值（或题设取值范围）都要成立，它的着眼点在于确认不等式的正确性。因此证明不等式和解不等式对于性质的用法和变形的方法不尽相同。例如，已知 $x>3$、$y>2$，在证明不等式时，可将同向不等式相加，得出 $x+y>5$，这个不等式显然是成立的。但从解不等式的意义上考虑，$x+y>5$ 却和不等式组 $\begin{cases} x>3, \\ y>2 \end{cases}$ 不同解。例如，当 $x=6$、$y=1$ 时，$x+y>5$ 成立，而不等式组 $\begin{cases} x>3, \\ y>2 \end{cases}$ 不能成立。又如，已知 $x-1>0$，求证 $x>0$ 是可以证得的：由 $x-1>0$，得 $x>1$，再由 $1>0$ 可得 $x>0$。然而不等式 $x-1>0$ 的解却是 $x>1$，显然不是 $x>0$。
+
+当然，证明不等式和解不等式也有互相联系的地方，例如解不等式时所进行的各种变形都适用于证明不等式；解不等式、证明不等式都是以不等式的性质为依据的。有时证明不等式还要利用解不等式的方法，例如，解得不等式的解集是一切实数，从而可证得该不等式是正确的绝对不等式；相反地，解不等式，有时也会利用一些重要的绝对不等式为依据。
+
+下面来讲讲证明不等式的依据有哪些。
+
+\zxswsub{1\quad 实数的有序性和不等式的基本性质}
+
+实数集是个有序集合，实数的大小比较规定：
+
+（i）对于任意两个实数 $\alpha$、$\beta$，下列三个关系中有一个，而且只有一个成立：
+\[
+\alpha>\beta,\quad \alpha=\beta,\quad \alpha<\beta.
+\]
+
+（ii）对于任意三个实数 $\alpha$、$\beta$、$\gamma$，若 $\alpha<\beta$，且 $\beta<\gamma$，则 $\alpha<\gamma$。
+
+又根据实数算术运算的定义，可以得出：
+
+（i）对于实数 $\alpha$、$\beta$，若 $\alpha>0$ 且 $\beta>0$，则 $\alpha+\beta>0$；
+
+（ii）对于实数 $\alpha$、$\beta$，若 $\alpha>0$ 且 $\beta>0$，则 $\alpha\cdot\beta>0$。
+
+在不等量关系的研究中，还用到若干由上述实数的有序性推得的性质，习惯上称它们为不等式的基本性质，现归纳为下面三类：
+
+（i）不等关系的基本特性：
+\[
+a-b\zxswcases{$>0$\\$=0$\\$<0$}\quad \Leftrightarrow \quad a\zxswcases{$>b$\\$=b$\\$<b$}
+\]
+
+（ii）对一个不等式进行变形的性质有：
+
+$1^{\circ}\quad a>b \Rightarrow b<a$
+
+$2^{\circ}\quad a>b \Rightarrow a+c>b+c$
+
+$3^{\circ}\quad a>b,\ c>0 \Rightarrow ac>bc$
+
+$\phantom{3^{\circ}}\quad a>b,\ c<0 \Rightarrow ac<bc$
+
+$4^{\circ}\quad a>b$，且 $a$、$b$ 同号 $\Rightarrow \dfrac{1}{a}<\dfrac{1}{b}$
+
+$5^{\circ}\quad a>b>0 \Rightarrow a^{n}>b^{n}$、$\sqrt[n]{a}>\sqrt[n]{b}$（$n$ 为正整数）
+
+（iii）对两个（可推广到有限多个）不等式进行运算的关系有：
+
+$1^{\circ}\quad a>b,\ c>d \Rightarrow a+c>b+d$
+
+$2^{\circ}\quad a>b,\ c<d \Rightarrow a-c>b-d$
+
+$3^{\circ}\quad a>b>0,\ c>d>0 \Rightarrow ac>bd$
+
+$4^{\circ}\quad a>b>0,\ 0<c<d \Rightarrow \dfrac{a}{c}>\dfrac{b}{d}.$
+
+这些性质都可由实数的有序性和算术运算的性质或利用已证明的性质证得。这里以（ii）$4^{\circ}$ 为例证明之。
+
+\textbf{证明}\quad $\because$ $a$、$b$ 同号，$\therefore a\cdot b>0$。
+\[
+\because ab>0,\quad \therefore \frac{1}{ab}>0.
+\]
+对 $a>b$ 应用性质（ii）$3^{\circ}$，两边同乘以 $\dfrac{1}{ab}$，得
+\[
+\frac{a}{ab}>\frac{b}{ab},\quad \text{即}\quad \frac{1}{b}>\frac{1}{a},
+\]
+\[
+\therefore\quad \frac{1}{a}<\frac{1}{b}.
+\]
+
+\zxswsub{2\quad 实数绝对值的性质和含有绝对值的不等式}
+
+实数绝对值的定义：
+\[
+|x|=\zxswcases{$x,$ & $\text{当 } x>0 \text{ 时};$\\$0,$ & $\text{当 } x=0 \text{ 时};$\\$-x,$ & $\text{当 } x<0 \text{ 时}.$}
+\]
+（显然有 $|x|\geqslant 0$）
+
+它的几何意义是：在数轴上表示点 $x$ 和原点之间的距离。
+
+由此可得
+\[
+|x|>a\ (a>0)\Leftrightarrow x>a\quad \text{或}\quad x<-a,
+\]
+\[
+|x|<a\ (a>0)\Leftrightarrow -a<x<a.
+\]
+
+一般地，$|x-a|$ 表示数轴上点 $x$ 和点 $a$ 之间的距离，有
+\[
+|x-a|<\varepsilon\ (\varepsilon>0)\Leftrightarrow a-\varepsilon<x<a+\varepsilon,
+\]
+\[
+|x-a|>\varepsilon\ (\varepsilon>0)\Leftrightarrow x>a+\varepsilon\quad \text{或}\quad x<a-\varepsilon.
+\]
+
+上述这些等价关系为含有绝对值的不等式和不含绝对值的不等式互相转化提供了依据。以后在证明有关绝对值的不等式中常会用到这些关系式。
+
+[例 1]\quad 在直角坐标系中单位圆上有两点 $(x_{1},y_{1})$ 和 $(x_{2},y_{2})$。
+
+求证：$|x_{1}x_{2}+y_{1}y_{2}|\leqslant 1$。
+
+\textbf{证明}\quad 由于 $(x_{1},y_{1})$、$(x_{2},y_{2})$ 是单位圆上的两点（图 1），设
+\[
+\zxswcases{$x_{1}$ & $=\cos\theta_{1},$\\$y_{1}$ & $=\sin\theta_{1};$}
+\qquad
+\zxswcases{$x_{2}$ & $=\cos\theta_{2},$\\$y_{2}$ & $=\sin\theta_{2}.$}
+\]
+\[
+\therefore\quad x_{1}x_{2}+y_{1}y_{2}=\cos\theta_{1}\cos\theta_{2}+\sin\theta_{1}\sin\theta_{2}
+=\cos(\theta_{1}-\theta_{2}).
+\]
+\[
+\because\quad -1\leqslant\cos(\theta_{1}-\theta_{2})\leqslant 1,
+\]
+\[
+\therefore\quad -1\leqslant x_{1}x_{2}+y_{1}y_{2}\leqslant 1,
+\]
+即
+\[
+|x_{1}x_{2}+y_{1}y_{2}|\leqslant 1.
+\]
+
+\zxswfig{0.32}{tikz/dig_p010_001}{图 1}
+
+关于实数绝对值的运算还有一些重要性质：
+
+$1^{\circ}\quad |a|-|b|\leqslant |a+b|\leqslant |a|+|b|.$
+
+它的后半个式子可推广为
+\[
+|a_{1}+a_{2}+\cdots+a_{n}|\leqslant |a_{1}|+|a_{2}|+\cdots+|a_{n}|.
+\]
+
+$2^{\circ}\quad |a\cdot b|=|a|\cdot|b|$，
+\[
+\left|\frac{a}{b}\right|=\frac{|a|}{|b|}\quad (b\neq 0).
+\]
+
+$3^{\circ}\quad |a^{n}|=|a|^{n}$（$n$ 为正整数）。
+
+特别地，还有一个重要的关系式
+\[
+|a^{2}|=|a|^{2}=a^{2}.
+\]
+
+它们在证明含有绝对值的不等式时有较多的应用。
+
+[例 2]\quad 求证：
+\[
+|x-a|+|x-b|+|x-c|+|x+a+b+c|\geqslant 4|x|.
+\]
+
+\textbf{证明}
+\[
+\begin{aligned}
+&|x-a|+|x-b|+|x-c|+|x+a+b+c|\\
+\geqslant{}&|(x-a)+(x-b)+(x-c)\\
+&+(x+a+b+c)|=|4x|\\
+={}&4|x|.
+\end{aligned}
+\]
+
+\zxswsub{3\quad 实数平方非负的性质和最简的基本不等式}
+
+根据实数运算的定义，有
+\[
+(-x)\cdot(-y)=x\cdot y,\qquad 0\cdot x=0.
+\]
+
+由此可以推得实数平方非负的性质，即
+\[
+x^{2}\geqslant 0
+\]
+（$x$ 是一个任意的实数，等号当 $x=0$ 时成立）。
+
+\textbf{证明}\quad i）若 $x>0$，则 $x^{2}=x\cdot x>0$；
+
+ii）若 $x<0$，则 $x^{2}=x\cdot x=(-x)\cdot(-x)>0$；
+
+iii）若 $x=0$，则 $x^{2}=0^{2}=0\cdot 0=0$。
+
+从而，对任意实数 $x$，总有 $x^{2}\geqslant 0$。
+
+注意，复数就不具备这个性质。复数集合不是有序集合，复数之间不能建立大小比较关系，并且复数（为纯虚数时）的平方可以是负数。一般来说，不等式证明总是在实数范围内进行的，当然也可包括有关复数的模（仍为实数）的不等式证明问题。
+
+由实数的平方非负的性质，进一步可推得下列不等式：
+
+$1^{\circ}\quad a^{2}+b^{2}\geqslant 2ab$。（等号仅当 $a=b$ 时成立）
+
+$2^{\circ}\quad \dfrac{a+b}{2}\geqslant\sqrt{ab}$。（$a>0$、$b>0$，等号仅当 $a=b$ 时成立）
+
+$3^{\circ}\quad a+\dfrac{1}{a}\geqslant 2$。（$a>0$，当 $a=1$ 时等号成立）
+
+或 $\dfrac{b}{a}+\dfrac{a}{b}\geqslant 2$。（$a$、$b$ 同号，当 $a=b$ 时等号成立）
+
+\textbf{证明}\quad $1^{\circ}$ 由 $(a-b)^{2}\geqslant 0$ 展开即得。
+
+$2^{\circ}$ 由 $(\sqrt{a}-\sqrt{b})^{2}\geqslant 0$，得
+\[
+a-2\sqrt{ab}+b\geqslant 0,
+\]
+\[
+\therefore\quad a+b\geqslant 2\sqrt{ab},\quad \text{即}\quad \frac{a+b}{2}\geqslant\sqrt{ab}.
+\]
+
+$3^{\circ}$ 在 $2^{\circ}$ 中用 $a$、$\dfrac{1}{a}$ 代替 $a$、$b$ 即得。
+
+这里的不等式 $\dfrac{a+b}{2}\geqslant\sqrt{ab}$，说明两个正数的算术平均数大于或等于它们的几何平均数，通常把它称作“基本不等式”。这个不等式的几何意义如下（图 2）：
+
+\zxswfig{0.32}{tikz/dig_p013_001}{图 2}
+
+在半圆 $O$ 内，$AB$ 为直径，$C$ 是 $AB$ 上的任意一点，过 $C$ 作 $CD\perp AB$ 交半圆于 $D$。
+
+设 \zxswerrata{$AO=a$}{应为 $AC=a$；下式 $CD^{2}=AO\cdot BC$ 中的 $AO$ 亦为 $AC$ 之误}、$BC=b$，则
+\[
+AB=a+b,\qquad OD=\frac{a+b}{2}.
+\]
+
+由圆的性质知：
+\[
+CD^{2}=AO\cdot BC,\qquad \therefore\ CD=\sqrt{ab}.
+\]
+
+在直角三角形 $OCD$ 中，显然有 $OD>CD$，即
+\[
+\frac{a+b}{2}>\sqrt{ab}.
+\]
+
+当 $C$ 点和 $O$ 点重合，即 $a=b$ 时，$CD=OD$，即
+\[
+\frac{a+b}{2}=\sqrt{ab}.
+\]
+
+所以一般地有
+\[
+\frac{a+b}{2}\geqslant\sqrt{ab}.
+\]
+
+\zxswsub{练习题一}
+
+1. 试证：若 $n$ 为奇数，$a>b$、$a$、$b\in R$，则 $a^{n}>b^{n}$、$\sqrt[n]{a}>\sqrt[n]{b}$。
+
+2. 下列证法是否有错误？错在哪里？
+
+已知：$a$、$b$ 是正数，求证：$\sqrt{a}\geqslant\sqrt{b}$。
+
+证明：$\because \dfrac{a+b}{2}\geqslant\sqrt{ab}$，
+\[
+\therefore\ a+b\geqslant 2\sqrt{ab},\quad \text{即}\quad a-2\sqrt{ab}+b\geqslant 0,
+\]
+\[
+\therefore\ (\sqrt{a}-\sqrt{b})^{2}\geqslant 0.
+\]
+由此可得
+\[
+\sqrt{a}-\sqrt{b}\geqslant 0,\qquad \therefore\ \sqrt{a}\geqslant\sqrt{b}.
+\]
+
+3. 已知：$0<|x|<1$、$n\in N$。
+
+求证：$1-|x|\leqslant\sqrt[n]{1+x}\leqslant 1+|x|$。
+
+4. 已知：$2a^{2}+\dfrac{1}{8}c^{2}<\dfrac{\varepsilon}{2}$、$2b^{2}+\dfrac{1}{8}d^{2}<\dfrac{\varepsilon}{2}$。
+
+求证：$|ac+bd|<\varepsilon$。
+
+5. 已知：$a\geqslant -2$、$b=\sqrt{a+2}$、$c=\sqrt{b+2}$、$d=\sqrt{c+2}$。
+
+求证：$|d-2|<\dfrac{1}{8}|a-2|$。
+
+6. 如图，$PA$、$PB$ 与圆 $O$ 相切，$PD$ 过圆心 $O$。已知 \zxswerrata{$PO=a$}{应为 $PC=a$}、$PD=b$（$a\neq b$）。试用几何方法证明不等式
+\[
+\frac{a+b}{2}>\sqrt{ab}>\frac{2}{\dfrac{1}{a}+\dfrac{1}{b}}.
+\]
+
+\zxswfig{0.38}{tikz/dig_p015_001}{（第 6 题图）}

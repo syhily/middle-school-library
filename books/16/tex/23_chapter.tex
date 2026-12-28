@@ -1,0 +1,151 @@
+\zxswsec{3. 用递归方程求 $n$ 阶行列式的值}
+
+行列式 $D_n$，按行列式的某行或某列展开成较低阶的同类型的行列式，就得到一个递归方程
+\[
+D_n+p_1D_{n-1}+p_2D_{n-2}+\cdots+p_kD_{n-k}=f(n), \tag{1}
+\]
+其中 $D_i$ 是 $i$ 阶行列式的值，并且与 $n$ 阶行列式 $D_n$ 是同类型的。通过求解方程(1)，就得到 $D_n$ 的值。
+
+[例 7]\quad 求 $n$ 阶行列式
+\[
+D_n=
+\begin{vmatrix}
+\alpha+\beta & \alpha\beta & 0 & 0 & \cdots & \cdots & 0 \\
+1 & \alpha+\beta & \alpha\beta & 0 & \cdots & \cdots & 0 \\
+0 & 1 & \alpha+\beta & \alpha\beta & \cdots & \cdots & 0 \\
+& & \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & 0 & 0 & \cdots & 1 & \alpha+\beta
+\end{vmatrix}
+\]
+的值。
+
+解\quad 按第一列展开得
+\[
+\begin{aligned}
+D_n &= (\alpha+\beta)D_{n-1} \\
+&\quad -
+\begin{vmatrix}
+\alpha\beta & 0 & 0 & \cdots & \cdots & 0 \\
+1 & \alpha+\beta & \alpha\beta & \cdots & \cdots & 0 \\
+& \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & 0 & \cdots & 1 & \alpha+\beta
+\end{vmatrix} \\
+&= (\alpha+\beta)D_{n-1}-\alpha\beta D_{n-2}.
+\end{aligned}
+\]
+$\therefore$ 递归方程为
+\[
+D_n-(\alpha+\beta)D_{n-1}+\alpha\beta D_{n-2}=0.
+\]
+且初始条件为
+\[
+D_1=\alpha+\beta,\quad D_2=\alpha^2+\alpha\beta+\beta^2.
+\]
+$\because$ 递归方程的特征方程为
+\[
+x^2-(\alpha+\beta)x+\alpha\beta=0.
+\]
+\[
+\therefore\quad (x-\alpha)(x-\beta)=0,\quad x_1=\alpha,\quad x_2=\beta,
+\]
+\[
+\therefore\quad D_n=c_1\alpha^n+c_2\beta^n.
+\]
+由初始条件得
+\[
+\zxswcases{$c_1\alpha+c_2\beta$ & $= \alpha+\beta,$\\$c_1\alpha^2+c_2\beta^2$ & $= \alpha^2+\alpha\beta+\beta^2,$}
+\]
+\[
+c_1=\frac{\alpha}{\alpha-\beta},\quad c_2=\frac{-\beta}{\alpha-\beta}.
+\]
+因此行列式的值为
+\[
+D_n=\frac{1}{\alpha-\beta}\left[\alpha^{n+1}-\beta^{n+1}\right].
+\]
+
+[例 8]\quad 计算 $n$ 阶范达蒙行列式
+\[
+D_n=
+\begin{vmatrix}
+1 & x_1 & x_1^2 & \cdots & x_1^{n-1} \\
+1 & x_2 & x_2^2 & \cdots & x_2^{n-1} \\
+& \cdots & \cdots & \cdots & \\
+1 & x_n & x_n^2 & \cdots & x_n^{n-1}
+\end{vmatrix} \tag{1}
+\]
+的值。
+
+解\quad 若把 $D_n$ 看作以 $x_n$ 为未知量的一个多项式，那么当 $x_n=x_1$ 或 $x_n=x_2\cdots$ 或 $x_n=x_{n-1}$ 时，显然有 $D_n=0$，因此这个多项式 $D_n$ 一定能被 $(x_n-x_i)\ (i=1,2,\cdots,n-1)$ 整除。
+\begin{align*}
+\therefore\quad D_n &= Q(x_1,\ x_2,\ \cdots,\ x_{n-1},\ x_n) \\
+&\quad\cdot(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\end{align*}
+
+另外，对于 $D_n$，如果按最后一项展开，就得到一个关于 $x_n$ 的 $(n-1)$ 次多项式，且 $x_n^{n-1}$ 的系数是由 $x_1, x_2, \cdots, x_{n-1}$ 组成的范达蒙行列式 $D_{n-1}$。
+
+由(1)的右边知，若把它展开，则 $x_n^{n-1}$ 的系数为
+\[
+Q(x_1,\ x_2,\ \cdots,\ x_{n-1}),
+\]
+所以可以断定 $Q(x_1, x_2, \cdots, x_{n-1})=D_{n-1}$，且 $Q$ 与 $x_n$ 无关，因此从(1)得递归方程
+\[
+D_n=D_{n-1}(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\]
+这个方程我们可以用递推法得
+\begin{align*}
+D_n &= \prod_{1\leqslant j<i\leqslant n}(x_i-x_j) = (x_2-x_1)(x_3-x_1)(x_3-x_2) \\
+&\quad \cdots(x_n-x_1)(x_n-x_2)\cdots(x_n-x_{n-1}).
+\end{align*}
+若 $x_i\neq x_j\ (i\neq j)$，则 $Q_n\neq 0$。\footnote{原书此处 $Q_n$ 应为 $D_n$。}
+
+递归方程的应用很广，本书只举几类问题引起读者的兴趣和重视。目前计算机已被广泛地应用于生产实践和科学研究，递推关系式的建立对计算机编制程序和求解都带来很多方便，由于这类问题涉及许多其它的知识，这里就不一一地介绍了。
+
+\zxswsub{练习题五}
+
+1. 写出适合下列各数列的一个通项公式：
+
+(1) $2,\ 2,\ 8,\ 20,\ 38,\ 62,\ \cdots$
+
+(2) $7,\ 14,\ 19,\ 22,\ 23,\ 22,\ \cdots$
+
+(3) $1,\ 2,\ 29,\ 130,\ 377,\ 866,\ 1717,\ \cdots$
+
+(4) $3^2,\ 5^2,\ 9^2,\ 17^2,\ 33^2,\ \cdots$
+
+解下列应用题：(第 $2\sim 8$ 题)
+
+2. 考察在一个控制环境里的细菌繁殖问题。设 $a_n$ 表示第 $n$ 天里的细菌数目，若在第 $n$ 天细菌的增长率为 $a_n-2a_{n-1}$，如果已知增长率每天翻一番，求在 $a_0=1$ 时，$a_n$ 的值。
+
+3. 一个质点在水平方向上运动，每秒钟它走过的距离等于它前一秒钟走过的距离的两倍。设 $a_n$ 表示在第 $n$ 秒钟时质点的位置，若 $a_0=3, a_8=10$，求 $a_n$ 的表达式。
+
+4. 有一种细胞，每隔一小时死亡 $2$ 个，剩下的每个分别分裂成 $2$ 个，设最初有 $7$ 个细胞，$n$ 小时的个数为 $a_n$，求：
+
+(1) $a_n$ 与 $a_{n+1}$ 的关系；(2) $a_n$ 的表达式；(3) 几小时后细胞的个数超过 $1000$ 个。
+
+5. 走上 $n$ 级的阶梯可以一级一级地上，也可以两级两级地上，还可以按上面的两种方法结合着上。设按上面三种方式走上 $n$ 级阶梯的方法共有 $a_n$ 种，试求 $a_n$ 的表达式。
+
+6. 考虑一个 $1\times n$ 格棋盘，假定我们对棋盘的每个方格用红、蓝两种颜色着色，相邻两格不能着红色。令 $a_n$ 表示没有任何两个相邻的方格着红色的着色个数。试建立 $a_n$ 所满足的递归方程，并求出 $a_n$ 的表达式。
+
+7. 考虑一个 $1\times n$ 格棋盘，使用 $l$ 种颜色的全部或其中几种颜色将这棋盘着色，并且：一、相邻两格颜色要不同；二、相邻两格及两端的两格也要着成不同的颜色。并设一、二的着色方法数分别为 $a_n$ 与 $b_n$，$l\geqslant 3$。那么：
+
+(1) 求 $b_2$，且用 $l$、$n$ 表示 $a_n$；
+
+(2) 当 $n\geqslant 3$ 时，求 $b_n, b_{n-1}$ 与 $a_n$ 之间的关系；
+
+(3) 用 $l$、$n$ 表示 $b_n$。
+
+8. 计算 $n$ 阶行列式：
+\[
+D_n=
+\begin{vmatrix}
+5 & 3 & 0 & 0 & 0 & \cdots & 0 \\
+2 & 5 & 3 & 0 & 0 & \cdots & 0 \\
+0 & 2 & 5 & 3 & 0 & \cdots & 0 \\
+& & \cdots & \cdots & \cdots & \cdots & \\
+0 & 0 & & \cdots & \cdots & 2 & 5
+\end{vmatrix}.
+\]
+
+9. 设容器 $A$ 中盛有 $12\%$ 的盐水 $300$ 克，容器 $B$ 中盛有 $6\%$ 的盐水 $300$ 克。从 $A$、$B$ 两容器中分别取出 $100$ 克的盐水，将从 $A$ 中取出的盐水倒入 $B$ 中，将从 $B$ 中取出的倒入 $A$ 中，问此时 $A$、$B$ 两容器中的盐水浓度为多少？
+
+这样操作 $n$ 次后，$A$ 为含盐 $a_n\%$ 的盐水，$B$ 为含盐 $b_n\%$ 的盐水。(1) 求证：$a_n+b_n$ 是常量。(2) 求 $a_n$ 的通项公式。

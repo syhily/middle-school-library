@@ -1,0 +1,35 @@
+\zxswsec{94. 怎样画对数螺线}
+
+看了上面一节，如果让你搞橱窗设计，你一定跃跃欲试，想画一条对数螺线。但是你马上就会发现，如果根据曲线方程 $\rho = e^{m\theta}$ 直接去画它，要经过很复杂的计算，太不方便了，这里介绍一种简单的几何画法。
+
+如图 94.1，把圆 $O$ 的圆周分成 $n$ 等分，设分点顺次是 $A_1$、$A_2$、$A_3$、$\cdots$。在半径 $OA_1$ 上任取一点 $M_1$，作 $M_1 M_2 \perp OA_2$，垂足为 $M_2$；再作 $M_2 M_3 \perp OA_3$，垂足为 $M_3$；作 $M_3 M_4 \perp OA_4$，垂足为 $M_4$，等等。如此继续，得到一连串的点 $M_1$、$M_2$、$M_3$、$M_4$、$\cdots$，用光滑曲线把它们连接起来，就得到一条对数螺线。
+
+\zxswfig{0.36}{tikz/dig_p175_001}{图 94.1}
+
+现在证明上述作法的正确性。选取极坐标系，使 $O$ 为极点，极轴不妨就取为 $OA_1$。设点 $M_i$ 的极坐标为 $(\rho_i, \theta_i)$，$i = 1, 2, 3, \cdots$，并且记 $\alpha = \dfrac{2\pi}{n}$，那么由作法可得
+\[
+\theta_{i+1} = \theta_i - \alpha,\quad \rho_{i+1} = \rho_i\cos\alpha.
+\]
+记
+\[
+m = -\frac{\ln\cos\alpha}{\alpha},
+\]
+则有 $\cos\alpha = e^{-m\alpha}$，因而\footnote{校订注：下式左端 $\rho_{i+1}$ 前原书误多一负号；又下面 $\rho_3$ 一行中间指数中的 $\theta_1$ 应为 $\theta_2$。}
+\[
+-\rho_{i+1} = \rho_i e^{-m\alpha}.
+\]
+再设
+\[
+C = \rho_1 e^{-m\theta_1},
+\]
+就得到
+\[
+\begin{aligned}
+\rho_1 & = Ce^{m\theta_1},\\\rho_2 & = \rho_1 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_2},\\\rho_3 & = \rho_2 e^{-m\alpha} = Ce^{m(\theta_1 - \alpha)} = Ce^{m\theta_3},\\\cdots\cdots\cdots\cdots
+\end{aligned}
+\]
+因而这一连串的点 $M_1$、$M_2$、$M_3$、$\cdots$ 的坐标都满足方程
+\[
+\rho = Ce^{m\theta},
+\]
+所以这些点都在同一条对数螺线上。

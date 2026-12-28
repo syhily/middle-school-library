@@ -1,0 +1,34 @@
+\zxswsec{19. 直线运动和旋转运动的合成}
+
+在摆线和变幅摆线的定义中，$M$ 点的运动是由两种简单运动合成的：一个是圆心 $C$ 沿着 $l$ 的一条平行线作直线运动，另一个是线段 $CM$ 绕 $C$ 点旋转。设直线运动的速度是 $u$，旋转的角速度是 $\omega$，那么由于动圆 $C$ 沿定直线 $l$ 滚动时没有滑动，这里的 $u$ 和 $\omega$ 总是满足关系式 $u = \omega r$。
+
+在日常生活和工农业生产中，还容易看到很多物体，它们一面绕自己的旋转轴作旋转运动，一面又随着汽车、轮船、拖拉机、自行车等作直线运动。这些同时作旋转运动和直线运动的物体，促使我们考虑一个更复杂的轨迹问题：
+
+动点 $C$ 沿直线 $m$ 匀速运动，速度为 $u$，同时有一定长线段 $CM$ 绕 $C$ 点匀速旋转，角速度为 $\omega$，求 $M$ 的轨迹。
+
+注意，这个问题与摆线中 $M$ 点运动的区别在于直线运动的速度 $u$ 和旋转的角速度 $\omega$ 是互相独立的，并不一定满足 $u = \omega r$。通俗地讲，就是在试图形成摆线的过程中，圆 $C$ 与直线产生了滑动。
+
+\zxswfig{0.32}{tikz/dig_p038_001}{图 19.1}
+
+如图 19.1，选取定直线 $m$ 为 $x$ 轴，$C$ 点前进的方向为 $x$ 轴的正向，并且这样选择计算时间 $t$ 的起点：使当 $t = 0$ 时 $C$ 在原点 $O$，同时 $M$ 在 $y$ 轴的负半轴上的点 $A$ 处。记 $CM = a$。
+
+又设在时刻 $t$，向量 $\overrightarrow{OA}$ 运动到了图中 $\overrightarrow{CM}$ 的位置。这时 $OC = ut$，$\theta = \omega t$。设 $M$ 点的坐标为 $(x, y)$，则由 $\overrightarrow{OM} = \overrightarrow{OC} + \overrightarrow{CM}$ 及 $\alpha = \dfrac{3}{2}\pi - \theta$ 得
+\[
+\begin{aligned}
+(x, y) &= (ut, 0) + (CM\cos\alpha,\ CM\sin\alpha) \\
+&= (ut - a\sin\theta,\ -a\cos\theta).
+\end{aligned}
+\]
+记 $\dfrac{u}{\omega} = r$（注意，这里的 $r$ 不一定等于图 19.1 中的辅助圆的半径），则 $ut = \omega rt = r\theta$，于是 $M$ 点的坐标化为
+\[ x = r\theta - a\sin\theta,\quad y = -a\cos\theta. \]
+再把 $x$ 轴向下方平移 $r$（图 19.2），则点 $M$ 在新坐标系中的坐标 $(x', y')$ 为
+\[ x' = x,\quad y' = y + r, \]
+因而曲线方程化为
+\[
+\begin{aligned}
+x' & = r\theta - a\sin\theta,\\y' & = r - a\cos\theta.
+\end{aligned}
+\]
+从方程看出，所求的曲线仍为摆线或变幅摆线。式中 $r$ 是辅助量，定义为直线运动速度 $u$ 与旋转角速度 $\omega$ 之比。因而结论是：当 $a = \dfrac{u}{\omega}$ 时，轨迹是摆线；当 $a < \dfrac{u}{\omega}$ 时，轨迹是短幅摆线；当 $a > \dfrac{u}{\omega}$ 时，轨迹是长幅摆线。
+
+\zxswfig{0.3}{tikz/dig_p039_001}{图 19.2}

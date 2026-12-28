@@ -1,0 +1,198 @@
+\zxswsec{十、证明三点共线与三线共点}
+
+在平面几何中，关于三点共线的证明题常被认为是较难入手的，而运用面积关系证明这类问题，有一个明确的方向：只要证明以这三点为顶点所组成的三角形面积为 $0$ 就可以了。但这三点所组成三角形的面积有时不便于直接计算，不妨适当地选取另一点，用下面间接的方法达到目的。
+
+\textbf{[证题术 6]}\quad 要证 $P$ 点在线段 $BC$ 上，可在线段 $BC$ 外适当选取另一点 $A$，证明
+\[\triangle ABC = \triangle ABP + \triangle ACP\]
+或直接应用“张角关系”证明。
+
+下面，便是直接应用张角关系证明三点共线的一例。
+
+\textbf{[例 1]}\quad 设正三角形 $ABC$ 内接于 $\odot O$，点 $D$、$E$ 分别为 $\overset{\frown}{AB}$、$\overset{\frown}{AC}$ 的中点。在 $\overset{\frown}{BC}$ 上任取一点 $P$，连结 $PD$、$PE$ 分别交 $AB$、$AC$ 于 $F$、$G$。求证：$F$、$G$、$O$ 共线。（图 32）
+
+\zxswblockr{0.46}{tikz/dig_p055_001}{图 32}{\textbf{分析}\quad 要证明 $F$、$G$、$O$ 共线，根据张角关系，只须证明}\noindent
+\[\frac{\sin\angle FPG}{PO} = \frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF}\]
+就可以了。
+
+\textbf{证明}\quad 令 $\angle APO = \alpha$，$\odot O$ 的直径 $2PO = d$，那末
+\[\frac{\sin\angle FPG}{PO} = \frac{2\sin 60^{\circ}}{d} = \frac{\sqrt{3}}{d}.\]
+\[\begin{aligned}
+&\frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF}\\
+={}& \frac{\sin(30^{\circ}+\alpha)}{PG} + \frac{\sin(30^{\circ}-\alpha)}{PF}.
+\end{aligned}\tag{1}\]
+由 $P$ 点出发的三射线 $PA$、$PG$、$PC$，$A$、$G$、$C$ 共线，根据张角关系，得
+\[\frac{\sin 60^{\circ}}{PG} = \frac{\sin 30^{\circ}}{PC} + \frac{\sin 30^{\circ}}{PA}.\tag{2}\]
+利用直径与弦的关系，得
+\[PC = d\sin(30^{\circ}+\alpha),\quad PA = d\cos\alpha.\]
+代入 (2)，得
+\[\frac{1}{PG} = \frac{1}{2\sin 60^{\circ}}\left[\frac{1}{d\sin(30^{\circ}+\alpha)} + \frac{1}{d\cos\alpha}\right].\tag{3}\]
+同理，得
+\[\frac{1}{PF} = \frac{1}{2\sin 60^{\circ}}\left[\frac{1}{d\sin(30^{\circ}-\alpha)} + \frac{1}{d\cos\alpha}\right].\tag{4}\]
+把 (3)、(4) 代入 (1) 式，得
+\[\begin{aligned}
+&\frac{\sin(30^{\circ}+\alpha)}{PG} + \frac{\sin(30^{\circ}-\alpha)}{PF}\\
+={}& \frac{1}{2d\sin 60^{\circ}}\left[2 + \frac{\sin(30^{\circ}+\alpha)+\sin(30^{\circ}-\alpha)}{\cos\alpha}\right]\\
+={}& \frac{3}{2d\sin 60^{\circ}} = \frac{\sqrt{3}}{d},
+\end{aligned}\]
+所以
+\[\frac{\sin\angle FPG}{PO} = \frac{\sin\angle FPO}{PG} + \frac{\sin\angle GPO}{PF},\]
+因此 $F$、$G$、$O$ 三点共线。$\square$
+
+下面一例是 1959 年国际数学竞赛的一道题。常见的题解都是用解析几何方法来证的，这里我们提供一个不同的证法。
+
+\textbf{[例 2]}\quad 在线段 $AB$ 上取内分点 $M$，使 $AM \leqslant BM$。分别以 $MA$、$MB$ 为边，在 $AB$ 的同侧作正方形 $AMCD$ 和 $MBEF$。$\odot P$ 和 $\odot Q$ 分别是这两个正方形的外接圆，两圆交于 $M$、$N$。求证：$B$、$C$、$N$ 三点共线。（图 33）
+
+\zxswfig{0.46}{tikz/dig_p057_001}{图 33}
+\textbf{分析}\quad 要证明 $B$、$C$、$N$ 共线，只须证明
+\[\triangle MBC + \triangle MNC = \triangle MNB\]
+就可以了。
+
+\textbf{证明}\quad 设 $\odot P$、$\odot Q$ 的半径分别为 $r_1$、$r_2$，那末 $MC = \sqrt{2}r_1$，$MB = \sqrt{2}r_2$，显然有
+\[PM \perp MQ,\;\; MN \perp PQ,\;\; \angle PQM = \angle PMN.\]
+令 $\angle PQM = \angle PMN = \alpha$，由面积公式，得
+\[\begin{aligned}
+\triangle MNB &= \frac{1}{2}MN \cdot MB\sin\angle BMN\\
+&= \frac{1}{2} \cdot 2r_1\cos\alpha \cdot \sqrt{2}r_2\sin(90^{\circ}+45^{\circ}-\alpha)\\
+&= \sqrt{2}r_1r_2\cos\alpha\cos(45^{\circ}-\alpha);
+\end{aligned}\]
+\[\begin{aligned}
+\triangle MNC &= \frac{1}{2}MN \cdot MC\sin\angle CMN\\
+&= \frac{1}{2} \cdot 2r_2\sin\alpha \cdot \sqrt{2}r_1\sin(45^{\circ}-\alpha)\\
+&= \sqrt{2}r_1r_2\sin\alpha\sin(45^{\circ}-\alpha).
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\quad &\triangle MNB - \triangle MNC\\
+={}& \sqrt{2}r_1r_2[\cos\alpha\cos(45^{\circ}-\alpha)-\sin\alpha\sin(45^{\circ}-\alpha)]\\
+={}& \sqrt{2}r_1r_2\cos 45^{\circ} = r_1r_2 = \triangle MBC.
+\end{aligned}\]
+\[\therefore\quad \triangle MBC + \triangle MNC = \triangle MNB. \qquad \square\]
+
+下面一例是著名的“西姆松 (Simson) 定理”，它是平面几何中难度较大的题目之一。
+
+\textbf{[例 3]}\quad $P$ 是 $\triangle ABC$ 外接圆上任意一点；自点 $P$ 向 $\triangle ABC$ 的三边作垂线，垂足分别为 $Q$、$R$、$S$。求证：$Q$、$R$、$S$ 共线。（图 34）
+
+\textbf{分析}\quad 要证明 $Q$、$R$、$S$ 共线，只要证明
+\[\triangle PRS = \triangle PRQ + \triangle PSQ\]
+就可以了。
+
+\zxswblockl{0.46}{tikz/dig_p058_001}{图 34}{\textbf{证明}
+\[\triangle PRS = \frac{1}{2}PR \cdot PS\sin\angle RPS,\tag{1}\]}\noindent
+\[\begin{aligned}
+&\triangle PRQ + \triangle PSQ\\
+={}& \frac{1}{2}[PR \cdot PQ\sin\angle RPQ\\
+&\quad + PS \cdot PQ\sin\angle SPQ].
+\end{aligned}\tag{2}\]
+令 $\angle RPQ = \alpha$、$\angle SPQ = \beta$，那末 $\angle RPS = \alpha + \beta$，令圆的半径为 $r$，$\angle PCQ = \angle 1$、$\angle PBQ = \angle 2$。由于点 $P$ 在圆周上，所以 $\angle 1 + \angle 2 = A$。又因为 $\angle PQC$、$\angle PRC$、$\angle PSB$、$\angle PQB$ 均为直角，所以
+\[\alpha = \angle ACB,\quad \beta = \angle ABC,\quad \alpha + \beta = 180^{\circ} - A.\]
+又由弦、圆周角和半径的关系，得
+\[PR = PC\sin\angle PCR = 2r\sin\angle 2\sin(\alpha+\angle 1),\tag{3}\]\[PS = PB\sin\angle PBS = 2r\sin\angle 1\sin(\alpha+\angle 1),\tag{4}\]\[PQ = PC\sin\angle 1 = 2r\sin\angle 1\sin\angle 2.\tag{5}\]
+把 (3)、(4)、(5) 式代入 (1)、(2)，可发现所欲证的等式等价于下列等式
+\[\sin(\alpha+\beta)\sin(\alpha+\angle 1) = \sin\alpha\sin\angle 2 + \sin\beta\sin\angle 1.\]
+由于 $\alpha + \beta + \angle 1 + \angle 2 = 180^{\circ}$，这正是我们在第 23 页用面积关系证明过的恒等式，所以
+\[\triangle PRS = \triangle PRQ + \triangle PSQ,\]
+$Q$、$R$、$S$ 三点共线。$\square$
+
+\textbf{[例 4]}\quad 在 $\triangle ABC$ 的两边 $AB$、$AC$ 上分别取 $F$、$E$ 两点，在 $BC$ 的延长线上取 $D$ 点，使
+\[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1.\]
+求证：$D$、$E$、$F$ 三点共线。（图 35）
+
+\zxswblockr{0.43}{tikz/dig_p059_001}{图 35}{\textbf{证明}\quad 设 $\triangle ABD = s$，$\dfrac{AF}{BF} = \lambda$，$\dfrac{BD}{CD} = \mu$，那末 $\dfrac{AE}{CE} = \lambda\mu$。于是由比例定理，得}\noindent
+\[\triangle BDF = \frac{1}{1+\lambda}s,\quad \triangle BED = \frac{1}{1+\lambda\mu}s,\]\[\begin{aligned}
+\triangle BEF &= \frac{1}{1+\lambda}\triangle ABE\\
+&= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu}\triangle ABC\\
+&= \frac{1}{1+\lambda} \cdot \frac{\lambda\mu}{1+\lambda\mu} \cdot \frac{\mu-1}{\mu}s,
+\end{aligned}\]\[\begin{aligned}
+\therefore\quad &\triangle BEF + \triangle BED\\
+&= \left(\frac{\lambda}{1+\lambda} \cdot \frac{\mu-1}{1+\lambda\mu} + \frac{1}{1+\lambda\mu}\right)s\\
+&= \frac{s}{1+\lambda} = \triangle BDF.
+\end{aligned}\]
+$\therefore$ $D$、$E$、$F$ 三点共线。$\square$
+
+在上题中，如果 $D$、$E$、$F$ 三点分别在 $\triangle ABC$ 三边的延长线上，结论仍成立。如果三点分别在三边上，或有且仅有一点在某边上，结论显然不能成立。为了用统一的简洁语言表达这些事实，我们用有向线段的比代替线段的比，例如，当 $F$ 点在 $AB$ 上时，比值 $\dfrac{\overline{AF}}{\overline{BF}} < 0$，因为 $\overline{AF}$ 与 $\overline{BF}$ 反向；如果 $F$ 点在 $AB$ 的延长线上，那末 $\overline{AF}$ 与 $\overline{BF}$ 同向，所以 $\dfrac{\overline{AF}}{\overline{BF}} > 0$。这样，当 $F$、$E$、$D$ 三点共线时，题中出现的三个比值，如果用有向线段的比来代替，乘积恒为正，结合练习题八第 2 题的类似推广，可得
+
+\textbf{梅内劳斯 (Menelaus) 定理}\quad 在 $\triangle ABC$ 三边所在直线 $BC$、$CA$、$AB$ 上分别取点 $D$、$E$、$F$。那末这三点共线的充分必要条件是
+\[\frac{\overline{AF}}{\overline{BF}} \cdot \frac{\overline{BD}}{\overline{CD}} \cdot \frac{\overline{CE}}{\overline{AE}} = 1.\]
+
+证明三直线共点，不象证明三点共线那样容易。但是，我们可以把它转化为三点共线的问题去解决。
+
+\textbf{[证题术 7]}\quad 欲证 $l_1$、$l_2$、$l_3$ 三直线交于一点，可先定出 $l_1$、$l_2$ 的交点 $P$，在 $l_3$ 上再选两点 $A$、$B$，然后证明 $P$、$A$、$B$ 三点共线。
+
+\textbf{[例 5]}\quad $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上各有一点 $D$、$E$、$F$，使
+\[\frac{AF}{BF} \cdot \frac{BD}{CD} \cdot \frac{CE}{AE} = 1,\]
+求证：$AD$、$BE$、$CF$ 交于一点。（图 36）
+
+\textbf{分析}\quad 要证明 $AD$、$BE$、$CF$ 交于一点，设 $AD$、$BE$ 交于 $O$，只要证明 $C$、$O$、$F$ 三点共线就可以了。
+
+\zxswblockr{0.44}{tikz/dig_p061_001}{图 36}{\textbf{证明}\quad 令 $\triangle ABC$ 面积为 $s$，并设
+\[AF : BF = \lambda : 1,\quad BD : CD = \mu : 1,\]
+那末}\noindent
+\[CE : AE = 1 : \lambda\mu.\]
+又
+\[\begin{aligned}
+\frac{\triangle BOC}{\triangle AOC} &= \frac{\triangle BOC}{\triangle AOB} \cdot \frac{\triangle AOB}{\triangle AOC} = \frac{1}{\lambda\mu} \cdot \frac{\mu}{1} = \frac{1}{\lambda},\\
+\frac{\triangle BOF}{\triangle AOF} &= \frac{1}{\lambda},
+\end{aligned}\]\[\begin{aligned}
+\therefore\quad \triangle BOC + \triangle BOF &= \frac{1}{\lambda}(\triangle AOC + \triangle AOF)\\
+&= \frac{1}{\lambda}[s - \triangle BOC - \triangle BOF].
+\end{aligned}\]
+展开，得
+\[\begin{aligned}
+\triangle BOC + \triangle BOF &= \frac{1}{\lambda}s - \frac{1}{\lambda}\triangle BOC - \frac{1}{\lambda}\triangle BOF,\\
+\left(1+\frac{1}{\lambda}\right)(\triangle BOC + \triangle BOF) &= \frac{1}{\lambda}s,\\
+\therefore\quad \triangle BOC + \triangle BOF &= \frac{1}{1+\lambda}s = \triangle BCF.
+\end{aligned}\]
+这就证明了 $O$ 点在 $CF$ 上，即 $AD$、$BE$、$CF$ 共点。$\square$
+
+运用同样的方法可以证明：当 $F$、$D$、$E$ 三点中有两点外分 $\triangle ABC$ 的边时，这命题仍成立。综合多种情况，并结合第九节例 1，可以得到十分有用的塞瓦 (Ceva) 定理。
+
+\textbf{塞瓦定理}\quad 在 $\triangle ABC$ 的三边所在直线 $BC$、$CA$、$AB$ 上分别取点 $D$、$E$、$F$，那末
+\[\frac{\overline{AF}}{\overline{BF}} \cdot \frac{\overline{BD}}{\overline{CD}} \cdot \frac{\overline{CE}}{\overline{AE}} = -1\]
+是 $AD$、$BE$、$CF$ 交于一点的充要条件。
+
+请读者仿例题分多种情形证明这条定理。
+
+\textbf{[例 6]}\quad 以 $\triangle ABC$ 的三边为底，分别向形外作相似的等腰三角形，$\triangle BCD$、$\triangle ACE$ 和 $\triangle ABF$。求证：$AD$、$BE$、$CF$ 三直线交于一点。
+
+\textbf{证明}\quad 设边上所作的等腰三角形底角为 $\alpha$，$\triangle ABC$ 的最大角为 $A$，如果 $A + \alpha = 180^{\circ}$，那末 $AD$、$BE$、$CF$ 显然交于 $A$。所以我们只须证明 $A + \alpha < 180^{\circ}$［图 37（1）］和 $A + \alpha > 180^{\circ}$［图 37（2）］的两种情形。
+
+\zxswfig{0.85}{tikz/dig_p062_001}{图 37}
+
+设 $AD$ 交 $BC$ 于 $M$、$BE$ 交 $AC$ 于 $N$、$CF$ 交 $AB$ 于 $L$，要证的即是 $AM$、$BN$、$CL$ 交于一点。
+
+如果以 $A$、$B$、$C$ 分别表示 $\triangle ABC$ 的三个角，$a$、$b$、$c$ 表示 $A$、$B$、$C$ 的对边，$r$、$s$、$t$ 分别表示 $a$、$b$、$c$ 边上的等腰三角形的腰。
+
+i) 图 37（1）的情形，有
+\[\begin{aligned}
+&\frac{LA}{LB} \cdot \frac{MB}{MC} \cdot \frac{NC}{NA} = \frac{\triangle AFC}{\triangle BFC} \cdot \frac{\triangle ADB}{\triangle ADC} \cdot \frac{\triangle CBE}{\triangle ABE}\\
+={}& \frac{bt\sin(A+\alpha)}{at\sin(B+\alpha)} \cdot \frac{cr\sin(B+\alpha)}{br\sin(C+\alpha)} \cdot \frac{as\sin(C+\alpha)}{cs\sin(A+\alpha)} = 1.
+\end{aligned}\]
+于是由例 5 可知，$AM$、$BN$、$CL$ 交于一点。
+
+ii) 图 37（2）的情形，有
+\[\begin{aligned}
+&\frac{LA}{LB} \cdot \frac{MB}{MC} \cdot \frac{NC}{NA} = \frac{\triangle AFC}{\triangle BFC} \cdot \frac{\triangle ADB}{\triangle ADC} \cdot \frac{\triangle CBE}{\triangle ABE}\\
+={}& \frac{bt\sin(360^{\circ}-A-\alpha)}{at\sin(B+\alpha)} \cdot \frac{cr\sin(B+\alpha)}{br\sin(C+\alpha)}\\
+&\cdot \frac{as\sin(C+\alpha)}{cs\sin(360^{\circ}-A-\alpha)} = 1.
+\end{aligned}\]
+由于 $M$、$N$、$L$ 中恰有两点外分 $\triangle ABC$ 的边，所以由例 5 后面的说明（或塞瓦定理）可知，$AM$、$BN$、$CL$ 共点，即 $AD$、$BE$、$CF$ 交于一点。$\square$
+
+\zxswsub{练习题九}
+
+1. 在例 1 中，如果 $P$ 为圆周上任一点，结论是否成立？
+
+2. 在例 2 中，把条件“$AMCD$ 和 $MBEF$ 为正方形”改为“$AMCD$ 和 $BEFM$ 为相似矩形”，试证明结论成立。
+
+3. $\triangle ABC$ 的外接圆的半径为 $R$，平面上任取一点 $T$，由 $T$ 向 $\triangle ABC$ 的三边作垂线，垂足为 $Q$、$P$、$S$。设 $T$ 到圆心的距离为 $d$。求证：
+\[\triangle QPS = \frac{1}{4R^2}|R^2 - d^2| \cdot \triangle ABC.\]
+
+4. 已知梯形 $ABCD$ 上、下底的和等于腰 $AB$。$\angle A$、$\angle B$ 的平分线交于 $E$。求证：$C$、$D$、$E$ 三点共线。
+
+5. 四边形 $ABCD$ 外切于 $\odot O$，$M$、$N$ 分别为 $AC$、$BD$ 的中点。求证：$M$、$N$、$O$ 三点共线。
+
+6. 用面积关系证明：三角形的三条高交于一点。
+
+7. 用塞瓦定理证明：三角形的三条中线、三条角平分线、三条高分别交于一点。
+
+8. 用面积关系证明：在 $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上分别作正三角形 $\triangle BCD$、$\triangle CAE$、$\triangle ABF$，求证 $AD$、$BE$、$CF$ 交于一点。（此点叫做 $\triangle ABC$ 的“费马 (Fermat) 点”。）
+
+9. 用面积关系证明：在 $\triangle ABC$ 的三边 $BC$、$CA$、$AB$ 上分别作正方形，正方形中心顺次为 $D$、$E$、$F$，求证 $AD$、$BE$、$CF$ 交于一点。

@@ -120,6 +120,16 @@ def resolve_book_image_path(bid, rel):
     return None
 
 
+def source_files(book_dir):
+    """TeX source files of a book in reading order: 00_front.tex, 01_chapter.tex, ..."""
+    found = []
+    for p in (book_dir / "tex").glob("*.tex"):
+        m = re.match(r"^(\d{2,3})_", p.stem)
+        if m:
+            found.append((int(m.group(1)), p))
+    return [p for _, p in sorted(found)]
+
+
 def scan_book_slots(bid):
     """Return list of slot entries per part file for book bid, with unique slot ids."""
     old_by_id = {}
@@ -129,9 +139,8 @@ def scan_book_slots(bid):
             old_by_id = {x["slot_id"]: x for x in json.loads(old_mp.read_text(encoding="utf-8"))}
         except Exception:
             old_by_id = {}
-    tdir = ROOT / "books" / bid / "tex"
     out = []
-    for fp in sorted(tdir.glob("part_*.tex")):
+    for fp in source_files(ROOT / "books" / bid):
         text = fp.read_text(encoding="utf-8")
         for k, slot in enumerate(iter_figure_slots(text)):
             for pidx in range(len(slot["path_args"])):
@@ -167,14 +176,13 @@ def scan_book_slots(bid):
 
 
 def rewrite_book_slots(bid, mapping, only_tikz_names=None):
-    """Rewrite image path arguments in part_*.tex to mapping[path_value] (new base path).
+    """Rewrite image path arguments in the TeX sources to mapping[path_value] (new base path).
 
-    mapping: dict original path_value -> new base path (e.g. 'tikz/part_01_s012').
+    mapping: dict original path_value -> new base path (e.g. 'tikz/dig_p012_001').
     Returns number of path arguments replaced.
     """
-    tdir = ROOT / "books" / bid / "tex"
     replaced = 0
-    for fp in sorted(tdir.glob("part_*.tex")):
+    for fp in source_files(ROOT / "books" / bid):
         text = fp.read_text(encoding="utf-8")
         edits = []
         for slot in iter_figure_slots(text):

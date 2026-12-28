@@ -1,0 +1,134 @@
+\zxswsec{马尔法蒂圆}
+
+“在一个已知的三角形内作三个圆，每个圆与三角形的两边及其他两个圆相切。”
+
+马尔法蒂圆是意大利数学家马尔法蒂（Malfatti，1731～1807）于 1803 年提出并解答的。当时他采用的是解析法与综合法的混合，并不令人欣赏。1826 年，斯坦纳给出了纯几何解法，这是当时的数学家所欣赏和追求的。但是斯坦纳忽视了对他的解法作出必要的证明，这不无遗憾，十九世纪中叶起，解析方法重新抬头，由于用解析方法解题简明易懂，所以渐渐成为解几何难题的主要方法。下面介绍的是赛尔巴赫（Schollbach）提出的解马尔法蒂问题的简明方法。
+
+\zxswfig{0.45}{tikz/dig_p303_001}{图 2-101}
+
+已知：$\triangle ABC$ 的三条边分别为 $a$、$b$、$c$（图 2-101）。
+
+求作：$\odot O_{1}$、$\odot O_{2}$ 与 $\odot O_{3}$，使每一个圆与 $\triangle ABC$ 的两边相切并与其他两圆相切。
+
+分析：设 $\odot O_{1}$、$\odot O_{2}$ 与 $\odot O_{3}$ 已作好，与 $\triangle ABC$ 三边分别相切于 $D$、$E$、$F$、$G$、$H$、$I$，且
+\[AD=AI=p,\quad BE=BF=q,\quad CG=CH=l.\]
+设 $DE=u$，$FG=v$，$HI=w$。
+
+因三圆都分别与 $\triangle ABC$ 的两边相切，所以三圆的圆心都在三个内角的角平分线上，已知三个内角的角平分线的交点是 $\triangle ABC$ 的内心 $O$，这就是说，三角形 $ABC$ 的内切圆是完全确定的，为此作 $\triangle ABC$ 的内切圆 $O$，设半径为 $r$。
+
+设由 $A$、$B$、$C$ 至 $\odot O$ 的切线长分别为 $a_{1}$、$b_{1}$、$c_{1}$，则
+\[b_{1}+c_{1}=a,\quad c_{1}+a_{1}=b,\quad a_{1}+b_{1}=c.\]
+由 $s=\dfrac{a+b+c}{2}$，得
+\[2s=2(a_{1}+b_{1}+c_{1}),\quad s=a_{1}+b_{1}+c_{1}.\]
+于是
+\[\begin{aligned}
+a_{1}&=s-(b_{1}+c_{1})=s-a,\\
+b_{1}&=s-(a_{1}+c_{1})=s-b,\\
+c_{1}&=s-(a_{1}+b_{1})=s-c,
+\end{aligned}\]
+所以，$a_{1}$、$b_{1}$、$c_{1}$ 是完全确定的。
+
+这样，关键在于找出 $r_{1}$、$r_{2}$、$r_{3}$ 与 $r$、$a$、$b$、$c$ 及 $a_{1}$、$b_{1}$、$c_{1}$ 的关系。
+
+在图 2-101 中，可看出
+\[\triangle OAJ\backsim\triangle O_{1}AD,\]
+\[\therefore\quad \frac{r}{r_{1}}=\frac{a_{1}}{p},\qquad r_{1}=\frac{r}{a_{1}}\cdot p.\]
+同理，可得
+\[r_{2}=\frac{r}{b_{1}}\cdot q,\qquad r_{3}=\frac{r}{c_{1}}\cdot l.\]
+
+为了确定 $u$、$v$、$w$，看 $\mathrm{Rt}\triangle O_{1}O_{2}S$，
+\[O_{1}O_{2}^{2}=O_{2}S^{2}+O_{1}S^{2},\]
+即
+\[\begin{aligned}
+(r_{1}+r_{2})^{2}&=u^{2}+(r_{1}-r_{2})^{2},\\
+r_{1}^{2}+2r_{1}r_{2}+r_{2}^{2}&=u^{2}+r_{1}^{2}-2r_{1}r_{2}+r_{2}^{2},\\
+u^{2}&=4r_{1}r_{2},\quad u=2\sqrt{r_{1}r_{2}}.
+\end{aligned}\]
+同理，
+\[v=2\sqrt{r_{2}r_{3}},\quad w=2\sqrt{r_{1}r_{3}}.\]
+
+将 $r_{1}=\dfrac{r}{a_{1}}\cdot p$ 及 $r_{2}=\dfrac{r}{b_{1}}\cdot q$ 代入 $u$ 中，得
+\[u=2\sqrt{\frac{r^{2}\cdot pq}{a_{1}b_{1}}}=2r\sqrt{\frac{pq}{a_{1}b_{1}}}.\]
+
+根据内切圆半径公式
+\[r=\sqrt{\frac{(s-a)(s-b)(s-c)}{s}}\]
+即
+\[r=\sqrt{\frac{a_{1}b_{1}c_{1}}{s}}.\]
+将 $r$ 代入 $u$ 中，得
+\[u=2\cdot\sqrt{\frac{c_{1}}{s}}\cdot\sqrt{pq},\]
+同理，
+\[v=2\cdot\sqrt{\frac{a_{1}}{s}}\cdot\sqrt{ql},\quad w=2\cdot\sqrt{\frac{b_{1}}{s}}\cdot\sqrt{pl}.\]
+\[\therefore\quad \begin{aligned}
+c&=p+q+2\sqrt{\frac{c_{1}}{s}}\cdot\sqrt{pq},\\
+a&=q+l+2\sqrt{\frac{a_{1}}{s}}\cdot\sqrt{ql},\\
+b&=l+p+2\sqrt{\frac{b_{1}}{s}}\cdot\sqrt{l\cdot p}.
+\end{aligned}\]
+
+为了作图方便起见，取周长的一半为单位长度，即 $s=1$。并令：
+\[\sin^{2}\alpha=a,\quad \sin^{2}\beta=b,\quad \sin^{2}\gamma=c,\]
+\[\sin^{2}\varphi=p,\quad \sin^{2}\psi=q,\quad \sin^{2}\tau=l,\]
+则
+\[\cos^{2}\alpha=1-a=a_{1},\quad \cos^{2}\beta=1-b=b_{1},\]
+\[\cos^{2}\gamma=1-c=c_{1}.\]
+于是得
+\[\sin^{2}\alpha=\sin^{2}\psi+\sin^{2}\tau+2\sin\psi\sin\tau\cos\alpha \tag{1}\]
+\[\sin^{2}\beta=\sin^{2}\tau+\sin^{2}\varphi+2\sin\tau\sin\varphi\cos\beta \tag{2}\]
+\[\sin^{2}\gamma=\sin^{2}\varphi+\sin^{2}\psi+2\sin\varphi\sin\psi\cos\gamma \tag{3}\]
+
+（1）可表示为这样一个三角形，它的外接圆直径为 $1$，边长为 $\sin\alpha$、$\sin\psi$ 和 $\sin\tau$，且
+\[\alpha=\psi+\tau.\]
+（2）、（3）同样可得 $\beta=\tau+\varphi$，$\gamma=\varphi+\psi$。
+
+于是有
+\[\psi=\alpha-\tau \tag{4}\]
+\[\tau=\beta-\varphi \tag{5}\]
+\[\varphi=\gamma-\psi \tag{6}\]
+
+（4）+（5）+（6），得
+\[\begin{aligned}
+\psi+\tau+\varphi&=\alpha+\beta+\gamma-(\psi+\tau+\varphi),\\
+\psi+\tau+\varphi&=\frac{\alpha+\beta+\gamma}{2}.
+\end{aligned}\]
+设
+\[\omega=\psi+\tau+\varphi=\frac{\alpha+\beta+\gamma}{2}\]
+则
+\[\psi=\omega-\beta \tag{7}\]
+\[\tau=\omega-\gamma \tag{8}\]
+\[\varphi=\omega-\alpha \tag{9}\]
+
+通过上面的分析，我们可以看到由三角形已知的三边长 $a$、$b$、$c$，取 $\dfrac{a+b+c}{2}$ 为长度单位，利用 $\sin^{2}\alpha=a$、$\sin^{2}\beta=b$、$\sin^{2}\gamma=c$ 的关系，可得到 $\alpha$、$\beta$、$\gamma$ 的值，再由 $\omega=\dfrac{\alpha+\beta+\gamma}{2}$ 及（7）（8）（9）可求出 $\psi$、$\tau$、$\varphi$，最后利用 $\sin^{2}\varphi=p$、$\sin^{2}\psi=q$、$\sin^{2}\tau=l$ 的关系，就可完全确定 $p$、$q$、$l$ 的长度，在 $\triangle ABC$ 的三边上分别截取 $p$、$q$、$l$ 后，就可得三个马尔法蒂圆的切点 $D$、$E$、$F$、$G$、$H$、$I$，过 $D$、$F$、$H$ 分别作 $a$、$b$、$c$ 的垂线与角平分线的交点就是三个圆的圆心了。
+
+这样，就得到了下面的作图法：
+
+（1）作三个角 $\alpha$、$\beta$、$\gamma$，使它们的正弦平方等于已知三角形的各边（三角形周长的一半是单位长度）；
+
+（2）作三个角 $\alpha$、$\beta$、$\gamma$ 的总和的一半 $\omega$，即
+\[\omega=\frac{\alpha+\beta+\gamma}{2};\]
+
+（3）作三个新角 $\psi$、$\tau$、$\varphi$，使
+\[\psi=\omega-\beta,\quad \tau=\omega-\gamma,\quad \varphi=\omega-\alpha;\]
+
+（4）作三个角 $\psi$、$\tau$、$\varphi$ 的正弦平方，得到三角形顶点到三个马尔法蒂圆的切线长，即
+\[\sin^{2}\varphi=p,\quad \sin^{2}\psi=q,\quad \sin^{2}\tau=l.\]
+
+上述作图的关键是已知边长 $m$ 求作角 $\delta$，使
+\[\sin^{2}\delta=m.\]
+
+其作法如下：如图 2-102 所示。
+
+作直径 $HK=1$ 的半圆，在 $HK$ 上截取 $HM=m$，过点 $M$ 作 $HK$ 的垂线，交半圆于 $L$，连结 $LK$，则
+\[\angle HKL=\delta.\]
+由上述作法，容易证明
+\[\sin^{2}\delta=m.\]
+
+\zxswfig{0.32}{tikz/dig_p308_001}{图 2-102}
+
+反之，已知 $\delta$ 可求作 $m$，使
+\[m=\sin^{2}\delta.\]
+
+其作法如下：
+
+作直径 $HK=1$ 的半圆，以 $HK$ 为一边，$K$ 为顶点作射线 $l$，交半圆于 $L$，使 $\angle HKL=\delta$；过 $L$ 作 $HK$ 的垂线交 $HK$ 于 $M$，则 $HM=m$。
+
+由上述作法也容易证明
+\[m=\sin^{2}\delta.\]

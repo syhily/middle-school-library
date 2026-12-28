@@ -1,0 +1,544 @@
+\zxswsec{三、三角函数的极值问题}
+
+如果目标函数是三角式，这样的极值问题称为三角函数的极值问题。解决三角函数极值问题的初等方法，主要有：利用正、余弦函数的有界性的方法，代数方法，以及三角与代数等方法相结合的综合方法。在具体求解过程中，还需要一些三角式变形的技巧。
+
+\zxswsub{1. 利用正、余弦函数的有界性}
+
+我们知道，$\sin x$ 与 $\cos x$ 是有界函数，即有 $-1 \leqslant \sin x \leqslant 1$ 与 $-1 \leqslant \cos x \leqslant 1$。由此，并结合解三角方程，显然可得如下的结论：
+
+正弦函数 $y=\sin x$。当 $x=2k\pi+\dfrac{\pi}{2}$ 时，有 $y_{\max}=1$；当 $x=2k\pi-\dfrac{\pi}{2}$ 时，有 $y_{\min}=-1$。特别地，对定义在 $[0, 2\pi]$ 内的 $y=\sin x$，当 $x=\dfrac{\pi}{2}$ 时，有 $y_{\max}=1$；当 $x=\dfrac{3\pi}{2}$ 时，有 $y_{\min}=-1$。
+
+余弦函数 $y=\cos x$。当 $x=2k\pi$ 时，有 $y_{\max}=1$；当 $x=(2k+1)\pi$ 时，有 $y_{\min}=-1$。特别地，对定义在 $[0, 2\pi]$ 内的 $y=\cos x$，当 $x=0$ 或 $2\pi$ 时，有 $y_{\max}=1$；当 $x=\pi$ 时，有 $y_{\min}=-1$。（其中 $k$ 为整数。）
+
+以此为基础，容易得到函数 $\sin^2 x, \cos^2 x, |\sin x|, |\cos x|$ 等的极值。至于 $\tg x$、$\ctg x$ 之类函数，可以化成正弦和余弦后再进行讨论。进一步，当目标函数是由若干个基本三角函数的和、差、积、商以及有限次复合的情形（其中还可包括若干代数函数的项），可以通过适当的三角式变形，如能把目标函数变形为最简三角式
+\[
+A\sin(mx+\varphi)+K, \quad \text{或} \quad A\cos(mx+\varphi)+K
+\]
+（其中 $A$、$m$、$\varphi$、$K$ 均为常数）的话，就可应用上述结论来解决。常见的有如下三种基本类型：
+
+i. 目标函数为型如 $y=a\sin x+b\cos x+c$ 的极值（其中 $a$、$b$、$c$ 是常数）。
+
+为了把目标函数变形为最简三角式，下面采用了设辅助角的方法，这种方法是三角式的变形时经常采用的。
+\[
+\begin{aligned}
+y &= a\sin x+b\cos x+c \\
+  &= \sqrt{a^2+b^2}\left[\frac{a}{\sqrt{a^2+b^2}}\sin x+\frac{b}{\sqrt{a^2+b^2}}\cos x\right]+c.
+\end{aligned}
+\]
+设辅助角 $\varphi$，令 $\cos \varphi=\dfrac{a}{\sqrt{a^2+b^2}}$、$\sin \varphi=\dfrac{b}{\sqrt{a^2+b^2}}$（显然，这里 $\sin^2\varphi+\cos^2\varphi=1$，所以 $\varphi$ 角是存在的）。于是
+\[
+\begin{aligned}
+y &= \sqrt{a^2+b^2}(\sin x\cos \varphi+\cos x\sin \varphi)+c \\
+  &= \sqrt{a^2+b^2}\sin(x+\varphi)+c.
+\end{aligned}
+\]
+根据正弦函数的有界性，可知：当 $\sin(x+\varphi)=1$，即 $x=2k\pi+\dfrac{\pi}{2}-\varphi$ 时，有 $y_{\max}=\sqrt{a^2+b^2}+c$；当 $\sin(x+\varphi)=-1$，即 $x=2k\pi-\dfrac{\pi}{2}-\varphi$ 时，有 $y_{\min}=-\sqrt{a^2+b^2}+c$。
+
+ii. 目标函数为型如 $y=a\sin^2 x+b\sin x\cos x+c\cos^2 x$ 的极值（其中 $a$、$b$、$c$ 为常数）。
+
+为了把目标函数化为最简三角式，可利用倍角公式，先将目标函数进行降次，
+\[
+\begin{aligned}
+y &= a\left[\frac{1-\cos 2x}{2}\right]+\frac{b}{2}\sin 2x+c\left[\frac{1+\cos 2x}{2}\right] \\
+  &= \frac{b}{2}\sin 2x+\frac{c-a}{2}\cos 2x+\frac{a+c}{2},
+\end{aligned}
+\]
+这就化成了类型 i 的问题。于是，设辅助角 $\varphi$，令 $\cos \varphi=\dfrac{b}{\sqrt{(c-a)^2+b^2}}$、$\sin \varphi=\dfrac{c-a}{\sqrt{(c-a)^2+b^2}}$，从而得
+\[
+y=\frac{1}{2}\sqrt{(c-a)^2+b^2}\sin(2x+\varphi)+\frac{1}{2}(a+c).
+\]
+所以，当 $2x=2k\pi+\dfrac{\pi}{2}-\varphi$，即 $x=k\pi+\dfrac{\pi}{4}-\dfrac{\varphi}{2}$ 时，有
+\[
+y_{\max}=\frac{1}{2}\sqrt{b^2+(c-a)^2}+\frac{1}{2}(a+c);
+\]
+当 $2x=2k\pi-\dfrac{\pi}{2}-\varphi$，即 $x=k\pi-\dfrac{\pi}{4}-\dfrac{\varphi}{2}$ 时，有
+\[
+y_{\min}=-\frac{1}{2}\sqrt{b^2+(c-a)^2}+\frac{1}{2}(a+c).
+\]
+
+iii. 目标函数型如
+\[
+\begin{aligned}
+y & =A\sin(mx+\varphi)\cos(mx+\psi),\\y & =A\sin(mx+\varphi)\sin(mx+\psi),\\y & =A\cos(mx+\varphi)\cos(mx+\psi)
+\end{aligned}
+\]
+等的极值（其中 $A$、$m$、$\varphi$、$\psi$ 为常量）。
+
+这类问题可利用加法定理将目标函数展开后，就可化为 i 或 ii 的类型，从而求出它们的极值。或者，也可以利用积化和差公式，直接把目标函数化为最简三角式，从而根据有界性来解决。
+
+由于三角函数里公式较多、变化灵活，当目标函数并不属于上述三种类型时，往往也可以通过三角式变形，使目标函数变形为上述的三种基本类型，从而使问题得解。
+
+\textbf{[例 1]}\quad 求函数 $y=(1+\sin x)(1+\cos x)$ 的最大值与最小值。
+
+\textbf{解法 1}\quad 由倍角公式，有 $1+\sin x=1+2\sin\dfrac{x}{2}\cos\dfrac{x}{2}=\left(\sin\dfrac{x}{2}+\cos\dfrac{x}{2}\right)^2$ 及 $1+\cos x=2\cos^2\dfrac{x}{2}$，所以
+\[
+\begin{aligned}
+y &= (1+\sin x)(1+\cos x) \\
+  &= 2\cos^2\frac{x}{2}\left(\sin\frac{x}{2}+\cos\frac{x}{2}\right)^2 \\
+  &= \frac{1}{2}\left(2\sin\frac{x}{2}\cos\frac{x}{2}+2\cos^2\frac{x}{2}\right)^2 \\
+  &= \frac{1}{2}(\sin x+\cos x+1)^2.
+\end{aligned}
+\]
+根据类型 i，由 $\sin x+\cos x=\sqrt{2}\sin\left(x+\dfrac{\pi}{4}\right)$，可得
+\[
+y=\frac{1}{2}\left[\sqrt{2}\sin\left(x+\frac{\pi}{4}\right)+1\right]^2.
+\]
+从而，当 $\sin\left(x+\dfrac{\pi}{4}\right)=1$，即 $x=2k\pi+\dfrac{\pi}{4}$ 时，有 $y_{\max}=\dfrac{1}{2}(\sqrt{2}+1)^2=\dfrac{3}{2}+\sqrt{2}$；当 $\sqrt{2}\sin\left(x+\dfrac{\pi}{4}\right)+1=0$，即 $\sin\left(x+\dfrac{\pi}{4}\right)=-\dfrac{\sqrt{2}}{2}$，这时 $x=(2k+1)\pi$ 或 $x=(2k+1)\pi+\dfrac{\pi}{2}$，有
+\[
+y_{\min}=0.
+\]
+
+如果注意运用关于两个函数和的极值的有关知识，本例的求解还可以更简捷一点。
+
+\textbf{解法 2}
+\[
+\begin{aligned}
+y &= (1+\sin x)(1+\cos x) \\
+  &= 1+(\sin x+\cos x)+\sin x\cos x \\
+  &= 1+\sqrt{2}\sin\left(x+\frac{\pi}{4}\right)+\frac{1}{2}\sin 2x.
+\end{aligned}
+\]
+由于 $\sin\left(x+\dfrac{\pi}{4}\right)$ 在 $x=2k\pi+\dfrac{\pi}{4}$ 时达到最大值 $1$；而 $\sin 2x$ 在 $x=k\pi+\dfrac{\pi}{4}$ 时达到最大值 $1$。所以，当 $\sin\left(x+\dfrac{\pi}{4}\right)$ 与 $\sin 2x$ 同时达到最大值时，即 $x=2k\pi+\dfrac{\pi}{4}$ 时，有
+\[
+y_{\max}=1+\sqrt{2}+\frac{1}{2}=\frac{3}{2}+\sqrt{2}.
+\]
+
+另一方面，显然 $1+\sin x \geqslant 0$，$1+\cos x \geqslant 0$，于是
+\[
+y=(1+\sin x)(1+\cos x) \geqslant 0,
+\]
+其中等号在 $\sin x=-1$ 或 $\cos x=-1$ 时成立。这就是说，当 $x=(2k+1)\pi+\dfrac{\pi}{2}$ 或 $x=(2k+1)\pi$ 时，有 $y_{\min}=0$。
+
+\textbf{[例 2]}\quad 求 $y=\cos(x+15^\circ)(\sin x-\cos x)$ 的最大值与最小值。
+
+这里，可以用加法定理，把 $\cos(x+15^\circ)$ 展开，得
+\[
+\begin{aligned}
+y &= (\cos 15^\circ \cos x-\sin 15^\circ \sin x)(\sin x-\cos x) \\
+  &= -\sin 15^\circ \sin^2 x+(\sin 15^\circ+\cos 15^\circ)\sin x\cos x \\
+  &\quad -\cos 15^\circ \cos^2 x.
+\end{aligned}
+\]
+这就化成了类型 ii 的形式，不难进而求出它的解答。此外，还可以利用和差化积，将目标函数变型为类型 iii。
+
+\textbf{解}\quad 由和差化积公式，易知 $\sin x-\cos x=\sin x-\sin(90^\circ-x)=\sqrt{2}\sin(x-45^\circ)$。于是
+\[
+y=\sqrt{2}\cos(x+15^\circ)\sin(x-45^\circ).
+\]
+
+这是类型 iii 的形式。由积化和差公式，可变形为
+\[
+\begin{aligned}
+y &= \frac{\sqrt{2}}{2}[\sin(2x-30^\circ)-\sin 60^\circ] \\
+  &= \frac{\sqrt{2}}{2}\sin(2x-30^\circ)-\frac{\sqrt{6}}{4}.
+\end{aligned}
+\]
+因此，当 $\sin(2x-30^\circ)=1$，即 $x=180^\circ \cdot k+60^\circ$ 时，有 $y_{\max}=\dfrac{\sqrt{2}}{2}-\dfrac{\sqrt{6}}{4}$；当 $\sin(2x-30^\circ)=-1$，即 $x=180^\circ \cdot k+150^\circ$ 时，有 $y_{\min}=-\left(\dfrac{\sqrt{2}}{2}+\dfrac{\sqrt{6}}{4}\right)$。
+
+\textbf{[例 3]}\quad 求函数 $y=(\ctg^2 x-1)(3\ctg^2 x-1)(\ctg 3x \cdot \tg 2x-1)$ 的最大值。
+
+本例的目标函数里含有正切和余切，为了利用有界性方法，可以考虑把目标函数变形为只含有正弦和余弦的三角式，并注意把不同角的化成同角的函数。
+
+\textbf{解}\quad 由于
+\[
+\ctg^2 x-1=\frac{\cos^2 x}{\sin^2 x}-1=\frac{\cos 2x}{\sin^2 x};
+\]
+\[
+3\ctg^2 x-1=\frac{3\cos^2 x}{\sin^2 x}-1=\frac{3\cos^2 x-\sin^2 x}{\sin^2 x};
+\]
+\[
+\ctg 3x \cdot \tg 2x-1=\frac{\cos 3x}{\sin 3x} \cdot \frac{\sin 2x}{\cos 2x}-1=\frac{-\sin x}{\sin 3x \cdot \cos 2x},
+\]
+又 $\sin 3x=\sin x(3\cos^2 x-\sin^2 x)$，所以
+\[
+\begin{aligned}
+y &= \frac{\cos 2x}{\sin^2 x} \cdot \frac{3\cos^2 x-\sin^2 x}{\sin^2 x} \cdot \frac{-\sin x}{\sin x(3\cos^2 x-\sin^2 x) \cdot \cos 2x} \\
+  &= -\frac{1}{\sin^4 x}.
+\end{aligned}
+\]
+根据有界性，这里应有 $0<\sin^4 x \leqslant 1$。所以，当 $\sin^4 x=1$ 时，$y$ 有最大值。即：当 $x=k\pi+\dfrac{\pi}{2}$ 时，有 $y_{\max}=-1$。
+
+\zxswsub{2. 代数方法}
+
+有很多三角函数的极值问题，可以归结为用代数方法来解。在具体解题时，应注意在众多的代数方法里，根据目标函数的形式，选用恰当的方法。
+
+i. 利用二次函数的方法。
+
+如果目标函数是二次函数 $f(t)=at^2+bt+c$ 和三角函数 $t=\varphi(x)$ 的复合函数 $y=f[\varphi(x)]=a[\varphi(x)]^2+b[\varphi(x)]+c$ 的形式，那么就可以用本书第 6 页所介绍的二次函数的方法来确定 $y$ 的极值。在具体解题时，一定要注意考察中间变量 $t$ 的取值范围。
+
+\textbf{[例 4]}\quad 求函数 $y=5\sin x+\cos 2x$ 的最大值与最小值。
+
+\textbf{解}\quad 由倍角公式 $\cos 2x=1-2\sin^2 x$，目标函数变形为
+\[
+y=-2\sin^2 x+5\sin x+1.
+\]
+这时，$y$ 可看作是关于 $\sin x$ 的二次函数。令 $t=\sin x$，由于 $-1 \leqslant \sin x \leqslant 1$，于是问题就变形为在 $t \in [-1, 1]$ 内求函数 $y=-2t^2+5t+1$ 的最大值与最小值了。由本书第 9 页的定理 2，因 $t=-\dfrac{b}{2a}=\dfrac{5}{2} \notin [-1, 1]$，所以只需考察端点处的函数值。
+
+当 $t=-1$ 时，$y=-6$；当 $t=1$ 时，$y=4$。所以，当 $\sin x=-1$，即 $x=(2k+1)\pi+\dfrac{\pi}{2}$ 时，有 $y_{\min}=-6$；当 $\sin x=1$，即 $x=2k\pi+\dfrac{\pi}{2}$ 时，有 $y_{\max}=4$。
+
+ii. 利用判别式的方法。
+
+当目标函数是分式三角式或根式三角式时，如果其表达式能满足本书第 13 页定理 3 的要求，那么就可以考虑应用判别式法来解。特别地，对于形如 $y=\dfrac{a+b\sin x}{c+d\cos x}$ 或 $y=\dfrac{a+b\cos x}{c+d\sin x}$（其中 $a$、$b$、$c$、$d$ 是常数）的三角式，用判别式法来确定其极值比较方便。
+
+\textbf{[例 5]}\quad 当 $x \in [0, 2\pi]$ 时，求函数 $y=\dfrac{1+\sin x}{2-\cos x}$ 的最大值与最小值。
+
+\textbf{解}\quad 去分母后，原式变形为
+\[
+(2-\cos x)y=1+\sin x.
+\]
+把 $1$ 移到左边，整理得
+\[
+(2y-1)-y\cos x=\sin x.
+\]
+两边平方，并以 $1-\cos^2 x$ 代替 $\sin^2 x$，整理后，得
+\[
+(y^2+1)\cos^2 x-2y(2y-1)\cos x+(4y^2-4y)=0.
+\]
+把上式看成 $\cos x$ 的二次方程，由判别式 $\Delta \geqslant 0$，即
+\[
+[-2y(2y-1)]^2-4(y^2+1)(4y^2-4y) \geqslant 0,
+\]
+化简后，得 $3y^2-4y \leqslant 0$，得解
+\[
+0 \leqslant y \leqslant \frac{4}{3}.
+\]
+
+注意，这时绝不能轻率地断言 $y_{\min}=0$ 和 $y_{\max}=\dfrac{4}{3}$。因为这里当作自变量的 $\cos x$ 的值被限制在 $[-1, 1]$ 内，而且在上面解答过程中又施行了“两边平方”运算。因此，我们不能断定其中的“等号”能否成立，必须通过检验。这时，将取等号的 $y$ 值直接代入到原函数式中来检验比较简单。
+
+将 $y=0$ 代入原来的函数表达式，得 $\dfrac{1+\sin x}{2-\cos x}=0$，即 $\sin x=-1$。由此可知，当 $x=\dfrac{3}{2}\pi$ 时，有 $y_{\min}=0$；把 $y=\dfrac{4}{3}$ 代入，得 $\dfrac{1+\sin x}{2-\cos x}=\dfrac{4}{3}$，这个三角方程在 $[0, 2\pi]$ 内有解 $x=\dfrac{\pi}{2}-\arcsin\left(\dfrac{4}{5}\right)$，所以当 $x=\dfrac{\pi}{2}-\arcsin\left(\dfrac{4}{5}\right)$ 时，有
+\[
+y_{\max}=\frac{4}{3}.
+\]
+
+iii. 利用不等式法。
+
+在熟知的众多三角公式中，有很多是涉及到等于定值的公式，例如，$\sin^2 x+\cos^2 x=1$，$\tg x \cdot \ctg x=1$，$2\sin^2 x+\cos 2x=1$，等等。这些都给利用不等式法（本书第 20、21 页的定理 4、5）来确定某些三角式的极值带来了方便。
+
+\textbf{[例 6]}\quad 求 $y=2\sin^4 x\cos^2 x$ 的最大值。
+
+\textbf{解}\quad 原式可写为
+\[
+y=\sin^2 x \cdot \sin^2 x \cdot 2\cos^2 x.
+\]
+显然 $\sin^2 x+\sin^2 x+2\cos^2 x=2$ 是定值，因此当 $\sin^2 x=2\cos^2 x=\dfrac{2}{3}$，即 $x=k\pi \pm \arccos\dfrac{\sqrt{3}}{3}$ 时，有 $y_{\max}=\left(\dfrac{2}{3}\right)^3=\dfrac{8}{27}$。
+
+\textbf{[例 7]}\quad 在 $\left(0, \dfrac{\pi}{2}\right)$ 内，求 $y=\tg^2 x+\ctg x$ 的最小值。
+
+\textbf{解}\quad 原式可写为
+\[
+y=\tg^2 x+\frac{1}{2}\ctg x+\frac{1}{2}\ctg x.
+\]
+由 $\tg^2 x \cdot \dfrac{1}{2}\ctg x \cdot \dfrac{1}{2}\ctg x=\dfrac{1}{4}$ 是定值，当 $\tg^2 x=\dfrac{1}{2}\ctg x=\sqrt[3]{\dfrac{1}{4}}$，即 $x=\operatorname{arc}\tg\sqrt[3]{\dfrac{1}{2}}$ 时，有 $y_{\min}=3 \cdot \sqrt[3]{\dfrac{1}{4}}=\dfrac{3}{2}\sqrt[3]{2}$。
+
+进一步，如果有一点幂平均的知识（参见本书第 104 页），那么凡形如：$y=a\sin^p x+b\cos^q x$，$y=a\sin^p x\cos^q x$，$y=a\tg^p x+b\ctg^q x$ 及 $y=a\tg^p x+b\sec^q x$（其中 $p$、$q$ 为实数，$a$、$b$ 为正实数，且 $x \in \left(0, \dfrac{\pi}{2}\right)$）等等函数的极值，都可以类似地解决。
+
+iv. 初等微分的方法。
+
+具体的解题步骤，在本书的第 30、32 页上已作了介绍。建议读者应用初等微分的方法，去解一下本节的例题。从中可以体会微分法的适用面较广，思路直捷，但有时候计算量较大。
+
+\zxswsub{3. 三角形中的一类问题}
+
+作为上两节方法的综合应用，本节来讨论在三角形的约束条件下，某些同名三角函数的和与积的极值问题。这类问题是三角函数极值问题中的重要类型，也是中学生经常遇到的问题。这类问题的最基本的形式是：
+
+在 $\triangle ABC$ 中（其三内角分别用 $A$、$B$、$C$ 表示，下同），试求
+\[
+(1)\quad \sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2},
+\]
+\[
+(2)\quad \cos\frac{A}{2}+\cos\frac{B}{2}+\cos\frac{C}{2},
+\]
+\[
+(3)\quad \sin\frac{A}{2} \cdot \sin\frac{B}{2} \cdot \sin\frac{C}{2},
+\]
+\[
+(4)\quad \cos\frac{A}{2} \cdot \cos\frac{B}{2} \cdot \cos\frac{C}{2}
+\]
+等的最大值。
+
+上述问题的解法很多，由于三角形的三个内角之和 $A+B+C=\pi$，即 $\dfrac{A}{2}+\dfrac{B}{2}+\dfrac{C}{2}=\dfrac{\pi}{2}$ 是定值，更兼三角函数是凸函数，这类问题用凸函数的方法来解就比较简捷。下面给出 (1)、(3) 的解题过程，(2)、(4) 的解答留给读者。
+
+\textbf{解}\quad (1) 由于正弦函数 $\sin x$ 在 $\left[0, \dfrac{\pi}{2}\right]$ 内是上凸函数，而 $\dfrac{A}{2}$、$\dfrac{B}{2}$、$\dfrac{C}{2}$ 都在 $\left[0, \dfrac{\pi}{2}\right]$ 内变化，且 $\dfrac{A}{2}+\dfrac{B}{2}+\dfrac{C}{2}=\dfrac{\pi}{2}$ 是定值，由本书第 28 页的定理 6 可知，当 $\dfrac{A}{2}=\dfrac{B}{2}=\dfrac{C}{2}$，即 $\triangle ABC$ 是正三角形时，$\sin\dfrac{A}{2}+\sin\dfrac{B}{2}+\sin\dfrac{C}{2}$ 达到最大值，最大值是
+\[
+3\sin\left(\frac{\frac{A}{2}+\frac{B}{2}+\frac{C}{2}}{3}\right)=3\sin\frac{\pi}{6}=\frac{3}{2}.
+\]
+
+(3) 这里 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$，从形式上看虽不能直接应用本书第 28 页的定理 6，但注意到 $\sin x$ 在 $\left[0, \dfrac{\pi}{2}\right]$ 内是非负的，因此，可由本书第 20 页的不等式 (I')，再结合凸函数的詹森不等式 (III)，可得
+\[
+\begin{aligned}
+\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2} &\leqslant \left[\frac{\sin\frac{A}{2}+\sin\frac{B}{2}+\sin\frac{C}{2}}{3}\right]^3 \\
+&\leqslant \left[\sin\left(\frac{\frac{A}{2}+\frac{B}{2}+\frac{C}{2}}{3}\right)\right]^3 \\
+&= \sin^3\frac{\pi}{6}=\frac{1}{8}.
+\end{aligned}
+\]
+
+上面联合使用的两个不等式的等号，都同时在 $\dfrac{A}{2}=\dfrac{B}{2}=\dfrac{C}{2}$ 时成立，这就是说，当 $\triangle ABC$ 是正三角形时，函数式 $\sin\dfrac{A}{2}\sin\dfrac{B}{2}\sin\dfrac{C}{2}$ 达到最大值 $\dfrac{1}{8}$。
+
+如果将 (1)～(4) 中的 $\dfrac{A}{2}$、$\dfrac{B}{2}$、$\dfrac{C}{2}$ 换为 $A$、$B$、$C$，于是问题变为求
+\[
+(5)\quad \sin A+\sin B+\sin C,
+\]
+\[
+(6)\quad \cos A+\cos B+\cos C \footnotemark,
+\]
+\footnotetext{由于余弦函数 $\cos x$ 仅在 $[0, \frac{\pi}{2}]$ 内是上凸函数（在 $[\frac{\pi}{2}, \pi]$ 是下凸的），而内角 $A$、$B$、$C$ 是在 $[0, \pi]$ 内变动，即角度变化范围不在余弦函数的同一凸性区间，因此，直接使用凸函数方法只能确定出“在锐角三角形的情况下，$\cos A+\cos B+\cos C$ 的最大值。”当 $\triangle ABC$ 是一般三角形时，求 (6) 式的最大值可借助于三角形的恒等式 $\cos A+\cos B+\cos C=1+4\sin\frac{A}{2}\sin\frac{B}{2}\sin\frac{C}{2}$，从而利用 (3) 的结果来确定 (6) 式的最大值。}
+\[
+(7)\quad \sin A \cdot \sin B \cdot \sin C,
+\]
+\[
+(8)\quad \cos A\cos B\cos C
+\]
+等的最大值。
+
+读者可以类似地用凸函数的方法得到：(5)～(8) 的最大值，仍当 $\triangle ABC$ 为正三角形时达到。
+
+用凸函数的方法求解此类问题时，要注意三角函数并不是对任意角度都保持同一的凸性（例如，$\sin x$ 在 $[0, \pi]$ 是上凸函数，而在 $[\pi, 2\pi]$ 是下凸函数，等等），因此，当问题里的角度变化范围不属于同一凸性区域时，就不能直接使用凸函数方法。
+
+\textbf{[例 8]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\cos 3A+\cos 3B+\cos 3C
+\]
+的最大值。
+
+显然，这里的角度 $3A$、$3B$、$3C$ 的变化范围是 $(0, 3\pi)$，不属于余弦函数的同一凸性区域。因此，不能使用凸函数方法来解。注意到本例的目标函数利用和差化积与倍角公式可以变形为关于某一三角函数的二次方程的形式，从而可以用判别式法来解。
+
+\textbf{解}\quad 由和差化积公式，有
+\[
+\cos 3A+\cos 3B=2\cos\frac{3}{2}(A+B)\cos\frac{3}{2}(A-B).
+\]
+由 $C=\pi-(A+B)$ 及倍角公式，有
+\[
+\begin{aligned}
+\cos 3C &= \cos 3[\pi-(A+B)]=-\cos 3(A+B) \\
+       &= 1-2\cos^2\frac{3}{2}(A+B).
+\end{aligned}
+\]
+于是
+\[
+L=-2\cos^2\frac{3}{2}(A+B)+2\cos\frac{3}{2}(A-B)\cos\frac{3}{2}(A+B)+1.
+\]
+从而得到关于 $\cos\dfrac{3}{2}(A+B)$ 的二次方程式
+\[
+\begin{aligned}
+& 2\cos^2\frac{3}{2}(A+B)-2\cos\frac{3}{2}(A-B)\cos\frac{3}{2}(A+B) \\
+& \quad +(L-1)=0.
+\end{aligned}
+\]
+由 $\Delta \geqslant 0$，即 $4\cos^2\dfrac{3}{2}(A-B)-8(L-1) \geqslant 0$，解得
+\[
+L \leqslant \frac{1}{2}\cos^2\frac{3}{2}(A-B)+1.
+\]
+由于 $\cos^2\dfrac{3}{2}(A-B) \leqslant 1$，其中等号在 $A=B$ 时成立，所以
+\[
+L \leqslant \frac{1}{2}\cos^2\frac{3}{2}(A-B)+1 \leqslant \frac{1}{2}+1=\frac{3}{2}.
+\]
+其中等号成立时，还应有
+\[
+\cos\frac{3}{2}(A+B)=-\frac{b}{2a}=-\frac{-2\cos\frac{3}{2}(A-B)}{4}=\frac{1}{2},
+\]
+从而得到 $\dfrac{3}{2}(A+B)=\dfrac{1}{3}\pi$，即 $A+B=\dfrac{2}{9}\pi$。由于同时还应有 $A=B$，这就得到：当 $A=B=\dfrac{1}{9}\pi$、$C=\dfrac{7}{9}\pi$ 时，$L$ 取得最大值，且 $L_{\max}=\dfrac{3}{2}$。
+
+本例的解法具有一定的普遍性。例如，象形如 $\cos nA+\cos nB+\cos nC$ 及 $\cos nA \cdot \cos nB \cdot \cos nC$（其中 $n$ 是正整数）等类型的极值问题，都可以通过三角式变形后，利用判别式法并结合有界性得到解决。
+
+\textbf{[例 9]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\sin 3A+\sin 3B+\sin 3C
+\]
+的最大值。
+
+本例的形式和例 7\footnote{原文如此，当为例 8。}类似，但用例 7 的方法却不能取得成功，这是因为这里的目标函数不能类似地变形为关于某个三角函数的二次方程的形式，因此得另选它法。下面我们利用不等式法并结合有界性来解决本例。
+
+\textbf{解}\quad 由和差化积公式，有
+\[
+\sin 3A+\sin 3B=2\sin\frac{3}{2}(A+B)\cos\frac{3}{2}(A-B).
+\]
+不失一般性，设 $\triangle ABC$ 中最小角是 $A$、最大角是 $C$，即 $A \leqslant B \leqslant C$。显然，$A+B \leqslant \dfrac{2}{3}\pi$，令 $\alpha=\dfrac{3}{2}(A+B) \leqslant \pi$。即 $\sin\alpha \geqslant 0$。又由余弦函数的有界性，有 $\cos\dfrac{3}{2}(A-B) \leqslant 1$（其中等号当且仅当 $A=B$ 时成立）。于是
+\[
+\sin 3A+\sin 3B \leqslant 2\sin\alpha,
+\]
+其中等号当且仅当 $A=B$ 时成立。
+
+另一方面，$\sin 3C=\sin 3(A+B)=\sin 2\alpha$，得
+\[
+\begin{aligned}
+L &= \sin 3A+\sin 3B+\sin 3C \\
+  &\leqslant 2\sin\alpha+\sin 2\alpha=2\sin\alpha(1+\cos\alpha).
+\end{aligned}
+\]
+由几何平均数不大于算术平均数，能够有
+\[
+\begin{aligned}
+& [2\sin\alpha(1+\cos\alpha)]^2 \\
+& \quad = 4\sin^2\alpha(1+\cos\alpha)^2=\frac{4}{3} \cdot 3(1-\cos\alpha)(1+\cos\alpha)^3 \\
+& \quad \leqslant \frac{4}{3}\left[\frac{3(1-\cos\alpha)+(1+\cos\alpha)+(1+\cos\alpha)+(1+\cos\alpha)}{4}\right]^4 \\
+& \quad = \frac{4}{3}\left(\frac{6}{4}\right)^4=\frac{27}{4}.
+\end{aligned}
+\]
+由于 $\sin\alpha \geqslant 0$（因 $\alpha \in (0, \pi]$），$1+\cos\alpha \geqslant 0$，所以
+\[
+2\sin\alpha(1+\cos\alpha) \leqslant \frac{3}{2}\sqrt{3},
+\]
+上式等号在 $3(1-\cos\alpha)=1+\cos\alpha$ 时成立。此时，$\cos\alpha=\dfrac{1}{2}$，解得 $\alpha=\dfrac{1}{3}\pi$，即 $\dfrac{3}{2}(A+B)=\dfrac{1}{3}\pi$，得 $A+B=\dfrac{2}{9}\pi$。
+
+综上讨论，可知 $L$ 的最大值是在 $A=B$ 及 $A+B=\dfrac{2}{9}\pi$，即 $A=B=\dfrac{1}{9}\pi$、$C=\dfrac{7}{9}\pi$ 时达到，且 $L_{\max}=\dfrac{3}{2}\sqrt{3}$。
+
+本例的解法还可用来解决形如 $\sin nA+\sin nB+\sin nC$ 及 $\sin nA \cdot \sin nB \cdot \sin nC$（$n$ 为正整数）一类函数的极值问题。
+
+\textbf{[例 10]}\quad 在 $\triangle ABC$ 中，求函数
+\[
+L=\sin^2\frac{3}{2}A+\sin^2\frac{3}{2}B+\sin^2\frac{3}{2}C
+\]
+的最小值。
+
+这里目标函数是二次的，用倍角公式降次后，目标函数即可变形为我们所熟悉的类型。
+
+\textbf{解}\quad 应用倍角公式，目标函数变形为
+\[
+\begin{aligned}
+L &= \frac{1}{2}(1-\cos 3A)+\frac{1}{2}(1-\cos 3B)+\frac{1}{2}(1-\cos 3C) \\
+  &= \frac{3}{2}-\frac{1}{2}(\cos 3A+\cos 3B+\cos 3C).
+\end{aligned}
+\]
+显然，当 $\cos 3A+\cos 3B+\cos 3C$ 达到最大值时，$L$ 达到最小值。由例 8 可知，当 $A=B=\dfrac{1}{9}\pi$，$C=\dfrac{7}{9}\pi$ 时，$L$ 取得最小值，且 $L_{\min}=\dfrac{3}{2}-\dfrac{1}{2}\times\dfrac{3}{2}=\dfrac{3}{4}$。
+
+对于形如 $\sin^2\dfrac{nA}{2}+\sin^2\dfrac{nB}{2}+\sin^2\dfrac{nC}{2}$ 及 $\cos^2\dfrac{nA}{2}+\cos^2\dfrac{nB}{2}+\cos^2\dfrac{nC}{2}$（其中 $n$ 是正整数）等一类问题，均可用类似于本例的方法，用倍角公式降次后变形为例 8 的类型而得到解决。
+
+\zxswsub{4. 三角代换方法的应用}
+
+对于某些代数函数的极值问题，如果根据其目标函数的自变量的取值范围，可以选取一个恰当的三角函数进行代换，从而能够把目标函数化成一个较简单的三角式，进而采用本章所述的方法来解，将会简单得多。例如，本书第 17 页所讨论的问题：求函数 $y=2x+\sqrt{5-x^2}$ 的最大值与最小值。
+
+\textbf{解}\quad 注意到目标函数的自变量的取值范围是 $x^2 \leqslant 5$，即 $-\sqrt{5} \leqslant x \leqslant \sqrt{5}$。因此，可令 $x=\sqrt{5}\sin\theta$，其中 $-\dfrac{\pi}{2} \leqslant \theta \leqslant \dfrac{\pi}{2}$。代入目标函数，得
+\[
+\begin{aligned}
+y &= 2\sqrt{5}\sin\theta+\sqrt{5(1-\sin^2\theta)} \\
+  &= 2\sqrt{5}\sin\theta+\sqrt{5}\cos\theta.
+\end{aligned}
+\]
+设辅助角 $\varphi$，令 $\cos\varphi=\dfrac{2}{5}\sqrt{5}$，$\sin\varphi=\dfrac{1}{5}\sqrt{5}$，于是
+\[
+y=5\sin(\theta+\varphi).
+\]
+
+由 $-\dfrac{\pi}{2} \leqslant \theta \leqslant \dfrac{\pi}{2}$，得 $-\dfrac{\pi}{2}+\varphi \leqslant \theta+\varphi \leqslant \dfrac{\pi}{2}+\varphi$，所以当 $\theta+\varphi=\dfrac{\pi}{2}$，即 $\theta=\dfrac{\pi}{2}-\varphi$ 时，$y$ 取得最大值，即 $y_{\max}=5\sin\dfrac{\pi}{2}=5$。取得最大值时的 $x=\sqrt{5}\sin\theta=\sqrt{5}\sin\left(\dfrac{\pi}{2}-\varphi\right)=\sqrt{5}\cos\varphi=\sqrt{5}\cdot\dfrac{2}{5}\sqrt{5}=2$。
+
+由于 $-\dfrac{\pi}{2}+\varphi \leqslant \theta+\varphi \leqslant \dfrac{\pi}{2}+\varphi$，即 $\sin(\theta+\varphi) \neq -1$。注意到 $\sin x$ 在 $\left[-\dfrac{\pi}{2}+\varphi, \dfrac{\pi}{2}\right]$ 内是增函数，所以 $y=5\sin(\theta+\varphi)$ 的最小值在端点处取得，即当 $\theta+\varphi=-\dfrac{\pi}{2}+\varphi$，也就是 $\theta=-\dfrac{\pi}{2}$ 时，有 $y_{\min}=5\sin\left(-\dfrac{\pi}{2}+\varphi\right)=-5\cos\varphi=-2\sqrt{5}$。取得这个最小值的 $x=\sqrt{5}\sin\theta=\sqrt{5}\sin\left(-\dfrac{\pi}{2}\right)=-\sqrt{5}$。
+
+上述结果与本书第 17 页的结果是一致的。但讨论过程要简单得多。
+
+在应用三角代换的方法解代数极值问题的时候，必须注意目标函数的定义域，应根据定义域的不同，选取不同的三角代换。同时还必须注意确定出三角变换中的角度的取值范围。例如，一般说来，当自变量 $x \in [-a, a]$ 时，可令代换 $x=a\sin\theta$，其中 $\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$；或 $x=a\cos\theta$，其中 $\theta \in [0, \pi]$。当自变量 $x \in [0, a]$ 时，可令 $x=a\sin\theta$，其中 $\theta \in \left[0, \dfrac{\pi}{2}\right]$；或令 $x=a\sin^2\theta$，其中 $\theta \in \left[-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right]$。当自变量 $x \geqslant a \geqslant 0$ 时，那么可令 $x=a\sec\theta$，其中 $\theta=\left[0, \dfrac{\pi}{2}\right)$。当 $x$ 为任意实数时，可令 $x=\tg\theta$，其中 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$。等等。
+
+\textbf{[例 11]}\quad 若 $x$ 是正变数，求函数 $y=\dfrac{x}{\sqrt{x^2-4}}+\dfrac{1}{2}x$ 的最小值。
+
+\textbf{解}\quad 由 $x$ 是正变数及目标函数中的根号，可知自变量的允许值是 $x>2$。因此，可令 $x=2\sec\theta$，其中 $\theta \in \left(0, \dfrac{\pi}{2}\right)$。代入目标函数，得
+\[
+\begin{aligned}
+y &= \frac{2\sec\theta}{\sqrt{4\sec^2\theta-4}}+\sec\theta \\
+  &= \csc\theta+\sec\theta=\sec\left(\frac{\pi}{2}-\theta\right)+\sec\theta.
+\end{aligned}
+\]
+因 $\sec x$ 在 $\left(0, \dfrac{\pi}{2}\right)$ 内是下凸函数，由本书第 28 页的定理 6 可知，当 $\dfrac{\pi}{2}-\theta=\theta$，即 $\theta=\dfrac{\pi}{4}$ 时（此时的 $x=2\sec\dfrac{\pi}{4}=2\sqrt{2}$），$y$ 有最小值
+\[
+y_{\min}=2\sec\left[\frac{\left(\frac{\pi}{2}-\theta\right)+\theta}{2}\right]=2\sec\frac{\pi}{4}=2\sqrt{2}.
+\]
+
+\textbf{[例 12]}\quad 求函数 $y=\dfrac{x-x^3}{1+2x^2+x^4}$ 的最大值与最小值。
+
+\textbf{解}\quad 易知目标函数的自变量的取值范围是一切实数，可令 $x=\tg\theta$，其中 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$。目标函数变为
+\[
+\begin{aligned}
+y &= \frac{x(1-x^2)}{(1+x^2)^2}=\frac{\tg\theta}{1+\tg^2\theta} \cdot \frac{1-\tg^2\theta}{1+\tg^2\theta} \\
+  &= \frac{1}{2}\sin 2\theta\cos 2\theta=\frac{1}{4}\sin 4\theta.
+\end{aligned}
+\]
+
+由 $\theta \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)$，知 $4\theta \in (-2\pi, 2\pi)$。因此，当 $\sin 4\theta=1$，这时 $\theta=\dfrac{\pi}{8}$ 或 $\theta=-\dfrac{3}{8}\pi$，即 $x=\tg\dfrac{\pi}{8}=\sqrt{2}-1$ 或 $x=\tg\left(-\dfrac{3}{8}\pi\right)=-\sqrt{2}-1$ 时，有
+\[
+y_{\max}=\frac{1}{4};
+\]
+当 $\sin 4\theta=-1$，这时 $\theta=\dfrac{3}{8}\pi$ 或 $\theta=-\dfrac{\pi}{8}$，即 $x=\tg\dfrac{3}{8}\pi=\sqrt{2}+1$ 或 $x=-\sqrt{2}+1$ 时，有
+\[
+y_{\min}=-\frac{1}{4}.
+\]
+
+这两道例题若用代数方法来解，计算量都是很大的。这里采用三角代换的方法，显得十分简捷。
+
+\zxswsub{练习二}
+
+1. 求下列各三角式的最大值与最小值。
+
+(i) $y=12\sin x+4\cos^2 x$；
+
+(ii) $y=\cos 2x+3\sin x$；
+
+(iii) $y=\sin^6 x+\cos^6 x$；
+
+(iv) $y=\sin^{10} x+10\sin^2 x\cos^2 x+\cos^{10} x$；
+
+(v) $y=\sin\left(3x+\dfrac{\pi}{6}\right)\cos\left(x+\dfrac{2}{9}\pi\right)$；
+
+(vi) $y=\dfrac{\sec^2 x-\tg x}{\sec^2 x+\tg x}$；
+
+(vii) $y=\dfrac{2\sin x+1}{3\sin x+4}$；
+
+(viii) $y=\dfrac{1+\sin x}{2+\cos x}$；
+
+(ix) $y=\dfrac{2\sin x-\cos 2x+3}{2\sin^2 x+2}$；
+
+(x) $y=\sqrt{a^2\cos^2 x+b^2\sin^2 x}+\sqrt{a^2\sin^2 x+b^2\cos^2 x}$（其中 $a$、$b$ 是常数）。
+
+2. 利用三角代换，用三角法求下列函数的最大值与最小值。并就此归纳此法的特点及简便程度。
+
+(i) $y=x-2+\sqrt{4-x^2}$；
+
+(ii) $y=\dfrac{\sqrt{3}x+1}{\sqrt{x^2+1}}+2$；
+
+(iii) $y=\dfrac{2(2+\sqrt{1-x^2})+x}{1+\sqrt{1-x^2}}+\dfrac{1-\sqrt{1-x^2}}{x}$。
+
+3. 当 $\triangle ABC$ 为何形状时，下列各式有最小值，最小值是多少？
+
+(i) $\cos 2A+\cos 2B+\cos 2C$；
+
+(ii) $\cos 4A+\cos 4B+\cos 4C$；
+
+(iii) $\sin^2\dfrac{A}{2}+\sin^2\dfrac{B}{2}+\sin^2\dfrac{C}{2}$；
+
+(iv) $\tg^2\dfrac{A}{2}+\tg^2\dfrac{B}{2}+\tg^2\dfrac{C}{2}$；
+
+(v) $\dfrac{\sin A+\sin B+\sin C}{\sin A \cdot \sin B \cdot \sin C}$。
+
+4. 当 $\triangle ABC$ 为何形状时，下列各式有最大值，最大值是多少？
+
+(i) $\sin 2A+\sin 2B+\sin 2C$；
+
+(ii) $\sin 2A \cdot \sin 2B \cdot \sin 2C$；
+
+(iii) $\cos 3A \cdot \cos 3B \cdot \cos 3C$；
+
+(iv) $\sin^2 3A+\sin^2 3B+\sin^2 3C$；
+
+(v) $\sin A+\sin B+\sin C-\cos A-\cos B-\cos C$。
+
+5. 复数 $z$ 满足 $\left|z+\dfrac{1}{z}\right|=1$，当 $z$ 的幅角为何值时，$|z|$ 有最大值。
+
+6. 怎样的直角三角形，比值 $\dfrac{r}{R}$ 最大？其中 $r$、$R$ 分别表示三角形的内切圆与外接圆的半径。
+
+7. 在定圆内的所有内接等腰三角形中，试求内接等腰三角形的底边与底边上之高的和的最大值。
+
+8. 如图所示，半圆 $O$ 的直径为 $2$，$A$ 为直径延长线上一点，且 $OA=2$。$B$ 为半圆周上动点。以 $AB$ 为一边，作等边三角形 $ABC$。问 $B$ 在什么位置时，四边形 $OACB$ 的面积最大，最大值是多少？
+
+\zxswfig{0.78}{tikz/dig_p064_001}{}
+
+9. 如图所示，$\angle AOB=90^\circ$，$OA=2a$，$OB=3a$。以 $OA$ 为直径的半圆上有动点 $P$，连结 $OP$ 并延长至 $C$，使 $PO=PA$，求 $\triangle OPA$ 与 $\triangle OBC$ 面积之和 $S$ 的最大值。
+
+10. 在 $\triangle ABC$ 中，$AB=AC=a$。以 $BC$ 向外作正三角形 $BCD$（如图）。试问当顶角 $A$ 为何值时，(i) $AD$ 最长；(ii) 四边形 $ABDC$ 的面积最大。
+
+\zxswfig{0.25}{tikz/dig_p065_001}{(第 10 题图)}
+
+11. 在一半径为 $R$ 的已知球内作内接圆柱，试求圆柱全面积的最大值。
+
+12. 有一个半径为 $r$ 的球，试问外切于此球的圆锥中，当圆锥母线与底面夹角多大时，外切圆锥的全面积最小？
+
+13. 在一张半径为 $R$ 的圆桌的正中央上空挂一盏电灯，问电灯离桌面的高度是多少时，才能使桌子的边缘处最亮？（提示：照度 $I$ 与 $\sin\theta$ 成正比，而与距离 $l$ 的平方成反比。）
+
+14. 悬空垂直于地面的细棒 $AB=5$ 尺，下端 $B$ 距离人的眼睛的高度 $BC=4$ 尺。问人应站在离 $C$ 点多远时，才能使看细棒 $AB$ 的视角最大？（即 $\angle ADB$ 最大。）
+
+\zxswfigpair{tikz/dig_p065_002}{(第 13 题图)}{tikz/dig_p065_003}{(第 14 题图)}

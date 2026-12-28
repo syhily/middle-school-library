@@ -1,0 +1,119 @@
+\zxswsec{32. 矩阵与拗口令}
+
+只要一说到拗口令，大家自然会联想到滑稽和相声。但是，拗口令却也有以很严肃的课题作为背景材料的。
+
+譬如说，过去曾有人片面夸大汉字的缺点，打算废弃汉字，用拼音文字取代。对此，身居国外的著名语言学家赵元任先生断然予以反对。他编了一个非常别致的拗口令，名叫“施氏食狮史”。其中的词句是：
+
+施氏食狮史。石室侍士施氏，嗜狮，誓食十狮。氏时时适市视狮。十时，适十狮适市。是时，适施氏适市，氏视是十狮，恃矢势，使是十狮逝世。氏拾是十狮尸，适石室，石室湿，氏使侍拭石室。石室拭，氏始试食是十狮尸，食时，始识是十狮尸，实十石狮尸。试释是事。
+
+虽然是文言文，用汉字写出来，其意思是完全清楚的。但如果用汉语拼音来写，即使加上阴平、阳平、上、去声等的不同记号，将是什么样子呢？！它将是：
+
+shī shì shí shī shǐ. shí shì shì shì shī shì, …
+
+写到这里，你们一定要摇手示意，制止我不要再往下写了。
+
+因为一直写到最后一个字都是 shi，显然是一笔糊涂帐，谁也不懂它的意思了。
+
+几乎各种语言里都有拗口令。下面便是英语中的一个实例，它是非常有名的，英、美儿童大多会唱诵：
+
+Peter piper picked a peck of pickled pepper; A peck of pickled pepper \zxswerrata{Poter}{当作“Peter”} piper picked; if Peter piper picked a peck of pickled pepper, where's the peck of pickled pepper Peter piper picked.
+
+听起来不但非常拗口，而且其中出现了大量重复的字母。
+
+能不能把它编成密码呢？当然，信息的内容只是儿戏，根本无密可保，不过，用它作为素材来说明一种特殊的，而且很重要的编码方法，倒是可取的。
+
+编码是采用矩阵\footnote{把 $m\times n$ 个数 $a_{11},a_{12},\cdots,a_{1n}$；$a_{21},a_{22},\cdots,a_{2n}$；$a_{m1},a_{m2},\cdots,a_{mn}$ 排成 $m$ 行、$n$ 列的矩阵 $\begin{pmatrix}a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\cdots&\cdots&\cdots&\cdots\\a_{m1}&a_{m2}&\cdots&a_{mn}\end{pmatrix}$ 叫做 $m$ 行 $n$ 列的矩阵。例如，$\begin{pmatrix}2&4&5\\9&7&8\\4&6&3\end{pmatrix}$，$\begin{pmatrix}4\\3\\8\end{pmatrix}$ 等都是矩阵。}来进行的。
+
+对于矩阵的乘法，我们有如下公式：
+
+\[
+\begin{pmatrix}
+k_{11} & k_{12} & k_{13}\\
+k_{21} & k_{22} & k_{23}\\
+k_{31} & k_{32} & k_{33}
+\end{pmatrix}
+\begin{pmatrix}p_1\\p_2\\p_3\end{pmatrix}
+=
+\begin{pmatrix}
+k_{11}p_1+k_{12}p_2+k_{13}p_3\\
+k_{21}p_1+k_{22}p_2+k_{23}p_3\\
+k_{31}p_1+k_{32}p_2+k_{33}p_3
+\end{pmatrix}
+=
+\begin{pmatrix}c_1\\c_2\\c_3\end{pmatrix}.
+\]
+
+为了说明方便起见，让我们把拗口令中的前 15 个字母 Peter piper picke 分为五组，每组三个字母，看一看用矩阵编出来的密码将是什么样子。
+
+\begin{center}
+\textit{pet\quad erp\quad ipe\quad rpi\quad cke}
+\end{center}
+
+先按照英文字母 $a$，$b$，$c$，$d$，… 的自然顺序，把字母转变成数。例如 $e=5$，$i=9$，$p=16$，$r=18$，$t=20$，…，把每组三个数各组成一个矩阵，如
+
+\[
+\begin{pmatrix}16(p)\\5(e)\\20(t)\end{pmatrix},\quad
+\begin{pmatrix}5(e)\\18(r)\\16(p)\end{pmatrix},\quad
+\begin{pmatrix}9(i)\\16(p)\\5(e)\end{pmatrix},\quad \cdots
+\]
+
+然后选择一个矩阵，例如
+
+\[
+\begin{pmatrix}
+14 & 8 & 3\\
+8 & 5 & 2\\
+3 & 2 & 1
+\end{pmatrix},
+\]
+
+作为编码矩阵。把这个编码矩阵分别与上述各个矩阵相乘，得到如下一系列矩阵：
+
+\[
+\begin{aligned}
+\begin{pmatrix}14 & 8 & 3\\8 & 5 & 2\\3 & 2 & 1\end{pmatrix}
+\begin{pmatrix}16\\5\\20\end{pmatrix}
+&=
+\begin{pmatrix}14\times 16+8\times 5+3\times 20\\8\times 16+5\times 5+2\times 20\\3\times 16+2\times 5+1\times 20\end{pmatrix}\\
+&=
+\begin{pmatrix}324\\193\\78\end{pmatrix};
+\end{aligned}
+\]
+
+\[
+\begin{pmatrix}14 & 8 & 3\\8 & 5 & 2\\3 & 2 & 1\end{pmatrix}
+\begin{pmatrix}5\\18\\16\end{pmatrix}
+=
+\begin{pmatrix}262\\162\\67\end{pmatrix};
+\qquad
+\begin{pmatrix}14 & 8 & 3\\8 & 5 & 2\\3 & 2 & 1\end{pmatrix}
+\begin{pmatrix}9\\16\\5\end{pmatrix}
+=
+\begin{pmatrix}269\\162\\64\end{pmatrix};
+\]
+
+\begin{center}
+$\cdots\cdots\cdots\cdots\cdots$
+\end{center}
+
+（实际计算时还可以简化，这里就不介绍了。）
+
+于是我们得到了拗口令变换后的密码：
+
+\begin{center}
+324\ 193\ 78\ 262\ 162\ 67\ 269\ 162\ 64\ 407\ \zxswerrata{248}{按矩阵乘法应为 $242$}\ 95\ 145\ 89\ 36…
+\end{center}
+
+将每一数码除以 26，所得余数 1，2，3，… 按顺序分别转换成字母（整除时为 z），于是可得密码：
+
+\begin{center}
+\texttt{lkzbfoiflqnqokj……}
+\end{center}
+
+请看，原文中那些雷同的字母 $p$，$e$，$i$，$r$，…，全部被变掉了，哪里还有蛛丝马迹可寻？
+
+对方收到了这份密码，仍旧运用矩阵的有关知识，作一些运算，就能得出与字母相应的数，从而读出原文。
+
+矩阵运算在目前已不算什么难事，几乎任何一台计算机都可以执行。但是敌方的破译将是极其困难的。
+
+这种密码，是在 1929 年由美国纽约亨特大学的希尔（L. S. Hill）想出来的。当时由于受到技术条件的限制，只能在小范围内应用，但是他的工作却对密码学产生了巨大影响。从此以后，各种数学方法对密码学进行了全面的渗透，使密码学日益变成了“彻头彻尾的数学”。

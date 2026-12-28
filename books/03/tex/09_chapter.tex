@@ -1,0 +1,69 @@
+\zxswsec{九、证明和差倍分关系}
+
+和差倍分一类题目，实质上是比例问题和复杂比例问题的特例，方法比较简单，这里简略地介绍一下。
+
+\textbf{[证题术 5]}\quad 线段的和差倍分问题，常可化为有关三角形面积的和差倍分问题来解决。
+
+\textbf{[例 1]}\quad $\triangle ABC$ 的中线 $AD$、$BE$ 相交于 $M$。求证：$MD = \frac{1}{3}AD$。（图 28）
+
+\zxswblockr{0.36}{tikz/dig_p051_001}{图 28}{\textbf{证明}\quad 由比例定理
+\[\frac{\triangle AMB}{\triangle AMC} = \frac{BD}{CD} = 1,\]\[\frac{\triangle AMB}{\triangle CMB} = \frac{AE}{CE} = 1,\]}\noindent
+\[\therefore\quad \triangle AMB = \triangle CMB = \triangle AMC = \frac{1}{3}\triangle ABC,\]\[\therefore\quad \frac{MD}{AD} = \frac{\triangle BMC}{\triangle ABC} = \frac{1}{3}. \qquad \square\]
+
+上例是大家熟知的命题。由它可导出“三角形三中线交于一点”的定理。读者不妨将这里的证法与教科书上常用证法作一对比，体会一下应用面积关系解题的特点。
+
+\textbf{[例 2]}\quad 如图 29，在等腰 $\triangle ABC$ 的底边 $CB$ 的延长线上任取一点 $P$，由 $P$ 向两腰 $AB$、$AC$ 分别引垂线 $PM$、$PN$，$M$、$N$ 为垂足，腰上的高为 $h$。求证：
+\[|PM - PN| = h.\]
+
+\zxswfig{0.44}{tikz/dig_p052_001}{图 29}
+\textbf{证明}\quad 令 $\triangle ABC$ 的腰为 $b$。由面积方程，得
+\[|\triangle PAC - \triangle PAB| = \triangle ABC.\]
+由面积公式，得\noindent
+\[\begin{aligned}
+\left|\frac{1}{2}PN \cdot AC - \frac{1}{2}PM \cdot AB\right| &= \frac{1}{2}bh,\\
+\frac{1}{2}b|PM - PN| &= \frac{1}{2}bh,\\
+\therefore\quad |PM - PN| &= h.
+\end{aligned}\qquad \square\]
+
+\textbf{[例 3]}\quad 如图 30，已知 $\triangle ABC$ 的三边 $a$、$b$、$c$ 成等差数列，求证：（1）$\triangle ABC$ 重心 $G$ 与内心 $O$ 的连线平行于 $AC$；（2）$|b - a| = 3GO$。
+
+\textbf{证明}\quad（1）设 $AC$ 上的中线为 $BD$，那末
+\[\frac{\triangle GAC}{\triangle ABC} = \frac{GD}{BD} = \frac{1}{3},\]
+\[\therefore\quad \triangle GAC = \frac{1}{3}\triangle ABC.\]
+
+\zxswfig{0.42}{tikz/dig_p052_002}{图 30}
+令 $\triangle ABC$ 内切圆的半径为 $r$，那末\noindent
+\[\triangle ABC = \frac{1}{2}(a + b + c)r = \frac{3}{2}br = 3\triangle OAC.\]
+\[\therefore\quad \triangle GAC = \triangle OAC,\]
+\[\therefore\quad OG \parallel AC.\]
+
+（2）设直线 $OG$ 分别交 $AB$、$BC$ 于 $E$、$F$。为确定起见，不妨设 $O$ 在 $EG$ 上，由比例定理，得
+\[\frac{GF + OG}{GF} = \frac{\triangle BOC}{\triangle BGC} = \frac{\frac{1}{2}ar}{\frac{1}{3}\triangle ABC} = \frac{\frac{1}{2}ar}{\frac{1}{2}br} = \frac{a}{b}.\]
+但是
+\[GF = \frac{1}{2}EF = \frac{1}{2} \cdot \frac{2}{3} \cdot AC = \frac{b}{3},\]
+\[\therefore\quad 1 + \frac{3OG}{b} = \frac{a}{b},\]
+\[\therefore\quad |b - a| = 3OG. \qquad \square\]
+
+\textbf{[例 4]}\quad 等边 $\triangle ABC$ 内接于圆 $O$，在 $\overset{\frown}{BC}$ 上任取一点 $P$。求证：$PA = PB + PC$。（图 31）
+
+\zxswblockr{0.35}{tikz/dig_p053_001}{图 31}{\textbf{证明}\quad 列出面积方程
+\[S_{ABPC} = \triangle PAB + \triangle PAC.\]
+由面积公式，得}\noindent
+\[\begin{aligned}
+&\frac{1}{2}PA \cdot BC\sin\angle AQC\\
+={}&\frac{1}{2}PA \cdot PB\sin\angle BPA + \frac{1}{2}PA \cdot PC\sin\angle CPA,
+\end{aligned}\]\[\therefore\quad BC\sin(\angle APC + \angle BCP) = (PB + PC)\sin 60^{\circ}.\]\[\because\quad \angle APC = 60^{\circ} = \angle ACB,\]\[\therefore\quad BC\sin\angle ACP = (PB + PC)\sin\angle APC.\]
+$\because\quad BC = AC$，由正弦定理，得
+\[\therefore\quad PB + PC = BC \cdot \frac{\sin\angle ACP}{\sin\angle APC} = AP. \qquad \square\]
+
+\zxswsub{练习题八}
+
+1. 在 $\triangle ABC$ 的 $AB$、$AC$ 边上分别取 $D$、$E$，连结 $CD$、$BE$ 相交于 $O$。$\frac{AD}{BD} = \lambda$，$\frac{AE}{CE} = \mu$。求证：$\frac{DO}{CO} = \frac{\mu}{1+\lambda}$，$\frac{EO}{BO} = \frac{\lambda}{1+\mu}$。并说明例 1 是这一题的特例。
+
+2. 在 $\triangle ABC$ 中，重心 $G$ 和内心 $O$ 的连线平行于 $AC$。求证：$AB + BC = 2AC$。
+
+3. 在等腰 $\triangle ABC$ 底边 $BC$ 上任取一点 $P$，自 $P$ 向两腰作垂线 $PD$、$PE$；设 $AB$ 边上的高为 $h$，求证：$PD + PE = h$。
+
+4. 在等边三角形内任取一点 $P$。求证：$P$ 到三边距离之和为常数，这个常数为等边三角形的高，如果点 $P$ 在三角形的外部，那末又有什么类似的结论？
+
+5. $AE$ 是 $\triangle ABC$ 中 $\angle A$ 的平分线，$AC = 3AB$，自点 $C$ 作 $AE$ 的垂线交 $AE$ 的延长线于 $D$。求证：$AD = 2AE$。

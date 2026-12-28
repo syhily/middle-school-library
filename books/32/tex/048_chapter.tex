@@ -1,0 +1,42 @@
+\zxswsec{48. 圆的渐伸线的切线和法线}
+
+如图 48.1，设 $P(x,\ y)$ 是圆的渐伸线上的任意点，$B$ 是基圆上的对应点，则 $PB$ 是基圆的切线，因而 $PB$ 垂直于半径 $OB$。又设 $\angle AOB=\varphi$，则由第 47 节的结果得到
+\[
+\begin{aligned}
+x & = a(\cos\varphi+\varphi\sin\varphi),\\y & = a(\sin\varphi-\varphi\cos\varphi).
+\end{aligned}
+\]
+用撇号表示对参数 $\varphi$ 的导数，对 $\varphi$ 求导得
+\[
+\begin{aligned}
+x' & = a(-\sin\varphi+\sin\varphi+\varphi\cos\varphi) \\
+& = a\varphi\cos\varphi, \\
+y' & = a(\cos\varphi-\cos\varphi+\varphi\sin\varphi) \\
+& = a\varphi\sin\varphi.
+\end{aligned}
+\]
+设 $PT$ 是圆的渐伸线在点 $P$ 的切线，$PT$ 与 $x$ 轴的夹角为 $\alpha$，则
+\[
+\tg\alpha = \frac{dy}{dx} = \frac{y'\,d\varphi}{x'\,d\varphi} = \frac{a\varphi\sin\varphi}{a\varphi\cos\varphi} = \tg\varphi,
+\]
+所以 $\alpha=\varphi$，由此推出
+\[
+PT \parallel OB.
+\]
+又因 $PB\perp OB$，所以 $PB\perp PT$，这说明 $PB$ 是圆的渐伸线在 $P$ 点的法线。这样就证明了圆的渐伸线的法线的一个基本性质：
+
+圆的渐伸线在任意点的法线，同时也是基圆的切线。
+
+又因为两平行线间的距离处处相等，所以作切线 $PT$ 的垂线 $OC$（图 48.1），必有 $OC=BP$。而 $BP$ 等于 $\overset{\frown}{BA}$ 的弧长 $a\varphi$，这里 $a$ 是基圆的半径，所以推出 $OC=a\varphi$。这样就证明了圆的渐伸线的切线的一个重要性质：
+
+从基圆圆心到圆的渐伸线在任意点的切线的距离，与该点的参数值 $\varphi$ 成正比，比例系数等于基圆的半径 $a$。
+
+由于参数值 $\varphi$ 等于切线 $PT$ 与 $x$ 轴的夹角（图 48.1），所以上述性质又可叙述成：
+
+从基圆圆心到圆的渐伸线在任意点的切线的距离，与这切线对 $x$ 轴的倾斜角 $\varphi$ 成正比（设 $x$ 轴通过圆的渐伸线与基圆的交点），比例系数等于基圆半径 $a$。
+
+\zxswfig{0.32}{tikz/dig_p090_001}{图 48.1}
+
+从上面这些性质推出，当圆的渐伸线的法线 $PB$ 绕基圆圆心匀速旋转时，基圆圆心到对应切线的距离 $OC$ 匀速增大或匀速减小，因此，圆的渐伸线用来作为凸轮的轮廓曲线，可以把匀速旋转变成匀速直线运动。例如图 48.2 所示的是捣矿机中的凸轮机构，图中右下方为凸轮，它带有两个像鹦鹉嘴一样的凸起部分，鹦鹉嘴的凸的一面的轮廓曲线是圆的渐伸线。图中左边的杆是捣杆，杆上固定连接着一个台阶，台阶的底面垂直于杆的中心线，并且与凸轮的侧面相切。当凸轮匀速旋转时，鹦鹉嘴上的圆的渐伸线弧顶起台阶，带动捣杆匀速上升；等到鹦鹉嘴转动到脱离台阶以后，捣杆失去支承力，就因自己的重量而落下，捣击矿石。
+
+\zxswfig{0.2}{tikz/dig_p091_001}{图 48.2}

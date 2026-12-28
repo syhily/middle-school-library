@@ -1,0 +1,189 @@
+\zxswsec{二、旋转和中心对称}
+
+将平面图形绕这平面内一个定点 $M$ 旋转一个定角 $\alpha$，这样的变换叫做旋转变换，$M$ 点叫做旋转中心，$\alpha$ 叫做旋转角. 当然，这时必须注意旋转方向是顺时针还是逆时针的.
+
+在上述旋转下，为了求任一点 $A$ 的对应点，只须将线段 $MA$ 绕旋转中心 $M$ 旋转 $\alpha$ 角到达 $MB$ 位置，$B$ 就是 $A$ 的对应点. 这时 $\triangle MAB$ 是具有顶角 $\angle M=\alpha$ 的等腰三角形（图 2.1）. 为了求任一直线 $a$ 的对应图形，只须由 $M$ 作 $a$ 的垂线 $MA$，将垂足 $A$ 旋转到点 $B$，然后过 $B$ 作 $MB$ 的垂线 $b$，$b$ 就是 $a$ 的对应直线（图 2.1）. 显然 $b$ 与 $a$ 的夹角等于旋转角 $\alpha$.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.3}{tikz/dig_p015_001}{图 2.1}
+\end{minipage}
+
+若 $\alpha=180^\circ$，这样的特殊旋转叫做中心对称，这时的旋转中心叫做对称中心. 在中心对称变换下变到自己的图形，就是熟知的中心对称图形. 因此，中心对称变换下任何一双对应点连成的线段必被对称中心平分.
+
+旋转和中心对称是初等几何里应用最广的变换. 应用方式可大致归纳成以下四条法则.
+
+\textbf{法则 1}\quad 若问题中有一等腰三角形，可尝试绕等腰三角形的顶点旋转，旋转角等于等腰三角形的顶角. 特别地，若问题中有正三角形，则可试绕正三角形的某一顶点旋转 $60^\circ$.
+
+\textbf{[例 1]}\quad 设 $\triangle ABC$ 为正三角形，$P$ 为任意点，求证 $PA\leq PB+PC$. 等号当且仅当 $P$ 在 $\triangle ABC$ 外接圆的 $\overset{\frown}{BC}$ 上时成立.
+
+\textbf{分析}\quad 证明两线段之和大于第三线段的常用方法是利用三角形不等式，故可试作旋转将三线段移到同一三角形中.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.32}{tikz/dig_p016_001}{图 2.2}
+\end{minipage}
+
+\textbf{证明}\quad 如图 2.2，将 $\triangle BCP$ 绕 $B$ 点旋转 $60^\circ$，得 $\triangle BAQ$，则 $QA=PC$，并且 $\triangle BPQ$ 中 $BP=BQ$，$\angle PBQ=60^\circ$，所以 $\triangle BPQ$ 是正三角形. 因而 $PQ=PB$. 但 $PA\leq PQ+QA$，所以 $PA\leq PB+PC$. 等号当且仅当 $Q$ 点落在线段 $PA$ 上时成立. 这时 $\angle BPA=60^\circ=\angle BCA$，且 $P$ 与 $C$ 在 $BA$ 同侧，即 $P$ 在 $\triangle ABC$ 外接圆的 $\overset{\frown}{BC}$ 上，证完.
+
+在证明例 1 的过程中顺便证明了一个简单的命题：若将点 $P$ 绕 $B$ 点旋转 $60^\circ$ 得到点 $Q$，则 $\triangle BPQ$ 是正三角形. 这一事实在以后解题中将会经常用到.
+
+\textbf{[例 2]}\quad 在 $\triangle ABC$ 的各边上向形外作正三角形 $BCX, CAY, ABZ$，则三线段 $AX, BY$ 和 $CZ$ 彼此相等，并且三线两两夹角为 $60^\circ$.
+
+\textbf{证明}\quad 如图 2.3，由于 $\triangle CAY$ 和 $\triangle ABZ$ 都是正三角形，所以将 $\triangle AYB$ 绕 $A$ 点旋转 $60^\circ$ 后落在 $\triangle ACZ$ 位置，因而对应线段 $BY=ZC$，且两线夹角为 $60^\circ$. 同理将 $\triangle CAX$ 绕 $C$ 旋转 $60^\circ$ 到 $\triangle CYB$ 位置，得 $AX=YB$，且两线成 $60^\circ$ 角，所以 $AX=BY=CZ$ 且三线两两成 $60^\circ$ 角.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.4}{tikz/dig_p017_001}{图 2.3}
+\end{minipage}
+
+图 2.3 所示为 $\triangle ABC$ 每个内角都小于 $120^\circ$ 的情形. 若有一角大于 $120^\circ$ 或等于 $120^\circ$，不妨设最大角为 $B$ 角，则上列证明过程仍然全部适用，不过图形变为图 2.4 或图 2.5.
+
+\begin{minipage}{\linewidth}
+\zxswfigpair{tikz/dig_p017_002}{图 2.4}{tikz/dig_p017_003}{图 2.5}
+\end{minipage}
+
+在图 2.3 和图 2.5 中，三线 $AX, BY, CZ$ 都通过同一点. 图 2.4 中 $YB$ 的延长线似乎也通过 $AX$ 与 $CZ$ 的交点 $O$. 这不是偶然的巧合，我们在下面的例子中就要证明这一事实.
+
+\textbf{[例 3]}\quad 在 $\triangle ABC$ 的边上向形外作正三角形 $BCX, CAY, ABZ$，则三直线 $AX, BY, CZ$ 交于同一点（称为 $\triangle ABC$ 的正等角中心）.
+
+\textbf{证明}\quad 不妨设 $\angle B$ 为最大角.
+
+若 $\angle B=120^\circ$（图 2.5），则由
+\[\angle CBX+\angle CBA=60^\circ+120^\circ=180^\circ,\]
+知道 $A, B, X$ 三点共线. 同理 $C, B, Z$ 三点共线. 所以这时 $AX, BY, CZ$ 三直线都通过 $B$ 点.
+
+若 $\angle B>120^\circ$（图 2.4），设 $AX$ 与 $CZ$ 的交点为 $O$，由例 2 知 $\angle AOZ=60^\circ$，因而
+\[\angle AOZ=\angle ABZ,\]
+\[\angle AOC=180^\circ-60^\circ=180^\circ-\angle AYC,\]
+所以 $O$ 点在正三角形 $ABZ$ 外接圆的 $\overset{\frown}{ZB}$ 上，又在正三角形 $CAY$ 外接圆的 $\overset{\frown}{AC}$ 上. 由例 1 得
+\[OB+OZ=OA,\quad OY=OA+OC.\]
+后式减前式，整理后得 $OY-OB=OC+OZ$. 而
+\[OC+OZ=CZ=BY,\]
+所以 $OY-OB=BY$，因而 $O, Y, B$ 三点必须在一直线上，否则它们就将成为一个三角形的顶点，而与三角形两边之差小于第三边的定理矛盾.
+
+若 $\angle B<120^\circ$（图 2.3），类似地可证 $AX$ 与 $CZ$ 的交点 $O$ 也在直线 $BY$ 上，因为这时从
+\[OB+OA=OZ,\quad OY=OA+OC,\]
+可得 $OB+OY=OZ+OC=ZC=BY$.
+
+总之，在各种可能情形下，$AX, BY$ 和 $CZ$ 三直线都交于同一点. 当三角形每个角都小于 $120^\circ$ 时交点在形内，有一角大于 $120^\circ$ 时交点在形外，有一角等于 $120^\circ$ 时交点即为钝角顶点.
+
+\textbf{[例 4]}\quad 等腰三角形 $ABC$ 的顶角 $\angle A=30^\circ$，$A$ 为定点，$B$ 点在定直线 $b$ 上移动，求 $C$ 点的轨迹.
+
+\textbf{解}\quad 如图 2.6，将 $B$ 点绕 $A$ 点旋转 $30^\circ$ 就到达 $C$ 点位置，所以将动点 $B$ 的移动路线绕 $A$ 旋转 $30^\circ$ 就得到 $C$ 点的轨迹. $B$ 点沿直线 $b$ 移动，将 $b$ 绕 $A$ 点逆时针旋转 $30^\circ$ 得直线 $m$，顺时针旋转 $30^\circ$ 得直线 $l$，则点 $C$ 的轨迹就是一对直线 $l$ 和 $m$.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.36}{tikz/dig_p019_001}{图 2.6}
+\end{minipage}
+
+\textbf{[例 5]}\quad 求作等腰直角三角形，使其直角顶点为定点 $B$，而斜边的两端分别在已知角 $MON$ 的两边上.
+
+\textbf{分析}\quad 如图 2.7，设 $\triangle BAC$ 即为所求. 绕 $B$ 点旋转 $90^\circ$，$C$ 点将落在 $A$ 点位置，而 $ON$ 旋转后得直线 $l$. $ON$ 过 $O$ 点，因而 $l$ 过 $A$ 点，故 $A$ 是 $l$ 与 $OM$ 的交点，因而 $A$ 可作出.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.38}{tikz/dig_p019_002}{图 2.7}
+\end{minipage}
+
+\textbf{作法}\quad 将 $ON$ 绕 $B$ 旋转 $90^\circ$ 得直线 $l$，设 $l$ 与 $OM$ 交于点 $A$. 连 $BA$，作 $BC\perp BA$ 交 $ON$ 于 $C$，连 $AC$，则 $\triangle ABC$ 即为所求.
+
+\textbf{法则 2}\quad 若问题中有正方形，则可尝试绕正方形的某一顶点旋转 $90^\circ$.
+
+\textbf{[例 6]}\quad 在 $\triangle ABC$ 外作正方形 $ABEF$ 和 $ACGH$，求证 $BH$ 与 $CF$ 相等且垂直.
+
+\textbf{证明}\quad 如图 2.8，将 $\triangle AHB$ 绕 $A$ 旋转 $90^\circ$ 落到 $\triangle ACF$ 位置，故 $HB=CF$，且两线交角为 $90^\circ$.
+
+\begin{minipage}{\linewidth}
+\zxswfigpair{tikz/dig_p020_001}{图 2.8}{tikz/dig_p020_002}{图 2.9}
+\end{minipage}
+
+\textbf{[例 7]}\quad 如图 2.9，已知 $ABCD, PQRS, DQEF, CSGH$ 都是正方形，$PR\perp AB$，且 $PA=PB=PR$. 求证 $E, R, G$ 共线，且 $ER=RG$.
+
+\textbf{分析}\quad 如图 2.9，由题设知整个图形关于直线 $PR$ 对称，因而 $ER=RG$，$\angle QRE=\angle SRG$. 只须再证这两个角都等于 $45^\circ$ 就行了. 问题中的正方形很多，可试将 $\angle SRG$ 绕 $S$ 旋转 $90^\circ$.
+
+\textbf{证明}\quad 将 $\triangle SRG$ 绕 $S$ 旋转 $90^\circ$，则 $G$ 点落在 $C$ 点位置，而 $R$ 落在 $PS$ 延长线上的点 $M$，并且
+\[SM=SR=SP,\quad SR\perp PS,\]
+所以 $RM=PR=PB$，$\angle MRP=2\angle SRP=90^\circ=\angle RPB$，因此四边形 $PRMB$ 是正方形，$BM\perp PB$. 这样一来，$M$ 点就是直线 $PS$ 与直线 $CB$ 的交点，因而 $\angle SMC=45^\circ$. 由此推出 $\angle SRG=\angle SMC=45^\circ$. 同理 $\angle QRE=45^\circ$. 所以
+\[\angle ERQ+\angle QRS+\angle SRG=45^\circ+90^\circ+45^\circ=180^\circ,\]
+因而 $E, R, G$ 三点在一直线上. 又由整个图形关于直线 $PR$ 对称，立刻推出 $ER=RG$.
+
+\textbf{法则 3}\quad 若问题中有一圆及一条定长线段，可试将该线段绕圆心旋转到便于研究的位置.
+
+\textbf{[例 8]}\quad 已知定圆 $O$ 及定线段 $AB$，求作平行四边形 $ABCD$，使其顶点 $C$ 和 $D$ 在圆 $O$ 上.
+
+\textbf{分析}\quad 如图 2.10，圆 $O$ 的弦 $CD$ 应等于 $AB$ 且平行于 $AB$. 如果将弦 $CD$ 旋转到任意位置，只剩下长度等于 $AB$ 的要求，就容易作了.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.34}{tikz/dig_p021_001}{图 2.10}
+\end{minipage}
+
+\textbf{作法}\quad 在圆 $O$ 上任取一点 $E$. 以 $E$ 为圆心，$AB$ 为半径画弧，交圆 $O$ 于 $F$. 连 $EF$，取其中点 $G$. 以 $O$ 为圆心，$OG$ 为半径作圆，再由 $O$ 点作 $AB$ 的垂线，交所作之圆于 $H$. 过 $H$ 作弦 $CD\parallel AB$，连 $BC, DA$，则四边形 $ABCD$ 即为所求.
+
+\textbf{[例 9]}\quad 已知定圆 $O$ 及圆外二定点 $P$ 及 $Q$，求作弦 $AB$，使它等于定长 $a$. 并且满足
+\[PA=QB.\]
+
+\textbf{分析}\quad 弦 $AB$ 的长度既然是定长 $a$，那末它所对的圆心角就是一个定角 $\theta$. 将 $\triangle OAP$ 绕圆心 $O$ 旋转 $\theta$ 角，得到 $\triangle OBR$（图 2.11），问题简化为在圆 $O$ 上求一点 $B$，使 $BQ=BR$，这就很容易解决了.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.38}{tikz/dig_p022_001}{图 2.11}
+\end{minipage}
+
+\textbf{作法}\quad 连 $OP$，交圆 $O$ 于 $C$. 以 $C$ 为圆心，定长 $a$ 为半径画弧，交圆 $O$ 于 $D$. 连 $OD$ 并延长至 $R$，使 $OR=OP$. 作 $QR$ 的垂直平分线，交圆 $O$ 于 $B$. 在圆周上沿着从 $D$ 到 $C$ 的劣弧方向取 $\overset{\frown}{BA}=\overset{\frown}{DC}$，则 $A$ 和 $B$ 就是所求的两点.
+
+\textbf{法则 4}\quad 若问题中涉及某个线段的中点 $O$，或涉及一个以 $O$ 点为对称中心的中心对称图形，可试作关于 $O$ 点的中心对称变换（旋转 $180^\circ$）.
+
+\textbf{[例 10]}\quad 过 $\triangle ABC$ 底边 $BC$ 的中点 $M$ 任作一直线，交 $AB$ 边于 $D$，交 $AC$ 边的延长线于 $F$，则三角形 $ADF$ 的面积大于三角形 $ABC$ 的面积.
+
+\textbf{证明}\quad 如图 2.12，由于 $C$ 点在 $A$ 与 $F$ 之间，所以过 $C$ 作 $AD$ 的平行线，必交线段 $DF$ 于一点 $E$. $\triangle MCE$ 与 $\triangle MBD$ 关于 $M$ 点中心对称，因而面积相等. 但 $\triangle MCE$ 是 $\triangle MCF$ 的一部分，所以 $\triangle MCF$ 比 $\triangle MBD$ 面积大，由此得 $\triangle ADF$ 比 $\triangle ABC$ 面积大.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.34}{tikz/dig_p023_001}{图 2.12}
+\end{minipage}
+
+\textbf{[例 11]}\quad 在 $\triangle ABC$ 的边上向形外作正方形 $ABMN$ 和 $ACPQ$，又设 $AD$ 是 $BC$ 边上的中线，则 $NQ=2AD$，并且 $NQ$ 与 $AD$ 垂直.
+
+\textbf{分析}\quad 中线 $AD$ 将原三角形分成两个小三角形，将其中一个绕中点 $D$ 旋转 $180^\circ$ 后，两个小三角形改组成一个新三角形，有一边恰好等于中线 $AD$ 的二倍. 此法可以尝试.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.38}{tikz/dig_p023_002}{图 2.13}
+\end{minipage}
+
+\textbf{证明}\quad 如图 2.13，将 $\triangle CDA$ 绕 $D$ 点旋转 $180^\circ$ 至 $\triangle BDE$，则 $AE=2AD$，且 $BE=AC$，$BE\parallel AC$，因而 $BE\perp AQ$. 再将 $\triangle ABE$ 绕正方形 $ABMN$ 的中心 $O$ 旋转 $90^\circ$，使 $AB$ 落在 $NA$ 的位置，这时 $BE$ 将落在 $AQ$ 位置. 所以线段 $NQ$ 是由 $AE$ 旋转 $90^\circ$ 得到的，因而 $NQ=AE$，且 $NQ\perp AE$，即 $NQ=2AD$ 且 $NQ\perp AD$.
+
+\textbf{[例 12]}\quad 证明一个五边形由它各边中点的位置完全确定.
+
+\textbf{分析}\quad 每边的中点都是这一边的对称中心，而已知条件只有五条边的中点位置，为了将这些条件全部用上，可试将一顶点顺次关于各边中点作中心对称变换，共变换五次.
+
+\begin{minipage}{\linewidth}
+\zxswfig{0.36}{tikz/dig_p024_001}{图 2.14}
+\end{minipage}
+
+\textbf{证明}\quad 设 $P, Q, R, S, T$ 为五个定点，五边形 $ABCDE$ 顺次以这五点为边 $AB, BC, CD, DE$ 和 $EA$ 的中点. 那末如图 2.14，将顶点 $A$ 关于 $P$ 作中心对称变换，落到 $B$ 点位置；再关于 $Q$ 作中心对称变换，$B$ 又落到 $C$ 点位置；关于 $R$ 作中心对称变换，$C$ 变到 $D$；关于 $S$ 作中心对称变换，$D$ 变到 $E$；关于 $T$ 作中心对称变换，$E$ 又变回到 $A$.
+
+设 $A'B'C'D'E'$ 也是以五个已知点为各边中点的五边形，那末按照上面的手续，将顶点 $A'$ 顺次关于各边中点作中心对称变换，结果也将返回 $A'$ 点.
+
+现在证明 $A'$ 点与 $A$ 点必定互相重合. 由于在中心对称之下，一双对应线段平行且方向相反，所以若 $A'$ 不与 $A$ 重合，则如图 2.14，线段 $AA'$ 与 $BB'$ 平行且反向，$BB'$ 与 $CC'$ 平行且反向，$CC'$ 与 $DD'$ 平行且反向，$DD'$ 与 $EE'$ 平行且反向，$EE'$ 与 $AA''$ 平行且反向，这里 $A''$ 是 $E'$ 关于 $T$ 的对称点. 由此推知 $AA''$ 与 $BB'$ 平行且同向. 但 $AA'$ 与 $BB'$ 平行且反向，所以 $A', A, A''$ 三点共线，且 $A''$ 与 $A'$ 在 $A$ 点异侧，因而 $A''$ 与 $A'$ 是不同的两点，这就表明 $T$ 不是线段 $E'A'$ 的中点，导致矛盾. 所以 $A'$ 必与 $A$ 重合，由此推出两个五边形 $A'B'C'D'E'$ 和 $ABCDE$ 完全重合，即适合条件的五边形只有一个.
+
+如果注意
+\[AA'=BB'=CC'=DD'=EE'=AA'',\]
+我们还顺便得到已知各边中点位置作出五边形的方法：任取一点 $A'$，作 $A'$ 关于 $P$ 的对称点 $B'$，$B'$ 关于 $Q$ 的对称点 $C'$，$C'$ 关于 $R$ 的对称点 $D'$，$D'$ 关于 $S$ 的对称点 $E'$，$E'$ 关于 $T$ 的对称点 $A''$. 连 $A'A''$ 并取其中点 $A$，则 $A$ 就是所求多边形的一个顶点. 顺次作中心对称变换，就得到其余各个顶点.
+
+利用上面的方法可以证明：任意奇数边形由其各边中点的位置完全决定.
+
+\textbf{[例 13]}\quad 已知一顶点 $A$ 及一双对边中点 $M$ 和 $N$ 的位置，求作平行四边形.
+
+\textbf{分析}\quad 中点 $M$ 和 $N$ 分别是它们所在边的对称中心. 问题的条件中除去明确提供这两个对称中心外，还要求所作多边形是平行四边形，因而隐含着另一个更重要的对称中心，即平行四边形的对角线交点，它也是 $MN$ 的中点.
+
+\begin{minipage}{\linewidth}
+\zxswfigpair{tikz/dig_p025_001}{图 2.15}{tikz/dig_p025_002}{图 2.16}
+\end{minipage}
+
+\textbf{作法}\quad 如图 2.15，连 $MN$，取其中点 $O$. 作 $A$ 关于 $M$ 的对称点 $B$，$A$ 关于 $O$ 的对称点 $C$，$B$ 关于 $O$ 的对称点 $D$，则 $A, B, C, D$ 即为所求平行四边形的四个顶点.
+
+\textbf{[例 14]}\quad 凸四边形 $ABCD$ 中，已知 $\angle ABD>\angle CDB$，$\angle ADB>\angle CBD$，求证 $AB+AD>CB+CD$.
+
+\textbf{分析}\quad 如能将 $C$ 点变换到 $\triangle ABD$ 内部，就容易证明所需的不等式了.
+
+\textbf{证明}\quad 将 $\triangle CBD$ 绕 $BD$ 的中点 $O$ 旋转 $180^\circ$ 至 $\triangle EDB$. 由于
+\[\angle CBD<\angle ADB,\quad \angle CDB<\angle ABD,\]
+所以 $DE$ 在 $\angle ADB$ 内，$BE$ 在 $\angle ABD$ 内，因而 $E$ 点在 \zxswerrata{$\triangle ABC$}{应为 $\triangle ABD$} 内部（图 2.16）. 延长 $BE$ 交 $AD$ 于 $F$，则
+\[AD=AF+FD,\quad AB+AF>BF,\]
+即 $AB+AF>BE+EF$；又因 $EF+FD>ED$，所以
+\[AB+AD>BE+EF+FD>BE+ED,\]
+而 $BE=DC, ED=CB$，所以 $AB+AD>CD+CB$.

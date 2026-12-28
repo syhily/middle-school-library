@@ -1,0 +1,52 @@
+\zxswsec{15. 滚珠荡秋千}
+
+图 15.1 中有一块钢板，钢板上方有一条光滑的摆线槽。取一粒适当大小的滚珠，放在这摆线槽中的任意位置，例如图中的 $M$ 处。当捏着滚珠的手指松开以后，滚珠就会像荡秋千一样，沿着摆线槽来回摆动。试选择不同的 $M$ 点放开滚珠，并注意观察滚珠连续两次通过摆线槽最低点 $K$ 的间隔时间，你就会发现一个奇怪的现象：尽管 $M$ 点的高低不同，但是滚珠每来回摆动一次所花的时间竟没有变！这个性质叫做摆线的等时性，是十七世纪荷兰物理学家惠更斯发现的。
+
+\zxswfig{0.65}{tikz/dig_p029_001}{图 15.1}
+
+摆线的等时性可证明如下。如图 15.1 选取坐标系，摆线槽的曲线方程可以写成
+\[ x = r(\theta - \sin\theta),\quad y = r(1 - \cos\theta).\quad (0 \leqslant \theta \leqslant 2\pi) \]
+摆线槽最低点 $K$ 的参数值是 $\theta = \pi$。设滚珠的初始位置 $M(x_{0},\ y_{0})$ 的参数值是 $\theta_{0}$，它在 $M$ 处时的速度为 $0$。又设滚珠沿摆线槽滚到 $N(x,\ y)$ 处时，离底面的高度下降了 $h$，那么
+\[
+\begin{aligned}
+h &= y - y_{0} = r(1 - \cos\theta) - r(1 - \cos\theta_{0}) \\
+  &= r(\cos\theta_{0} + 1 - \cos\theta - 1) \\
+  &= 2r\left(\cos^{2}\frac{\theta_{0}}{2} - \cos^{2}\frac{\theta}{2}\right).
+\end{aligned}
+\]
+设滚珠的质量为 $m$，在 $N$ 处的速度大小为 $v$，由于滚珠从 $M$ 下降到 $N$ 所减少的势能 $mgh$ 全部转化成动能 $\dfrac{1}{2}mv^{2}$（我们假定滚动是无阻尼的），从而得到 $mgh = \dfrac{1}{2}mv^{2}$，即
+\[ v = \sqrt{2gh}. \]
+另一方面，速度 $v$ 等于弧长 $s$ 对时间 $t$ 的导数，所以
+\[
+\begin{aligned}
+v &= \frac{ds}{dt} = \frac{\sqrt{x^{\prime 2} + y^{\prime 2}}\,d\theta}{dt} \\
+  &= \sqrt{r^{2}(1 - \cos\theta)^{2} + r^{2}\sin^{2}\theta}\,\frac{d\theta}{dt} \\
+  &= \sqrt{2r^{2}(1 - \cos\theta)}\,\frac{d\theta}{dt} \\
+  &= 2r\sin\frac{\theta}{2}\cdot\frac{d\theta}{dt}.
+\end{aligned}
+\]
+综合上列各式，得到
+\[
+\begin{aligned}
+& \frac{2r\sin\dfrac{\theta}{2}\,d\theta}{dt} = \sqrt{4gr\left(\cos^{2}\frac{\theta_{0}}{2} - \cos^{2}\frac{\theta}{2}\right)}, \\
+& \therefore\quad dt = \frac{\sqrt{r}\sin\dfrac{\theta}{2}\,d\theta}{\sqrt{g\left(\cos^{2}\frac{\theta_{0}}{2} - \cos^{2}\frac{\theta}{2}\right)}}.
+\end{aligned}
+\]
+
+对于上式从 $\theta = \theta_{0}$ 到 $\theta = \pi$ 积分，就得到滚珠从 $M$ 滚到 $K$ 所需的时间是
+\[
+\begin{aligned}
+T &= \int_{\theta_{0}}^{\pi} \frac{\sqrt{r}\sin\dfrac{\theta}{2}\,d\theta}{\sqrt{g\left(\cos^{2}\dfrac{\theta_{0}}{2} - \cos^{2}\dfrac{\theta}{2}\right)}} \\
+  &= -2\sqrt{\frac{r}{g}} \int_{\theta_{0}}^{\pi} \frac{d\left(\cos\dfrac{\theta}{2}\right)}{\sqrt{\cos^{2}\dfrac{\theta_{0}}{2} - \cos^{2}\dfrac{\theta}{2}}}.
+\end{aligned}
+\]
+令 $\cos\dfrac{\theta_{0}}{2} = a$，$\cos\dfrac{\theta}{2} = u$，并且利用
+\[ \int \frac{du}{\sqrt{a^{2} - u^{2}}} = \arcsin\frac{u}{a} + C, \]
+可得
+\[
+\begin{aligned}
+T &= \left.-2\sqrt{\frac{r}{g}}\,\arcsin\frac{\cos\dfrac{\theta}{2}}{\cos\dfrac{\theta_{0}}{2}}\right|_{\theta_{0}}^{\pi} \\
+  &= -2\sqrt{\frac{r}{g}}\,(\arcsin 0 - \arcsin 1) = \pi\sqrt{\frac{r}{g}}.
+\end{aligned}
+\]
+上面的计算结果表明，滚珠从初始位置 $M$ 下降到摆线槽最低点所用的时间是常数 $\pi\sqrt{\frac{r}{g}}$，与初始位置无关。因而不论摆动幅度大小，滚珠沿摆线槽每来回摆动一次所用的时间都是 $4\pi\sqrt{\dfrac{r}{g}}$。

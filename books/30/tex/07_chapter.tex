@@ -1,0 +1,78 @@
+\zxswsec{六、矩阵对策的图解法}
+
+这里，我们通过例题，介绍一种求矩阵对策最优策略的图解法。理论方面的证明，本书从略。
+
+[例 1] 给定一个矩阵对策 $\Gamma$，矩阵为
+\[ A=\begin{pmatrix} 2 & 3 & 12 \\ 9 & 10 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 假定局中人 I 采用的混合策略为
+\[ X=(x,\ 1-x),\ 0 \leqslant x \leqslant 1. \]
+于是，当局中人 II 采用 $\beta_1$ 时，局中人 I 的赢得是
+\[ 2x+9(1-x)=9-7x; \]
+如果局中人 II 采用 $\beta_2$ 时，局中人 I 的赢得是
+\[ 3x+10(1-x)=10-7x; \]
+如果局中人 II 采用 $\beta_3$ 时，局中人 I 的赢得是
+\[ 12x+2(1-x)=2+10x. \]
+现在，用所得的三个方程，于区间 $[0,\ 1]$ 上作出三条直线：
+
+\zxswfig{0.42}{tikz/dig_p047_001}{}
+
+显然，对局中人 I 来说，他希望取到尽可能大的值。而在交点 $A_1$ 与 $A_2$ 处，显然 $A_2$ 处取到的 $V$ 比 $A_1$ 处要大。实际上，局中人 I 的最优策略是由以下方程组所得到：
+\[ \left\{
+\begin{array}{l@{\qquad}r}
+9-7x=V,\\
+2+10x & =V.
+\end{array}
+\right. \quad 0 \leqslant x \leqslant 1 \]
+解上方程组，得
+\[ x=\frac{7}{17},\quad V=6\frac{2}{17} \]
+于是，局中人 I 的最优策略是
+\[ X^{*}=\left(\frac{7}{17},\ \frac{10}{17}\right) \]
+
+对局中人 II 来说，由于 $\beta_1$ 对应的直线完全落于 $\beta_2$ 对应的直线之下，因此取 $\beta_2$ 的概率就是 $0$，即 $y_2=0$。所以，求局中人 II 的最优策略，可以由以下的矩阵中求得：
+\[ B=\begin{pmatrix} 2 & 12 \\ 9 & 2 \end{pmatrix}. \]
+在不等式组中，我们取等号，则有
+\[ 2y_1+12(1-y_1)=6\frac{2}{17}, \]
+\[ 0 \leqslant y_1 \leqslant 1. \]
+于是，求得
+\[ y_1=\frac{10}{17}. \]
+从而有
+\[ y_3=\frac{7}{17}. \]
+所以，局中人 II 的最优策略是
+\[ Y^{*}=\left(\frac{10}{17},\ 0,\ \frac{7}{17}\right). \]
+
+[例 2] 给定矩阵对策 $\Gamma$，矩阵为
+\[ A=\begin{pmatrix} 2 & 3 & 11 \\ 7 & 3 & 2 \end{pmatrix}, \]
+求最优策略与值。
+
+\textbf{解}\quad 假定局中人 I 的混合策略为
+\[ X=(x,\ 1-x),\ 0 \leqslant x \leqslant 1. \]
+于是，当局中人 II 分别采取 $\beta_1$、$\beta_2$ 与 $\beta_3$ 时，局中人 I 的赢得分别是
+\[ 2x+7(1-x)=7-5x \geqslant V, \]
+\[ 3x+3(1-x)=3 \quad \geqslant V, \]
+\[ 11x+2(1-x)=2+9x \geqslant V; \]
+\[ 0 \leqslant x \leqslant 1. \]
+
+我们取等号，分别划出三条直线如下：
+
+\zxswfig{0.40}{tikz/dig_p049_001}{}
+
+很快就得到
+\[ x \in \left[\frac{1}{9},\ \frac{4}{5}\right]. \]
+说明 $x$ 为 $\left[\dfrac{1}{9},\ \dfrac{4}{5}\right]$ 内任意点，都是局中人 I 的最优策略，即
+\[ X^{*}=(x,\ 1-x),\quad x \in \left[\frac{1}{9},\ \frac{4}{5}\right]. \]
+而局中人 II 的最优策略，应由下方程组求得：
+\[ \left\{
+\begin{array}{l@{\qquad}r}
+2y_1+3y_2+11(1-y_1-y_2) \leqslant 3,\\
+7y_1+3y_2+2(1-y_1-y_2) \leqslant 3.
+\end{array}
+\right. \]
+对此方程组取等号，可解得：
+\[ y_1=0,\quad y_2=\frac{31}{31}=1,\quad y_3=0. \]
+于是，局中人 II 的最优策略是
+\[ Y^{*}=(0,\ 1,\ 0). \]
+由于 $y_2=1$，可知有 $3\cdot 1 \leqslant V$，又由第一个方程组中的第 $2$ 个式子，可知 $3 \geqslant V$，于是对策的值 $V=3$。
+
+从刚才的两个例题可以看到，对于 $A_{2\times m}$ 的矩阵，方法是一样的。这里仅就 $A_{m\times 2}$ 或 $A_{2\times m}$ 的情况给出了说明，至于一般形式的 $A_{m\times n}$，这里不加讨论，因为高于三维空间的图是画不出的。

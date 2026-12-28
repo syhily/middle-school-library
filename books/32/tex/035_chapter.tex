@@ -1,0 +1,32 @@
+\zxswsec{35. 变幅内摆线}
+
+设 $r < R$，当半径为 $r$ 的动圆 $O_{1}$ 在半径为 $R$ 的定圆 $O$ 内无滑动地滚动时，在圆 $O_{1}$ 平面内与圆 $O_{1}$ 固定连结但不在 $O_{1}$ 圆周上的一点 $M$ 的轨迹叫做变幅内摆线。
+
+变幅内摆线可分成两类：当 $M$ 在圆 $O_{1}$ 外部时，曲线称为长幅内摆线；而当 $M$ 在圆 $O_{1}$ 内部时，称为短幅内摆线。
+
+如果 $M$ 在圆 $O_{1}$ 的圆周上，那么 $M$ 的轨迹成为内摆线，这在前面第 24 节中已经讨论过。内摆线和变幅内摆线统称为内摆线族曲线。
+
+例如，在第 22 节中讨论卡丹的转盘问题时，我们实际上已经证明了，当动圆半径等于定圆半径的一半时，长幅内摆线和短幅内摆线都是椭圆。
+
+\zxswfig{0.28}{tikz/dig_p064_001}{图 35.1}
+
+下面推导变幅内摆线的方程。如图 35.1，取定圆的圆心 $O$ 为坐标原点，并且选取 $x$ 轴的方向，使动圆的圆心落在 $x$ 轴正半轴上时，$M$ 的位置离 $O$ 点最远。设动圆 $O_{1}$ 滚动到图 35.1 中的任意位置，这时 $M$ 的坐标是 $(x, y)$，并且两圆的切点是 $N$。仿 24 节内摆线的求法，设
+\[\angle MO_{1}N = t,\]
+则 $\overrightarrow{O_{1}M}$ 的幅角 $\alpha = \dfrac{r}{R}t - t$，记 $O_{1}M = h$，由 $\overrightarrow{OM} = \overrightarrow{OO_{1}} + \overrightarrow{O_{1}M}$ 得
+\[
+\begin{aligned}
+(x, y) &= \left((R - r)\cos\frac{r}{R}t,\ (R - r)\sin\frac{r}{R}t\right) \\
+&\quad + (h\cos\alpha,\ h\sin\alpha) \\
+&= \left((R - r)\cos\frac{r}{R}t + h\cos\left(t - \frac{r}{R}t\right),\right. \\
+&\qquad \left.(R - r)\sin\frac{r}{R}t - h\sin\left(t - \frac{r}{R}t\right)\right).
+\end{aligned}
+\]
+令 $\dfrac{r}{R} = m$，就得到曲线的参数方程为
+\[
+\zxswcases{$x$ & $= (R - mR)\cos mt + h\cos(t - mt),$\\$y$ & $= (R - mR)\sin mt - h\sin(t - mt).$} \qquad (0 < m < 1)
+\]
+这里，由于 $0 < r < R$，所以 $0 < m < 1$。当 $h > mR$ 时得到长幅内摆线，$h < mR$ 时得到短幅内摆线。若 $h = mR$，则得到内摆线。所以上述方程是内摆线族曲线的统一方程。
+
+在图 35.2～35.4 中分别画出了 $m = \dfrac{1}{4}$ 时的长幅内摆线、内摆线（星形线）和短幅内摆线。
+
+\zxswfigtriple{tikz/dig_p065_002}{图 35.2}{tikz/dig_p065_003}{图 35.3}{tikz/dig_p065_001}{图 35.4}

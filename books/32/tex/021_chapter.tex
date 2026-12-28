@@ -1,0 +1,25 @@
+\zxswsec{21. 熊猫走钢丝}
+
+图 21.1 所画的场面，并不是马戏团表演镜头的真实写照，而只是根据数学原理设计的一个小玩具。玩具的底座上有一个圆洞，洞内有一块圆板，熊猫的模型通过细杆连接在圆板边缘上。把圆板沿圆洞边缘滚动（注意不要有滑动），就会看到细杆上端的熊猫一边沿钢丝滑动，一边还转动着肥胖的身体，非常有趣。
+
+\zxswfig{0.32}{tikz/dig_p040_002}{图 21.1}
+
+如果想自己动手做一个这样的玩具，必须注意两个关键：第一，圆洞的直径要正好等于圆板直径的 2 倍；第二，牵钢丝的两根柱子竖立在底座上的位置，应该位于圆洞的一条直径的延长线上。换句话说，钢丝在底座平面内的正射影应该是圆洞的一条直径。这个玩具的基本原理，就是下面的轨迹定理：
+
+当半径为 $r$ 的动圆 $C$ 在半径为 $2r$ 的定圆 $O$ 内无滑动地滚动时，动圆圆周上一点 $M$ 的轨迹是圆 $O$ 的一条直径。
+
+\zxswfig{0.32}{tikz/dig_p041_001}{图 21.2}
+
+现在证明上述事实。如图 21.2，取 $O$ 为坐标原点，并且选取 $x$ 轴，使得动圆的圆心落在 $x$ 轴正半轴上时，动圆 $C$ 上的 $M$ 点到 $O$ 的距离最远，即这时 $M(x, y)$ 将落在圆 $O$ 与 $x$ 轴正半轴的交点 $A$ 处。设动圆 $C$ 继续滚动到图中实线所示位置，这时的圆心为 $C(a, b)$，切点为 $B$，$\angle AOB = \theta$，则
+\[ a = r\cos\theta,\quad b = r\sin\theta. \]
+又因为滚动时没有滑动，所以小圆的 $\overset{\frown}{BM}$ 与大圆的 $\overset{\frown}{BA}$ 长度相等。所以，如果记 $\angle BCM = \phi$，就有
+\[ r\phi = (2r)\cdot\theta, \]
+\[ \therefore\quad \phi = 2\theta. \]
+另一方面，$\angle COM = \angle CMO = \dfrac{1}{2}\phi = \theta$，所以 $M$ 点必落在 $x$ 轴上，且 $\overrightarrow{CM}$ 的幅角为 $-\theta$，由 $\overrightarrow{OM} = \overrightarrow{OC} + \overrightarrow{CM}$ 得
+\[
+\begin{aligned}
+(x, y) &= (r\cos\theta,\ r\sin\theta) + (r\cos(-\theta),\ r\sin(-\theta)) \\
+&= (2r\cos\theta,\ 0).
+\end{aligned}
+\]
+这样就证明了点 $M(x, y)$ 的轨迹是 $x$ 轴上的线段 $-2r \leqslant x \leqslant 2r$，即定圆 $O$ 的直径 $GA$。

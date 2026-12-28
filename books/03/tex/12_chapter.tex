@@ -1,0 +1,191 @@
+\zxswsec{十二、面积关系与几何不等式}
+
+前面所举的例子，还没涉及到几何不等式。但是，对几何不等式的研究，近代已引起人们的广泛兴趣；谈到几何证题而忽略了几何不等式，会使人感到不满足。这两节专门来谈面积关系在证明几何不等式时的运用。
+
+几何不等式五花八门、变化繁多。但究其根源，都是从最基本的代数不等式和最基本的几何不等式推演而得。
+
+最基本的代数不等式是 $x^2 \geqslant 0$，等号当且仅当 $x = 0$ 时成立，其几何意义可理解为“边长不为 $0$ 的正方形其面积恒为正。”从这个不等式向前再走一步，便得到平均不等式的一种形式：
+\[x^2 + y^2 \geqslant 2xy.\]
+
+\zxswblockl{0.39}{tikz/dig_p072_001}{图 43}{众所熟知，这个不等式可以用面积关系说明，如图 43 所示，阴影部分面积恰为 $2xy$，所以 $x^2 + y^2$ 比 $2xy$ 多出了正方形 $*$ 之面积。}
+
+另一方面，最基本的几何不等式是：“在任意三角形中，大边对大角，大角对大边。”这个事实也容易从面积关系导出。事实上，由三角形面积公式得
+\[\frac{1}{2}ab\sin C = \frac{1}{2}ac\sin B,\]
+约去 $\dfrac{a}{2}$，得 $b\sin C = c\sin B$。当 $b > c$ 时 $\sin B > \sin C$，反之亦成立。
+
+但是，$\sin B > \sin C$ 和 $B > C$ 是不是等价的呢？容易用面积包含关系证明。
+
+\textbf{[例 1]}\quad 如果 $\alpha > 0$，$\beta > 0$，$\alpha + \beta < \pi$，那末不等式 $\alpha > \beta$ 和 $\sin\alpha > \sin\beta$ 等价。
+
+\zxswblockr{0.42}{tikz/dig_p073_001}{图 44}{\textbf{证明}\quad 如图 44，作顶角 $A = \alpha - \beta$ 的等腰 $\triangle ABC$，在 $CB$ 的延长线上取一点 $D$，使 $\angle DAB = \beta$。（为什么可能？）那末显然有}\noindent
+\[\triangle ADC > \triangle ADB,\]
+即
+\[\frac{1}{2}AD \cdot AC\sin\alpha > \frac{1}{2}AD \cdot AB\sin\beta,\]
+由 $AB = AC$，即得 $\sin\alpha > \sin\beta$。又因当 $\alpha = \beta$ 时 $\sin\alpha = \sin\beta$，所以可知当 $\sin\alpha > \sin\beta$ 时必有 $\alpha > \beta$。$\square$
+
+请读者注意：$\alpha + \beta < \pi$ 这个条件不可少。并请想一想：在证明过程中，什么地方用到了条件 $\alpha + \beta < \pi$？
+
+从最基本的几何不等式“三角形中大边对大角、大角对大边”出发再走一步，便得到另一个简单而又用途广泛的命题“三角形两边之和大于第三边”。这个命题也可以由其它途径得到。例如，由余弦定理，得
+\[a^2 = b^2 + c^2 - 2bc\cos A < b^2 + c^2 + 2bc = (b+c)^2,\]
+\[\therefore\quad a < b + c.\]
+或者，用正弦定理，易知 $a < b + c$ 等价于
+\[\sin A < \sin B + \sin C,\]
+（为什么？）
+因为
+\[\sin A = \sin(B+C) = \sin B\cos C + \cos B\sin C < \sin B + \sin C,\]
+从而可证得所要的不等式。
+
+但是，在前面已经指出，正弦定理、和角公式、余弦定理都可以从面积关系导出，由此可见，基本的代数、几何、三角不等式，都是和面积关系相通的。因此，当我们看到许多其它的几何不等式可以利用面积关系加以证明时，就不应当惊奇了。
+
+应用面积关系证明不等式，大体上有两类方法：
+
+1. 面积模型法：把所要证的不等式的两端用两块面积表示，然后用割补法或面积包含关系证明一块比另一块大。如对不等式 $x^2 + y^2 \geqslant 2xy$ 的说明及例题 1，都用了面积模型法。
+
+2. 等式转化法：先利用面积关系导出一些等式，从这些等式出发，或者放大、缩小某一端，或者和某些已知的不等式配合，以导出所要的不等式。
+
+例如，前面用余弦定理证明“三角形两边之和大于第三边”，便是“等式转化法”的简单例子。绝大多数不等式可由等式转化而证得。
+
+用面积模型法证明的，一般都是一些简单的几何不等式，请看下面两例。
+
+\textbf{[例 2]}\quad 如果 $\dfrac{\pi}{2} > x_1 > x_2 > 0$，求证：
+\[\frac{\tg x_1}{x_1} > \frac{\tg x_2}{x_2}.\]
+
+\zxswblockr{0.37}{tikz/dig_p075_001}{图 45}{\textbf{证明}\quad 作直角三角形 $OAC$ 使 $A = 90^{\circ}$，$\angle COA = x_1$，在 $AC$ 上取 $B$ 点，使 $\angle BOA = x_2$。过 $B$ 作以 $O$ 为圆心的圆弧交 $OC$ 于 $D$、交 $OA$ 的延长线于 $E$（图 45），于是}\noindent
+\[\begin{aligned}
+\frac{\tg x_1}{\tg x_2} &= \frac{\triangle OAC}{\triangle OAB} = 1 + \frac{\triangle OBC}{\triangle OAB}\\
+&> 1 + \frac{\text{扇形 } OBD \text{ 面积}}{\text{扇形 } OEB \text{ 面积}} = 1 + \frac{x_1 - x_2}{x_2}\\
+&= \frac{x_1}{x_2}. \qquad \square
+\end{aligned}\]
+
+\textbf{[例 3]}\quad 在 $\triangle ABC$ 内任取一点 $P$。连结 $AP$、$BP$、$CP$ 分别交对边于 $A'$、$B'$、$C'$。那末在比值 $\dfrac{AP}{PA'}$、$\dfrac{BP}{PB'}$、$\dfrac{CP}{PC'}$ 中，必有不大于 $2$ 者，也必有不小于 $2$ 者。（图 46）
+
+\zxswblockl{0.41}{tikz/dig_p075_002}{图 46}{\textbf{证明}\quad 不妨设
+\[\triangle PAB \leqslant \triangle PBC \leqslant \triangle PCA,\]
+那末}\noindent
+\[\triangle PAB \leqslant \frac{1}{3}\triangle ABC,\quad \triangle PCA \geqslant \frac{1}{3}\triangle ABC.\]\[\therefore\quad \frac{PC'}{CC'} = \frac{\triangle PAB}{\triangle ABC} \leqslant \frac{1}{3},\]
+即 $PC' \leqslant \dfrac{1}{3}CC'$，从而 $PC \geqslant \dfrac{2}{3}CC'$，
+\[\therefore\quad \frac{CP}{PC'} \geqslant 2.\]
+同样，$\dfrac{PB'}{BB'} = \dfrac{\triangle PCA}{\triangle ABC} \geqslant \dfrac{1}{3}$，即 $PB' \geqslant \dfrac{1}{3}BB'$，从而 $PB \leqslant \dfrac{2}{3}BB'$，所以 $\dfrac{BP}{PB'} \leqslant 2$。$\square$
+
+以上两题，证起来似乎很轻松。但却都是国外的中学生数学竞赛试题呢。应用面积模型，还可以毫不费力地证明不等式：
+\[\sin x < x < \tg x.\quad \left(0 < x < \frac{\pi}{2}\right)\]
+
+\zxswblockl{0.40}{tikz/dig_p076_001}{图 47}{这只要分析一下图 47 就可证实了。图中 $\overset{\frown}{AC}$ 是以 $O$ 为心，半径为 $1$ 的弧，
+\[\triangle OAC = \frac{1}{2}\sin x,\]}\noindent
+\[\text{扇形 } OAC \text{ 面积} = \frac{1}{2}x,\]\[\triangle OAB = \frac{1}{2}\tg x.\]
+这个不等式，是微积分学中一个重要的极限式
+\[\lim_{x \to 0}\frac{\sin x}{x} = 1\]
+的来源。\footnote{由 $\sin x < x$，得 $\dfrac{\sin x}{x} < 1$；由 $x < \tg x$，得 $\cos x < \dfrac{\sin x}{x}$，即当 $0 < x < \dfrac{\pi}{2}$ 时，$\cos x < \dfrac{\sin x}{x} < 1$，令 $x \to 0$，$\cos x \to 1$，即得 $\dfrac{\sin x}{x} \to 1$。}
+
+用等式转化法，证明不等式是比较灵活的。
+
+\textbf{[例 4]}\quad 设 $\triangle ABC$ 三边为 $a$、$b$、$c$，角平分线为 $p$、$q$、$r$，求证：$pqr \leqslant \dfrac{3\sqrt{3}}{8}abc$。
+
+\textbf{证明}\quad 如图 48 所示，$p = AD$、$q = BE$、$r = CF$；
+
+\zxswblockr{0.44}{tikz/dig_p077_001}{图 48}{由于
+\[\triangle ABC = \triangle ABD + \triangle ACD,\]}\noindent
+\[\begin{aligned}
+\therefore\quad &\frac{1}{2}bc\sin 2\alpha\\
+={}& \frac{1}{2}cp\sin\alpha + \frac{1}{2}bp\sin\alpha
+\end{aligned}\]
+整理，得
+\[2bc\cos\alpha = p(b+c).\]
+同理，得
+\[2ac\cos\beta = q(a+c),\]\[2ab\cos\gamma = r(a+b).\]
+三式相乘，得
+\[8(abc)^2\cos\alpha\cos\beta\cos\gamma = pqr(a+b)(b+c)(c+a),\tag{1}\]
+再利用平均不等式
+\[a+b \geqslant 2\sqrt{ab},\quad b+c \geqslant 2\sqrt{bc},\quad c+a \geqslant 2\sqrt{ac},\]
+将 (1) 式转化为
+\[\begin{aligned}
+pqr &\leqslant abc\cos\alpha\cos\beta\cos\gamma\\
+&\leqslant abc\left(\frac{\cos\alpha + \cos\beta + \cos\gamma}{3}\right)^3\\
+&\leqslant abc\cos^3\left(\frac{\alpha+\beta+\gamma}{3}\right) = \frac{3\sqrt{3}}{8}abc. \qquad \square
+\end{aligned}\]
+以上证明的最后一步，用到不等式
+\[\frac{\cos\alpha + \cos\beta + \cos\gamma}{3} \leqslant \cos\frac{\alpha+\beta+\gamma}{3},\]\[\left(0 \leqslant \alpha \leqslant \frac{\pi}{2},\quad 0 \leqslant \beta \leqslant \frac{\pi}{2},\quad 0 \leqslant \gamma \leqslant \frac{\pi}{2};\quad \alpha+\beta+\gamma \geqslant \frac{\pi}{2}\right)\]
+而它等价于
+\[\frac{\sin\lambda + \sin\mu + \sin\rho}{3} \leqslant \sin\frac{\lambda+\mu+\rho}{3}.\]\[(\lambda \geqslant 0,\ \mu \geqslant 0,\ \rho \geqslant 0,\ \lambda+\mu+\rho \leqslant \pi)\]
+这个不等式用面积模型来证明并不难，事实上，我们有更为一般的结论，即：
+
+\textbf{[例 5]}\quad 如果 $A > 0$，$B > 0$，$A + B \leqslant \pi$，又有 $A^{*} + B^{*} = A + B$，而且 $A \geqslant A^{*} \geqslant B^{*} \geqslant B$，那末必有
+\[\sin A + \sin B \leqslant \sin A^{*} + \sin B^{*}.\]
+
+\zxswfig{0.49}{tikz/dig_p078_001}{图 49}
+\textbf{证明}\quad 在以 $O$ 为圆心，以 $\sqrt{2}$ 为半径的圆上，取 $M$、$N$、$P$、$Q$ 四点（图 49），并使\noindent
+\[\begin{aligned}
+\angle MOQ &= A^{*}, & \angle QON &= B^{*},\\
+\angle MOP &= A, & \angle PON &= B.
+\end{aligned}\]
+显然有
+\[\begin{aligned}
+\sin A^{*} + \sin B^{*} &= \triangle MOQ + \triangle QON\\
+&= \triangle MOP + \triangle PON + \triangle MQR - \triangle NPR\\
+&= \sin A + \sin B + (\triangle MQR - \triangle NPR).
+\end{aligned}\]
+由于 $\triangle MQR \backsim \triangle NPR$，而且 $A^{*} \geqslant B$，所以 $MQ \geqslant NP$，从而可得 $\triangle MQR - \triangle NPR \geqslant 0$（等号当且仅当 $P$、$Q$ 重合，即 $A^{*} = A$ 时成立）。于是
+\[\sin A^{*} + \sin B^{*} \geqslant \sin A + \sin B,\]
+等号仅当 $A$、$B$ 和 $A^{*}$、$B^{*}$ 一致时成立。$\square$
+
+在上述证明中可看到，当 $A^{*} = B^{*} = \dfrac{A+B}{2}$ 时，有
+\[\frac{1}{2}(\sin A + \sin B) \leqslant \sin\frac{A+B}{2}.\]
+连用这个命题 $(n-1)$ 次，可得到很有用的三角不等式
+\[\frac{1}{n}(\sin\alpha_1 + \cdots + \sin\alpha_n) \leqslant \sin\frac{1}{n}(\alpha_1 + \cdots + \alpha_n).\]
+\[(\alpha_i \geqslant 0;\ \alpha_1 + \alpha_2 + \cdots + \alpha_n \leqslant \pi)\]
+
+下面的例，是 1979 年美国数学奥林匹克赛题，用面积关系来证，相当容易。
+
+\textbf{[例 6]}\quad 在 $\angle A$ 内有一定点 $P$，过 $P$ 作直线交两边于 $B$、$C$，问 $\left(\dfrac{1}{PB} + \dfrac{1}{PC}\right)$ 何时取得最大值？
+
+\zxswblockr{0.42}{tikz/dig_p079_001}{图 50}{\textbf{解}\quad 如图 50，令
+\[\angle PAB = \alpha,\quad \angle PAC = \beta,\]}\noindent
+在 $BC$ 上取 $D$ 使 $AD \perp BC$，设 $AD = h$，并用 $\triangle_1$、$\triangle_2$ 分别表示 $\triangle ABP$、$\triangle ACP$ 的面积，根据面积公式有
+\[\begin{aligned}
+\frac{1}{PC} + \frac{1}{PB} &= \frac{h}{2}\left(\frac{1}{\triangle_1} + \frac{1}{\triangle_2}\right) = \frac{h}{2} \cdot \frac{\triangle ABC}{\triangle_1\triangle_2}\\
+&= \frac{h}{2} \cdot \frac{2AB \cdot AC \cdot \sin(\alpha+\beta)}{AB \cdot AC \cdot AP^2\sin\alpha \cdot \sin\beta}\\
+&= h \cdot \frac{\sin(\alpha+\beta)}{AP^2\sin\alpha \cdot \sin\beta}\\
+&\leqslant \frac{\sin(\alpha+\beta)}{AP\sin\alpha \cdot \sin\beta}.
+\end{aligned}\]
+上式右边为常数，所以，当 $h = AP$，即 $BC \perp AP$ 时，$\dfrac{1}{PC} + \dfrac{1}{PB}$ 取得最大值。$\square$
+
+另外，关于面积的一些不等式的证明离不开面积关系，限于篇幅，此处从略，有兴趣的读者可参看单墫著《几何不等\def\zxswbsPartIV{\overline{S}}
+\def\zxswbtPartIV{\overline{\triangle}}
+\def\zxswdaPartIV{\measuredangle}
+\def\zxswfigPartIV#1#2#3{\par\addvspace{6bp plus 2bp}\begin{center}\begin{minipage}{\linewidth}\centering\zxswfiggraphic{#1\linewidth}{#2}\\[2bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\end{center}\addvspace{4bp plus 2bp}\par}
+式》、蔡宗熹著《等周问题》等。
+
+\zxswsub{练习题十一}
+
+1. 已知点 $G$ 是 $\triangle ABC$ 的重心，过 $G$ 点作直线分别交三角形的边 $AB$、$AC$ 于 $E$、$F$。求证：$EG \leqslant 2GF$。
+
+2. 求证：如果四面体的各个二面角都为锐角，那末这六个二面角的余弦的几何平均值不超过 $\dfrac{1}{3}$。
+
+3. (1) 如果锐角 $\alpha$、$\beta$、$\gamma$ 的和为 $90^{\circ}$。求证：
+\[\sin\alpha + \sin\beta + \sin\gamma \geqslant 1.\]
+
+(2) 如果锐角 $\alpha$、$\beta$、$\gamma$ 满足 $\alpha + \beta - \gamma = 90^{\circ}$。求证：
+\[\sin\alpha + \sin\beta - \sin\gamma \geqslant 1.\]
+
+4. 在正 $\triangle ABC$ 内任取一点 $P$，自 $P$ 向 $\triangle ABC$ 三边作垂线 $PD$、$PE$、$PF$，$D$、$E$、$F$ 为垂足，$Q$ 为平面上任一点。求证：
+\[QD + QE + QF \geqslant PD + PE + PF,\]
+等号当且仅当 $P$、$Q$ 重合时成立。
+
+5. $\triangle ABC$ 是正三角形，$P$ 为平面上任一点，求证：$PA + PB \geqslant PC$。在什么情况下等式成立？
+
+6. 凸四边形 $ABCD$ 对角线 $AC$、$BD$ 相交于 $O$，如果 $\triangle ADO \geqslant S$，$\triangle BCO \geqslant S$，求证：$\triangle ABO + \triangle CDO \geqslant 2S$。
+
+7. 在凸四边形 $ABCD$ 中，求证：
+\[\frac{AB + CD}{2} \cdot \frac{BC + AD}{2} \geqslant \frac{1}{2} AC \cdot BD.\]
+
+8. 求证：对任意 $\triangle ABC$ 有 $a^{2} + b^{2} + c^{2} \geqslant 4\sqrt{3} \cdot \triangle ABC$。
+
+9. 在 $\triangle ABC$ 内任取一点 $P$，由 $P$ 向三边作垂线，垂线的长为 $p$、$q$、$r$；又点 $P$ 到三顶点的距离为 $x$、$y$、$z$。求证：
+\[(1)\quad pqr \leqslant \frac{1}{8}xyz, \qquad (2)\quad pqr \leqslant \frac{\sqrt{3}}{72}abc.\]
+
+10. 已知 $a_{1} \geqslant a_{2} \geqslant \cdots \geqslant a_{n}$；$a_{1} + a_{2} + \cdots + a_{n} = 300$；而 $a_{1}^{2} + a_{2}^{2} + \cdots + a_{n}^{2} \geqslant 10000$。求证：$a_{1} + a_{2} + a_{3} > 100$。
+
+11. $\triangle ABC$ 外接圆半径为 $R$，内切圆半径为 $r$。求证：
+\[2r \leqslant R, \quad \text{或} \quad r \leqslant \frac{2}{3}(\sin A \cdot \sin B \cdot \sin C)^{\frac{2}{3}} R.\]
+
+12. $\triangle ABC$ 外接圆半径为 $R$，求证：$a^{2} + b^{2} + c^{2} \leqslant 9R^{2}$。

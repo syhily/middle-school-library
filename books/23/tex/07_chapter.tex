@@ -1,0 +1,82 @@
+\zxswsec{习题解答概要}
+
+\zxswsub{习题一解答}
+
+\textbf{1.}\quad $d > \sqrt{2}r$，$r \leqslant d \leqslant \sqrt{2}r$。
+
+\textbf{2.}\quad
+\[
+\begin{aligned}
+& d > \sqrt{2r^2 + 2r\sqrt{r^2 - \frac{l^2}{4}}}, \\
+& \sqrt{2r^2 + 2r\sqrt{r^2 - \frac{l^2}{4}}} \geqslant d \geqslant \frac{l}{2}.
+\end{aligned}
+\]
+
+\zxswerrata{\textbf{8.}}{原书题号误植为“8.”，应为“3.”（同习题一原题题号）。}\quad 以任一点为心，$1$ 为半径作圆，则所得的 $1981$ 个圆，其中每三个必有公共点，由海莱定理得证。
+
+\textbf{4.}\quad 对每个圆作半径增加 $1$ 的同心圆，就放大后的 $100$ 个圆应用海莱定理。
+
+\textbf{5.}\quad 至少七个。用六个不可能覆盖，因为用半径为 $1/2$ 的圆至多只能覆盖半径为 $1$ 的圆的 $1/6$ 圆周。
+
+\textbf{6.}\quad 这些圆被以 $O$ 为心，$3r$ 为半径的圆 $S$ 覆盖。当为有限个时这族圆不能填满 $S$，因为这些圆至多与 $S$ 内切，切点是有限个，不可能覆盖 $S$ 的圆周。
+
+\textbf{7.}\quad 任取一个最大的圆，设其圆心为 $O_1$，半径为 $r_1$。由上题，它以及与它相交的圆覆盖的面积 $S_1 < 9\pi r_1^2$。
+
+在与圆 $O_1$ 不相交的圆里取最大的圆，设其半径为 $r_2$，它以及与它相交的圆覆盖的面积 $S_2 < 9\pi r_2^2$。
+
+如此继续，得到有限个圆 $O_k$，半径为 $r_k$，满足 $S_k < 9\pi r_k^2$（$k = 1$，…，$n$）。这 $n$ 个圆互不相交，所覆盖的面积
+\[
+\pi r_1^2 + \cdots + \pi r_n^2 > \frac{1}{9}(S_1 + \cdots + S_n) \geqslant \frac{1}{9}S.
+\]
+
+\zxswsub{习题二解答}
+
+\textbf{1.}\quad 仿命题 6 的证明。
+
+\textbf{2.}\quad （2）一点在圆心，另 $n-1$ 个点在圆周上，其最大距离为半径长。
+
+\textbf{3.}\quad 只要对 $n = 4$ 证明便可。若结论成立，则存在四点集有六条直径，与命题 10 矛盾。
+
+\zxswsub{习题三解答}
+
+\textbf{1.}\quad 就四点的分布情况分别讨论。
+
+\textbf{2.}\quad 设此图形为 $\mathscr{D}$，$P$，$Q \in \mathscr{D}$。存在线段 $AB$，$CD$ 使 $A$，$C \in \mathscr{D}_1$，$B$，$D \in \mathscr{D}_2$，$P$ 在 $AB$ 上，$Q$ 在 $CD$ 上。四点 $A$，$B$，$C$，$D$ 的凸包含于 $\mathscr{D}$，故线段 $PQ$ 含于 $\mathscr{D}$。
+
+\zxswsub{习题四解答}
+
+\textbf{1.}\quad 引进坐标系，证明 $F$，$H$ 在矩形 $ABCD$ 内。
+
+\textbf{2.}\quad 用海莱定理，也可直接证明 $ABCD$ 对角线的交点就是公共点。
+
+\zxswerrata{\textbf{8.}}{原书题号误植为“8.”，应为“3.”。}\quad 应用命题 14 推论 2，只要证它们不能覆盖整个圆周。
+
+\textbf{4.}\quad 两条劣弧有公共点当且仅当它们所对应的弓形有公共点。
+
+\textbf{5.}\quad 把圆周四等分得到四条半圆弧，每三条有公共点。把圆周三等分得到三条弧，每两条有公共点。
+
+\textbf{6.}\quad 设沿方向 $l$ 有最大距离 $D_1$，$l_1$，$l_2$ 是 $\mathscr{D}$ 沿方向 $l$ 的两条承托直线，$A$，$B$ 是它们与 $\mathscr{D}$ 的交点，则由直径的定义得 $D_1 \leqslant AB \leqslant D$。另一方面，设 $PQ$ 是 $\mathscr{D}$ 的直径，分别过 $P$，$Q$ 作两条直线垂直于 $PQ$，它们一定是 $\mathscr{D}$ 的承托直线（否则可找到 $\mathscr{D}$ 的两个点，其距离大于 $D$）。这样，有 $D \leqslant D_1$。
+
+\textbf{7.}\quad 已见上述证明中。
+
+\zxswfigpair{tikz/dig_p073_001}{（第 8 题）}{tikz/dig_p073_002}{（第 9 题）}
+
+\textbf{8.}\quad 如图，若 $A_1O \geqslant \dfrac{1}{3}A_1A$，则 $O$ 在 $\triangle ANP$ 内（$M$ 是重心）。同样，若 $B_1O \geqslant \dfrac{1}{3}BB_1$，$C_1O \geqslant \dfrac{1}{3}CC_1$，则 $O$ 在过 $M$ 类似地作得的两个三角形，于是 $O$ 必须与 $M$ 重合。
+
+\textbf{9.}\quad 如果 ① 圆 $O$ 上只有 $\mathscr{D}$ 的一个边界点，或 ② 虽有两点 $A$，$B$，但 $AB$ 不是圆 $O$ 的直径，并且在优弧 $\overset{\frown}{AB}$ 上没有 $\mathscr{D}$ 的边界点，则可如图平移圆 $O$ 而使之不可能是 $\mathscr{D}$ 的内切圆。
+
+唯一性：过这三点所作的切线必是 $\mathscr{D}$ 的承托直线，该圆是这三条承托直线形成的三角形的内切圆，而三角形的内切圆是唯一的。
+
+\textbf{10.}\quad 在上题的第一种情形，过这两点的圆的切线也就是 $\mathscr{D}$ 的平行承托直线，因而 $r = d/2$。在第二种情形，过这三点作切线得到外切三角形，设三边为 $a$，$b$，$c$，最长边为 $a$，其上的高为 $h_a$，则此三角形面积 $S = (a + b + c)r/2 = a \cdot h_a/2$，$\therefore r \geqslant \dfrac{1}{3}h_a \geqslant \dfrac{1}{3}d$。
+
+\zxswsub{习题五解答}
+
+\textbf{1.}\quad 取距离最大的一对点，以这两点的连线为直径的圆覆盖该集。
+
+\zxswerrata{\textbf{8.}}{原书题号误植为“8.”，应为“2.”。}\quad 对族中的半平面 $H$，把 $\mathscr{D}$ 的不被 $H$ 覆盖的部分记为 $\mathscr{D}_H$。所有这样的 $\mathscr{D}_H$ 组成一族凸图形，由假设，它没有公共点。由海莱定理，其中必有三个没有公共点，设为 $\mathscr{D}_{H_1}$，$\mathscr{D}_{H_2}$，$\mathscr{D}_{H_3}$，于是 $\mathscr{D}$ 被 $H_1$，$H_2$，$H_3$ 覆盖。
+
+\textbf{4.}\quad 考虑以 $\mathscr{D}$ 的点为心，$\dfrac{D}{\sqrt{3}}$ 为半径的所有的圆之族，应用海莱定理。
+
+\textbf{5.}\quad 边长为 $D$ 的正方形是万能覆盖，而它可等分为\zxswerrata{直径是 $1/\sqrt{2}$}{原书漏印字母 $D$，按正方形对角线计算应为“$D/\sqrt{2}$”。}的四个小正方形。$1/\sqrt{2}$ 不能再减小。
+
+\textbf{6.}\quad 仿上节第 9 题。

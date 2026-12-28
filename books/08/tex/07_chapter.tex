@@ -1,0 +1,42 @@
+\zxswsec{七、三等分一任意角错误作法的剖析}
+
+几何三大作图题中，尤其是三等分一任意角问题，更使人感兴趣。二千多年来，不少人钻研这个问题，付出了辛勤的劳动。其中，有些人不是停留于具体问题，而是从中发展了数学方法，取得了一些有价值的成果。但是，也有不少人局限于旧方法去解决这一具体问题，结果劳而无功。特别是近百年来，当证明了这是一个尺规作图不能问题之后，还有人去钻研这个问题，企图一鸣惊人，这只是愚蠢无知的表现，白白浪费了许多宝贵的精力。为使读者了解，并学会剖析，今举数例如下。
+
+\zxswsub{作法一\footnote{1946年12月四川省立科学馆《科学月刊》第四期。}}
+
+对于任意锐角 $\angle AOB$，取任意长 $a$ 为定长，在 $OA$ 上依次截取 $OC = CD = DE = a$，在 $OB$ 上也依次截取 $OF = FG = GH = a$。作 $CC' \parallel DD' \parallel EE' \parallel OB$；$FF' \parallel GG' \parallel HH' \parallel OA$。令 $CC'$ 与 $GG'$ 的交点为 $T$，$DD'$ 与 $FF'$ 的交点为 $S$，则 $OT$、$OS$ 为所求之三等分角线（图 30）。
+
+\zxswfig{0.38}{tikz/dig_p044_001}{图 30}
+
+\textbf{剖析}\quad 易证 $ES = ST = TH$，且 $E$、$S$、$T$、$H$ 四点共线，又 $OS = OT$，$\angle OES < \angle OST = \angle OTS < 90^{\circ}$。
+
+在 $\triangle OES$ 和 $\triangle OST$ 中，分别利用正弦定理，得
+\[\begin{aligned}
+&\frac{ES}{\sin\angle EOS} = \frac{OS}{\sin\angle OES}, \quad \frac{ST}{\sin\angle SOT} = \frac{OS}{\sin\angle OTS}. \\
+\therefore \quad &\frac{\sin\angle EOS}{\sin\angle SOT} = \frac{\sin\angle OES}{\sin\angle OTS} < 1, \\
+\therefore \quad &\sin\angle EOS < \sin\angle SOT, \\
+\therefore \quad &\angle EOS < \angle SOT.
+\end{aligned}\]
+
+故原作图中得出的 $OT$、$OS$ 并非三等分线。
+
+\zxswsub{作法二\footnote{1948年1月21日成都《新民报》。}}
+
+$\angle AOB$ 为任意锐角，以点 $O$ 为圆心，作任意圆 $O$。延长 $AO$，交圆 $O$ 于点 $C$。以 $C$ 为定点。用直尺及刚划之圆规，向 $OB$ 上作直线 $CDD'$，使 $D$ 在圆 $O$ 上，$D'$ 在 $OB$ 上 $DD'$ 为圆规之长，即 $DD' = OD$（图 31，可按如下方法来实现：将圆规放在直尺一边上，直尺绕点 $C$ 移动即得），作 $OS \parallel CD'$，则 $\angle BOS = \frac{1}{3}\angle AOB$。
+
+\textbf{剖析}\quad 按作法，结论虽无误。但在作法中有“将圆规放在直尺一边上”，这实际上使直尺附有了刻度之功能，故不合尺规作图的要求。
+
+\par\addvspace{6bp plus 2bp}%
+\begin{center}
+  \begin{minipage}[b]{0.41\linewidth}\centering\zxswfiggraphic{\linewidth}{tikz/dig_p045_001}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont 图 31}\end{minipage}\hfill
+  \begin{minipage}[b]{0.41\linewidth}\centering\zxswfiggraphic{\linewidth}{tikz/dig_p045_002}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont 图 32}\end{minipage}%
+\end{center}
+\addvspace{4bp plus 2bp}
+
+\zxswsub{作法三}
+
+取一任意锐角 $\angle O$（图 32），在角的一边上截取任意长 $OA$，作 $OA$ 的中垂线 $BC$，交 $\angle O$ 的两边于 $B$、$C$。过点 $A$ 作一直线，交 $BC$ 于 $S$，交 $OB$ 于 $D$，且使 $OD = SD$（图 32）。则 $\angle AOS = \frac{1}{3}\angle AOB$。
+
+\textbf{剖析}\quad 按作法，结论虽无误。但在作图中，直线 $ASD$ 是不能用尺规作出的。
+
+从上面的介绍可以看出，这些作法的结论或者是错误的；或者结论虽无误，而所用之方法不合尺规作图的要求。尽管个别人也曾以此得意过一瞬，而无一不以失败而告终。经两千多年来许多数学家的研究，三大作图题已宣告彻底解决，不好好学习前人的成果，轻率地采取“怀疑”或“否定”的态度，势必重蹈历史上这些“三等分角家”的覆辙，而白白浪费宝贵的时光！

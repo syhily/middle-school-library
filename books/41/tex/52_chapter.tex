@@ -1,0 +1,68 @@
+\zxswsec{欧拉线}
+
+“三角形的外心、垂心和重心都在一直线上，而且外心和重心的距离是垂心和重心的距离之半.”
+
+这是载于欧拉 1765 年发表的《三角形的几何学》一书中的一个著名定理. 它还有更一般的情况，即不仅三角形的外心、垂心和重心都在一直线上，而且九点圆的圆心也在这直线上. 九点圆也称费尔巴哈圆，或称庞色列圆，它是三角形三边的中点，三高的垂足，连结垂心与顶点的三线段的中点，这九个点共处的一个圆. 假设外心为 $O$、垂心为 $H$、重心为 $G$、九点圆圆心为 $O_{1}$，则这四点间的距离之比为
+\[
+OG:GO_{1}:O_{1}H=2:1:3.
+\]
+
+一般情况的欧拉线定理比较难证，这里证明篇首所述的情况. 欧拉是通过一个称为卡诺（\zxswerrata{Caraot}{应为 Carnot}）的辅助定理来证明的. 现先引进这个辅助定理.
+
+卡诺定理：设 $\triangle ABC$ 的垂心为 $H$，外心 $O$ 到边 $BC$ 的距离为 $OM$，则 $AH=2OM$（图 2-85）.
+
+分析：要证明 $AH=2OM$，只要看 $AHCD$ 是否为平行四边形.
+
+证明\quad 作直径 $BD$，连结 $AD$、$CD$.
+\[
+\begin{aligned}
+\because\quad & OM\perp BC,\quad CD\perp BC,\\
+\therefore\quad & CD\parallel OM.
+\end{aligned}
+\]
+由于 $OM$ 是 $\triangle BCD$ 的中位线，从而 $DC=2OM$.
+
+在四边形 $AHCD$ 中，$AH\perp BC$，又 $CD\perp BC$，
+\[
+\therefore\quad AH\parallel CD.
+\]
+同理，$CH\parallel AD$.
+
+因此，四边形 $AHCD$ 为平行四边形，
+\[
+\therefore\quad AH=CD,\quad AH=2OM.
+\]
+
+\zxswfigpair{tikz/dig_p278_001}{图 2-85}{tikz/dig_p278_002}{图 2-86}
+
+下面，证明欧拉定理.
+
+已知：如图 2-86，在 $\triangle ABC$ 中，外心为 $O$，垂心为 $H$，重心为 $G$.
+
+求证：（1）$O$、$G$、$H$ 在一直线上；
+
+（2）$OG=\dfrac{1}{2}GH$.
+
+分析：由于 $AH\perp BC$，$OM\perp BC$，连结 $AM$ 与 $OH$ 交于 $G_{1}$，只要证明 $G_{1}$ 是否为重心 $G$，如果 $G_{1}$ 就是重心 $G$，则 $O$、$G$、$H$ 在同一直线上. 要证明这一点，必须证明 $AG_{1}$ 是否等于 $G_{1}M$ 的两倍，那就要证明 $\triangle AG_{1}H$ 与 $\triangle MG_{1}O$ 是否相似，如果相似的话，根据卡诺定理 $AH=2OM$，便可得出 $AG_{1}=2G_{1}M$，从而得出 $G_{1}$ 就是 $\triangle ABC$ 的重心 $G$. 可以看到，证明两三角形相似是不难的.
+
+证明\quad（1）过外心 $O$ 作 $BC$ 的垂线 $OM$，连结中线 $AM$ 与 $OH$ 交于点 $G_{1}$.
+\[
+\begin{aligned}
+\because\quad & AH\perp BC,\quad OM\perp BC,\\
+\therefore\quad & AH\parallel OM,\\
+\therefore\quad & \triangle AG_{1}H\backsim\triangle MG_{1}O.
+\end{aligned}
+\]
+由卡诺定理，$AH=2OM$，
+\[
+\therefore\quad AG_{1}:G_{1}M=AH:OM=2:1.
+\]
+因此 $G_{1}$ 在 $AM$ 的 $2:1$ 处，已知重心 $G$ 也在中线 $AM$ 的 $2:1$ 处，从而得到点 $G_{1}$ 就是重心 $G$，即 $O$、$G$、$H$ 在同一直线上.
+
+（2）由于相似三角形对应边成比例，
+\[
+OG:GH=OM:AH=1:2,
+\]
+\[
+\therefore\quad OG=\frac{1}{2}GH.
+\]

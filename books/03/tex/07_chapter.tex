@@ -1,0 +1,143 @@
+\zxswsec{七、证明长度或角度相等}
+
+证明长度相等通常是利用全等三角形的对应边相等及其推广命题：如，平行四边形的对边相等，底角相等的三角形其腰相等，等等。当所给的图形中看不出这些条件时，不妨试用面积关系来证明。
+
+\textbf{[证题术 1]}\quad 要证两线段等长，可设法从证明分别含有这两线段之一的两三角形等积问题入手。例如，证明分别以这两线段为底且等高的某两个三角形等积。一般情形下，可注意应用斜高公式以简化证明。
+
+\textbf{[例 1]}\quad 在 $\triangle ABC$ 的两边 $AB$、$AC$ 上分别向形外作矩形 $ACGH$、$BAFE$，且 $\square ACGH \backsim \square BAFE$。延长 $BC$ 边上的高 $DA$，交 $FH$ 于 $M$。求证：$MH = MF$。
+
+\textbf{证明}\quad 分两种情形：$D$ 点在 $BC$ 上［图 15（1）］，或 $D$ 点在 $CB$ 的延长线上［图 15（2）］。
+
+\zxswfig{0.85}{tikz/dig_p036_001}{图 15}
+
+显然，这两种情形都只须证明 $\triangle MHA$ 和 $\triangle MFA$ 等积就可以了。令 $\angle MAH = \alpha$，$\angle MAF = \beta$，那末
+\[\frac{MH}{MF} = \frac{\triangle MHA}{\triangle MFA} = \frac{AH \cdot AM\sin\alpha}{AF \cdot AM\sin\beta} = \frac{AH\sin\alpha}{AF\sin\beta},\]
+又 $\square ACGH \backsim \square BAFE$，所以
+\[\frac{AH}{AF} = \frac{AC}{AB},\]
+易知 $\angle ACB = \alpha$，$\angle ABC = \beta$，所以
+\[\frac{MH}{MF} = \frac{AC\sin\alpha}{AB\sin\beta} = \frac{AD}{AD} = 1.\]
+即
+\[MH = MF. \qquad \square\]
+
+\textbf{[例 2]}\quad $BC$ 是等腰直角 $\triangle ABC$ 的斜边，在 $BC$ 上取 $D$，使 $DC = \frac{1}{3}BC$，作 $BE$ 垂直 $AD$ 交 $AC$ 于 $E$。求证：$AE = EC$。（图 16）
+
+\zxswblockr{0.40}{tikz/dig_p037_001}{图 16}{\textbf{证明}\quad 令 $\angle DAE = \alpha$，$\angle DAB = \beta$，由 $BE \perp AD$，
+\[\therefore\quad \angle ABE = \alpha,\quad \angle AEB = \beta,\]}\noindent
+根据比例定理，有
+\[\begin{aligned}\frac{DC}{BD} &= \frac{\triangle ADC}{\triangle ADB} = \frac{AC \cdot AD\sin\alpha}{AB \cdot AD\sin\beta}\\ &= \frac{\sin\alpha}{\sin\beta} = \frac{AE}{AB} = \frac{AE}{AC},\end{aligned}\]\[\because\quad DC = \frac{1}{3}BC,\]\[\therefore\quad BD = 2DC,\quad \therefore\quad AC = 2AE,\]
+即
+\[AE = EC. \qquad \square\]
+
+\zxswfig{0.49}{tikz/dig_p038_001}{图 17}
+\textbf{[例 3]}\quad 在 $\square ABCD$ 内取一点 $O$，过 $O$ 点作 $EF \parallel AB$，$GH \parallel BC$，交各边于 $H$、$F$、$G$、$E$（如图 17）。连结 $BE$、$HD$，分别交 $GH$、$EF$ 于 $P$、$Q$。并且 $PO = QO$，求证：$ABCD$ 为菱形。
+
+\textbf{分析}\quad 要证 $AB = BC$，就是要证 $EF = HG$，只须证明 $\triangle PEF = \triangle QGH$。
+
+\textbf{证明}\quad 令 $\angle POQ = \theta$，由斜高公式，
+\[\begin{aligned}\triangle PEF &= \frac{1}{2}PO \cdot EF\sin\theta,\\ \triangle QGH &= \frac{1}{2}HG \cdot QO\sin\theta,\end{aligned}\]
+\[\begin{aligned}
+&\because\quad BF \parallel HO, &&\therefore\quad \triangle FOP = \triangle BOP,\\
+&\therefore\quad \triangle PFE = \triangle BOE. &&
+\end{aligned}\]
+又
+\[\begin{aligned}
+&\because\quad BH \parallel OE, &&\therefore\quad \triangle BOE = \triangle HOE,\\
+&\therefore\quad \triangle PFE = \triangle HOE. &&
+\end{aligned}\]
+同理可证 $\triangle QHG = \triangle HOE$，
+\[\therefore\quad \triangle PFE = \triangle QHG.\]
+\[\because\quad OP = OQ,\quad \therefore\quad EF = GH. \qquad \square\]
+
+证明角度相等，通常是利用相似三角形性质，平行线性质，圆周角定理，或三角形的内角和关系等。但有时不容易发现这些关系，可试从面积方程来入手。
+
+\textbf{[证题术 2]}\quad 要证两角相等，可将分别含有这两角的三角形面积相比，然后将比值化为仅含有线段的比例式，设法从这个等式中约去某些因子，以证明这两角的正弦相等。
+
+\zxswblockr{0.42}{tikz/dig_p038_002}{图 18}{\textbf{[例 4]}\quad 设 $ABCD$ 是平行四边形，分别在 $AB$、$AD$ 边上取 $F$、$E$ 使 $DF = BE$，$DF$ 与 $BE$ 交于 $P$。求证：$\angle DPC = \angle BPC$。（图 18）}
+
+\textbf{分析}\quad 因为含有 $\angle DPC$、$\angle BPC$的三角形是 $\triangle DPC$ 和 $\triangle BPC$，所以我们可从这两个三角形的面积比入手。
+
+\textbf{证明}
+\[\begin{aligned}
+\because\quad &\frac{PD \cdot PC\sin\angle DPC}{PB \cdot PC\sin\angle BPC} = \frac{\triangle DPC}{\triangle BPC}\\
+={}&\frac{\triangle DPC}{S_{ABCD}} \cdot \frac{S_{ABCD}}{\triangle BPC}\\
+={}&\frac{\triangle DPC}{2\triangle DFC} \cdot \frac{2\triangle BEC}{\triangle BPC} = \frac{DP}{DF} \cdot \frac{BE}{BP} = \frac{DP}{BP},
+\end{aligned}\]
+\[\therefore\quad \sin\angle DPC = \sin\angle BPC.\]
+又
+\[\angle DPC + \angle BPC < 180^{\circ},\]
+\[\therefore\quad \angle DPC = \angle BPC. \qquad \square\]
+
+\textbf{[例 5]}\quad 在凸四边形 $ABCD$ 中，已知 $AB = CD$，$E$、$F$ 分别是 $AD$、$BC$ 的中点。延长 $BA$、$CD$，分别交 $EF$ 的延长线于 $P$、$Q$。求证：$\angle APE = \angle CQE$。（图 19）
+
+\zxswblockr{0.38}{tikz/dig_p039_001}{图 19}{\textbf{证明}\quad 由面积公式}\noindent
+\[\begin{aligned}
+\triangle PAE &= \frac{1}{2}AP \cdot PE\sin\angle APE\\
+&= \frac{1}{2}AE \cdot PE\sin\alpha,
+\end{aligned}\]\[\begin{aligned}
+\triangle QDE &= \frac{1}{2}DQ \cdot QE\sin Q\\
+&= \frac{1}{2}DE \cdot QE\sin\alpha,
+\end{aligned}\]
+
+两式相比，得
+\[\frac{AP \cdot PE\sin\angle APE}{DQ \cdot QE\sin Q} = \frac{AE \cdot PE\sin\alpha}{DE \cdot QE\sin\alpha} = \frac{PE}{QE},\]
+\[\therefore\quad AP\sin\angle APE = DQ\sin Q.\]
+
+同理
+\[BP\sin\angle APE = CQ\sin Q,\]
+
+两式相减，得
+\[(BP - AP)\sin\angle APE = (CQ - DQ)\sin Q,\]
+\[\therefore\quad AB\sin\angle APE = CD\sin Q.\]
+\[\because\quad AB = CD,\quad \therefore\quad \sin\angle APE = \sin Q.\]
+即
+\[\angle APE = \angle CQF. \qquad \square\]
+
+证明两角相等有时也要硬算，如：
+
+\textbf{[例 6]}\quad 在直角 $\triangle ABC$ 中，$BC$ 为 $AB$ 的 4 倍。延长 $BA$ 至 $D$ 使 $AD = \frac{1}{7}AB$。再作斜边上的高 $BE$ 延长后交 $CD$ 于 $F$。求证：$\angle DAF = \angle BAC$。（图 20）
+
+\zxswfig{0.47}{tikz/dig_p040_001}{图 20}
+
+\textbf{证明}\quad 在 $\triangle ABC$ 中，$\angle ABE = \angle ACB$，$\angle CBE = \angle BAC$；由面积公式及题设，得
+\[\begin{aligned}
+\frac{DF}{CF} &= \frac{\triangle BDF}{\triangle BCF} = \frac{BD \cdot BF\sin\angle ABE}{BC \cdot BF\sin\angle CBE}\\
+&= \frac{8}{28} \cdot \tg\angle ACB = \frac{1}{14},
+\end{aligned}\]
+
+在 $CD$ 上取 $F'$，使 $\angle F'AD = \angle BAC$，那末
+\[\begin{aligned}
+\frac{DF'}{CF'} &= \frac{\triangle ADF'}{\triangle ACF'} = \frac{AD \cdot AF'\sin\angle F'AD}{AC \cdot AF'\sin\angle CAF'}\\
+&= \frac{AD\sin\angle BAC}{AC\sin(180^{\circ} - 2\angle BAC)} = \frac{AD}{2AC\cos\angle BAC}\\
+&= \frac{AB}{7} \cdot \frac{1}{2AB} = \frac{1}{14}.
+\end{aligned}\]
+$\therefore\quad F$ 与 $F'$ 重合，即 $\angle DAF = \angle DAF' = \angle BAC$。$\square$
+
+\zxswsub{练习题六}
+
+1. 证明例 1 的逆命题：如果 $M$ 为 $FH$ 的中点，求证 $AM \perp BC$。（其余条件参看例 1）
+
+2. $BH$、$CF$ 为同一圆内的两弦。$BH \perp CF$，垂足为 $A$。$\triangle ABC$ 的高 $AD$ 延长后交 $FH$ 于 $M$，求证：$MF = MH$。
+
+3. 梯形 $ABCD$ 的对角线 $AC$、$BD$ 相交于 $P$。过 $P$ 作梯形下底 $AB$ 的平行线交两腰于 $M$、$N$。求证：$MP = NP$。
+
+4. 在直角 $\triangle ABC$ 的两腰 $AC$、$BC$ 上分别作正方形 $ACDE$ 和 $CBFG$，连结 $AF$、$BE$ 分别交 $BC$、$AC$ 于 $Q$、$P$。求证：$PC = QC$。
+
+\zxswfig{0.45}{tikz/dig_p041_001}{（第 4 题图）}
+
+5. 在正方形 $ABCD$ 内取一点 $P$，使 $\angle PAB = \angle PBA = 15^{\circ}$。求证：$PD = AB$。
+
+6. 如图，已知等腰 $\triangle ABC$，底边 $BC$ 上的高为 $AD$，以 $AD$ 为直径作圆。过 $B$、$C$ 分别作圆的切线切于 $E$、$F$。$EF$ 交 $AD$ 于 $M$，交 $AC$ 于 $N$。求证：$MN = NF$。
+
+\zxswfigpair{tikz/dig_p042_001}{（第 6 题图）}{tikz/dig_p042_002}{（第 7 题图）}
+
+7. 如图，等腰 $\triangle ABC$ 内接于圆。又 $\odot O$ 与 $\triangle ABC$ 两腰切于 $G$、$H$，同时又内切于 $\triangle ABC$ 的外接圆于 $D$。连结 $G$、$H$ 交 $\angle A$ 的平分线于 $E$。求证：$E$ 是 $\triangle ABC$ 的内心。
+
+8. 已知 $PQ$ 垂直平分 $AB$，在 $P$、$Q$ 之间取 $C$，使 $PC:QC = PA:QB$，求证：$\angle PAC = \angle QBC$。
+
+9. 在例 5 中，如果 $ABCD$ 不是凸四边形，结论是否仍成立？试证明之。
+
+10. 在 $\triangle ABC$ 中，$B$ 为直角。$BC = a$，$AB = c$。延长 $BA$ 至 $D$，使 $AD = d$。作斜边上的高 $BE$，并延长交 $CD$ 于 $F$。那末当
+\[\left(\frac{a}{c}\right)^2 = 2\left(1 + \frac{c}{d}\right)\]
+时，必有 $\angle DAF = \angle BAC$；反之亦然。试证明之。
+
+11. 在直角 $\triangle ABC$ 的斜边 $BC$ 上取一点 $D$，使 $BD = 2DC$，又取 $AC$ 的中点为 $E$，$BE$ 与 $AD$ 垂直。求证：$\angle ABC = \angle ACB$。

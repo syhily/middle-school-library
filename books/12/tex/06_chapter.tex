@@ -1,0 +1,322 @@
+\zxswsec{六、基本不等式 $H \leqslant G \leqslant A$ 及其应用}
+
+\zxswsub{1\quad 基本不等式的证明}
+
+不等式 $H \leqslant G \leqslant A$，就是：对正数 $a_{1}$，$a_{2}$，$\cdots$，$a_{n}$ 有
+\[\begin{aligned}
+\frac{n}{\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}} &\leqslant \sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}} \\
+&\leqslant \frac{a_{1}+a_{2}+\cdots+a_{n}}{n}.
+\end{aligned}\]
+
+先证这不等式的右半部分. 下面将介绍几种证法，它们分别代表不同的思路，采用不同的技巧，解决用数学归纳法证明不等式时的主要矛盾，也体现了各种方法的综合运用.
+
+\textbf{证法 1}\quad 如上一章结尾所讲，从 $n=k$ 成立推出 $n=k+1$ 也成立有困难的时候，可考虑采用“逆推数学归纳法”.
+
+(i) 先证，当 $n=2^{k}$ 时（$k$ 为正整数）不等式成立. 为此仍用普通数学归纳法（对 $k$ 进行证明）.
+
+i) 当 $k=1$ 时，$\frac{a_{1}+a_{2}}{2} \geqslant \sqrt{a_{1}a_{2}}$ 已证.
+
+ii) 设 $k=m$ 时，
+\[\frac{a_{1}+a_{2}+\cdots+a_{2m}}{2^{m}} \geqslant \sqrt[2^{m}]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{2m}}\]
+成立，则 $k=m+1$ 时，
+\[\begin{aligned}
+& \frac{a_{1}+a_{2}+\cdots+a_{2m}+a_{2^{m}+1}+\cdots+a_{2^{m+1}}}{2^{m+1}} \\
+& \quad = \frac{1}{2}\left[\frac{a_{1}+a_{2}+\cdots+a_{2m}}{2^{m}}+\frac{a_{2^{m}+1}+\cdots+a_{2^{m+1}}}{2^{m}}\right] \\
+& \quad \geqslant \frac{1}{2}\left[\sqrt[2^{m}]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{2m}}+\sqrt[2^{m}]{a_{2^{m}+1}\cdot\cdots\cdot a_{2^{m+1}}}\right] \\
+& \quad \geqslant \sqrt{\sqrt[2^{m}]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{2m}}\cdot\sqrt[2^{m}]{a_{2^{m}+1}\cdot\cdots\cdot a_{2^{m+1}}}} \\
+& \quad = \sqrt[2^{m+1}]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{2m}\cdot a_{2^{m}+1}\cdot\cdots\cdot a_{2^{m+1}}}.
+\end{aligned}\]
+\[\begin{aligned}
+\therefore\ & \frac{a_{1}+a_{2}+\cdots+a_{2m}+a_{2^{m}+1}+\cdots+a_{2^{m+1}}}{2^{m+1}} \\
+& \geqslant \sqrt[2^{m+1}]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{2m}\cdot a_{2^{m}+1}\cdot\cdots\cdot a_{2^{m+1}}}.
+\end{aligned}\]
+
+(ii) 再证，如果该不等式在 $n=k$ 时成立，即
+\[\frac{a_{1}+a_{2}+\cdots+a_{k}}{k} \geqslant \sqrt[k]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}},\]
+那么当 $n=k-1$ 时也成立（逆推），即
+\[\frac{a_{1}+a_{2}+\cdots+a_{k-1}}{k-1} \geqslant \sqrt[k-1]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}}\]
+成立.
+
+由于 $n=k$ 时不等式成立，为了证 $n=k-1$ 的情形，可任选一个第 $k$ 项 $a_{k}$，利用 $n=k$ 的不等式证明. 不妨设
+\[a_{k}=\frac{a_{1}+a_{2}+\cdots+a_{k-1}}{k-1},\]
+即
+\[a_{1}+a_{2}+\cdots+a_{k-1}=(k-1)a_{k}.\]
+
+由假设，对任意 $k$ 个正数 $a_{1}$、$a_{2}$、$\cdots$、$a_{k}$，
+\[\frac{a_{1}+a_{2}+\cdots+a_{k}}{k} \geqslant \sqrt[k]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}}\]
+成立.
+
+将 $a_{1}+a_{2}+\cdots+a_{k-1}=(k-1)a_{k}$ 代入上式，得
+\[\frac{(k-1)a_{k}+a_{k}}{k} \geqslant \sqrt[k]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}\cdot a_{k}}.\]
+
+两边 $k$ 次乘方，得
+\[\left(\frac{ka_{k}}{k}\right)^{k} \geqslant a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}\cdot a_{k}.\]
+\[\therefore\ a_{k}^{k-1} \geqslant a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1},\]
+\[\therefore\ a_{k} \geqslant \sqrt[k-1]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}},\]
+即
+\[\frac{a_{1}+a_{2}+\cdots+a_{k-1}}{k-1} \geqslant \sqrt[k-1]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}}.\]
+
+利用上面两个步骤的结论就可以进行“逆推”：
+
+根据第二个步骤，从对 $n=2^{k}$ 时不等式成立可推得
+\[n=2^{k}-1,\ n=2^{k}-2,\ \cdots,\ n=2^{k-1}\]
+时不等式都成立；而根据第一个步骤，$k$ 取任意正整数，对于 $n=2^{k}$ 不等式都成立. 这样就对无穷数列 $2$、$2^{2}$、$2^{3}$、$\cdots$、$2^{n}$、$\cdots$ 进行逆推得对 $n$ 取一切正整数时，不等式都成立. 即
+\[\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \geqslant \sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}}.\]
+
+\textbf{证法 2}\quad 要解决从 $n=k-1$ 变为 $n=k$ 时命题成立的问题，也可以利用一些已知的不等式加以凑配、替换得到.
+
+在这里，应用第二节中已证过的不等式：
+\[a^{n}+b^{n} \geqslant a^{n-1}b+ab^{n-1}, \tag{1}\]
+并且相应地，把要证的不等式变为另一种形式：
+\[\frac{a_{1}^{n}+a_{2}^{n}+\cdots+a_{n}^{n}}{n} \geqslant a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}.\]
+
+（对于 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 都是正数的情形，它们是可以互相推得的. 实际上，只要设 $a'_{1}=a_{1}^{n}$，$a'_{2}=a_{2}^{n}$，$\cdots$，$a'_{n}=a_{n}^{n}$，代换后去掉撇号即成.）
+
+在假设了 $n=k-1$ 时，这个基本不等式成立后，考虑 $n=k$ 的情形：
+
+先利用(1)式的结果，得
+\[\begin{array}{ll}
+a_{1}^{k}+a_{2}^{k} \geqslant a_{1}^{k-1}a_{2}+a_{1}a_{2}^{k-1}, & \text{（第 1 式）} \\
+a_{1}^{k}+a_{3}^{k} \geqslant a_{1}^{k-1}a_{3}+a_{1}a_{3}^{k-1}, & \text{（第 2 式）} \\
+\cdots\cdots & \\
+a_{1}^{k}+a_{k}^{k} \geqslant a_{1}^{k-1}a_{k}+a_{1}a_{k}^{k-1}, & \text{（第 } k-1 \text{ 式）} \\
+a_{2}^{k}+a_{3}^{k} \geqslant a_{2}^{k-1}a_{3}+a_{2}a_{3}^{k-1}, & \text{（第 } k \text{ 式）} \\
+\cdots\cdots & \\
+a_{2}^{k}+a_{k}^{k} \geqslant a_{2}^{k-1}a_{k}+a_{2}a_{k}^{k-1}, & \text{（第 } 2k-3 \text{ 式）} \\
+\cdots\cdots & \\
+\cdots\cdots & \\
+a_{k-1}^{k}+a_{k}^{k} \geqslant a_{k-1}^{k-1}a_{k}+a_{k-1}a_{k}^{k-1}. & \text{（第 } \frac{k(k-1)}{2} \text{ 式）}
+\end{array}\]
+
+各式相加，左边 $a_{1}^{k}$、$a_{2}^{k}$、$\cdots$、$a_{k}^{k}$ 各出现 $(k-1)$ 次，右边含 $a_{1}$ 一次幂、$a_{2}$ 一次幂、$\cdots$、$a_{k}$ 一次幂的项也各出现 $(k-1)$ 次（例如含 $a_{2}$ 一次幂的项出现在第 $1$ 式、第 $k$、$k+1$、$\cdots$、$2k-3$ 式中，共 $(k-1)$ 次. 其余类推）.
+
+可得
+\[\begin{aligned}
+& (k-1)(a_{1}^{k}+a_{2}^{k}+\cdots+a_{k}^{k}) \\
+& \quad \geqslant a_{1}(a_{2}^{k-1}+a_{3}^{k-1}+\cdots+a_{k}^{k-1}) \\
+& \qquad +a_{2}(a_{1}^{k-1}+a_{3}^{k-1}+\cdots+a_{k}^{k-1})+\cdots \\
+& \qquad +a_{k}(a_{1}^{k-1}+a_{2}^{k-1}+\cdots+a_{k-1}^{k-1}) \\
+& \quad \geqslant a_{1}(k-1)(a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}) \\
+& \qquad +a_{2}(k-1)(a_{1}\cdot a_{3}\cdot\cdots\cdot a_{k})+\cdots \\
+& \qquad +a_{k}(k-1)(a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}) \\
+& \quad = (k-1)k(a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k-1}\cdot a_{k}).
+\end{aligned}\]
+\[\therefore\ a_{1}^{k}+a_{2}^{k}+\cdots+a_{k}^{k} \geqslant k\cdot a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}.\]
+即
+\[\frac{a_{1}^{k}+a_{2}^{k}+\cdots+a_{k}^{k}}{k} \geqslant a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}.\]
+
+设 $a'_{1}=a_{1}^{k}$，$a'_{2}=a_{2}^{k}$，$\cdots$，$a'_{k}=a_{k}^{k}$ 代入，得
+\[\frac{a'_{1}+a'_{2}+\cdots+a'_{k}}{k} \geqslant \sqrt[k]{a'_{1}\cdot a'_{2}\cdot\cdots\cdot a'_{k}},\]
+
+去掉撇号，即
+\[\frac{a_{1}+a_{2}+\cdots+a_{k}}{k} \geqslant \sqrt[k]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}},\]
+
+这就完成了数学归纳法证明的要求.
+
+\textbf{证法 3}\quad 仍是设法解决从 $n=k$ 到 $n=k+1$ 的推理，用的方法比较巧妙，因此证明过程简单些.
+
+设
+\[\begin{aligned}
+A_{k+1} &= \frac{a_{1}+a_{2}+\cdots+a_{k}+a_{k+1}}{k+1},\\
+G_{k+1} &= \sqrt[k+1]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{k}\cdot a_{k+1}}.
+\end{aligned}\]
+
+不妨设 $a_{1}$、$a_{k+1}$ 分别为这 $(k+1)$ 个正数中的最小数和最大数. （如果这 $k+1$ 个正数中无最小数，最大数，那末它们都相等，此时，显然有 $A_{k+1}=G_{k+1}$.）
+
+则
+\[\begin{aligned}
+a_{1} &= \frac{(k+1)a_{1}}{k+1} < \frac{a_{1}+a_{2}+\cdots+a_{k+1}}{k+1} \\
+&< \frac{(k+1)a_{k+1}}{k+1}=a_{k+1},
+\end{aligned}\]
+即
+\[a_{1}<A_{k+1}<a_{k+1}.\]
+
+\[\begin{aligned}
+\therefore\ &(A_{k+1}-a_{1})(a_{k+1}-A_{k+1}) > 0,\\
+&A_{k+1}a_{1}+A_{k+1}\cdot a_{k+1}-A_{k+1}^{2}-a_{1}a_{k+1} > 0,\\
+&A_{k+1}(a_{1}+a_{k+1}-A_{k+1}) > a_{1}\cdot a_{k+1}.
+\end{aligned} \tag{1}\]
+
+$\because\ A_{k+1}=\frac{a_{1}+a_{2}+\cdots+a_{k}+a_{k+1}}{k+1}$，
+
+去分母，得
+\[k\cdot A_{k+1}=a_{1}+a_{2}+\cdots+a_{k}+a_{k+1}-A_{k+1},\]
+\[\therefore\ A_{k+1}=\frac{a_{2}+a_{3}+\cdots+a_{k}+(a_{1}+a_{k+1}-A_{k+1})}{k}\]
+
+根据假设，当 $n=k$ 时不等式成立，即有
+\[A_{k+1} \geqslant \sqrt[k]{a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}\cdot(a_{1}+a_{k+1}-A_{k+1})},\]
+两边乘方，得
+\[A_{k+1}^{k} \geqslant a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}\cdot(a_{1}+a_{k+1}-A_{k+1}),\]
+两边乘 $A_{k+1}$，得
+\[A_{k+1}^{k+1} \geqslant a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}\cdot A_{k+1}(a_{1}+a_{k+1}-A_{k+1}),\]
+将(1)式代入，得
+\[\begin{aligned}
+A_{k+1} &\geqslant \sqrt[k+1]{a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}\cdot A_{k+1}(a_{1}+a_{k+1}-A_{k+1})} \\
+&> \sqrt[k+1]{a_{1}\cdot a_{2}\cdot a_{3}\cdot\cdots\cdot a_{k}\cdot a_{k+1}}=G_{k+1}.
+\end{aligned}\]
+
+于是，这个基本不等式得证.
+
+\textbf{证法 4}\quad （利用上一节例 3 加以证明）
+
+设 $\sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}}=G$（$a_{1}$，$a_{2}$，$\cdots$，$a_{n}$ 为 $n$ 个正数.）
+
+则
+\[\sqrt[n]{\frac{a_{1}}{G}\cdot\frac{a_{2}}{G}\cdot\cdots\cdot\frac{a_{n}}{G}}=1.\]
+\[\therefore\ \frac{a_{1}}{G}\cdot\frac{a_{2}}{G}\cdot\cdots\cdot\frac{a_{n}}{G}=1.\]
+
+由上节例 3 的结论可得
+\[\frac{a_{1}}{G}+\frac{a_{2}}{G}+\cdots+\frac{a_{n}}{G} \geqslant n.\]
+\[\therefore\ \frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \geqslant G,\]
+即
+\[\frac{a_{1}+a_{2}+\cdots+a_{n}}{n} \geqslant \sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}}.\]
+
+（等号只限于 $a_{1}=a_{2}=\cdots=a_{n}$ 时成立.）
+
+现在再来证明基本不等式 $H \leqslant G \leqslant A$ 的左半部分，这可以由 $G \leqslant A$ 方便地推导出结论成立.
+
+对正数 $\frac{1}{a_{1}}$、$\frac{1}{a_{2}}$、$\cdots$、$\frac{1}{a_{n}}$ 应用不等式 $A \geqslant G$，得
+\[\frac{\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}}{n} \geqslant \sqrt[n]{\frac{1}{a_{1}}\cdot\frac{1}{a_{2}}\cdot\cdots\cdot\frac{1}{a_{n}}},\]
+即为
+\[\frac{1}{H} \geqslant \frac{1}{G}.\]
+
+而 $H$、$G$ 为正数，
+\[\therefore\ H \leqslant G.\]
+
+到此，我们完成了 $H \leqslant G \leqslant A$ 的一般证明.
+
+\zxswsub{2\quad 应用基本不等式证明不等式}
+
+前面第二节中，介绍过用 $n=2$ 时的基本不等式来证明一些较简单不等式. 下面我们再介绍一些应用一般的基本不等式证明不等式的方法.
+
+这个基本不等式的特点是可以进行和、积转化. 当要证的不等式两边分别是和与积的形式时，就可用它去证明.
+
+\textbf{[例 1]}\quad $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数，求证：
+\[(a_{1}+a_{2}+\cdots+a_{n})\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}\right) \geqslant n^{2}.\]
+
+\textbf{证明}\quad
+\[\begin{aligned}
+&(a_{1}+a_{2}+\cdots+a_{n})\left(\frac{1}{a_{1}}+\frac{1}{a_{2}}+\cdots+\frac{1}{a_{n}}\right) \\
+&\quad \geqslant n\cdot\sqrt[n]{a_{1}\cdot a_{2}\cdot\cdots\cdot a_{n}}\cdot n\sqrt[n]{\frac{1}{a_{1}}\cdot\frac{1}{a_{2}}\cdot\cdots\cdot\frac{1}{a_{n}}} \\
+&\quad = n^{2}.
+\end{aligned}\]
+
+\textbf{[例 2]}\quad $a$、$b$、$c$ 是正数，且 $a+b+c=1$. 求证：
+\[\frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a} \geqslant \frac{9}{2}.\]
+
+\textbf{分析}\quad 不等式左边是三项倒数和的形式，如果再乘上三个分母的和，就变形为例 1 的情形.
+
+\textbf{证明}\quad $\because\ a+b+c=1$，
+\[\therefore\ (a+b)+(b+c)+(c+a)=2.\]
+\[\begin{aligned}
+& [(a+b)+(b+c)+(c+a)]\cdot\left(\frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a}\right) \\
+& \quad \geqslant 3\cdot\sqrt[3]{(a+b)(b+c)(c+a)} \\
+& \qquad \times 3\cdot\sqrt[3]{\frac{1}{a+b}\cdot\frac{1}{b+c}\cdot\frac{1}{c+a}} = 9.
+\end{aligned}\]
+即
+\[2\left(\frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a}\right) \geqslant 9,\]
+\[\therefore\ \frac{1}{a+b}+\frac{1}{b+c}+\frac{1}{c+a} \geqslant \frac{9}{2}.\]
+
+\textbf{[例 3]}\quad 在锐角 $\triangle ABC$ 中，求证
+\[\tg A\cdot\tg B\cdot\tg C \geqslant 3\sqrt{3}.\]
+
+\textbf{分析}\quad 不等式左边是积的形式，如能将它转化为和的形式，方能应用基本不等式证明，因为在三角形内角之间，正切函数有个重要的关系：
+\[\tg A+\tg B+\tg C=\tg A\cdot\tg B\cdot\tg C.\]
+利用这个关系式可将原不等式的左边进行变形.
+
+\textbf{证明}\quad $\because\ \triangle ABC$ 为锐角三角形，$\therefore\ \tg A$、$\tg B$、$\tg C$ 都是正数.
+\[\begin{aligned}
+& \tg A\cdot\tg B\cdot\tg C=\tg A+\tg B+\tg C \\
+& \quad \geqslant 3\sqrt[3]{\tg A\cdot\tg B\cdot\tg C}.
+\end{aligned}\]
+（$\because\ A+B+C=180^{\circ}$）
+
+\[\therefore\ (\tg A\tg B\tg C)^{3} \geqslant 27\tg A\tg B\tg C,\]
+于是
+\[(\tg A\tg B\tg C)^{2} \geqslant 27,\]
+\[\tg A\cdot\tg B\cdot\tg C \geqslant 3\sqrt{3}.\]
+
+\textbf{[例 4]}\quad 求证：$51^{101} > 101!$
+
+\textbf{分析}\quad 不等式的左边不是和的形式，右边是 $1$ 至 $101$ 的乘积. 试对不等式右边应用基本不等式，将积放大成和式，再找它与左边的关系.
+
+\textbf{证明}\quad
+\[101!=101\cdot100\cdot99\cdot\cdots\cdot3\cdot2\cdot1.\]
+\[\begin{aligned}
+\sqrt[101]{101!} &< \frac{101+100+99+\cdots+3+2+1}{101} \\
+&= \frac{\frac{101\cdot(101+1)}{2}}{101}=51,
+\end{aligned}\]
+\[\therefore\ 101! < 51^{101},\]
+即
+\[51^{101} > 101!.\]
+
+\textbf{[例 5]}\quad $a$、$b$、$c$ 是 $\triangle ABC$ 的三边. 求证：
+\[(a+b-c)(b+c-a)(c+a-b) \leqslant abc.\]
+
+\textbf{分析}\quad 不等式的左、右两边都是乘积形式. 如将左边利用基本不等式加以放大，得
+\[\begin{aligned}
+& \sqrt[3]{(a+b-c)(b+c-a)(c+a-b)} \\
+& \quad \leqslant \frac{(a+b-c)+(b+c-a)+(c+a-b)}{3},
+\end{aligned}\]
+即
+\[(a+b-c)(b+c-a)(c+a-b) \leqslant \frac{(a+b+c)^{3}}{27}.\]
+但
+\[\frac{(a+b+c)^{3}}{27} \geqslant \frac{(3\sqrt[3]{abc})^{3}}{27}=abc\]
+无法利用递推关系去证明不等式成立. 需设法通过变形，再运用基本不等式.
+
+设 $x=a+b-c$、$y=b+c-a$、$z=c+a-b$，可解得
+\[a=\frac{x+z}{2},\quad b=\frac{x+y}{2},\quad c=\frac{y+z}{2}.\]
+原不等式变形为
+\[xyz \leqslant \frac{x+z}{2}\cdot\frac{x+y}{2}\cdot\frac{y+z}{2}.\]
+\[\because\ a+b>c,\ b+c>a,\ c+a>b,\]
+$\therefore\ x$、$y$、$z$ 都是正数.
+
+利用基本不等式相乘就能推得上式成立，所以原不等式得证. （证明从略）
+
+\textbf{[例 6]}\quad 已知 $a_{1}+a_{2}+\cdots+a_{n}=n$，$k \in N$.
+求证：
+\[\frac{1}{a_{1}^{k}}+\frac{1}{a_{2}^{k}}+\cdots+\frac{1}{a_{n}^{k}} \geqslant n.\]
+
+\textbf{分析}\quad 不等式可变形为
+\[\frac{n}{\frac{1}{a_{1}^{k}}+\frac{1}{a_{2}^{k}}+\cdots+\frac{1}{a_{n}^{k}}} \leqslant 1.\]
+左边是调和平均数，可试用 $H \leqslant G$ 的关系证明.
+
+\textbf{证明}\quad
+\[\begin{aligned}
+\frac{n}{\frac{1}{a_{1}^{k}}+\frac{1}{a_{2}^{k}}+\cdots+\frac{1}{a_{n}^{k}}} &\leqslant \sqrt[n]{a_{1}^{k}\cdot a_{2}^{k}\cdot\cdots\cdot a_{n}^{k}} \\
+&= (\sqrt[n]{a_{1}a_{2}\cdots a_{n}})^{k} \leqslant \left(\frac{a_{1}+a_{2}+\cdots+a_{n}}{n}\right)^{k} \\
+&= \left(\frac{n}{n}\right)^{k}=1.
+\end{aligned}\]
+\[\therefore\ \frac{1}{a_{1}^{k}}+\frac{1}{a_{2}^{k}}+\cdots+\frac{1}{a_{n}^{k}} \geqslant n.\]
+
+从以上几例可以看出，应用基本不等式一般能起两个作用：一是改变不等式的形式，将积、和互相转化；二是在变形同时将数值放大或缩小成所需的形式. 有些不等式无法直接应用基本不等式，可以采用代换、凑配等技巧，将原不等式变形，再运用基本不等式去证明.
+
+\zxswsub{练习题六}
+
+1. 求证：若 $x+y+z=1$，则 $x^{2}+y^{2}+z^{2} \geqslant \dfrac{1}{3}$.
+
+2. 求证：若 $\log_{a}xyz=9$，则
+\[\log_{x}a+\log_{y}a+\log_{z}a \geqslant 1.\]
+
+3. 求证：若 $a$、$b$、$c$ 是三角形的三边，则
+\[(a+b+c)^{3} \geqslant 27(b+c-a)(c+a-b)(a+b-c).\]
+
+4. （1）已知 $a$、$b$、$c$ 是正数，求证：
+\[\frac{2}{a+b}+\frac{2}{b+c}+\frac{2}{c+a} \geqslant \frac{9}{a+b+c}.\]
+
+（2）已知 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数. 求证：
+\[\begin{aligned}
+& \frac{n-1}{a_{1}+a_{2}+\cdots+a_{n-1}}+\frac{n-1}{a_{1}+a_{2}+\cdots+a_{n-2}+a_{n}}+\cdots \\
+& \quad +\frac{n-1}{a_{2}+a_{3}+\cdots+a_{n}} \geqslant \frac{n^{2}}{a_{1}+a_{2}+\cdots+a_{n}}.
+\end{aligned}\]
+
+5. $n \in N$，$n>1$，则 $n!<\left(\dfrac{n+1}{2}\right)^{n}$.
+
+6. $n \in N$，$n>1$，则 $(n!)^{3}<n^{n} \cdot\left(\dfrac{n+1}{2}\right)^{2n}$.
+
+7. 已知 $a_{1}$、$a_{2}$、$\cdots$、$a_{n}$ 是正数，且 $a_{1}+a_{2}+\cdots+a_{n}=s$. 求证：
+\[\left(\frac{s}{a_{1}}-1\right) \cdot\left(\frac{s}{a_{2}}-1\right) \cdots \cdots \left(\frac{s}{a_{n}}-1\right) \geqslant (n-1)^{n}.\]
+
+8. 将 $n$ 个正数 $a_{1}$，$a_{2}$，$\cdots$，$a_{n}$ 的任意一种重新排列记为 $b_{1}$，$b_{2}$，$\cdots$，$b_{n}$.
+
+求证：$\dfrac{a_{1}}{b_{1}}+\dfrac{a_{2}}{b_{2}}+\cdots+\dfrac{a_{n}}{b_{n}} \geqslant n$.

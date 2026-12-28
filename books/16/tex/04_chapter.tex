@@ -1,0 +1,136 @@
+\zxswsec{1. 代入消元法}
+
+(1) 若 $q_1\neq 0$，由(1)得
+\[
+b_n=\frac{1}{q_1}(a_{n+1}-p_1 a_n), \tag{3}
+\]
+代入(2)式，化简得
+\[
+a_{n+2}-(p_1+q_2)a_{n+1}+(p_1 q_2-p_2 q_1)a_n=0, \tag{4}
+\]
+这就是前面讨论过的二阶常系数线性齐次方程，所以一定可以解出 $a_n$，再利用(3)，即可得出 $b_n$。
+
+(2) 若 $q_1=0$，由式(1)得 $a_{n+1}=p_1 a_n$，
+
+$\therefore\{a_n\}$ 是个等比数列，公比为 $p_1$，
+\[
+a_n=a_1 p_1^{n-1}.
+\]
+再代入(2)得
+\[
+b_{n+1}=a_1 p_2 p_1^{n-1}+q_2 b_n. \tag{3.2}
+\]
+这是个常系数线性非齐次方程，这个问题将在后面讨论解决。
+
+[例 1] 若
+\[
+\zxswcases{$a_{n+1}$ & $=-2a_n+4b_n,$ & (1)\\$b_{n+1}$ & $=-5a_n+7b_n,$ & (2)}\]
+且初始条件 $a_1=-10,\ b_1=-13$，求两个数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
+
+解 由(1)得
+\[
+b_n=\frac{1}{4}(a_{n+1}+2a_n), \tag{3}
+\]
+代入(2)，整理得
+\[
+a_{n+2}-5a_{n+1}+6a_n=0. \tag{4}
+\]
+其特征方程为 $x^2-5x+6=0$。
+\[
+x_1=3,\ x_2=2.
+\]
+\[
+\therefore a_n=c_1\cdot 3^n+c_2\cdot 2^n. \tag{5}
+\]
+由(3)得
+\[
+b_n=\frac{5}{4}c_1\cdot 3^n+c_2\cdot 2^n, \tag{6}
+\]
+由初始条件，得
+\[
+\zxswcases{$c_1\times 3+c_2\times 2$ & $= -10,$\\$\frac{5}{4}c_1\times 3+c_2\times 2$ & $= -13.$}
+\]
+解得 $c_1=-4,\ c_2=1$。
+
+所以两数列 $\{a_n\},\ \{b_n\}$ 的通项公式为
+\[
+\begin{aligned}
+a_n &= -4\times 3^n+2^n, \\
+b_n &= -5\times 3^n+2^n.
+\end{aligned}
+\]
+
+[例 2] 若
+\[
+\zxswcases{$a_{n+1}$ & $=3a_n+b_n,$ & (1)\\$b_{n+1}$ & $=-a_n+b_n,$ & (2)}\]
+且初始条件是 $a_1=14,\ b_1=-6$。求两递归数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
+
+解 由(1)
+\[
+b_n=a_{n+1}-3a_n, \tag{3}
+\]
+代入(2)，整理得
+\[
+a_{n+2}-4a_{n+1}+4a_n=0. \tag{4}
+\]
+其特征方程是 $x^2-4x+4=0$。
+\[
+x_1=x_2=2.
+\]
+\[
+\therefore a_n=(c_1+c_2\cdot n)2^n. \tag{5}
+\]
+代入(3)，得
+\[
+b_n=[-c_1+c_2(-n+2)]2^n. \tag{6}
+\]
+由初始条件，得
+\[
+\zxswcases{$(c_1+c_2)2$ & $= 14,$\\$(-c_1+c_2)2$ & $= -6.$}
+\]
+解得 $c_1=5,\ c_2=2$。
+
+所以两递归数列 $\{a_n\}, \{b_n\}$ 的通项公式为
+\[
+\begin{aligned}
+a_n &= (5+2n)\cdot 2^n, \\
+b_n &= -(1+2n)\cdot 2^n.
+\end{aligned}
+\]
+
+[例 3] 若
+\[
+\zxswcases{$a_{n+1}$ & $=a_n-2b_n,$ & (1)\\$b_{n+1}$ & $=2a_n+b_n,$ & (2)}\]
+求两个递归数列 $\{a_n\},\ \{b_n\}$ 的通项公式。
+
+解 由(1)
+\[
+b_n=\frac{1}{2}(a_n-a_{n+1}), \tag{3}
+\]
+代入(2)化简，得
+\[
+a_{n+2}-2a_{n+1}+5a_n=0. \tag{4}
+\]
+它的特征方程为 $x^2-2x+5=0$。
+\[
+\begin{aligned}
+x_1 &= 1+2i=\sqrt{5}\left[\frac{1}{\sqrt{5}}+\frac{2}{\sqrt{5}}i\right] \\
+&= \sqrt{5}(\cos\theta+i\sin\theta),
+\end{aligned}
+\]
+其中 $\tg\theta=2$。
+\[
+\begin{aligned}
+x_2 &= 1-2i=\sqrt{5}\left[\frac{1}{\sqrt{5}}-\frac{2}{\sqrt{5}}i\right] \\
+&= \sqrt{5}(\cos\theta-i\sin\theta), \\
+\therefore a_n &= (\sqrt{5})^n(c_1\cos n\theta+c_2\sin n\theta),
+\end{aligned}
+\]
+代入(3)，得
+\[
+\begin{aligned}
+b_n=\frac{(\sqrt{5})^n}{2}\bigg[&(c_1-\sqrt{5}c_1\cos\theta-\sqrt{5}c_2\sin\theta)\cos n\theta \\
+&+(\sqrt{5}c_1\sin\theta+c_2-\sqrt{5}c_2\cos\theta)\sin n\theta\bigg],
+\end{aligned}
+\]
+其中 $c_1, c_2$ 为待定常数。

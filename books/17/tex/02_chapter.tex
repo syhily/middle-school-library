@@ -1,0 +1,422 @@
+\zxswsec{二\quad 解题思路的借鉴}
+
+要提高解数学题的能力，就要注意研究解题的思路、方法和技巧。例如，看见某道几何题，审题之后，立刻想到“作辅助线”，这个最初的念头确定了解题的方向，这就是一种思路。接下来要考虑怎样作辅助线，例如想到把三角形两边中点连起来，这就是一种方法，确定了解题的路线。然后还要考虑得更加细致，一步一步地从条件引出结论，力求简洁而巧妙，这里就要用到各种技巧。上一节谈辅助线、辅助面和辅助体，主要考虑在解题方法上，平面几何的经验怎样给立体几何带来启发。在这一节里，我们要来看看，在解题思路上，立体几何可以怎样向平面几何借鉴。至于解题的技巧，从各个例题和练习题中可以体会到各种各样的小经验、小窍门，用不着另花篇幅集中讨论。
+
+对于解答几何题，哪些思路最常用、最有效呢？
+
+下面举出平面几何中早已熟悉的几种解题思路，通过例题说明它们在立体几何中的继承、发展和应用。为了便于叙述，每种常用思路各取一个名称。
+
+\zxswsub{1. 化归}
+
+化繁为简、化难为易、化未知为已知，这是解题中最常用到的一种基本想法。按照这种思路解题，最常用的方式是“变更问题法”，就是设法把一个棘手的问题归结成另一个较易解决的问题。
+
+\textbf{[例1]}\quad 证明：过四面体各棱及其对棱中点所作的六个截面共点。
+
+\zxswfig{0.40}{tikz/dig_p024_001}{图 2.1}
+
+证明\quad 如图 2.1，设四面体的棱 $AB$、$BC$、$CD$、$DA$、$AC$、$BD$ 的中点分别是 $E$、$F$、$G$、$H$、$K$、$L$。平面 $ABG$ 和 $CDE$ 有公共点 $E$ 和 $G$，所以这两个平面相交于直线 $EG$。
+
+同理，平面 $BCH$ 和 $ADF$ 交于直线 $FH$，平面 $ACL$ 和 $BDK$ 交于直线 $KL$。因此，要证明问题中的六个截面共点，只需证明三条线段 $EG$、$FH$、$KL$ 共点，即归结为第一节例 4，这是前面已经证明了的，所以本题的结论成立。
+
+在上面的证法中，把一个陌生的困难问题进行变化，归结成一个已经解决的问题，走了捷径。
+
+\textbf{[例2]}\quad 正四面体 $ABCD$ 中，设高 $AH$ 的中点为 $M$，则 $MB$、$MC$、$MD$ 两两垂直。
+
+\zxswfig{0.40}{tikz/dig_p024_002}{图 2.2}
+
+分析\quad 可用棱长表示各有关线段长度，故可试从线段计算证明 $\triangle MCB$ 是直角三角形。
+
+证明\quad 如图 2.2，连 $BH$ 并延长，交 $CD$ 于 $E$。这时，由于 $ABCD$ 是正四面体，$AH$ 是它的高，所以各个面都是正三角形，并且 $H$ 是正三角形 $BCD$ 的中心。设正四面体的棱长为 $a$，则
+\[BE=\frac{\sqrt{3}}{2}BC=\frac{\sqrt{3}}{2}a,\]
+\[BH=\frac{2}{3}BE=\frac{\sqrt{3}}{3}a,\]
+\[AH^2=AB^2-BH^2=a^2-\frac{1}{3}a^2=\frac{2}{3}a^2,\]
+\[MH^2=\frac{1}{4}AH^2=\frac{1}{6}a^2,\]
+\[BM^2=BH^2+MH^2=\frac{1}{3}a^2+\frac{1}{6}a^2=\frac{1}{2}a^2.\]
+同理 $CM^2=\dfrac{1}{2}a^2$。
+
+\[\therefore\quad BM^2+CM^2=\frac{1}{2}a^2+\frac{1}{2}a^2=a^2,\]
+\[\therefore\quad BM^2+CM^2=BC^2.\]
+利用勾股定理的逆定理，知道 $\triangle BCM$ 是直角三角形，其中 $\angle BMC$ 是直角，即
+\[BM \perp CM.\]
+同理 $BM \perp DM$，$CM \perp DM$。因而 $MB$、$MC$、$MD$ 两两垂直。
+
+在本例中，把空间三直线两两垂直的问题，归结为证明平面内的一个三角形是直角三角形。像这样把立体几何问题化归为平面几何问题，是立体几何中最常用的一种有效
+的解题方法。
+
+\textbf{[例3]}\quad 过正四面体的高作一平面，与三个侧面相交所得三直线与底面的夹角分别为 $\alpha$、$\beta$、$\gamma$，求证：
+\[\tg^2\alpha+\tg^2\beta+\tg^2\gamma=12.\]
+
+\zxswfig{0.40}{tikz/dig_p026_001}{图 2.3}
+
+分析\quad 在立体几何中很少遇到定值问题，而在平面几何中却有很多处理定值问题的经验。可试将本题设法归结为适当的平面几何问题。
+
+证明\quad 如图 2.3，设在正四面体 $ABCD$ 中，$DH$ 是高，过 $DH$ 的任一平面分别交侧面 $DBC$、$DCA$、$DAB$ 于直线 $DX$、$DY$、$DZ$，这三条直线与底面 $ABC$ 的夹角顺次为 $\alpha$、$\beta$、$\gamma$。由于 $DH \perp$ 平面 $ABC$，所以
+
+\[\angle DXH=\alpha,\quad \angle DYH=\beta,\quad \angle DZH=\gamma.\]
+因而\quad $\tg\alpha=\dfrac{DH}{XH}$，$\tg\beta=\dfrac{DH}{YH}$，$\tg\gamma=\dfrac{DH}{ZH}$。
+
+要证明
+\[\tg^2\alpha+\tg^2\beta+\tg^2\gamma=12, \tag{1}\]
+只需证明
+\[\frac{DH^2}{XH^2}+\frac{DH^2}{YH^2}+\frac{DH^2}{ZH^2}=12,\]
+也就是证明
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{12}{DH^2}. \tag{2}\]
+设正四面体的棱长为 $a$，则由本节例 2 得
+\[DH^2=\frac{2}{3}a^2,\]
+代入 (2) 式，化为要证明
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{18}{a^2}. \tag{3}\]
+
+在 (3) 式中，等号左边出现的线段 $XH$、$YH$、$ZH$ 都在底平面 $ABC$ 内，其中的点 $H$ 是底面正三角形 $ABC$ 的中心。等号右边的 $a$ 可以解释成正三角形 $ABC$ 的边长。因而归结为证明下面的平面几何定值问题：
+
+设正三角形 $ABC$ 的边长为 $a$，中心为 $H$，平面内过 $H$ 的任一直线分别交三边 $BC$、$CA$、$AB$ 或其延长线于点 $X$、$Y$、$Z$，则
+\[\frac{1}{XH^2}+\frac{1}{YH^2}+\frac{1}{ZH^2}=\frac{18}{a^2}.\]
+
+如图 2.4，由 $H$ 分别作三边 $BC$、$CA$、$AB$ 的垂线，设垂足顺次为 $E$、$F$、$G$，则
+
+\[HE=HF=HG=r,\]
+
+\zxswfig{0.40}{tikz/dig_p027_001}{图 2.4}
+这里 $r$ 是 $\triangle ABC$ 的内切圆的半径，并且
+\[r=HE=\frac{1}{3}AE=\frac{1}{3}\cdot\frac{\sqrt{3}}{2}a=\frac{\sqrt{3}}{6}a.\]
+把 (3) 式两边同乘以 $r^2$，化为证明
+\[\frac{r^2}{XH^2}+\frac{r^2}{YH^2}+\frac{r^2}{ZH^2}=\frac{18r^2}{a^2},\]
+也就是证明
+\[\frac{HE^2}{XH^2}+\frac{HF^2}{YH^2}+\frac{HG^2}{ZH^2}=\frac{3}{2}. \tag{4}\]
+设 $\angle XHE=\varphi$，$\angle YHF=\theta$，$\angle ZHG=\lambda$，则 $\dfrac{HE}{XH}=\cos\varphi$，$\dfrac{HF}{YH}=\cos\theta$，$\dfrac{HG}{ZH}=\cos\lambda$。
+
+所以，要证明 (4) 式，只需证明
+\[\cos^2\varphi+\cos^2\theta+\cos^2\lambda=\frac{3}{2}. \tag{5}\]
+上式可变形为
+\[\frac{1+\cos2\varphi}{2}+\frac{1+\cos2\theta}{2}+\frac{1+\cos2\lambda}{2}=\frac{3}{2},\]
+化简后，化为要证明
+\[\cos2\varphi+\cos2\theta+\cos2\lambda=0. \tag{6}\]
+现在重新观察图 2.4，发现
+\[\angle EHF=\angle FHG=120^\circ,\]
+因而 $\varphi=120^\circ-\theta$，$\lambda=180^\circ-\theta-120^\circ=60^\circ-\theta$。
+
+代入 (6) 式，化为证明
+\[\cos(240^\circ-2\theta)+\cos2\theta+\cos(120^\circ-2\theta)=0. \tag{7}\]
+现在直接证明 (7) 式的正确性：
+\[\begin{aligned}
+&\cos(240^\circ-2\theta)+\cos2\theta+\cos(120^\circ-2\theta)\\
+&\quad =2\cos120^\circ\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =2\cdot\left(-\frac{1}{2}\right)\cdot\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =-\cos(120^\circ-2\theta)+\cos(120^\circ-2\theta)\\
+&\quad =0.
+\end{aligned}\]
+这样就证明了 (7) 式是正确的。由此顺次推出 (6)、(5)、(4)、(3)、(2)、(1) 各式的正确性，因而证明了原题的结论。
+
+以上的证明过程，虽然长了一些，但却是波澜起伏，一环紧扣一环，直到最后证明了 (7) 式左边确实等于 0，才让人感到可以松一口气。这么长的解题过程，我们是怎样一步一步地走过来的呢？
+
+首先，原题是要证明 (1) 式，式中含有三角函数，因而问题同时涉及立体几何和三角，是一道高难度的跨学科综合题。第一次变更问题，是把证明 (1) 式化为证明 (2) 式，由于 (2) 式中不含三角函数，所以把原来的综合题简化为一道单纯的立体几何题（一变：化复杂为单纯）。
+
+第二次变更问题，是把证明 (2) 式化为证明 (3) 式，(2) 式涉及的线段分布在空间不同的平面内，而 (3) 式涉及的线段可全部纳入同一个平面内，这样就把一道立体几何题简化成平面几何题（二变：化立几为平几）。
+
+第三次变更问题，是把证明 (3) 式化为证明 (4) 式。原来的 (3) 式的形式与课本中的定理差距较大，有定理用不上，干着急；化成 (4) 式后，缩短了差距，一看就知道可以利用直角三角形的边角关系（三变：化远为近）。
+
+第四次变更问题，是把证明 (4) 式化为证明 (5) 式。(4) 式涉及 6 条线段，分散在图 2.4 中的各个部分；(5) 式涉及 3 个角，它们全都有公共的顶点 $H$。用 (5) 式代替 (4) 式，就把所要考察的对象聚拢到一起，便于发现它们之间的相互联系（四变：化分散为集中）。
+
+第五次变更问题，是把证明 (5) 式化为证明 (6) 式。（5）式是关于余弦函数的二次式，(6) 式是关于余弦函数的一次式，把二次式简化成一次式以后，就有很多三角公式可供应用（五变：化高次为低次）。
+
+第六次变更问题，是把证明 (6) 式化为证明 (7) 式。在 (6) 式中包含三个角 $\varphi$、$\theta$、$\lambda$，这三者不是互相独立的，在它们之间有一定的互相联系。但是这种内在联系不能从 (6) 式本身找到任何表现，而要我们从图 2.4 中去观察和发现，这是一些隐含的条件。化为 (7) 式后，把条件明显地表达出来，就方便得多了（六变：化隐含条件为明显条件）。
+
+人们常用数字“三”来形容“多”。一题三变，已经能给人带来“丰富多采”的感觉；一题六变，就更值得仔细吟味。在解答例 7 的过程中，连续六次变更问题，每次变化的手法各不相同，但目的却总是同一个：要把问题变得比原来的容易解决些。从 (1) 式变到 (2) 式，让三角函数销声匿迹，是为了化简；从 (4) 式变到 (5) 式，让三角函数大显神通，是为了在新的阶段上进行新的化简。变更是手段，化简是目的，通过变更而达到化简，这才是“化归”的完整含义。
+
+\zxswsub{2. 变换}
+
+在解答平面几何问题时，适当地运用对称、旋转、平移、位似等几何变换，往往可以化难为易，使解题过程变得简洁明快，一目了然。在立体几何中，几何变换仍然是解题的有力武器。
+
+\textbf{[例4]}\quad 设在空间四边形 $ABCD$ 中，$AD$、$BC$ 的中点分别为 $M$、$N$，并设 $MN \perp AD$，$MN \perp BC$。求证：
+
+(1) $AB=DC$；
+
+(2) $AC=BD$；
+
+(3) $MN$ 与 $AB$、$DC$ 成等角。
+
+\textbf{证法 1}\quad 如图 2.5，把整个图形绕直线 $MN$ 旋转 $180^{\circ}$，那么由于 $MN \perp AD$ 和 $MA=MD$，$A$ 点将旋转到 $D$ 点的位置；同理 $B$ 点旋转到 $C$ 点的位置，$C$ 点旋转到 $B$ 点的位置。
+
+\zxswfig{0.42}{tikz/dig_p031_001}{图 2.5}
+
+线段 $AB$ 经过旋转后与线段 $DC$ 重合，所以
+\[
+AB=DC.
+\]
+线段 $AC$ 经过旋转后与线段 $BD$ 重合，所以
+\[
+AC=BD.
+\]
+旋转把 $AB$ 变到 $DC$，同时把 $MN$ 仍变到 $MN$，所以 $MN$ 与 $AB$ 所成的角等于 $MN$ 与 $DC$ 所成的角。
+
+\textbf{证法 2}\quad 如图 2.6，在平面 $ADN$ 内，过 $N$ 作 $EF \parallel AD$，又作 $AE \parallel MN$，$DF \parallel MN$，分别交 $EF$ 于点 $E$ 和 $F$；连 $BE$、$CF$。于是由 $MN \perp AD$，$MN \perp BC$，得 $AE \perp EF$，$AE \perp BC$。所以 $AE \perp$ 平面 $BEF$。由此推出 $AE \perp BE$。同理 $DF \perp FC$。
+
+\zxswfig{0.42}{tikz/dig_p031_002}{图 2.6}
+
+由 $\square AENM$ 和 $\square DFNM$ 分别得到
+\[
+AE=MN,\quad DF=MN,
+\]
+\[
+\therefore\quad AE=DF. \tag{1}
+\]
+又在 $\triangle BEN$ 和 $\triangle CFN$ 中，
+\[
+\begin{aligned}
+\angle BNE & =\angle CNF,\quad BN=NC,\\EN & =AM=MD=NF,\\\therefore\quad \triangle BEN \cong \triangle CFN,
+\end{aligned}
+\]
+\[
+\therefore\quad BE=CF. \tag{2}
+\]
+由 (1) 式和 (2) 式得
+\[
+\mathrm{Rt}\triangle AEB \cong \mathrm{Rt}\triangle DFC,
+\]
+\[
+\therefore\quad AB=DC, \tag{3}
+\]
+\[
+\angle BAE=\angle CDF. \tag{4}
+\]
+这里的 (3) 式就是问题的结论 (1)，(4) 式表明 $MN$ 与 $AB$ 所成的角等于 $MN$ 与 $DC$ 所成的角，即问题的结论 (3)。
+
+最后，连 $EC$、$FB$（图 2.6），则
+\[
+AE \perp EC,\quad DF \perp FB.
+\]
+仿上可证
+\[
+\mathrm{Rt}\triangle AEC \cong \mathrm{Rt}\triangle DFB,
+\]
+\[
+\therefore\quad AC=DB.
+\]
+这样就完全证明了问题的三个结论。
+
+在上面的两种证明方法中，证法 1 是旋转法，通过把一个空间图形适当旋转后，落到所需的新位置，利用两个重叠图形的对应部分的长度、角度等几何量对应相等，导出所需证明的等量关系。证法 2 是平移法，通过把 $MN$ 分别平行移动到 $AE$ 和 $DF$，造成两对全等的直角三角形，通过证明三角形全等，导出所需的等量关系。
+
+\textbf{[例5]}\quad 证明：若三面角有两个二面角相等，则这两个二面角所对的面角相等。
+
+证明\quad 设在三面角 $V\text{-}ABC$ 中，已知二面角 $A\text{-}VB\text{-}C$ 与 $A\text{-}VC\text{-}B$ 相等，要证明 $\angle AVC=\angle AVB$。先考虑这两个二面角的平面角是锐角的情形。如图 2.7，在棱 $VA$ 上任取一点 $A$，作 $AD \perp$ 平面 $VBC$，设垂足为 $D$；在面 $VBC$ 内作 $DC \perp VC$，$DB \perp VB$，垂足分别为 $C$、$B$；连 $AB$、$AC$。根据三垂线定理，得 $AB \perp VB$，$AC \perp VC$，因而 $\angle ABD$ 和 $\angle ACD$ 分别是二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 的平面角，因而
+
+\zxswfig{0.40}{tikz/dig_p033_001}{图 2.7}
+
+\[
+\angle ABD=\angle ACD.
+\]
+又因 $AD=AD$，
+\[
+\therefore\quad \mathrm{Rt}\triangle ABD \cong \mathrm{Rt}\triangle ACD.
+\]
+\[
+\therefore\quad AB=AC.
+\]
+再注意 $AV=AV$，进而得到
+\[
+\mathrm{Rt}\triangle AVB \cong \mathrm{Rt}\triangle AVC,
+\]
+\[
+\therefore\quad \angle AVB=\angle AVC.
+\]
+
+其次，如果二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 是直二面角，那么如图 2.8，有
+
+\zxswfigpair{tikz/dig_p034_002}{图 2.8}{tikz/dig_p034_001}{图 2.9}\[
+\begin{aligned}
+\text{平面 } AVC \perp \text{平面 } BVC,\\\text{平面 } AVB \perp \text{平面 } BVC,
+\end{aligned}
+\]因而 $AV \perp$ 平面 $BVC$，由此得到 $\angle AVB$ 和 $\angle AVC$ 仍然相等（都等于直角）。
+
+最后考虑二面角 $A\text{-}VB\text{-}C$ 和 $A\text{-}VC\text{-}B$ 的平面角是钝角的情况。如图 2.9，把 $VA$ 反向延长，得到射线 $VA'$，那么在三面角 $V\text{-}A'BC$ 中，二面角 $A'\text{-}VB\text{-}C$ 和 $A'\text{-}VC\text{-}B$ 相等，并且它们的平面角是锐角，因而根据上面的证明，得到 $\angle A'VB=\angle A'VC$；由此立刻推出 $\angle AVB=\angle AVC$。
+
+总之，在各种情形下，本题的结论都成立，证完。
+
+例 5 的上述证法，立足于对称。问题中给出的三面角，关于二面角 $B\text{-}VA\text{-}C$ 的平分角面对称。但是在现行高中立体几何课本中没有介绍关于平面对称的知识，所以在上面的证法中不点破对称性，只是以对称为线索，找到两对对称地排列的直角三角形，证明它们全等。
+
+例 4 的两种证法和例 5 的证法，代表了立体几何中应用几何变换的三种不同方式。在例 4 的证法 1 中，明确说出利用旋转，论证过程最简洁，这种方式可称为“明说”。在例 4 的证法 2 中，实际上是利用平移，叙述时却只说是作平行线，从平行线中可以看到平移的迹象，这种方式可称为“暗说”。在例 5 的证法中，实际上是利用关于角平分面的对称，但在设计解题路线之后，却将最初的基本想法完全隐去，只字不提，这种方式可称为“不说”。寻找解法和叙述解法是两个不同的过程，明说、暗说或不说，只是在叙述解法时的不同表达方式，在寻找解法时的基本想法大致相同，都是看看能否把图形适当地搬动或变形，使某些对应部分互相重合，或者把分散的条件聚拢到一起。
+
+\zxswsub{3. 分解}
+
+如果一个问题比较复杂，难以解决，可以尝试把它分解成几个小问题，逐个解决这些小问题，困难的程度就会小得多。
+
+\textbf{[例6]}\quad 证明：六个二面角都相等的四面体是正四面体。
+
+证明\quad (1) 根据例 5，如果一个三面角中有两个二面角相等，那么这两个二面角所对的面角相等。如图 2.10，由四面体 $ABCD$ 的六个二面角都相等，对于其中以 $A$ 为顶点的二面角，有
+
+\zxswfig{0.38}{tikz/dig_p035_001}{图 2.10}
+
+\[
+\angle BAC=\angle CAD=\angle DAB=\alpha.
+\]
+同理
+\[
+\angle ABC=\angle CBD=\angle DBA=\beta,
+\]
+\[
+\angle ACB=\angle BCD=\angle DCA=\gamma,
+\]
+\[
+\angle ADB=\angle BDC=\angle CDA=\delta.
+\]
+
+(2) 在 $\triangle ABC$ 和 $\triangle ADC$ 中，
+\[
+\angle CAB=\angle CAD,\quad \angle ACB=\angle ACD,\quad AC=AC,
+\]
+\[
+\therefore\quad \triangle ABC \cong \triangle ADC.
+\]
+\[
+\therefore\quad \angle ABC=\angle ADC,
+\]
+即
+\[
+\beta=\delta.
+\]
+
+(3) 仿照 (2) 的推理，从 $\triangle ABC$ 和 $\triangle ABD$ 可得
+\[
+\gamma=\delta,
+\]
+从 $\triangle BCA$ 和 $\triangle BCD$ 可得
+\[
+\alpha=\delta,
+\]
+\[
+\therefore\quad \alpha=\beta=\gamma=\delta.
+\]
+
+(4) 由 (3)，知道 $\triangle ABC$ 的三个角都相等，因而是正三角形。同理 $\triangle ABD$、$\triangle ACD$ 和 $\triangle BCD$ 都是正三角形，因而 $ABCD$ 是正四面体。
+
+本题是一道较难的数学竞赛题，在上面写出的证法中把它分解成几个小问题，一步一步走过来，感到很顺畅。这几个小问题顺次排列如下。
+
+问题 1. 设在一个三面角中有两个二面角相等，证明这两个二面角所对的面角相等（例 5）。
+
+问题 2. 已知四面体的六个二面角都相等，证明在它的任意一个三面角中，三个面角彼此相等。
+
+问题 3. 设在四面体中，每一个三面角的三个面角各自彼此相等，证明所有这些面角全都相等。
+
+问题 4. 已知四面体的所有面角都相等，证明这个四面体是正四面体。
+
+有了这样几个小问题作为阶梯，攀登的步履就轻松得多了。
+
+\zxswsub{4. 以退求进}
+
+有些问题太复杂，无从下手，这时不妨稍稍后退，设想一下，如果情况变得简单一些，有无办法可想？解决了较简单的情况以后，可以获得经验和启示，再看原题，就会感到有路可循了。
+
+\textbf{[例7]}\quad 试证：正四面体的外接球的球心到四面体的四个顶点距离之和，小于空间中其他任一点到这四个顶点的距离之和。
+
+分析\quad 原题太难，不妨暂退一步，先考虑一个较简单的类似问题。例如，在平面几何中有没有类似的问题呢？
+
+立体几何中的正四面体，类似于平面几何中的正三角形；正四面体的外接球，类似于正三角形的外接圆。因此，我们把例 7 暂搁一旁，先从解答下面的例 8 中取得经验，做完准备工作后再回过来解答例 7。
+
+\textbf{[例8]}\quad 试证：正三角形的外心到三个顶点距离之和，小于同一平面内其他任一点到这三个顶点的距离之和。
+
+分析\quad 正三角形的外心，就是它的中心。正三角形的中心到三个顶点的距离之和是一个定值。本题要将平面内任一点到正三角形三顶点距离之和与一个定值作比较。关于一点到正三角形三顶点距离之和，所知甚少；但是关于一点到正三角形三边距离之和，却有一个非常好的已知结果：正三角形内任意一点到三边距离之和等于正三角形的高（第一节例 12）。可试设法将任一点到原正三角形三顶点距离之和与到另一正三角形三边距离之和联系起来。
+
+证明\quad 如图 2.11，设 $O$ 是正三角形 $ABC$ 的中心，$P$ 是平面内不同于 $O$ 的任意一点。过 $A$ 作 $EF \parallel BC$，过 $B$ 作 $DF \parallel AC$，过 $C$ 作 $DE \parallel AB$，得到 $\triangle DEF$。这时
+
+\zxswfig{0.40}{tikz/dig_p038_001}{图 2.11}
+
+\[
+\angle E=\angle FAB=\angle ABC=60^{\circ},
+\]
+同理
+\[
+\angle F=\angle D=60^{\circ},
+\]
+所以 $\triangle DEF$ 是正三角形。设 $\triangle DEF$ 的高为 $h$。
+
+由于 $O$ 是正三角形 $ABC$ 的中心，所以 $OA \perp BC$，因而推出
+\[
+OA \perp EF.
+\]
+同理
+\[
+OB \perp DF,\quad OC \perp DE.
+\]
+因而 $OA$、$OB$、$OC$ 分别是正三角形 $DEF$ 内部一点 $O$ 到 $\triangle DEF$ 的三边的距离。设 $\triangle DEF$ 的高为 $h$，利用第一节例 12，得
+\[
+OA+OB+OC=h. \tag{1}
+\]
+如果点 $P$ 在 $\triangle DEF$ 内部，作 $PX \perp EF$，$PY \perp DF$，$PZ \perp DE$，垂足分别为 $X$、$Y$、$Z$，那么也有
+\[
+PX+PY+PZ=h. \tag{2}
+\]
+由于 $PA \ge PX$，$PB \ge PY$，$PC \ge PZ$，而 $P$ 和 $O$ 又是不同的点，所以上面三个不等式中的等号不能同时都成立，因而将三式相加，得到
+\[
+PA+PB+PC>PX+PY+PZ. \tag{3}
+\]
+由 (1)、(2)、(3) 式，就得到
+\[
+PA+PB+PC>OA+OB+OC. \tag{4}
+\]
+如果点 $P$ 在 $\triangle DEF$ 的外部，或者在 $\triangle DEF$ 的边上，仍可类似地证明
+\[
+PA+PB+PC>h. \tag{5}
+\]
+这时由 (5) 式和 (1) 式仍能推出 (4) 式。这样就完全证明了例 8。
+
+由于第一节例 12 的结果可以推广到立体几何（第一节例 13），所以例 8 的证明方法可以用来证明例 7 的结论。例 8 证法的关键是先作一个辅助正三角形 $DEF$，因而为了用类似的方法解答例 7，需要作一个辅助的正四面体。所以，在回到解答例 7 之前，还要再做一点准备工作，先解答下面的例 9。
+
+\textbf{[例9]}\quad 求证：过正四面体的每个顶点作平行于对面的平面，所得四个平面围成的四面体是正四面体。
+
+证明\quad 如图 2.12，设 $ABCD$ 为正四面体，平面 $FGH$ 过点 $A$，且平行于平面 $BCD$；平面 $GHE$ 过点 $B$，且平行于平面 $CDA$；平面 $HEF$ 过点 $C$，且平行于平面 $DAB$；平面 $EFG$ 过点 $D$，且平行于平面 $ABC$。要证明 $EFGH$ 是正四面体。
+
+\zxswfig{0.40}{tikz/dig_p039_001}{图 2.12}
+
+为此，注意正四面体 $ABCD$，它的各个二面角都相等，设为 $\theta$。由于\[
+\begin{aligned}
+\text{平面 } FGH \parallel \text{平面 } BCD,\\\text{平面 } FGE \parallel \text{平面 } BCA,
+\end{aligned}
+\]所以二面角 $H\text{-}FG\text{-}E$ 与二面角 $D\text{-}BC\text{-}A$ 相等。二面角 $D\text{-}BC\text{-}A$ 等于 $\theta$，所以二面角 $H\text{-}FG\text{-}E$ 也等于 $\theta$。同理可证，四面体 $EFGH$ 的其他五个二面角也都等于 $\theta$。这样就证明了，四面体 $EFGH$ 的六个二面角都相等。利用本节例 6，知道 $EFGH$ 是正四面体，这正是所要证明的结论。
+
+现在可以回过来解答例 7 了。为了看起来方便，把题目重抄一遍。
+
+\textbf{[例10]}\quad 试证：正四面体的外接球的球心到四面体的四个顶点距离之和，小于空间中其他任一点到这四个顶点的距离之和。
+
+证明\quad 设 $O$ 是正四面体 $ABCD$ 的外接球的球心，因而也是这个正四面体的中心；$P$ 是不同于 $O$ 的任意一点。过正四面体的顶点 $A$、$B$、$C$、$D$ 分别作平行于对面的平面 $FGH$、$GHE$、$HEF$、$EFG$，得到四面体 $EFGH$（图 2.13）。利用上面刚刚证明的例 9 的结果，知道 $EFGH$ 是正四面体。设正四面体 $EFGH$ 的高是 $h$。
+
+\zxswfig{0.40}{tikz/dig_p040_001}{图 2.13}
+
+$O$ 点是正四面体 $ABCD$ 的中心，所以\[
+\begin{aligned}
+OA \perp \text{平面 } BCD,\\\text{由此推出}\quad OA \perp \text{平面 } FGH,\\\text{同理}\quad OB \perp \text{平面 } HGE,\\OC \perp \text{平面 } HEF,\\OD \perp \text{平面 } EFG.
+\end{aligned}
+\]利用第一节例 13 的结果，得到
+\[
+OA+OB+OC+OD=h. \tag{1}
+\]
+如果点 $P$ 在四面体 $EFGH$ 的内部，设 $P$ 点到面 $FGH$、$HGE$、$HEF$、$EFG$ 的距离分别是 $x$、$y$、$z$、$t$，那么也有
+\[
+x+y+z+t=h. \tag{2}
+\]
+但是 $PA \ge x$，$PB \ge y$，$PC \ge z$，$PD \ge t$，而且由于点 $P$ 和 $O$ 不同，所以上面四个不等式不能同时都成立等号，因而将四式相加后，得到
+\[
+PA+PB+PC+PD>x+y+z+t. \tag{3}
+\]
+由 (1)、(2)、(3) 式，得
+\[
+PA+PB+PC+PD>OA+OB+OC+OD. \tag{4}
+\]
+如果 $P$ 点在四面体 $EFGH$ 的外部或在面上，仍可类似地得到
+\[
+x+y+z+t \ge h. \tag{5}
+\]
+这时由 (3) 式、(5) 式和 (1) 式可推出 (4) 式。
+
+总之，在各种情形下，(4) 式都成立，因而证明了问题的结论。
+
+以上介绍了四种常用平面几何解题思路在立体几何中的应用。平面几何中还有很多有效的解题思路，也能在立体几何中发挥作用，平时稍加留心，可以发现很多典型例子，这里就不细说了。
+
+\zxswsub{练\quad 习\quad 二}
+
+\textbf{1.}\quad 已知立方体的棱长是 $a$，用 $\theta$ 表示立方体的任意两条对角线的交角，求 $\sin\theta$ 的值。
+
+\textbf{2.}\quad 设三棱锥 $V\text{-}ABC$ 中，$\angle AVB$、$\angle BVC$ 和 $\angle CVA$ 都是直角，求证 $\triangle ABC$ 是锐角三角形。
+
+\textbf{3.}\quad 已知三面角 $O\text{-}XYZ$，证明：$\angle XOY$、$\angle YOZ$ 的角平分线和 $\angle ZOX$ 的外角平分线在同一平面上。
+
+\textbf{4.}\quad 若四面体的六条棱与同一球相切，则其各组对棱的和相等。
+
+\textbf{5.}\quad 若三面角有两个面角相等，则这两个面角所对应的二面角相等。

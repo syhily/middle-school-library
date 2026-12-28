@@ -1,0 +1,338 @@
+\zxswsec{二、矩阵对策的数学模型}
+
+我们继续来讨论齐王赛马的例子。以 $\alpha_1(1, 2, 3)$ 表示齐王先用一等马，再用二等马，最后用三等马参赛。于是，齐王共有如下六个策略：
+\[
+\begin{array}{ll}
+\alpha_1(1, 2, 3), & \alpha_2(1, 3, 2), \\
+\alpha_3(2, 1, 3), & \alpha_4(2, 3, 1), \\
+\alpha_5(3, 2, 1), & \alpha_6(3, 1, 2);
+\end{array}
+\]
+同理，田忌也有六个策略：
+\[
+\begin{array}{ll}
+\beta_1(1, 2, 3), & \beta_2(1, 3, 2), \\
+\beta_3(2, 1, 3), & \beta_4(2, 3, 1), \\
+\beta_5(3, 2, 1), & \beta_6(3, 1, 2).
+\end{array}
+\]
+齐王的策略集合 $S_1$ 含有六个元素，记为：
+\[
+S_1 = \{\alpha_1, \alpha_2, \cdots, \alpha_6\};
+\]
+田忌的策略集合 $S_2$ 也含有六个元素，记为：
+\[
+S_2 = \{\beta_1, \beta_2, \cdots, \beta_6\}.
+\]
+列一个表，表示齐王的赢得（单位：千两黄金）：
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+ & $\beta_1$ & $\beta_2$ & $\beta_3$ & $\beta_4$ & $\beta_5$ & $\beta_6$ \\
+\hline
+$\alpha_1$ & 3 & 1 & 1 & 1 & 1 & $-1$ \\
+\hline
+$\alpha_2$ & 1 & 3 & 1 & 1 & $-1$ & 1 \\
+\hline
+$\alpha_3$ & 1 & $-1$ & 3 & 1 & 1 & 1 \\
+\hline
+$\alpha_4$ & $-1$ & 1 & 1 & 3 & 1 & 1 \\
+\hline
+$\alpha_5$ & 1 & 1 & $-1$ & 1 & 3 & 1 \\
+\hline
+$\alpha_6$ & 1 & 1 & 1 & $-1$ & 1 & 3 \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+如果只考虑数字表，写成如下形式：
+\[
+\begin{pmatrix}
+3 & 1 & 1 & 1 & 1 & -1 \\
+1 & 3 & 1 & 1 & -1 & 1 \\
+1 & -1 & 3 & 1 & 1 & 1 \\
+-1 & 1 & 1 & 3 & 1 & 1 \\
+1 & 1 & -1 & 1 & 3 & 1 \\
+1 & 1 & 1 & -1 & 1 & 3
+\end{pmatrix}.
+\]
+在数学中，这可以看成一个矩阵\footnote{将 $m \times n$ 个数字 $a_{11}, a_{12}, \cdots, a_{mn}$ 排成 $m$ 行（横排是“行”）、$n$ 列（纵排是“列”）的矩形表：
+\[
+A = \begin{pmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{pmatrix},
+\]
+称为 $m$ 行 $n$ 列的矩阵，可以简记成 $A = (a_{ij})$，其中 $i = 1, 2, \cdots, m$；$j = 1, 2, \cdots, n$。也可以记成 $A_{m \times n}$。
+
+对于两个矩阵 $A_{m \times n} = (a_{ij})$、$B_{m \times n} = (b_{ij})$，当且仅当所有的元素对应相等，即 $a_{ij} = b_{ij}$ 时，才认为这两个矩阵是相等的：$A = B$。}。由于它是齐王赢得表中的数字依次抽象出来的，所以这个矩阵可称为齐王的赢得矩阵。对于二人零和对策，局中人 I 的赢得矩阵给定后，两局中人就便于各自考虑选取最优策略，以谋取最大的赢得。
+
+为了表述方便，以后，当我们给定一个对策时，如果局中人 I 的策略集合记为 $S_1$，局中人 II 的策略集合记为 $S_2$，局中人 I 的赢得矩阵是 $A$，这时我们把这个对策记为 $\Gamma$，具体的写为
+\[
+\Gamma = \{I, II; S_1, S_2, A\} \quad \text{或} \quad \Gamma = \{S_1, S_2, A\}.
+\]
+有限二人零和对策又称为矩阵对策。
+
+下面，我们通过几个再简单些的例子，用以说明如何来选取最优策略。
+
+[例 1] 对于一个矩阵对策 $\Gamma = \{I, II; S_1, S_2, A\}$，其中
+\[
+S_1 = \{\alpha_1, \alpha_2, \alpha_3, \alpha_4\}, \quad S_2 = \{\beta_1, \beta_2, \beta_3\},
+\]
+\[
+A = \begin{pmatrix}
+-6 & 1 & -8 \\
+3 & 2 & 4 \\
+9 & -1 & -10 \\
+-3 & 0 & 6
+\end{pmatrix},
+\]
+求双方的最优策略，并求对策的值？
+
+\textbf{解}\quad 由 $A$ 可以看出，局中人 I 的最大赢得是 9，就是说局中人 I 总希望自己取得 9，就得出 $\alpha_3$ 参入对策。然而，局中人 II 也是在考虑，因为局中人 I 有出 $\alpha_3$ 的心理状态，于是局中人 II 就想出 $\beta_3$ 参入对策，这样不仅不能使 I 得到 9，反而得输 10（即赢得 $-10$）。同样，I 也会这样想，II 有出 $\beta_3$ 的心理状态，于是 I 就会出 $\alpha_4$，结果 II 不但得不到 10，反而要输 6。
+
+这样一来，双方都必然要考虑，不冒风险，考虑到对方会设法使自己得到最小收入。所以就应当从最坏的方案中着手，去争取最好的结果。
+
+对于局中人 I 来说，所有最坏的结果，即 $A$ 中每一行的最小数分别是：
+\[
+-8,\ 2,\ -10,\ -3,
+\]
+在这些最坏的情况中，最好的结果又是 2。于是，局中人 I 要是出 $\alpha_2$ 参加对策，至少可以保证收入不会少于 2。同样道理，对于局中人 II 来说，所有最坏的结果（即 $A$ 中每一列的最大数，也是最多输掉的数）分别是：
+\[
+9,\ 2,\ 6,
+\]
+这些最坏的结果中，最好的结果（输得最小）是 2。于是，局中人 II 要是出 $\beta_2$ 参入对策，那么它最多输 2。
+
+这就是说，局中人 I 的最优策略是 $\alpha_2$，局中人 II 的最优策略是 $\beta_2$；数值 2 就是对策 $\Gamma$ 的值：$V_{\Gamma} = 2$。
+
+把例 1 的求解过程用数学式子写出来，就是：从每一行里求出最小数，可写成
+\[
+\begin{aligned}
+\min\{-6, 1, -8\} &= -8, \\
+\min\{3, 2, 4\} &= 2, \\
+\min\{9, -1, -10\} &= -10, \\
+\min\{-3, 0, 6\} &= -3;
+\end{aligned}
+\]
+再从这些最小的数中取最大的，可写为
+\[
+\max\{-8, 2, -10, -3\} = 2.
+\]
+对于局中人 II 来说，从每一列里取最大的，可写为
+\[
+\begin{aligned}
+\max\{-6, 3, 9, -3\} &= 9, \\
+\max\{1, 2, -1, 0\} &= 2, \\
+\max\{-8, 4, -10, 6\} &= 6;
+\end{aligned}
+\]
+再从这些最大的数中取最小的，就是
+\[
+\min\{9, 2, 6\} = 2.
+\]
+一般地，如果对策 $\Gamma$ 的赢得矩阵 $A$ 为：
+\[
+A = \begin{pmatrix}
+a_{11} & a_{12} & \cdots & a_{1n} \\
+a_{21} & a_{22} & \cdots & a_{2n} \\
+\vdots & \vdots & & \vdots \\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{pmatrix},
+\]
+对局中人 I 来说，对 $A$ 的每一行取其中的最小值 $\min_j a_{ij}$（$i = 1, 2, \cdots, m$），再从这些最小值中取最大值，得
+\[
+\max_i \min_j a_{ij};
+\]
+对局中人 II 来说，对 $A$ 的每一列取其中的最大值 $\max_i a_{ij}$（$j = 1, 2, \cdots, n$），再从这些最大值中取最小值，得
+\[
+\min_j \max_i a_{ij}.
+\]
+如果
+\[
+\max_i \min_j a_{ij} = \min_j \max_i a_{ij} = a_{i^* j^*},
+\]
+则 $\alpha_{i^*}$、$\beta_{j^*}$ 分别为局中人 I、II 的最优策略，且这一对策的值 $V_{\Gamma}$ 即为
+\[
+V_{\Gamma} = \max_i \min_j a_{ij} = \min_j \max_i a_{ij}.
+\]
+为了表述方便，对于局中人 I 用 $\alpha_i$ 局中人 II 用 $\beta_j$ 进行对策，我们称 $(\alpha_i, \beta_j)$ 为一个局势。对于能使
+\[
+\max_i \min_j a_{ij} = \min_j \max_i a_{ij}
+\]
+的 $\alpha_{i^*}$、$\beta_{j^*}$ 构成的局势 $(\alpha_{i^*}, \beta_{j^*})$ 称为对策的解，而 $\alpha_{i^*}$、$\beta_{j^*}$ 分别称为局中人 I 与 II 的最优纯策略。显然，在例 1 中，对策的解为 $(\alpha_2, \beta_2)$，对策的值为 $V = 2$。
+
+[例 2] 设有一个矩阵对策，局中人 I 的赢得矩阵 $A$ 为
+\[
+A = \begin{pmatrix}
+4 & 1 & 2 \\
+-3 & 0 & 4 \\
+3 & -1 & 0
+\end{pmatrix},
+\]
+求双方的最优纯策略，并求对策的值。
+
+\textbf{解}\quad 首先求出
+\[
+\max_i \min_j a_{ij} = 1,
+\]
+再求出
+\[
+\min_j \max_i a_{ij} = 1,
+\]
+由于 $\max_i \min_j a_{ij} = \min_j \max_i a_{ij} = a_{12} = 1$，所以局中人 I 的最优纯策略是 $\alpha_1$，局中人 II 的最优纯策略是 $\beta_2$，对策的值 $V = 1$。
+
+下面再来看一个实例。
+
+[例 3] 山东省济南市东郊人民公社计划种茄子、辣椒、大葱、大白菜等十一种蔬菜，种植面积为 1300 亩，但感到水、肥均不足，根据各种蔬菜的收获量及市场价格，应怎样安排各种蔬菜的种植面积，使既能满足市场供应，又保证公社能获得最大的收入。
+
+\textbf{解}\quad 首先，把问题适当简化，以利归结为一个数学问题。我们可以把水分成两种情况：足与不足，把肥分成三种情况：足够、稍缺、甚缺，这样投入每一块田的水、肥结合起来便有六种不同情况。另外，根据市场实际需要和种植情况，将各种蔬菜的种植面积分成五种不同方案，并按市价算出总收入数字（单位：元）列成下表：
+\begin{zxswsmalltable}
+\fontsize{8bp}{12bp}\selectfont
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+\multirow{2}{*}{方\quad 案} & \multicolumn{6}{c|}{自\qquad 然\qquad 条\qquad 件} \\
+\cline{2-7}
+ & 一 & 二 & 三 & 四 & 五 & 六 \\
+\hline
+甲 & 192460 & 235120 & 278200 & 156360 & 197520 & 242840 \\
+\hline
+乙 & 189560 & 231700 & 273630 & 155620 & 196600 & 239710 \\
+\hline
+丙 & 192060 & 234799 & 277095 & 158235 & 198580 & 243280 \\
+\hline
+丁 & 194370 & 237218 & 280751 & 158475 & 199813 & 245362 \\
+\hline
+戊 & 194360 & 238990 & 281385 & 157835 & 199750 & 246020 \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+这就把问题归结为二人零和对策，局中人分别为人和大自然，人有五种策略，大自然有六种策略，把上表数字抽象出来就是人的赢得矩阵。
+
+上述赢得矩阵 $A = (a_{ij})$ 是一个有五行、六列的矩阵，可求得
+\[
+\max_i \min_j a_{ij} = \min_j \max_i a_{ij} = 158475,
+\]
+即采用方案丁，其总收入决不少于 158475 元，而有达到 280751 元的希望。
+
+[例 4] 给定一个矩阵对策 $\Gamma$，其赢得矩阵是
+\[
+\begin{pmatrix}
+6 & 5 & 6 & 5 \\
+1 & 4 & 2 & -1 \\
+8 & 5 & 7 & 5 \\
+0 & 2 & 6 & 2
+\end{pmatrix},
+\]
+由于
+\[
+\min_j a_{1j} = 5,\ \min_j a_{2j} = -1,\ \min_j a_{3j} = 5,\ \min_j a_{4j} = 0.
+\]
+在这些最小中去取最大，有
+\[
+\max_i \min_j a_{ij} = a_{i^* j^*} = 5,\quad i^* = 1,\ 3;\ j^* = 2,\ 4.
+\]
+又由于
+\[
+\max_i a_{i1} = 8,\ \max_i a_{i2} = 5,\ \max_i a_{i3} = 7,\ \max_i a_{i4} = 5.
+\]
+在这些最大中去取最小，是
+\[
+\min_j \max_i a_{ij} = a_{i^* j^*} = 5,\quad i^* = 1,\ 3;\ j^* = 2,\ 4.
+\]
+显然有
+\[
+\max_i \min_j a_{ij} = \min_j \max_i a_{ij} = 5.
+\]
+故 $(\alpha_1, \beta_2)$、$(\alpha_3, \beta_4)$、$(\alpha_1, \beta_4)$、$(\alpha_3, \beta_2)$ 四个局势都是对策 $\Gamma$ 的解，即
+\[
+(\alpha_{i^*}, \beta_{j^*}) = (\alpha_1, \beta_2) = (\alpha_3, \beta_4) = (\alpha_3, \beta_2) = (\alpha_1, \beta_4).
+\]
+由例 4 可以看到，对策的解可以不唯一，当然它的值是唯一的。
+
+对于例 4 这样的对策，当对策的解不唯一时，它有两条重要性质：
+
+1. 无差别性。即 $(\alpha_1, \beta_2)$ 与 $(\alpha_3, \beta_4)$ 是两个解，那末也有
+\[
+a_{12} = a_{34}.
+\]
+一般说来：$(\alpha_{i_1}, \beta_{j_1})$，$(\alpha_{i_2}, \beta_{j_2})$ 是两个解，那末也有
+\[
+a_{i_1 j_1} = a_{i_2 j_2}.
+\]
+
+2. 可换性。由于 $(\alpha_1, \beta_2)$，$(\alpha_3, \beta_4)$ 是两个解，那末 $(\alpha_1, \beta_4)$ 与 $(\alpha_3, \beta_2)$ 也都是解。一般说来，若 $(\alpha_{i_1}, \beta_{j_1})$，$(\alpha_{i_2}, \beta_{j_2})$ 是两个解，那末 $(\alpha_{i_1}, \beta_{j_2})$ 与 $(\alpha_{i_2}, \beta_{j_1})$ 也都是对策的解。
+
+最后，我们来讨论，是否只要给定一个对策 $\Gamma$，就一定有解呢？上述例 1～例 4 都是有解的，但也有没有解的对策。例如，前述齐王赛马的对策，便是没有解的，因为在齐王的赢得矩阵 $A$ 中，可以算出
+\[
+\begin{aligned}
+\max_i \min_j a_{ij} &= -1, \\
+\min_j \max_i a_{ij} &= 3,
+\end{aligned}
+\]
+显然，这里的
+\[
+\max_i \min_j a_{ij} \neq \min_j \max_i a_{ij}.
+\]
+所以，齐王赛马的对策中，双方没有最优纯策略。
+
+什么情况下给定的对策有解呢？
+
+\textbf{定理}\quad 对策 $\Gamma = \{I, II; S_1, S_2, A\}$ 有解的充分必要条件是：存在一个纯局势 $(\alpha_{i^*}, \beta_{j^*})$，对一切 $i = 1, 2, \cdots, m$；$j = 1, 2, \cdots, n$，都有
+\[
+a_{ij^*} \leqslant a_{i^* j^*} \leqslant a_{i^* j}.
+\]
+
+\textbf{证明}\quad 先证充分性。由于对一切 $i$、$j$ 均有
+\[
+a_{ij^*} \leqslant a_{i^* j^*} \leqslant a_{i^* j},
+\]
+故有
+\[
+\max_i a_{ij^*} \leqslant a_{i^* j^*} \leqslant \min_j a_{i^* j},
+\]
+而
+\[
+\begin{aligned}
+\min_j \max_i a_{ij} &\leqslant \max_i a_{ij^*}, \\
+\min_j a_{i^* j} &\leqslant \max_i \min_j a_{ij},
+\end{aligned}
+\]
+从而可得
+\[
+\min_j \max_i a_{ij} \leqslant a_{i^* j^*} \leqslant \max_i \min_j a_{ij}.
+\]
+另外，显然有\footnote{对于矩阵 $A = (a_{ij})$，显然有 $\min_j a_{ij} \leqslant a_{ij}$，从而 $\max_i \min_j a_{ij} \leqslant \max_i a_{ij}$。由于上式右端包括了一切 $j$，所以也有 $\max_i \min_j a_{ij} \leqslant \min_j \max_i a_{ij}$。}
+\[
+\max_i \min_j a_{ij} \leqslant \min_j \max_i a_{ij}.
+\]
+将上两式比较，即得
+\[
+\max_i \min_j a_{ij} = \min_j \max_i a_{ij} = a_{i^* j^*},
+\]
+这就证明了对策 $\Gamma$ 有解 $(\alpha_{i^*}, \beta_{j^*})$，且其值为 $a_{i^* j^*}$。
+
+现在来证明必要性。既然对策 $\Gamma$ 有解，假设 $\min_j a_{ij}$ 在 $i = i^*$ 时达到最大，$\max_i a_{ij}$ 在 $j = j^*$ 时达到最小，即
+\[
+\begin{aligned}
+\max_i \min_j a_{ij} &= \min_j a_{i^* j}, \\
+\min_j \max_i a_{ij} &= \max_i a_{i j^*},
+\end{aligned}
+\]
+而
+\[
+a_{i^* j^*} = \max_i \min_j a_{ij} = \min_j \max_i a_{ij},
+\]
+从而有
+\[
+a_{i^* j^*} = \min_j \max_i a_{ij} = \max_i a_{i j^*} \geqslant a_{i j^*};
+\]
+\[
+a_{i^* j^*} = \max_i \min_j a_{ij} = \min_j a_{i^* j} \leqslant a_{i^* j}.
+\]
+这就证得了
+\[
+a_{ij^*} \leqslant a_{i^* j^*} \leqslant a_{i^* j}
+\]
+对一切 $i = 1, 2, \cdots, m$；$j = 1, 2, \cdots, n$ 成立。定理完全得证。

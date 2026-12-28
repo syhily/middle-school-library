@@ -1,0 +1,41 @@
+\zxswsec{26. 公共汽车的门与星形线}
+
+普通房门是完整的一扇，大门是对开的两扇。唯有公共汽车的门最特殊：它不但是对开的两扇，而且每一扇都由相同的两半用绞链绞接而成。开门和关门时，靠门轴的半扇绕着门轴旋转，另外半扇的外端沿着连接两个门轴的滑槽滑动。开门时一扇车门折拢成为半扇，关门时又重新伸展成为一扇。
+
+公共汽车采用这种折迭式的车门，有一个明显的优点，就是车门开、关所需的活动范围比较小，因而在乘车高峰时能够多载运乘客。要计算采用折迭式车门究竟节省多少地方，就必须同星形线打交道了。
+
+\zxswfig{0.28}{tikz/dig_p048_002}{图 26.1}
+
+如图 26.1，设折线 $OAB$ 是一扇折迭式车门，$O$ 是门轴，$OA = AB = a$。取 $O$ 为坐标原点，滑槽 $OB$ 为 $x$ 轴。延长 $BA$ 交 $y$ 轴于 $C$。在 $\triangle AOB$ 中，$AO = AB$，所以 $\angle AOB = \angle B$。又因为 $\angle BOC$ 是直角，所以 $\triangle BOC$ 是直角三角形，由此推出
+\[ \angle AOC = 90^{\circ} - \angle AOB = 90^{\circ} - \angle B = \angle C, \]
+所以从 $\triangle AOC$ 得到 $AC = AO = a$，因而
+\[ CB = 2a. \quad \text{（定长）} \]
+根据第 25 节星形线的画法，当定长线段 $BC$ 的两端分别沿 $x$ 轴和 $y$ 轴滑动时，其一切位置的包络是星形线
+\[ x = 2a\cos^{3}\varphi,\quad y = 2a\sin^{3}\varphi. \]
+由于车门只在第一象限活动，所以动线段 $BC$ 的包络只是这个星形线位于第一象限内的一段。这段弧又被第一象限的分角线分成上下两部分，根据对称性，半截车门 $AB$ 活动时的包络只是这星形线弧的下半部分。
+
+\zxswfig{0.3}{tikz/dig_p049_001}{图 26.2}
+
+由此知道，一扇折迭式车门所需要的活动范围，在水平面内的投影，是由图 26.2 中的圆弧 $\overset{\frown}{MN}$、星形线弧 $\overset{\frown}{NP}$ 和坐标轴围成的区域。这个区域可以划分成三个较简单的部分：扇形 $OMN$、等腰直角三角形 $OQN$ 和曲边三角形 $QNP$。把这三部分的面积顺次记成 $S_{1}$、$S_{2}$、$S_{3}$，三部分面积的和记成 $S$。由于 $ON = a$，$\angle MON = 45^{\circ}$，容易得到
+\[ S_{1} = \frac{1}{8}\pi a^{2},\quad S_{2} = \frac{1}{2}\left(\frac{\sqrt{2}}{2}a\right)^{2} = \frac{1}{4}a^{2}. \]
+星形线弧 $\overset{\frown}{NP}$ 的两个端点的坐标是 $N\left(\dfrac{\sqrt{2}}{2}a,\ \dfrac{\sqrt{2}}{2}a\right)$，$P(2a, 0)$。代入星形线的方程
+\[ x = 2a\cos^{3}\varphi,\quad y = 2a\sin^{3}\varphi, \]
+求得点 $N$ 的参数值是 $\varphi = \dfrac{\pi}{4}$，$P$ 的参数值是 $\varphi = 0$。所以
+\[
+\begin{aligned}
+S_{3} &= \int_{\frac{\sqrt{2}}{2}a}^{2a} y\,dx = \int_{\frac{\pi}{4}}^{0} 2a\sin^{3}\varphi\cdot(-6a)\cos^{2}\varphi\sin\varphi\,d\varphi \\
+&= 12a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{4}\varphi\cos^{2}\varphi\,d\varphi \\
+&= 3a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi\sin^{2}\varphi\,d\varphi \\
+&= \frac{3}{2}a^{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi(1 - \cos 2\varphi)\,d\varphi \\
+&= \frac{3}{2}a^{2}\left[\int_{0}^{\frac{\pi}{4}} \frac{1 - \cos 4\varphi}{2}\,d\varphi - \frac{1}{2}\int_{0}^{\frac{\pi}{4}} \sin^{2}2\varphi\,d(\sin 2\varphi)\right] \\
+&= \frac{3}{2}a^{2}\left[\frac{1}{2}\varphi - \frac{1}{8}\sin 4\varphi - \frac{1}{2}\cdot\frac{\sin^{3}2\varphi}{3}\right]_{0}^{\frac{\pi}{4}} \\
+&= \frac{3}{2}a^{2}\left[\frac{\pi}{8} - \frac{1}{6}\right] = \frac{3}{16}\pi a^{2} - \frac{1}{4}a^{2}
+\end{aligned}
+\]
+\[
+\begin{aligned}
+\therefore\quad S &= S_{1} + S_{2} + S_{3} = \frac{1}{8}\pi a^{2} + \frac{1}{4}a^{2} + \left(\frac{3}{16}\pi a^{2} - \frac{1}{4}a^{2}\right) \\
+&= \frac{5}{16}\pi a^{2}.
+\end{aligned}
+\]
+这就是说，一扇总宽度为 $2a$ 的折迭式车门，所需的活动面积为 $\dfrac{5}{16}\pi a^{2}$。而一扇宽度为 $2a$ 的普通门所需的面积为 $\pi a^{2}$（圆的 $\dfrac{1}{4}$），因而一扇折迭式活门所占的地方只有普通门的 $\dfrac{5}{16}$。

@@ -1,0 +1,184 @@
+\zxswsec{四、用配方法化简二次根式 $\sqrt{a\pm 2\sqrt{b}}$}
+
+形如 $\sqrt{a\pm 2\sqrt{b}}$ 的根式（$a$、$b$ 是正有理数，$b$ 不是完全平方数），如果它的被开方式能够配成完全平方的形式，就可以把它化简。
+
+[例 1]\quad 计算：$\sqrt{4+2\sqrt{3}}$。
+
+\textbf{解}\footnote{校订注：下式第一行根号内原书误印为“$3-2\sqrt{3}-1$”，应为“$3+2\sqrt{3}+1$”。}
+
+\[
+\begin{aligned}
+\sqrt{4+2\sqrt{3}} &= \sqrt{3+2\sqrt{3}+1} \\
+&= \sqrt{(\sqrt{3})^2+2\sqrt{3}\times 1+1^2} \\
+&= \sqrt{(\sqrt{3}+1)^2} \\
+&= \sqrt{3}+1.
+\end{aligned}
+\]
+
+解这个问题的关键是，要把被开方式 $4+2\sqrt{3}$ 配成 $(\sqrt{3}+1)^2$ 的形式。
+
+那么，在什么条件下，被开方式 $a\pm 2\sqrt{b}$ 可以配成完全平方的形式呢？
+
+要使 $a\pm 2\sqrt{b}$ 可以配成完全平方的形式，必须使
+
+\[
+a\pm 2\sqrt{b}=(\sqrt{x}\pm\sqrt{y})^2,
+\]
+这里 $x$、$y$ 都是正有理数，并且 $x>y$。
+
+就是
+
+\[
+a\pm 2\sqrt{b}=x+y\pm 2\sqrt{xy}.
+\]
+
+由此可得：
+
+\[
+\zxswcases{$x+y$ & $=a\footnotemark\,,$\\$xy$ & $=b.$}
+\]
+\footnotetext{这个结论可以这样来证明：设 $a\pm 2\sqrt{b}=x+y\pm 2\sqrt{xy}$。移项，得 $\pm 2\sqrt{xy}=(a-x-y)\pm 2\sqrt{b}$。两边平方，得 $4xy=(a-x-y)^2+4b\pm 4(a-x-y)\sqrt{b}$，即 $\pm 4(a-x-y)\sqrt{b}=4(xy-b)-(a-x-y)^2$。因为 $b$ 不是完全平方数，所以 $\sqrt{b}$ 是无理数。这样，要使等式成立，必须使 $a-x-y=0$。因为如果 $a-x-y\neq 0$，那么 $\sqrt{b}=\dfrac{4(xy-b)-(a-x-y)^2}{\pm 4(a-x-y)}$（原书分子“$xy-b$”误植为“$xy-t$”，今已改正），这就得出一个无理数与有理数相等的结论。很明显，这是不可能的。所以 $x+y=a$。于是 $2\sqrt{xy}=2\sqrt{b}$，就是 $xy=b$。}
+
+解这个方程组，得
+
+\[
+\zxswcases{$x$ & $=\dfrac{a+\sqrt{a^2-4b}}{2},$\\[6pt]$y$ & $=\dfrac{a-\sqrt{a^2-4b}}{2},$}\quad
+\zxswcases{$x$ & $=\dfrac{a-\sqrt{a^2-4b}}{2},$\\[6pt]$y$ & $=\dfrac{a+\sqrt{a^2-4b}}{2}.$}\]
+\[
+\because\quad x>y,
+\]
+\[
+\therefore\quad
+\zxswcases{$x$ & $=\dfrac{a+\sqrt{a^2-4b}}{2},$\\[6pt]$y$ & $=\dfrac{a-\sqrt{a^2-4b}}{2}.$}\]
+
+只有当 $a^2-4b$ 是完全平方数时，$x$、$y$ 的值才都是正有理数。这时，我们可以把 $a\pm 2\sqrt{b}$ 配成完全平方的形式。就是：
+\[
+a\pm 2\sqrt{b}=(\sqrt{x}\pm\sqrt{y})^2.
+\]
+
+也只有在这个条件下，才可以把根式 $\sqrt{a\pm 2\sqrt{b}}$ 化简\footnote{如果 $a^2-4b$ 不是完全平方数，我们也可以证得
+\[\sqrt{a\pm 2\sqrt{b}}=\sqrt{\frac{a+\sqrt{a^2-4b}}{2}}\pm\sqrt{\frac{a-\sqrt{a^2-4b}}{2}}.\]
+不过，这样得到的结果比原式反而复杂。}。
+
+[例 2]\quad 计算：$\sqrt{7-2\sqrt{10}}$。
+
+解\quad 这里，$a^2-4b=7^2-4\times 10=9$，它是完全平方数，所以，这个根式可以把它化简。
+\[
+\begin{aligned}
+\sqrt{7-2\sqrt{10}} &= \sqrt{5-2\cdot\sqrt{5}\cdot\sqrt{2}+2} \\
+&= \sqrt{(\sqrt{5}-\sqrt{2})^2}=\sqrt{5}-\sqrt{2}.
+\end{aligned}
+\]
+
+[例 3]\quad 如果 $a>1$，化简 $\sqrt{a+2\sqrt{a-1}}$。
+
+解\footnote{校订注：下式左边根号内原书印作“$a-2\sqrt{a-1}$”，依题意及下文配方应为“$a+2\sqrt{a-1}$”。}\quad
+\[
+\begin{aligned}
+\sqrt{a+2\sqrt{a-1}} &= \sqrt{a-1+2\sqrt{a-1}+1} \\
+&= \sqrt{(\sqrt{a-1}+1)^2}=\sqrt{a-1}+1.
+\end{aligned}
+\]
+
+也有些根式，原来不是 $\sqrt{a\pm 2\sqrt{b}}$ 的形式，但是通过变形，可以化成这种形式。
+
+[例 4]\quad 计算：$\sqrt{9+6\sqrt{2}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{9+6\sqrt{2}} &= \sqrt{9+2\sqrt{18}}=\sqrt{6+2\cdot\sqrt{6}\cdot\sqrt{3}+3} \\
+&= \sqrt{(\sqrt{6}+\sqrt{3})^2}=\sqrt{6}+\sqrt{3}.
+\end{aligned}
+\]
+
+[例 5]\quad 计算：$\sqrt{4-\sqrt{15}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{4-\sqrt{15}} &= \sqrt{\frac{8-2\sqrt{15}}{2}} \\
+&= \frac{\sqrt{5-2\cdot\sqrt{5}\cdot\sqrt{3}+3}}{\sqrt{2}}=\frac{\sqrt{(\sqrt{5}-\sqrt{3})^2}}{\sqrt{2}} \\
+&= \frac{\sqrt{5}-\sqrt{3}}{\sqrt{2}}=\frac{1}{2}(\sqrt{10}-\sqrt{6}).
+\end{aligned}
+\]
+
+[例 6]\quad 计算：$\sqrt{14-5\sqrt{3}}$。
+
+解
+\[
+\begin{aligned}
+\sqrt{14-5\sqrt{3}} &= \sqrt{14-\sqrt{75}}=\sqrt{\frac{28-2\sqrt{75}}{2}} \\
+&= \frac{\sqrt{25-2\cdot 5\cdot\sqrt{3}+3}}{\sqrt{2}}=\frac{\sqrt{(5-\sqrt{3})^2}}{\sqrt{2}} \\
+&= \frac{5-\sqrt{3}}{\sqrt{2}}=\frac{1}{2}(5\sqrt{2}-\sqrt{6}).
+\end{aligned}
+\]
+
+[例 7]\quad 计算：$\sqrt[4]{17+12\sqrt{2}}$。
+
+解\footnote{校订注：下式第二行右边根号内“$9-2\cdot\sqrt{9}\cdot\sqrt{8}+8$”原书中间印作“$-$”，应为“$+$”（即 $9+2\sqrt{72}$ 的配方项）。}
+\[
+\begin{aligned}
+\sqrt[4]{17+12\sqrt{2}} &= \sqrt{\sqrt{17+12\sqrt{2}}} \\
+&= \sqrt{\sqrt{17+2\sqrt{72}}}=\sqrt{\sqrt{9+2\cdot\sqrt{9}\cdot\sqrt{8}+8}} \\
+&= \sqrt{\sqrt{(3+2\sqrt{2})^2}}=\sqrt{3+2\sqrt{2}} \\
+&= \sqrt{2+2\cdot\sqrt{2}\cdot 1+1}=\sqrt{(\sqrt{2}+1)^2} \\
+&= \sqrt{2}+1.
+\end{aligned}
+\]
+
+[例 8]\quad 计算：$\sqrt{3+\sqrt{5-\sqrt{13+4\sqrt{3}}}}$。
+
+解
+\[
+\begin{aligned}
+& \sqrt{3+\sqrt{5-\sqrt{13+4\sqrt{3}}}} \\
+&\quad =\sqrt{3+\sqrt{5-\sqrt{13+2\sqrt{12}}}} \\
+&\quad =\sqrt{3+\sqrt{5-\sqrt{(\sqrt{12}+1)^2}}} \\
+&\quad =\sqrt{3+\sqrt{5-(2\sqrt{3}+1)}} \\
+&\quad =\sqrt{3+\sqrt{4-2\sqrt{3}}}=\sqrt{3+\sqrt{(\sqrt{3}-1)^2}} \\
+&\quad =\sqrt{3+(\sqrt{3}-1)}=\sqrt{2+\sqrt{3}}=\sqrt{\frac{4+2\sqrt{3}}{2}} \\
+&\quad =\frac{\sqrt{(\sqrt{3}+1)^2}}{\sqrt{2}}=\frac{1}{2}(\sqrt{6}+\sqrt{2}).
+\end{aligned}
+\]
+
+类似地，形如 $\sqrt{a+2\sqrt{b}+2\sqrt{c}+2\sqrt{d}}$ 的根式（$a$、$b$、$c$、$d$ 都是正有理数，$b$、$c$、$d$ 都不是完全平方数），如果它的被开方式能够表示成完全平方式，那么也可以把它化简。
+
+[例 9]\quad 计算：$\sqrt{8+2\sqrt{2}+2\sqrt{5}+2\sqrt{10}}$。
+
+解
+\[
+\begin{aligned}
+& \sqrt{8+2\sqrt{2}+2\sqrt{5}+2\sqrt{10}} \\
+&\quad =\sqrt{5+2+1+2\cdot\sqrt{5}\cdot\sqrt{2}+2\cdot\sqrt{5}\cdot 1+2\cdot\sqrt{2}\cdot 1} \\
+&\quad =\sqrt{(\sqrt{5}+\sqrt{2}+1)^2}=\sqrt{5}+\sqrt{2}+1.
+\end{aligned}
+\]
+
+\zxswsub{练\quad 习\quad 四}
+
+1. 计算下列各式：
+
+(1) $\sqrt{10+2\sqrt{21}}$；\qquad (2) $\sqrt{8-2\sqrt{15}}$；
+
+(3) $\sqrt{9-\sqrt{56}}$；\qquad (4) $\sqrt{12+4\sqrt{5}}$；
+
+(5) $\sqrt{3-\sqrt{5}}$；\qquad (6) $\sqrt{1-\dfrac{2}{3}\sqrt{2}}$；
+
+(7) $\sqrt{6-3\sqrt{3}}$；\qquad (8) $\sqrt[4]{28-16\sqrt{3}}$；
+
+(9) $\sqrt{6-4\sqrt{3}+\sqrt{16-8\sqrt{3}}}$；
+
+(10) $\sqrt{6-2\sqrt{2}+2\sqrt{3}+2\sqrt{6}}$。
+
+2. (1) 如果 $m>2$，化简 $\sqrt{2m+2\sqrt{m^2-4}}$。
+
+(2) 化简：$\sqrt{x-1+2\sqrt{x-2}}+\sqrt{x-1-2\sqrt{x-2}}$。
+
+3. 计算：$\log_{\sqrt{2}}(\sqrt{6+4\sqrt{2}}-\sqrt{6-4\sqrt{2}})$。
+
+4. 求证：$\dfrac{1}{\sqrt{12-\sqrt{140}}}-\dfrac{1}{\sqrt{8-\sqrt{60}}}=\dfrac{2}{\sqrt{10+\sqrt{84}}}$。
+
+5. 求证：$\sqrt{2x^2+y^2+2x\sqrt{x^2+y^2}}-\sqrt{x^2+2y^2-2y\sqrt{x^2+y^2}}=x+y$。
+
+6. 解方程：$\sqrt{x-2+2\sqrt{x-3}}+\sqrt{x+1+4\sqrt{x-3}}=5$。

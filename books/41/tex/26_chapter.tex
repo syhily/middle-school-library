@@ -1,0 +1,49 @@
+\zxswsec{哥德巴赫的分数求和问题}
+
+“求所有形式为 $\dfrac{1}{(n+1)^{m+1}}$ 的分数之和，其中 $n$ 和 $m$ 为自然数 $1,2,3,\cdots$。”
+
+这是哥德巴赫曾经研究过的问题，问题出自何处不详，哥德巴赫将他的研究结果发表于《彼得堡科学院评论》上。
+
+下面来看这个问题的解法：
+
+当 $n$ 和 $m$ 分别取 $1,2,\cdots$ 时，和 $s$ 可以表示为公比 $q$ 分别为 $\dfrac{1}{2}$，$\dfrac{1}{3}$，$\dfrac{1}{4}$，$\cdots$，$\dfrac{1}{n}$，$\cdots$ 的无穷个等比级数的和，这是因为
+
+当 $n=1$，$m=1,2,3,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots+\frac{1}{2^{m+1}}+\cdots\]
+当 $n=2$，$m=1,2,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots+\frac{1}{3^{m+1}}+\cdots\]
+\[\cdots\cdots\cdots\cdots\]
+当 $n=n$，$m=1,2,\cdots,n,\cdots$ 可得等比级数：
+\[\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\frac{1}{(n+1)^{4}}+\cdots+\frac{1}{(n+1)^{m+1}}+\cdots\]
+当 $n$ 的值无限增加，$m=1,2,\cdots,n,\cdots$ 可得到 $s$ 是无穷个等比级数之和。
+
+即
+\[\begin{aligned}
+s={}&\left(\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots\right)+\left(\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots\right)\\
+&+\left(\frac{1}{4^{2}}+\frac{1}{4^{3}}+\frac{1}{4^{4}}+\cdots\right)+\cdots
+\end{aligned}\]
+
+每个括号中的等比级数可用公式 $s=\dfrac{a_{1}}{1-q}$\footnote{等比级数 $a_{1}$，$a_{1}q$，$a_{1}q^{2}$，…，$a_{1}q^{n-1}$，… 的求和公式为 $s_{n}=\dfrac{a_{1}(1-q^{n})}{1-q}$。当 $|q|<1$，$n\to\infty$ 时，$|q|^{n}\to 0$，$1-q^{n}\to 1$，于是 $s=\dfrac{a_{1}}{1-q}$。}（$a_{1}$ 为等比级数的首项）来求，即
+\[\frac{1}{2^{2}}+\frac{1}{2^{3}}+\frac{1}{2^{4}}+\cdots=\frac{\frac{1}{2^{2}}}{1-\frac{1}{2}}=\frac{1}{1\cdot 2},\]
+\[\frac{1}{3^{2}}+\frac{1}{3^{3}}+\frac{1}{3^{4}}+\cdots=\frac{\frac{1}{3^{2}}}{1-\frac{1}{3}}=\frac{1}{2\cdot 3},\]
+\[\frac{1}{4^{2}}+\frac{1}{4^{3}}+\frac{1}{4^{4}}+\cdots=\frac{\frac{1}{4^{2}}}{1-\frac{1}{4}}=\frac{1}{3\cdot 4},\]
+\[\cdots\cdots\cdots\cdots\]
+\[\frac{1}{(n+1)^{2}}+\frac{1}{(n+1)^{3}}+\frac{1}{(n+1)^{4}}+\cdots=\frac{\frac{1}{(n+1)^{2}}}{1-\frac{1}{n+1}}=\frac{1}{n\cdot(n+1)},\]
+\[\cdots\cdots\cdots\cdots\]
+
+于是 $s=\dfrac{1}{1\cdot 2}+\dfrac{1}{2\cdot 3}+\dfrac{1}{3\cdot 4}+\cdots+\dfrac{1}{n\cdot(n+1)}+\cdots$
+
+要求和 $s$ 的值，可先求前 $n$ 项之和 $s_{n}$ 的值，这里
+\[s_{n}=\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\frac{1}{3\cdot 4}+\cdots+\frac{1}{n\cdot(n+1)}.\]
+经变换，得
+\[\begin{aligned}
+s_{n}&=\frac{1}{1\cdot 2}+\frac{1}{2\cdot 3}+\frac{1}{3\cdot 4}+\cdots+\frac{1}{n(n+1)}\\
+&=\left(1-\frac{1}{2}\right)+\left(\frac{1}{2}-\frac{1}{3}\right)+\left(\frac{1}{3}-\frac{1}{4}\right)+\cdots+\left(\frac{1}{n}-\frac{1}{n+1}\right)\\
+&=1-\frac{1}{n+1}.
+\end{aligned}\]
+这里中间项都可消去，于是 $s_{n}$ 为首尾两项的代数和。
+
+$s$ 是 $s_{n}$ 当 $n$ 趋于无限大时的极限。当 $n$ 无限大时，$\dfrac{1}{n+1}$ 的分母无限大，分数 $\dfrac{1}{n+1}$ 是无穷小量，它的极限为零，因此 $s_{n}$ 的极限为 $1$。即
+\[s=\lim_{n\to\infty}s_{n}=1.\]
+
+于是得到所有形如 $\dfrac{1}{(n+1)^{m+1}}$ 的分数（$n$ 和 $m$ 是自然数 $1,2,3,\cdots$）的和为 $1$。

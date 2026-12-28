@@ -1,0 +1,35 @@
+\zxswsec{附录 II\quad 两个不定积分的计算}
+
+\zxswsub{（一）第 23 页上的一个不定积分}
+
+\[ I_1 = \int \frac{C_1\,dr}{r^2\sqrt{2C_2 + \dfrac{2\mu}{r} - \dfrac{C_1^2}{r^2}}}, \]
+其中 $\mu, C_1, C_2$ 皆为常数。
+
+利用变量代换 $\rho = \dfrac{C_1}{r}$，就有 $d\rho = -\dfrac{C_1}{r^2}\,dr$，代入 $I_1$ 中，并对被积函数作配方，可得
+\[ I_1 = -\int\frac{d\rho}{\sqrt{2C_2 + \dfrac{2\mu}{C_1}\rho - \rho^2}} = -\int\frac{d\rho}{\sqrt{2C_2 + \left(\dfrac{\mu}{C_1}\right)^2 - \left(\rho - \dfrac{\mu}{C_1}\right)^2}}, \]
+记
+\[ C_3 = \sqrt{2C_2 + \left(\frac{\mu}{C_1}\right)^2}, \]
+这是一个常数，于是就可求出：
+\[ \begin{aligned} I_1 &= -\int\frac{d\rho}{\sqrt{C_3^2 - \left(\rho - \dfrac{\mu}{C_1}\right)^2}} = \operatorname{arc\,cos}\frac{\rho - \dfrac{\mu}{C_1}}{C_3} + C \\ &= \operatorname{arc\,cos}\frac{\dfrac{C_1}{r} - \dfrac{\mu}{C_1}}{C_3} + C, \end{aligned} \]
+其中 $C$ 为积分常数。
+
+\zxswsub{（二）第 28 页上的一个不定积分}
+
+\[ I_2 = \int \frac{d\theta}{(1 + e\cos\theta)^2}, \]
+其中 $e$ 为常数，且 $0 < e < 1$。
+
+利用分部积分公式以及一些技巧，可得
+\[ \begin{aligned} I_2 &= \int \frac{\sin^2\theta + \cos^2\theta}{(1 + e\cdot\cos\theta)^2}\,d\theta \\ &= \frac{1}{e}\int \sin\theta\cdot d\left(\frac{1}{1 + e\cos\theta}\right) + \int\frac{\cos^2\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e}\int\frac{\cos\theta}{1 + e\cos\theta}\,d\theta + \int\frac{\cos^2\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e}\int\frac{\cos\theta}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e^2}\int\frac{1 + e\cos\theta - 1}{(1 + e\cos\theta)^2}\,d\theta \\ &= \frac{\sin\theta}{e(1 + e\cos\theta)} - \frac{1}{e^2}I_3 + \frac{1}{e^2}I_2, \end{aligned} \]
+其中，我们记 $I_3 = \displaystyle\int\frac{1}{1 + e\cos\theta}\,d\theta$，
+
+因此，我们有
+\[ I_2 = -\frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} + \frac{1}{1 - e^2}I_3, \]
+
+利用变量代换 $\tg\dfrac{\theta}{2} = t$，
+
+不难算得（其过程从略）
+\[ I_3 = \frac{2}{(1 - e^2)^{1/2}}\cdot\arctg\left[\frac{1 - e}{(1 - e^2)^{1/2}}\cdot\tg\frac{\theta}{2}\right] + C, \]
+
+因此便得
+\[ \begin{aligned} I_2 = &-\frac{e}{1 - e^2}\cdot\frac{\sin\theta}{1 + e\cos\theta} \\ &+ \frac{2}{(1 - e^2)^{3/2}}\arctg\left[\frac{1 - e}{(1 - e^2)^{1/2}}\tg\frac{\theta}{2}\right] + C, \end{aligned} \]
+式中 $C$ 是积分常数。

@@ -1,0 +1,166 @@
+\zxswsec{塞瓦定理}
+
+“设 $L$、$M$、$N$ 分别为 $\triangle ABC$ 的三边 $BC$、$AC$、$AB$ 或三边延长线上的点，则 $AL$、$BM$、$CN$ 交于一点［图 2-71（1）］或互相平行［图 2-71（2）］的充要条件为
+\[
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1.\text{”}
+\]
+
+\zxswfig{0.88}{tikz/dig_p262_001}{图 2-71}
+
+这是平面几何中的一条著名定理，原载意大利数学家吉奥瓦尼·塞瓦（Giovanni Ceva，1648～1734）1678 年发表的《直线论》一书中，书中按原命题和逆命题两种形式叙述并证明，这里合并成一条充要性定理. 下面给出塞瓦的几何证法.
+
+必要性：（塞瓦定理）
+
+（i）若 $AL$、$BM$、$CN$ 交于一点 $O$，则
+\[
+\frac{S_{\triangle ACN}}{S_{\triangle CNB}}=\frac{S_{\triangle AON}}{S_{\triangle ONB}}=\frac{AN}{NB}.
+\]
+
+这是因为
+\[
+S_{\triangle ACN}=\frac{1}{2}\cdot AN\cdot h,\qquad S_{\triangle CNB}=\frac{1}{2}\cdot NB\cdot h,
+\]
+
+又
+\[
+S_{\triangle AON}=\frac{1}{2}AN\cdot h_{1},\qquad S_{\triangle ONB}=\frac{1}{2}NB\cdot h_{1},
+\]
+
+其中 $h$ 与 $h_{1}$ 分别表示 $\triangle ACN$、$\triangle CNB$ 及 $\triangle AON$、$\triangle ONB$ 的高.
+
+根据合分比定理，有
+\[
+\frac{S_{\triangle ACN}-S_{\triangle AON}}{S_{\triangle CNB}-S_{\triangle ONB}}=\frac{AN}{NB},
+\]
+
+即
+\[
+\frac{S_{\triangle AOC}}{S_{\triangle BOC}}=\frac{AN}{NB}.
+\]
+
+同理，
+\[
+\frac{S_{\triangle AOB}}{S_{\triangle AOC}}=\frac{BL}{LC},\qquad \frac{S_{\triangle BOC}}{S_{\triangle AOB}}=\frac{CM}{MA}.
+\]
+
+\[
+\therefore\quad \frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=\frac{S_{\triangle AOC}}{S_{\triangle BOC}}\cdot\frac{S_{\triangle AOB}}{S_{\triangle AOC}}\cdot\frac{S_{\triangle BOC}}{S_{\triangle AOB}}=1.
+\]
+
+（ii）若 $AL\parallel BM\parallel CN$，则
+
+由 $AL\parallel CN$，得
+\[
+\frac{AN}{NB}=\frac{LC}{BC},
+\]
+
+由 $AL\parallel BM$，得
+\[
+\frac{CM}{MA}=\frac{BC}{BL}.
+\]
+
+于是
+\[
+\begin{aligned}
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}&=\frac{LC}{BC}\cdot\frac{BL}{LC}\cdot\frac{BC}{BL}\\
+&=1.
+\end{aligned}
+\]
+
+充分性：（塞瓦定理的逆定理）
+
+已知 $\dfrac{AN}{NB}\cdot\dfrac{BL}{LC}\cdot\dfrac{CM}{MA}=1$，证明 $AL$、$BM$ 和 $CN$ 交于一点或 $AL\parallel BM\parallel CN$.
+
+\zxswfig{0.42}{tikz/dig_p264_001}{图 2-72}
+
+（i）若 $AL$、$BM$、$CN$ 中有两条相交，不妨设 $AL$ 与 $BM$ 交于点 $O$，连结 $CO$ 并延长与 $AB$ 交于点 $N'$（图 2-72）. 因为 $AL$、$BM$ 与 $CN'$ 交于点 $O$,
+
+\[
+\therefore\quad \frac{AN'}{N'B}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1.
+\]
+
+但已知
+\[
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1,
+\]
+
+于是
+\[
+\frac{AN'}{N'B}=\frac{AN}{NB},
+\]
+\[
+\frac{AN'+N'B}{N'B}=\frac{AN+NB}{NB},
+\]
+
+即
+\[
+\frac{AB}{N'B}=\frac{AB}{NB}.
+\]
+
+从而 $N'B=NB$.
+
+因此 $N'$ 与 $N$ 是同一点，即 $AL$、$BM$ 和 $CN$ 交于一点.
+
+（ii）由充分性证明（i），若 $AL$、$BM$ 和 $CN$ 中有两条相交，则第三条必通过它们的交点. 因此任何两条都没有交点，即 $AL$、$BM$ 和 $CN$ 互相平行.
+
+塞瓦定理对证明几何中的共点线问题十分有效. 例如：
+
+（1）证明三角形三条中线交于一点.
+
+\zxswfig{0.38}{tikz/dig_p265_001}{图 2-73}
+
+如图 2-73 所示，设 $L$、$M$、$N$ 分别为 $BC$、$AC$ 和 $AB$ 的中点，即
+\[
+AN=NB,\quad BL=LC,\quad CM=MA,
+\]
+
+则
+\[
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1.
+\]
+
+根据塞瓦定理的逆定理，三条中线必交于一点.
+
+（2）证明三角形三条高交于一点.
+
+\zxswfig{0.4}{tikz/dig_p265_002}{图 2-74}
+
+如图 2-74 所示，设 $\triangle ABC$ 的三条高 $AL$、$BM$、$CN$ 分别为 \zxswerrata{$m$}{应为 $h_{1}$}、$h_{2}$ 和 $h_{3}$. 根据同角的余角相等，可得
+\[
+\angle BAL=\angle BCN=\alpha,
+\]
+\[
+\angle CAL=\angle CBM=\beta,
+\]
+\[
+\angle ACN=\angle ABM=\gamma.
+\]
+
+于是
+\[
+\frac{AN}{NB}=\frac{h_{3}\tg\gamma}{h_{3}\tg\alpha}=\frac{\tg\gamma}{\tg\alpha},
+\]
+\[
+\frac{BL}{LC}=\frac{m\tg\alpha}{m\tg\beta}=\frac{\tg\alpha}{\tg\beta},
+\]
+\[
+\frac{CM}{MA}=\frac{h_{2}\tg\beta}{h_{2}\tg\gamma}=\frac{\tg\beta}{\tg\gamma}.
+\]
+
+三式相乘，得
+\[
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=\frac{\tg\gamma}{\tg\alpha}\cdot\frac{\tg\alpha}{\tg\beta}\cdot\frac{\tg\beta}{\tg\gamma}=1.
+\]
+
+由塞瓦定理的逆定理，可知三角形的三条高交于一点.
+
+（3）证明三角形三条角平分线交于一点（图 2-75）.
+
+\zxswfig{0.38}{tikz/dig_p266_001}{图 2-75}
+
+根据角平分线把角的对边和夹这角的两边截成比例线段的定理，容易证得
+\[
+\frac{AN}{NB}\cdot\frac{BL}{LC}\cdot\frac{CM}{MA}=1.
+\]
+
+于是，由塞瓦定理的逆定理，可知三角形三条角平分线交于一点.

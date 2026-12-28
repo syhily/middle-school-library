@@ -1,0 +1,32 @@
+\zxswsec{62. 利用蔓叶线解倍立方问题}
+
+蔓叶线大约是在公元前二世纪末的时候，由一位不出名的希腊数学家狄奥克勒斯发现的。当时研究蔓叶线的目的，是要解倍立方问题：求作一个立方体，使它的体积等于已知立方体体积的二倍。为此只须作一条线段，使它等于已知立方体棱长的 $\sqrt[3]{2}$ 倍。
+
+如图 62.1，取蔓叶线的定圆直径 $OA=1$，则蔓叶线方程成为 $y^{2}=\dfrac{x^{3}}{1-x}$（参看第 61 节）。上式可改写成
+\[
+\left(\frac{y}{x}\right)^{3}=\frac{y}{1-x}.
+\]
+
+在 $y$ 轴上取 $OC=2$，连 $AC$，交蔓叶线于 $M(x,y)$；作 $AD\perp OA$，交 $OM$ 的延长线于 $D$。又作 $MN\perp OA$，垂足为 $N$。从 $\triangle AMN\backsim\triangle ACO$，得到 $\dfrac{NM}{NA}=\dfrac{OC}{OA}$，即
+\[
+\frac{y}{1-x}=2.
+\]
+
+代入曲线方程，得到
+\[
+\left(\frac{y}{x}\right)^{3}=2,\quad\therefore\quad\frac{y}{x}=\sqrt[3]{2}.
+\]
+
+再从 $\triangle ODA\backsim\triangle OMN$，又得到
+\[
+\frac{AD}{OA}=\frac{NM}{ON}.
+\]
+
+而 $OA=1$，$NM=y$，$ON=x$，所以
+\[
+AD=\sqrt[3]{2}.
+\]
+
+因而，以 $AD$ 为棱长的立方体的体积，等于以 $OA$ 为棱长的立方体的体积的二倍。
+
+\zxswfig{0.26}{tikz/dig_p118_001}{图 62.1}

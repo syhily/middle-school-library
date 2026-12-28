@@ -1,0 +1,30 @@
+\zxswsec{74. 垂心的轨迹}
+
+设等腰三角形 $OAB$ 的一腰 $OA$ 是定线段，另一腰 $AB$ 绕顶点 $A$ 旋转，求其垂心 $H$ 的轨迹.
+
+上面这个问题，看上去和平面几何中常见的轨迹题差不多，但是它的答案既不是直线，也不是圆弧，而是环索线. 这个结论的证明如下.
+
+如图 74.1，选取极坐标系，使 $O$ 为极点，$OA$ 为极轴. 记 $OA = a$，$\angle AOH = \theta$，$OH = \rho$，则从直角三角形 $OAD$ 得到
+\[
+OD = a\cos\theta, \quad AD = a\sin\theta.
+\]
+
+\zxswfig{0.32}{tikz/dig_p138_001}{图 74.1}
+
+又因为 $AH$ 是等腰三角形 $AOB$ 底边上的高，必定平分顶角，所以 $\angle DAH = \angle HAO$. 在 $\triangle ADO$ 中应用角平分线的性质，得到 $\dfrac{DH}{HO} = \dfrac{AD}{AO}$，即
+\[
+\frac{a\cos\theta - \rho}{\rho} = \frac{a\sin\theta}{a},
+\]
+由此得
+\[
+\rho = \frac{a\cos\theta}{1 + \sin\theta}.
+\]
+分子分母同乘以 $1 - \sin\theta$，化简后得到
+\[
+\rho = a\,\frac{1 - \sin\theta}{\cos\theta},
+\]
+这正是环索线的方程.
+
+从图 74.2～74.4 可以看出当等腰三角形的顶角为锐角、直角、钝角时，垂心 $H$ 在环索线上的位置.
+
+\zxswfigtriple{tikz/dig_p139_003}{图 74.2}{tikz/dig_p139_002}{图 74.3}{tikz/dig_p139_001}{图 74.4}

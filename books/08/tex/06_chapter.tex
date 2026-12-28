@@ -1,0 +1,186 @@
+\zxswsec{六、尺规近似作图}
+
+对于几何三大作图问题，尺规近似作图的方法还是较多的，这里只介绍作法较简，误差较小的几种。
+
+\zxswsub{1. 三等分一任意角的近似作图}
+
+对于 $\angle AOB$，以 $O$ 为圆心，任意长 $r$ 为半径作弧，分别交角的两边 $OA$、$OB$ 于点 $A$、$B$（图 24）。连结 $AB$。作 $\angle AOB$ 的平分线 $OE$，与圆弧交于点 $E$，与弦 $AB$ 交于点 $D$。把线段 $DE$ 三等分，使
+\[DF = \frac{2}{3}DE, \quad FE = \frac{1}{3}DE.\]
+
+以 $O$ 为圆心，$OF$ 为半径，作同心圆弧。把半径 $OA$ 三等分，使 $OS_{1} = \frac{1}{3}r$。过点 $S_{1}$ 作 $S_{1}T_{1} \parallel AB$，交 $OB$ 于点 $T_{1}$，则 $OT_{1} = OS_{1}$。过 $S_{1}$、$T_{1}$ 分别作 $AB$ 的垂线，交 $AB$ 于点 $S_{2}$、$T_{2}$，交以 $OF$ 为半径的圆弧于点 $S$、$T$。连结 $OS$、$OT$，则\footnote{在上述作法中，只要把半径 $OA$ 三等分改为 $n$ 等分，则 $\angle SOT \approx \frac{1}{n}\angle AOB$。}
+\[\angle SOT \approx \frac{1}{3}\angle AOB.\]
+
+\par\needspace{16\baselineskip}
+\zxswfig{0.36}{tikz/dig_p036_001}{图 24}
+
+现在来讨论这一近似作图的误差。设
+\[\angle AOB = 2\alpha, \quad \angle SOT = 2\beta,\]
+
+则
+\[OD = r\cos\alpha, \quad DE = r(1 - \cos\alpha),\]
+\[OS = OF = r\cos\alpha + \frac{2}{3}r(1 - \cos\alpha) = \frac{r}{3}(2 + \cos\alpha),\]
+\[S_{2}D = \frac{1}{3}r\sin\alpha.\]
+\[\therefore \quad \sin\beta = \frac{S_{2}D}{OS} = \frac{\frac{1}{3}r\sin\alpha}{\frac{1}{3}r(2 + \cos\alpha)} = \frac{\sin\alpha}{2 + \cos\alpha}.\]
+
+通过上式，可由 $\alpha$ 值算出 $\beta$ 值，从而与 $\frac{1}{3}\alpha$ 对比，列出误差估计表如下。
+
+\begin{zxswsmalltable}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$\alpha$ & $\beta$ & $\frac{1}{3}\alpha$ & 误\quad 差 & 相对误差（\%） \\
+\hline
+$45^{\circ}$ & $15^{\circ}8'29''$ & $15^{\circ}$ & $8'29''$ & 0.94 \\
+\hline
+$40^{\circ}$ & $13^{\circ}26'15''$ & $13^{\circ}20'$ & $6'15''$ & 0.78 \\
+\hline
+$35^{\circ}$ & $11^{\circ}44'21''$ & $11^{\circ}40'$ & $4'21''$ & 0.62 \\
+\hline
+$30^{\circ}$ & $10^{\circ}2'49''$ & $10^{\circ}$ & $2'49''$ & 0.47 \\
+\hline
+$25^{\circ}$ & $8^{\circ}21'40''$ & $8^{\circ}20'$ & $1'40''$ & 0.33 \\
+\hline
+$20^{\circ}$ & $6^{\circ}40'52''$ & $6^{\circ}40'$ & $52''$ & 0.22 \\
+\hline
+$15^{\circ}$ & $5^{\circ}0'22''$ & $5^{\circ}$ & $22''$ & 0.12 \\
+\hline
+$10^{\circ}$ & $3^{\circ}20'7''$ & $3^{\circ}20'$ & $7''$ & 0.06 \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+\zxswsub{2. 立方倍积的近似作图}
+
+设已知立方体的棱长为 $a$。作线段 $OAB$，使 $OA = a$，$AB = \frac{1}{2}a$（图 25）。过点 $A$ 作一垂直于 $OA$ 的直线 $AL$，并在 $AL$ 上截取 $AC = \frac{1}{5}a$。连结 $OC$，并延长之。过点 $B$ 作 $BD \perp OB$，交 $OC$ 于点 $D$。在 $OA$ 上截取 $OE = BD$。过点 $E$ 作 $EF \perp OA$，交 $OD$ 于点 $F$。在 $AL$ 上取 $AH = EF$，$HI = \frac{6}{5}a$，那么 $AI$ 即近似于所求立方体的棱长。
+
+现在来讨论这一近似作图的误差。根据作图，有
+\[OB = \frac{3}{2}a, \quad AC = \frac{1}{5}a, \quad OA = a,\]
+\[\therefore \quad BD = OB \cdot \frac{AC}{OA} = \frac{3}{2}a \cdot \frac{1}{5} = \frac{3}{10}a.\]
+\[\therefore \quad EF = OE \cdot \frac{AC}{OA} = BD \cdot \frac{AC}{OA} = \frac{3}{10}a \cdot \frac{1}{5} = \frac{3}{50}a.\]
+
+由于 $AH = EF$，$HI = \frac{6}{5}a$，所以
+\[AI = AH + HI = EF + HI = \left(\frac{3}{50} + \frac{6}{5}\right)a = 1.26a.\]
+
+对比 $\sqrt[3]{2}a \approx 1.25992a$，两者相差甚微，相对误差不超过 $0.01\%$。
+
+\zxswfigpair{tikz/dig_p038_001}{图 25}{tikz/dig_p038_002}{图 26}
+
+\zxswsub{3. 化圆为方的近似作图}
+
+作已知圆 $O$ 的直径 $AB = 2r$。过点 $B$ 作圆 $O$ 的切线 $CD$，其中点 $C$ 和 $D$ 分别在点 $B$ 两侧，并使 $\angle BOC = 30^{\circ}$，截取 $CD = 3 \cdot OB$。连结 $AD$，并在 $AD$ 上截取 $AE = r$。以 $AD$ 为直径作圆，和过点 $E$ 作 $AD$ 的垂线交于点 $F$，则 $AF$ 即近似于所求正方形的一边（图 26）。
+
+现在来讨论这一近似作图的误差。
+
+在直角三角形 $OBC$ 中，有 $BC = r \cdot \tg 30^{\circ} = \frac{\sqrt{3}}{3}r$，所以
+\[\begin{aligned}
+BD &= 3r - BC = 3r - \frac{\sqrt{3}}{3}r = \frac{r(9 - \sqrt{3})}{3}, \\
+AD &= \sqrt{AB^{2} + BD^{2}} = \sqrt{(2r)^{2} + \left[\frac{r(9 - \sqrt{3})}{3}\right]^{2}} \\
+&= r \cdot \sqrt{4 + \frac{(9 - \sqrt{3})^{2}}{9}} = \frac{r}{3}\sqrt{120 - 18\sqrt{3}} \\
+&\approx 3.14153r.
+\end{aligned}\]
+
+而 $AF$ 为 $AD$ 和 $AE$ 的比例中项，所以 $AF = \sqrt{3.14153r^{2}}$，从而有
+\[AF^{2} = 3.14153r^{2} \approx \pi r^{2}.\]
+
+对比 $\sqrt{3.14153r^{2}}$ 与 $\sqrt{\pi r^{2}}$，它的相对误差不超过 $0.001\%$。
+
+\zxswsub{4. 正七边形的近似作图}
+
+在圆 $O$ 上任取一点 $P$。以 $P$ 为圆心，$PO$（即半径 $R$）为半径作弧，交圆 $O$ 于两点 $M$、$N$。连结 $MN$，交 $PO$ 于点 $Q$，则 $MQ$ 即近似于圆 $O$ 的内接正七边形的一边长（图 27）。
+
+\zxswfig{0.32}{tikz/dig_p039_001}{图 27}
+
+现在来讨论这一近似作图的误差。
+
+因为 $MQ$ 是边长为 $R$ 的正三角形的高，所以 $MQ = \frac{\sqrt{3}}{2}R$。又因 $MM_{1} = MQ$，设 $\overset{\frown}{MM_{1}}$ 所对之中心角为 $2\theta$，则
+\[\sin\theta = \frac{MM_{1}}{2}\Big/ R = \frac{\sqrt{3}}{4} \approx 0.43301.\]
+
+\[\therefore \quad \theta = 25^{\circ}39'32'', \quad \angle MOM_{1} = 2\theta = 51^{\circ}19'4''.\]
+
+在理论上，正七边形的一边所对中心角为
+\[\frac{360^{\circ}}{7} \approx 51^{\circ}25'43''.\]
+
+对比两者，误差为 $51^{\circ}19'4'' - 51^{\circ}25'43'' = -6'39''$（不足近似值），相对误差为 $0.2\%$。
+
+若给定了正七边形的一边之长，要作正七边形，可先作一正三角形，使其高等于已知边长，而正三角形的边长即可作为外接圆半径 $R$，再按上法进行近似作图。
+
+\zxswsub{5. 正九边形的近似作图}
+
+在圆 $O$ 上任取一点 $P$。以 $P$ 为圆心，$PO$（即半径 $R$）为半径作弧，交圆 $O$ 于两点 $M$、$N$。连结 $MN$，交 $PO$ 于点 $Q$。延长 $QN$ 至 $E$，使 $QE = R$。分别以 $Q$、$E$ 为圆心，$R$ 为半径作弧，两弧相交于 $F$。连结 $OF$，交圆 $O$ 于 $H$。连结 $NH$，则 $HN$ 即为近似于圆 $O$ 的内接正九边形的一边（图 28）。
+
+\zxswfig{0.34}{tikz/dig_p040_001}{图 28}
+
+现在来讨论这一近似作图的误差。
+
+设 $\angle HOP = \beta$，则 $\angle NOH = 60^{\circ} - \beta$。连结 $QF$，则 $\angle PQF = \angle PQE - \angle FQE = 90^{\circ} - 60^{\circ} = 30^{\circ}$。在 $\triangle OQF$ 中，$\angle QFO = 30^{\circ} - \beta$，由正弦定理，有
+\[\frac{QF}{\sin\beta} = \frac{OQ}{\sin(30^{\circ} - \beta)},\]
+即
+\[\frac{R}{\sin\beta} = \frac{\frac{R}{2}}{\sin(30^{\circ} - \beta)}.\]
+
+解上述三角方程，得
+\[\sin 30^{\circ}\cos\beta - \cos 30^{\circ}\sin\beta = \frac{1}{2}\sin\beta,\]
+\[\frac{1}{2}\cos\beta - \frac{\sqrt{3}}{2}\sin\beta = \frac{1}{2}\sin\beta,\]
+\[\cos\beta = (\sqrt{3} + 1)\sin\beta,\]
+\[\begin{aligned}
+\therefore \quad \tg\beta &= \frac{1}{\sqrt{3} + 1} = \frac{\sqrt{3} - 1}{2} \approx 0.3660254, \\
+\therefore \quad \beta &= 20^{\circ}6'.
+\end{aligned}\]
+\[\therefore \quad \angle NOH = 60^{\circ} - 20^{\circ}6' = 39^{\circ}54'.\]
+
+理论上，正九边形的一边所对的中心角应为 $\frac{360^{\circ}}{9} = 40^{\circ}$。对比两者，误差为 $39^{\circ}54' - 40^{\circ} = -6'$（不足近似值），相对误差为 $0.25\%$。
+
+若已知正九边形一边之长，也不难根据比例关系作出其外接圆的半径 $R$，再按上法进行近似作图。
+
+\zxswsub{6. 等分圆周的近似作图}
+
+我们知道，作正多边形的问题和等分圆周的问题是联系在一起的。下面介绍一个等分圆周的近似作法，并给出它的相对误差的极限。
+
+若要把圆周 $n$ 等分，先将直径 $AB$ 分成 $n$ 等分（图 29 中是七等分）；以 $AB$ 为一边作正三角形 $ABC$；取 $AD = \frac{2}{n}AB$；连结 $CD$，并延长之，交圆周于一点 $E$，则 $\overset{\frown}{AE}$ 近似等于圆周的 $\frac{1}{n}$，或者说 $AE$ 弦近似等于圆内接正 $n$ 边形的一边。
+
+\zxswfig{0.32}{tikz/dig_p041_001}{图 29}
+
+现在来讨论这一近似作图的误差。设 $R = 1$，则 $AD = \frac{4}{n}$，$OD = 1 - \frac{4}{n}$。过点 $E$ 作 $EF \perp OA$，并设 $\angle AOE = \alpha$，则
+\[EF = \sin\alpha, \quad OF = \cos\alpha, \quad OC = \sqrt{3},\]
+\[DF = OF - OD = \cos\alpha - \left(1 - \frac{4}{n}\right).\]
+\[\because \quad \triangle EFD \backsim \triangle COD, \quad \therefore \quad \frac{DF}{EF} = \frac{OD}{OC},\]
+
+即
+\[\frac{\cos\alpha - \left(1 - \frac{4}{n}\right)}{\sin\alpha} = \frac{1 - \frac{4}{n}}{\sqrt{3}}.\]
+
+设 $1 - \frac{4}{n} = k$，则 $\frac{\cos\alpha - k}{\sin\alpha} = \frac{k}{\sqrt{3}}$。亦即
+\[\sqrt{3}\cos\alpha - k\sin\alpha = k\sqrt{3},\]
+
+或
+\[\sqrt{3} - k\tg\alpha = k\sqrt{3 + 3\tg^{2}\alpha}.\]
+
+两边平方，得
+\[2k^{2}\tg^{2}\alpha + 2k\sqrt{3}\tg\alpha + 3(k^{2} - 1) = 0.\]
+
+解此方程，并代入 $k$ 的值，得
+\[\tg\alpha = \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{n^{2} + 16n - 32} - n}{n - 4}.\]
+
+当 $n$ 给定时，可算得 $\alpha$，与精确值比较，可列出下表。
+
+\begin{zxswsmalltable}
+\fontsize{8bp}{11bp}\selectfont\setlength{\tabcolsep}{2.5pt}%
+\begin{tabular}{|c|*{9}{c|}}
+\hline
+$n$ & 3 & 4 & 5 & 6 & 7 & 8 & 10 & 20 & 60 \\
+\hline
+$\frac{360^{\circ}}{n}$ & $120^{\circ}$ & $90^{\circ}$ & $72^{\circ}$ & $60^{\circ}$ & $51^{\circ}26'$ & $45^{\circ}$ & $36^{\circ}$ & $18^{\circ}$ & $6^{\circ}$ \\
+\hline
+$\angle AOE$ & $120^{\circ}$ & $90^{\circ}$ & $71^{\circ}57'$ & $60^{\circ}$ & $51^{\circ}31'$ & $45^{\circ}11'$ & $36^{\circ}21'$ & $18^{\circ}38'$ & $6^{\circ}26'$ \\
+\hline
+相对误差（\%） & 0 & 0 & 0.07 & 0 & 0.16 & 0.41 & 0.97 & 3.5 & 7.2 \\
+\hline
+\end{tabular}
+\end{zxswsmalltable}
+
+从表中可看出，随 $n$ 的增大，精确度显著地下降。但是，不难根据上式算出其相对误差的极限：
+\[\begin{aligned}
+\lim_{n \to \infty}\delta &= \lim_{n \to \infty}\frac{\frac{\sqrt{3}}{2} \cdot \frac{\sqrt{n^{2} + 16n - 32} - n}{n - 4} - \tg\frac{2\pi}{n}}{\tg\frac{2\pi}{n}} \\
+&= \frac{2\sqrt{3}}{\pi} - 1 \approx 0.1026.
+\end{aligned}\]
+
+由此可见相对误差 $\delta < 10.3\%$。在一些实际问题中，这样的误差还是可以接受的。
+
+在此法基础上，尚可搞出许多改进的等分圆周的方法，使相对误差减小，其大致考虑有两种，一种是改变线段 $AD$ 在直线 $AB$ 上的位置，另一种考虑是改变点 $C$ 在直线 $OC$ 上的位置，如能使这些位置和各别的 $n$ 值有联系，则可提高精度。
