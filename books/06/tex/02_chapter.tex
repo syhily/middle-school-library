@@ -2,7 +2,7 @@
 
 建造高楼大厦，比建造一幢简易的平房显然要困难得多，但高楼大厦毕竟是从平地上由一层一层的楼面建筑上去的。如果人们学会了建造平房，在此基础上也就可以学会建造高楼大厦。在几何里，比较复杂的问题，实质上也是由几个相同类型或不同类型的简单问题组成的。如果我们对一个复杂的问题能正确地剖析出它是由哪几个简单问题组成的，那么也就不难解决比较复杂的问题了。当然，一个比较复杂的问题，它的几何图形可能要复杂一些，已知条件可能要多一些，条件与结论间的关系，可能要隐蔽些。比较复杂的几何题的证明，有时需要添几条辅助线，那是有一定难度的。但是，只要熟练地掌握简单问题的添线方法，可将复杂问题剖析成几个简单问题的添线方法去解决。
 
-\zxswfig{0.28}{tikz/dig_p063_001}{图 79}
+\zxswfig{0.229}{tikz/dig_p063_001}{图 79}
 
 下面将对一些具体例子进行剖析，向读者提供关于复杂问题证题中添辅助线的思路与方法。
 
@@ -22,13 +22,13 @@
 
 \zxswlbl{分析与思考}\quad 如图 80，要证明 $\angle AOC<\angle COD$，又 $\angle AOC$、$\angle COD$ 分处在两个三角形中，就可联想到用“两个三角形内，两边对应相等，第三边不等，则大边所对角也大”这条定理来证。因为 $OC<OE=OA$，所以可在 $OA$ 上取 $OG=OC$，连结 $GC$，$\triangle OGC$ 与 $\triangle OCD$ 是两个有两边对应相等的等腰三角形，因此只要证明 $CG<CD$ 就可以了。因为 $AC=CD$，所以只要证明 $AC>CG$。在 $\triangle ACG$ 内，只要证 $\angle AGC>\angle A$。这由 $\angle AGC>\angle OCG=\angle OGC>\angle A$ 便可证得。
 
-\zxswfig{0.28}{tikz/dig_p064_001}{图 80}
+\zxswfig{0.224}{tikz/dig_p064_001}{图 80}
 
 \zxswlbl{证明}\quad 从略。
 
 \zxswlbl{[例2]}\quad 如图 81，$BE$、$CD$ 是 $\triangle ABC$ 的角平分线，$P$ 是 $DE$ 的中点，$PQ \perp BC$，$PM \perp AB$，$PN \perp AC$，$Q$、$M$、$N$ 为它们的垂足。求证：$PQ=PM+PN$。
 
-\zxswfig{0.32}{tikz/dig_p064_002}{图 81}
+\zxswfig{0.252}{tikz/dig_p064_002}{图 81}
 
 \zxswlbl{分析与思考}\quad 要证 $PQ=PM+PN$，可在 $PQ$ 上截取一段使等于 $PM$，然后证明余下的线段与 $PN$ 相等。但采用这个方法难以找到余下的线段与 $PN$ 的关系，因此必须另觅其它途径。
 
@@ -40,7 +40,7 @@
 
 \zxswlbl{[例3]}\quad 如图 82，在四边形 $ABCD$ 中，$AB=CD$，$M$、$N$ 为 $AD$、$BC$ 的中点。$NM$ 的延长线与 $BA$、$CD$ 的延长线相交于 $P$、$Q$。求证：$\angle 1=\angle 2$。
 
-\zxswfig{0.3}{tikz/dig_p066_001}{图 82}
+\zxswfig{0.260}{tikz/dig_p066_001}{图 82}
 
 \zxswsub{证法一}
 
@@ -52,7 +52,7 @@
 
 \zxswlbl{分析与思考}\quad 如图 83，要证明 $\angle 1=\angle 2$，也可以分别过 $A$ 点和 $D$ 点，作 $DE \overset{\parallel}{=} MN$，$AF \overset{\parallel}{=} MN$，就有 $\angle 3=\angle 1$，$\angle 4=\angle 2$。要证 $\angle 1=\angle 2$，就是要证 $\angle 3=\angle 4$。连结 $EF$，四边形 $AFED$ 显然是平行四边形，且 $FE$ 过 $N$ 点。因此要证 $\angle 3=\angle 4$，就只要证 $\triangle ABF \cong \triangle DCE$。由于 $AB=CD$，$AF=DE$，只要证明 $BF=CE$ 就可以了。由于 $EF$ 与 $BC$ 互相平分，所以四边形 $ECFB$ 为平行四边形，于是可以证得 $BF=CE$ 了。
 
-\zxswfig{0.3}{tikz/dig_p066_002}{图 83}
+\zxswfig{0.256}{tikz/dig_p066_002}{图 83}
 
 \zxswlbl{证明}\quad 从略。
 
@@ -60,7 +60,7 @@
 
 \zxswlbl{分析与思考}\quad 要证明 $\angle 1=\angle 2$，也可以分别过 $A$ 点、$B$ 点（或 $D$、$C$）作 $AG \parallel QN$，$BG \parallel QC$ 交于 $G$（图 84），证明 $\angle 3=\angle 4$。要证明 $\angle 3=\angle 4$，就是要证明 $BA=BG$，由于 $BA=CD$，因此只要证 $BG=CD$，连结 $GN$、$ND$，只要证 $\triangle BGN \cong \triangle CDN$ 就可以了。已有 $BN=NC$，$\angle GBN=\angle DCN$，只要再证 $\angle BGN=\angle CDN$。因为 $\angle BGN=\angle 4+\angle AGN$，$\angle CDN=\angle 2+\angle QND$，又 $\angle 2=\angle 4$，所以只要证 $\angle AGN=\angle QND$。但 $DNG$ 是不是一条直线，还需证明 $D$、$N$、$G$ 三点共线，而要证明 $D$、$N$、$G$ 三点共线是比较困难的。
 
-\zxswfig{0.3}{tikz/dig_p067_001}{图 84}
+\zxswfig{0.264}{tikz/dig_p067_001}{图 84}
 
 为了避免证明 $D$、$N$、$G$ 三点共线，我们不妨把解题思路逆过来，即作 $AG \parallel QN$，延长 $DN$ 与 $AG$ 交于 $G$，连结 $BG$，这样，要证 $\angle 1=\angle 2$，就只要证 $\angle 2=\angle 4$ 和 $\angle 3=\angle 4$。要证 $\angle 2=\angle 4$，就只要证 $BG \parallel QC$，也就是证 $\angle GBC=\angle QCB$，这便转化为证明 $\triangle BGN \cong \triangle DCN$。这里，$N$ 为 $BC$ 中点，$\angle BNG=\angle CND$，还需证 $NG=ND$。而在 $\triangle ADG$ 中，$MN \parallel AG$，$M$ 为 $AD$ 中点，所以 $DN=NG$。
 
@@ -72,7 +72,7 @@
 
 \zxswlbl{分析与思考}\quad 要证明 $\angle 1$ 与 $\angle 2$，因为 $M$、$N$ 分别为 $AD$、$BC$ 的中点，也可以与三角形的中位线联系起来考虑，利用中位线平行于三角形底边的性质，有可能把 $\angle 1$、$\angle 2$ 集中在一个三角形中。而图形中的 $AD$、$BC$ 都不是三角形的一边，因此必须先构造出以 $AD$ 或 $BC$ 为一边的三角形。连结 $AC$（或 $BD$）就可以得到一个三角形（图 85）。取 $AC$ 的中点 $O$，那么 $OM$、$ON$ 分别是 $\triangle ADC$ 与 $\triangle ABC$ 的中位线。因为 $OM \parallel CD$，$ON \parallel AB$，所以 $\angle 1=\angle 4$，$\angle 2=\angle 3$，要证 $\angle 1=\angle 2$，只要证 $\angle 3=\angle 4$，这样便转化为证明 $OM=ON$ 了，因为 $OM=\dfrac{1}{2}CD$，$ON=\dfrac{1}{2}AB$，$AB=CD$，所以 $OM=ON$ 是不难证得的。
 
-\zxswfig{0.3}{tikz/dig_p068_001}{图 85}
+\zxswfig{0.249}{tikz/dig_p068_001}{图 85}
 
 由以上各种证法可知，本题如“简单问题”中的例 11、例 12 那样，用“平移变换”的方法把要证明相等的两角 $\angle 1$、$\angle 2$ 移到有利的位置 $\angle 3$、$\angle 4$ 上来，然后利用全等三角形或等腰三角形的性质进行证明。
 
@@ -80,7 +80,7 @@
 
 \zxswlbl{[例4]}\quad 如图 86，$CD$ 是半圆内平行于直径 $AB$ 的一条弦。$AD$ 的延长线与过 $B$ 的切线相交于 $E$。从 $E$ 作 $AC$ 延长线的垂线，垂足为 $F$。求证：$AC=CF$。
 
-\zxswfig{0.28}{tikz/dig_p068_002}{图 86}
+\zxswfig{0.260}{tikz/dig_p068_002}{图 86}
 
 \zxswsub{证法一}
 
@@ -92,7 +92,7 @@
 
 \zxswlbl{分析与思考}\quad 要证 $AC=CF$，也可以从含有以 $AC$、$CF$ 为对应边的两个三角形证明这两个三角形全等着手。如图 87，连结 $BC$ 得到一个 $\mathrm{Rt}\triangle ABC$，再连结 $BF$，就得到另一个 $\mathrm{Rt}\triangle FBC$。要证这两三角形全等，只要证 $\angle 2=\angle 3$ 就可以了。因为 $\angle 2=\angle 1$，$\angle 3=\angle 4$，所以要证 $\angle 2=\angle 3$，只要证 $\angle 1=\angle 4$。这里，$EB$ 是切线，$BE \perp AB$，$EF \perp AF$，所以 $A$、$B$、$E$、$F$ 四点共圆。因此容易证得 $\angle 1=\angle 4$ 了。
 
-\zxswfig{0.28}{tikz/dig_p069_001}{图 87}
+\zxswfig{0.261}{tikz/dig_p069_001}{图 87}
 
 \zxswlbl{证明}\quad 从略。
 
@@ -100,7 +100,7 @@
 
 \zxswlbl{分析与思考}\quad 要证 $AC=CF$，仿照证法一，如果过 $A$ 再作 $EF$ 的平行线与切线 $EB$ 的延长线交于 $G$（图 88），只要证明 $B$ 是 $EG$ 的中点，利用平行截割定理同样可证明 $AC=CF$。要证 $B$ 是 $EG$ 中点，只要证明 $\triangle ABG \cong \triangle ABE$，这里，$AG \parallel BC$，所以 $\angle 3=\angle 2=\angle 1$，这就容易证得上述两三角形全等了。
 
-\zxswfig{0.26}{tikz/dig_p069_002}{图 88}
+\zxswfig{0.266}{tikz/dig_p069_002}{图 88}
 
 \zxswlbl{证明}\quad 从略。
 
@@ -108,13 +108,13 @@
 
 \zxswlbl{分析与思考}\quad 要证 $AC=CF$，也可从证明 $AC$、$CF$ 分别等于图形中另一线段着手。如图 89，连结 $BC$，由于 $CD \parallel AB$，显然 $BD=AC$，因此只要证明 $CF=BD$ 就可以了。但 $BD$ 与 $CF$ 还是没有直接关系，这就需要设法再找一条与 $BD$、$CF$ 都有关系的线段。如果作 $EN \perp BC$，那么 $EN$ 便是矩形 $ENCF$ 的一边，显然 $NE=CF$。因此只要证明 $EN=BD$ 就可以了。这可从证明 $\triangle BEN \cong \triangle EBD$ 去解决。图中只要证明 $\angle EBN=\angle BED$ 就可以了。因为 $\angle EBN$ 是 $\angle 2$ 的余角，$\angle BED$ 是 $\angle 1$ 的余角，要证 $\angle EBN=\angle BED$，只要证 $\angle 1=\angle 2$。因为 $CD \parallel AB$ 显然 $\angle 1=\angle 2$。
 
-\zxswfig{0.28}{tikz/dig_p070_001}{图 89}
+\zxswfig{0.261}{tikz/dig_p070_001}{图 89}
 
 \zxswlbl{证明}\quad 从略。
 
 \zxswlbl{[例5]}\quad 如图 90，$CD$ 为直角三角形 $ABC$ 斜边 $AB$ 上的高。过 $C$ 点的斜线交 $AB$ 于 $E$，过 $D$ 点作 $CE$ 的垂线 $DO$，并延长交 $BC$ 于 $F$。求证：$AD:DE=CF:FB$。
 
-\zxswfig{0.32}{tikz/dig_p070_002}{图 90}
+\zxswfig{0.306}{tikz/dig_p070_002}{图 90}
 
 \zxswsub{证法一}
 
@@ -138,7 +138,7 @@
 
 \zxswlbl{[例6]}\quad 如图 91，$AM$、$AN$、$AH$ 分别是 $\triangle ABC$ 的中线、角平分线和高。且 $AB>AC$。求证：$(AB-AC)^{2}=4MN \cdot MH$。
 
-\zxswfig{0.3}{tikz/dig_p072_001}{图 91}
+\zxswfig{0.279}{tikz/dig_p072_001}{图 91}
 
 \zxswlbl{分析与思考}\quad 如图 91，要证 $(AB-AC)^{2}=4MN \cdot MH$，就是要证 $\left(\dfrac{AB-AC}{2}\right)^{2}=MN \cdot MH$，也就是要证 $\dfrac{AB-AC}{2}$ 是 $MN$ 和 $MH$ 的比例中项。在图中必须先着手找到与 $\dfrac{AB-AC}{2}$ 等价的线段。将 $AC$ 沿角平分线 $AN$ 翻折，$C$ 点落在 $AB$ 上得 $C'$ 点，那么 $BC'=AB-AC$，连结 $CC'$，$AN$ 垂直平分 $CC'$，设垂足为 $D$，连结 $MD$，那么 $MD=\dfrac{BC'}{2}$。因此，问题便转化为要证 $MD^{2}=MN \cdot MH$，也就是要证 $\dfrac{MD}{MN}=\dfrac{MH}{MD}$。要证 $\dfrac{MD}{MN}=\dfrac{MH}{MD}$，这可从证明 $\triangle DMN \backsim \triangle DMH$ 着手。因为 $\angle DMN$ 为公共角，因此只要再证 $\angle MDN=\angle DHM$ 就可以了。由于 $DM \parallel AB$，有 $\angle MDN=\angle BAN=\dfrac{1}{2}\angle A$；$\angle AHC=90^\circ=\angle ADC$，有 $H$、$C$、$A$、$D$ 四点共圆，所以 $\angle DHM=\angle CAD=\dfrac{1}{2}\angle A$，从而可证得 $\angle MDN=\angle DHM$。
 
@@ -146,7 +146,7 @@
 
 \zxswlbl{[例7]}\quad 如图 92，$AM$ 是 $\triangle ABC$ 的中线，一条与 $BC$ 不平行的直线分别交 $AB$、$AM$、$AC$ 于 $P$、$N$、$Q$。求证：$\dfrac{AB}{AP}+\dfrac{AC}{AQ}=\dfrac{2AM}{AN}$。
 
-\zxswfig{0.28}{tikz/dig_p073_001}{图 92}
+\zxswfig{0.241}{tikz/dig_p073_001}{图 92}
 
 \zxswsub{证法一}
 
@@ -164,7 +164,7 @@
 
 \zxswlbl{分析与思考}\quad 仿照证法二的分析，要作出满足 $\dfrac{PB}{AP}=\dfrac{x}{AN}$ 和 $\dfrac{QC}{AQ}=\dfrac{y}{AN}$ 中的 $x$、$y$，如图 93，也可以过 $B$、$C$ 分别作 $BD$、$CE$ 平行于 $AM$，分别交 $PQ$ 延长线于 $D$、$E$，$\triangle BDP \backsim \triangle PAN$，$\triangle CEQ \backsim \triangle ANQ$，便得 $x=BD$，$y=CE$。因此要证 $\dfrac{AB}{AP}+\dfrac{AC}{AQ}=\dfrac{2AM}{AN}$，便只要证 $2+\dfrac{PB}{AP}+\dfrac{QC}{AQ}=\dfrac{2AM}{AN}$，就是证 $2AN+BD+CE=2AM$，即证 $BD+CE=2MN$。由于 $MN$ 是梯形 $BCED$ 的中位线，$BD+CE=2MN$ 显然成立。
 
-\zxswfig{0.3}{tikz/dig_p074_001}{图 93}
+\zxswfig{0.274}{tikz/dig_p074_001}{图 93}
 
 \zxswlbl{证明}\quad 从略。
 
@@ -172,7 +172,7 @@
 
 （这个命题叫做 Ptolemy 定理）
 
-\zxswfig{0.3}{tikz/dig_p075_001}{图 94}
+\zxswfig{0.270}{tikz/dig_p075_001}{图 94}
 
 \zxswlbl{分析与思考}\quad 我们知道要证 $ad=bc$，可转化为证明 $\dfrac{a}{b}=\dfrac{c}{d}$。本题要证 $AC \cdot BD=AB \cdot CD+AD \cdot BC$，这个式子的右边是两组线段乘积的和，因此不能用一般方法把它变形成四线段成比例的形式，只能设法把左边的 $AC \cdot BD$ 拆成两组线段乘积的和，使每一组的乘积分别等于 $AB \cdot CD$ 和 $AD \cdot BC$。最简单的办法可以在 $AC$（或 $BD$）上找适当的分点 $E$，使 $AC \cdot BD$ 变形为 $(CE+EA) \cdot BD=CE \cdot BD+EA \cdot BD$，并满足 $CE \cdot BD=AD \cdot BC$ 和 $EA \cdot BD=AB \cdot CD$。关键就在于确定分点 $E$。
 
@@ -184,7 +184,7 @@
 
 \zxswlbl{[例9]}\quad 如图 95，$l$ 为 $\odot O$ 外一条直线，$OA \perp l$ 于 $A$。过 $A$ 引圆的割线 $ACD$ 交圆于 $C$、$D$。过 $C$、$D$ 作 $\odot O$ 的切线 $CM$、$DN$ 交 $l$ 于 $M$、$N$。求证：$AM=AN$。
 
-\zxswfig{0.3}{tikz/dig_p076_001}{图 95}
+\zxswfig{0.307}{tikz/dig_p076_001}{图 95}
 
 \zxswlbl{分析与思考}\quad 要证 $AM=AN$，只要证明 $OA$ 是 $MN$ 的垂直平分线。已知 $OA \perp MN$，因此只要证 $OM=ON$。由图形看出，如果以 $O$ 为中心，把 $\triangle OMC$ 沿逆时针方向旋转，使 $OC$ 落到 $OD$ 的位置，那么 $CM$ 便与 $DN$ 重合，因此要证 $OM=ON$，便要证 $\triangle OCM \cong \triangle ODN$。除了已有 $OC=OD$ 及 $\angle OCM=\angle ODN=90^\circ$ 两个条件外，还必须证明 $CM=DN$ 或 $\angle OMC=\angle OND$。显然，前者这两条线段处在这个位置，证明是困难的，那么只能设法证明 $\angle OMC=\angle OND$ 了。但这两个角也分处两边无直接关系，因此必须寻找一个“中介角”。从图形的位置看来如果能证明 $\angle OAD$ 分别等于 $\angle OMC$ 和 $\angle OND$，那么问题就解决了。也就是要证明 $M$、$A$、$C$、$O$ 及 $N$、$A$、$O$、$D$ 分别四点共圆，由于 $OA \perp l$，$OC \perp MC$ 以及 $OD \perp ND$，所以是不难证明四点共圆的。
 
@@ -192,12 +192,22 @@
 
 \zxswlbl{[例10]}\quad 如图 96，从圆外一点 $P$ 作 $\odot O$ 的切线 $PA$、$PB$，$PO$ 与 $AB$ 相交于 $M$。过 $M$ 任意作弦 $CD$。求证：$PO$ 平分 $\angle CPD$。
 
-\zxswfig{0.38}{tikz/dig_p077_001}{图 96}
+\zxswfig{0.319}{tikz/dig_p077_001}{图 96}
 
 \zxswlbl{分析与思考}\quad 要证 $\angle 1=\angle 2$，从图形可以看到 $PM$ 为 $\triangle CPD$ 的顶角平分线，根据三角形内角平分线性质逆定理，只要证 $\dfrac{PC}{PD}=\dfrac{MC}{MD}$ 就可以了。但是 $PC$、$PD$ 这两条线段很难找到与其它线段的关系，因此，只好试把 $\angle 1$、$\angle 2$ 移到其它位置上去再证了。观察图形，不难发现作出半径 $OC$、$OD$ 后，$\triangle OCD$ 是等腰三角形，$\angle 3=\angle 4$。而 $\angle 3$、$\angle 4$ 与 $\angle 1$、$\angle 2$ 都是处在四边形 $PCOD$ 中的角，如果能证明 $P$、$C$、$O$、$D$ 四点共圆，那末就可证得 $\angle 1=\angle 4$，$\angle 2=\angle 3$，$\angle 1=\angle 2$ 了！因此，关键在于如何证明 $P$、$C$、$O$、$D$ 四点共圆，要证 $P$、$C$、$O$、$D$ 四点共圆，图中没有任何角的相等或相补关系可以利用，根据上节第 44 页添辅助圆的方法去考虑，如果能证明 $MC \cdot MD=MO \cdot MP$ 就可以了。因为 $MC \cdot MD=MA \cdot MB$，所以只要证 $MO \cdot MP=MA \cdot MB=MA^{2}$。作半径 $OA$，便出现直角 $\triangle PAO$，根据直角三角形的比例中项定理，容易证得 $MA^{2}=MO \cdot MP$。
 
 \def\zxswlbl#1{{\heiti\bfseries #1}}
 \def\zxswpeq{\mathrel{\underline{\parallel}}}
+\def\zxswfigpairw#1#2#3#4#5#6{\par\addvspace{6bp plus 2bp}%
+\edef\zxswpairfigwa{\the\dimexpr#1\linewidth\relax}%
+\edef\zxswpairfigwb{\the\dimexpr#4\linewidth\relax}%
+\begin{center}%
+\begin{minipage}[b]{\dimexpr#1\linewidth+6bp\relax}\centering
+\zxswfiggraphic{\zxswpairfigwa}{#2}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #3}\end{minipage}\hfill
+\begin{minipage}[b]{\dimexpr#4\linewidth+6bp\relax}\centering
+\zxswfiggraphic{\zxswpairfigwb}{#5}\\*[3bp]{\fontsize{7.5bp}{10bp}\selectfont #6}\end{minipage}%
+\end{center}%
+\addvspace{4bp plus 2bp}}
 
 \zxswlbl{证明}\quad 从略。
 
@@ -205,7 +215,7 @@
 
 \zxswlbl{[例11]}\quad 证明同圆或等圆中任意两个内接三角形的面积比等于三边长连乘积的比。
 
-\zxswfig{0.35}{tikz/dig_p078_001}{图 97}
+\zxswfig{0.334}{tikz/dig_p078_001}{图 97}
 
 \zxswlbl{分析与思考}\quad 如图 97，设等圆 $\odot O$、$\odot O'$ 中，两内接三角形为 $\triangle ABC$ 和 $\triangle A'B'C'$，其各边分别为 $a$、$b$、$c$ 及 $a'$、$b'$、$c'$。结论要证明 $\dfrac{S_{\triangle ABC}}{S_{\triangle A'B'C'}}=\dfrac{a\cdot b\cdot c}{a'\cdot b'\cdot c'}$。可先作出 $BC$ 及 $B'C'$ 上的高 $AD$、$A'D'$。要证 $\dfrac{S_{\triangle ABC}}{S_{\triangle A'B'C'}}=\dfrac{abc}{a'b'c'}$，就是要证 $\dfrac{\frac{1}{2}AD\cdot a}{\frac{1}{2}A'D'\cdot a'}=\dfrac{abc}{a'b'c'}$，也就是要证 $\dfrac{AD}{A'D'}=\dfrac{bc}{b'c'}$。联想到“简单问题”中的例 22：“三角形两边乘积等于第三边上的高与外接圆直径的乘积”，如果添置两圆的直径 $AE$ 和 $A'E'$，那么，$AE=A'E'$，也就很容易地证得 $\dfrac{AD}{A'D'}=\dfrac{bc}{b'c'}$。
 
@@ -213,7 +223,7 @@
 
 \zxswlbl{[例12]}\quad 如图 98，两圆 $\odot O_{1}$、$\odot O_{2}$ 外切于 $P$。$AB$ 为两圆的一条外公切线。$AC$ 为 $\odot O_{1}$ 的直径。从 $C$ 作 $\odot O_{2}$ 的切线 $CD$，切点为 $D$。求证：$AC=CD$。
 
-\zxswfig{0.3}{tikz/dig_p079_001}{图 98}
+\zxswfig{0.268}{tikz/dig_p079_001}{图 98}
 
 \zxswlbl{分析与思考}\quad 要证 $AC=CD$，图中现在所处的位置，是难以找到这种关系的，必须设法证明 $AC$ 和 $CD$ 分别等于第三个量。由于 $CD$ 是 $\odot O_{2}$ 的切线，必然会想到应用切割线定理去解决。但图中无现成的割线，必须添置辅助线。观察图中 $C$、$P$、$B$ 三点的位置，假如这三点在一条直线上，那么就有 $CD^{2}=CP\cdot CB$，从而只要证明 $AC^{2}=CP\cdot CB$ 就可以了。要证 $C$、$P$、$B$ 三点共线，只要证明 $\angle APC+\angle APB=180^\circ$，由于 $AC$ 是 $\odot O_{1}$ 的直径，显然 $\angle APC=90^\circ$，因此只要再证明 $\angle APB=90^\circ$，也就是证明 $\triangle APB$ 是直角三角形。利用“简单问题”中例 32 的结论可以证得 $\angle APB=90^\circ$。现在再需证明 $AC^{2}=CP\cdot CB$。易知，这个结论在直角 $\triangle ACB$ 中，可由射影定理证得。
 
@@ -221,7 +231,7 @@
 
 从例 1 到例 10，都是多次应用证明“简单问题”的分析、思考方法及添辅助线的方法去解决的。例 11 和例 12，则是通过剖析，分解出一类与“简单问题”完全一样的命题，直接应用“简单问题”的现成结论去证明的。这样，证明过程往往可简化。所以说，解决“简单问题”时采用的思考途径和添线方法是证明复杂问题的基础，并且有些命题的结论也是证明“复杂问题”的理论依据。但是这不是绝对的，有时候复杂问题中的命题的结论却是证明“简单问题”的理论依据。例如，“简单问题”中的例 14“$P$ 是等边三角形 $ABC$ 外接圆 $\overset{\frown}{BC}$ 上的一点，求证 $PA=PB+PC$”（图 99）。我们观察图形，发现 $ABPC$ 是一个圆内接四边形，并且结论是求证对角线 $PA$ 等于两条边 $PB$、$PC$ 的和，使我们立刻会想到“比较复杂问题”中例 7 的 Ptolemy 定理，即“圆内接四边形两组对边乘积的和等于对角线的乘积”。直接应用这条定理，不必添任何辅助线也就可以证出它的结论。我们在 $PA\cdot BC=PC\cdot AB+PB\cdot AC$ 的两边，分别除以等边三角形的边长，就可以直接得到 $PA=PB+PC$ 的结论。
 
-\zxswfig{0.28}{tikz/dig_p080_001}{图 99}
+\zxswfig{0.218}{tikz/dig_p080_001}{图 99}
 
 添辅助线问题，讲到这里也需告一段落了。从上面可以看到，几何证题的知识是非常丰富的，证题的方法是非常灵活的。简单问题与复杂问题的证明思路往往是互相渗透、相辅相成的，一般来说，没有一个标准，一定要把某几个问题划为简单问题，其余的都归结为复杂问题。在这本小册子里，为了便于由浅入深地、比较方便地讲清一些问题证明的思考方法才这样做了。目的是让读者领悟怎样将复杂问题剖析、转化为简单问题去解决的思想方法，从而在这过程中逐渐获得了添辅助线的各种方法。
 
@@ -231,43 +241,43 @@
 
 2. $BE$ 为 $\triangle ABC$ 的中线，从 $A$ 引 $\angle EBC$ 的平分线的垂线，分别交 $BE$、$BC$ 于 $P$、$Q$。求证：$PE=\dfrac{1}{2}QC$。
 
-\zxswfigpair{tikz/dig_p081_002}{（第 2 题图）}{tikz/dig_p081_001}{（第 3 题图）}
+\zxswfigpairw{0.252}{tikz/dig_p081_002}{（第 2 题图）}{0.251}{tikz/dig_p081_001}{（第 3 题图）}
 
 3. 在 $\triangle ABC$ 的边 $AB$、$AC$ 上各取一点 $D$、$E$，使 $BD=CE$，$M$、$N$ 为 $BE$、$CD$ 的中点，延长 $MN$ 交 $AB$、$AC$ 于 $P$、$Q$。求证：$AP=AQ$。
 
 4. 如图，以 $\triangle ABC$ 的边 $AB$、$AC$ 为边作正方形 $ABDE$、$ACFG$，$M$、$N$ 为这两个正方形的对角线的交点，$K$、$H$ 分别为 $EG$、$BC$ 的中点。求证四边形 $HMKN$ 为正方形。
 
-\zxswfigpair{tikz/dig_p081_004}{（第 4 题图）}{tikz/dig_p081_003}{（第 5 题图）}
+\zxswfigpairw{0.307}{tikz/dig_p081_004}{（第 4 题图）}{0.214}{tikz/dig_p081_003}{（第 5 题图）}
 
 5. 如图，延长半径 $OA$ 到 $B$，使 $AB=OA$，过圆上 $T$ 点的切线 $TC$ 与线段 $AB$ 不相交，作 $BC \perp TC$ 于 $C$。求证：$\angle CAO=3\angle ACB$。
 
 6. 圆外一直线 $l$ 与直径 $AB$ 的延长线垂直，垂足为 $C$。过 $C$ 引割线交圆于 $D$、$E$，延长 $AE$、$AD$ 分别交 $l$ 于 $N$、$M$。求证：$MD\cdot CN=CD\cdot NE$。
 
-\zxswfigpair{tikz/dig_p082_002}{（第 6 题图）}{tikz/dig_p082_001}{（第 7 题图）}
+\zxswfigpairw{0.303}{tikz/dig_p082_002}{（第 6 题图）}{0.219}{tikz/dig_p082_001}{（第 7 题图）}
 
 7. 如图，$BC$ 为半圆的直径，$\triangle ABC$ 为正三角形，$D$、$E$ 将半圆三等分。连 $AD$、$AE$ 交 $BC$ 于 $F$、$G$。求证：$F$、$G$ 将 $BC$ 三等分。
 
 8. 在 $\triangle ABC$ 中，$AB>AC$，$AF \perp BC$ 于 $F$，$D$、$E$ 为 $BC$、$AC$ 的中点，过 $D$ 作 $\odot DFE$ 的切线 $DT$，交 $AB$ 于 $T$。求证：$\angle TDB=\angle C-\angle B$。
 
-\zxswfigpair{tikz/dig_p082_004}{（第 8 题图）}{tikz/dig_p082_003}{（第 9 题图）}
+\zxswfigpairw{0.301}{tikz/dig_p082_004}{（第 8 题图）}{0.255}{tikz/dig_p082_003}{（第 9 题图）}
 
 9. 自同心圆 $O$ 外一点 $P$，引外圆切线 $PA$，内圆切线 $PB$、$PC$（$A$、$B$、$C$ 均为切点）。求证：$OA$ 平分 $\angle BAC$。
 
 10. $M$ 为 $\odot O$ 弦 $AB$ 的中点，$C$ 为圆上任意一点。切线 $AD$ 交 $CB$ 的延长线于 $D$，延长 $DM$ 交 $AC$ 于 $E$。求证：$\dfrac{AD^{2}}{BD^{2}}=\dfrac{CE}{AE}$。
 
-\zxswfigpair{tikz/dig_p083_001}{（第 10 题图）}{tikz/dig_p083_002}{（第 11 题图）}
+\zxswfigpairw{0.200}{tikz/dig_p083_001}{（第 10 题图）}{0.235}{tikz/dig_p083_002}{（第 11 题图）}
 
 11. $P$ 为 $\odot O$ 外直线 $l$ 上的一点，从 $P$ 作 $\odot O$ 的两切线 $PA$、$PB$，$A$、$B$ 为切点，作 $OM \perp l$ 于 $M$，$OM$ 交 $AB$ 于 $N$。求证：$OA^{2}=OM\cdot ON$。
 
 12. $P$ 为等边三角形 $ABC$ 内的一点。求证：$PA+PB+PC<2BC$。
 
-\zxswfigpair{tikz/dig_p083_004}{（第 12 题图）}{tikz/dig_p083_003}{（第 13 题图）}
+\zxswfigpairw{0.266}{tikz/dig_p083_004}{（第 12 题图）}{0.288}{tikz/dig_p083_003}{（第 13 题图）}
 
 13. $\triangle ABC$ 的内切圆 $O$ 与 $BC$、$CA$ 分别切于 $D$、$E$。$AO$ 与 $ED$ 的延长线相交于 $G$。求证：$AG \perp BG$。
 
 14. 如图，在 $\odot O$ 的弦 $AB$ 两端的延长线上取 $AC=BD$。从 $C$、$D$ 在 $AB$ 的两侧各作切线 $CE$、$DF$。求证：$EF$ 平分 $AB$。
 
-\zxswfigpair{tikz/dig_p083_005}{（第 14 题图）}{tikz/dig_p083_006}{（第 15 题图）}
+\zxswfigpairw{0.252}{tikz/dig_p083_005}{（第 14 题图）}{0.265}{tikz/dig_p083_006}{（第 15 题图）}
 
 15. $AB$ 是半圆的直径，过 $A$、$B$ 的两弦 $AC$ 和 $BD$ 相交于 $E$。求证：$AB^{2}=AE\cdot AC+BE\cdot BD$。
 
@@ -279,6 +289,6 @@
 
 19. 两圆相交于 $A$、$B$ 两点。$CD$ 是两圆的一条外公切线。求证：$\dfrac{AC}{BC}=\dfrac{AD}{BD}$。
 
-\zxswfigpair{tikz/dig_p084_002}{（第 19 题图）}{tikz/dig_p084_001}{（第 20 题图）}
+\zxswfigpairw{0.255}{tikz/dig_p084_002}{（第 19 题图）}{0.277}{tikz/dig_p084_001}{（第 20 题图）}
 
 20. 互相外切的三圆 $O_{1}$、$O_{2}$、$O_{3}$，切点分别为 $A$、$B$、$C$，连结 $AB$、$AC$ 并延长交 $\odot O_{3}$ 于 $P$、$Q$。求证：$PQ$ 为 $\odot O_{3}$ 的直径。
