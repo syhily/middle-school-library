@@ -1,18 +1,22 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11bp}{13.20bp}\selectfont,inner sep=1pt}]
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.8pt,>=latex,every node/.style={font=\fontsize{12bp}{14.40bp}\selectfont,inner sep=1pt}]
 \begin{pgfinterruptboundingbox}
-\draw[line width=0.9pt] (38.705,25.047) circle (17.9662mm);
-\draw[line width=0.9pt] (14.046,24.53) circle (10.5988mm);
-\draw[line width=0.85pt] (1.771,14.111) -- (58.676,16.792);
-\draw[line width=0.85pt] (1.771,14.111) -- (21.889,31.477) -- (58.676,16.792);
-\draw[line width=0.8pt] (14.046,24.53) -- (38.705,25.047);
-\path[fill=black] (14.046,24.53) circle (0.375mm);
-\path[fill=black] (38.705,25.047) circle (0.122mm);
-\node[anchor=south] at (22.826,35.638) {$X$};
-\node[anchor=north] at (20.404,13.962) {$X'$};
-\node[anchor=east] at (12.711,14.289) {$B$};
-\node[anchor=west] at (53.6,15.367) {$A$};
-\node[anchor=south east] at (12.88,25.431) {$O_2$};
-\node[anchor=south west] at (39.145,27.115) {$O_1$};
+\coordinate (C1) at (38.706,25.046);
+\coordinate (C2) at (14.034,24.608);
+\draw[line width=2.2pt] (C1) ++(153:17.969mm) arc[start angle=153,end angle=492.5,radius=17.969mm];
+\draw[line width=1.6pt,dash pattern=on 2.6mm off 0.7mm] (C1) ++(132.5:17.969mm) arc[start angle=132.5,end angle=153,radius=17.969mm];
+\draw[line width=2.2pt] (C2) ++(75:10.632mm) arc[start angle=75,end angle=385.5,radius=10.632mm];
+\draw[line width=1.6pt,dash pattern=on 1.8mm off 0.75mm] (C2) ++(75:10.632mm) arc[start angle=75,end angle=25.5,radius=10.632mm];
+\draw[line width=1.8pt] (13.199,24.482) -- (39.508,24.809);
+\draw[line width=1.6pt] (5.335,17.975) -- (55.612,18.115);
+\draw[line width=1.9pt] (38.706,25.046) -- (55.275,18.068);
+\draw[line width=1.5pt,dash pattern=on 2.3mm off 0.8mm] (5.681,18.022) -- (21.996,31.654);
+\draw[line width=1.5pt,dash pattern=on 1.8mm off 0.9mm] (21.996,31.654) -- (38.706,25.046);
+\node at (22.000,34.312) {$X$};
+\node at (22.000,15.026) {$X'$};
+\node at (3.462,16.711) {$B$};
+\node at (57.204,17.834) {$A$};
+\node at (11.608,26.261) {$O_2$};
+\node at (40.538,26.354) {$O_1$};
 \end{pgfinterruptboundingbox}
 \path (1.33,5.675) rectangle (58.773,45.408);
 \end{tikzpicture}
