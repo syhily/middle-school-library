@@ -1,10 +1,16 @@
 \begin{tikzpicture}[x=1cm,y=1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,0) -- (4.2,0) -- (2.5,3.5) -- cycle;
-\draw (0,0) -- (3.398,1.651);
-\draw[line width=0.5pt] (3.2,1.554) -- (3.104,1.752) -- (3.302,1.848);
-\node[inner sep=1.2pt] at (-0.2,-0.2) {$A$};
-\node[inner sep=1.2pt] at (4.4,-0.2) {$B$};
-\node[inner sep=1.2pt] at (2.5,3.75) {$D$};
-\node[inner sep=1.2pt] at (3.648,1.701) {$C$};
+\coordinate (A) at (0,0);
+\coordinate (B) at (4.2,0);
+\coordinate (D) at (1.743,3.82);
+\coordinate (C) at ($(D)!0.5!(B)$);
+\draw[line width=0.85pt] (A) -- (B) -- (D) -- cycle;
+\draw[line width=0.55pt] (A) -- (C);
+\coordinate (M1) at ($(C)!0.22cm!(A)$);
+\coordinate (M2) at ($(C)!0.22cm!(D)$);
+\draw[line width=0.55pt] (M1) -- ($(M1)+(M2)-(C)$) -- (M2);
+\node[inner sep=1.2pt] at (-0.18,-0.30) {$A$};
+\node[inner sep=1.2pt] at (4.35,-0.25) {$B$};
+\node[inner sep=1.2pt] at (1.80,4.12) {$D$};
+\node[inner sep=1.2pt] at (3.25,2.06) {$C$};
   \path[use as bounding box] ([xshift=-1.69mm,yshift=-6.08mm]current bounding box.south west) rectangle ([xshift=1.69mm,yshift=6.08mm]current bounding box.north east);
 \end{tikzpicture}

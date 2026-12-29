@@ -1,11 +1,15 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{10.5bp}{12.6bp}\selectfont,inner sep=0.6pt}]
-\draw[line width=0.8pt] (9,34) -- (53,34);
-\draw[dashed] (9,34) -- (31,12);
-\draw[dashed] (53,34) -- (31,12);
-\draw[dashed] (3,12) -- (59,12);
-\node[anchor=center,font=\fontsize{10.5bp}{12.6bp}\selectfont] at (31,35.8) {旧墙};
-\node[anchor=east] at (7.5,34.5) {$M$};
-\node[anchor=west] at (54.5,34.5) {$N$};
-\node[anchor=north] at (31,10) {$P$};
-\node[anchor=west] at (59.8,12) {$l$};
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.8pt] (13.77,34.49) -- (50.18,34.49);
+\draw[dash pattern=on 2.7mm off 1.4mm] (13.77,34.49) -- (31.87,6.84);
+\draw[dash pattern=on 2.7mm off 1.4mm] (50.18,34.49) -- (31.87,6.84);
+\draw[dash pattern=on 2.7mm off 1.4mm] (12.09,6.91) -- (55.22,6.71);
+\node at (28.25,36.43) {旧};
+\node at (35.91,36.32) {墙};
+\node at (11.11,34.44) {$M$};
+\node at (52.33,34.52) {$N$};
+\node at (32.29,4.73) {$P$};
+\node at (57.01,6.49) {$l$};
+\end{pgfinterruptboundingbox}
+\path (7.47,2.141) rectangle (58.473,40.628);
 \end{tikzpicture}

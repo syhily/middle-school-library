@@ -1,26 +1,22 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\coordinate (P0) at (0,0);
-\coordinate (R1) at (1.04,1.90);
-\coordinate (C0) at (2.50,0.65);
-\coordinate (A) at (3.69,1.90);
-\coordinate (B) at (5.52,1.90);
-\coordinate (C) at (4.44,0);
-\coordinate (D) at (7.00,0.65);
-\coordinate (E) at (5.90,0.3711);
-\draw[dashed] (P0) -- (C0) -- (D);
-\draw[dashed] (R1) -- (C0);
-\draw[dashed] (A) -- (D);
-\draw (P0) -- (C) -- (D) -- (B);
-\draw (P0) -- (R1) -- (B);
-\draw (A) -- (C) -- (B);
-\draw (B) -- (E);
-\node[above] at (A) {$A$};
-\node[above] at (B) {$B$};
-\node[above] at (4.60,1.90) {$c$};
-\node[below] at (C) {$C$};
-\node[right] at (D) {$D$};
-\node at (5.45,0.88) {$h$};
-\node[below, inner sep=3pt] at (5.17,0.185) {$2b$};
-  \path[use as bounding box] ([xshift=-2.25mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=2.25mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.5pt,>=Latex,every node/.style={font=\fontsize{11bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (79.738,28.01);
+\draw (1.932,3.542) -- (11.269,23.288);
+\draw (11.269,23.288) -- (39.923,23.288) -- (58.704,23.288);
+\draw (1.932,3.542) -- (48.186,3.756);
+\draw (39.923,23.288) -- (48.186,3.756);
+\draw (48.186,3.756) -- (58.704,23.288);
+\draw (58.704,23.288) -- (75.124,9.981);
+\draw (48.186,3.756) -- (75.124,9.981);
+\draw (58.704,23.288) -- (62.567,7.083);
+\draw[dash pattern=on 8pt off 3.5pt,line width=1.4pt] (11.269,23.288) -- (26.615,10.195);
+\draw[dash pattern=on 8pt off 3.5pt,line width=1.4pt] (1.932,3.542) -- (26.615,10.195);
+\draw[dash pattern=on 8pt off 3.5pt,line width=1.4pt] (26.615,10.195) -- (75.124,9.981);
+\draw[dash pattern=on 8pt off 3.5pt,line width=1.4pt] (39.923,23.288) -- (75.124,9.981);
+\node[anchor=center,inner sep=0.6pt] at (40.352,25.113) {$A$};
+\node[anchor=center,inner sep=0.6pt] at (59.67,25.649) {$B$};
+\node[anchor=center,inner sep=0.6pt] at (49.904,25.327) {$c$};
+\node[anchor=center,inner sep=0.6pt] at (48.186,1.502) {$C$};
+\node[anchor=center,inner sep=0.6pt] at (77.485,9.122) {$D$};
+\node[anchor=center,inner sep=0.6pt] at (56.235,12.449) {$h$};
+\node[anchor=center,inner sep=0.6pt] at (61.065,4.615) {$2b$};
 \end{tikzpicture}

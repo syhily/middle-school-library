@@ -1,59 +1,79 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\begin{scope}[shift={(0,0)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (-2.1,0.4) -- (0.3,0.4) -- (0.3,0);
-\draw[fill=white] (0.3,0) circle (0.08);
-\node[below] at (0.3,-0.1) {$\frac{b}{a}$};
-\node[below] at (0,-1.05) {(1)};
-\end{scope}
-\begin{scope}[shift={(0,-2.15)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (0.3,0) -- (0.3,0.4) -- (2.2,0.4);
-\draw[fill=white] (0.3,0) circle (0.08);
-\node[below] at (0.3,-0.1) {$\frac{b}{a}$};
-\node[below] at (0,-1.05) {(2)};
-\end{scope}
-\begin{scope}[shift={(0,-4.3)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (-0.9,0) -- (-0.9,0.4) -- (0.9,0.4) -- (0.9,0);
-\draw[fill=white] (-0.9,0) circle (0.08);
-\draw[fill=white] (0.9,0) circle (0.08);
-\node[below] at (-0.9,-0.1) {$a$};
-\node[below] at (0.9,-0.1) {$b$};
-\node[below] at (0,-1.05) {(3)};
-\end{scope}
-\begin{scope}[shift={(4.5,0)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (-0.9,0) -- (-0.9,0.4) -- (0.9,0.4) -- (0.9,0);
-\draw[fill=black] (-0.9,0) circle (0.065);
-\draw[fill=black] (0.9,0) circle (0.065);
-\node[below] at (-0.9,-0.1) {$a$};
-\node[below] at (0.9,-0.1) {$b$};
-\node[below] at (0,-1.05) {(4)};
-\end{scope}
-\begin{scope}[shift={(4.5,-2.15)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (-0.9,0) -- (-0.9,0.4) -- (0.9,0.4) -- (0.9,0);
-\draw[fill=black] (-0.9,0) circle (0.065);
-\draw[fill=white] (0.9,0) circle (0.08);
-\node[below] at (-0.9,-0.1) {$a$};
-\node[below] at (0.9,-0.1) {$b$};
-\node[below] at (0,-1.05) {(5)};
-\end{scope}
-\begin{scope}[shift={(4.5,-4.3)},x=0.78cm,y=0.78cm]
-\draw[->] (-2.3,0) -- (2.5,0);
-\node[below] at (2.42,-0.06) {$x$};
-\draw (-0.9,0) -- (-0.9,0.4) -- (0.9,0.4) -- (0.9,0);
-\draw[fill=white] (-0.9,0) circle (0.08);
-\draw[fill=black] (0.9,0) circle (0.065);
-\node[below] at (-0.9,-0.1) {$a$};
-\node[below] at (0.9,-0.1) {$b$};
-\node[below] at (0,-1.05) {(6)};
-\end{scope}
-  \path[use as bounding box] ([xshift=-8.36mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=8.36mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (100.612,59.236);
+\coordinate (p1L) at (1.984,52.787);
+\coordinate (p1R) at (49.115,52.787);
+\draw[->] (p1L) -- (p1R);
+\coordinate (p1Pb) at ($(p1L)!0.497!(p1R)$);
+\draw ($(p1L)+(0,2.778)$) -- ($(p1Pb)+(0,2.778)$);
+\draw (p1Pb) -- ($(p1Pb)+(0,2.778)$);
+\draw[line width=1.8pt] (p1L) -- (p1Pb);
+\draw[fill=white,draw] (p1Pb) circle (0.546mm);
+\node[anchor=center] at (25.401,49.016) {$\frac{b}{a}$};
+\node[anchor=center] at (24.806,44.849) {$(1)$};
+\coordinate (p2L) at (2.58,31.95);
+\coordinate (p2R) at (48.917,31.95);
+\draw[->] (p2L) -- (p2R);
+\coordinate (p2Pb) at ($(p2L)!0.49!(p2R)$);
+\draw ($(p2Pb)+(0,2.58)$) -- ($(p2R)+(0,2.58)$);
+\draw (p2Pb) -- ($(p2Pb)+(0,2.58)$);
+\draw[line width=1.8pt] (p2Pb) -- (p2R);
+\draw[fill=white,draw] (p2Pb) circle (0.546mm);
+\node[anchor=center] at (25.302,28.179) {$\frac{b}{a}$};
+\node[anchor=center] at (24.806,25.004) {$(2)$};
+\coordinate (p3L) at (1.984,10.815);
+\coordinate (p3R) at (49.115,10.815);
+\draw[->] (p3L) -- (p3R);
+\coordinate (p3Pa) at ($(p3L)!0.322!(p3R)$);
+\coordinate (p3Pb) at ($(p3L)!0.669!(p3R)$);
+\draw ($(p3Pa)+(0,2.58)$) -- ($(p3Pb)+(0,2.58)$);
+\draw (p3Pa) -- ($(p3Pa)+(0,2.58)$);
+\draw (p3Pb) -- ($(p3Pb)+(0,2.58)$);
+\draw[line width=1.8pt] (p3Pa) -- (p3Pb);
+\draw[fill=white,draw] (p3Pa) circle (0.546mm);
+\draw[fill=white,draw] (p3Pb) circle (0.546mm);
+\node[anchor=center] at (17.265,8.037) {$a$};
+\node[anchor=center] at (33.637,8.037) {$b$};
+\node[anchor=center] at (24.806,3.87) {$(3)$};
+\coordinate (p4L) at (52.985,52.291);
+\coordinate (p4R) at (100.116,52.291);
+\draw[->] (p4L) -- (p4R);
+\coordinate (p4Pa) at ($(p4L)!0.297!(p4R)$);
+\coordinate (p4Pb) at ($(p4L)!0.644!(p4R)$);
+\draw ($(p4Pa)+(0,2.977)$) -- ($(p4Pb)+(0,2.977)$);
+\draw (p4Pa) -- ($(p4Pa)+(0,2.977)$);
+\draw (p4Pb) -- ($(p4Pb)+(0,2.977)$);
+\draw[line width=1.8pt] (p4Pa) -- (p4Pb);
+\draw[fill=black,draw] (p4Pa) circle (0.546mm);
+\draw[fill=black,draw] (p4Pb) circle (0.546mm);
+\node[anchor=center] at (67.075,49.512) {$a$};
+\node[anchor=center] at (83.447,49.512) {$b$};
+\node[anchor=center] at (75.41,44.551) {$(4)$};
+\coordinate (p5L) at (53.58,31.751);
+\coordinate (p5R) at (99.322,31.751);
+\draw[->] (p5L) -- (p5R);
+\coordinate (p5Pa) at ($(p5L)!0.275!(p5R)$);
+\coordinate (p5Pb) at ($(p5L)!0.659!(p5R)$);
+\draw ($(p5Pa)+(0,2.778)$) -- ($(p5Pb)+(0,2.778)$);
+\draw (p5Pa) -- ($(p5Pa)+(0,2.778)$);
+\draw (p5Pb) -- ($(p5Pb)+(0,2.778)$);
+\draw[line width=1.8pt] (p5Pa) -- (p5Pb);
+\draw[fill=black,draw] (p5Pa) circle (0.546mm);
+\draw[fill=white,draw] (p5Pb) circle (0.546mm);
+\node[anchor=center] at (66.281,28.973) {$a$};
+\node[anchor=center] at (83.844,28.973) {$b$};
+\node[anchor=center] at (75.41,24.012) {$(5)$};
+\coordinate (p6L) at (52.985,10.915);
+\coordinate (p6R) at (100.116,10.915);
+\draw[->] (p6L) -- (p6R);
+\coordinate (p6Pa) at ($(p6L)!0.293!(p6R)$);
+\coordinate (p6Pb) at ($(p6L)!0.644!(p6R)$);
+\draw ($(p6Pa)+(0,2.481)$) -- ($(p6Pb)+(0,2.481)$);
+\draw (p6Pa) -- ($(p6Pa)+(0,2.481)$);
+\draw (p6Pb) -- ($(p6Pb)+(0,2.481)$);
+\draw[line width=1.8pt] (p6Pa) -- (p6Pb);
+\draw[fill=white,draw] (p6Pa) circle (0.546mm);
+\draw[fill=black,draw] (p6Pb) circle (0.546mm);
+\node[anchor=center] at (66.876,8.136) {$a$};
+\node[anchor=center] at (83.447,8.136) {$b$};
+\node[anchor=center] at (75.41,3.87) {$(6)$};
 \end{tikzpicture}

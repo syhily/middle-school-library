@@ -1,9 +1,11 @@
-\begin{tikzpicture}[x=1.0cm,y=1.0cm,line width=0.9pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,0) rectangle (4.4,2.4);
-\draw[dash pattern=on 5pt off 2.5pt on 1pt off 2.5pt] (-0.73,0.563) -- (3.638,2.918);
-\node[inner sep=1.2pt] at (-0.17,2.61) {$C$};
-\node[inner sep=1.2pt] at (1.20,2.60) {$a$};
-\node[inner sep=1.2pt] at (-0.26,1.46) {$b$};
-\node[inner sep=1.2pt] at (1.43,1.49) {$c$};
-  \path[use as bounding box] ([xshift=-1.46mm,yshift=-3.49mm]current bounding box.south west) rectangle ([xshift=1.46mm,yshift=3.49mm]current bounding box.north east);
+\begin{tikzpicture}[x=1cm,y=1cm,line width=0.9pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{pgfinterruptboundingbox}
+\draw (0,0) rectangle (6.520,3.920);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-1.240,1.040) -- (5.520,5.000);
+\node[inner sep=1.2pt] at (-0.120,4.520) {$C$};
+\node[inner sep=1.2pt] at (1.640,4.360) {$a$};
+\node[inner sep=1.2pt] at (-0.560,2.560) {$b$};
+\node[inner sep=1.2pt] at (2.080,2.560) {$c$};
+\end{pgfinterruptboundingbox}
+\path (-1.300,-0.100) rectangle (6.600,4.950);
 \end{tikzpicture}

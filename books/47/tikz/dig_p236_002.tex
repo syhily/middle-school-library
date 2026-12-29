@@ -1,16 +1,17 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{9}{10.5}\selectfont},line width=0.9pt,every node/.style={font=\fontsize{9.5}{11.5}\selectfont}]
-\draw (0,0) -- (1,1.732);
-\draw (2,3.464) -- (1.66,2.875);
-\draw (2,3.464) -- (4,0);
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=0.8pt,every node/.style={font=\fontsize{9.5}{11.5}\selectfont}]
+\draw (0,0) -- (2,3.464);
+\draw (0,0) -- (2.934,1.830);
+\draw (2.934,1.830) -- (4,0);
 \draw (0,0) -- (4,0);
-\draw (0,0) -- (3,1.732);
-\draw[dashed] (-1,1.732) -- (3,1.732);
-\draw[dashed] (-1,1.732) -- (0,0);
-\draw[dashed] (1,1.732) -- (4,0);
-\draw[line width=0.65pt] (0.85,0) arc (0:30:0.85);
-\draw[line width=0.65pt] (0.736,0.425) arc (30:60:0.85);
-\draw[line width=0.65pt] (3.264,0.425) arc (150:180:0.85);
-\draw[line width=0.65pt] (3.575,0.736) arc (120:150:0.85);
+\draw (2,3.464) -- (4,0);
+\draw[dashed] (-1.142,1.954) -- (2.934,1.830);
+\draw[dashed] (-1.142,1.954) -- (0,0);
+\draw[dashed] (0.890,1.522) -- (4,0);
+\draw[line width=0.65pt] (0.85,0) arc (0:32:0.85);
+\draw[line width=0.65pt] (0.720,0.450) arc (32:60:0.85);
+\draw[line width=0.65pt] (3.572,0.735) arc (120.2:153.9:0.85);
+\draw[line width=0.65pt] (3.237,0.374) arc (153.9:180:0.85);
+\draw[line width=0.55pt] (0.729,1.246) arc (239.7:333.9:0.32);
 \node at (1.275,0.342) {$\alpha$};
 \node at (1.004,1.004) {$\alpha$};
 \node at (2.744,0.336) {$\beta$};
@@ -18,8 +19,8 @@
 \node[anchor=south] at (2,3.584) {$A$};
 \node[anchor=north] at (0.08,-0.12) {$B(E)$};
 \node[anchor=north west] at (4.06,-0.12) {$C$};
-\node[anchor=south] at (-1.05,1.992) {$F(B)$};
-\node[anchor=west] at (3.14,1.792) {$D(C)$};
-\node at (0.72,1.432) {$E$};
+\node[anchor=south] at (-1.20,2.02) {$F(B)$};
+\node[anchor=west] at (3.02,1.85) {$D(C)$};
+\node at (0.70,1.56) {$E$};
   \path[use as bounding box] ([xshift=-2.31mm,yshift=-6.51mm]current bounding box.south west) rectangle ([xshift=2.31mm,yshift=6.51mm]current bounding box.north east);
 \end{tikzpicture}

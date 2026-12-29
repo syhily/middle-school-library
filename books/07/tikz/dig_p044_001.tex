@@ -1,24 +1,27 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11bp}{13.20bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.85pt] (2,22) -- (54,22);
-\draw[line width=0.95pt] (28,22) ellipse (25mm and 20mm);
-\draw[line width=0.95pt] (8,49.107) -- (54,35.713);
-\draw[line width=0.8pt] (13,22) -- (22,45.031);
-\draw[line width=0.8pt] (22,45.031) -- (43,22);
-\draw[line width=0.8pt] (13,22) -- (36.551,40.794);
-\draw[line width=0.8pt] (36.551,40.794) -- (43,22);
-\draw[dashed,line width=0.8pt] (20.451,41.066) -- (43,22);
-\draw[line width=0.6pt] (32.71,41.912) arc[start angle=163.766,end angle=218.591,radius=4mm];
-\draw[line width=0.6pt] (37.849,37.01) arc[start angle=288.941,end angle=343.766,radius=4mm];
-\node at (29.88,39.476) {$\alpha$};
-\node at (41.471,36.1) {$\beta$};
-\path[fill=black] (13,22) circle (0.45mm);
-\path[fill=black] (43,22) circle (0.45mm);
-\node[anchor=east] at (7.4,49.107) {$M$};
-\node[anchor=west] at (54.6,35.713) {$N$};
-\node[anchor=south west] at (22.5,46.031) {$P'$};
-\node[anchor=south east] at (19.851,41.566) {$L$};
-\node[anchor=south west] at (36.951,41.694) {$P$};
-\node[anchor=north] at (13,20.2) {$F_1$};
-\node[anchor=north] at (43,20.2) {$F_2$};
-  \path[use as bounding box] ([xshift=-7.68mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=7.68mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.05pt,>=latex,every node/.style={font=\fontsize{12bp}{14.40bp}\selectfont,inner sep=1pt}]
+\begin{pgfinterruptboundingbox}
+\coordinate (P) at (41.057,35.481);
+\draw[line width=1.3pt] (-2.465,21.919) -- (59.429,21.976);
+\draw[line width=1.6pt] (28.279,21.901) ellipse (29.114mm and 15.270mm);
+\draw[line width=1.3pt] (4.945,45.013) -- (56.264,32.014);
+\draw[line width=1.05pt] (11.217,21.967) -- (41.057,35.481);
+\draw[line width=1.05pt] (41.057,35.481) -- (46.073,22.040);
+\draw[line width=1.05pt] (18.659,41.565) -- (46.073,22.040);
+\draw[line width=1.05pt] (11.217,21.967) -- (18.659,41.565);
+\draw[line width=1.1pt,dash pattern=on 3.0mm off 0.9mm] (16.488,35.857) -- (46.073,22.040);
+\draw[line width=0.9pt] ($(P)+(173.00:4.581mm)$) arc[start angle=173.00,end angle=204.36,radius=4.581mm];
+\draw[line width=0.9pt] ($(P)+(-12.84:4.886mm)$) arc[start angle=-12.84,end angle=-69.54,radius=4.886mm];
+\path[fill=black] (11.217,21.967) circle (0.81mm);
+\path[fill=black] (46.073,22.040) circle (0.81mm);
+\node at (2.909,45.495) {$M$};
+\node at (58.148,31.752) {$N$};
+\node at (20.572,44.137) {$P'$};
+\node at (14.979,37.719) {$L$};
+\node at (42.668,38.406) {$P$};
+\node at (11.638,18.628) {$F_1$};
+\node at (46.656,19.017) {$F_2$};
+\node at (34.782,35.141) {$\alpha$};
+\node at (45.474,31.283) {$\beta$};
+\end{pgfinterruptboundingbox}
+\path (-3.484,6.122) rectangle (61.122,49.534);
 \end{tikzpicture}

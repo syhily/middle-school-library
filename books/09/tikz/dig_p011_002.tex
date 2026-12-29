@@ -1,16 +1,22 @@
 \begin{tikzpicture}[x=1cm,y=1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,0) -- (2.5,0) -- (4,2.5) -- cycle;
-\draw (2.5,0) -- (4,0);
-\draw[dashed] (4,2.5) -- (4,0);
-\draw[line width=0.5pt] (4,0.2) -- (3.8,0.2) -- (3.8,0);
-\node[inner sep=1.2pt] at (-0.2,-0.2) {$A$};
-\node[inner sep=1.2pt] at (2.5,-0.25) {$B$};
-\node[inner sep=1.2pt] at (4.05,2.74) {$C$};
-\node[inner sep=1.2pt] at (4.12,-0.22) {$D$};
-\node[inner sep=1.2pt] at (1.65,1.55) {$b$};
-\node[inner sep=1.2pt] at (2.86,1.32) {$a$};
-\node[inner sep=1.2pt] at (4.3,1.2) {$h_c$};
-\node[inner sep=1.2pt] at (1.2,-0.32) {$c$};
-\node[inner sep=1.2pt] at (3.25,-0.3) {$q$};
+\coordinate (A) at (0,0);
+\coordinate (B) at (2.30,0);
+\coordinate (C) at (3.45,1.70);
+\coordinate (D) at (3.45,0);
+\draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
+\draw[dashed,line width=0.55pt] (B) -- (D);
+\draw[dashed,line width=0.55pt] (C) -- (D);
+\coordinate (M1) at ($(D)!0.20cm!(C)$);
+\coordinate (M2) at ($(D)!0.20cm!(B)$);
+\draw[line width=0.5pt] (M1) -- ($(M1)+(M2)-(D)$) -- (M2);
+\node[inner sep=1.2pt] at (-0.15,-0.32) {$A$};
+\node[inner sep=1.2pt] at (2.32,-0.32) {$B$};
+\node[inner sep=1.2pt] at (3.45,1.98) {$C$};
+\node[inner sep=1.2pt] at (3.42,-0.32) {$D$};
+\node[inner sep=1.2pt] at (1.52,1.00) {$b$};
+\node[inner sep=1.2pt] at (2.48,0.78) {$a$};
+\node[inner sep=1.2pt] at (3.74,0.90) {$h_c$};
+\node[inner sep=1.2pt] at (1.20,-0.33) {$c$};
+\node[inner sep=1.2pt] at (2.95,-0.33) {$q$};
   \path[use as bounding box] ([xshift=-1.31mm,yshift=-0.39mm]current bounding box.south west) rectangle ([xshift=1.31mm,yshift=0.39mm]current bounding box.north east);
 \end{tikzpicture}

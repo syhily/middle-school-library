@@ -1,11 +1,19 @@
 \begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=0.78pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
+\coordinate (O) at (0,0);
+\coordinate (D) at (1.35,0);
+\coordinate (D1) at (-1.35,0);
+\coordinate (C) at (60:1.35);
+\coordinate (B) at (60:2.093);
+\coordinate (E) at (160:1.35);
+\coordinate (F) at ($(E)+(200:1.35)$);
+\coordinate (S) at (20:3.307);
 \draw[line width=0.82pt] (-3.578,0.000) -- (3.578,0.000);
-\draw[line width=0.85pt] (1.350,0.000) arc[start angle=0,end angle=180,radius=1.350cm];
-\draw[line width=0.85pt] (0.000,0.000) -- (1.046,1.812);
-\draw[line width=0.82pt] (-2.537,0.000) -- (0.675,1.169);
-\draw[line width=0.82pt] (0.000,0.000) -- (3.108,1.131);
-\draw[dashed,line width=0.65pt] (0.000,0.000) -- (-1.269,0.462);
-\fill (0.000,0.000) circle[radius=0.030cm];
+\draw[line width=0.85pt] (D) arc[start angle=0, end angle=180, radius=1.35];
+\draw[line width=0.85pt] (O) -- (B);
+\draw[line width=0.82pt] (F) -- (C);
+\draw[line width=0.82pt] (O) -- (S);
+\draw[dashed,line width=0.65pt] (O) -- (E);
+\fill (O) circle[radius=0.030cm];
 \node[anchor=north] at (0.027,-0.270) {$O$};
 \node[anchor=north west] at (3.618,-0.081) {$A$};
 \node[anchor=north] at (1.350,-0.176) {$D$};

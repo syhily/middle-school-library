@@ -1,15 +1,15 @@
-\begin{tikzpicture}[x=0.78cm,y=0.78cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,0) -- (4,0) -- (4,4) -- (0,4) -- cycle;
-\draw (0,2.8) -- (2.8,4) -- (4,1.2) -- (1.2,0) -- cycle;
-\draw (0,0) -- (2.8,4);
-\draw (0,2.8) -- (2.8,2.8);
-\draw (2.8,2.8) -- (2.8,4);
-\draw[dashed] (4,1.2) -- (2.8,0);
-\draw[dashed] (4,2.2) -- (5.2,2.2);
-\draw[dashed] (5.2,0.2) -- (5.2,2.2);
-\draw[dashed] (4,0.2) -- (5.2,0.2);
-\draw[dashed] (1.2,0) -- (1.2,2.8);
-\draw (0,2.8) -- (2.8,0);
-\draw[dashed] (2.8,0) -- (4,1.2);
-  \path[use as bounding box] ([xshift=-2.20mm,yshift=-7.81mm]current bounding box.south west) rectangle ([xshift=2.20mm,yshift=7.81mm]current bounding box.north east);
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.75pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{pgfinterruptboundingbox}
+\coordinate (TL) at (0.000,4.000);
+\coordinate (TR) at (4.000,4.000);
+\coordinate (BR) at (4.000,0.000);
+\coordinate (BL) at (0.000,0.000);
+\coordinate (L) at (0.000,2.040);
+\coordinate (B2) at (1.760,-1.840);
+\draw[line width=0.85pt] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
+\draw[line width=0.85pt] (L) -- (TR) -- (BR) -- (B2) -- cycle;
+\draw[line width=0.5pt,dashed] (B2) -- (1.760,0.000);
+\draw[line width=0.5pt,dashed] (BR) -- (5.710,0.040) -- (5.710,1.840) -- (4.000,1.840);
+\end{pgfinterruptboundingbox}
+\path (-0.420,-2.220) rectangle (6.080,4.300);
 \end{tikzpicture}

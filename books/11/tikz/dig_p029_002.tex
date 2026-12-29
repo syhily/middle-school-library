@@ -1,17 +1,22 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[->] (-2.8,0) -- (3.3,0);
-\node[below] at (3.22,-0.04) {$x$};
-\node[below] at (-1.05,-0.12) {$-\frac{1}{2}$};
-\draw (-0.38,0.07) -- (-0.38,-0.07);
-\node[below] at (-0.38,-0.12) {$0$};
-\draw (0.95,0.07) -- (0.95,-0.07);
-\node[below] at (0.95,-0.12) {$1$};
-\draw (-2.8,0) -- (-2.8,0.80) -- (0.95,0.80);
-\draw (0.95,0.80) -- (0.95,0);
-\draw (-1.05,0) -- (-1.05,0.42) -- (3.3,0.42);
-\draw[line width=1.5pt] (-1.05,0) -- (0.95,0);
-\draw[fill=black] (-1.05,0) circle (0.06);
-\draw[fill=white] (0.95,0) circle (0.07);
-  \path[use as bounding box] ([xshift=-1.28mm,yshift=-1.49mm]current bounding box.south west) rectangle ([xshift=1.28mm,yshift=1.49mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (64.833,18.468);
+\coordinate (L) at (1.555,9.331);
+\coordinate (R) at (63.861,9.331);
+\coordinate (P0) at ($(L)!0.443!(R)$);
+\coordinate (Pm) at ($(L)!0.387!(R)$);
+\coordinate (P1) at ($(L)!0.554!(R)$);
+\coordinate (Bend) at ($(L)!0.944!(R)$);
+\draw[->] (L) -- (R);
+\draw ($(L)+(0,7.29)$) -- ($(P1)+(0,7.29)$);
+\draw ($(Pm)+(0,3.402)$) -- ($(Bend)+(0,3.402)$);
+\draw (P1) -- ($(P1)+(0,7.29)$);
+\draw (Pm) -- ($(Pm)+(0,3.402)$);
+\draw[line width=1.8pt] (Pm) -- (P1);
+\draw[fill=black,draw] (Pm) circle (0.535mm);
+\draw[fill=white,draw] (P1) circle (0.535mm);
+\draw (29.16,10.401) -- (29.16,8.262);
+\node[anchor=center] at (24.3,4.374) {$-\dfrac{1}{2}$};
+\node[anchor=center] at (29.16,6.027) {$0$};
+\node[anchor=center] at (35.965,5.735) {$1$};
+\node[anchor=center] at (62.403,6.221) {$X$};
 \end{tikzpicture}

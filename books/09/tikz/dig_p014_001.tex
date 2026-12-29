@@ -1,16 +1,22 @@
 \begin{tikzpicture}[x=0.88cm,y=0.88cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
-\draw (-2.4,0) -- (0,2.1) -- (2.4,0) -- cycle;
-\draw (-2.4,0) -- (0,-2.1) -- (2.4,0) -- cycle;
-\draw (0,2.1) -- (0,-2.1);
-\draw (-2.4,0) -- (2.4,0);
-\draw (0,0.44) arc (90:180:0.44);
-\draw (-0.4,0) arc (180:270:0.4);
-\node[inner sep=1.2pt] at (-0.46,0.46) {$\alpha$};
-\node[inner sep=1.2pt] at (-0.44,-0.44) {$\beta$};
-\node[inner sep=1.2pt] at (0.25,-0.27) {$O$};
-\node[inner sep=1.2pt] at (-2.65,0) {$A$};
-\node[inner sep=1.2pt] at (2.65,0) {$B$};
-\node[inner sep=1.2pt] at (0,2.35) {$M$};
-\node[inner sep=1.2pt] at (0,-2.38) {$D$};
-  \path[use as bounding box] ([xshift=-1.16mm,yshift=-0.49mm]current bounding box.south west) rectangle ([xshift=1.16mm,yshift=0.49mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-2.950,0);
+\coordinate (B) at (1.760,0);
+\coordinate (M) at (0,2.250);
+\coordinate (D) at (0,-1.450);
+\draw[line width=0.55pt] (A) -- (M) -- (B) -- (D) -- cycle;
+\draw[line width=0.95pt] (A) -- (B);
+\draw[line width=1.0pt] (M) -- (D);
+\draw[line width=0.5pt] (0,0.35) arc (90:180:0.35);
+\draw[line width=0.5pt] (-0.38,0) arc (180:270:0.38);
+\node[inner sep=1.2pt] at (-0.61,0.41) {$\alpha$};
+\node[inner sep=1.2pt] at (-0.48,-0.44) {$\beta$};
+\node[inner sep=1.2pt] at (0.29,-0.28) {$O$};
+\node[inner sep=1.2pt] at (-3.22,-0.16) {$A$};
+\node[inner sep=1.2pt] at (2.00,-0.16) {$B$};
+\node[inner sep=1.2pt] at (0,2.65) {$M$};
+\node[inner sep=1.2pt] at (0,-1.66) {$D$};
+\end{pgfinterruptboundingbox}
+\path (-3.617,-2.080) rectangle (2.293,3.021);
 \end{tikzpicture}

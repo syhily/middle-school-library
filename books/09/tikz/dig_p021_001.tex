@@ -1,12 +1,16 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (-2.1,0.5) -- (0,3.4) -- (1.9,0.5) -- (0.2,-1.4) -- cycle;
-\draw (-2.1,0.5) -- (0.2,-1.4);
-\draw (0.2,-1.4) -- (1.9,0.5);
-\draw (0,3.4) -- (0.2,-1.4);
-\draw[dashed] (-2.1,0.5) -- (1.9,0.5);
-\node[inner sep=1.2pt] at (0,3.65) {$D$};
-\node[inner sep=1.2pt] at (-2.35,0.5) {$A$};
-\node[inner sep=1.2pt] at (2.15,0.5) {$C$};
-\node[inner sep=1.2pt] at (0.25,-1.65) {$B$};
-  \path[use as bounding box] ([xshift=-0.93mm,yshift=-1.79mm]current bounding box.south west) rectangle ([xshift=0.93mm,yshift=1.79mm]current bounding box.north east);
+\begin{tikzpicture}[x=1cm,y=1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (0.000,0.000);
+\coordinate (C) at (5.633,0.253);
+\coordinate (D) at (2.467,4.300);
+\coordinate (B) at (3.867,-2.100);
+\draw[line width=0.9pt] (D) -- (A) -- (B) -- (C) -- (D);
+\draw[line width=0.9pt] (D) -- (B);
+\draw[line width=0.6pt,dashed] (A) -- (C);
+\node[inner sep=1.2pt] at (2.433,4.800) {$D$};
+\node[inner sep=1.2pt] at (-0.300,-0.200) {$A$};
+\node[inner sep=1.2pt] at (5.870,0.070) {$C$};
+\node[inner sep=1.2pt] at (4.000,-2.530) {$B$};
+\end{pgfinterruptboundingbox}
+\path (-0.520,-2.820) rectangle (6.250,5.020);
 \end{tikzpicture}

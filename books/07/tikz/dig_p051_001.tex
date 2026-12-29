@@ -1,12 +1,20 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11.5bp}{13.80bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.95pt] (4,6) -- (57,6) -- (37,46) -- cycle;
-\draw[dashed,line width=0.8pt] (24.295,30.6) -- (45.5,29) -- (33.5,6) -- cycle;
-\draw[line width=0.95pt] (25.464,32.017) -- (46.4,27.2) -- (37,6) -- cycle;
-\node[anchor=east] at (24.064,32.617) {$Q$};
-\node[anchor=west] at (47.8,27.4) {$P$};
-\node[anchor=north] at (37,4.2) {$R$};
-\node[anchor=east] at (2.5,5.5) {$A$};
-\node[anchor=west] at (58.5,5.5) {$B$};
-\node[anchor=south] at (37,47.6) {$C$};
-  \path[use as bounding box] ([xshift=-1.16mm,yshift=-0.57mm]current bounding box.south west) rectangle ([xshift=1.16mm,yshift=0.57mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=2.0pt,>=latex,every node/.style={font=\fontsize{13bp}{15.60bp}\selectfont,inner sep=1pt}]
+\begin{pgfinterruptboundingbox}
+\draw (0.998,5.881) -- (57.345,5.515);
+\draw (0.998,5.881) -- (37.872,45.266);
+\draw (37.872,45.266) -- (57.345,5.515);
+\draw (27.730,34.440) -- (45.864,28.956);
+\draw (27.730,34.440) -- (37.281,5.645);
+\draw (45.864,28.956) -- (37.281,5.645);
+\draw[line width=1.2pt,dash pattern=on 3.0mm off 0.85mm] (29.516,36.345) -- (44.719,31.270);
+\draw[line width=1.2pt,dash pattern=on 3.0mm off 0.85mm] (25.768,32.380) -- (35.232,6.263);
+\draw[line width=1.2pt,dash pattern=on 3.0mm off 0.85mm] (44.719,31.270) -- (35.232,6.263);
+\node at (-1.128,6.389) {$A$};
+\node at (59.472,5.701) {$B$};
+\node at (38.115,47.139) {$C$};
+\node at (25.549,36.347) {$Q$};
+\node at (49.125,29.505) {$P$};
+\node at (37.545,3.066) {$R$};
+\end{pgfinterruptboundingbox}
+\path (-4.665,-0.114) rectangle (62.001,51.786);
 \end{tikzpicture}

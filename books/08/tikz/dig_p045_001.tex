@@ -1,12 +1,19 @@
 \begin{tikzpicture}[line cap=round, line join=round, >=Stealth, line width=0.8pt, every node/.style={inner sep=1pt}]
-\draw[line width=0.85pt] (0,0) circle (1.5cm);
-\draw[line width=0.85pt] (0,0) -- (0.8989,1.7642);
-\draw[line width=0.85pt] (0,0) -- (3.3507,0);
-\draw[line width=0.85pt] (0,0) -- (1.8485,0.7096);
+\coordinate (O) at (0,0);
+\coordinate (A) at (63:1.98);
+\coordinate (B) at (3.3507,0);
+\coordinate (C) at (243:1.5);
+\coordinate (D) at (-21:1.5);
+\coordinate (Dp) at (intersection of C--D and O--B);
+\coordinate (S) at (21:1.98);
+\draw[line width=0.85pt] (O) circle (1.5cm);
+\draw[line width=0.85pt] (O) -- (A);
+\draw[line width=0.85pt] (O) -- (B);
+\draw[line width=0.85pt] (O) -- (S);
+\draw[dashed, line width=0.8pt] (O) -- (C);
+\draw[dashed, line width=0.8pt] (C) -- (Dp);
+\draw[dashed, line width=0.8pt] (O) -- (D);
 \node[font=\fontsize{10.5}{12.5}\selectfont, above=2pt] at (1.5369,0.7496) {$S$};
-\draw[dashed, line width=0.8pt] (0,0) -- (-0.681,-1.3365);
-\draw[dashed, line width=0.8pt] (-0.681,-1.3365) -- (2.8003,0);
-\draw[dashed, line width=0.8pt] (0,0) -- (1.4004,-0.5376);
 \node[font=\fontsize{10.5}{12.5}\selectfont, left=4pt] at (0,0) {$O$};
 \node[font=\fontsize{10.5}{12.5}\selectfont, above right] at (0.8989,1.7642) {$A$};
 \node[font=\fontsize{10.5}{12.5}\selectfont, above=3pt] at (2.8007,0.04) {$D'$};

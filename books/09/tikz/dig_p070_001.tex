@@ -1,22 +1,22 @@
 \begin{tikzpicture}[x=0.92cm,y=0.92cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,3.2) -- (-2.2,0.1);
-\draw (-2.2,0.1) -- (0.2,-1.55);
-\draw (0.2,-1.55) -- (0,3.2);
-\draw (0,3.2) -- (2,0.65);
-\draw (2,0.65) -- (0.2,-1.55);
-\draw[dashed] (-2.2,0.1) -- (2,0.65);
-\draw[dashed] (0,3.2) -- (0,-0.2667);
-\draw[dashed] (-2.2,0.1) -- (0,-0.2667);
-\draw[dashed] (0.2,-1.55) -- (0,-0.2667);
-\draw (0,-0.2667) -- (1.1,-0.45);
-\draw (0,3.2) -- (1.1,-0.45);
+\begin{pgfinterruptboundingbox}
+\draw (0.271,3.466) -- (-2.265,0.004);
+\draw (-2.265,0.004) -- (0.364,-1.473);
+\draw[line width=0.85pt] (0.364,-1.473) -- (0.271,3.466);
+\draw (0.271,3.466) -- (1.891,0.68);
+\draw (1.891,0.68) -- (0.364,-1.473);
+\draw[dashed] (-2.265,0.004) -- (1.891,0.68);
+\draw[dashed] (-2.265,0.004) -- (0.338,-0.118);
+\draw[dashed] (0.338,-0.118) -- (0.967,-0.36);
+\draw (0.271,3.466) -- (0.967,-0.36);
 \draw ({1.1+0.45*cos(106.77)},{-0.45+0.45*sin(106.77)}) arc (106.77:170.54:0.45);
-\node[inner sep=1.5pt,fill=white] at (0.59,0.02) {$\varphi$};
+\node[inner sep=1.5pt,fill=white] at (0.705,0.119) {$\varphi$};
 \node[inner sep=1.5pt,fill=white] at (0,3.46) {$D$};
-\node[inner sep=1.5pt,fill=white] at (-2.45,0.1) {$G$};
-\node[inner sep=1.5pt,fill=white] at (0.2,-1.83) {$H$};
-\node[inner sep=1.5pt,fill=white] at (2.25,0.65) {$C$};
-\node[inner sep=1.2pt, fill=white] at (-0.18,-0.38) {$E$};
+\node[inner sep=1.5pt,fill=white] at (-2.425,0.044) {$G$};
+\node[inner sep=1.5pt,fill=white] at (0.2,-1.876) {$H$};
+\node[inner sep=1.5pt,fill=white] at (2.227,0.488) {$C$};
+\node[inner sep=1.2pt, fill=white] at (0.00,-0.40) {$E$};
 \node[inner sep=1.5pt,fill=white] at (1.28,-0.48) {$F$};
-  \path[use as bounding box] ([xshift=-1.96mm,yshift=-2.14mm]current bounding box.south west) rectangle ([xshift=1.96mm,yshift=2.14mm]current bounding box.north east);
+\end{pgfinterruptboundingbox}
+\path (-3.011,-2.715) rectangle (2.466,4.563);
 \end{tikzpicture}

@@ -1,18 +1,29 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[->] (-3.9,0) -- (4.2,0);
-\node[below] at (4.1,-0.05) {$x$};
-\node[below] at (-2.6,-0.12) {$\frac{3-\sqrt{5}}{2}$};
-\node[below] at (-0.9,-0.12) {$2$};
-\node[below] at (0.95,-0.12) {$\frac{3+\sqrt{5}}{2}$};
-\node[below] at (2.1,-0.12) {$3$};
-\draw (-3.5,0.85) -- (2.1,0.85) -- (2.1,0);
-\draw (-0.9,0) -- (-0.9,0.5) -- (3.6,0.5);
-\draw (-2.6,0) -- (-2.6,0.25) -- (1.0,0.25) -- (1.0,0);
-\draw[line width=1.6pt] (-0.9,0) -- (1.0,0);
-\draw[fill=white] (-2.6,0) circle (0.065);
-\draw[fill=black] (-0.9,0) circle (0.06);
-\draw[fill=white] (1.0,0) circle (0.065);
-\draw[fill=white] (2.1,0) circle (0.065);
-  \path[use as bounding box] ([xshift=-1.17mm,yshift=-0.20mm]current bounding box.south west) rectangle ([xshift=1.17mm,yshift=0.20mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (84.416,17.298);
+\coordinate (L) at (0.577,7.265);
+\coordinate (R) at (82.11,7.265);
+\coordinate (Pf) at ($(L)!0.321!(R)$);
+\coordinate (P2) at ($(L)!0.475!(R)$);
+\coordinate (Pg) at ($(L)!0.636!(R)$);
+\coordinate (P3) at ($(L)!0.727!(R)$);
+\coordinate (Bend2) at ($(L)!0.942!(R)$);
+\coordinate (BendT) at ($(L)!0.113!(R)$);
+\draw[->] (L) -- (R);
+\draw ($(BendT)+(0,7.265)$) -- ($(P3)+(0,7.265)$);
+\draw ($(P2)+(0,4.844)$) -- ($(Bend2)+(0,4.844)$);
+\draw ($(Pf)+(0,2.537)$) -- ($(Pg)+(0,2.537)$);
+\draw (P3) -- ($(P3)+(0,7.265)$);
+\draw (P2) -- ($(P2)+(0,4.844)$);
+\draw (Pf) -- ($(Pf)+(0,2.537)$);
+\draw (Pg) -- ($(Pg)+(0,2.537)$);
+\draw[line width=1.8pt] (P2) -- (Pg);
+\draw[fill=white,draw] (Pf) circle (0.484mm);
+\draw[fill=white,draw] (Pg) circle (0.484mm);
+\draw[fill=black,draw] (P2) circle (0.484mm);
+\draw[fill=black,draw] (P3) circle (0.484mm);
+\node[anchor=center] at (27.101,4.152) {$\frac{3-\sqrt{5}}{2}$};
+\node[anchor=center] at (39.671,4.498) {$2$};
+\node[anchor=center] at (52.011,4.036) {$\frac{3+\sqrt{5}}{2}$};
+\node[anchor=center] at (59.737,4.613) {$3$};
+\node[anchor=center] at (81.302,5.42) {$X$};
 \end{tikzpicture}

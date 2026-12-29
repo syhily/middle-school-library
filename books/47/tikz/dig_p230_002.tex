@@ -1,6 +1,10 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.6pt]
-\draw[line width=1.1pt] (12.516,14.949) -- (13.28,14.949) -- (13.28,5.632) -- (22.945,5.632) -- (22.945,4.867) -- (12.516,4.867) -- cycle;
-\draw[line width=1.1pt] (35.113,19.816) -- (35.878,19.816) -- (35.878,11.716) -- (45.022,11.716) -- (45.022,10.951) -- (35.113,10.951) -- cycle;
+\fill[black] (13.34,14.7) -- (14.43,14.7) -- (14.43,5.23) -- (23.05,5.23) -- (23.05,4) -- (13.34,4) -- cycle;
+\foreach \y in {5.75,6.32,...,14.2} { \fill[white] (13.885,\y) circle (0.14mm); }
+\foreach \x in {14.9,15.47,...,22.6} { \fill[white] ({\x},4.615) circle (0.14mm); }
+\draw[line width=1.0pt] (13.34,14.7) -- (14.43,14.7) -- (14.43,5.23) -- (23.05,5.23) -- (23.05,4) -- (13.34,4) -- cycle;
+\draw[decorate,decoration={brace,amplitude=1.0mm},line width=0.5pt] (13.2,4.7) -- (13.2,11.8);
+\draw[decorate,decoration={brace,mirror,amplitude=0.55mm},line width=0.5pt] (10.9,1.68) -- (12.8,1.68);
 \draw[line width=0.75pt] (0,21.902) -- (0,3.998);
 \draw[line width=0.7pt] (0,4.172) -- (23.293,3.998);
 \draw[line width=0.55pt,dash pattern=on 3pt off 2.2pt] (0,21.902) -- (22.945,4.068);
@@ -10,15 +14,18 @@
 \draw[line width=0.75pt] (25.379,21.381) -- (25.379,3.824);
 \draw[line width=0.75pt] (25.379,21.381) -- (45.543,21.207);
 \draw[line width=0.6pt,dash pattern=on 3pt off 2.2pt] (25.379,3.824) -- (45.022,21.207);
-\draw[line width=1.0pt] (35.287,19.712) -- (45.022,19.608) -- (45.022,18.947) -- (36.052,18.947) -- (36.052,10.847) -- (35.287,10.847) -- (35.287,19.712);
-\draw[line width=0.4pt] (35.635,19.364) -- (44.674,19.295);
+\fill[black] (34.92,20.81) -- (45.2,20.81) -- (45.2,19.61) -- (36.12,19.61) -- (36.12,10.84) -- (34.92,10.84) -- cycle;
+\foreach \y in {11.5,12.07,...,19.1} { \fill[white] (35.52,\y) circle (0.14mm); }
+\foreach \x in {36.7,37.27,...,44.7} { \fill[white] ({\x},20.21) circle (0.14mm); }
+\draw[line width=1.0pt] (34.92,20.81) -- (45.2,20.81) -- (45.2,19.61) -- (36.12,19.61) -- (36.12,10.84) -- (34.92,10.84) -- cycle;
+\draw[decorate,decoration={brace,amplitude=0.95mm},line width=0.5pt] (34.82,11.45) -- (34.82,19.5);
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{9}{10.62}\selectfont] at (1.738,11.994) {$H$};
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (11.195,8.344) {$h$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (17.904,6.953) {$l$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (17.1,7.0) {$l$};
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{9}{10.62}\selectfont] at (11.125,0) {$L$};
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{9}{10.62}\selectfont] at (26.77,13.906) {$H$};
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (31.984,16.34) {$h$};
 \node[anchor=center,inner sep=0.7pt,font=\fontsize{9}{10.62}\selectfont] at (34.244,22.771) {$L$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (40.85,17.383) {$l$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (40.65,18.2) {$l$};
   \path[use as bounding box] ([xshift=-0.11mm,yshift=-3.23mm]current bounding box.south west) rectangle ([xshift=0.11mm,yshift=3.23mm]current bounding box.north east);
 \end{tikzpicture}

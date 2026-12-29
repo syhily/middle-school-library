@@ -1,12 +1,17 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[->] (-2.4,0) -- (3.3,0);
-\node[below] at (3.22,-0.04) {$x$};
-\draw (0,0.07) -- (0,-0.07);
-\node[below] at (0,-0.12) {$0$};
-\draw (1.2,0.07) -- (1.2,-0.07);
-\node[below] at (1.2,-0.12) {$8$};
-\draw (1.2,0) -- (1.2,0.50) -- (3.3,0.50);
-\draw[fill=white] (1.2,0) circle (0.07);
-\draw[line width=1.5pt] (1.2,0) -- (3.2,0);
-  \path[use as bounding box] ([xshift=-1.49mm,yshift=-0.15mm]current bounding box.south west) rectangle ([xshift=1.49mm,yshift=0.15mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (61.256,10.973);
+\coordinate (L) at (1.296,4.925);
+\coordinate (R) at (59.615,4.925);
+\coordinate (P0) at ($(L)!0.167!(R)$);
+\coordinate (P8) at ($(L)!0.579!(R)$);
+\coordinate (B8) at ($(L)!0.945!(R)$);
+\draw[->] (L) -- (R);
+\draw ($(P8)+(0,3.024)$) -- ($(B8)+(0,3.024)$);
+\draw (P8) -- ($(P8)+(0,3.024)$);
+\draw[line width=1.8pt] (P8) -- ($(L)!0.978!(R)$);
+\draw[fill=white,draw] (P8) circle (0.475mm);
+\draw (11.059,5.789) -- (11.059,4.061);
+\node[anchor=center] at (11.059,2.246) {$0$};
+\node[anchor=center] at (35.337,2.246) {$8$};
+\node[anchor=center] at (58.146,2.506) {$X$};
 \end{tikzpicture}

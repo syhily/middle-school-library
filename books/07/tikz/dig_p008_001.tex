@@ -1,15 +1,17 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw (6,30) -- (52.93,34.53);
-\draw (6,10) -- (53.04,5.47);
-\draw[dashed] (8,20) -- (53,24.46);
-\draw[dashed] (8,20) -- (54,15.53);
-\draw[line width=0.5pt] (16.955,19.104) arc[start angle=-5.71,end angle=7.97,radius=9mm];
-\draw[line width=0.5pt,<->] (36,32.9) -- (37.53,23.04);
-\draw[line width=0.5pt,<->] (40,16.77) -- (39.06,6.67);
-\node[anchor=west] at (37.2,31.2) {$d$};
-\node[anchor=west] at (41.2,11.1) {$d$};
-\node[anchor=south] at (26,33.07) {$a$};
-\node[anchor=north] at (26.15,7.3) {$b$};
+\begin{pgfinterruptboundingbox}
+\draw (8.378,29.649) -- (46.461,37.544);
+\draw (7.023,10.323) -- (48.004,6.04);
+\draw[dashed] (8.871,19.861) -- (48.963,28.098);
+\draw[dashed] (8.871,19.861) -- (49.444,15.872);
+\draw[line width=0.5pt] (18.05,21.244) arc[start angle=-5.71,end angle=7.97,radius=7.046mm];
+\draw[line width=0.5pt,<->] (38.473,33.619) -- (39.074,25.934);
+\draw[line width=0.5pt,<->] (40.57,16.419) -- (39.383,7.104);
+\node[anchor=west] at (39.132,32.277) {$d$};
+\node[anchor=west] at (40.465,11.1) {$d$};
+\node[anchor=south] at (27.47,33.273) {$a$};
+\node[anchor=north] at (27.657,5.095) {$b$};
 \node[anchor=center] at (6.5,18.2) {$M$};
-  \path[use as bounding box] ([xshift=-1.44mm,yshift=-4.04mm]current bounding box.south west) rectangle ([xshift=1.44mm,yshift=4.04mm]current bounding box.north east);
+\end{pgfinterruptboundingbox}
+\path (5.202,3.12) rectangle (50.232,40.014);
 \end{tikzpicture}

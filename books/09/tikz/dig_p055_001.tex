@@ -1,20 +1,40 @@
-\begin{tikzpicture}[x=0.78cm,y=0.78cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0.905,2.03) -- (1.955,1.75) -- (1.615,0.67) -- (2.665,0.39) -- (3.005,1.47) -- (4.055,1.19) -- (4.395,2.27) -- (3.345,2.55) -- (3.685,3.63) -- (2.635,3.91) -- (2.295,2.83) -- (1.245,3.11) -- cycle;
-\draw[dashed] (-0.2,-0.2) -- (5.5,-0.5);
-\draw[dashed] (-0.2,-0.2) -- (1.245,3.11);
-\draw[dashed] (5.5,-0.5) -- (4.395,2.27);
-\draw[dashed] (1.245,3.11) -- (4.395,2.27);
-\draw[dashed] (2.635,3.91) -- (2.665,0.39);
-\node[inner sep=1.2pt, fill=white] at (2.65,2) {$O$};
-\node[inner sep=1.2pt] at (0.995,3.11) {$A$};
-\node[inner sep=1.2pt] at (4.645,2.27) {$B$};
-\node[inner sep=1.2pt] at (2.585,4.16) {$C$};
-\node[inner sep=1.2pt] at (2.665,0.11) {$D$};
-\node[inner sep=1.2pt] at (-0.4,-0.4) {$E$};
-\node[inner sep=1.2pt] at (5.7,-0.7) {$F$};
-\node[inner sep=1.2pt, fill=white] at (1.685,2.7) {$1$};
-\node[inner sep=1.2pt, fill=white] at (2.939,3.068) {$2$};
-\node[inner sep=1.2pt, fill=white] at (3.649,1.708) {$1'$};
-\node[inner sep=1.2pt, fill=white] at (1.365,1.322) {$2'$};
-  \path[use as bounding box] ([xshift=-1.34mm,yshift=-7.90mm]current bounding box.south west) rectangle ([xshift=1.34mm,yshift=7.90mm]current bounding box.north east);
+\begin{tikzpicture}[x=0.78cm,y=0.78cm,line width=0.75pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{pgfinterruptboundingbox}
+\coordinate (V1) at (5.510,9.680);
+\coordinate (V2) at (4.430,7.200);
+\coordinate (V3) at (1.960,8.110);
+\coordinate (V4) at (1.120,5.830);
+\coordinate (V5) at (3.520,4.640);
+\coordinate (V6) at (2.590,2.160);
+\coordinate (V7) at (5.050,1.140);
+\coordinate (V8) at (6.090,3.630);
+\coordinate (V9) at (8.540,2.710);
+\coordinate (V10) at (9.560,5.190);
+\coordinate (V11) at (7.070,6.220);
+\coordinate (V12) at (7.930,8.730);
+\draw[line width=0.85pt] (V1) -- (V2) -- (V3) -- (V4) -- (V5) -- (V6) -- (V7) -- (V8) -- (V9) -- (V10) -- (V11) -- (V12) -- cycle;
+\coordinate (E) at (0.950,1.090);
+\coordinate (F) at (9.750,1.040);
+\draw[line width=0.5pt,dashed] (V4) -- (V10);
+\draw[line width=0.5pt,dashed] (V10) -- (F);
+\draw[line width=0.5pt,dashed] (F) -- (E);
+\draw[line width=0.5pt,dashed] (E) -- (V4);
+\draw[line width=0.5pt,dashed] (V1) -- (V7);
+\draw[line width=0.5pt,dashed] (V2) -- (V5);
+\draw[line width=0.5pt,dashed] (V5) -- (V8);
+\draw[line width=0.5pt,dashed] (V8) -- (V11);
+\draw[line width=0.5pt,dashed] (V11) -- (V2);
+\node[inner sep=1.2pt,fill=white] at (5.550,4.940) {$O$};
+\node[inner sep=1.2pt] at (0.550,5.690) {$A$};
+\node[inner sep=1.2pt] at (10.050,4.990) {$B$};
+\node[inner sep=1.2pt] at (5.500,10.240) {$C$};
+\node[inner sep=1.2pt] at (5.000,0.540) {$D$};
+\node[inner sep=1.2pt] at (0.600,0.890) {$E$};
+\node[inner sep=1.2pt] at (9.600,0.590) {$F$};
+\node[inner sep=1.2pt,fill=white] at (2.700,6.790) {$1$};
+\node[inner sep=1.2pt,fill=white] at (6.400,7.790) {$2$};
+\node[inner sep=1.2pt,fill=white] at (7.100,2.390) {$1'$};
+\node[inner sep=1.2pt,fill=white] at (2.100,3.790) {$2'$};
+\end{pgfinterruptboundingbox}
+\path (0.300,0.150) rectangle (10.300,10.550);
 \end{tikzpicture}

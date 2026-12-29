@@ -1,18 +1,28 @@
-\begin{tikzpicture}[x=0.88cm,y=0.88cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
-\draw[dashed] (0.000,0.000) -- (1.000,1.300);
-\draw[dashed] (1.000,1.300) -- (5.000,1.300);
-\draw[dashed] (1.000,1.300) -- (1.000,4.500);
-\draw (0.000,0.000) -- (4.000,0.000) -- (4.000,3.200) -- (0.000,3.200) -- cycle;
-\draw (0.000,3.200) -- (1.000,4.500) -- (5.000,4.500) -- (4.000,3.200);
-\draw (4.000,0.000) -- (5.000,1.300) -- (5.000,4.500);
-\draw[dashed] (0.000,0.000) -- (1.000,4.500);
-\draw[line width=0.65pt] (0.000,0.000) -- (4.000,3.200);
-\draw[dashed] (0.000,0.000) -- (5.000,1.300);
-\node[inner sep=1.2pt] at (0.234,2.450) {$a$};
-\node[inner sep=1.2pt] at (0.480,1.050) {$q$};
-\node[inner sep=1.2pt] at (1.827,1.757) {$b$};
-\node[inner sep=1.2pt] at (3.000,0.320) {$c$};
-\node[inner sep=1.2pt] at (-0.300,1.600) {$r$};
-\node[inner sep=1.2pt] at (2.000,-0.320) {$p$};
-  \path[use as bounding box] ([xshift=-4.42mm,yshift=-6.87mm]current bounding box.south west) rectangle ([xshift=4.42mm,yshift=6.87mm]current bounding box.north east);
+\begin{tikzpicture}[x=0.82cm,y=0.82cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
+\begin{pgfinterruptboundingbox}
+\coordinate (O) at (0.000,0.000);
+\coordinate (B1) at (4.500,0.000);
+\coordinate (C1) at (4.500,4.250);
+\coordinate (A1) at (0.000,4.250);
+\coordinate (A2) at (1.150,5.700);
+\coordinate (B2) at (5.650,5.700);
+\coordinate (C2) at (5.650,1.500);
+\coordinate (D2) at (1.150,1.450);
+\draw[line width=0.9pt] (O) -- (B1) -- (C1) -- (A1) -- cycle;
+\draw[line width=0.9pt] (A1) -- (A2) -- (B2) -- (C1);
+\draw[line width=0.9pt] (C1) -- (C2) -- (B1);
+\draw[line width=0.55pt,dashed] (1.150,4.750) -- (D2);
+\draw[line width=0.55pt,dashed] (D2) -- (O);
+\draw[line width=0.55pt,dashed] (D2) -- (C2);
+\draw[line width=0.55pt,dashed] (O) -- (A2);
+\draw[line width=0.6pt] (O) -- (C1);
+\draw[line width=0.55pt,dashed] (O) -- (C2);
+\node[inner sep=1.2pt] at (-0.280,2.250) {$r$};
+\node[inner sep=1.2pt] at (0.730,2.550) {$a$};
+\node[inner sep=1.2pt] at (0.670,1.350) {$q$};
+\node[inner sep=1.2pt] at (2.400,2.700) {$b$};
+\node[inner sep=1.2pt] at (2.750,0.450) {$c$};
+\node[inner sep=1.2pt] at (2.250,-0.350) {$p$};
+\end{pgfinterruptboundingbox}
+\path (-0.480,-0.500) rectangle (5.920,6.220);
 \end{tikzpicture}

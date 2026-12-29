@@ -1,16 +1,18 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw (3,23) -- (53,23);
-\draw (3,13) -- (53,13);
-\draw (23,3) -- (53,3);
-\draw (3,13) -- (3,23);
-\draw (13,13) -- (13,23);
-\draw (23,13) -- (23,23);
-\draw (33,13) -- (33,23);
-\draw (43,13) -- (43,23);
-\draw (53,13) -- (53,23);
-\draw (23,3) -- (23,13);
-\draw (33,3) -- (33,13);
-\draw (43,3) -- (43,13);
-\draw (53,3) -- (53,13);
-  \path[use as bounding box] ([xshift=-0.51mm,yshift=-1.32mm]current bounding box.south west) rectangle ([xshift=0.51mm,yshift=1.32mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw (3.597,23.121) -- (52.929,23);
+\draw (3.768,12.919) -- (52.798,12.899);
+\draw (23.121,3.101) -- (52.767,3.061);
+\draw (3.768,12.919) -- (3.597,23.121);
+\draw (13.617,13.334) -- (13.303,23.556);
+\draw (23.253,13.495) -- (23.121,23.253);
+\draw (33.182,11.18) -- (33.303,22.98);
+\draw (42.747,12.848) -- (42.697,23.283);
+\draw (52.798,12.899) -- (52.929,23);
+\draw (23.121,3.101) -- (23.253,13.495);
+\draw (33.243,2.919) -- (33.182,11.18);
+\draw (42.697,3) -- (42.747,12.848);
+\draw (52.767,3.061) -- (52.798,12.899);
+\end{pgfinterruptboundingbox}
+\path (2.516,2.265) rectangle (53.882,24.814);
 \end{tikzpicture}

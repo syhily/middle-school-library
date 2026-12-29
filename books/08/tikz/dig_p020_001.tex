@@ -1,11 +1,18 @@
 \begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=0.78pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.85pt] (0.000,0.000) -- (2.860,0.000);
-\draw[line width=0.85pt] (0.000,0.000) -- (0.829,2.553);
-\draw[line width=0.85pt] (0.000,0.000) -- (1.767,1.962);
-\draw[line width=0.85pt] (0.000,0.000) -- (2.693,1.199);
-\draw[line width=0.85pt] (2.112,0.000) arc[start angle=0,end angle=72.0,radius=2.112cm];
-\draw[line width=0.75pt] (1.929,0.859) -- (1.929,0.000);
-\draw[line width=0.65pt] (1.780,0.000) -- (1.780,0.150) -- (1.929,0.150);
+\coordinate (O) at (0,0);
+\coordinate (A) at (2.860,0);
+\coordinate (B) at (72:2.860);
+\coordinate (P) at (48:2.860);
+\coordinate (S) at (24:2.860);
+\coordinate (C) at (24:2.112);
+\coordinate (D) at (C |- O);
+\draw[line width=0.85pt] (O) -- (A);
+\draw[line width=0.85pt] (O) -- (B);
+\draw[line width=0.85pt] (O) -- (P);
+\draw[line width=0.85pt] (O) -- (S);
+\draw[line width=0.85pt] (2.112,0) arc[start angle=0,end angle=72.0,radius=2.112cm];
+\draw[line width=0.75pt] (C) -- (D);
+\draw[line width=0.65pt] ($(D)+(-0.149,0)$) -- ($(D)+(-0.149,0.150)$) -- ($(D)+(0,0.150)$);
 \node[anchor=north east] at (-0.088,-0.123) {$O$};
 \node[anchor=north west] at (2.200,-0.123) {$A$};
 \node[anchor=south east] at (0.565,2.114) {$B$};

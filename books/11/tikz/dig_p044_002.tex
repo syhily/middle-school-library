@@ -1,17 +1,27 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[->] (-3.9,0) -- (4.2,0);
-\node[below] at (4.1,-0.05) {$x$};
-\node[below] at (-2.6,-0.12) {$\frac{3-\sqrt{5}}{2}$};
-\node[below] at (-0.9,-0.12) {$2$};
-\node[below] at (0.95,-0.12) {$\frac{3+\sqrt{5}}{2}$};
-\node[below] at (2.1,-0.12) {$3$};
-\draw[line width=1.6pt] (-3.8,0) -- (1.0,0);
-\draw (-2.6,0.07) -- (-2.6,-0.07);
-\draw (-3.5,0.85) -- (2.1,0.85) -- (2.1,0);
-\draw (-3.5,0.55) -- (1.0,0.55) -- (1.0,0);
-\draw (-3.5,0.27) -- (-0.9,0.27) -- (-0.9,0);
-\draw[fill=white] (1.0,0) circle (0.065);
-\draw[fill=white] (2.1,0) circle (0.065);
-  \path[use as bounding box] ([xshift=-2.53mm,yshift=-0.54mm]current bounding box.south west) rectangle ([xshift=2.53mm,yshift=0.54mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (87.136,17.975);
+\coordinate (L) at (1.547,6.428);
+\coordinate (R) at (83.327,6.428);
+\coordinate (Pf) at ($(L)!0.323!(R)$);
+\coordinate (P2) at ($(L)!0.476!(R)$);
+\coordinate (Pg) at ($(L)!0.636!(R)$);
+\coordinate (P3) at ($(L)!0.728!(R)$);
+\coordinate (Bend) at ($(L)!0.958!(R)$);
+\draw[->] (L) -- (R);
+\draw ($(L)+(0,7.857)$) -- ($(P3)+(0,7.857)$);
+\draw ($(L)+(0,5.238)$) -- ($(Pg)+(0,5.238)$);
+\draw ($(L)+(0,2.619)$) -- ($(P2)+(0,2.619)$);
+\draw (P3) -- ($(P3)+(0,7.857)$);
+\draw (Pg) -- ($(Pg)+(0,5.238)$);
+\draw (P2) -- ($(P2)+(0,2.619)$);
+\draw[line width=1.8pt] (L) -- (Pg);
+\draw[fill=white,draw] (Pg) circle (0.5mm);
+\draw[fill=black,draw] (P2) circle (0.5mm);
+\draw[fill=black,draw] (P3) circle (0.5mm);
+\draw ($(Pf)+(0,1.071)$) -- ($(Pf)-(0,1.071)$);
+\node[anchor=center] at (27.617,2.976) {$\frac{3-\sqrt{5}}{2}$};
+\node[anchor=center] at (40.473,3.69) {$2$};
+\node[anchor=center] at (54.282,2.976) {$\frac{3+\sqrt{5}}{2}$};
+\node[anchor=center] at (60.948,4.166) {$3$};
+\node[anchor=center] at (82.375,4.166) {$X$};
 \end{tikzpicture}

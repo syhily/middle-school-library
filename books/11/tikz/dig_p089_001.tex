@@ -1,21 +1,27 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw (0,0) circle (1.95);
-\draw (0,0) -- (1.95,0);
-\draw (0,0) -- (52:1.95);
-\draw (0.62,0) arc (0:52:0.62);
-\node at (25:0.95) {$\theta$};
-\node[below] at (0.98,0) {$r$};
-\node[left] at (-0.08,-0.05) {$O$};
-% cone
-\begin{scope}[shift={(4.3,0)}]
-\draw (-1.5,0) arc (180:360:1.5 and 0.42);
-\draw[dashed] (-1.5,0) arc (180:0:1.5 and 0.42);
-\draw (-1.5,0) -- (0,1.85) -- (1.5,0);
-\draw[dashed] (0,0) -- (1.5,0);
-\draw[dashed] (0,0) -- (0,1.85);
-\node[right] at (0.82,1.0) {$r$};
-\draw (0,1.4) arc (-90:-51:0.45);
-\node at (0.23,1.27) {$x$};
-\end{scope}
-  \path[use as bounding box] ([xshift=-1.00mm,yshift=-0.62mm]current bounding box.south west) rectangle ([xshift=1.00mm,yshift=0.62mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.2pt,>=Latex,every node/.style={font=\fontsize{11bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (79.781,40.109);
+\coordinate (O) at (20.218,19.781);
+\draw[line width=1.4pt] (O) circle (19.016mm);
+\coordinate (R1) at (39.235,19.672);
+\coordinate (R2) at (31.366,34.754);
+\draw[line width=1.3pt] (O) -- (R1);
+\draw[line width=1.3pt] (O) -- (R2);
+\draw ($(O)+(6.011,0)$) arc[start angle=0,end angle=53.3,radius=6.011];
+\node[anchor=center,inner sep=0.6pt] at (24.59,21.53) {$\theta$};
+\node[anchor=center,inner sep=0.6pt] at (30.382,18.251) {$r$};
+\node[anchor=center,inner sep=0.6pt] at (19.016,18.47) {$O$};
+\coordinate (T) at (62.732,25.136);
+\coordinate (BC) at (62.732,13.661);
+\coordinate (BLc) at (46.776,13.661);
+\coordinate (BRc) at (78.688,13.661);
+\coordinate (BRb) at (79.344,13.552);
+\draw[line width=1.1pt] (T) -- (BLc);
+\draw[line width=1.1pt] (T) -- (BRc);
+\draw[line width=1.1pt] (46.776,13.661) arc[start angle=180,end angle=360,x radius=15.956mm,y radius=2.951mm];
+\draw[line width=1.1pt,dash pattern=on 4pt off 3pt] (46.776,13.661) arc[start angle=180,end angle=0,x radius=15.956mm,y radius=2.951mm];
+\draw[line width=1.1pt,dash pattern=on 4pt off 3pt] (T) -- (BC);
+\draw[line width=1.1pt,dash pattern=on 4pt off 3pt] (BC) -- (BRc);
+\draw ($(T)+(0,-4.153)$) arc[start angle=270,end angle=324,radius=4.153];
+\node[anchor=center,inner sep=0.6pt] at (64.808,21.093) {$x$};
+\node[anchor=center,inner sep=0.6pt] at (71.038,20.328) {$r$};
 \end{tikzpicture}

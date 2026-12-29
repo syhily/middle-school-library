@@ -1,22 +1,24 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11.5bp}{13.80bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.85pt] (29,25) circle (20mm);
-\draw[line width=0.85pt] (4,39) -- (43.283,39);
-\draw[dashed,line width=0.8pt] (43.283,39) -- (60,39);
-\draw[line width=0.85pt] (14.717,11) -- (43.283,11);
-\draw[line width=0.85pt] (29,39) -- (29,11);
-\draw[line width=0.55pt] (29,37.2) -- (30.8,37.2) -- (30.8,39);
-\draw[line width=0.55pt] (29,12.8) -- (27.2,12.8) -- (27.2,11);
-\draw[line width=0.8pt] (0,18) -- (58,32);
-\draw[line width=0.9pt] (58,32) -- (43.283,39);
-\draw[line width=0.9pt] (0,18) -- (14.717,11);
-\path[fill=black] (29,25) circle (0.45mm);
-\node[anchor=south] at (29,40.4) {$A$};
-\node[anchor=south] at (43.583,40.4) {$X$};
-\node[anchor=west] at (60.8,39) {$l$};
-\node[anchor=north east] at (14.117,10.2) {$X'$};
-\node[anchor=north] at (29,9.5) {$A'$};
-\node[anchor=north west] at (30.2,23.5) {$O$};
-\node[anchor=west] at (59,32) {$P$};
-\node[anchor=east] at (-1,18) {$P'$};
-  \path[use as bounding box] ([xshift=-1.75mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=1.75mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=2.0pt,>=latex,every node/.style={font=\fontsize{12.5bp}{15.00bp}\selectfont,inner sep=1pt}]
+\begin{pgfinterruptboundingbox}
+\draw[line width=2.2pt] (29.243,25.073) circle (19.073mm);
+\draw[line width=1.8pt] (1.205,38.915) -- (29.015,38.915);
+\draw[line width=1.4pt,dash pattern=on 2.5mm off 1.6mm] (29.015,38.915) -- (61.850,39.121);
+\draw[line width=2.0pt] (15.024,10.797) -- (42.777,11.037);
+\draw[line width=2.2pt] (29.015,38.915) -- (29.358,10.911);
+\draw[line width=1.4pt,dash pattern=on 1.5mm off 0.9mm] (29.358,10.911) -- (29.472,6.138) ;
+\draw[line width=2.2pt] (-4.003,19.854) -- (62.261,30.761);
+\draw[line width=2.1pt] (-4.003,19.854) -- (17.274,10.820);
+\draw[line width=1.4pt,dash pattern=on 2.0mm off 0.8mm] (42.412,39.121) -- (62.261,30.761);
+\draw[line width=1.1pt] (27.016,38.915) -- (27.016,37.031) -- (29.129,37.031);
+\draw[line width=1.1pt] (26.902,10.934) -- (26.902,13.047) -- (29.300,13.047);
+\node at (28.844,41.314) {$A$};
+\node at (45.404,41.885) {$X$};
+\node at (60.936,40.743) {$l$};
+\node at (65.276,30.578) {$P$};
+\node at (31.699,22.355) {$O$};
+\node at (13.654,8.193) {$X'$};
+\node at (29.072,8.193) {$A'$};
+\node at (-6.104,20.870) {$P'$};
+\end{pgfinterruptboundingbox}
+\path (-9.705,3.971) rectangle (68.028,46.839);
 \end{tikzpicture}

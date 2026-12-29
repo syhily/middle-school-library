@@ -1,30 +1,60 @@
-\begin{tikzpicture}[line cap=round, line join=round, >=Stealth, line width=0.85pt, every node/.style={inner sep=1pt}]
-\draw[dashed, line width=0.75pt] (-1.42,0.75) -- (-1.42,3.55);
-\draw[dashed, line width=0.75pt] (1.42,0.72) -- (1.42,3.52);
-\draw[dashed, line width=0.75pt] (-0.98,1.71) -- (-0.98,4.51);
-\draw[dashed, line width=0.75pt] (0.98,1.6) -- (0.98,4.4);
-\fill[white] (-0.06,-0.15) rectangle (0.06,5.75);
-\draw[line width=0.85pt] (-0.055,-0.15) -- (-0.055,5.75);
-\draw[line width=0.85pt] (0.055,-0.15) -- (0.055,5.75);
-\draw[fill=white, line width=0.8pt] (0.05,0.6) .. controls (0.2777,0.7937) and (0.8668,0.9015) .. (1.4,0.72) -- (1.4,0.72) .. controls (0.9072,0.4473) and (0.3083,0.4495) .. (0.05,0.6) -- cycle;
-\draw[line width=0.6pt] (0.05,0.6) .. controls (0.5212,0.6563) and (1.1026,0.6984) .. (1.4,0.72);
-\draw[fill=white, line width=0.8pt] (-0.05,0.65) .. controls (-0.306,0.4961) and (-0.9042,0.4859) .. (-1.4,0.752) -- (-1.4,0.752) .. controls (-0.8698,0.9406) and (-0.28,0.8407) .. (-0.05,0.65) -- cycle;
-\draw[line width=0.6pt] (-0.05,0.65) .. controls (-0.5236,0.6713) and (-1.1034,0.7248) .. (-1.4,0.752);
-\draw[fill=white, line width=0.8pt] (0.05,2) .. controls (0.2732,2.0631) and (0.6926,1.9303) .. (0.96,1.6) -- (0.96,1.6) .. controls (0.5358,1.5737) and (0.1544,1.7929) .. (0.05,2) -- cycle;
-\draw[line width=0.6pt] (0.05,2) .. controls (0.3734,1.8713) and (0.7614,1.6918) .. (0.96,1.6);
-\draw[fill=white, line width=0.8pt] (-0.05,2.05) .. controls (-0.1621,1.8505) and (-0.546,1.6568) .. (-0.96,1.71) -- (-0.96,1.71) .. controls (-0.6824,2.0216) and (-0.2655,2.1271) .. (-0.05,2.05) -- cycle;
-\draw[line width=0.6pt] (-0.05,2.05) .. controls (-0.3642,1.9195) and (-0.7584,1.781) .. (-0.96,1.71);
-\draw[fill=white, line width=0.8pt] (0.05,3.4) .. controls (0.2777,3.5937) and (0.8668,3.7015) .. (1.4,3.52) -- (1.4,3.52) .. controls (0.9072,3.2473) and (0.3083,3.2495) .. (0.05,3.4) -- cycle;
-\draw[line width=0.6pt] (0.05,3.4) .. controls (0.5212,3.4563) and (1.1026,3.4984) .. (1.4,3.52);
-\draw[fill=white, line width=0.8pt] (-0.05,3.45) .. controls (-0.306,3.2961) and (-0.9042,3.2859) .. (-1.4,3.552) -- (-1.4,3.552) .. controls (-0.8698,3.7406) and (-0.28,3.6407) .. (-0.05,3.45) -- cycle;
-\draw[line width=0.6pt] (-0.05,3.45) .. controls (-0.5236,3.4713) and (-1.1034,3.5248) .. (-1.4,3.552);
-\draw[fill=white, line width=0.8pt] (0.05,4.8) .. controls (0.2732,4.8631) and (0.6926,4.7303) .. (0.96,4.4) -- (0.96,4.4) .. controls (0.5358,4.3737) and (0.1544,4.5929) .. (0.05,4.8) -- cycle;
-\draw[line width=0.6pt] (0.05,4.8) .. controls (0.3734,4.6713) and (0.7614,4.4918) .. (0.96,4.4);
-\draw[fill=white, line width=0.8pt] (-0.05,4.85) .. controls (-0.1621,4.6505) and (-0.546,4.4568) .. (-0.96,4.51) -- (-0.96,4.51) .. controls (-0.6824,4.8216) and (-0.2655,4.9271) .. (-0.05,4.85) -- cycle;
-\draw[line width=0.6pt] (-0.05,4.85) .. controls (-0.3642,4.7195) and (-0.7584,4.581) .. (-0.96,4.51);
-\node[font=\fontsize{13}{15.6}\selectfont] at (1.56,0.74) {$1$};
-\node[font=\fontsize{13}{15.6}\selectfont] at (1.14,1.88) {$2$};
-\node[font=\fontsize{13}{15.6}\selectfont] at (1.56,3.54) {$3$};
-\node[font=\fontsize{13}{15.6}\selectfont] at (1.14,4.68) {$4$};
-  \path[use as bounding box] ([xshift=-0.29mm,yshift=-4.40mm]current bounding box.south west) rectangle ([xshift=0.29mm,yshift=4.40mm]current bounding box.north east);
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,every node/.style={inner sep=1pt,font=\fontsize{10pt}{12pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (stemTL) at (1.378,5.980);
+\coordinate (stemTR) at (1.454,5.985);
+\coordinate (stemBL) at (1.387,0.185);
+\coordinate (stemBR) at (1.557,0.185);
+\draw[line width=1.0pt] (stemTL) -- (stemBL);
+\draw[line width=1.0pt] (stemTR) -- (stemBR);
+\draw[line width=1.0pt] (1.365,0.134) -- (1.593,0.134);
+\draw[dashed,line width=0.85pt,dash pattern=on 3.5pt off 2pt] (0.823,5.928) -- (0.823,2.975);
+\draw[dashed,line width=0.85pt,dash pattern=on 3.5pt off 2pt] (0.233,3.494) -- (0.273,0.604);
+\draw[dashed,line width=0.85pt,dash pattern=on 3.5pt off 2pt] (2.134,5.892) -- (2.156,1.825);
+\draw[dashed,line width=0.85pt,dash pattern=on 3.5pt off 2pt] (2.496,3.901) -- (2.523,1.262);
+\coordinate (LoneB) at (1.387,5.167);
+\coordinate (LoneT) at (0.224,5.494);
+\draw[line width=1.0pt] (LoneB) .. controls ($($(LoneB)!0.30!(LoneT)$)+(-0.076,-0.270)$) and ($($(LoneB)!0.75!(LoneT)$)+(-0.076,-0.270)$) .. (LoneT)
+  .. controls ($($(LoneB)!0.75!(LoneT)$)+(0.076,0.270)$) and ($($(LoneB)!0.30!(LoneT)$)+(0.076,0.270)$) .. (LoneB) -- cycle;
+\draw[line width=0.85pt] (LoneB) -- (LoneT);
+\coordinate (LtwoB) at (1.467,5.109);
+\coordinate (LtwoT) at (2.259,4.519);
+\draw[line width=1.0pt] (LtwoB) .. controls ($($(LtwoB)!0.30!(LtwoT)$)+(0.167,0.224)$) and ($($(LtwoB)!0.75!(LtwoT)$)+(0.167,0.224)$) .. (LtwoT)
+  .. controls ($($(LtwoB)!0.75!(LtwoT)$)+(-0.167,-0.224)$) and ($($(LtwoB)!0.30!(LtwoT)$)+(-0.167,-0.224)$) .. (LtwoB) -- cycle;
+\draw[line width=0.85pt] (LtwoB) -- (LtwoT);
+\coordinate (LthreeB) at (1.490,3.781);
+\coordinate (LthreeT) at (2.550,3.812);
+\draw[line width=1.0pt] (LthreeB) .. controls ($($(LthreeB)!0.30!(LthreeT)$)+(-0.008,0.280)$) and ($($(LthreeB)!0.75!(LthreeT)$)+(-0.008,0.280)$) .. (LthreeT)
+  .. controls ($($(LthreeB)!0.75!(LthreeT)$)+(0.008,-0.280)$) and ($($(LthreeB)!0.30!(LthreeT)$)+(0.008,-0.280)$) .. (LthreeB) -- cycle;
+\draw[line width=0.85pt] (LthreeB) -- (LthreeT);
+\coordinate (LfourB) at (1.400,3.736);
+\coordinate (LfourT) at (0.161,3.378);
+\draw[line width=1.0pt] (LfourB) .. controls ($($(LfourB)!0.30!(LfourT)$)+(0.078,-0.269)$) and ($($(LfourB)!0.75!(LfourT)$)+(0.078,-0.269)$) .. (LfourT)
+  .. controls ($($(LfourB)!0.75!(LfourT)$)+(-0.078,0.269)$) and ($($(LfourB)!0.30!(LfourT)$)+(-0.078,0.269)$) .. (LfourB) -- cycle;
+\draw[line width=0.85pt] (LfourB) -- (LfourT);
+\coordinate (LfiveB) at (1.414,2.573);
+\coordinate (LfiveT) at (0.430,2.975);
+\draw[line width=1.0pt] (LfiveB) .. controls ($($(LfiveB)!0.30!(LfiveT)$)+(-0.101,-0.247)$) and ($($(LfiveB)!0.75!(LfiveT)$)+(-0.101,-0.247)$) .. (LfiveT)
+  .. controls ($($(LfiveB)!0.75!(LfiveT)$)+(0.101,0.247)$) and ($($(LfiveB)!0.30!(LfiveT)$)+(0.101,0.247)$) .. (LfiveB) -- cycle;
+\draw[line width=0.85pt] (LfiveB) -- (LfiveT);
+\coordinate (LsixB) at (1.552,2.438);
+\coordinate (LsixT) at (2.394,1.790);
+\draw[line width=1.0pt] (LsixB) .. controls ($($(LsixB)!0.30!(LsixT)$)+(0.171,0.222)$) and ($($(LsixB)!0.75!(LsixT)$)+(0.171,0.222)$) .. (LsixT)
+  .. controls ($($(LsixB)!0.75!(LsixT)$)+(-0.171,-0.222)$) and ($($(LsixB)!0.30!(LsixT)$)+(-0.171,-0.222)$) .. (LsixB) -- cycle;
+\draw[line width=0.85pt] (LsixB) -- (LsixT);
+\coordinate (LsevenB) at (1.396,0.895);
+\coordinate (LsevenT) at (0.447,0.671);
+\draw[line width=1.0pt] (LsevenB) .. controls ($($(LsevenB)!0.30!(LsevenT)$)+(0.064,-0.272)$) and ($($(LsevenB)!0.75!(LsevenT)$)+(0.064,-0.272)$) .. (LsevenT)
+  .. controls ($($(LsevenB)!0.75!(LsevenT)$)+(-0.064,0.272)$) and ($($(LsevenB)!0.30!(LsevenT)$)+(-0.064,0.272)$) .. (LsevenB) -- cycle;
+\draw[line width=0.85pt] (LsevenB) -- (LsevenT);
+\coordinate (LeightB) at (1.575,1.186);
+\coordinate (LeightT) at (2.944,1.253);
+\draw[line width=1.0pt] (LeightB) .. controls ($($(LeightB)!0.30!(LeightT)$)+(-0.014,0.280)$) and ($($(LeightB)!0.75!(LeightT)$)+(-0.014,0.280)$) .. (LeightT)
+  .. controls ($($(LeightB)!0.75!(LeightT)$)+(0.014,-0.280)$) and ($($(LeightB)!0.30!(LeightT)$)+(0.014,-0.280)$) .. (LeightB) -- cycle;
+\draw[line width=0.85pt] (LeightB) -- (LeightT);
+\node at (2.309,4.926) {$4$};
+\node at (2.698,3.933) {$3$};
+\node at (2.304,2.380) {$2$};
+\node at (2.662,1.450) {$1$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (3.02,6.26);
 \end{tikzpicture}

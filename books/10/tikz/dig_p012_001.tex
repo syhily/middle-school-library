@@ -1,22 +1,35 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{10.3pt}{12.36pt}\selectfont}]
-\draw[line width=0.85pt] (-19,0) -- (29,0);
-\draw[line width=0.85pt] (0,13) -- (0,-25);
-\draw[line width=0.85pt] (-19,0) -- (0,13);
-\draw[line width=0.85pt] (0,-25) -- (29,0);
-\draw[line width=0.55pt] (-2.2,0) -- (-2.2,2.2) -- (0,2.2);
-\draw[line width=0.55pt] (0,-2.2) -- (2.2,-2.2) -- (2.2,0);
-\draw[line width=0.6pt] (0,13) ++(214.35:3.8) arc[start angle=214.35,end angle=270,radius=3.8mm];
-\draw[line width=0.6pt] (29,0) ++(180:4.5) arc[start angle=180,end angle=220.71,radius=4.5mm];
-\node[anchor=east] at (-19.6,0) {$P$};
-\node[anchor=west] at (29.6,0) {$Q$};
-\node[anchor=south] at (0,13.8) {$M$};
-\node[anchor=north] at (0,-25.8) {$N$};
-\node[anchor=north east] at (-1.2,-0.8) {$O$};
-\node[anchor=north] at (-10,-1.5) {$a$};
-\node[anchor=south] at (14.5,1.5) {$b$};
-\node[anchor=west] at (1.5,6.5) {$1$};
-\node at (-3.3,8.4) {$1$};
-\node at (22.2,-2.6) {$2$};
-\node[anchor=east] at (-1.2,-15) {$ab$};
-  \path[use as bounding box] ([xshift=-0.96mm,yshift=-0.73mm]current bounding box.south west) rectangle ([xshift=0.96mm,yshift=0.73mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{11pt}{13.2pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (P) at (4.66,26.69);
+\coordinate (Q) at (54.50,27.35);
+\coordinate (M) at (20.79,41.65);
+\coordinate (N) at (21.62,4.45);
+\coordinate (O) at (intersection of P--Q and M--N);
+\draw[line width=1.5pt] (P) -- (Q);
+\draw[line width=1.5pt] (M) -- (N);
+\draw[line width=1.5pt] (P) -- (M);
+\draw[line width=1.5pt] (N) -- (Q);
+\coordinate (Opl) at ($(O)!1.9mm!(P)$);
+\coordinate (Oml) at ($(O)!1.9mm!(M)$);
+\coordinate (K1) at ($(Opl)+(Oml)-(O)$);
+\draw[line width=1.0pt] (Opl) -- (K1) -- (Oml);
+\coordinate (Oqr) at ($(O)!1.9mm!(Q)$);
+\coordinate (Onr) at ($(O)!1.9mm!(N)$);
+\coordinate (K2) at ($(Oqr)+(Onr)-(O)$);
+\draw[line width=1.0pt] (Oqr) -- (K2) -- (Onr);
+\draw[line width=1.0pt] (M) ++(222.86:2.0mm) arc[start angle=222.86,end angle=271.28,radius=2.0mm];
+\draw[line width=1.0pt] (Q) ++(180.76:1.9mm) arc[start angle=180.76,end angle=214.87,radius=1.9mm];
+\node at (2.49,27.11) {$P$};
+\node at (56.16,27.44) {$Q$};
+\node at (20.91,43.80) {$M$};
+\node at (21.16,2.04) {$N$};
+\node at (19.04,24.44) {$O$};
+\node at (11.93,24.69) {$a$};
+\node at (36.99,29.27) {$b$};
+\node at (19.08,36.21) {$1$};
+\node at (22.65,33.80) {$1$};
+\node at (47.97,25.16) {$2$};
+\node at (18.58,14.05) {$ab$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (58.20,46.97);
 \end{tikzpicture}

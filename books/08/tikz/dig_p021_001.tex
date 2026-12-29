@@ -1,16 +1,20 @@
 \begin{tikzpicture}[x=5.5322mm, y=5.5322mm, line cap=round, line join=round, >=Stealth, line width=0.55pt, every node/.style={font=\fontsize{9.0bp}{11.0bp}\selectfont, inner sep=1pt}]
-\draw (0,0) -- (4.0,0);
-\draw (4.0,0) arc[start angle=0, end angle=180, radius=2.0];
-\draw (0.000,0.000) -- (1.000,1.732) -- (4.000,0.000);
+\coordinate (O) at (2,0);
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (1,1.732);
+\draw (A) -- (B);
+\draw (A) ++(270:0) arc[start angle=180, end angle=0, radius=2];
+\draw (A) -- (C) -- (B);
 \draw[line width=0.45pt] (0.890,1.542) -- (1.081,1.432) -- (1.191,1.622);
 \node[anchor=center] at (2.450,1.150) {$x$};
 \draw[<->, line width=0.45pt] (0,-0.45) -- (4.0,-0.45);
 \draw[line width=0.45pt] (0,-0.1) -- (0,-0.65);
 \draw[line width=0.45pt] (4.0,-0.1) -- (4.0,-0.65);
 \node[anchor=center] at (2.000,-0.720) {$1$};
-\draw[<->, line width=0.45pt] (-0.650,0.375) -- (0.350,2.107);
+\draw[<->, line width=0.45pt] ($(A)+(-0.65,0.375)$) -- ($(C)+(-0.65,0.375)$);
 \draw[line width=0.4pt] (-0.303,0.175) -- (-0.823,0.475);
 \draw[line width=0.4pt] (0.697,1.907) -- (0.177,2.207);
-\node[rotate=60, inner sep=0.5pt] at (-0.392,1.381) {$\frac{1}{2}$};
+\node[rotate=60, inner sep=0.5pt] at (-0.57,1.47) {$\frac{1}{2}$};
   \path[use as bounding box] ([xshift=-0.77mm,yshift=-0.03mm]current bounding box.south west) rectangle ([xshift=0.77mm,yshift=0.03mm]current bounding box.north east);
 \end{tikzpicture}

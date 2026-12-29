@@ -1,10 +1,17 @@
 \begin{tikzpicture}[line cap=round, line join=round, >=Stealth, line width=0.85pt, every node/.style={inner sep=1pt}]
-\draw[line width=0.9pt] (0,0) circle (1.8cm);
-\draw[line width=0.85pt] (0,1.8) -- (-1.5588,-0.9);
-\draw[line width=0.85pt] (0,1.8) -- (1.5588,-0.9);
-\draw[line width=0.85pt] (-1.5588,-0.9) -- (1.5588,-0.9);
-\draw[line width=0.85pt] (-1.5588,-0.9) -- (1.5588,0.9);
-\draw[dashed, line width=0.8pt] (0,1.8) -- (-0,-1.8);
+\coordinate (O) at (0,0);
+\coordinate (A) at (0,1.8);
+\coordinate (F) at (0,-1.8);
+\coordinate (B) at (-1.5588,-0.9);
+\coordinate (C) at (1.5588,-0.9);
+\coordinate (E) at (1.5588,0.9);
+\coordinate (D) at (intersection of B--E and A--C);
+\draw[line width=0.9pt] (O) circle (1.8cm);
+\draw[line width=0.85pt] (A) -- (B);
+\draw[line width=0.85pt] (A) -- (C);
+\draw[line width=0.85pt] (B) -- (C);
+\draw[line width=0.85pt] (B) -- (E);
+\draw[dashed, line width=0.8pt] (A) -- (F);
 \draw[line width=0.7pt] (0.6322,0.365) -- (0.7172,0.2178) -- (0.8644,0.3028);
 \draw[line width=0.7pt] (-0.21,1.4363) arc[start angle=240, end angle=270, radius=0.42cm];
 \draw[line width=0.7pt] (0,1.38) arc[start angle=270, end angle=300, radius=0.42cm];

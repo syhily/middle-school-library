@@ -1,15 +1,23 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,>=Stealth,every node/.style={inner sep=1pt,font=\fontsize{11.5pt}{13.8pt}\selectfont}]
-\draw[line width=0.85pt] (0,0) -- (22,0) -- (22,35.6) -- (0,35.6) -- cycle;
-\draw[line width=0.8pt] (0,22) -- (22,22);
-\draw[dashed,line width=0.8pt] (0,0) -- (22,22);
-\draw[decorate,decoration={brace,amplitude=4pt},line width=0.7pt] (28,35.6) -- (28,0);
-\node[anchor=east] at (-1,35.6) {$B$};
-\node[anchor=west] at (23,35.6) {$A$};
-\node[anchor=east] at (-1,22) {$E$};
-\node[anchor=west] at (22.5,22) {$F$};
-\node[anchor=north east] at (-0.5,-1) {$C$};
-\node[anchor=north] at (22,-1) {$D$};
-\node[anchor=south] at (11,36.4) {$x$};
-\node[anchor=west] at (31,17.8) {$y$};
-  \path[use as bounding box] ([xshift=-0.10mm,yshift=-2.25mm]current bounding box.south west) rectangle ([xshift=0.10mm,yshift=2.25mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,>=Stealth,every node/.style={inner sep=0.8pt,font=\fontsize{9pt}{10.8pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (28.98,40.24);
+\coordinate (B) at (3.27,39.80);
+\coordinate (C) at (3.88,3.27);
+\coordinate (D) at (29.52,3.49);
+\draw[line width=1.1pt] (B) -- (A) -- (D) -- (C) -- cycle;
+\coordinate (E) at (3.43,28.53);
+\coordinate (F) at (29.17,28.44);
+\draw[line width=1.1pt] (E) -- (F);
+\draw[dashed,line width=1.1pt,dash pattern=on 4pt off 2.3pt] (C) -- (F);
+\draw[decorate,decoration={brace,amplitude=3.0mm},line width=0.9pt] (31.3,40.23) -- (31.8,3.65);
+\node at (28.95,41.88) {$A$};
+\node at (3.37,41.51) {$B$};
+\node at (3.24,1.72) {$C$};
+\node at (29.36,1.94) {$D$};
+\node at (1.72,28.22) {$E$};
+\node at (30.85,28.88) {$F$};
+\node at (16.11,41.85) {$x$};
+\node at (35.52,22.11) {$y$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (36.70,44.49);
 \end{tikzpicture}

@@ -69,6 +69,18 @@
 \node[, fill=white] at (-0.997,0.3) {$B_1$};
 \node[, fill=white] at (0.014,-1.124) {$A_1$};
 \node[, fill=white] at (-1.137,-0.596) {$P$};
+\draw (0.23,0.65) -- (2.12,0.65);
+\draw (0.52,-0.02) -- (1.93,1.13);
+\draw (0.738,0.355) -- (0.738,0.65);
+\draw (0.738,0.355) -- (0.846,0.225);
+\draw[dashed] (0.738,0.355) -- (1.35,0.65);
+\node[] at (0.660,0.860) {$B_1$};
+\node[] at (1.460,0.470) {$O$};
+\node[] at (2.020,0.470) {$B$};
+\node[] at (1.760,1.220) {$A$};
+\node[] at (1.040,0.060) {$A_1$};
+\node[] at (0.480,0.360) {$P$};
+\begin{scope}[xshift=-1.8cm]
 \draw (4.261,0) -- (6.121,0);
 \draw (4.261,0) -- (5.468,1.341);
 \draw (4.261,1.276) -- (4.895,0.705);
@@ -78,6 +90,9 @@
 \node[] at (5.588,1.591) {$A$};
 \node[, fill=white] at (5.175,0.505) {$A_1$};
 \node[, fill=white] at (4.061,1.556) {$P$};
+\draw (4.261,0) -- (4.261,1.276);
+\end{scope}
+\begin{scope}[xshift=-1.8cm]
 \draw (8.125,0) -- (9.809,0);
 \draw (8.125,0) -- (7.299,1.554);
 \draw (8.125,1.232) -- (7.615,0.96);
@@ -87,6 +102,8 @@
 \node[] at (7.049,1.754) {$A$};
 \node[, fill=white] at (7.295,0.98) {$A_1$};
 \node[, fill=white] at (8.375,1.482) {$P$};
-\node[] at (5.049,-1.55) {图 9-12};
+\draw (8.125,0) -- (8.125,1.232);
+\end{scope}
+\node[] at (4.120,-1.55) {图 9-12};
   \path[use as bounding box] ([xshift=-6.51mm,yshift=-1.86mm]current bounding box.south west) rectangle ([xshift=6.51mm,yshift=1.86mm]current bounding box.north east);
 \end{tikzpicture}

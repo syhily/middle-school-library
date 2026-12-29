@@ -1,18 +1,25 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{10pt}{12pt}\selectfont}]
-\draw[line width=0.85pt] (0,0) -- (38,0);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{9pt}{10.8pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (1.80,3.27);
+\coordinate (B) at (39.60,4.26);
+\coordinate (C) at (25.20,3.885);
+\coordinate (D) at (15.84,3.639);
+\coordinate (E) at (10.29,3.492);
+\draw[line width=0.9pt] (A) -- (B);
+\foreach \x/\y in {1.80/3.27, 10.29/3.492, 15.84/3.639, 25.20/3.885, 39.60/4.26} \fill (\x,\y) circle (0.33mm);
 \begin{scope}
-\clip (23.483,0) rectangle (38,2.5);
-\foreach \x in {23.0,24.0,...,38.5} \draw[line width=0.45pt] (\x,0) -- (\x+1.3,2.5);
+\clip (C) -- (B) -- ($(B)+(0,1.1)$) -- ($(C)+(0,1.1)$) -- cycle;
+\foreach \t in {0,0.045,...,1} \draw[line width=0.4pt] ($(C)!\t!(B)$) -- ++(56:1.5);
 \end{scope}
-\foreach \x in {0,8.971,14.514,23.483,38} \fill (\x,0) circle (0.55mm);
-\node[anchor=south] at (0,2.8) {$A$};
-\node[anchor=south] at (8.971,2.8) {$E$};
-\node[anchor=south] at (14.514,2.8) {$D$};
-\node[anchor=south] at (23.483,2.8) {$C$};
-\node[anchor=south] at (38,2.8) {$B$};
-\node[anchor=north] at (0,-0.8) {$0$};
-\node[anchor=north] at (14.514,-0.8) {$38.2$};
-\node[anchor=north] at (23.483,-0.8) {$61.8$};
-\node[anchor=north] at (38,-0.8) {$100$};
-  \path[use as bounding box] ([xshift=-3.52mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=3.52mm,yshift=0.00mm]current bounding box.north east);
+\node at (1.935,4.80) {$A$};
+\node at (10.305,5.229) {$E$};
+\node at (15.834,5.349) {$D$};
+\node at (24.666,5.277) {$C$};
+\node at (39.519,6.135) {$B$};
+\node at (1.794,1.704) {$0$};
+\node at (16.08,2.04) {$38.2$};
+\node at (25.41,2.25) {$61.8$};
+\node at (39.60,2.55) {$100$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (42.00,7.98);
 \end{tikzpicture}

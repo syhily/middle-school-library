@@ -1,16 +1,25 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{9.5bp}{11.40bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.85pt] (40,25) circle (17mm);
-\draw[line width=0.85pt] (10.894,15.823) arc[start angle=215,end angle=505,radius=16mm];
-\draw[dashed,line width=0.85pt] (10.894,34.177) arc[start angle=145,end angle=215,radius=16mm];
-\draw[dashed,line width=0.8pt] (8,25) -- (40,25);
-\draw[line width=0.9pt] (8,25) -- (33.955,41.275);
-\draw[line width=0.9pt] (8,25) -- (33.955,8.725);
-\path[fill=black] (24,25) circle (0.45mm);
-\path[fill=black] (40,25) circle (0.45mm);
-\node[anchor=east] at (6.4,25) {$X$};
-\node[anchor=south west] at (32.169,40.503) {$A$};
-\node[anchor=north west] at (32.169,9.497) {$B$};
-\node[anchor=north] at (24,23.3) {$M$};
-\node[anchor=west] at (41.4,25) {$O$};
-  \path[use as bounding box] ([xshift=-0.93mm,yshift=-2.35mm]current bounding box.south west) rectangle ([xshift=0.93mm,yshift=2.35mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (X) at (4.560,24.738);
+\coordinate (O) at (40.867,24.888);
+\coordinate (M) at ($(X)!0.5!(O)$);
+\path[name path=bigcircle] (M) circle (18.153mm);
+\path[name path=smallcircle] (O) circle (10.601mm);
+\path[name intersections={of=bigcircle and smallcircle,by={A,B}}];
+\draw[dashed,line width=0.85pt] (M) ++(130:18.153mm) arc[start angle=130,end angle=230,radius=18.153mm];
+\draw[line width=0.85pt] (M) ++(230:18.153mm) arc[start angle=230,end angle=490,radius=18.153mm];
+\draw[line width=0.85pt] (O) circle (10.601mm);
+\draw[dashed,line width=0.8pt] (X) -- (M);
+\draw[line width=0.8pt] (M) -- (O);
+\draw[line width=0.9pt] (X) -- ($(X)!1.246!(A)$);
+\draw[line width=0.9pt] (X) -- ($(X)!1.267!(B)$);
+\path[fill=black] (M) circle (0.45mm);
+\path[fill=black] (O) circle (0.45mm);
+\node[anchor=center] at (2.446,25.115) {$X$};
+\node[anchor=center] at (38.550,37.432) {$A$};
+\node[anchor=center] at (38.394,12.053) {$B$};
+\node[anchor=center] at (22.750,22.461) {$M$};
+\node[anchor=center] at (42.819,24.413) {$O$};
+\end{pgfinterruptboundingbox}
+\path (-0.263,5.919) rectangle (52.654,44.874);
 \end{tikzpicture}

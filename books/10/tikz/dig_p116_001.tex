@@ -1,23 +1,27 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{12pt}{14.4pt}\selectfont}]
-\draw[line width=0.65pt] (-2.5,34) -- (40.5,34);
-\draw[line width=0.65pt] (-2.5,28) -- (40.5,28);
-\draw[line width=0.65pt] (-2.5,22) -- (40.5,22);
-\draw[dashed,line width=0.65pt] (-4,16.5) -- (40,16.5);
-\draw[line width=0.65pt] (-2.5,11) -- (40.5,11);
-\draw[dashed,line width=0.65pt] (-2.5,6) -- (40.5,6);
-\draw[line width=0.65pt] (-2.5,0) -- (40.5,0);
-\draw[line width=0.65pt] (-2.5,-6) -- (40,-6);
-\draw[line width=0.85pt] (19,34) -- (35,22) -- (36,11) -- (20,0) -- (2.5,11) -- (2,28) -- cycle;
-\node at (19,25) {$S_{2}$};
-\node[anchor=east] at (1.4,20.5) {$A$};
-\node[anchor=west] at (36.1,20.5) {$B$};
-\node[anchor=north east] at (2.3,10.2) {$C$};
-\node[anchor=north west] at (36.2,10.2) {$D$};
-\node at (27,19.25) {$x_{2}$};
-\node at (27,13.75) {$x_{1}$};
-\node[fill=white] at (13,16.5) {$S$};
-\node at (19.5,3.1) {$S_{1}$};
-\node[anchor=west] at (40.8,-6) {$l$};
-\node[anchor=west] at (40.8,16.5) {$l_{1}$};
-  \path[use as bounding box] ([xshift=-1.43mm,yshift=-3.11mm]current bounding box.south west) rectangle ([xshift=1.43mm,yshift=3.11mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{9pt}{10.8pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.85pt] (8.77,43.53) -- (41.76,43.36);
+\draw[line width=0.85pt] (5.67,37.98) -- (41.76,37.85);
+\draw[line width=0.85pt] (4.28,33.82) -- (47.05,33.49);
+\draw[-{Latex[length=2.0mm,width=1.2mm]},dashed,line width=0.85pt,dash pattern=on 5pt off 1.6pt] (46.04,28.94) -- (2.66,28.90);
+\draw[line width=0.85pt] (5.28,23.86) -- (48.14,23.69);
+\draw[-{Latex[length=2.0mm,width=1.2mm]},dashed,line width=0.85pt,dash pattern=on 5pt off 1.6pt] (6.59,20.69) -- (48.83,20.58);
+\draw[line width=0.85pt] (7.77,17.01) -- (47.35,16.83);
+\draw[line width=0.85pt] (9.60,6.81) -- (42.24,6.76);
+\draw[line width=0.85pt] (9.86,2.12) -- (42.24,2.09);
+\draw[line width=0.9pt] (24.40,43.44) -- (41.11,33.53) -- (42.20,20.60) -- (34.13,6.77) -- (13.75,16.98) -- (9.91,23.85) -- (8.86,37.97) -- cycle;
+\draw[-{Latex[length=1.6mm,width=1.1mm]},line width=0.8pt] (27.58,25.75) -- (27.36,27.62);
+\node[fill=white,inner sep=1.5pt] at (24.79,37.71) {$S_{2}$};
+\node[fill=white,inner sep=1.5pt] at (24.79,28.93) {$S$};
+\node[fill=white,inner sep=1.5pt] at (28.02,17.02) {$S_{1}$};
+\node at (34.48,31.20) {$x_{2}$};
+\node at (34.69,26.27) {$x_{1}$};
+\node at (7.81,31.95) {$A$};
+\node at (43.20,31.81) {$B$};
+\node at (8.51,22.39) {$C$};
+\node at (44.12,22.21) {$D$};
+\node at (46.83,29.15) {$l_{1}$};
+\node at (43.07,3.40) {$l$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (50.58,46.47);
 \end{tikzpicture}

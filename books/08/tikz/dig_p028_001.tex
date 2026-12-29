@@ -1,16 +1,24 @@
-\begin{tikzpicture}[x=7.2mm, y=7.2mm, line cap=round, line join=round, line width=0.55pt, every node/.style={font=\fontsize{9bp}{11bp}\selectfont, inner sep=0.6pt}]
-\fill[white] (1.2176,-0.2741) -- (0.0000,1.2599) -- (-1.9790,-0.3108) -- (-2.0972,-0.1620) -- (0.0307,1.5269) -- (1.3664,-0.1560) -- cycle;
-\draw[pattern=north east lines, line width=0.5pt] (1.2176,-0.2741) -- (0.0000,1.2599) -- (-1.9790,-0.3108) -- (-2.0972,-0.1620) -- (0.0307,1.5269) -- (1.3664,-0.1560) -- cycle;
-\fill[white] (0.3525,1.5397) -- (-1.5874,0.0000) -- (0.2176,-2.2741) -- (0.0688,-2.3923) -- (-1.8543,0.0307) -- (0.2344,1.6885) -- cycle;
-\draw[pattern=crosshatch, line width=0.5pt] (0.3525,1.5397) -- (-1.5874,0.0000) -- (0.2176,-2.2741) -- (0.0688,-2.3923) -- (-1.8543,0.0307) -- (0.2344,1.6885) -- cycle;
-\draw (-2.75,0) -- (1.75,0);
-\draw (0,1.95) -- (0,-2.75);
+\begin{tikzpicture}[x=7.2mm, y=7.2mm, line cap=round, line join=round, >=Stealth, line width=0.55pt, every node/.style={font=\fontsize{9bp}{11bp}\selectfont, inner sep=0.6pt}]
+\fill[white] (1.0000,0.0000) -- (0.0000,1.2599) -- (-2.5273,-0.7460) -- (-2.7604,-0.4523) -- (0.0606,1.7868) -- (1.2937,0.2331) -- cycle;
+\fill[white] (-0.6631,0.7336) -- (-1.5874,0.0000) -- (0.3730,-2.4700) -- (0.0793,-2.7031) -- (-2.1143,0.0606) -- (-0.8963,1.0273) -- cycle;
+\begin{scope}
+\clip (1.0000,0.0000) -- (0.0000,1.2599) -- (-2.5273,-0.7460) -- (-2.7604,-0.4523) -- (0.0606,1.7868) -- (1.2937,0.2331) -- cycle;
+\foreach \i in {-30,...,25} {\draw[line width=0.45pt] (-3.0,{\i*0.075}) -- (2.0,{\i*0.075});}
+\end{scope}
+\begin{scope}
+\clip (-0.6631,0.7336) -- (-1.5874,0.0000) -- (0.3730,-2.4700) -- (0.0793,-2.7031) -- (-2.1143,0.0606) -- (-0.8963,1.0273) -- cycle;
+\foreach \i in {-38,...,9} {\draw[line width=0.45pt] ({\i*0.075},-2.8) -- ({\i*0.075},2.1);}
+\end{scope}
+\draw (1.0000,0.0000) -- (0.0000,1.2599) -- (-2.5273,-0.7460) -- (-2.7604,-0.4523) -- (0.0606,1.7868) -- (1.2937,0.2331) -- cycle;
+\draw (-0.6631,0.7336) -- (-1.5874,0.0000) -- (0.3730,-2.4700) -- (0.0793,-2.7031) -- (-2.1143,0.0606) -- (-0.8963,1.0273) -- cycle;
+\draw[->] (-3.00,0) -- (1.95,0);
+\draw[->] (0,-3.05) -- (0,2.40);
 \node[anchor=center] at (-0.280,-0.260) {$O$};
-\node[anchor=center] at (0.820,-0.300) {$A$};
-\node[anchor=center] at (-0.260,0.630) {$C$};
-\node[anchor=center] at (-0.930,-0.260) {$D$};
-\node[anchor=center] at (-0.500,-2.210) {$B$};
-\node[anchor=center] at (0.400,0.240) {$a$};
-\node[anchor=center] at (0.400,-1.050) {$2a$};
+\node[anchor=center] at (0.860,-0.280) {$A$};
+\node[anchor=center] at (-0.220,0.980) {$C$};
+\node[anchor=center] at (-1.200,-0.240) {$D$};
+\node[anchor=center] at (0.250,-1.720) {$B$};
+\node[anchor=center] at (0.420,-0.250) {$a$};
+\node[anchor=center] at (0.280,-0.920) {$2a$};
   \path[use as bounding box] ([xshift=-0.93mm,yshift=-3.19mm]current bounding box.south west) rectangle ([xshift=0.93mm,yshift=3.19mm]current bounding box.north east);
 \end{tikzpicture}

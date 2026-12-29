@@ -1,13 +1,17 @@
 \begin{tikzpicture}[x=0.82cm,y=0.82cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
+\begin{pgfinterruptboundingbox}
 \draw (0,0) circle (1.65);
-\draw[->] (-2.35,0) -- (2.45,0);
-\draw[->] (0,-1.82) -- (0,2.35);
-\draw (0,-1.65) -- (1.62,2.55);
-\node[inner sep=1.2pt] at (-0.25,-0.22) {$O$};
-\node[inner sep=1.2pt, anchor=east] at (-0.22,-1.77) {$Q$};
-\node[inner sep=1.2pt, anchor=west] at (1.32,1.33) {$P(x_1,y_1)$};
-\node[inner sep=1.2pt] at (1.88,-0.22) {$1$};
-\node[inner sep=1.2pt, anchor=west] at (2.6,0.05) {$x$};
-\node[inner sep=1.2pt, anchor=west] at (0.12,2.42) {$y$};
-  \path[use as bounding box] ([xshift=-1.23mm,yshift=-7.06mm]current bounding box.south west) rectangle ([xshift=1.23mm,yshift=7.06mm]current bounding box.north east);
+\draw[->] (-2.34,0) -- (2.62,0);
+\draw[->] (0,-2.42) -- (0,2.52);
+\coordinate (Q) at (0.137,-1.644);
+\coordinate (P) at (0.934,1.361);
+\draw (Q) -- (P) -- (1.200,2.360);
+\node[inner sep=1.2pt] at (-0.21,-0.16) {$O$};
+\node[inner sep=1.2pt, anchor=east] at (0.00,-1.72) {$Q$};
+\node[inner sep=1.2pt, anchor=west] at (1.06,1.40) {$P(x_1,y_1)$};
+\node[inner sep=1.2pt] at (1.72,-0.10) {$1$};
+\node[inner sep=1.2pt, anchor=west] at (2.45,-0.28) {$x$};
+\node[inner sep=1.2pt, anchor=east] at (-0.12,2.70) {$y$};
+\end{pgfinterruptboundingbox}
+\path (-2.36,-2.46) rectangle (2.78,2.84);
 \end{tikzpicture}

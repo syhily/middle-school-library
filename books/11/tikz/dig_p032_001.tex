@@ -1,20 +1,26 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[->] (-2.8,0) -- (3.3,0);
-\node[below] at (3.22,-0.04) {$x$};
-\draw (-1.2,0.07) -- (-1.2,-0.07);
-\node[below] at (-1.2,-0.12) {$-\frac{2}{3}$};
-\draw (-0.35,0.07) -- (-0.35,-0.07);
-\node[below left] at (-0.35,-0.12) {$0$};
-\node[below] at (0.45,-0.34) {$\frac{1}{2}$};
-\draw (2,0.07) -- (2,-0.07);
-\node[below] at (2,-0.12) {$3$};
-\draw (-2.8,0) -- (-2.8,0.44) -- (-1.2,0.44);
-\draw (-1.2,0.44) -- (-1.2,0);
-\draw (0.45,0) -- (0.45,0.44) -- (2,0.44);
-\draw (2,0.44) -- (2,0);
-\draw[fill=white] (-1.2,0) circle (0.07);
-\draw[fill=white] (0.45,0) circle (0.07);
-\draw[fill=white] (2,0) circle (0.07);
-\draw[line width=1.5pt] (-2.6,0) -- (-1.2,0);
-  \path[use as bounding box] ([xshift=-1.05mm,yshift=-1.75mm]current bounding box.south west) rectangle ([xshift=1.05mm,yshift=1.75mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.9pt,>=latex,every node/.style={font=\fontsize{11bp}{13.2bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (64.375,17.598);
+\coordinate (L) at (1.257,8.799);
+\coordinate (R) at (62.759,8.799);
+\coordinate (Pm) at ($(L)!0.302!(R)$);
+\coordinate (P0) at ($(L)!0.369!(R)$);
+\coordinate (Ph) at ($(L)!0.425!(R)$);
+\coordinate (P3) at ($(L)!0.688!(R)$);
+\draw[->] (L) -- (R);
+\draw ($(Pm)+(0,3.232)$) -- ($(L)+(0,3.232)$);
+\draw ($(P3)+(0,3.232)$) -- ($(Ph)+(0,3.232)$);
+\draw (Pm) -- ($(Pm)+(0,3.232)$);
+\draw (Ph) -- ($(Ph)+(0,3.232)$);
+\draw (P3) -- ($(P3)+(0,3.232)$);
+\draw[line width=1.8pt] (L) -- (Pm);
+\draw[line width=1.8pt] (Ph) -- (P3);
+\draw[fill=white,draw] (Pm) circle (0.494mm);
+\draw[fill=white,draw] (Ph) circle (0.494mm);
+\draw[fill=white,draw] (P3) circle (0.494mm);
+\draw (23.972,9.786) -- (23.972,7.721);
+\node[anchor=center] at (19.932,3.95) {$-\frac{2}{3}$};
+\node[anchor=center] at (23.972,4.759) {$0$};
+\node[anchor=center] at (27.294,3.861) {$\frac{1}{2}$};
+\node[anchor=center] at (43.186,5.028) {$3$};
+\node[anchor=center] at (61.861,5.656) {$X$};
 \end{tikzpicture}

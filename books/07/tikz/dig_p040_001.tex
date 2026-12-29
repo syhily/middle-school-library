@@ -1,12 +1,14 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{12.5bp}{15.00bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.95pt] (3,10) -- (55,10);
-\node[anchor=west] at (56,10) {$l$};
-\draw[line width=0.95pt] (25.125,45) -- (28.625,3);
-\draw[dashed,line width=0.85pt] (8,33) -- (44,36);
-\draw[fill=white,line width=0.65pt] (8,33) circle (0.7mm);
-\draw[fill=white,line width=0.65pt] (44,36) circle (0.7mm);
-\node[anchor=east] at (6.4,33) {$A$};
-\node[anchor=south west] at (44.8,36.8) {$B$};
-\node[anchor=north east] at (27.442,8.8) {$P_1$};
-  \path[use as bounding box] ([xshift=-1.36mm,yshift=-6.60mm]current bounding box.south west) rectangle ([xshift=1.36mm,yshift=6.60mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{9.5bp}{11.40bp}\selectfont,inner sep=1pt}]
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.95pt] (4.86,10.45) -- (50.20,10.11);
+\node at (50.99,10.51) {$l$};
+\draw[line width=0.95pt] (21.14,43.75) -- (34.51,1.46);
+\draw[dashed,line width=0.85pt] (8.11,32.44) -- (38.01,41.88);
+\draw[fill=white,line width=0.65pt] (8.11,32.44) circle (0.62mm);
+\draw[fill=white,line width=0.65pt] (38.01,41.88) circle (0.62mm);
+\node at (5.85,33.27) {$A$};
+\node at (40.71,42.71) {$B$};
+\node at (29.95,7.66) {$P_1$};
+\end{pgfinterruptboundingbox}
+\path (3.19,0.222) rectangle (53.448,47.19);
 \end{tikzpicture}

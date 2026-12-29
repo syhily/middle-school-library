@@ -1,28 +1,30 @@
 \begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.02pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
-\coordinate (TL) at (-2.846,2.931);
-\coordinate (TR) at (2.888,2.931);
-\coordinate (BR) at (2.888,-2.803);
-\coordinate (BL) at (-2.846,-2.803);
-\coordinate (L) at (-2.846,-0.821);
-\coordinate (T) at (-1.019,2.931);
-\coordinate (R) at (2.888,1.062);
-\coordinate (B) at (0.920,-2.803);
-\coordinate (D1) at (-1.019,-0.864);
-\coordinate (D2) at (2.888,-0.864);
-\coordinate (D3) at (0.920,-0.864);
+\begin{pgfinterruptboundingbox}
+\coordinate (TL) at (-2.792,3.005);
+\coordinate (TR) at (2.931,2.92);
+\coordinate (BR) at (2.824,-2.823);
+\coordinate (BL) at (-2.93,-2.688);
+\coordinate (L) at (-2.865,-0.831);
+\coordinate (T) at (-0.986,2.984);
+\coordinate (R) at (2.898,1.062);
+\coordinate (B) at (0.884,-2.803);
+\coordinate (D1) at (-1.019,-0.917);
+\coordinate (D2) at (2.912,-0.938);
+\coordinate (D3) at (0.944,-0.983);
 \draw[line width=1.09pt] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
 \draw[line width=1.15pt] (L) -- (T) -- (R) -- (B) -- cycle;
 \draw[dash pattern=on 5pt off 3.5pt] (L) -- (D2);
 \draw[dash pattern=on 5pt off 3.5pt] (T) -- (D1);
 \draw[dash pattern=on 5pt off 3.5pt] (D3) -- (B);
-\node[anchor=center] at (-2.209,2.166) {$\mathrm{III}$};
-\node[anchor=center] at (1.812,2.053) {$\mathrm{II}$};
-\node[anchor=center] at (-1.656,0.354) {$\mathrm{I}$};
-\node[anchor=center] at (0.000,-1.345) {$\mathrm{II}$};
-\node[anchor=center] at (2.223,-1.373) {$\mathrm{I}$};
-\node[anchor=center] at (-2.124,-2.053) {$\mathrm{III}$};
-\node[anchor=center] at (-3.200,-1.699) {$a$};
-\node[anchor=center] at (-1.274,-3.115) {$b$};
+\node[anchor=center] at (-2.183,2.467) {$\mathrm{III}$};
+\node[anchor=center] at (1.875,2.036) {$\mathrm{II}$};
+\node[anchor=center] at (-1.656,0.523) {$\mathrm{I}$};
+\node[anchor=center] at (0.115,-1.19) {$\mathrm{II}$};
+\node[anchor=center] at (2.262,-1.167) {$\mathrm{I}$};
+\node[anchor=center] at (-1.931,-2.089) {$\mathrm{III}$};
+\node[anchor=center] at (-3.085,-1.849) {$a$};
+\node[anchor=center] at (-1.181,-3.039) {$b$};
 \node[anchor=center] at (-0.906,-1.571) {$c$};
-  \path[use as bounding box] ([xshift=-1.43mm,yshift=-2.58mm]current bounding box.south west) rectangle ([xshift=1.43mm,yshift=2.58mm]current bounding box.north east);
+\end{pgfinterruptboundingbox}
+\path (-3.55,-3.513) rectangle (3.093,3.258);
 \end{tikzpicture}

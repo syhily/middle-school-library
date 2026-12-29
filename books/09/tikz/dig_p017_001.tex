@@ -1,8 +1,22 @@
 \begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (2.3,0.8) -- (2.3,2.75) -- (0.611,3.725) -- (-1.077,2.75) -- (-1.077,0.8) -- (0.611,-0.175) -- cycle;
-\draw (2.3,2.75) -- (4.25,0.8) -- (6.914,1.514) -- (7.627,4.177) -- (5.677,6.127) -- (3.014,5.414) -- cycle;
-\draw (4.25,0.8) -- (2.3,0.8) -- (1.325,-0.889) -- (2.3,-2.577) -- (4.25,-2.577) -- (5.225,-0.889) -- cycle;
-\draw (2.3,0.8) -- (2.3,2.75) -- (4.25,0.8) -- cycle;
-\draw[line width=0.5pt] (2.3,1.02) -- (2.52,1.02) -- (2.52,0.8);
-  \path[use as bounding box] ([xshift=-8.17mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=8.17mm,yshift=0.00mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (O) at (0,0);
+\coordinate (B) at (0,2.0);
+\coordinate (A) at (1.22,0);
+\def\sA{2.0}
+\def\sB{1.22}
+\def\sC{2.343}
+\begin{scope}[shift={(O)},rotate=90]
+  \draw[line width=0.55pt] (0,0) -- (\sA,0) -- ++(60:\sA) -- ++(120:\sA) -- ++(180:\sA) -- ++(240:\sA) -- cycle;
+\end{scope}
+\begin{scope}[shift={(O)}]
+  \draw[line width=0.55pt] (0,0) -- (\sB,0) -- ++(-60:\sB) -- ++(-120:\sB) -- ++(-180:\sB) -- ++(120:\sB) -- cycle;
+\end{scope}
+\begin{scope}[shift={(B)},rotate=-58.62]
+  \draw[line width=0.55pt] (0,0) -- (\sC,0) -- ++(60:\sC) -- ++(120:\sC) -- ++(180:\sC) -- ++(240:\sC) -- cycle;
+\end{scope}
+\draw[line width=0.85pt] (O) -- (B) -- (A) -- cycle;
+\draw[line width=0.5pt] (0,0.20) -- (0.20,0.20) -- (0.20,0);
+\end{pgfinterruptboundingbox}
+\path (-3.710,-2.540) rectangle (4.990,4.530);
 \end{tikzpicture}

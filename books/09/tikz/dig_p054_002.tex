@@ -1,18 +1,26 @@
 \begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
-\draw (0,0) -- (4.2,0) -- (1.85,2.5) -- cycle;
-\draw[dashed] (1.85,2.5) -- (1.85,0);
-\draw[dashed] (0,1.25) -- (4.2,1.25);
-\draw[dashed] (0,1.25) -- (0,0);
-\draw[dashed] (4.2,1.25) -- (4.2,0);
-\node[inner sep=1.2pt] at (-0.2,-0.22) {$A$};
-\node[inner sep=1.2pt] at (4.4,-0.22) {$B$};
-\node[inner sep=1.2pt] at (1.85,2.74) {$C$};
-\node[inner sep=1.2pt] at (1.85,-0.26) {$D$};
-\node[inner sep=1.2pt] at (-0.24,1.25) {$F$};
-\node[inner sep=1.2pt] at (4.44,1.25) {$E$};
-\node[inner sep=1.2pt] at (1.45,2) {$1$};
-\node[inner sep=1.2pt] at (2.2,2) {$2$};
-\node[inner sep=1.2pt] at (0.65,0.88) {$1'$};
-\node[inner sep=1.2pt] at (3.55,0.88) {$2'$};
-  \path[use as bounding box] ([xshift=-1.08mm,yshift=-1.74mm]current bounding box.south west) rectangle ([xshift=1.08mm,yshift=1.74mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (0.000,0.000);
+\coordinate (B) at (9.750,0.000);
+\coordinate (C) at (5.450,5.350);
+\coordinate (D) at (5.450,0.000);
+\coordinate (F) at (0.000,2.620);
+\coordinate (E) at (9.750,2.620);
+\draw[line width=0.85pt] (A) -- (B) -- (C) -- cycle;
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (C) -- (D);
+\draw[line width=0.5pt,dashed] (F) -- (E);
+\draw[line width=0.5pt,dashed] (F) -- (A);
+\draw[line width=0.5pt,dashed] (E) -- (B);
+\node[inner sep=1.2pt] at (-0.250,-0.800) {$A$};
+\node[inner sep=1.2pt] at (10.200,-0.800) {$B$};
+\node[inner sep=1.2pt] at (5.450,5.950) {$C$};
+\node[inner sep=1.2pt] at (5.450,-0.800) {$D$};
+\node[inner sep=1.2pt] at (-0.600,3.000) {$F$};
+\node[inner sep=1.2pt] at (10.050,2.700) {$E$};
+\node[inner sep=1.2pt] at (4.800,3.700) {$1$};
+\node[inner sep=1.2pt] at (5.950,3.700) {$2$};
+\node[inner sep=1.2pt] at (0.650,1.800) {$1'$};
+\node[inner sep=1.2pt] at (8.900,1.950) {$2'$};
+\end{pgfinterruptboundingbox}
+\path (-0.820,-1.080) rectangle (10.420,6.350);
 \end{tikzpicture}

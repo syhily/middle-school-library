@@ -1,12 +1,16 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
-\draw (0,0) -- (5.6,0);
-\draw (0,0) -- (-0.18,-0.3) -- (0.18,-0.3) -- cycle;
-\draw[->] (5.6,0) -- (5.6,1.1) node[above] {$F$};
-\draw[->] (3.8,0) -- (3.8,-0.85) node[below] {$W$};
-\draw[->] (3.25,0) -- (3.25,-0.42) node[below] {$mx$};
-\draw[<->] (0.12,0.45) -- (3.8,0.45);
-\draw (0,0) -- (0,0.6);
-\draw (3.8,0) -- (3.8,0.6);
-\node[above] at (1.95,0.42) {$a$};
-  \path[use as bounding box] ([xshift=-1.98mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=1.98mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=2.2pt,>=Latex,every node/.style={font=\fontsize{11.5bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (64.791,28.56);
+\draw[line width=2.2pt] (0.326,12.893) -- (60.548,12.893);
+\draw[line width=1.6pt] (1.142,12.73) -- (-0.326,9.303) -- (2.611,9.303) -- (1.142,12.73);
+\draw[->,line width=1.45pt] (60.222,12.893) -- (60.222,23.011);
+\draw[->,line width=1.45pt] (39.658,12.893) -- (39.658,4.406);
+\draw[line width=1.1pt] (32.64,12.893) -- (32.64,10.282);
+\fill (32.314,10.282) -- (32.967,10.282) -- (32.64,9.139) -- cycle;
+\draw[line width=1.2pt] (0.979,17.952) -- (0.979,12.893);
+\draw[line width=1.2pt] (39.658,18.768) -- (39.658,12.893);
+\draw[<->,line width=1.2pt] (0.979,15.667) -- (39.495,15.667);
+\node[anchor=center,inner sep=1pt,fill=white] at (20.074,15.994) {$a$};
+\node[anchor=center,inner sep=0.6pt] at (32.314,7.018) {$mx$};
+\node[anchor=center,inner sep=0.6pt] at (39.821,1.795) {$W$};
+\node[anchor=center,inner sep=0.6pt] at (60.222,25.623) {$F$};
 \end{tikzpicture}

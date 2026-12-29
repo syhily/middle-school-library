@@ -1,11 +1,18 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw (0,3.2) ellipse (1.35 and 0.38);
-\draw (-1.35,3.2) -- (-1.35,0);
-\draw (1.35,3.2) -- (1.35,0);
-\draw (-1.35,0) arc (180:360:1.35 and 0.38);
-\draw[dashed] (-1.35,0) arc (180:0:1.35 and 0.38);
-\draw[dashed] (0,0) -- (1.15,-0.2);
-\node[above] at (0.52,-0.1) {$r$};
-\node[right] at (1.38,1.6) {$h$};
-  \path[use as bounding box] ([xshift=-1.09mm,yshift=-0.23mm]current bounding box.south west) rectangle ([xshift=1.09mm,yshift=0.23mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.5pt,>=Latex,every node/.style={font=\fontsize{11bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (33.842,39.394);
+\coordinate (CT) at (15.665,33.578);
+\coordinate (CB) at (15.665,5.684);
+\coordinate (TL) at (1.388,33.578);
+\coordinate (TR) at (29.942,33.578);
+\coordinate (BL) at (1.388,5.684);
+\coordinate (BR) at (29.942,5.684);
+\draw (CT) ellipse (14.277mm and 4.693mm);
+\draw (TL) -- (BL);
+\draw (TR) -- (BR);
+\draw (BL) arc[start angle=180,end angle=360,x radius=14.277mm,y radius=4.693mm];
+\draw[dash pattern=on 4.5pt off 3pt] (BR) arc[start angle=0,end angle=180,x radius=14.277mm,y radius=4.693mm];
+\coordinate (RB) at (29.942,5.684);
+\draw[dash pattern=on 4.5pt off 3pt] (CB) -- (RB);
+\node[anchor=center,inner sep=0.6pt] at (31.595,19.565) {$h$};
+\node[anchor=center,inner sep=0.6pt] at (20.887,6.874) {$r$};
 \end{tikzpicture}

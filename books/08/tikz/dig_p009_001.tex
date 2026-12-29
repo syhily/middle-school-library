@@ -1,10 +1,18 @@
 \begin{tikzpicture}[x=6.9545mm, y=6.9545mm, line cap=round, line join=round, >=Stealth, line width=0.55pt, every node/.style={font=\fontsize{9.0bp}{11.0bp}\selectfont, inner sep=1pt}]
-\draw (0,0) -- (3.3,0);
-\draw (0,0) -- (2.229,2.007);
-\draw (0,0) -- (2.894,1.111);
-\draw (1.5,0) arc[start angle=0, end angle=42, radius=1.5];
-\draw (1.5,0) ++(38:0.95) arc[start angle=38, end angle=74, radius=0.95];
-\draw (1.115,1.004) ++(-34:0.95) arc[start angle=-34, end angle=6, radius=0.95];
+\coordinate (O) at (0,0);
+\coordinate (A) at (3.3,0);
+\coordinate (D) at (1.5,0);
+\coordinate (E) at (42:1.5);
+\coordinate (B) at (42:3.0);
+\coordinate (S) at (21:3.1);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (O) -- (S);
+\draw (D) arc[start angle=0, end angle=42, radius=1.5];
+\path[name path=arcD] (D) ++(38:0.95) arc[start angle=38, end angle=74, radius=0.95];
+\path[name path=arcE] (E) ++(-34:0.95) arc[start angle=-34, end angle=6, radius=0.95];
+\draw[name intersections={of=arcD and arcE, by=Sx}] (D) ++(38:0.95) arc[start angle=38, end angle=74, radius=0.95];
+\draw (E) ++(-34:0.95) arc[start angle=-34, end angle=6, radius=0.95];
 \node[anchor=center] at (-0.220,-0.180) {$O$};
 \node[anchor=west] at (3.450,-0.150) {$A$};
 \node[anchor=center] at (2.349,2.127) {$B$};

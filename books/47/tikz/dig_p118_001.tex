@@ -1,25 +1,40 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.6pt]
-\path[fill=black] (2.75,2.373) circle (0.17mm) (4.516,2.117) circle (0.17mm) (6.877,1.969) circle (0.17mm) (8.617,2.287) circle (0.17mm) (9.917,2.19) circle (0.17mm) (11.653,1.934) circle (0.17mm) (13.744,1.975) circle (0.17mm) (15.432,2.403) circle (0.17mm) (16.223,1.837) circle (0.17mm) (18.35,2.366) circle (0.17mm) (19.765,2.177) circle (0.17mm) (21.645,2.339) circle (0.17mm) (23.878,2.316) circle (0.17mm) (24.88,2.315) circle (0.17mm) (26.813,2.388) circle (0.17mm) (28.543,2.454) circle (0.17mm) (6.084,3.733) circle (0.17mm) (6.861,3.705) circle (0.17mm) (8.941,3.482) circle (0.17mm) (11.16,3.398) circle (0.17mm) (12.806,3.814) circle (0.17mm) (13.816,3.632) circle (0.17mm) (15.774,3.403) circle (0.17mm) (17.772,3.911) circle (0.17mm) (19.681,4.081) circle (0.17mm) (21.194,4.24) circle (0.17mm) (23.033,3.904) circle (0.17mm) (24.359,3.79) circle (0.17mm) (9.905,5.558) circle (0.17mm) (12.03,5.516) circle (0.17mm) (13.64,5.271) circle (0.17mm) (14.954,5.131) circle (0.17mm) (16.805,5.393) circle (0.17mm) (18.643,5.098) circle (0.17mm) (20.038,5.904) circle (0.17mm) (21.306,5.62) circle (0.17mm) (12.599,7.217) circle (0.17mm) (14.035,7.398) circle (0.17mm) (15.654,7.268) circle (0.17mm) (17.051,6.816) circle (0.17mm) (19.571,6.896) circle (0.17mm);
-\draw[line width=0.8pt] (0.522,1.217) -- (18.602,21.557) -- (31.293,1.217);
-\draw[line width=0.8pt] (0.522,1.217) -- (31.293,1.217);
-\draw[line width=0.65pt] (15.299,9.04) -- (18.602,21.557);
-\draw[line width=0.65pt] (15.299,9.04) -- (0.522,1.217);
-\draw[line width=0.65pt] (15.299,9.04) -- (31.293,1.217);
-\draw[line width=0.55pt] (15.299,9.04) -- (15.424,1.217);
-\draw[line width=0.55pt] (15.299,9.04) -- (23.945,12.994);
-\draw[line width=0.55pt] (15.299,9.04) -- (10.712,12.681);
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (18.602,22.774) {$A$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (0,0) {$B$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (31.64,0) {$C$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (14.082,8.414) {$P$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (18.011,16.689) {$R_a$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (7.649,5.563) {$R_b$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (23.643,4.172) {$R_c$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (16.689,3.025) {$l_a$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (21.036,11.3) {$l_b$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (11.891,12.621) {$l_c$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (13.491,5.285) {$\alpha$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (18.949,8.414) {$\beta$};
-\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (12.587,11.196) {$\gamma$};
+\coordinate (A) at (18.602,21.557);
+\coordinate (B) at (0.522,1.217);
+\coordinate (C) at (31.293,1.217);
+\coordinate (P) at (15.36,8.66);
+\coordinate (La) at ($(B)!0.488!(C)$);
+\coordinate (Lb) at ($(A)!0.406!(C)$);
+\coordinate (Lc) at ($(B)!0.676!(A)$);
+\begin{scope}
+\clip (P) -- (B) -- (C) -- cycle;
+\foreach \i in {0,1,...,14} {
+  \foreach \j in {0,1,...,51} {
+    \fill ({0.6+0.6*\j+0.3*mod(\i,2)},{1.35+0.53*\i}) circle (0.18mm);
+  }
+}
+\end{scope}
+\draw[line width=0.65pt] (A) -- (P);
+\draw[line width=0.65pt] (B) -- (P);
+\draw[line width=0.65pt] (C) -- (P);
+\draw[line width=0.55pt] (P) -- (La);
+\draw[line width=0.55pt] (P) -- (Lb);
+\draw[line width=0.55pt] (P) -- (Lc);
+\draw[line width=0.6pt] ($(P)+(206.6:2.4)$) arc[start angle=206.6,end angle=271.4,radius=2.4];
+\draw[line width=0.6pt] ($(P)+(271.4:2.4)$) arc[start angle=271.4,end angle=335,radius=2.4];
+\draw[line width=0.8pt] (A) -- (B) -- (C);
+\draw[line width=0.8pt] (B) -- (C);
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (18.7,22.85) {$A$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (0.26,-0.39) {$B$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8.5}{10.03}\selectfont] at (30.6,-0.51) {$C$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (17.16,11.71) {$P$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (18.88,16.06) {$R_a$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (10.24,8.55) {$R_b$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (24.32,6.75) {$R_c$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (14.25,3.82) {$l_a$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (21.16,10.13) {$l_b$};
+\node[anchor=center,inner sep=0.7pt,font=\fontsize{8}{9.44}\selectfont] at (14.55,12.98) {$l_c$};
+\node[anchor=center,inner sep=0.2pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (13.03,4.9) {$\frac{\alpha}{2}$};
+\node[anchor=center,inner sep=0.2pt,font=\fontsize{8}{9.44}\selectfont,fill=white] at (17.71,4.85) {$\frac{\alpha}{2}$};
   \path[use as bounding box] ([xshift=-0.85mm,yshift=-2.33mm]current bounding box.south west) rectangle ([xshift=0.85mm,yshift=2.33mm]current bounding box.north east);
 \end{tikzpicture}

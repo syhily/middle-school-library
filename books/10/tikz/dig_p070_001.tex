@@ -1,13 +1,22 @@
-\begin{tikzpicture}[line cap=round, line join=round, line width=1.15pt, every node/.style={inner sep=1pt, font=\fontsize{17pt}{20pt}\selectfont}]
-\draw[line width=1.15pt] (0,2.1) -- (3.5,2.1);
-\fill (3.5,2.1) circle (2.7pt);
-\node[above=3.5pt] at (3.5,2.1) {$A$};
-\draw[line width=1.15pt] (4.35,2.1) -- (7.9,2.1);
-\draw[fill=white, line width=1.15pt] (4.35,2.1) circle (2.7pt);
-\draw[line width=1.15pt] (0,0.2) -- (3.5,0.2);
-\draw[fill=white, line width=1.15pt] (3.5,0.2) circle (2.7pt);
-\draw[line width=1.15pt] (4.35,0.2) -- (7.9,0.2);
-\fill (4.35,0.2) circle (2.7pt);
-\node[above=3.5pt] at (4.35,0.2) {$A$};
-  \path[use as bounding box] ([xshift=-2.53mm,yshift=-2.43mm]current bounding box.south west) rectangle ([xshift=2.53mm,yshift=2.43mm]current bounding box.north east);
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,line width=1.5pt,every node/.style={inner sep=1pt,font=\fontsize{14pt}{16.8pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (L1) at (0.242,1.961);
+\coordinate (R1) at (4.221,2.066);
+\draw[line width=1.5pt] (L1) -- (R1);
+\fill (4.221,2.066) circle (0.9mm);
+\node at (4.261,2.421) {$A$};
+\coordinate (L2) at (5.261,2.082);
+\coordinate (R2) at (9.087,2.187);
+\draw[line width=1.5pt] (L2) -- (R2);
+\draw[fill=white,line width=1.5pt] (5.261,2.082) circle (0.8mm);
+\coordinate (L3) at (0.315,0.460);
+\draw[line width=1.5pt] (L3) -- (4.253,0.557);
+\draw[fill=white,line width=1.5pt] (4.253,0.557) circle (0.8mm);
+\coordinate (L4) at (5.286,0.655);
+\coordinate (R4) at (9.054,0.662);
+\draw[line width=1.5pt] (L4) -- (R4);
+\fill (5.286,0.655) circle (0.9mm);
+\node at (5.286,0.906) {$A$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (9.41,3.44);
 \end{tikzpicture}

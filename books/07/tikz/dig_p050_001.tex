@@ -1,23 +1,35 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11.5bp}{13.80bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.95pt] (4,6) -- (57,6) -- (41,46) -- cycle;
-\draw[line width=0.8pt] (23.24,26.8) -- (38,6) -- (49.8,24) -- cycle;
-\draw[line width=0.55pt] (21.203,24.598) arc[start angle=227.231,end angle=305.36,radius=3mm];
-\draw[line width=0.55pt] (26.223,26.485) arc[start angle=353.982,end angle=407.231,radius=3mm];
-\node at (22.878,21.212) {$2$};
-\node at (28.482,28.771) {$2$};
-\draw[line width=0.55pt] (48.155,21.491) arc[start angle=236.753,end angle=291.801,radius=3mm];
-\draw[line width=0.55pt] (48.686,26.785) arc[start angle=111.801,end angle=173.982,radius=3mm];
-\node at (49.242,18.428) {$1$};
-\node at (45.334,27.379) {$1$};
-\draw[line width=0.55pt] (35,6) arc[start angle=180,end angle=125.36,radius=3mm];
-\draw[line width=0.55pt] (39.645,8.509) arc[start angle=56.753,end angle=0,radius=3mm];
-\node at (33.202,8.478) {$3$};
-\node at (42.751,8.566) {$3$};
-\node[anchor=east] at (2.5,5.5) {$A$};
-\node[anchor=west] at (58.5,5.5) {$B$};
-\node[anchor=south] at (41,47.6) {$C$};
-\node[anchor=east] at (21.84,27.8) {$M$};
-\node[anchor=west] at (51.2,24.5) {$L$};
-\node[anchor=north] at (38,4.2) {$N$};
-  \path[use as bounding box] ([xshift=-2.14mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=2.14mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.8pt,>=latex,every node/.style={font=\fontsize{13bp}{15.60bp}\selectfont,inner sep=1pt}]
+\begin{pgfinterruptboundingbox}
+\coordinate (V0) at (33.259,33.333);
+\coordinate (V1) at (33.259,33.333);
+\coordinate (V2) at (51.070,22.277);
+\coordinate (V3) at (51.070,22.277);
+\coordinate (V4) at (44.323,5.746);
+\coordinate (V5) at (44.323,5.746);
+\draw[line width=1.8pt] (-0.691,5.782) -- (55.948,5.750);
+\draw[line width=2.1pt] (-0.691,5.782) -- (44.913,43.134);
+\draw[line width=2.4pt] (44.913,43.134) -- (55.948,5.750);
+\draw[line width=2.0pt] (33.259,33.333) -- (44.323,5.746);
+\draw[line width=2.0pt] (33.259,33.333) -- (51.070,22.277);
+\draw[line width=2.0pt] (44.323,5.746) -- (51.070,22.277);
+\draw[line width=1.5pt] ($(V0)+(-140.94:4.738mm)$) arc[start angle=-140.94,end angle=-68.15,radius=4.738mm];
+\draw[line width=1.5pt] ($(V1)+(-31.83:4.738mm)$) arc[start angle=-31.83,end angle=40.06,radius=4.738mm];
+\draw[line width=1.5pt] ($(V2)+(106.45:6.722mm)$) arc[start angle=106.45,end angle=148.17,radius=6.722mm];
+\draw[line width=1.5pt] ($(V3)+(-112.20:7.350mm)$) arc[start angle=-112.20,end angle=-73.56,radius=7.350mm];
+\draw[line width=1.5pt] ($(V4)+(111.85:5.509mm)$) arc[start angle=111.85,end angle=179.95,radius=5.509mm];
+\draw[line width=1.5pt] ($(V5)+(0.02:5.565mm)$) arc[start angle=0.02,end angle=67.80,radius=5.565mm];
+\node at (-3.335,5.726) {$A$};
+\node at (58.372,5.311) {$B$};
+\node at (45.133,44.974) {$C$};
+\node at (31.693,36.043) {$M$};
+\node at (53.847,22.719) {$L$};
+\node at (44.379,2.881) {$N$};
+\node at (32.467,30.534) {$2$};
+\node at (36.377,33.896) {$2$};
+\node at (48.226,26.353) {$1$};
+\node at (50.929,18.035) {$1$};
+\node at (41.787,7.893) {$3$};
+\node at (47.352,7.730) {$3$};
+\end{pgfinterruptboundingbox}
+\path (-6.798,-0.58) rectangle (60.73,49.433);
 \end{tikzpicture}

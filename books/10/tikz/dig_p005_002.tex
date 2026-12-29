@@ -1,9 +1,18 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{8.6pt}{10.32pt}\selectfont}]
-\draw[line width=0.8pt] (0,0) -- (40.6,0) -- (40.6,40.6) -- (0,40.6) -- cycle;
-\draw[line width=0.75pt] (0,0) -- (40.6,40.6);
-\draw[line width=0.6pt] (37,0) -- (37,3.6) -- (40.6,3.6);
-\node[above left=2.5pt] at (20.3,20.3) {$\sqrt{2}$};
-\node[anchor=north] at (20.3,-2.2) {$1$};
-\node[anchor=west] at (42.8,20.3) {$1$};
-  \path[use as bounding box] ([xshift=-0.44mm,yshift=-1.61mm]current bounding box.south west) rectangle ([xshift=0.44mm,yshift=1.61mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{11pt}{13.2pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (SW) at (5.82,7.68);
+\coordinate (SE) at (42.31,7.89);
+\coordinate (NE) at (41.97,44.87);
+\coordinate (NW) at (5.82,44.74);
+\draw[line width=1.4pt] (SW) -- (SE) -- (NE) -- (NW) -- cycle;
+\draw[line width=1.4pt] (SW) -- (NE);
+\coordinate (M1) at ($(SE)!1.5mm!(SW)$);
+\coordinate (M2) at ($(SE)!1.5mm!(NE)$);
+\coordinate (M3) at ($(M1)+(M2)-(SE)$);
+\draw[line width=1.0pt] (M1) -- (M3) -- (M2);
+\node[above left=1pt] at (20.29,28.06) {$\sqrt{2}$};
+\node at (23.87,5.10) {$1$};
+\node at (44.04,26.10) {$1$};
+\end{pgfinterruptboundingbox}
+\path (0,0) rectangle (45.50,47.32);
 \end{tikzpicture}

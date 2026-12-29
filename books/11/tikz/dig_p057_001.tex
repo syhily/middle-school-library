@@ -1,10 +1,15 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw[dashed] (0,0) -- (2.55,1.05) -- (7.25,1.05);
-\draw[dashed] (1.28,2.08) -- (2.55,1.05);
-\draw (0,0) -- (4.7,0) -- (7.25,1.05);
-\draw (0,0) -- (1.28,2.08) -- (5.98,2.08);
-\draw (5.98,2.08) -- (4.7,0);
-\draw (5.98,2.08) -- (7.25,1.05);
-  \path[use as bounding box] ([xshift=-1.56mm,yshift=-1.66mm]current bounding box.south west) rectangle ([xshift=1.56mm,yshift=1.66mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.4pt,>=Latex,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (75.9,24.131);
+\coordinate (J) at (2.445,1.595);
+\coordinate (V1) at (49.006,1.913);
+\coordinate (V2) at (15.52,21.154);
+\coordinate (V3) at (62.081,21.154);
+\coordinate (V4) at (27.213,11.587);
+\coordinate (V5) at (74.412,11.906);
+\draw (J) -- (V1) -- (V5);
+\draw (J) -- (V2) -- (V3);
+\draw (V1) -- (V3);
+\draw (V3) -- (V5);
+\draw[dash pattern=on 5pt off 3pt] (J) -- (V4) -- (V5);
+\draw[dash pattern=on 5pt off 3pt] (V2) -- (V4);
 \end{tikzpicture}

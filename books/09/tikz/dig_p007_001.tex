@@ -1,16 +1,16 @@
 \begin{tikzpicture}[x=0.9cm,y=0.9cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
-\draw (0,0) -- (3.4,0);
-\draw (3.4,0) -- (3.4,4.2);
-\draw (0,0) -- (3.4,4.2);
-\draw[line width=0.5pt] (3.16,0) -- (3.16,0.24) -- (3.4,0.24);
-\node[inner sep=1.2pt, anchor=east] at (-0.2,-0.05) {测者};
-\node[inner sep=1.2pt, anchor=west] at (3.65,-0.05) {日下};
-\node[inner sep=1.2pt] at (3.4,4.48) {日};
-\node[inner sep=1.2pt] at (1.65,-0.36) {至日下为勾};
+\coordinate (O) at (0,0);
+\coordinate (B) at (3.4,0);
+\coordinate (A) at (3.4,4.2);
+\draw (O) -- (B) -- (A) -- cycle;
+\node[inner sep=1.2pt, anchor=east] at (-0.12,-0.03) {测者};
+\node[inner sep=1.2pt, anchor=west] at (3.60,-0.05) {日下};
+\node[inner sep=1.2pt] at (3.52,4.50) {日};
+\node[inner sep=1.2pt] at (1.52,-0.48) {至日下为勾};
 \node[inner sep=1.2pt, rotate=51] at (1.22,2.42) {邪至日为弦};
-\node[inner sep=1.2pt] at (3.95,3.32) {日};
-\node[inner sep=1.2pt] at (3.95,2.89) {高};
-\node[inner sep=1.2pt] at (3.95,2.46) {为};
-\node[inner sep=1.2pt] at (3.95,2.03) {股};
+\node[inner sep=1.2pt] at (4.15,3.35) {日};
+\node[inner sep=1.2pt] at (4.15,2.69) {高};
+\node[inner sep=1.2pt] at (4.15,2.03) {为};
+\node[inner sep=1.2pt] at (4.15,1.37) {股};
   \path[use as bounding box] ([xshift=-1.75mm,yshift=-3.53mm]current bounding box.south west) rectangle ([xshift=1.75mm,yshift=3.53mm]current bounding box.north east);
 \end{tikzpicture}

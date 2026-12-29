@@ -1,31 +1,39 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-% 俯视图（上方）
-\draw (0,0) rectangle (3.3,1.25);
-\draw[dashed] (0.9,0) -- (0.9,1.25);
-\draw[dashed] (2.4,0) -- (2.4,1.25);
-\draw (0,1.48) -- (0,1.68); \draw (3.3,1.48) -- (3.3,1.68);
-\draw (0,1.58) -- (3.3,1.58);
-\node[above] at (1.65,1.58) {$l$};
-\node[below] at (0.45,-0.06) {$x$};
-\node[below] at (1.65,-0.06) {$y$};
-\node[below] at (2.85,-0.06) {$x$};
-% 横截面梯形（左下）
-\begin{scope}[shift={(-0.7,-2.3)}]
-\draw (0,0) -- (0.45,-1.0) -- (1.55,-1.0) -- (2.0,0);
-\draw[dashed] (0,0) -- (2.0,0);
-\draw[dashed] (0.45,0) -- (0.45,-1.0);
-\draw[dashed] (1.55,0) -- (1.55,-1.0);
-\node[above] at (0.225,0) {$z$};
-\node[below] at (1.0,-1.0) {$y$};
-\node[left] at (0.18,-0.5) {$x$};
-\end{scope}
-% 立体槽（右下）
-\begin{scope}[shift={(3.0,-2.1)}]
-\draw (0,0) -- (2.6,0.85) -- (3.1,1.45) -- (0.5,0.6) -- cycle;
-\draw (0,0) -- (0.2,-0.55) -- (2.8,0.3) -- (2.6,0.85);
-\draw (3.1,1.45) -- (3.0,0.95) -- (2.8,0.3);
-\draw[dashed] (0.5,0.6) -- (0.68,0.08) -- (3.0,0.95);
-\draw (0.2,-0.55) -- (0.68,0.08);
-\end{scope}
-  \path[use as bounding box] ([xshift=-6.25mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=6.25mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.8pt,>=Latex,every node/.style={font=\fontsize{11bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (82.85,57.414);
+\draw[line width=1.8pt] (22.675,50.291) -- (55.815,50.291) -- (55.815,35.03) -- (22.675,35.03) -- (22.675,50.291);
+\draw[line width=1.6pt] (34.157,50.146) -- (34.157,35.03);
+\draw[dash pattern=on 6pt off 2.6pt,line width=1.6pt] (45.059,50.146) -- (45.059,35.03);
+\draw[decorate,decoration={brace,amplitude=5pt},line width=1.1pt] (22.675,51.309) -- (55.815,51.309);
+\node[anchor=center,inner sep=0.6pt] at (38.954,55.379) {$l$};
+\draw[decorate,decoration={brace,amplitude=4.4pt,mirror},line width=1.1pt] (22.675,34.593) -- (34.157,34.593);
+\draw[decorate,decoration={brace,amplitude=4.4pt,mirror},line width=1.1pt] (34.157,34.593) -- (45.059,34.593);
+\draw[decorate,decoration={brace,amplitude=4.4pt,mirror},line width=1.1pt] (45.059,34.593) -- (55.815,34.593);
+\node[anchor=center,inner sep=0.6pt] at (28.198,30.814) {$x$};
+\node[anchor=center,inner sep=0.6pt] at (39.681,30.814) {$y$};
+\node[anchor=center,inner sep=0.6pt] at (50.582,30.814) {$x$};
+\draw[dash pattern=on 6.5pt off 2.8pt,line width=1.7pt] (5.959,19.913) -- (29.797,19.913);
+\draw[line width=1.8pt] (5.959,19.913) -- (11.919,7.994);
+\draw[line width=1.8pt] (29.797,19.913) -- (23.838,7.994);
+\draw[line width=1.8pt] (11.919,7.994) -- (23.838,7.994);
+\draw[dash pattern=on 6.5pt off 2.8pt,line width=1.5pt] (12.209,19.768) -- (12.209,7.994);
+\draw[dash pattern=on 6.5pt off 2.8pt,line width=1.5pt] (23.838,19.768) -- (23.838,7.994);
+\draw[decorate,decoration={brace,amplitude=3.2pt},line width=1.1pt] (5.959,20.785) -- (12.209,20.785);
+\node[anchor=center,inner sep=0.6pt] at (9.012,23.547) {$z$};
+\draw[decorate,decoration={brace,amplitude=3.4pt,mirror},line width=1.1pt] (11.919,7.122) -- (23.838,7.122);
+\node[anchor=center,inner sep=0.6pt] at (17.878,3.488) {$y$};
+\draw[decorate,decoration={brace,amplitude=3.4pt},line width=1.1pt] (5.959,19.913) -- (11.919,7.994);
+\node[anchor=center,inner sep=0.6pt] at (6.977,15.553) {$x$};
+\draw[line width=1.8pt] (41.425,18.169) -- (42.297,9.593);
+\draw[line width=1.8pt] (42.297,9.593) -- (47.384,6.686);
+\draw[line width=1.8pt] (47.384,6.686) -- (50.727,12.936);
+\draw[line width=1.8pt] (41.425,18.169) -- (68.46,28.634);
+\draw[line width=1.8pt] (42.297,9.593) -- (69.187,20.64);
+\draw[line width=1.8pt] (47.384,6.686) -- (75.582,18.169);
+\draw[line width=1.8pt] (48.256,5.814) -- (76.6,16.715);
+\draw[line width=1.8pt] (68.46,28.634) -- (69.187,20.64);
+\draw[line width=1.8pt] (69.187,20.64) -- (75.582,18.169);
+\draw[line width=1.8pt] (75.582,18.169) -- (80.379,22.093);
+\draw[line width=1.8pt] (75.582,18.169) -- (76.6,16.715);
+\draw[dash pattern=on 6.5pt off 2.8pt,line width=1.7pt] (41.425,18.169) -- (50.727,12.936);
+\draw[dash pattern=on 6.5pt off 2.8pt,line width=1.7pt] (68.46,28.634) -- (80.379,22.093);
 \end{tikzpicture}

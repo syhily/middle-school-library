@@ -1,16 +1,23 @@
-\begin{tikzpicture}[x=1.1cm,y=1.1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (-2.000,1.200) -- (1.600,2.700) -- (0.000,-1.500) -- (-2.000,1.200);
-\draw (1.600,2.700) -- (1.600,-0.100);
-\draw[dashed] (0.000,-1.500) -- (1.600,-0.100);
-\draw[dashed] (-2.000,1.200) -- (1.600,-0.100);
-\draw[dashed] (1.600,2.700) -- (-1.160,0.066);
-\draw[dashed] (1.600,-0.100) -- (-1.160,0.066);
-\draw[line width=0.6pt] (-0.661,0.036) arc (-3.442:43.662:0.5);
-\node[inner sep=1.2pt] at (1.811,2.941) {$A$};
-\node[inner sep=1.2pt] at (-2.294,1.259) {$B$};
-\node[inner sep=1.2pt] at (0.000,-1.800) {$C$};
-\node[inner sep=1.2pt] at (1.938,-0.134) {$A'$};
-\node[inner sep=1.2pt] at (-1.448,-0.150) {$D$};
-\node[inner sep=1.2pt] at (-0.428,0.334) {$\alpha$};
-  \path[use as bounding box] ([xshift=-9.01mm,yshift=-3.65mm]current bounding box.south west) rectangle ([xshift=9.01mm,yshift=3.65mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.2cm,y=1.2cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{pgfinterruptboundingbox}
+\coordinate (B) at (0.000,0.000);
+\coordinate (A) at (3.413,1.913);
+\coordinate (C) at (1.780,-1.833);
+\coordinate (A1) at (3.427,-0.933);
+\coordinate (D) at ($(B)!0.532!(C)$);
+\draw[line width=1.0pt] (B) -- (A) -- (C) -- (B);
+\draw[line width=1.0pt] (A) -- (A1);
+\draw[line width=1.0pt] (A1) -- (C);
+\draw[line width=0.55pt,dashed] (A) -- (D);
+\draw[line width=0.55pt,dashed] (D) -- (A1);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (B) -- (A1);
+\draw[line width=0.5pt] ($(D)+(0.8:0.55)$) arc (0.8:49.4:0.55);
+\node[inner sep=1.2pt] at (3.680,2.100) {$A$};
+\node[inner sep=1.2pt] at (-0.250,0.100) {$B$};
+\node[inner sep=1.2pt] at (1.750,-2.170) {$C$};
+\node[inner sep=1.2pt] at (3.750,-1.000) {$A'$};
+\node[inner sep=1.2pt] at (0.610,-1.130) {$D$};
+\node[inner sep=1.2pt] at (1.550,-0.800) {$\alpha$};
+\end{pgfinterruptboundingbox}
+\path (-0.320,-2.380) rectangle (3.990,2.210);
 \end{tikzpicture}

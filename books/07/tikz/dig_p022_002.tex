@@ -1,13 +1,15 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw[line width=0.75pt] (28,27) circle (21mm);
-\draw (28,48) -- (28,6);
-\draw (8.58,35) -- (47.42,35);
-\draw[line width=0.5pt] (28,37.2) -- (30.2,37.2) -- (30.2,35);
-\node[anchor=center] at (28,50) {$K$};
-\node[anchor=center] at (28,3.5) {$P$};
-\node[anchor=east] at (7.08,35) {$X_1$};
-\node[anchor=west] at (48.92,35) {$X_2$};
-\node[anchor=center] at (26.5,32.5) {$O$};
-\node[anchor=center] at (31,25) {$M$};
-  \path[use as bounding box] ([xshift=-1.45mm,yshift=-4.49mm]current bounding box.south west) rectangle ([xshift=1.45mm,yshift=4.49mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.75pt] (28.115,25.051) circle (20.8039mm);
+\draw (28.231,50.353) -- (27.712,-0.137);
+\draw (9.503,35.381) -- (46.705,34.712);
+\draw[line width=0.5pt] (27.896,37.661) -- (31.042,37.488) -- (30.488,35.288);
+\node[anchor=center] at (29.869,50.138) {$K$};
+\node[anchor=center] at (29.303,2.693) {$P$};
+\node[anchor=east] at (8.268,35.657) {$X_1$};
+\node[anchor=west] at (49.497,36.327) {$X_2$};
+\node[anchor=center] at (25.081,33.423) {$O$};
+\node[anchor=center] at (31.427,23.697) {$M$};
+\end{pgfinterruptboundingbox}
+\path (2.176,-2.205) rectangle (53.622,53.279);
 \end{tikzpicture}

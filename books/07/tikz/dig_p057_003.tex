@@ -1,22 +1,24 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{10bp}{12.00bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.9pt] (3,34) -- (55,34);
-\draw[line width=0.9pt] (3,18) -- (55,18);
-\draw[dashed,line width=0.8pt] (45,34) -- (45,5);
-\draw[dashed,line width=0.8pt] (23.522,34) -- (45,21);
-\draw[line width=0.55pt] (43.2,34) -- (43.2,32.2) -- (45,32.2);
-\draw[<->,line width=0.7pt] (10.5,34) -- (10.5,18);
-\draw[fill=white,line width=0.65pt] (7,44) circle (0.7mm);
-\draw[fill=white,line width=0.65pt] (45,5) circle (0.7mm);
-\draw[line width=0.95pt] (7,44) -- (23.522,34);
-\draw[line width=0.95pt] (23.522,34) -- (23.522,18);
-\draw[line width=0.95pt] (23.522,18) -- (45,5);
-\node[anchor=east] at (8.8,26) {$d$};
-\node[anchor=south east] at (6.5,44.8) {$A$};
-\node[anchor=south west] at (23.922,34.8) {$C$};
-\node[anchor=north east] at (23.022,16.8) {$D$};
-\node[anchor=west] at (46.2,21) {$K$};
-\node[anchor=west] at (46.3,4.8) {$B$};
-\node[anchor=west] at (56,34) {$l_1$};
-\node[anchor=west] at (56,18) {$l_2$};
-  \path[use as bounding box] ([xshift=-1.27mm,yshift=-2.80mm]current bounding box.south west) rectangle ([xshift=1.27mm,yshift=2.80mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.9pt] (3.186,35.207) -- (55.062,34.186);
+\draw[line width=0.9pt] (2.742,17.897) -- (55.897,16.814);
+\draw[dashed,line width=0.8pt] (45.052,35.372) -- (45,3.525);
+\draw[dashed,line width=0.8pt] (23.78,34.805) -- (45.289,21);
+\draw[line width=0.55pt] (47.615,35.083) -- (44.974,33.149) -- (47.207,32.571);
+\draw[<->,line width=0.7pt] (10.345,35.135) -- (10.242,17.691);
+\draw[fill=white,line width=0.65pt] (7,45.269) circle (0.3699mm);
+\draw[fill=white,line width=0.65pt] (45,3.525) circle (0.5143mm);
+\draw[line width=0.95pt] (7,45.269) -- (23.78,34.805);
+\draw[line width=0.95pt] (23.78,34.805) -- (23.646,17.484);
+\draw[line width=0.95pt] (23.646,17.484) -- (45,3.525);
+\node[anchor=east] at (9.553,26.34) {$d$};
+\node[anchor=south east] at (6.964,43.511) {$A$};
+\node[anchor=south west] at (25.263,36.141) {$C$};
+\node[anchor=north east] at (24.208,15.614) {$D$};
+\node[anchor=west] at (46.943,20.412) {$K$};
+\node[anchor=west] at (48.332,4.047) {$B$};
+\node[anchor=west] at (54.68,32.69) {$l_1$};
+\node[anchor=west] at (54.195,18.155) {$l_2$};
+\end{pgfinterruptboundingbox}
+\path (1.161,0.319) rectangle (57.374,47.352);
 \end{tikzpicture}

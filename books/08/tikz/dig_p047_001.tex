@@ -1,9 +1,15 @@
 \begin{tikzpicture}[line cap=round, line join=round, >=Stealth, line width=0.85pt, every node/.style={font=\fontsize{10.5bp}{12.5bp}\selectfont, inner sep=1pt}]
-\draw[line width=0.9pt] (0,0) circle (2cm);
-\draw[line width=0.85pt] (-2,0) -- (2,0);
-\draw[line width=0.85pt] (-0.3930,1.9610) -- (-1.1184,-1.6581);
-\draw[line width=0.85pt] (0,0) -- (-1.1184,-1.6581);
-\draw[line width=0.85pt] (0,0) -- (-0.3930,1.9610);
+\coordinate (O) at (0,0);
+\coordinate (A) at (-2,0);
+\coordinate (B) at (2,0);
+\coordinate (R) at (-0.3930,1.9610);
+\coordinate (P) at (-1.1184,-1.6581);
+\coordinate (Q) at (intersection of P--R and A--B);
+\draw[line width=0.9pt] (O) circle (2cm);
+\draw[line width=0.85pt] (A) -- (B);
+\draw[line width=0.85pt] (R) -- (P);
+\draw[line width=0.85pt] (O) -- (P);
+\draw[line width=0.85pt] (O) -- (R);
 \node[font=\fontsize{10.5bp}{12.5bp}\selectfont, left=3pt] at (-2,0) {$A$};
 \node[font=\fontsize{10.5bp}{12.5bp}\selectfont, right=3pt] at (2,0) {$B$};
 \node[font=\fontsize{10.5bp}{12.5bp}\selectfont, below right] at (0.06,-0.06) {$O$};

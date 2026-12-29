@@ -1,18 +1,22 @@
-\begin{tikzpicture}[x=0.95cm,y=0.95cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (-2.2,0.6) -- (0,3.2);
-\draw (0,3.2) -- (2,0.6);
-\draw (2,0.6) -- (0.25,-1.5);
-\draw (0.25,-1.5) -- (-2.2,0.6);
-\draw (0,3.2) -- (0.25,-1.5);
-\draw[dashed] (-2.2,0.6) -- (2,0.6);
-\draw[dashed] (0,3.2) -- (-0.25,0.15);
-\draw[dashed] (-2.2,0.6) -- (-0.25,0.15);
-\draw[dashed] (2,0.6) -- (-0.25,0.15);
-\draw[dashed] (0.25,-1.5) -- (-0.25,0.15);
-\node[inner sep=1.2pt] at (0,3.45) {$D$};
-\node[inner sep=1.2pt] at (-2.45,0.6) {$A$};
-\node[inner sep=1.2pt] at (2.25,0.6) {$C$};
-\node[inner sep=1.2pt] at (0.35,-1.78) {$B$};
-\node[inner sep=1.2pt, fill=white] at (-0.53,-0.03) {$D'$};
-  \path[use as bounding box] ([xshift=-4.41mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=4.41mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.1cm,y=1.1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (0.000,0.000);
+\coordinate (D) at (2.222,2.889);
+\coordinate (C) at (4.074,-0.052);
+\coordinate (B) at (2.778,-1.630);
+\coordinate (Dp) at (2.148,-0.444);
+\draw[line width=0.9pt] (D) -- (A) -- (B) -- (C) -- (D);
+\draw[line width=0.9pt] (D) -- (B);
+\draw[line width=0.55pt,dashed] (A) -- (C);
+\draw[line width=0.5pt,dashed] (D) -- (Dp);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (A) -- (Dp);
+\draw[line width=0.5pt,dashed] (Dp) -- (B);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (Dp) -- (C);
+\node[inner sep=1.2pt] at (2.259,3.185) {$D$};
+\node[inner sep=1.2pt] at (-0.296,-0.111) {$A$};
+\node[inner sep=1.2pt] at (4.222,-0.111) {$C$};
+\node[inner sep=1.2pt] at (2.852,-1.926) {$B$};
+\node[inner sep=1.2pt,fill=white] at (1.778,-0.704) {$D'$};
+\end{pgfinterruptboundingbox}
+\path (-0.410,-2.140) rectangle (4.480,3.330);
 \end{tikzpicture}

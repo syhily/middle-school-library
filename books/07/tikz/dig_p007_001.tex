@@ -1,13 +1,15 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw (12,8) -- (58,8) -- (58,42) -- (12,42) -- cycle;
-\draw[dashed] (2,21) -- (12,24.12);
-\draw (12,24.12) -- (50,36);
-\node[anchor=south] at (34,32.1) {$a$};
-\draw[dashed] (2,21) -- (12,19.12);
-\draw (12,19.12) -- (50,12);
-\node[anchor=north] at (34,14.2) {$b$};
-\path[fill=black] (39,25) circle (0.4mm);
-\node[anchor=west] at (41,25.5) {$P$};
-\node[anchor=center] at (1,17) {$X$};
-  \path[use as bounding box] ([xshift=-1.67mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=1.67mm,yshift=0.00mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw (11.852,8.563) -- (58.894,8.627) -- (58.57,40.639) -- (12,40.513) -- cycle;
+\draw[dashed] (-1.47,21.388) -- (11.186,25.88);
+\draw (11.186,25.88) -- (46.154,38.729);
+\node[anchor=south] at (34.068,33.917) {$a$};
+\draw[dashed] (-1.47,21.388) -- (11.288,19.12);
+\draw (11.288,19.12) -- (48.753,12);
+\node[anchor=north] at (35.06,15.112) {$b$};
+\path[fill=black] (39.632,24.095) circle (0.457mm);
+\node[anchor=west] at (43.325,23.683) {$P$};
+\node[anchor=center] at (-0.988,18.824) {$X$};
+\end{pgfinterruptboundingbox}
+\path (-4.455,7.529) rectangle (59.711,42.632);
 \end{tikzpicture}

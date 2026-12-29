@@ -1,20 +1,29 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw (3,34) -- (55,42.32);
-\draw (3,11) -- (55,2.68);
-\draw (2,22.5) -- (56,22.5);
-\draw[dashed] (8,22.5) -- (55,30.02);
-\draw[dashed] (8,22.5) -- (55,14.98);
-\draw[line width=0.5pt,<->] (8,34.8) -- (8,22.5);
-\draw[line width=0.5pt,<->] (8,22.5) -- (8,10.2);
-\draw[line width=0.5pt,<->] (47,41.04) -- (47,28.74);
-\draw[line width=0.5pt,<->] (47,16.26) -- (47,3.96);
-\node[anchor=east] at (6.8,28.65) {$d$};
-\node[anchor=east] at (6.8,16.35) {$d$};
-\node[anchor=west] at (48.4,34.9) {$d'$};
-\node[anchor=west] at (48.4,10.1) {$d'$};
-\node[anchor=south] at (26,38.4) {$a$};
-\node[anchor=north] at (26,6.3) {$b$};
-\node[anchor=east] at (6.8,20.9) {$M$};
-\node[anchor=center] at (38,20.4) {$N$};
-  \path[use as bounding box] ([xshift=-2.68mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=2.68mm,yshift=0.00mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (A1) at (0.801,32.685);
+\coordinate (A2) at (51.475,42.394);
+\coordinate (B1) at (-0.370,14.181);
+\coordinate (B2) at (50.904,6.058);
+\coordinate (M) at (1.576,23.291);
+\coordinate (N) at (37.507,23.403);
+\draw (A1) -- (A2);
+\draw (B1) -- (50.904,6.058);
+\draw (-2.371,23.172) -- (56.290,23.591);
+\draw[->,line width=0.65pt] (6.612,23.241) -- (3.890,23.226);
+\draw[dashed] (M) -- (52.794,33.106);
+\draw[dashed] (M) -- (54.074,14.972);
+\draw[<->,line width=0.5pt] (8.020,33.878) -- (9.334,23.256);
+\draw[<->,line width=0.5pt] (9.334,23.256) -- (7.927,13.055);
+\draw[<->,line width=0.5pt] (42.484,40.529) -- (45.403,23.776);
+\draw[<->,line width=0.5pt] (47.715,23.493) -- (45.735,6.761);
+\node[fill=white,inner sep=0.4pt] at (8.678,28.839) {$d$};
+\node[fill=white,inner sep=0.4pt] at (8.627,17.271) {$d$};
+\node[fill=white,inner sep=0.4pt] at (44.493,33.307) {$d'$};
+\node[fill=white,inner sep=0.4pt] at (46.858,14.242) {$d'$};
+\node[anchor=center] at (23.833,39.388) {$a$};
+\node[anchor=center] at (25.051,7.534) {$b$};
+\node[anchor=center] at (1.156,20.571) {$M$};
+\node[anchor=center] at (37.493,20.136) {$N$};
+\end{pgfinterruptboundingbox}
+\path (-4.418,3.019) rectangle (58.311,44.429);
 \end{tikzpicture}

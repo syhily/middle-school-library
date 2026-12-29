@@ -1,15 +1,17 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw[line width=0.7pt] (4,4) -- (50,4) -- (50,50) -- (4,50) -- cycle;
-\draw[line width=0.85pt] (4,18.38) -- (18.38,50);
-\draw (18.38,50) -- (50,35.62);
-\draw (50,35.62) -- (35.62,4);
-\draw (35.62,4) -- (4,18.38);
-\draw (18.38,50) -- (18.38,18.38);
-\draw (4,18.38) -- (35.62,18.38);
-\draw (18.38,35.62) -- (50,35.62);
-\draw (35.62,35.62) -- (35.62,4);
-\node[anchor=center] at (8.95,33.9) {$c$};
-\node[anchor=center] at (15.6,30.5) {$b$};
-\node[anchor=center] at (11.47,21.48) {$a$};
-  \path[use as bounding box] ([xshift=-0.69mm,yshift=-1.29mm]current bounding box.south west) rectangle ([xshift=0.69mm,yshift=1.29mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.7pt] (3.943,3.908) -- (50,3.677) -- (50,49.862) -- (4,50.115) -- cycle;
+\draw[line width=0.85pt] (3.793,18.714) -- (18.552,49.793);
+\draw (18.552,49.793) -- (50.253,35.413);
+\draw (50.253,35.413) -- (35.217,3.631);
+\draw (35.217,3.631) -- (3.793,18.714);
+\draw (18.552,49.793) -- (18,18.403);
+\draw (3.793,18.714) -- (34.998,18.231);
+\draw (17.711,35.931) -- (50.253,35.413);
+\draw (35.551,35.827) -- (35.217,3.631);
+\node[anchor=center] at (8.143,34.822) {$c$};
+\node[anchor=center] at (16.003,30.719) {$b$};
+\node[anchor=center] at (12.185,21.676) {$a$};
+\end{pgfinterruptboundingbox}
+\path (2.276,3.2) rectangle (50.68,51.948);
 \end{tikzpicture}

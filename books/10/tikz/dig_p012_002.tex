@@ -1,16 +1,25 @@
-\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{8.8pt}{10.56pt}\selectfont}]
-\draw[line width=0.85pt] (0,0) -- (40,0);
-\draw[line width=0.85pt] (0,0) arc[start angle=180,end angle=0,radius=20mm];
-\draw[dashed,line width=0.8pt] (0,0) -- (27,18.735);
-\draw[dashed,line width=0.8pt] (27,18.735) -- (40,0);
-\draw[line width=0.85pt] (27,0) -- (27,18.735);
-\draw[line width=0.6pt] (25,0) -- (25,2) -- (27,2);
-\node[anchor=north east] at (-0.4,-0.8) {$A$};
-\node[anchor=north west] at (40.4,-0.8) {$B$};
-\node[anchor=north] at (27,-1.2) {$O$};
-\node[anchor=south] at (27,19.5) {$C$};
-\node[anchor=north] at (13.5,-1.5) {$a$};
-\node[anchor=north] at (33.5,-1.5) {$1$};
-\node[anchor=east] at (25.3,8.5) {$\sqrt{a}$};
-  \path[use as bounding box] ([xshift=-0.87mm,yshift=-2.23mm]current bounding box.south west) rectangle ([xshift=0.87mm,yshift=2.23mm]current bounding box.north east);
+\begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{9.5pt}{11.4pt}\selectfont}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (-1.182,-0.487);
+\coordinate (B) at (40.713,-0.161);
+\coordinate (C) at (27.0,19.34);
+\coordinate (O) at ($(A)!(C)!(B)$);
+\draw[line width=1.4pt] (A) -- (B);
+\draw[line width=1.4pt] (A) arc[start angle=180.446,end angle=0.446,radius=20.948mm];
+\draw[dashed,line width=1.3pt,dash pattern=on 4.5pt off 2.5pt] (A) -- (C);
+\draw[dashed,line width=1.3pt,dash pattern=on 4.5pt off 2.5pt] (C) -- (B);
+\draw[line width=1.4pt] (C) -- (O);
+\coordinate (P) at ($(O)!1.7mm!(A)$);
+\coordinate (Q) at ($(O)!1.7mm!(C)$);
+\coordinate (R) at ($(P)+(Q)-(O)$);
+\draw[line width=1.0pt] (P) -- (R) -- (Q);
+\node at (-0.75,-2.77) {$A$};
+\node at (40.75,-2.29) {$B$};
+\node at (27.33,-2.44) {$O$};
+\node at (27.76,21.37) {$C$};
+\node at (11.91,-2.47) {$a$};
+\node at (34.09,-2.55) {$1$};
+\node at (23.1,8.34) {$\sqrt{a}$};
+\end{pgfinterruptboundingbox}
+\path (-3.355,-4.572) rectangle (42.483,24.334);
 \end{tikzpicture}

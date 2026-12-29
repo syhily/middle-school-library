@@ -1,18 +1,20 @@
 \begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.8pt,font=\fontsize{8.6pt}{10.32pt}\selectfont}]
-\draw[line width=0.8pt] (0,0) -- (27.6,0) -- (27.6,27.6) -- (0,27.6) -- cycle;
-\draw[line width=0.75pt] (0,0) -- (-13.8,13.8) -- (0,27.6);
-\draw[line width=0.75pt] (0,27.6) -- (27.6,0);
-\draw[line width=0.75pt] (0,0) -- (27.6,27.6);
-\node[anchor=east] at (-14.7,13.8) {$A$};
-\node[anchor=north] at (0,-0.9) {$B$};
-\node[anchor=south] at (0,28.3) {$D$};
-\node[anchor=north] at (27.9,-0.9) {$E$};
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.8pt] (0.266,-0.149) -- (27.807,0.326) -- (27.41,27.766) -- (-0.209,27.333) -- cycle;
+\draw[line width=0.75pt] (0.266,-0.149) -- (-14.027,13.591) -- (-0.209,27.333);
+\draw[line width=0.75pt] (-0.209,27.333) -- (27.807,0.326);
+\draw[line width=0.75pt] (0.266,-0.149) -- (27.41,27.766);
+\node[anchor=east] at (-15.083,13.151) {$A$};
+\node[anchor=north] at (-0.066,-1.399) {$B$};
+\node[anchor=south] at (0.083,28.407) {$D$};
+\node[anchor=north] at (28.283,-0.633) {$E$};
 \node[anchor=south] at (27.9,28.3) {$F$};
-\node at (13.5,17.0) {$C$};
-\node[above left=2pt] at (-6.9,20.7) {$1$};
-\node[below left=2pt] at (-6.9,6.9) {$1$};
+\node at (13.767,17) {$C$};
+\node[above left=2pt] at (-6.31,21.023) {$1$};
+\node[below left=2pt] at (-6.8,6.957) {$1$};
 \node at (-5.5,13.8) {$\sqrt{2}$};
-\node at (8.6,22.1) {$1$};
-\node at (8.6,5.5) {$1$};
-  \path[use as bounding box] ([xshift=-0.77mm,yshift=-1.60mm]current bounding box.south west) rectangle ([xshift=0.77mm,yshift=1.60mm]current bounding box.north east);
+\node at (9.133,21.65) {$1$};
+\node at (9.073,5.65) {$1$};
+\end{pgfinterruptboundingbox}
+\path (-17.624,-3.821) rectangle (29.052,31.919);
 \end{tikzpicture}

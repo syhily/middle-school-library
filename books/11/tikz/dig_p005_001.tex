@@ -1,15 +1,35 @@
-
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
-\draw (-1.15,1.6) -- (1.15,1.6) -- (1.15,1.15) -- (1.6,1.15) -- (1.6,-1.15) -- (1.15,-1.15) -- (1.15,-1.6) -- (-1.15,-1.6) -- (-1.15,-1.15) -- (-1.6,-1.15) -- (-1.6,1.15) -- (-1.15,1.15) -- cycle;
-\draw[dashed] (-1.6,1.15) -- (-1.6,1.6) -- (-1.15,1.6);
-\draw[dashed] (1.6,1.15) -- (1.6,1.6) -- (1.15,1.6);
-\draw[dashed] (-1.6,-1.15) -- (-1.6,-1.6) -- (-1.15,-1.6);
-\draw[dashed] (1.6,-1.15) -- (1.6,-1.6) -- (1.15,-1.6);
-\draw (3,-0.65) -- (4.5,-0.65) -- (4.5,0) -- (3,0) -- cycle;
-\draw (3,0) -- (3.65,0.7) -- (5.15,0.7) -- (4.5,0);
-\draw (4.5,-0.65) -- (5.15,0.05) -- (5.15,0.7);
-\draw[dashed] (3,-0.65) -- (3.65,0.05);
-\draw (3.65,0.05) -- (3.65,0.7);
-\draw (3.65,0.05) -- (5.15,0.05);
-  \path[use as bounding box] ([xshift=-2.12mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=2.12mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.3pt,>=Latex,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (72.02,31.915);
+\coordinate (TL) at (1.506,30.597);
+\coordinate (TR) at (31.161,30.785);
+\coordinate (BR) at (31.444,1.036);
+\coordinate (BL) at (1.695,0.941);
+\coordinate (ITL) at (6.213,25.513);
+\coordinate (ITR) at (26.36,25.513);
+\coordinate (IBR) at (26.36,5.931);
+\coordinate (IBL) at (6.213,5.931);
+\draw (6.213,30.597) -- (26.36,30.785) -- (ITR) -- (31.161,25.513) -- (31.444,5.931) -- (IBR) -- (26.36,1.036) -- (6.213,1.036) -- (IBL) -- (1.695,5.931) -- (1.506,25.513) -- (ITL) -- cycle;
+\draw[dash pattern=on 4pt off 2.5pt] (1.506,25.513) -- (1.506,30.597) -- (6.213,30.597);
+\draw[dash pattern=on 4pt off 2.5pt] (26.36,30.785) -- (31.161,30.785) -- (31.161,25.513);
+\draw[dash pattern=on 4pt off 2.5pt] (31.444,5.931) -- (31.444,1.036) -- (26.36,1.036);
+\draw[dash pattern=on 4pt off 2.5pt] (1.695,5.931) -- (1.695,0.941) -- (6.213,0.941);
+\coordinate (U) at (43.682,13.745);
+\coordinate (V) at (64.206,14.027);
+\coordinate (W) at (43.682,9.038);
+\coordinate (X) at (64.206,9.132);
+\coordinate (Y) at (50.461,21.182);
+\coordinate (Z) at (71.078,21.559);
+\coordinate (P) at (71.266,16.569);
+\coordinate (Q) at (50.461,16.381);
+\draw (U) -- (Y);
+\draw (Y) -- (Z);
+\draw (Z) -- (V);
+\draw (V) -- (U);
+\draw (U) -- (W);
+\draw (W) -- (X) -- (V);
+\draw (X) -- (P) -- (Z);
+\draw (Y) -- (Q);
+\draw (Q) -- (65.9,16.475);
+\draw[dash pattern=on 4pt off 2.5pt] (65.9,16.475) -- (P);
+\draw[dash pattern=on 4pt off 2.5pt] (43.682,9.038) -- (50.461,16.381);
 \end{tikzpicture}

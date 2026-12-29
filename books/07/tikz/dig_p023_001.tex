@@ -1,21 +1,22 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
-\draw[->] (5.12,14) -- (57.2,14);
-\draw[->] (18,5.6) -- (18,49.28);
-\node[anchor=west] at (58.7,12.5) {$X$};
-\node[anchor=west] at (19.8,50.48) {$Y$};
-\draw (32,28) circle (16.33mm);
-\draw (18,19.6) -- (46,36.4);
-\draw[dashed] (18,36.4) -- (46,36.4);
-\draw[dashed] (46,36.4) -- (46,14);
-\draw[line width=0.5pt] (18,34.6) -- (19.8,34.6) -- (19.8,36.4);
-\draw[line width=0.5pt] (46,15.8) -- (44.2,15.8) -- (44.2,14);
-\node[anchor=east,font=\fontsize{7.2bp}{8.64bp}\selectfont] at (16.8,36.4) {$L(0,y)$};
-\node[anchor=west,font=\fontsize{7.2bp}{8.64bp}\selectfont] at (47.2,37.2) {$P(x,y)$};
-\node[anchor=east,font=\fontsize{7.0bp}{8.40bp}\selectfont] at (16.8,20.2) {$K(0,k)$};
-\node[anchor=north east] at (16.2,12.8) {$O$};
-\node[anchor=north,font=\fontsize{6.4bp}{7.68bp}\selectfont] at (24.2,12.6) {$X_1(x_1,0)$};
-\node[anchor=north,font=\fontsize{6.4bp}{7.68bp}\selectfont] at (38.6,12.6) {$X_2(x_2,0)$};
-\node[anchor=north west,font=\fontsize{6.6bp}{7.92bp}\selectfont] at (47,12.6) {$D(x,0)$};
-\node[anchor=center] at (30.5,29) {$M$};
-  \path[use as bounding box] ([xshift=-1.17mm,yshift=-0.75mm]current bounding box.south west) rectangle ([xshift=1.17mm,yshift=0.75mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{9bp}{10.8bp}\selectfont,inner sep=0.6pt}]
+\begin{pgfinterruptboundingbox}
+\draw[->] (8.09,14.1) -- (60.64,13.9);
+\draw[->] (15.86,6.91) -- (15.86,51.88);
+\draw (29.62,27.9) circle (17.42mm);
+\draw (15.86,17.5) -- (43.25,38.38);
+\draw[dashed] (15.86,38.58) -- (43.25,38.38);
+\draw[dashed] (43.25,38.38) -- (43.25,14.2);
+\draw[line width=0.5pt] (18.29,38.48) -- (18.29,36.15) -- (15.86,36.15);
+\node at (13.53,50.91) {$Y$};
+\node at (59.57,11.86) {$X$};
+\node at (10.23,38.67) {$L(0,y)$};
+\node at (50.05,38.87) {$P(x,y)$};
+\node at (9.94,16.92) {$K(0,k)$};
+\node at (14.11,12.25) {$O$};
+\node at (22.66,11.28) {$X_1(x_1,0)$};
+\node at (48.89,11.67) {$X_2(x_2,0)$};
+\node at (48.89,16.53) {$D(x,0)$};
+\node at (30.24,26.05) {$M$};
+\end{pgfinterruptboundingbox}
+\path (3.04,6.753) rectangle (62.633,54.408);
 \end{tikzpicture}

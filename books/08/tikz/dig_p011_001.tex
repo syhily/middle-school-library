@@ -1,9 +1,22 @@
 \begin{tikzpicture}[x=14mm, y=14mm, line cap=round, line join=round, >=Stealth, line width=0.55pt, every node/.style={font=\fontsize{10bp}{12bp}\selectfont, inner sep=1pt}]
-\draw (0.25,0.9682) circle[radius=1];
-\draw (-1.2599,0) -- (0.25,0.9682);
-\draw[dashed] (0.25,0.9682) -- (1.0918,1.5080);
-\draw (0.25,0.9682) -- (0.75,-0.9682);
-\draw (0.75,-0.9682) -- (-0.4181,0.5398);
+\coordinate (B) at (0,0);
+\coordinate (C) at (0.5,0);
+\coordinate (A) at (0.25,0.9682);
+\coordinate (D) at ($(C)+(C)-(A)$);
+\coordinate (E) at (-1.2599,0);
+\coordinate (F) at (intersection of E--A and D--B);
+\coordinate (P) at (-0.75, 0.9682);
+\coordinate (Ae) at ($(A)+(A)-(E)$);
+\path[name path=lineEA] (E) -- (Ae);
+\path[name path=circA] (A) circle[radius=1];
+\draw (A) circle[radius=1];
+\draw[name intersections={of=lineEA and circA, by={Hx,Gx}}] (E) -- (A);
+\draw[dashed] (A) -- (Hx);
+\draw (A) -- (B);
+\draw (A) -- (C);
+\draw (C) -- (D);
+\draw (B) -- (D);
+\draw (B) -- (P);
 \draw[dashed] (-1.50,0) -- (0.70,0);
 \node[anchor=center] at (0.15,1.15) {$A$};
 \node[anchor=center] at (-0.86,0.64) {$G$};

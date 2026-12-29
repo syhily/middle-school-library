@@ -1,27 +1,29 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{11bp}{13.20bp}\selectfont,inner sep=1pt}]
-\draw[line width=0.95pt] (12,14) -- (44,14) -- (44,32) -- (12,32) -- cycle;
-\draw[dashed,line width=0.8pt] (44,32) -- (72.3,32);
-\draw[dashed,line width=0.8pt] (44,14) -- (44,1.8);
-\draw[dashed,line width=0.8pt] (37.102,32) -- (69.3,59.2);
-\draw[dashed,line width=0.8pt] (44,26.173) -- (69.3,4.8);
-\draw[dashed,line width=0.8pt] (18.7,4.8) -- (29.59,14);
-\draw[line width=0.95pt] (18.7,23.2) -- (29.59,14) -- (44,26.173) -- (37.102,32) -- (30,26);
-\path[fill=black] (18.7,23.2) circle (0.5mm);
-\path[fill=black] (30,26) circle (0.5mm);
-\path[fill=black] (18.7,4.8) circle (0.5mm);
-\path[fill=black] (69.3,4.8) circle (0.5mm);
-\path[fill=black] (69.3,59.2) circle (0.5mm);
-\node[anchor=north east] at (11.2,13.2) {$A$};
-\node[anchor=west] at (45.2,13.2) {$B$};
-\node[anchor=south] at (44.5,33) {$C$};
-\node[anchor=east] at (10.8,32) {$D$};
-\node[anchor=north] at (30.59,13) {$E$};
-\node[anchor=south west] at (44.8,26.473) {$F$};
-\node[anchor=south east] at (36.702,32.9) {$G$};
-\node[anchor=south east] at (18.1,23.8) {$P$};
-\node[anchor=east] at (28.8,25.7) {$Q$};
-\node[anchor=east] at (17.5,4.8) {$P'$};
-\node[anchor=north] at (69.3,3.4) {$P''$};
-\node[anchor=south] at (69.3,60.4) {$P'''$};
-  \path[use as bounding box] ([xshift=-0.79mm,yshift=-1.46mm]current bounding box.south west) rectangle ([xshift=0.79mm,yshift=1.46mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\draw[line width=0.95pt] (11.771,14.146) -- (43.79,13.927) -- (43.927,31.954) -- (11.771,32.073) -- cycle;
+\draw[dashed,line width=0.8pt] (43.927,31.954) -- (73.924,31.488);
+\draw[dashed,line width=0.8pt] (43.79,13.927) -- (43.542,1.837);
+\draw[dashed,line width=0.8pt] (36.992,32.183) -- (69.3,59.246);
+\draw[dashed,line width=0.8pt] (43.835,25.785) -- (68.994,3.561);
+\draw[dashed,line width=0.8pt] (18.7,4.8) -- (30.052,14.05);
+\draw[line width=0.95pt] (19.107,23.529) -- (30.052,14.05) -- (43.835,25.785) -- (36.992,32.183) -- (30.037,26);
+\path[fill=black] (19.107,23.529) circle (0.5mm);
+\path[fill=black] (30.037,26) circle (0.5mm);
+\path[fill=black] (18.7,4.8) circle (0.4085mm);
+\path[fill=black] (68.994,3.561) circle (0.3627mm);
+\path[fill=black] (69.3,59.246) circle (0.3627mm);
+\node[anchor=north east] at (8.798,12.701) {$A$};
+\node[anchor=west] at (45.475,12.464) {$B$};
+\node[anchor=south] at (45.007,33) {$C$};
+\node[anchor=east] at (10.507,31.854) {$D$};
+\node[anchor=north] at (30.914,12.68) {$E$};
+\node[anchor=south west] at (45.307,26.308) {$F$};
+\node[anchor=south east] at (36.244,33.453) {$G$};
+\node[anchor=south east] at (16.914,24.014) {$P$};
+\node[anchor=east] at (26.874,26.295) {$Q$};
+\node[anchor=east] at (16.764,5.939) {$P'$};
+\node[anchor=north] at (69.666,1.932) {$P''$};
+\node[anchor=south] at (67.374,61.456) {$P'''$};
+\end{pgfinterruptboundingbox}
+\path (6.909,-2.508) rectangle (74.534,63.928);
 \end{tikzpicture}

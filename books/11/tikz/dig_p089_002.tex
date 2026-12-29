@@ -1,12 +1,25 @@
-\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
-\draw[->] (-0.5,0) -- (4.7,0) node[below right] {$t$};
-\draw[->] (0,-0.9) -- (0,3.0) node[left] {$Y$};
-\draw[line width=1pt] plot[domain=0:4.0,smooth,variable=\x] ({\x},{0.375*\x*(4.0-\x)});
-\draw[->] (0,0) -- (0.92,2.27) node[right] {$v_0$};
-\draw (0.6,0) arc (0:68:0.6);
-\node at (0.78,0.4) {$\varphi$};
-\draw[dashed] (2.0,0) -- (2.0,1.5);
-\node[right] at (2.03,0.78) {$h$};
-\node[below left] at (0,0) {$O$};
-  \path[use as bounding box] ([xshift=-1.67mm,yshift=-4.24mm]current bounding box.south west) rectangle ([xshift=1.67mm,yshift=4.24mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=1.2pt,>=Latex,every node/.style={font=\fontsize{11bp}{12bp}\selectfont,inner sep=0.6pt}]
+\useasboundingbox (0,0) rectangle (58.953,49.104);
+\draw[->] (2.188,17.918) -- (57.585,18.192);
+\draw[->] (8.207,0.684) -- (8.207,47.6);
+\node[anchor=center] at (56.08,15.73) {$t$};
+\node[anchor=center] at (5.882,45.958) {$Y$};
+\node[anchor=center] at (6.976,16.003) {$O$};
+\coordinate (O) at (8.207,17.918);
+\coordinate (T) at (50.062,18.192);
+\coordinate (H) at (28.724,29.818);
+\coordinate (M) at ($(O)!0.5!(T)$);
+\coordinate (K) at ($(H)+(H)-(M)$);
+\coordinate (C1) at ($(O)!0.6667!(K)$);
+\coordinate (C2) at ($(T)!0.6667!(K)$);
+\draw (O) .. controls (C1) and (C2) .. (T);
+\coordinate (HF) at (28.724,18.055);
+\draw[dash pattern=on 4pt off 3pt] (HF) -- (H);
+\node[anchor=center,inner sep=0.6pt] at (32.827,26.125) {$h$};
+\coordinate (V0) at (8.207,17.918);
+\coordinate (Vtip) at (24.757,35.7);
+\draw[->,line width=1.1pt] (V0) -- (Vtip);
+\node[anchor=center,inner sep=0.6pt] at (27.356,36.247) {$v_0$};
+\draw ($(O)+(4.103,0)$) arc[start angle=0,end angle=47,radius=4.103];
+\node[anchor=center,inner sep=0.6pt] at (14.772,21.475) {$\varphi$};
 \end{tikzpicture}

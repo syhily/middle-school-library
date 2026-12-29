@@ -1,9 +1,14 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.8pt,line cap=round,line join=round,>=latex,font=\fontsize{10}{12}\selectfont]
-\draw[->] (-8,0) -- (45,0) node[below left=0.3mm] {$x$};
-\draw[->] (0,-9) -- (0,34) node[below left=0.3mm] {$y$};
-\draw[line width=0.95pt] (0,0) -- (12,25) -- (34,15) -- cycle;
-\node[anchor=south] at (9,25.5) {$(a_1,a_2)$};
-\node[anchor=north west] at (32.5,14.2) {$(b_1,b_2)$};
-\node[anchor=north east] at (-0.5,-0.5) {$O$};
-  \path[use as bounding box] ([xshift=-1.01mm,yshift=-1.69mm]current bounding box.south west) rectangle ([xshift=1.01mm,yshift=1.69mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line width=2.2pt,line cap=round,line join=round,>=latex,font=\fontsize{17}{20}\selectfont]
+\coordinate (O) at (0,0);
+\coordinate (A) at (12,27.5);
+\coordinate (B) at (36.5,15.3);
+\draw[->] (-15.3,0) -- (62.5,0);
+\draw[->] (0,-16.4) -- (0,43.5);
+\draw (O) -- (A) -- (B) -- cycle;
+\node at (14.35,30.5) {$(a_1,a_2)$};
+\node at (42.5,11.0) {$(b_1,b_2)$};
+\node at (-2.8,-3.4) {$O$};
+\node at (61.1,-2.8) {$x$};
+\node at (-2.5,40.8) {$y$};
+  \path[use as bounding box] ([xshift=-1.5mm,yshift=-3.0mm]current bounding box.south west) rectangle ([xshift=1.4mm,yshift=2.8mm]current bounding box.north east);
 \end{tikzpicture}

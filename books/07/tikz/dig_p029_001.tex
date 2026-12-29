@@ -1,30 +1,32 @@
 \begin{tikzpicture}[line cap=round,line join=round,>=Stealth,line width=1.02pt,every node/.style={font=\fontsize{10bp}{12bp}\selectfont,inner sep=1pt}]
-\coordinate (L) at (-3.111,0.731);
-\coordinate (T) at (0.448,3.217);
-\coordinate (Q) at (3.041,-0.412);
-\coordinate (B) at (-0.530,-2.994);
-\coordinate (R) at (3.041,0.731);
-\coordinate (BR) at (3.041,-2.994);
-\coordinate (BL) at (-3.111,-1.933);
-\coordinate (V) at (0.448,0.731);
-\coordinate (Vb) at (-0.530,-1.933);
+\begin{pgfinterruptboundingbox}
+\coordinate (L) at (-3.111,0.725);
+\coordinate (T) at (0.478,3.217);
+\coordinate (Q) at (3.029,-0.442);
+\coordinate (B) at (-0.56,-2.98);
+\coordinate (R) at (3.027,0.756);
+\coordinate (BR) at (3.041,-2.964);
+\coordinate (BL) at (-3.126,-1.915);
+\coordinate (V) at (0.484,0.731);
+\coordinate (Vb) at (-0.534,-1.918);
 \coordinate (U) at (2.224,0.731);
 \draw (L) -- (R);
 \draw (L) -- (BL);
-\draw (BL) -- (-0.530,-1.933);
-\draw (-0.530,0.731) -- (B);
+\draw (BL) -- (-0.534,-1.918);
+\draw (-0.538,0.752) -- (B);
 \draw (B) -- (BR);
 \draw (R) -- (BR);
 \draw[line width=1.13pt] (L) -- (T) -- (Q) -- (B) -- cycle;
 \draw (T) -- (V);
-\node[anchor=center] at (-0.530,1.591) {$\mathrm{III}$};
-\node[anchor=center] at (1.037,1.591) {$\mathrm{II}$};
-\node[anchor=center] at (2.767,0.451) {$\mathrm{I}$};
-\node[anchor=center] at (-2.522,-1.143) {$\mathrm{II}$};
-\node[anchor=center] at (-0.781,-2.184) {$\mathrm{I}$};
-\node[anchor=center] at (2.062,-2.110) {$\mathrm{III}$};
-\node[anchor=center] at (1.155,-1.379) {$c$};
-\node[anchor=west] at (3.22,-1.685) {$a$};
-\node[anchor=center] at (1.603,-3.312) {$b$};
-  \path[use as bounding box] ([xshift=-1.15mm,yshift=-2.78mm]current bounding box.south west) rectangle ([xshift=1.15mm,yshift=2.78mm]current bounding box.north east);
+\node[anchor=center] at (-0.548,1.621) {$\mathrm{III}$};
+\node[anchor=center] at (1.11,1.591) {$\mathrm{II}$};
+\node[anchor=center] at (2.797,0.546) {$\mathrm{I}$};
+\node[anchor=center] at (-2.427,-1.224) {$\mathrm{II}$};
+\node[anchor=center] at (-0.716,-2.257) {$\mathrm{I}$};
+\node[anchor=center] at (2.225,-2.015) {$\mathrm{III}$};
+\node[anchor=center] at (1.192,-1.298) {$c$};
+\node[anchor=west] at (2.987,-1.59) {$a$};
+\node[anchor=center] at (1.668,-3.407) {$b$};
+\end{pgfinterruptboundingbox}
+\path (-3.327,-3.617) rectangle (3.494,3.512);
 \end{tikzpicture}

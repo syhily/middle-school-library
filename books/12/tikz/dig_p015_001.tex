@@ -1,18 +1,22 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.7pt,line cap=round,line join=round,font=\fontsize{9.5}{11.5}\selectfont]
-\draw[line width=0.85pt] (0,0) circle (15.0);
-\draw[dash pattern=on 3pt off 2pt] (0,0) -- (7.50,12.990);
-\draw[dash pattern=on 3pt off 2pt] (0,0) -- (7.50,-12.990);
-\draw[dash pattern=on 3pt off 2pt] (7.50,12.990) -- (7.50,-12.990);
-\draw (-15.0,0) -- (30.0,0);
-\draw[line width=0.8pt] (30.0,0) -- (7.50,12.990);
-\draw[line width=0.8pt] (30.0,0) -- (7.50,-12.990);
-\draw[line width=0.6pt] (5.30,0) -- (5.30,2.2) -- (7.50,2.2);
-\node[anchor=south] at (8.00,12.990) {$A$};
-\node[anchor=north] at (8.00,-12.990) {$B$};
-\node[anchor=east] at (-15.80,0) {$D$};
-\node[anchor=west] at (30.80,0) {$P$};
-\node[anchor=north] at (0,-0.8) {$O$};
-\node[anchor=north] at (7.90,-0.9) {$E$};
-\node[anchor=north] at (15.00,-0.9) {$C$};
-  \path[use as bounding box] ([xshift=-0.95mm,yshift=-2.02mm]current bounding box.south west) rectangle ([xshift=0.95mm,yshift=2.02mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line width=1.35pt,line cap=round,line join=round,>=latex,font=\fontsize{12}{14.5}\selectfont]
+\coordinate (O) at (0,0);
+\coordinate (D) at (-15,0);
+\coordinate (C) at (15,0);
+\coordinate (P) at (27.7,0);
+\coordinate (E) at ({225/27.7},0);
+\coordinate (A) at ($(E)+(0,{sqrt(225-(225/27.7)*(225/27.7))})$);
+\coordinate (B) at ($(A)!2!(E)$);
+\draw[line width=1.4pt] (O) circle (15);
+\draw (D) -- (P);
+\draw[line width=1.4pt] (P) -- (A) (P) -- (B);
+\draw[dash pattern=on 4pt off 2.5pt,line width=1.15pt] (O) -- (A) (O) -- (B) (A) -- (B);
+\draw[line width=0.9pt] ($(E)+(-1.2,0)$) -- ($(E)+(-1.2,1.2)$) -- ($(E)+(0,1.2)$);
+\node at (9.7,14.6) {$A$};
+\node at (9.4,-14.3) {$B$};
+\node at (-16.9,-0.2) {$D$};
+\node at (29.3,-0.1) {$P$};
+\node at (-1.2,-1.9) {$O$};
+\node at (9.9,-1.9) {$E$};
+\node at (16.6,-1.8) {$C$};
+  \path[use as bounding box] ([xshift=-1.0mm,yshift=-0.7mm]current bounding box.south west) rectangle ([xshift=1.0mm,yshift=1.9mm]current bounding box.north east);
 \end{tikzpicture}

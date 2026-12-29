@@ -1,15 +1,20 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=0.65pt,line cap=round,line join=round,>=latex,font=\fontsize{9.5}{11.5}\selectfont]
-\draw (0,0) circle (15);
-\draw[->] (-21,0) -- (22,0) node[below left=0.3mm] {$x$};
-\draw[->] (0,-21) -- (0,23) node[below left=0.3mm] {$y$};
-\draw[line width=0.85pt] (0,0) -- (11.820,9.235);
-\draw[line width=0.85pt] (0,0) -- (-8.604,12.287);
-\draw (5,0) arc (0:38:5);
-\draw (7.5,0) arc (0:125:7.5);
-\node at (19:9) {$\theta_1$};
-\node at (98:10.8) {$\theta_2$};
-\node[anchor=west] at (12.320,10.035) {$(x_1,y_1)$};
-\node[anchor=east] at (-9.104,13.487) {$(x_2,y_2)$};
-\node[anchor=north east] at (-0.6,-0.6) {$O$};
-  \path[use as bounding box] ([xshift=-0.60mm,yshift=-2.22mm]current bounding box.south west) rectangle ([xshift=0.60mm,yshift=2.22mm]current bounding box.north east);
+\begin{tikzpicture}[x=1mm,y=1mm,line width=1.4pt,line cap=round,line join=round,>=latex,font=\fontsize{10.5}{12.5}\selectfont]
+\coordinate (O) at (0,0);
+\coordinate (P1) at (41.5:15);
+\coordinate (P2) at (125.5:15);
+\draw[line width=1.45pt] (O) circle (15);
+\draw[->,line width=1.45pt] (-23.1,0) -- (24.9,0);
+\draw[->,line width=1.45pt] (0,-23.2) -- (0,23.6);
+\node at (22.8,-2.1) {$x$};
+\node at (-1.7,22.0) {$y$};
+\draw[line width=1.45pt] (O) -- (P1);
+\draw[line width=1.45pt] (O) -- (P2);
+\draw[line width=1.1pt] (0:5.35) arc (0:41.5:5.35);
+\draw[line width=1.1pt] (0:3.83) arc (0:125.5:3.83);
+\node at (7.15,2.24) {$\theta_1$};
+\node at (1.1,6.0) {$\theta_2$};
+\node at (16.9,10.9) {$(x_1,y_1)$};
+\node at (-14.2,13.5) {$(x_2,y_2)$};
+\node at (-2.1,-2.25) {$O$};
+  \path[use as bounding box] ([xshift=-0.9mm,yshift=-0.5mm]current bounding box.south west) rectangle ([xshift=0.6mm,yshift=1.5mm]current bounding box.north east);
 \end{tikzpicture}

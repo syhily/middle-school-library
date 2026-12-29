@@ -1,18 +1,34 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{9bp}{11bp}\selectfont,inner sep=0.6pt}]
-\draw[dashed] (4,16) -- (19.321,28.856);
-\draw (19.321,28.856) -- (28.513,36.569);
-\draw[dashed] (4,16) -- (25.25,10.306);
-\draw (25.25,10.306) -- (41.671,5.906);
-\draw (19.321,28.856) -- (25.25,10.306);
-\draw (4,16) -- (44.571,39.162);
-\draw[dashed] (19.321,28.856) -- (44.571,39.162);
-\draw[dashed] (25.25,10.306) -- (44.571,39.162);
-\node[anchor=center] at (22.246,34.704) {$a$};
-\node[anchor=center] at (32.788,5.595) {$b$};
-\node[anchor=east] at (18.121,30.456) {$A$};
-\node[anchor=north] at (23.75,8.906) {$B$};
-\node[anchor=west] at (45.771,39.462) {$P$};
-\node[anchor=north east] at (21.786,18.381) {$O$};
-\node[anchor=north east] at (3.4,15.4) {$X$};
-  \path[use as bounding box] ([xshift=-1.48mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=1.48mm,yshift=0.00mm]current bounding box.north east);
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (18.591,26.613);
+\coordinate (B) at (27.219,10.349);
+\coordinate (Aend) at (33.328,35.565);
+\coordinate (Bend) at (43.883,6.621);
+\path[name path=linea] ($(A)!-1.2!(Aend)$) -- (Aend);
+\path[name path=lineb] ($(B)!-2.0!(Bend)$) -- (Bend);
+\path[name intersections={of=linea and lineb,by=X}];
+\coordinate (dira) at ($(Aend)-(X)$);
+\coordinate (dirb) at ($(Bend)-(X)$);
+\path[name path=lineap] (A) -- ($(A)+(dirb)$);
+\path[name path=linebp] (B) -- ($(B)+(dira)$);
+\path[name intersections={of=lineap and linebp,by=P}];
+\coordinate (O) at ($(A)!0.5!(B)$);
+\draw[dashed] (X) -- (A);
+\draw (A) -- (Aend);
+\draw[dashed] (X) -- (B);
+\draw (B) -- (Bend);
+\draw (A) -- (B);
+\draw[dashed] (A) -- (P);
+\draw[dashed] (B) -- (P);
+\draw[dashed] (X) -- (O);
+\draw (O) -- (P);
+\node[anchor=center] at (26.054,34.001) {$a$};
+\node[anchor=center] at (39.342,5.779) {$b$};
+\node[anchor=center] at (17.185,28.245) {$A$};
+\node[anchor=center] at (27.076,8.282) {$B$};
+\node[anchor=center] at (45.654,19.239) {$P$};
+\node[anchor=center] at (21.906,16.513) {$O$};
+\node[anchor=center] at (1.115,14.059) {$X$};
+\end{pgfinterruptboundingbox}
+\path (-2.119,2.522) rectangle (48.644,38.279);
 \end{tikzpicture}

@@ -1,15 +1,21 @@
-\begin{tikzpicture}[x=0.88cm,y=0.88cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,0) -- (0,4.57);
-\draw (0,3.5) -- (3.6,3.5);
-\draw (0,0) -- (3.6,3.5);
-\draw (0,4.68) circle (0.11);
-\node[inner sep=1.2pt] at (-0.26,4.68) {$D$};
-\node[inner sep=1.2pt] at (-0.25,3.5) {$C$};
-\node[inner sep=1.2pt] at (-0.25,-0.15) {$A$};
-\node[inner sep=1.2pt] at (3.82,3.55) {$B$};
-\node[inner sep=1.2pt, anchor=east] at (-0.32,4) {$3$};
-\node[inner sep=1.2pt, anchor=east] at (-0.3,1.75) {$b$};
-\node[inner sep=1.2pt] at (1.8,3.78) {$6$};
-\node[inner sep=1.2pt] at (2.05,1.5) {$c$};
-  \path[use as bounding box] ([xshift=-1.10mm,yshift=-5.74mm]current bounding box.south west) rectangle ([xshift=1.10mm,yshift=5.74mm]current bounding box.north east);
+\begin{tikzpicture}[x=0.80cm,y=0.80cm,line width=0.75pt,line cap=round,line join=round,every node/.style={font=\large}]
+\begin{pgfinterruptboundingbox}
+\coordinate (A) at (0.000,0.000);
+\coordinate (C) at (0.000,6.150);
+\coordinate (D) at (0.000,9.400);
+\coordinate (B) at (6.950,6.150);
+\draw[line width=0.85pt] (A) -- (D);
+\draw[line width=0.85pt] (C) -- (B);
+\draw[line width=0.85pt] (A) -- (B);
+\draw[line width=0.75pt] (D) circle (0.130);
+\node[inner sep=1.2pt] at (0.000,10.150) {$D$};
+\node[inner sep=1.2pt] at (-0.500,7.950) {$3$};
+\node[inner sep=1.2pt] at (-0.500,6.550) {$C$};
+\node[inner sep=1.2pt] at (-0.400,3.250) {$b$};
+\node[inner sep=1.2pt] at (-0.400,-0.350) {$A$};
+\node[inner sep=1.2pt] at (3.250,6.650) {$6$};
+\node[inner sep=1.2pt] at (7.250,6.650) {$B$};
+\node[inner sep=1.2pt] at (3.800,2.850) {$c$};
+\end{pgfinterruptboundingbox}
+\path (-0.600,-0.550) rectangle (7.350,10.450);
 \end{tikzpicture}
