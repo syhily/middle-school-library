@@ -1,3 +1,4 @@
+import itertools
 import re
 import unicodedata
 
@@ -159,6 +160,19 @@ def align(g, pdf):
         back = transform(source,inverse)*2
         backward = distances(target_dt,back,4*stroke)
         return float(np.mean(forward)+np.mean(backward))
+    if g['circles'] and pdf['circles']:
+        for assigned in itertools.permutations(range(len(pdf['circles'])),len(g['circles'])):
+            for i,j in itertools.combinations(range(len(g['circles'])),2):
+                src_i,src_j = g['circles'][i],g['circles'][j]
+                dst_i,dst_j = pdf['circles'][assigned[i]],pdf['circles'][assigned[j]]
+                if norm(dst_i['center']-dst_j['center']) < 1:
+                    continue
+                ratio = (src_i['radius']/dst_i['radius'] + src_j['radius']/dst_j['radius'])/2
+                z = complex(*(src_j['center']-src_i['center']))/complex(*(dst_j['center']-dst_i['center']))
+                a = z*ratio
+                b = complex(*src_i['center'])-a*complex(*dst_i['center'])
+                matrix = np.array([[a.real,-a.imag,b.real],[a.imag,a.real,b.imag]])
+                trials.append((score(matrix),matrix))
     for source_edge in source_long:
         a,b = [g['points'][i] for i in source_edge['ends']]
         for c,d in target_long:

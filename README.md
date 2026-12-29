@@ -95,12 +95,15 @@ Every figure file is named `dig_p<page>_<n>`: the page of the original scan it c
 
 ### Geometry OCR and compiled TikZ verification
 
+All models and subagents must follow the [figure redrawing and acceptance golden standard](scripts/tools/geo_ocr/GOLDEN_STANDARD.md). Use `visual_compare.py <book> <stem>` for full original/TikZ images, a blue overlay and a structured report, or `visual_compare.py <book> --limit <N>` for a batch audit. Candidate TikZ files can be rendered with `--candidate <path>` before any source edit.
+
 `scripts/tools/geo_ocr/` provides a local, candidate-based pipeline for straight-line and circle figures. It detects fitted primitives and labels, extracts nearby text constraints (currently midpoint/extension constructions), generates a TikZ candidate, compiles figures with the book's preamble, reads the resulting vector PDF, and reports geometric differences. Outputs go to `build/geo_ocr/<book>/<figure>/`; book sources are never rewritten by these commands.
 
 Use the Python environment described in `scripts/tools/vectorize/README.md` (NumPy, OpenCV and PyMuPDF), then run from the repository root:
 
 ```bash
-PY=.venv-vectorize/bin/python
+PY=scripts/tools/geo_ocr/python.sh
+# Optional: GEO_OCR_PYTHON=/absolute/path/to/python (otherwise .venv-vectorize, then python3)
 $PY scripts/tools/geo_ocr/cli.py extract 06 dig_p007_002
 $PY scripts/tools/geo_ocr/cli.py verify  06 dig_p007_002
 $PY scripts/tools/geo_ocr/cli.py audit   06 --limit 12

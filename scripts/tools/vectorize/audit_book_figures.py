@@ -6,7 +6,7 @@ so \zxswfig / \zxswfigpair / \zxswfigtriple render at the exact same physical wi
 size and TikZ scale as inside output/<bid>.pdf.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/audit_book_figures.py <bid> \
+  scripts/tools/geo_ocr/python.sh scripts/tools/vectorize/audit_book_figures.py <bid> \
       --out-dir build/vec_work/book_audit/<bid>/figs --per-page 2 --dpi 160
 
 Outputs out_dir/sheet_XXX.jpg and sheets_index.json, and reports missing_chars and any compile errors.

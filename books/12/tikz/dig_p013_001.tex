@@ -1,23 +1,23 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line width=1.55pt,line cap=round,line join=round,font=\fontsize{12.5}{15}\selectfont]
 \coordinate (O) at (0,0);
-\coordinate (A) at (-20,0);
-\coordinate (B) at (20,0);
+\coordinate (A) at (-19.95,0);
+\coordinate (B) at (19.95,0);
 \coordinate (C) at (9.95,0);
-\coordinate (D) at ($(C)+(0,{sqrt(20*20-9.95*9.95)})$);
+\coordinate (D) at ($(C)+(0,{sqrt(19.95*19.95-9.95*9.95)})$);
 \draw (A) -- (B);
-\draw (A) arc (180:0:20);
+\draw (A) arc (180:0:19.95);
 \draw (O) -- (D);
 \draw (C) -- (D);
-\draw[line width=1.0pt] ($(C)+(-1.85,0)$) -- ($(C)+(-1.85,1.55)$) -- ($(C)+(0,1.55)$);
+\draw[line width=1.2pt] ($(C)+(-1.9,0)$) -- ($(C)+(-1.9,1.78)$) -- ($(C)+(0,1.78)$);
 \draw[decorate,decoration={brace,amplitude=9.5pt,mirror},line width=1.2pt] ($(A)+(0,-4.0)$) -- ($(C)+(0,-4.0)$);
 \node at (-20.5,-2.1) {$A$};
 \node at (20.1,-2.4) {$B$};
 \node at (-0.3,-2.2) {$O$};
 \node at (9.7,-2.1) {$C$};
-\node at ($(D)+(1.7,1.5)$) {$D$};
+\node at ($(D)+(1.83,1.56)$) {$D$};
 \node at (14.9,-2.6) {$b$};
 \node at (-4.6,-9.3) {$a$};
-\node[font=\fontsize{11.3}{13.5}\selectfont] at (0.1,9.3) {$\dfrac{a+b}{2}$};
-\node[font=\fontsize{12.5}{15}\selectfont] at (15.6,8.4) {$\sqrt{ab}$};
+\node[font=\fontsize{11.3}{13.5}\selectfont] at (0.1,9.15) {$\dfrac{a+b}{2}$};
+\node[font=\fontsize{12.5}{15}\selectfont] at (15.6,8.29) {$\sqrt{ab}$};
   \path[use as bounding box] ([xshift=-1.0mm,yshift=-1.0mm]current bounding box.south west) rectangle ([xshift=0.5mm,yshift=1.8mm]current bounding box.north east);
 \end{tikzpicture}

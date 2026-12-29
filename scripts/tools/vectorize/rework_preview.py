@@ -2,7 +2,7 @@
 """Standalone side-by-side preview for semantic TikZ rework tasks (no shared manifest or build dir needed).
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/rework_preview.py \
+  scripts/tools/geo_ocr/python.sh scripts/tools/vectorize/rework_preview.py \
       --slots-json path/to/slots.json --out-dir build/vec_work/rework/<task>/prev --per-page 6 --dpi 100
 
 slots.json: list of objects with keys:

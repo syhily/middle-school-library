@@ -7,8 +7,8 @@ Method:
   -> cv2.findContours (external + holes via RETR_CCOMP) -> approxPolyDP polygon simplification
   -> grouped into \\path[fill=black,even odd rule] with explicit '--' segments (holes preserved, crossings black).
 
-Run with an interpreter that has cv2, numpy, PIL (e.g. /tmp/pdfcheck_venv/bin/python on this machine):
-  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/raster_to_tikz.py <bid> [--workers 3] [--no-ocr]
+Run with the configurable interpreter wrapper (cv2, numpy and PIL required):
+  scripts/tools/geo_ocr/python.sh scripts/tools/vectorize/raster_to_tikz.py <bid> [--workers 3] [--no-ocr]
       [--epsilon 1.6] [--blur 1.15] [--only-missing] [--slots-file ids.txt] [--limit N] [--overwrite]
 
 Default behavior: converts slots that do NOT yet have a .tex file UNLESS --overwrite or --slots-file is given

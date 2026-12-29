@@ -1,8 +1,12 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=1.0pt,line cap=round,line join=round,>=latex,font=\fontsize{10}{12}\selectfont]
+\begin{tikzpicture}[x=1mm,y=1mm,line width=1.0pt,line cap=round,line join=round,font=\fontsize{10}{12}\selectfont]
 \begin{scope}
 \coordinate (O) at (0,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (-7.7,0) -- (20.4,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (0,-6.9) -- (0,24.6);
+\coordinate (XT) at (20.36,0);
+\coordinate (YT) at (0,24.64);
+\draw (-7.7,0) -- (18.46,0);
+\fill (XT) -- ($(XT)+(-2.2,0.36)$) -- ($(XT)+(-2.2,-0.36)$) -- cycle;
+\draw (0,-6.9) -- (0,22.74);
+\fill (YT) -- ($(YT)+(0.36,-2.2)$) -- ($(YT)+(-0.36,-2.2)$) -- cycle;
 \draw plot[domain=0.02:5.6,samples=60] (\x,{20.1*(\x/5.6)^2.1});
 \draw plot[domain=0.02:8.8,samples=60] (\x,{20.1*(\x/8.8)^1.85});
 \draw plot[domain=0.02:11.8,samples=60] (\x,{20.3*(\x/11.8)^1.8});
@@ -11,7 +15,7 @@
 \fill (8.8,20.1) circle (0.3mm);
 \fill (11.8,20.3) circle (0.3mm);
 \fill (16.64,16.21) circle (0.45mm);
-\node at (8.2,22.35) {$k\mathord{>}1$};
+\node at (8.31,22.21) {$k\mathord{>}1$};
 \node at (16.4,11.25) {$k\mathord{=}1$};
 \node at (-1.7,-1.7) {$O$};
 \node at (-1.1,23.4) {$y$};
@@ -20,12 +24,16 @@
 \end{scope}
 \begin{scope}[xshift=30.64mm]
 \coordinate (O) at (0,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (-6.9,0) -- (22.6,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (0,-6.4) -- (0,21.3);
+\coordinate (XT) at (22.64,0);
+\coordinate (YT) at (0,21.29);
+\draw (-6.9,0) -- (20.74,0);
+\fill (XT) -- ($(XT)+(-2.2,0.36)$) -- ($(XT)+(-2.2,-0.36)$) -- cycle;
+\draw (0,-6.4) -- (0,19.39);
+\fill (YT) -- ($(YT)+(0.36,-2.2)$) -- ($(YT)+(-0.36,-2.2)$) -- cycle;
 \draw plot[domain=0.02:19.71,samples=60] (\x,{2.62*sqrt(\x)});
 \draw plot[domain=0.02:20.43,samples=60] (\x,{1.95*sqrt(\x)});
 \draw plot[domain=0.02:20.71,samples=60] (\x,{1.24*sqrt(\x)});
-\node at (12.11,13.35) {$0\mathord{<}k\mathord{<}1$};
+\node at (12.75,13.31) {$0\mathord{<}k\,\mathord{<}1$};
 \node at (-1.7,-1.7) {$O$};
 \node at (-0.8,20.2) {$y$};
 \node at (21.5,-1.1) {$x$};
@@ -33,11 +41,15 @@
 \end{scope}
 \begin{scope}[xshift=63.0mm]
 \coordinate (O) at (0,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (-6.8,0) -- (21.6,0);
-\draw[-{Latex[length=1.5mm,width=0.85mm]}] (0,-6.9) -- (0,21.6);
+\coordinate (XT) at (21.57,0);
+\coordinate (YT) at (0,21.64);
+\draw (-6.8,0) -- (19.67,0);
+\fill (XT) -- ($(XT)+(-2.2,0.36)$) -- ($(XT)+(-2.2,-0.36)$) -- cycle;
+\draw (0,-6.9) -- (0,19.74);
+\fill (YT) -- ($(YT)+(0.36,-2.2)$) -- ($(YT)+(-0.36,-2.2)$) -- cycle;
 \draw plot[domain=0.79:12.93,samples=60] (\x,{104.575/((\x)+1.99)^1.71});
 \draw plot[domain=1.64:17.21,samples=60] (\x,{27.743/((\x)-0.1)^1.02});
-\node at (6.39,13.14) {$k\mathord{<}0$};
+\node at (6.39,13.03) {$k\mathord{<}0$};
 \node at (-2.0,-1.7) {$O$};
 \node at (-1.0,20.4) {$y$};
 \node at (20.6,-1.0) {$x$};

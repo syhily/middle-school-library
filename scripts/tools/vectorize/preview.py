@@ -2,7 +2,7 @@
 """Render side-by-side comparison sheets (original image left vs TikZ .tex right) for converted slots.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/preview.py <bid> [--per-page 9] [--dpi 100] [--out-dir PATH] [--slots-file ids.txt]
+  scripts/tools/geo_ocr/python.sh scripts/tools/vectorize/preview.py <bid> [--per-page 9] [--dpi 100] [--out-dir PATH] [--slots-file ids.txt]
 
 Previews slots that have BOTH an existing .tex file and an existing orig_image in build/vec_work/<bid>/manifest.json.
 Each landscape sheet contains --per-page pairs (4 -> 2x2, 6 -> 3x2, 9 -> 3x3).

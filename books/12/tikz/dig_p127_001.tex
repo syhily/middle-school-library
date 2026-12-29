@@ -1,4 +1,4 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=1.1pt,line cap=round,line join=round,>=latex,font=\fontsize{10.5}{12.5}\selectfont]
+\begin{tikzpicture}[x=1mm,y=1mm,line width=1.1pt,line cap=round,line join=round,font=\fontsize{10.5}{12.5}\selectfont]
 \begin{scope}
 \coordinate (X1) at (4.57,0);
 \coordinate (X2) at (19.68,0);
@@ -7,8 +7,12 @@
 \coordinate (B) at (19.68,18.4);
 \coordinate (AM) at ($(XM)+(0,16.8)$);
 \coordinate (CM) at ($(A)!0.5!(B)$);
-\draw[-{Latex[length=1.7mm,width=0.95mm]}] (-14.5,0) -- (26.8,0);
-\draw[-{Latex[length=1.7mm,width=0.95mm]}] (0,-9.7) -- (0,26.0);
+\coordinate (XT) at (26.75,0);
+\coordinate (YT) at (0,26.04);
+\draw (-14.5,0) -- (24.35,0);
+\fill (XT) -- ($(XT)+(-2.7,0.43)$) -- ($(XT)+(-2.7,-0.43)$) -- cycle;
+\draw (0,-9.7) -- (0,23.64);
+\fill (YT) -- ($(YT)+(0.43,-2.7)$) -- ($(YT)+(-0.43,-2.7)$) -- cycle;
 \draw plot[domain=4.57:19.68,samples=50] (\x,{-0.08321942*\x*\x + 2.85857386*\x - 5.62565331});
 \draw (A) -- (B);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (X1) -- (A);
@@ -16,13 +20,13 @@
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (X2) -- (B);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (0,16.8) -- (AM);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (0,12.05) -- (CM);
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (-7.5,17.7) {$f\left(\dfrac{x_1+x_2}{2}\right)$};
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (-9.6,10.1) {$\dfrac{f(x_1)+f(x_2)}{2}$};
+\node[font=\fontsize{8.5}{10.5}\selectfont] at (-7.5,17.63) {$f\left(\dfrac{x_1+x_2}{2}\right)$};
+\node[font=\fontsize{8.5}{10.5}\selectfont] at (-9.6,10.28) {$\dfrac{f(x_1)+f(x_2)}{2}$};
 \node at (4.3,-1.8) {$x_1$};
 \node at (20.2,-1.8) {$x_2$};
 \node at (12.1,-3.2) {$\dfrac{x_1+x_2}{2}$};
-\node at (-1.6,-2.7) {$O$};
-\node at (25.5,-1.2) {$x$};
+\node at (-1.6,-2.45) {$O$};
+\node at (26.32,-1.63) {$x$};
 \node at (-1.2,22.5) {$y$};
 \node at (4.7,-15.8) {(1)};
 \end{scope}
@@ -34,8 +38,12 @@
 \coordinate (B) at (20.68,6.8);
 \coordinate (AM) at ($(XM)+(0,7.4)$);
 \coordinate (CM) at ($(A)!0.5!(B)$);
-\draw[-{Latex[length=1.7mm,width=0.95mm]}] (-14.0,0) -- (27.4,0);
-\draw[-{Latex[length=1.7mm,width=0.95mm]}] (0,-9.7) -- (0,26.6);
+\coordinate (XT) at (27.39,0);
+\coordinate (YT) at (0,26.64);
+\draw (-14.0,0) -- (24.99,0);
+\fill (XT) -- ($(XT)+(-2.7,0.43)$) -- ($(XT)+(-2.7,-0.43)$) -- cycle;
+\draw (0,-9.7) -- (0,24.24);
+\fill (YT) -- ($(YT)+(0.43,-2.7)$) -- ($(YT)+(-0.43,-2.7)$) -- cycle;
 \draw plot[domain=4.46:20.68,samples=50] (\x,{0.06993847*\x*\x - 2.39943684*\x + 26.51030026});
 \draw (A) -- (B);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (X1) -- (A);
@@ -43,13 +51,13 @@
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (X2) -- (B);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (0,12.0) -- (CM);
 \draw[dash pattern=on 4.5pt off 2.8pt,line width=1.0pt] (0,7.4) -- (AM);
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (-9.6,14.5) {$\dfrac{f(x_1)+f(x_2)}{2}$};
-\node[font=\fontsize{8.5}{10.5}\selectfont] at (-7.7,5.8) {$f\left(\dfrac{x_1+x_2}{2}\right)$};
+\node[font=\fontsize{8.2}{10.2}\selectfont] at (-9.6,14.79) {$\dfrac{f(x_1)+f(x_2)}{2}$};
+\node[font=\fontsize{8.5}{10.5}\selectfont] at (-7.7,5.69) {$f\left(\dfrac{x_1+x_2}{2}\right)$};
 \node at (4.46,-1.75) {$x_1$};
 \node at (21.25,-1.85) {$x_2$};
 \node at (12.57,-3.2) {$\dfrac{x_1+x_2}{2}$};
 \node at (-1.6,-2.7) {$O$};
-\node at (25.9,-1.2) {$x$};
+\node at (26.83,-1.74) {$x$};
 \node at (-1.2,22.2) {$y$};
 \node at (6.5,-16.0) {(2)};
 \end{scope}

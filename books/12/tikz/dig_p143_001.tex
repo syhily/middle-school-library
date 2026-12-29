@@ -1,14 +1,18 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=2.2pt,line cap=round,line join=round,>=latex,font=\fontsize{18}{21}\selectfont]
+\begin{tikzpicture}[x=1mm,y=1mm,line width=2.2pt,line cap=round,line join=round,font=\fontsize{18}{21}\selectfont]
 \coordinate (O) at (0,0);
 \coordinate (A) at (11.9,27.2);
 \coordinate (B) at (36.3,15.25);
-\draw[-{Latex[length=5.2mm,width=1.8mm]}] (-15.3,0) -- (62.5,0);
-\draw[-{Latex[length=5.2mm,width=1.8mm]}] (0,-16.4) -- (0,43.5);
+\coordinate (XT) at (62.49,0);
+\coordinate (YT) at (0,43.25);
+\draw (-14.85,0) -- (59.5,0);
+\fill (XT) -- ($(XT)+(-5.0,0.88)$) -- ($(XT)+(-5.0,-0.88)$) -- cycle;
+\draw (0,-16.0) -- (0,40.25);
+\fill (YT) -- ($(YT)+(0.88,-5.0)$) -- ($(YT)+(-0.88,-5.0)$) -- cycle;
 \draw (O) -- (A) -- (B) -- cycle;
-\node at (14.4,30.2) {$(a_1,a_2)$};
-\node at (43.5,10.65) {$(b_1,b_2)$};
-\node at (-2.84,-3.34) {$O$};
-\node at (60.92,-3.18) {$x$};
-\node at (-2.74,40.86) {$y$};
+\node at (14.37,30.0) {$(a_1,a_2)$};
+\node at (43.77,10.53) {$(b_1,b_2)$};
+\node at (-2.72,-3.34) {$O$};
+\node at (61.15,-3.35) {$x$};
+\node at (-2.83,41.13) {$y$};
   \path[use as bounding box] ([xshift=-1.5mm,yshift=-3.0mm]current bounding box.south west) rectangle ([xshift=1.4mm,yshift=2.8mm]current bounding box.north east);
 \end{tikzpicture}

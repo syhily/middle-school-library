@@ -2,7 +2,7 @@
 """Automated layout checks + side-by-side page rendering for a compiled book PDF.
 
 Usage:
-  /tmp/pdfcheck_venv/bin/python scripts/tools/vectorize/audit_layout_pages.py <bid> \
+  scripts/tools/geo_ocr/python.sh scripts/tools/vectorize/audit_layout_pages.py <bid> \
       --out-dir build/vec_work/book_audit/<bid>/layout --dpi 120
 
 Checks on output/<bid>.pdf:

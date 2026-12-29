@@ -1,20 +1,24 @@
-\begin{tikzpicture}[x=1mm,y=1mm,line width=1.4pt,line cap=round,line join=round,>=latex,font=\fontsize{10.5}{12.5}\selectfont]
+\begin{tikzpicture}[x=1mm,y=1mm,line width=1.4pt,line cap=round,line join=round,font=\fontsize{10.5}{12.5}\selectfont]
 \coordinate (O) at (0,0);
 \coordinate (P1) at (41.5:15);
 \coordinate (P2) at (125.5:15);
+\coordinate (XT) at (25.05,0);
+\coordinate (YT) at (0,23.66);
 \draw[line width=1.45pt] (O) circle (15);
-\draw[->,line width=1.45pt] (-23.1,0) -- (24.9,0);
-\draw[->,line width=1.45pt] (0,-23.2) -- (0,23.6);
-\node[font=\fontsize{11.5}{14}\selectfont] at (23.0,-2.35) {$x$};
-\node[font=\fontsize{11.5}{14}\selectfont] at (-1.7,22.0) {$y$};
+\draw[line width=1.45pt] (-22.96,0) -- ($(XT)+(-0.6,0)$);
+\fill (XT) -- ($(XT)+(-0.9,0.45)$) -- ($(XT)+(-0.9,-0.45)$) -- cycle;
+\draw[line width=1.45pt] (0,-22.94) -- ($(YT)+(0,0.6)$);
+\fill (YT) -- ($(YT)+(0.45,-0.9)$) -- ($(YT)+(-0.45,-0.9)$) -- cycle;
+\node[font=\fontsize{11.5}{14}\selectfont] at (23.02,-2.46) {$x$};
+\node[font=\fontsize{11.5}{14}\selectfont] at (-1.7,21.79) {$y$};
 \draw[line width=1.45pt] (O) -- (P1);
 \draw[line width=1.45pt] (O) -- (P2);
 \draw[line width=1.1pt] (0:5.35) arc (0:41.5:5.35);
 \draw[line width=1.1pt] (0:3.83) arc (0:125.5:3.83);
 \node[font=\fontsize{12.5}{15}\selectfont] at (7.4,2.65) {$\theta_1$};
 \node[font=\fontsize{12.5}{15}\selectfont] at (1.25,6.05) {$\theta_2$};
-\node at (17.05,11.35) {$(x_1,y_1)$};
-\node at (-14.44,13.91) {$(x_2,y_2)$};
-\node[font=\fontsize{11.5}{14}\selectfont] at (-2.1,-2.25) {$O$};
+\node at (17.13,11.59) {$(x_1,y_1)$};
+\node at (-14.57,14.14) {$(x_2,y_2)$};
+\node[font=\fontsize{11.5}{14}\selectfont] at (-1.82,-2.17) {$O$};
   \path[use as bounding box] ([xshift=-0.9mm,yshift=-0.5mm]current bounding box.south west) rectangle ([xshift=0.6mm,yshift=1.5mm]current bounding box.north east);
 \end{tikzpicture}
