@@ -1,3 +1,5 @@
+% 原稿阴影：C-S-M 点纹狭条 + S-M-G 斜线纹三角（原 TikZ 无阴影）；补 S-M 段（PS 延长线，原稿有画）
+\pgfdeclarepatternformonly{fineNE}{\pgfpoint{-0.02cm}{-0.02cm}}{\pgfpoint{0.06cm}{0.06cm}}{\pgfpoint{0.08cm}{0.08cm}}{\pgfsetlinewidth{0.5pt}\pgfpathmoveto{\pgfpoint{-0.02cm}{-0.02cm}}\pgfpathlineto{\pgfpoint{0.06cm}{0.06cm}}\pgfstroke}
 \begin{tikzpicture}[x=0.78cm,y=0.78cm,line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{11.5}{13.8}\selectfont,inner sep=0.5pt}]
 \coordinate (P) at (0,0);
 \coordinate (A) at (-1,0);
@@ -12,11 +14,14 @@
 \coordinate (E) at (-3,-1);
 \coordinate (G) at (3,-1);
 \coordinate (M) at (1,-1);
+\path[pattern=dots] (C) -- (S) -- (M) -- cycle;
+\path[pattern=fineNE] (S) -- (M) -- (G) -- cycle;
 \draw (A) -- (B) -- (C) -- (D) -- cycle;
 \draw (P) -- (Q) -- (R) -- (S) -- cycle;
 \draw (P) -- (R);
 \draw (D) -- (Q) -- (E) -- (F) -- cycle;
 \draw (C) -- (S) -- (G) -- (H) -- cycle;
+\draw (S) -- (M);
 \draw (B) -- (M);
 \draw[dashed] (E) -- (G);
 \node[lbl, left=2pt] at (A) {$A$};

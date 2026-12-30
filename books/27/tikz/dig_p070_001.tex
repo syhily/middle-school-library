@@ -1,48 +1,42 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.92cm,y=0.92cm,every node/.style={inner sep=1.5pt,font=\small}]
+\begin{tikzpicture}[line width=1.6pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
 % 图 4-6
-\draw[thick] (-0.3,0) -- (2.6,0);
-\draw[thick] (1.1,0) -- (1.1,1.7);
-\draw[dashed] (1.1,1.7) -- (2.1,0);
-\draw (1.1,0.18) -- (1.28,0.18) -- (1.28,0);
-\node[above] at (1.1,1.7) {$A$};
-\node[below] at (1.08,0) {$D$};
-\node[below] at (2.12,0) {$D'$};
-\node[below left] at (-0.3,0) {$l$};
-\node at (1.15,-1.15) {图~4-6};
-% 图 4-7 group
-\begin{scope}[shift={(4.2,0)}]
-% (i)
-\draw[thick] (0,0) -- (1.0,1.45) -- (2.0,0) -- cycle;
-\draw[dashed] (1.0,1.45) -- (1.0,0);
-\draw (1.0,0.16) -- (1.16,0.16) -- (1.16,0);
-\node[above] at (1.0,1.45) {$A$};
-\node[below left] at (0,0) {$B$};
-\node[below] at (1.0,0) {$D$};
-\node[below right] at (2.0,0) {$C$};
-\node at (1.0,-0.68) {(i)};
+\draw[line width=2.1pt] (-0.39,-0.61) -- (2.55,-0.61);
+\draw (0.93,1.25) -- (0.93,-0.61);
+\draw[dashed, line width=1.3pt] (0.93,1.25) -- (1.79,-0.61);
+\draw[line width=1.3pt] (0.90,-0.46) -- (1.05,-0.46) -- (1.05,-0.61);
+\node[anchor=south] at (0.93,1.35) {$A$};
+\node[anchor=north] at (0.92,-0.68) {$D$};
+\node[anchor=north] at (1.74,-0.68) {$D'$};
+\node[anchor=east] at (-0.42,-0.52) {$l$};
+\node at (0.88,-1.82) {图~4-6};
+% 图 4-7 (i)
+\draw (4.30,0) -- (5.94,1.50) -- (6.65,0) -- cycle;
+\draw[dashed, line width=1.3pt] (5.94,1.50) -- (5.94,0);
+\draw[line width=1.3pt] (5.94,0.15) -- (6.09,0.15) -- (6.09,0);
+\node[anchor=south] at (5.94,1.60) {$A$};
+\node[anchor=north] at (4.30,-0.07) {$B$};
+\node[anchor=north] at (5.88,-0.07) {$D$};
+\node[anchor=north] at (6.62,-0.07) {$C$};
+\node at (5.58,-1.13) {$(\mathrm{i})$};
 % (ii)
-\begin{scope}[shift={(3.0,0)}]
-\draw[thick] (0.9,0) -- (0.9,1.45) -- (1.95,0) -- cycle;
-\draw (0.9,0.16) -- (1.06,0.16) -- (1.06,0);
-\node[above] at (0.9,1.45) {$A$};
-\node[below left] at (0.9,0) {$B$};
-\node[below right] at (1.95,0) {$C$};
-\node at (1.2,-0.68) {(ii)};
-\end{scope}
+\draw (7.92,0) -- (7.92,1.42) -- (8.89,0) -- cycle;
+\draw[line width=1.3pt] (7.92,0.15) -- (8.07,0.15) -- (8.07,0);
+\node[anchor=south] at (7.92,1.52) {$A$};
+\node[anchor=north east] at (7.86,-0.07) {$B$};
+\node[anchor=north] at (8.86,-0.07) {$C$};
+\node at (8.24,-1.13) {$(\mathrm{ii})$};
 % (iii)
-\begin{scope}[shift={(5.9,0)}]
-\draw[thick] (-0.25,0) -- (2.05,0);
-\draw[thick] (0.78,1.38) -- (0.82,0) (0.78,1.38) -- (2.0,0);
-\draw[dashed] (0.78,1.38) -- (0.28,0);
-\draw[dashed] (0.28,0) -- (0.82,0);
-\draw (0.28,0.15) -- (0.43,0.15) -- (0.43,0);
-\node[above] at (0.78,1.38) {$A$};
-\node[below] at (0.22,0) {$D$};
-\node[below] at (0.88,0) {$B$};
-\node[below right] at (2.0,0) {$C$};
-\node at (1.0,-0.68) {(iii)};
-\end{scope}
-\node at (4.0,-1.48) {图~4-7};
-\end{scope}
+\draw[dashed, line width=1.3pt] (10.06,0) -- (11.17,0);
+\draw (11.17,0) -- (12.26,0);
+\draw (10.74,1.34) -- (11.17,0);
+\draw (10.74,1.34) -- (12.26,0);
+\draw[dashed, line width=1.3pt] (10.74,1.34) -- (10.70,0);
+\draw[line width=1.3pt] (10.70,0.15) -- (10.85,0.15) -- (10.85,0);
+\node[anchor=south] at (10.74,1.44) {$A$};
+\node[anchor=north] at (10.74,-0.07) {$D$};
+\node[anchor=north] at (11.17,-0.07) {$B$};
+\node[anchor=north] at (12.20,-0.07) {$C$};
+\node at (11.19,-1.13) {$(\mathrm{iii})$};
+\node at (8.55,-1.81) {图~4-7};
   \path[use as bounding box] ([xshift=-5.10mm,yshift=-4.55mm]current bounding box.south west) rectangle ([xshift=5.10mm,yshift=4.55mm]current bounding box.north east);
 \end{tikzpicture}

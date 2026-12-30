@@ -1,15 +1,16 @@
 \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick,>=latex]
 \draw (0,0) rectangle (10.6,4.6);
-% earth ground curve and mountain on right
-\draw (-0.0,0.0) -- (1.6,1.15) -- (3.4,1.7) -- (5.6,2.05) -- (7.2,2.2) -- (10.6,2.25);
-\draw (7.0,2.2) .. controls (8.0,2.5) and (8.7,3.8) .. (9.2,4.05) .. controls (9.6,3.7) and (10.0,2.5) .. (10.45,2.25);
-\node at (9.25,3.15) {高山};
-\node at (5.2,0.75) {地球};
-% solid circular-ish orbit path from ground up to peak
-\draw (0.05,0.2) .. controls (1.8,2.2) and (4.5,3.4) .. (9.2,4.05);
-% dashed cannon trajectories from peak back left (or from left cannon to peak)
-\draw[dashed,->] (9.15,4.0) .. controls (5.5,3.95) and (2.8,2.9) .. (0.9,2.45);
-\draw[dashed,->] (9.15,4.02) .. controls (6.5,3.2) and (4.0,1.9) .. (1.75,1.2);
-\draw[dashed,->] (9.12,4.05) .. controls (7.2,2.85) and (5.2,1.95) .. (3.4,1.7);
-  \path[use as bounding box] ([xshift=-0.71mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=0.71mm,yshift=0.00mm]current bounding box.north east);
+% continuous earth ground line through under the mountain to the right frame edge
+\draw (0,0.40) -- (1.65,0.92) -- (4.03,1.44) -- (7.66,1.77) -- (10.6,1.79);
+% mountain
+\draw (7.66,1.77) .. controls (8.4,2.2) and (8.8,3.3) .. (9.15,3.89) .. controls (9.55,3.3) and (10.1,2.3) .. (10.42,1.78);
+% cannon at the peak
+\draw[thick] (9.01,3.93) -- (9.29,3.93);
+\draw[thick] (9.15,3.79) -- (9.15,4.07);
+\node at (9.15,2.90) {高山};
+\node at (5.75,1.00) {地球};
+% dashed cannon trajectories from the peak (longest ends mid-air at upper left)
+\draw[dashed,->] (9.10,3.92) .. controls (5.60,3.80) and (2.30,2.60) .. (0.35,1.98);
+\draw[dashed,->] (9.10,3.92) .. controls (6.00,3.75) and (2.50,2.50) .. (1.60,1.05);
+\draw[dashed,->] (9.10,3.92) .. controls (7.10,2.70) and (5.40,1.90) .. (4.12,1.52);
 \end{tikzpicture}

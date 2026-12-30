@@ -1,19 +1,19 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.2pt,font=\fontsize{11.5}{13.5}\selectfont}]
-\draw[thick] (0,0) -- (4.655,0);
-\draw[thick] (0,0) -- (3.666,2.291);
-\draw[thick] (3.061,1.913) -- (3.325,0.000);
-\draw[thick] (0,0) -- (3.156,1.224);
-\fill (3.156,1.224) circle[radius=1.1pt];
-\draw (1.363,0.556) arc[start angle=21.20,end angle=32.00,radius=1.472cm];
-\draw (1.472,0.013) arc[start angle=0,end angle=21.20,radius=1.472cm];
-\draw (2.858,1.109) arc[start angle=201.20,end angle=97.84,radius=0.320cm];
-\node at (1.852,0.927) {$\alpha$};
-\node at (2.101,0.393) {$\beta$};
-\node at (2.639,1.529) {$\theta$};
-\node[below left] at (0,0) {$A$};
-\node[above left] at (3.061,1.913) {$B$};
-\node[below] at (3.325,0.000) {$C$};
-\node[right] at (3.204,1.338) {$P$};
-  \path[use as bounding box] ([xshift=-0.62mm,yshift=-4.28mm]current bounding box.south west) rectangle ([xshift=0.62mm,yshift=4.28mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{16}{19}\selectfont, inner sep=1.2pt}]
+% fig 4-27: acute angle A, rays AB (37.85deg) and AC; line BC through P on segment;
+% AP drawn; theta = angle APB marked by small arc at P; alpha/beta labels only, no arcs at A
+% (unit = 62 px of the scan, A at scan (49,189.5))
+\draw[line width=0.9pt] (0,0) -- (4.63,0);
+\draw[line width=0.9pt] (0,0) -- (3.587,2.788);
+\draw[line width=0.85pt] (2.709,2.104) -- (3.739,0);
+\draw[line width=0.85pt] (0,0) -- (3.062,1.382);
+\fill (3.062,1.382) circle[radius=1.6pt];
+\draw[line width=0.6pt] (2.923,1.613) arc[start angle=121,end angle=200,radius=0.27];
+\node at (2.598,2.390) {$B$};
+\node at (3.642,-0.321) {$C$};
+\node at (3.537,1.561) {$P$};
+\node at (-0.015,-0.358) {$A$};
+\node at (1.463,0.911) {$\alpha$};
+\node at (1.543,0.356) {$\beta$};
+\node at (2.600,1.515) {$\theta$};
+  \path[use as bounding box] ([xshift=-1.6mm,yshift=-1.6mm]current bounding box.south west) rectangle ([xshift=1.6mm,yshift=1.6mm]current bounding box.north east);
 \end{tikzpicture}
-

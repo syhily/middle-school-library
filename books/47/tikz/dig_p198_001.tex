@@ -1,25 +1,31 @@
 \begin{tikzpicture}[line width=0.82pt, line cap=round, line join=round, every node/.style={font=\fontsize{11}{12.5}\selectfont, inner sep=1.3pt}]
-\draw[pattern=north east lines] (4.248,4.262) -- (2.5,5.383) -- (0.616,3.706) -- cycle;
-\draw[pattern=north east lines] (5.155,3.101) -- (2.5,0.572) -- (0.422,3.419) -- cycle;
-\draw (2.5,6.5) -- (2.5,0.452);
-\draw (2.5,6.5) -- (5.617,2.51);
-\draw (2.5,6.5) -- (-1.032,1.264);
-\draw (2.205,5.572) -- (5.814,3.259);
-\draw (2.029,0.124) -- (5.99,3.896);
-\draw (2.687,5.549) -- (0.185,3.323);
-\draw (2.677,0.33) -- (0.194,3.731);
-\draw (4.644,4.323) -- (-1.142,3.437);
-\draw (5.505,3.078) -- (-1.095,3.521);
-\draw[dash pattern=on 7pt off 3pt on 1.2pt off 3pt] (-1.446,3.503) -- (6.069,3.443);
-\node[] at (2.5,6.84) {$S$};
-\node[, fill=white] at (4.568,4.512) {$A$};
-\node[] at (2.82,5.433) {$B$};
-\node[, fill=white] at (0.916,3.946) {$C$};
-\node[, fill=white] at (5.475,2.901) {$A'$};
-\node[] at (2.84,0.422) {$B'$};
-\node[, fill=white] at (0.102,3.159) {$C'$};
-\node[, fill=white] at (0.321,3.769) {$D$};
-\node[] at (-0.796,3.838) {$E$};
-\node[] at (5.569,3.788) {$F$};
-  \path[use as bounding box] ([xshift=-6.49mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=6.49mm,yshift=0.00mm]current bounding box.north east);
+\pgfdeclarepatternformonly{p198ne}{\pgfqpoint{-0.9pt}{-0.9pt}}{\pgfqpoint{3.1pt}{3.1pt}}{\pgfqpoint{3.1pt}{3.1pt}}{\pgfsetlinewidth{0.55pt}\pgfpathmoveto{\pgfqpoint{-0.9pt}{-0.9pt}}\pgfpathlineto{\pgfqpoint{3.1pt}{3.1pt}}\pgfusepath{stroke}}
+\pgfdeclarepatternformonly{p198nw}{\pgfqpoint{-1pt}{-1pt}}{\pgfqpoint{7.3pt}{7.3pt}}{\pgfqpoint{7.3pt}{7.3pt}}{\pgfsetlinewidth{0.7pt}\pgfpathmoveto{\pgfqpoint{-1pt}{7.3pt}}\pgfpathlineto{\pgfqpoint{7.3pt}{-1pt}}\pgfusepath{stroke}}
+\draw[pattern=p198ne] (3.266,5.041) -- (2.5,5.55) -- (1.610,4.410) -- cycle;
+\draw[pattern=p198nw] (1.091,3.196) -- (4.497,2.713) -- (2.5,1.375) -- cycle;
+\draw[line width=1.1pt] (2.5,6.49) -- (2.5,0.959);
+\draw (2.5,6.49) -- (5.094,1.584);
+\draw (2.5,6.49) -- (0.286,1.314);
+\draw (2.5,5.55) -- (5.936,3.268);
+\draw (2.5,5.55) -- (0.390,2.859);
+\draw (2.5,1.375) -- (6.040,3.748);
+\draw (2.5,1.375) -- (0.574,3.865);
+\draw (-1.284,3.308) -- (3.684,5.201);
+\draw (-1.308,3.537) -- (5.016,2.639);
+\draw (-1.344,3.4715) -- (-0.853,3.4715);
+\draw[dash pattern=on 7pt off 3pt on 1.2pt off 3pt] (-0.853,3.4715) -- (5.628,3.4715);
+\draw (5.628,3.4715) -- (6.166,3.4715);
+\draw[fill=black] (-0.853,3.4715) circle[radius=0.075];
+\draw[fill=black] (5.628,3.4715) circle[radius=0.075];
+\node[] at (2.5,6.67) {$S$};
+\node[] at (2.78,5.52) {$B$};
+\node[] at (3.97,5.17) {$A$};
+\node[] at (1.33,4.66) {$C$};
+\node[] at (0.82,3.88) {$D$};
+\node[] at (-0.75,3.85) {$E$};
+\node[] at (5.73,3.85) {$F$};
+\node[] at (0.59,2.95) {$C'$};
+\node[] at (4.75,2.62) {$A'$};
+\node[] at (2.85,1.11) {$B'$};
+  \path[use as bounding box] ([xshift=-6.5mm,yshift=-1.5mm]current bounding box.south west) rectangle ([xshift=6.5mm,yshift=1.5mm]current bounding box.north east);
 \end{tikzpicture}

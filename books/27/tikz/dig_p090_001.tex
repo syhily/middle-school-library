@@ -1,25 +1,25 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.72cm,y=0.72cm,every node/.style={inner sep=1pt,font=\fontsize{11.5}{13.5}\selectfont}]
-\coordinate (A) at (0,4.2);
-\coordinate (B) at (-2.2,0);
-\coordinate (C) at (2.2,0);
-\coordinate (D) at (0,0);
-\draw[thick] (B) -- (A) -- (C) -- cycle;
-\draw[thick] (A) -- (D);
-\draw[thick] (0,1.331) circle[radius=0.958cm];
-\draw[thick] (B) -- (0,1.331);
-\draw[thick] (C) -- (0,1.331);
-\draw ({-2.2+0.78*cos(0)},{0.78*sin(0)}) arc[start angle=0,end angle=31.15,radius=0.5616cm];
-\draw ({2.2-0.78},{0}) arc[start angle=180,end angle=148.85,radius=0.5616cm];
-\node[above] at (A) {$A$};
-\node[below left] at (B) {$B$};
-\node[below right] at (C) {$C$};
-\node[below] at (D) {$D$};
-\node[right] at (0.12,1.42) {$O$};
-\node[left] at (-0.05,0.62) {$r$};
-\node[above left] at (-1.25,2.22) {$l$};
-\node[above right] at (1.25,2.22) {$l$};
-\node[below] at (-1.1,0) {$R$};
-\node[below] at (1.1,0) {$R$};
-\node at (-1.18,0.27) {$\theta$};
-\node at (1.22,0.28) {$\theta$};
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{22}{26}\selectfont, inner sep=1.2pt}]
+% fig 4-28: axis section of cone circumscribing a sphere: triangle ABC (apex A), incircle O
+% tangent to all sides, axis AD, BO drawn (theta = angle OBC = half base angle), no CO in print
+% (unit = 47 px of the scan, B at scan (20,313); O = exact incenter, r = inradius)
+\draw[line width=0.95pt] (2.415,5.585) -- (0,0) -- (4.926,0) -- cycle;
+\draw[line width=0.9pt] (2.415,5.585) -- (2.415,0);
+\draw[line width=0.95pt] (2.445,1.606) circle[radius=1.606];
+\draw[line width=0.85pt] (0,0) -- (2.445,1.606);
+\draw[line width=0.6pt] (1.474,0.207) arc[start angle=8,end angle=31,radius=1.489];
+\draw[line width=0.6pt] (4.714,0.4645) arc[start angle=114.5,end angle=180,radius=0.51];
+\node at (2.455,5.989) {$A$};
+\node at (-0.006,-0.478) {$B$};
+\node at (4.783,-0.317) {$C$};
+\node at (2.485,-0.413) {$D$};
+\node at (2.894,1.611) {$O$};
+\node at (2.777,0.794) {$r$};
+\node at (0.815,2.659) {$l$};
+\node at (4.117,2.847) {$l$};
+\node at (1.243,-0.453) {$R$};
+\node at (3.745,-0.366) {$R$};
+\node at (0.981,0.270) {$\theta$};
+\node at (4.041,0.366) {$2$};
+\node at (4.305,0.760) {$\theta$};
+  \path[use as bounding box] ([xshift=-1.4mm,yshift=-1.4mm]current bounding box.south west) rectangle ([xshift=1.4mm,yshift=1.4mm]current bounding box.north east);
 \end{tikzpicture}

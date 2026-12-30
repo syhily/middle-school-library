@@ -1,19 +1,21 @@
 \begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{22}{26}\selectfont, inner sep=1.2pt}]
 \draw[line width=0.95pt] (0,0) -- (8,0) -- (8,5) -- (0,5) -- cycle;
-\draw[line width=0.7pt, pattern=north east lines] (0,4.18) -- (0.82,4.18) -- (0.82,5) -- (0,5) -- cycle;
-\draw[line width=0.7pt, pattern=north east lines] (7.18,4.18) -- (8,4.18) -- (8,5) -- (7.18,5) -- cycle;
-\draw[line width=0.7pt, pattern=north east lines] (0,0) -- (0.82,0) -- (0.82,0.82) -- (0,0.82) -- cycle;
-\draw[line width=0.7pt, pattern=north east lines] (7.18,0) -- (8,0) -- (8,0.82) -- (7.18,0.82) -- cycle;
-\draw[dashed, line width=0.7pt] (0.82,0.82) -- (7.18,0.82) -- (7.18,4.18) -- (0.82,4.18) -- cycle;
-\node[anchor=south] at (0.41,5.22) {$x$};
-\node[anchor=east] at (-0.2,4.59) {$x$};
-\draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.65pt] (-0.05,-0.68) -- (8.05,-0.68);
-\draw[line width=0.55pt] (0,-0.15) -- (0,-0.88);
-\draw[line width=0.55pt] (8,-0.15) -- (8,-0.88);
-\node[anchor=north] at (4,-0.78) {$32$};
-\draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.65pt] (8.68,-0.05) -- (8.68,5.05);
-\draw[line width=0.55pt] (8.15,0) -- (8.88,0);
-\draw[line width=0.55pt] (8.15,5) -- (8.88,5);
-\node[anchor=west] at (8.78,2.5) {$20$};
+\draw[line width=0.7pt, pattern=north east lines] (0,4.04) -- (0.96,4.04) -- (0.96,5) -- (0,5) -- cycle;
+\draw[line width=0.7pt, pattern=north east lines] (7.04,4.04) -- (8,4.04) -- (8,5) -- (7.04,5) -- cycle;
+\draw[line width=0.7pt, pattern=north east lines] (0,0) -- (0.96,0) -- (0.96,0.96) -- (0,0.96) -- cycle;
+\draw[line width=0.7pt, pattern=north east lines] (7.04,0) -- (8,0) -- (8,0.96) -- (7.04,0.96) -- cycle;
+\draw[dashed, line width=0.7pt] (0.96,0.96) -- (7.04,0.96) -- (7.04,4.04) -- (0.96,4.04) -- cycle;
+\draw[decorate,decoration={brace,amplitude=5pt},line width=0.65pt] (0.02,5.18) -- (0.96,5.18);
+\node at (0.48,5.75) {$x$};
+\draw[decorate,decoration={brace,amplitude=5pt},line width=0.65pt] (-0.12,3.98) -- (-0.12,4.96);
+\node at (-0.86,4.43) {$x$};
+\draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.65pt] (-0.05,-0.72) -- (8.05,-0.72);
+\draw[line width=0.55pt] (0,-0.12) -- (0,-0.90);
+\draw[line width=0.55pt] (8,-0.12) -- (8,-0.90);
+\node[fill=white,inner sep=1pt] at (3.9,-0.72) {$32$};
+\draw[{Stealth[length=2mm]}-{Stealth[length=2mm]}, line width=0.65pt] (8.76,-0.05) -- (8.76,5.05);
+\draw[line width=0.55pt] (8.10,0) -- (8.98,0);
+\draw[line width=0.55pt] (8.10,5) -- (8.98,5);
+\node[fill=white,inner sep=1pt] at (8.76,2.45) {$20$};
   \path[use as bounding box] ([xshift=-2.60mm,yshift=-4.31mm]current bounding box.south west) rectangle ([xshift=2.60mm,yshift=4.31mm]current bounding box.north east);
 \end{tikzpicture}

@@ -1,17 +1,17 @@
 \begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
 \coordinate (A) at (0,0);
-\coordinate (B) at (3.2,0.15);
-\coordinate (C) at (4.0,2.3);
-\coordinate (D) at (0.8,2.3);
+\coordinate (B) at (3.2,-0.10);
+\coordinate (C) at (1.95,3.05);
+\coordinate (D) at (-1.25,3.15);
 \draw[->] (D) -- (A);
 \draw[->] (C) -- (B);
 \draw[->] (A) -- (B);
 \draw[->] (D) -- (C);
 \draw[->] (D) -- (B);
-\node[left=1.2mm] at (0.32,1.15) {$\boldsymbol{a}$};
-\node[right=1.2mm] at (3.7,1.2) {$\boldsymbol{a}$};
-\node[below=1.2mm] at (1.6,0.08) {$\boldsymbol{b}$};
-\node[above=1.2mm] at (2.4,2.3) {$\boldsymbol{b}$};
-\node[above right=1mm] at (2.05,1.2) {$\boldsymbol{c}$};
+\node at (-0.83,1.31) {$\boldsymbol{a}$};
+\node at (2.88,1.74) {$\boldsymbol{a}$};
+\node at (0.38,3.38) {$\boldsymbol{b}$};
+\node at (1.51,-0.38) {$\boldsymbol{b}$};
+\node at (1.14,1.79) {$\boldsymbol{c}$};
   \path[use as bounding box] ([xshift=-1.05mm,yshift=-4.95mm]current bounding box.south west) rectangle ([xshift=1.05mm,yshift=4.95mm]current bounding box.north east);
 \end{tikzpicture}

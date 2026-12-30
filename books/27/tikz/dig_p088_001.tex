@@ -1,20 +1,23 @@
-\begin{tikzpicture}[x=1cm, y=1cm, line cap=round, line join=round, line width=0.85pt]
-\draw[line width=0.95pt] (0.000,0.000) -- (3.041,3.041);
-\draw[line width=0.95pt] (0.000,0.000) -- (4.300,0.000);
-\draw[line width=0.95pt] (4.300,0.000) arc (0.00:45.00:4.300cm);
-\draw[line width=0.95pt] (2.019,0.000) -- (3.797,0.000) -- (3.797,2.019) -- (2.019,2.019) -- (2.019,0.000);
-\draw[line width=0.9pt] (2.019,0.000) -- (3.797,2.019);
-\draw[dashed] (0.000,0.000) -- (3.797,2.019);
-\draw (3.647,0.000) -- (3.647,0.150) -- (3.797,0.150);
-\draw (0.650,0.000) arc (0.00:28.00:0.650cm);
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (1.019,0.254) {$\theta$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (-0.280,-0.260) {$O$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (4.420,-0.300) {$A$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (3.041,3.361) {$B$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (1.679,2.179) {$N$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (4.117,2.069) {$M$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (1.839,-0.354) {$P$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (3.707,-0.354) {$Q$};
-\node[font=\fontsize{12}{14.4}\selectfont, inner sep=1.2pt] at (2.987,0.683) {$l$};
-  \path[use as bounding box] ([xshift=-1.51mm,yshift=-1.97mm]current bounding box.south west) rectangle ([xshift=1.51mm,yshift=1.97mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% fig 4-26: sector OAB, central angle 45deg, radius R; rectangle PQMN inscribed
+% (P,Q on OA, M on the arc, N on OB); dashed OM, theta = angle AOM, solid diagonal PM = l
+% (unit = 63 px of the scan, O at scan (28,242), R = 4.503)
+\draw[line width=0.95pt] (0,0) -- (3.184,3.184);
+\draw[line width=0.95pt] (0,0) -- (4.503,0);
+\draw[line width=0.95pt] (4.503,0) arc[start angle=0,end angle=45,radius=4.503];
+\draw[line width=0.85pt] (1.651,0) -- (4.190,0) -- (4.190,1.651) -- (1.651,1.651) -- cycle;
+\draw[line width=0.8pt] (1.651,0) -- (4.190,1.651);
+\draw[dash pattern={on 0.26cm off 0.13cm}, line width=0.65pt] (0,0) -- (4.190,1.651);
+\draw[line width=0.6pt] (4.015,0) -- (4.015,0.175) -- (4.190,0.175);
+\draw[line width=0.6pt] (0.603,0) arc[start angle=0,end angle=21.5,radius=0.603];
+\node at (1.063,0.156) {$\theta$};
+\node at (-0.081,-0.306) {$O$};
+\node at (4.827,-0.127) {$A$};
+\node at (3.246,3.429) {$B$};
+\node at (1.464,1.830) {$N$};
+\node at (4.616,1.703) {$M$};
+\node at (1.596,-0.310) {$P$};
+\node at (4.120,-0.360) {$Q$};
+\node at (3.021,0.566) {$l$};
+  \path[use as bounding box] ([xshift=-1.6mm,yshift=-2.0mm]current bounding box.south west) rectangle ([xshift=1.6mm,yshift=2.0mm]current bounding box.north east);
 \end{tikzpicture}

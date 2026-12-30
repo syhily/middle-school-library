@@ -1,11 +1,21 @@
-\begin{tikzpicture}[x=0.95cm,y=0.95cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw (0,1.3) -- (3,1.3) -- (2.2,2.5) -- cycle;
-\draw[dashed] (0.4,-2.2) -- (3.4,-2.2) -- (4.3,-0.7) -- (1.3,-0.7) -- cycle;
-\draw (0.4,-2.2) -- (1.3,-0.7);
-\draw (1.3,-0.7) -- (2.7,-1.85);
-\draw (2.7,-1.85) -- (3.4,-2.2);
-\draw (3,1.3) -- (2.2,2.5);
-\draw[dashed] (3.4,-0.7) -- (4.5,0.1);
-\draw[dashed] (4.3,-0.7) -- (4.8,-1.6);
+\begin{tikzpicture}[x=0.95cm,y=0.95cm,line width=0.7pt,line cap=round,line join=round]
+% upper triangle: left side dashed, base left-solid/right-dashed, right side thick solid
+\draw[line width=0.5pt,dashed] (0,1.3) -- (2.58,2.5);
+\draw[line width=0.85pt] (2.58,2.5) -- (3,1.3);
+\draw[line width=0.85pt] (0,1.3) -- (1.76,1.3);
+\draw[line width=0.5pt,dashed] (1.76,1.3) -- (3,1.3);
+% long dotted connector from the triangle's right vertex to the lower shape
+\draw[line width=0.5pt,dash pattern=on 1.6pt off 2.4pt] (3,1.3) -- (0.13,-0.09);
+% long dashed line from the right vertex down to the lower right vertex
+\draw[line width=0.5pt,dashed] (3,1.3) -- (3.90,-1.39);
+% lower quadrilateral: peak / RV / P3 / bottom-left
+\draw[line width=0.5pt,dash pattern=on 1.6pt off 2.4pt] (-0.28,-2.03) -- (2.30,-0.74);
+\draw[line width=0.5pt,dashed] (-0.28,-2.03) -- (2.72,-1.91);
+\draw[line width=0.85pt] (3.90,-1.39) -- (2.72,-1.91);
+% fine dotted horizontal at the peak and near-vertical dashed drop
+\draw[line width=0.5pt,dash pattern=on 1.6pt off 2.4pt] (2.30,-0.74) -- (2.81,-0.69);
+\draw[line width=0.5pt,dashed] (2.81,-0.69) -- (2.72,-1.91);
+% dashed diagonal peak -> P3
+\draw[line width=0.5pt,dashed] (2.30,-0.74) -- (2.72,-1.91);
   \path[use as bounding box] ([xshift=-4.15mm,yshift=-6.41mm]current bounding box.south west) rectangle ([xshift=4.15mm,yshift=6.41mm]current bounding box.north east);
 \end{tikzpicture}

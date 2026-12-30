@@ -1,18 +1,21 @@
 \begin{tikzpicture}[x=0.8cm,y=0.8cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\large}]
 \draw (0,0) circle (1.8);
-\draw[->] (-2.7,0) -- (2.75,0);
-\draw[->] (0,-2.35) -- (0,2.6);
+\draw[dashed] (-2.7,0) -- (-1.8,0);
+\draw[->] (-1.8,0) -- (2.75,0);
+\draw[dashed] (0,-2.35) -- (0,-1.8);
+\draw[->] (0,-1.8) -- (0,2.6);
 \draw (1.32,0) -- (1.32,1.22);
 \draw[dashed] (0,1.22) -- (1.32,1.22);
+\draw[line width=0.5pt] (1.32,1.22) circle (0.07);
 \node[inner sep=1.2pt] at (-0.22,-0.22) {$O$};
 \node[inner sep=1.2pt] at (1.32,-0.26) {$M$};
 \node[inner sep=1.2pt] at (-0.25,1.22) {$N$};
 \node[inner sep=1.2pt, anchor=west] at (1.47,1.37) {$P(u,v)$};
 \node[inner sep=1.2pt] at (-0.3,1.78) {$D$};
-\node[inner sep=1.2pt] at (0,-2.08) {$C$};
+\node[inner sep=1.2pt] at (-0.3,-1.95) {$C$};
 \node[inner sep=1.2pt] at (-2.05,0.15) {$B$};
 \node[inner sep=1.2pt] at (1.92,0.18) {$A$};
-\node[inner sep=1.2pt] at (-2.1,-0.25) {$r$};
+\node[inner sep=1.2pt] at (-2.15,-0.25) {$-r$};
 \node[inner sep=1.2pt] at (2.12,-0.25) {$r$};
 \node[inner sep=1.2pt] at (-0.2,2.7) {$y$};
 \node[inner sep=1.2pt] at (2.92,0.1) {$x$};

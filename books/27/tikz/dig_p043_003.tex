@@ -1,20 +1,18 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt}]
-\fill[pattern=north east lines] (0,0) -- (1.1667,1.3611) -- (1.75,0) -- cycle;
-\fill[pattern=north east lines] (1.75,0) -- (2.9833,1.4389) -- (3.6,0) -- cycle;
-\draw[thick] (0,0) -- (2.4,2.8) -- (3.6,0) -- cycle;
-\draw[thick] (1.1667,1.3611) -- (1.75,0) -- (2.9833,1.4389);
-\draw (0,0) -- (1.75,0) -- (3.6,0);
-\node[above] at (2.4,2.8) {$A$};
-\node[left] at (1.1667,1.3611) {$D$};
-\node[right] at (2.9833,1.4389) {$E$};
-\node[below left] at (0,0) {$B$};
-\node[below] at (1.75,0) {$P$};
-\node[below right] at (3.6,0) {$C$};
-\node at (1.8,-0.95) {（第20题图）};
-\begin{scope}[shift={(5.8,0)}]
-\draw[thick] (0,0) rectangle (2.2,3.0);
-\draw (0,1.0) -- (2.2,1.0) (0,2.0) -- (2.2,2.0);
-\node at (1.1,-0.95) {（第21题图）};
-\end{scope}
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt,font=\fontsize{17}{20}\selectfont}]
+\fill[pattern=horizontal lines] (0,0) -- (1.17,1.20) -- (1.70,0) -- cycle;
+\fill[pattern=horizontal lines] (1.70,0) -- (3.25,1.59) -- (3.94,0) -- cycle;
+\draw[thick] (0,0) -- (2.72,2.80) -- (3.94,0) -- cycle;
+\draw[line width=0.6pt] (1.17,1.20) -- (1.70,0) -- (3.25,1.59);
+\draw (0,0) -- (3.94,0);
+\node at (2.69,3.07) {$A$};
+\node at (0.93,1.43) {$D$};
+\node at (3.61,1.62) {$E$};
+\node at (-0.04,-0.34) {$B$};
+\node at (1.66,-0.32) {$P$};
+\node at (3.86,-0.32) {$C$};
+\node at (2.15,-1.56) {（第20题图）};
+\draw[line width=0.8pt] (9.79,-0.62) rectangle (12.11,2.78);
+\draw[line width=0.6pt] (9.79,1.63) -- (12.11,1.63) (9.79,0.52) -- (12.11,0.52);
+\node at (10.96,-1.54) {（第21题图）};
   \path[use as bounding box] ([xshift=-9.58mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=9.58mm,yshift=0.00mm]current bounding box.north east);
 \end{tikzpicture}

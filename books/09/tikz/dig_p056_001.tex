@@ -1,14 +1,28 @@
-\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{tikzpicture}[x=1.0cm,y=1.0cm,line width=0.7pt,line cap=round,line join=round]
 \begin{pgfinterruptboundingbox}
-\draw[dashed] (-0.045,0.043) -- (4,-0.01) -- (4.02,3.88) -- (0,4.059) -- cycle;
-\draw (-0.065,2.807) -- (2.965,4) -- (4.06,1.27) -- (1.217,0) -- cycle;
-\draw[dashed] (1.217,0) -- (1.268,3.71);
-\draw[dashed] (-0.065,2.807) -- (3.337,2.772);
-\draw[dashed] (3.337,2.772) -- (2.965,4);
-\draw[dashed] (2.765,0.045) -- (2.779,1.193);
-\draw (-0.045,0.043) -- (1.268,3.71);
-\draw[dashed] (-0.058,1.481) -- (1.217,0);
-\draw[dashed] (2.765,0.045) -- (1.217,0);
+% square on leg b (dash-dot outline, right edge solid = triangle leg)
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-1.1,1.1) -- (-1.1,0);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-1.1,1.1) -- (0,1.1);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-1.1,0) -- (0,0);
+\draw[line width=0.85pt] (0,1.1) -- (0,0);
+% square on leg a (dash-dot, top side = triangle leg; bottom edge dash-dot then thick solid)
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (0,0) -- (0,-2.28) -- (2.28,-2.28) -- (2.28,0);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (0,-2.28) -- (1.05,-2.28);
+\draw[line width=0.85pt] (1.05,-2.28) -- (2.28,-2.28);
+% right triangle
+\draw[line width=0.85pt] (0,0) -- (2.28,0) -- (0,1.1) -- cycle;
+% extension of b-square left side and first cut line
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-1.1,0) -- (-1.1,-1.12);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (0,1.1) -- (-1.1,-1.12);
+% second cut line: solid near the corner, dash-dot beyond
+\draw[line width=0.85pt] (-1.1,-1.12) -- (-0.5,-1.45);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (-0.5,-1.45) -- (0.41,-1.96);
+% third cut line: from the right vertex down to the bottom edge at ~60 deg
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (2.28,0) -- (1.05,-2.28);
+% vertical auxiliary line under the a-leg midpoint, reaching the bottom edge
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (1.14,-0.21) -- (1.14,-2.28);
+% short dotted line just below the a-leg
+\draw[line width=0.45pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (0.02,-0.10) -- (0.92,-0.16);
 \end{pgfinterruptboundingbox}
-\path (-0.32,-0.264) rectangle (4.252,4.332);
+\path (-1.45,-2.62) rectangle (2.62,1.48);
 \end{tikzpicture}

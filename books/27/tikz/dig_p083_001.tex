@@ -1,28 +1,31 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{16}{19}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.95pt] (2.3,4.7) -- (0,0) -- (6.3,0) -- cycle;
-\draw[line width=0.85pt] (0.661,1.35) -- (5.151,1.35);
-\draw[line width=0.85pt] (3.804,1.35) -- (3.804,0);
-\draw[line width=0.8pt] (3.804,1.35) -- (1.268,2.591);
-\draw[line width=0.8pt] (3.804,1.35) -- (4.585,2.015);
-\draw[dashed, line width=0.7pt] (0.661,1.35) -- (3.265,3.566);
-\draw[dashed, line width=0.7pt] (5.151,1.35) -- (1.528,3.123);
-\draw[dashed, line width=0.7pt] (3.804,1.35) -- (4.064,1.882);
-\draw[line width=0.6pt] (3.804,0.16) -- (3.964,0.16) -- (3.964,0);
-\draw[line width=0.6pt] (1.394,2.529) -- (1.332,2.404) -- (1.206,2.465);
-\draw[line width=0.6pt] (4.479,1.924) -- (4.569,1.818) -- (4.676,1.908);
-\draw[line width=0.6pt] (3.151,3.469) -- (3.053,3.583) -- (3.168,3.681);
-\draw[line width=0.6pt] (1.663,3.057) -- (1.729,3.192) -- (1.594,3.258);
-\node[anchor=south] at (2.3,4.82) {$A$};
-\node[anchor=north east] at (-0.06,-0.1) {$B$};
-\node[anchor=north west] at (6.36,-0.1) {$C$};
-\node at (0.391,1.482) {$B'$};
-\node at (0.998,2.723) {$F$};
-\node at (1.259,3.255) {$N$};
-\node at (3.509,3.774) {$M$};
-\node at (4.829,2.222) {$E$};
-\node[anchor=west] at (5.391,1.31) {$C'$};
-\node[anchor=north] at (3.804,-0.14) {$D$};
-\node[anchor=north east] at (3.664,1.25) {$P$};
-\node at (4.124,2.182) {$N'$};
-  \path[use as bounding box] ([xshift=-1.94mm,yshift=-3.79mm]current bounding box.south west) rectangle ([xshift=1.94mm,yshift=3.79mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% scan-measured: B=(0,0) C=(6.3,0) A=(2.117,4.296); B'C'P parallel at y=0.869;
+% D,E,F feet of perpendiculars from P; B'M, C'N altitudes to AC/AB; PN' parallel to AB (unit = 48.888 px)
+\draw[line width=0.95pt] (2.117,4.296) -- (0,0) -- (6.3,0) -- cycle;
+\draw[line width=0.85pt] (0.428,0.869) -- (5.451,0.869);
+\draw[line width=0.85pt] (3.559,0.869) -- (3.559,0);
+\draw[line width=0.8pt] (3.559,0.869) -- (4.537,1.811);
+\draw[line width=0.8pt] (3.559,0.869) -- (1.044,2.119);
+\draw[dashed, line width=0.7pt] (0.428,0.869) -- (3.010,3.379);
+\draw[dashed, line width=0.7pt] (5.451,0.869) -- (1.414,2.869);
+\draw[dashed, line width=0.7pt] (3.559,0.869) -- (3.930,1.623);
+\draw[line width=0.6pt] (3.759,0) -- (3.759,0.2) -- (3.559,0.2);
+\draw[line width=0.6pt] (0.956,1.940) -- (1.135,1.851) -- (1.223,2.030);
+\draw[line width=0.6pt] (4.677,1.668) -- (4.533,1.529) -- (4.393,1.672);
+\draw[line width=0.6pt] (3.150,3.236) -- (3.006,3.096) -- (2.866,3.239);
+\draw[line width=0.6pt] (1.502,3.048) -- (1.682,2.960) -- (1.593,2.780);
+\draw[line width=0.6pt] (4.109,1.534) -- (4.021,1.445) -- (3.842,1.444);
+\node at (2.177,4.608) {$A$};
+\node at (0.014,-0.376) {$B$};
+\node at (6.155,-0.383) {$C$};
+\node at (-0.061,0.988) {$B'$};
+\node at (5.830,1.104) {$C'$};
+\node at (3.488,-0.352) {$D$};
+\node at (4.903,2.076) {$E$};
+\node at (0.683,2.244) {$F$};
+\node at (3.550,3.563) {$M$};
+\node at (1.079,3.036) {$N$};
+\node at (3.677,1.820) {$N'$};
+\node at (3.191,0.549) {$P$};
+  \path[use as bounding box] ([xshift=-1.6mm,yshift=-1.6mm]current bounding box.south west) rectangle ([xshift=1.6mm,yshift=1.6mm]current bounding box.north east);
 \end{tikzpicture}

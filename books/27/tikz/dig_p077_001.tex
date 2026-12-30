@@ -1,18 +1,20 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{14.5}{17}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.85pt] (-0.95,1.85) -- (3.85,1.85);
-\draw[line width=0.9pt] (0,0) -- (2.8,0);
-\draw[line width=0.9pt] (0,0) -- (2.8,3.7);
-\draw[line width=0.85pt] (2.8,0) -- (1.4,1.85);
-\draw[line width=0.85pt] (2.8,0) -- (2.012,1.85);
-\draw[line width=0.85pt] (2.8,3.7) -- (2.012,1.85);
-\draw[line width=0.85pt] (0,0) -- (3.1,2.85);
-\draw[line width=0.85pt] (2.8,0) -- (3.1,2.85);
-\node[anchor=east] at (-1.02,1.85) {$l$};
-\node[anchor=south east] at (1.34,1.95) {$A$};
-\node[anchor=south east] at (2.032,1.95) {$M$};
-\node[anchor=south] at (2.82,3.82) {$C'$};
-\node[anchor=south west] at (3.16,2.97) {$A'$};
-\node[anchor=north east] at (-0.06,-0.08) {$B$};
-\node[anchor=north] at (2.84,-0.08) {$C$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{18}{21.5}\selectfont, inner sep=1.2pt}]
+% measured at 50 px/u, origin B=(60,277): C=(3.0,0), l y=2.24 from x=-0.54 to 4.48,
+% C'=(2.8,4.34), A'=(3.24,2.94); A=l n BC', M=l n BA'
+\draw[line width=0.9pt] (-0.54,2.24) -- (4.48,2.24);
+\draw[line width=0.9pt] (0,0) -- (3.0,0);
+\draw[line width=0.9pt] (0,0) -- (2.8,4.34);
+\draw[line width=0.9pt] (1.445,2.24) -- (3.0,0);
+\draw[line width=0.9pt] (0,0) -- (3.24,2.94);
+\draw[line width=0.9pt] (3.0,0) -- (2.469,2.24);
+\draw[line width=0.9pt] (2.8,4.34) -- (2.469,2.24);
+\draw[line width=0.9pt] (3.0,0) -- (3.24,2.94);
+\node at (-0.77,2.16) {$l$};
+\node at (1.20,2.59) {$A$};
+\node at (2.24,2.57) {$M$};
+\node at (2.86,4.85) {$C'$};
+\node at (3.43,3.33) {$A'$};
+\node at (-0.06,-0.45) {$B$};
+\node at (2.96,-0.41) {$C$};
   \path[use as bounding box] ([xshift=-2.53mm,yshift=-6.92mm]current bounding box.south west) rectangle ([xshift=2.53mm,yshift=6.92mm]current bounding box.north east);
 \end{tikzpicture}

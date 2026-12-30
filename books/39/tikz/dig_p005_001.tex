@@ -1,5 +1,6 @@
 \begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,thick]
 \begin{scope}\clip (0.000,0.000) circle (2.000);
+\begin{scope}[rotate around={-15:(0.000,0.000)}]
 \draw[thin] (0.000,0.000) ellipse (0.600 and 2.000);
 \draw[thin] (0.000,0.000) ellipse (1.240 and 2.000);
 \draw[thin] (0.000,0.000) ellipse (1.840 and 2.000);
@@ -10,7 +11,11 @@
 \draw[thin] (0.000,0.600) ellipse (1.908 and 0.382);
 \draw[thin] (0.000,1.240) ellipse (1.569 and 0.314);
 \end{scope}
+\end{scope}
 \draw[thick] (0.000,0.000) circle (2.000);
-\draw[rotate around={-42:(0,0)}, thick] (0,0) ellipse (1.35 and 3.6);
-\draw[fill=white] (2.601,2.265) circle (0.11);
+% orbit: outside arcs + near arc only (far side hidden behind the globe as in the original)
+\draw[thick] plot [smooth, tension=0.8] coordinates {(-1.44,-1.39) (-1.59,-1.84) (-1.70,-2.25) (-1.76,-2.59) (-1.77,-2.87) (-1.73,-3.06) (-1.64,-3.16) (-1.51,-3.17) (-1.34,-3.10) (-1.13,-2.93) (-0.89,-2.68) (-0.63,-2.36) (-0.35,-1.97)};
+\draw[thick] plot [smooth, tension=0.8] coordinates {(-0.35,-1.97) (-0.15,-1.64) (0.06,-1.30) (0.26,-0.93) (0.45,-0.56) (0.63,-0.18) (0.80,0.20) (0.95,0.57) (1.08,0.92) (1.18,1.25) (1.26,1.55)};
+\draw[thick] plot [smooth, tension=0.8] coordinates {(1.26,1.55) (1.32,1.85) (1.35,2.11) (1.34,2.31) (1.29,2.45) (1.22,2.52) (1.10,2.54) (0.96,2.48) (0.80,2.37) (0.61,2.19) (0.40,1.96)};
+\draw[fill=white] (1.28,1.95) circle (0.08);
 \end{tikzpicture}

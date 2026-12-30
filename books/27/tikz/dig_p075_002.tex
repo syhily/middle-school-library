@@ -1,21 +1,25 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.9pt] (0,0) -- (2.6,0);
-\draw[dashed, line width=0.7pt] (-2.6,0) -- (0,0);
-\draw[dashed, line width=0.7pt] (-2.6,0) -- (-0.85,2.25);
-\draw[line width=0.9pt] (-0.85,2.25) -- (0,0);
-\draw[line width=0.9pt] (-0.85,2.25) -- (2.6,0);
-\draw[line width=0.9pt] (-1.335,-0.97) -- (3.357,2.439);
-\draw[line width=0.8pt] (-0.85,2.25) -- (0.514,0.373);
-\draw[line width=0.8pt] (2.6,0) -- (1.702,1.236);
-\draw[line width=0.6pt] (0.425,0.495) -- (0.304,0.406) -- (0.392,0.285);
-\draw[line width=0.6pt] (1.79,1.115) -- (1.911,1.203) -- (1.823,1.325);
-\node at (0.77,0.882) {$D$};
-\node at (2.177,1.161) {$M$};
-\node at (0.854,0.353) {$N$};
-\node[anchor=south west] at (3.457,2.499) {$l$};
-\node[anchor=south] at (-0.89,2.39) {$C$};
-\node[anchor=north east] at (-2.66,-0.1) {$B'$};
-\node[anchor=north] at (0.06,-0.24) {$A$};
-\node[anchor=north west] at (2.66,-0.1) {$B$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{18}{21.5}\selectfont, inner sep=1.2pt}]
+% independent review rebuild: origin A, AB=2.60u; scan fits: C=(-1.090,2.172), l slope 0.8623,
+% D=l n CB (1.055,0.910), N foot from C (0.450,0.389), M foot from B (1.494,1.289)
+% rev1: l label node moved to the scanned glyph bbox center (289,51.5)px = (2.523,2.026)u;
+% previous node (2.49,1.93) sat ~5px low (A=(154.5,159.5), 53.3 px/u).
+\draw[line width=0.8pt] (0,0) -- (2.60,0);
+\draw[dash pattern={on 3.2mm off 1.15mm}, line width=0.7pt] (-2.60,0) -- (0,0);
+\draw[dash pattern={on 3.2mm off 1.15mm}, line width=0.7pt] (-2.60,0) -- (-1.090,2.172);
+\draw[line width=1.3pt] (-1.090,2.172) -- (0,0);
+\draw[line width=0.9pt] (-1.090,2.172) -- (2.60,0);
+\draw[line width=0.9pt] (-1.467,-1.263) -- (2.598,2.240);
+\draw[line width=0.9pt] (-1.090,2.172) -- (0.450,0.389);
+\draw[line width=0.9pt] (2.60,0) -- (1.494,1.289);
+\draw[line width=0.6pt] (0.339,0.518) -- (0.468,0.629) -- (0.579,0.500);
+\draw[line width=0.6pt] (1.605,1.160) -- (1.476,1.049) -- (1.365,1.178);
+\node at (-1.09,2.50) {$C$};
+\node at (1.10,1.33) {$D$};
+\node at (2.05,1.21) {$M$};
+\node at (0.75,0.30) {$N$};
+\node at (2.52,2.03) {$l$};
+\node at (-2.54,-0.40) {$B'$};
+\node at (0.22,-0.37) {$A$};
+\node at (2.51,-0.36) {$B$};
   \path[use as bounding box] ([xshift=-2.78mm,yshift=-8.36mm]current bounding box.south west) rectangle ([xshift=2.78mm,yshift=8.36mm]current bounding box.north east);
 \end{tikzpicture}

@@ -1,19 +1,20 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{15}{18}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.7pt] (0,0) circle[radius=0.78];
-\draw[line width=0.7pt] (0,0) circle[radius=1.22];
-\draw[line width=0.7pt] (0,0) circle[radius=1.65];
-\draw[line width=0.7pt] (0,0) circle[radius=2.08];
-\draw[line width=0.7pt] (0,0) circle[radius=2.52];
-\draw[line width=0.7pt] (0,0) circle[radius=2.96];
-\draw[line width=0.7pt] (0,0) circle[radius=3.42];
-\draw[line width=0.7pt] (0,0) circle[radius=3.95];
-\draw[line width=0.9pt] (2.8,0) circle[radius=1.15];
-\draw[line width=0.7pt] (0,0) -- (3.95,0);
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% scan 50 px/u, origin A=(223,230): rings r=0.65,1.186,2.0(=AR=r1),2.34,3.018,3.64(=AQ=r2),4.24
+% fixed circle O: center (2.82,0) r=0.82 through R=(2.0,0) and Q=(3.64,0)
+\draw[line width=0.8pt] (0,0) circle[radius=0.65];
+\draw[line width=0.8pt] (0,0) circle[radius=1.186];
+\draw[line width=0.8pt] (0,0) circle[radius=2.0];
+\draw[line width=0.8pt] (0,0) circle[radius=2.34];
+\draw[line width=0.8pt] (0,0) circle[radius=3.018];
+\draw[line width=0.8pt] (0,0) circle[radius=3.64];
+\draw[line width=0.8pt] (0,0) circle[radius=4.24];
+\draw[line width=0.9pt] (2.82,0) circle[radius=0.82];
+\draw[line width=1.1pt] (0,0) -- (3.64,0);
 \fill (0,0) circle[radius=1.3pt];
-\fill (2.8,0) circle[radius=1.3pt];
-\node at (-0.42,0.04) {$A$};
-\node at (1.33,-0.30) {$R$};
-\node at (3.1,-0.34) {$O$};
-\node[anchor=west] at (4.09,0) {$Q$};
+\fill (2.82,0) circle[radius=1.3pt];
+\node at (-0.26,0.02) {$A$};
+\node at (1.58,-0.35) {$R$};
+\node at (2.64,-0.40) {$O$};
+\node at (3.95,-0.19) {$Q$};
   \path[use as bounding box] ([xshift=-1.17mm,yshift=-4.25mm]current bounding box.south west) rectangle ([xshift=1.17mm,yshift=4.25mm]current bounding box.north east);
 \end{tikzpicture}

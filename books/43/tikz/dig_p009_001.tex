@@ -4,57 +4,37 @@
   line width=0.6pt,
   line join=round,
   line cap=round,
-  >={Stealth[length=1.7mm,width=1.3mm]},
   every node/.style={inner sep=1pt}
 ]
-\draw[line width=0.8pt] (0,0) rectangle (54,33);
-\draw (6.0,25) rectangle (10.2,29.2);
-\node at (8.1,27.1) {$0$};
-\draw (25.0,25) rectangle (29.2,29.2);
-\node at (27.1,27.1) {$0$};
-\draw (41.0,25) rectangle (45.2,29.2);
-\node at (43.1,27.1) {$0$};
-\draw[dashed,->] (10.4,27.1) -- (24.8,27.1);
-\node[anchor=west] at (45.6,27.1) {\fontsize{6.5bp}{8bp}\selectfont 读出窗};
-\draw[fill=white] (15.75,16.00) -- (15.73,16.45) -- (16.52,16.93) -- (16.25,17.95) -- (15.32,17.98) -- (15.11,18.38) -- (14.87,18.75) -- (15.31,19.57) -- (14.57,20.31) -- (13.75,19.87) -- (13.38,20.11) -- (12.98,20.32) -- (12.95,21.25) -- (11.93,21.52) -- (11.45,20.73) -- (11.00,20.75) -- (10.55,20.73) -- (10.07,21.52) -- (9.05,21.25) -- (9.02,20.32) -- (8.62,20.11) -- (8.25,19.87) -- (7.43,20.31) -- (6.69,19.57) -- (7.13,18.75) -- (6.89,18.38) -- (6.68,17.98) -- (5.75,17.95) -- (5.48,16.93) -- (6.27,16.45) -- (6.25,16.00) -- (6.27,15.55) -- (5.48,15.07) -- (5.75,14.05) -- (6.68,14.02) -- (6.89,13.62) -- (7.13,13.25) -- (6.69,12.43) -- (7.43,11.69) -- (8.25,12.13) -- (8.62,11.89) -- (9.02,11.68) -- (9.05,10.75) -- (10.07,10.48) -- (10.55,11.27) -- (11.00,11.25) -- (11.45,11.27) -- (11.93,10.48) -- (12.95,10.75) -- (12.98,11.68) -- (13.38,11.89) -- (13.75,12.13) -- (14.57,11.69) -- (15.31,12.43) -- (14.87,13.25) -- (15.11,13.62) -- (15.32,14.02) -- (16.25,14.05) -- (16.52,15.07) -- (15.73,15.55) -- cycle;
-\draw[fill=black] (11.00,16.00) circle (0.55);
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (11.00,19.60) {0};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (13.12,18.91) {1};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (14.42,17.11) {2};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (14.42,14.89) {3};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (13.12,13.09) {4};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (11.00,12.40) {5};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (8.88,13.09) {6};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (7.58,14.89) {7};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (7.58,17.11) {8};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (8.88,18.91) {9};
-\draw[fill=white] (38.65,16.00) -- (38.63,16.39) -- (39.43,16.83) -- (39.19,17.74) -- (38.27,17.73) -- (38.09,18.07) -- (37.88,18.40) -- (38.35,19.19) -- (37.69,19.85) -- (36.90,19.38) -- (36.58,19.59) -- (36.23,19.77) -- (36.24,20.69) -- (35.33,20.93) -- (34.89,20.13) -- (34.50,20.15) -- (34.11,20.13) -- (33.67,20.93) -- (32.76,20.69) -- (32.77,19.77) -- (32.42,19.59) -- (32.10,19.38) -- (31.31,19.85) -- (30.65,19.19) -- (31.12,18.40) -- (30.91,18.07) -- (30.73,17.73) -- (29.81,17.74) -- (29.57,16.83) -- (30.37,16.39) -- (30.35,16.00) -- (30.37,15.61) -- (29.57,15.17) -- (29.81,14.26) -- (30.73,14.27) -- (30.91,13.93) -- (31.12,13.60) -- (30.65,12.81) -- (31.31,12.15) -- (32.10,12.62) -- (32.42,12.41) -- (32.77,12.23) -- (32.76,11.31) -- (33.67,11.07) -- (34.11,11.87) -- (34.50,11.85) -- (34.89,11.87) -- (35.33,11.07) -- (36.24,11.31) -- (36.23,12.23) -- (36.58,12.41) -- (36.90,12.62) -- (37.69,12.15) -- (38.35,12.81) -- (37.88,13.60) -- (38.09,13.92) -- (38.27,14.27) -- (39.19,14.26) -- (39.43,15.17) -- (38.63,15.61) -- cycle;
-\draw[fill=black] (34.50,16.00) circle (0.55);
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (34.50,19.00) {0};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (36.26,18.43) {1};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (37.35,16.93) {2};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (37.35,15.07) {3};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (36.26,13.57) {4};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (34.50,13.00) {5};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (32.74,13.57) {6};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (31.65,15.07) {7};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (31.65,16.93) {8};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (32.74,18.43) {9};
-\draw[fill=white] (49.05,16.00) -- (49.03,16.33) -- (49.84,16.73) -- (49.62,17.53) -- (48.73,17.48) -- (48.57,17.77) -- (48.39,18.06) -- (48.89,18.80) -- (48.30,19.39) -- (47.56,18.89) -- (47.27,19.07) -- (46.98,19.23) -- (47.03,20.12) -- (46.23,20.34) -- (45.83,19.53) -- (45.50,19.55) -- (45.17,19.53) -- (44.77,20.34) -- (43.97,20.12) -- (44.02,19.23) -- (43.73,19.07) -- (43.44,18.89) -- (42.70,19.39) -- (42.11,18.80) -- (42.61,18.06) -- (42.43,17.77) -- (42.27,17.48) -- (41.38,17.53) -- (41.16,16.73) -- (41.97,16.33) -- (41.95,16.00) -- (41.97,15.67) -- (41.16,15.27) -- (41.38,14.47) -- (42.27,14.52) -- (42.43,14.23) -- (42.61,13.94) -- (42.11,13.20) -- (42.70,12.61) -- (43.44,13.11) -- (43.73,12.93) -- (44.02,12.77) -- (43.97,11.88) -- (44.77,11.66) -- (45.17,12.47) -- (45.50,12.45) -- (45.83,12.47) -- (46.23,11.66) -- (47.03,11.88) -- (46.98,12.77) -- (47.27,12.93) -- (47.56,13.11) -- (48.30,12.61) -- (48.89,13.20) -- (48.39,13.94) -- (48.57,14.22) -- (48.73,14.52) -- (49.62,14.47) -- (49.84,15.27) -- (49.03,15.67) -- cycle;
-\draw[fill=black] (45.50,16.00) circle (0.55);
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (45.50,18.40) {0};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (46.91,17.94) {1};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (47.78,16.74) {2};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (47.78,15.26) {3};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (46.91,14.06) {4};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (45.50,13.60) {5};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (44.09,14.06) {6};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (43.22,15.26) {7};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (43.22,16.74) {8};
-\node[font=\fontsize{5.5bp}{6.5bp}\selectfont] at (44.09,17.94) {9};
-\draw[dashed,->,line width=0.8pt] (18,16) -- (28,16);
-\node[align=center] at (11,4.2) {\fontsize{6.5bp}{7.8bp}\selectfont 第 $n$ 位\\($10^{n-1}$ 位)};
-\node[align=center] at (34.5,4.2) {\fontsize{6.5bp}{7.8bp}\selectfont 第 2 位\\(十位)};
-\node[align=center] at (45.5,4.2) {\fontsize{6.5bp}{7.8bp}\selectfont 第 1 位\\(个位)};
-  \path[use as bounding box] ([xshift=-2.30mm,yshift=-1.46mm]current bounding box.south west) rectangle ([xshift=2.30mm,yshift=1.46mm]current bounding box.north east);
+\path[use as bounding box] (-2.77,-2.31) rectangle (63.93,37.88);
+\draw[line width=1pt] (0,0) rectangle (60.7,33);
+% readout windows
+\draw[line width=1pt] (7.86,26.86) rectangle (12.17,31.22);
+\node at (10.02,29.04) {$0$};
+\draw[line width=1pt] (34.24,26.86) rectangle (39.12,31.62);
+\node at (36.68,29.24) {$0$};
+\draw[line width=1pt] (47.44,27.12) rectangle (51.53,31.88);
+\node at (49.48,29.50) {$0$};
+\draw[dashed,line width=1pt] (12.9,29.02) -- (33.6,29.02);
+\node[anchor=west] at (51.9,29.11) {\fontsize{8bp}{9.6bp}\selectfont 读出窗};
+% digit wheels: 10-petal rims, digits 0-9 counterclockwise from the top
+\foreach \cx/\cy/\rb/\amp/\rd in {10.36/16.96/5.98/0.48/4.20, 36.52/16.96/6.20/0.50/4.35, 49.67/17.02/5.98/0.48/4.35} {
+  \draw[fill=white,line width=0.7pt] plot[domain=0:360, samples=181, variable=\t]
+    ({\cx + (\rb+\amp*cos(10*\t-900))*cos(\t)}, {\cy + (\rb+\amp*cos(10*\t-900))*sin(\t)}) -- cycle;
+  \foreach \d in {0,...,9}
+    \node[font=\fontsize{6bp}{7bp}\selectfont] at ({\cx + \rd*cos(90+36*\d)}, {\cy + \rd*sin(90+36*\d)}) {\d};
+}
+% centre bushes on the carry wheels only
+\draw[line width=0.35pt] (36.52,16.96) circle (0.75);
+\draw[line width=0.35pt] (49.67,17.02) circle (0.75);
+% carry dashes
+\draw[dashed,line width=1pt] (17.1,17.4) -- (28.8,17.4);
+% bottom captions
+\node at (9.04,6.27) {第 $n$ 位};
+\node at (10.10,3.63) {($10^{n-1}$ 位)};
+\node at (36.34,6.40) {第 2 位};
+\node at (36.74,3.09) {(十位)};
+\node at (50.36,6.40) {第 1 位};
+\node at (51.15,3.16) {(个位)};
+\draw[dashed,line width=1pt] (17.5,6.93) -- (31.0,6.93);
 \end{tikzpicture}

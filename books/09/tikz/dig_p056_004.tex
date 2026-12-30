@@ -1,22 +1,31 @@
 \begin{tikzpicture}[x=0.82cm,y=0.82cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
-\draw[dashed] (-2.5,0) -- (0,0) -- (0,2.5) -- (-2.5,2.5) -- cycle;
-\draw (0,0) -- (-2.5,0);
-\draw (0,0) -- (0,2.5) -- (1.4,0) -- cycle;
-\draw[dashed] (0,0) -- (1.4,0) -- (1.4,-1.4) -- (0,-1.4) -- cycle;
-\draw[dashed] (0,0) -- (1.4,-1.4);
-\draw (0,2.5) -- (1.4,0) -- (3.9,1.4) -- (2.5,3.9) -- cycle;
-\draw[dashed] (0,2.5) -- (2.65,2.5);
-\draw[dashed] (1.05,3.15) -- (3.15,1.95);
-\draw[dashed] (3.9,1.4) -- (3.9,0);
-\draw[dashed] (1.4,2.5) -- (1.4,0);
-\node[inner sep=1.2pt] at (-1.85,1.85) {$1$};
-\node[inner sep=1.2pt] at (-1.05,1.2) {$5$};
-\node[inner sep=1.2pt] at (-1.95,0.35) {$3$};
-\node[inner sep=1.2pt, fill=white] at (1.08,1.25) {$4$};
-\node[inner sep=1.2pt] at (1.45,2.95) {$3$};
-\node[inner sep=1.2pt] at (2.05,3.15) {$2$};
-\node[inner sep=1.2pt] at (2.58,3.18) {$1$};
-\node[inner sep=1.2pt] at (2.35,1.55) {$5$};
+% square on leg b (dash-dot; right side solid = triangle leg, bottom right tip solid)
+\draw[line width=0.5pt,dashed] (-2.5,0) -- (-2.5,2.5) -- (0,2.5);
+\draw[line width=0.5pt,dashed] (-2.5,0) -- (-0.5,0);
+\draw[line width=0.85pt] (-0.5,0) -- (0,0);
+\draw[line width=0.85pt] (0,2.5) -- (0,0);
+% dashed square on leg a below the horizontal leg
+\draw[line width=0.5pt,dashed] (0,0) -- (1.2,0) -- (1.2,-1.4) -- (0,-1.4) -- cycle;
+\draw[line width=0.5pt,dashed] (0,-0.72) -- (1.10,0.03);
+% square on the hypotenuse: hypotenuse and top edge solid, right and bottom edges dashed
+\draw[line width=0.85pt] (0,2.5) -- (1.2,0);
+\draw[line width=0.85pt] (2.5,3.7) -- (0,2.5);
+\draw[line width=0.5pt,dashed] (1.2,0) -- (3.7,1.2) -- (2.5,3.7);
+% auxiliary dash-dot lines
+\draw[line width=0.5pt,dashed] (0,2.5) -- (3.05,2.5);
+\draw[line width=0.5pt,dashed] (1.11,3.24) -- (1.11,-0.02);
+\draw[line width=0.5pt,dashed] (2.54,2.55) -- (2.54,3.81);
+% dashed construction lines inside the b-square
+\draw[line width=0.5pt,dashed] (-2.5,1.42) -- (0,2.5);
+\draw[line width=0.5pt,dashed] (-2.49,1.17) -- (-1.79,0.0);
+\node[inner sep=1.2pt] at (-1.7,1.78) {$1$};
+\node[inner sep=1.2pt] at (-1.0,1.18) {$5$};
+\node[inner sep=1.2pt] at (-2.15,0.5) {$3$};
+\node[inner sep=1.2pt, fill=white] at (0.8,1.92) {$4$};
+\node[inner sep=1.2pt] at (1.36,2.72) {$3$};
+\node[inner sep=1.2pt] at (2.14,3.0) {$2$};
+\node[inner sep=1.2pt] at (2.75,3.1) {$1$};
+\node[inner sep=1.2pt] at (2.28,1.65) {$5$};
 \node[inner sep=1.2pt] at (0.28,-0.32) {$1$};
 \node[inner sep=1.2pt] at (0.7,-0.92) {$2$};
   \path[use as bounding box] ([xshift=-2.96mm,yshift=-3.40mm]current bounding box.south west) rectangle ([xshift=2.96mm,yshift=3.40mm]current bounding box.north east);

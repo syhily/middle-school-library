@@ -7,6 +7,8 @@
 \coordinate (P) at (3.220,0.690);
 \draw[line width=0.85pt] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
 \draw[line width=0.85pt] (TL) -- (P) -- (TR);
+\draw[line width=0.5pt] (0.880,0.820) -- (1.010,0.820) -- (1.010,0.690);
+\draw[line width=0.5pt] (6.250,0.820) -- (6.120,0.820) -- (6.120,0.690);
 \node[inner sep=1.2pt] at (0.550,1.890) {$a$};
 \node[inner sep=1.2pt] at (6.420,1.850) {$b$};
 \node[inner sep=1.2pt] at (2.050,0.340) {$b$};
@@ -17,17 +19,17 @@
 \coordinate (TR2) at (13.220,3.540);
 \coordinate (BR2) at (13.220,0.740);
 \coordinate (BL2) at (8.950,0.740);
-\coordinate (P2) at (11.480,0.740);
+\coordinate (P2) at (11.870,0.740);
 \draw[line width=0.85pt] (TL2) -- (TR2) -- (BR2) -- (BL2) -- cycle;
 \draw[line width=0.85pt] (TL2) -- (P2);
 \draw[line width=0.85pt] (BL2) -- (TR2);
-\draw[line width=0.5pt,dashed] (12.280,0.740) -- (13.120,3.490);
+\draw[line width=0.5pt,dashed] (P2) -- (TR2);
 \node[inner sep=1.2pt] at (8.620,2.390) {$a$};
-\node[inner sep=1.2pt] at (13.550,1.690) {$b$};
+\node[inner sep=1.2pt] at (13.600,1.920) {$b$};
 \node[inner sep=1.2pt] at (11.550,0.290) {$a$};
 \node[inner sep=1.2pt] at (10.580,0.940) {$b$};
 \node[inner sep=1.2pt] at (10.450,3.090) {$c$};
 \node[inner sep=1.2pt] at (11.480,2.590) {$c$};
 \end{pgfinterruptboundingbox}
-\path (0.340,0.080) rectangle (13.600,5.240);
+\path (0.340,0.080) rectangle (13.900,5.240);
 \end{tikzpicture}

@@ -4,10 +4,11 @@
 \coordinate (C) at (6.000,0.000);
 \coordinate (D) at (3.775,0.000);
 \coordinate (E) at (1.887,1.179);
-\path[pattern=north east lines,pattern color=black!55] (1.887,1.179) -- (4.599,2.873) -- (6.000,0.000) -- (3.775,0.000) -- cycle;
+\path[pattern=vertical lines,pattern color=black!55] (1.887,1.179) -- (4.599,2.873) -- (3.775,0.000) -- cycle;
+\path[pattern=north east lines,pattern color=black!55] (4.599,2.873) -- (6.000,0.000) -- (3.775,0.000) -- cycle;
 \draw (4.599,2.873) -- (0.000,0.000) -- (6.000,0.000) -- cycle;
 \draw (4.599,2.873) -- (3.775,0.000);
-\draw (3.775,0.000) -- (1.887,1.179);
+\draw[dashed] (3.775,0.000) -- (1.887,1.179);
 \node[lbl] at (4.699,3.193) {$A$};
 \node[lbl] at (-0.180,-0.300) {$B$};
 \node[lbl] at (6.180,-0.300) {$C$};

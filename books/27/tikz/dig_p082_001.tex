@@ -1,16 +1,18 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.9pt] (0,0) -- (3.328,0);
-\draw[line width=0.9pt] plot[smooth] coordinates {(0,0) (-0.032,0.045) (-0.062,0.092) (-0.091,0.139) (-0.119,0.188) (-0.145,0.237) (-0.169,0.287) (-0.192,0.337) (-0.213,0.389) (-0.232,0.441) (-0.25,0.493) (-0.266,0.546) (-0.281,0.6) (-0.294,0.654) (-0.305,0.708) (-0.314,0.763) (-0.322,0.818) (-0.327,0.873) (-0.331,0.929) (-0.334,0.984) (-0.334,1.04) (-0.333,1.095) (-0.33,1.151) (-0.325,1.206) (-0.319,1.261) (-0.31,1.316) (-0.3,1.371) (-0.289,1.425) (-0.275,1.479) (-0.26,1.532) (-0.243,1.585) (-0.225,1.638) (-0.205,1.689) (-0.183,1.74) (-0.16,1.791) (-0.135,1.84) (-0.108,1.889) (-0.08,1.937) (-0.05,1.984) (-0.019,2.03) (0.013,2.075) (0.047,2.119) (0.082,2.162) (0.119,2.204) (0.157,2.244) (0.196,2.284) (0.237,2.322) (0.278,2.358) (0.321,2.394) (0.365,2.428) (0.41,2.461) (0.456,2.492) (0.503,2.521) (0.55,2.55) (0.599,2.576) (0.649,2.602) (0.699,2.625) (0.75,2.647) (0.802,2.667) (0.854,2.686) (0.907,2.703) (0.96,2.718) (1.014,2.732) (1.068,2.744) (1.123,2.754) (1.178,2.762) (1.233,2.769) (1.288,2.774) (1.344,2.777) (1.399,2.779) (1.455,2.778) (1.51,2.776) (1.566,2.772) (1.621,2.767) (1.676,2.759) (1.731,2.75) (1.785,2.739) (1.839,2.727) (1.893,2.712) (1.946,2.696) (1.999,2.679) (2.051,2.659) (2.102,2.638) (2.153,2.616) (2.203,2.592) (2.252,2.566) (2.3,2.539) (2.348,2.51) (2.394,2.479) (2.44,2.448) (2.484,2.414) (2.528,2.38) (2.57,2.344) (2.611,2.307) (2.651,2.268) (2.69,2.228) (2.727,2.187) (2.763,2.145) (2.798,2.102) (2.832,2.057)};
-\draw[line width=0.85pt] (0,0) -- (0.27,2.351);
-\draw[line width=0.85pt] (0.27,2.351) -- (1.978,0);
-\draw[line width=0.85pt] (2.832,2.057) -- (1.978,0);
-\draw[line width=0.85pt] (0,0) -- (3.6,2.616);
-\node[anchor=north east] at (-0.08,-0.1) {$O$};
-\node[anchor=north west] at (3.368,-0.12) {$B$};
-\node[anchor=north] at (2.028,-0.14) {$P$};
-\node[anchor=south] at (0.23,2.511) {$R$};
-\node[anchor=west] at (3.012,1.977) {$N$};
-\node[anchor=south west] at (3.72,2.716) {$A$};
-\node[anchor=north] at (1.30,0.78) {$M$};
-  \path[use as bounding box] ([xshift=-3.17mm,yshift=-5.81mm]current bounding box.south west) rectangle ([xshift=3.17mm,yshift=5.81mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{16}{19}\selectfont, inner sep=1.2pt}]
+% OB horizontal, ray OA at 30deg with M,N on it, semicircle on diameter ON through R,
+% OP = OR = sqrt(OM*ON) with P on OB (unit = 60 px of the 220dpi scan, O at scan (23,224.5))
+\draw[line width=0.9pt] (0,0) -- (4.117,0);
+\draw[line width=0.9pt] (0,0) -- (3.767,2.158);
+\draw[line width=0.9pt] (3.239,1.870) arc[start angle=30,end angle=210,radius=1.87];
+\draw[line width=0.85pt] (0,0) -- (1.205,2.758);
+\draw[line width=0.85pt] (1.205,2.758) -- (3.010,0);
+\draw[line width=0.85pt] (3.239,1.870) -- (3.010,0);
+\node at (-0.01,-0.31) {$O$};
+\node at (2.94,-0.29) {$P$};
+\node at (3.95,-0.30) {$B$};
+\node at (1.24,3.01) {$R$};
+\node at (3.93,2.40) {$A$};
+\node at (3.51,1.61) {$N$};
+\node at (1.97,0.75) {$M$};
+  \path[use as bounding box] ([xshift=-2.0mm,yshift=-2.4mm]current bounding box.south west) rectangle ([xshift=2.0mm,yshift=2.4mm]current bounding box.north east);
 \end{tikzpicture}

@@ -1,23 +1,23 @@
-\begin{tikzpicture}[x=1.2cm,y=1.2cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{tikzpicture}[x=1cm,y=1cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
 \begin{pgfinterruptboundingbox}
-\coordinate (B) at (0.000,0.000);
-\coordinate (A) at (3.413,1.913);
-\coordinate (C) at (1.780,-1.833);
-\coordinate (A1) at (3.427,-0.933);
-\coordinate (D) at ($(B)!0.532!(C)$);
-\draw[line width=1.0pt] (B) -- (A) -- (C) -- (B);
-\draw[line width=1.0pt] (A) -- (A1);
-\draw[line width=1.0pt] (A1) -- (C);
-\draw[line width=0.55pt,dashed] (A) -- (D);
-\draw[line width=0.55pt,dashed] (D) -- (A1);
-\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (B) -- (A1);
-\draw[line width=0.5pt] ($(D)+(0.8:0.55)$) arc (0.8:49.4:0.55);
-\node[inner sep=1.2pt] at (3.680,2.100) {$A$};
-\node[inner sep=1.2pt] at (-0.250,0.100) {$B$};
-\node[inner sep=1.2pt] at (1.750,-2.170) {$C$};
-\node[inner sep=1.2pt] at (3.750,-1.000) {$A'$};
-\node[inner sep=1.2pt] at (0.610,-1.130) {$D$};
-\node[inner sep=1.2pt] at (1.550,-0.800) {$\alpha$};
+\coordinate (A) at (6.700,6.610);
+\coordinate (B) at (1.530,3.690);
+\coordinate (C) at (4.380,0.850);
+\coordinate (D) at (2.970,2.256);
+\coordinate (Ap) at (6.650,2.630);
+\draw[line width=0.9pt] (A) -- (B) -- (C) -- cycle;
+\draw[line width=0.55pt] (A) -- (D);
+\draw[line width=0.55pt] (A) -- (Ap);
+\draw[line width=0.55pt] (Ap) -- (C);
+\draw[line width=0.55pt,dashed] (D) -- (Ap);
+\draw[line width=0.55pt,dashed] (B) -- (Ap);
+\draw[line width=0.5pt] (D) ++(5.7:0.28) arc (5.7:49.4:0.28);
+\node[inner sep=1.2pt] at (7.250,6.940) {$A$};
+\node[inner sep=1.2pt] at (1.090,3.910) {$B$};
+\node[inner sep=1.2pt] at (4.440,0.410) {$C$};
+\node[inner sep=1.2pt] at (2.440,2.100) {$D$};
+\node[inner sep=1.2pt] at (7.410,2.320) {$A'$};
+\node[inner sep=1.2pt] at (3.690,2.690) {$\alpha$};
 \end{pgfinterruptboundingbox}
-\path (-0.320,-2.380) rectangle (3.990,2.210);
+\path (0.850,0.150) rectangle (7.700,7.150);
 \end{tikzpicture}

@@ -1,23 +1,27 @@
 \begin{tikzpicture}[line width=0.8pt,line cap=round,line join=round,every node/.style={font=\fontsize{10}{12}\selectfont,inner sep=1pt}]
 \draw (0.179,1.548) circle (1.548cm);
-\draw (0.25,4.15) -- (-3,0) -- (3.15,0) -- cycle;
-\draw (1.448,2.435) -- (-1.04,2.503);
-\draw (-1.746,1.601) -- (2.105,1.496);
-\draw[dashed] (0.179,1.548) -- (-1.04,2.503);
-\draw[dashed] (0.179,1.548) -- (-3,0);
-\draw[dashed] (0.25,4.15) -- (0.179,1.548);
-\draw[line width=0.6pt,fill=white] (-1.04,2.503) -- (-0.906,2.398) -- (-1.011,2.264) -- (-1.145,2.369) -- cycle;
-\draw[line width=0.6pt,fill=white] (0.179,1.548) -- (0.184,1.728) -- (0.364,1.723) -- (0.359,1.543) -- cycle;
-\draw[line width=0.65pt] (-1.427,1.592) arc (358.44:411.934:0.32cm);
-\draw[line width=0.65pt] (1.921,1.758) arc (124.946:178.44:0.32cm);
-\draw[line width=0.65pt] (-0.12,3.678) arc (231.934:268.44:0.6cm);
-\node[inner sep=1pt] at (0.3,4.47) {$A$};
-\node[inner sep=1pt] at (-3.22,-0.28) {$B$};
-\node[inner sep=1pt] at (3.37,-0.28) {$C$};
-\node[inner sep=1pt] at (-1.292,2.7) {$F$};
-\node[inner sep=1pt] at (1.711,2.618) {$E$};
-\node[inner sep=1pt] at (-2.026,1.681) {$G$};
-\node[inner sep=1pt] at (2.385,1.446) {$H$};
+\draw (0.648,4.205) -- (-3.560,0) -- (2.609,0) -- cycle;
+\draw (1.582,2.202) -- (-0.915,2.643);
+\draw (-1.682,1.877) -- (2.040,1.219);
+\draw[dashed] (0.179,1.548) -- (-0.915,2.643);
+\draw[dashed] (0.179,1.548) -- (-3.560,0);
+\draw[dashed] (0.648,4.205) -- (0.179,1.548);
+\draw[line width=0.6pt,fill=white] (-0.915,2.643) -- (-1.028,2.530) -- (-0.915,2.417) -- (-0.802,2.530) -- cycle;
+\draw[line width=0.6pt,fill=white] (0.179,1.548) -- (0.207,1.706) -- (0.364,1.678) -- (0.337,1.520) -- cycle;
+\draw[line width=0.65pt] (0.379,3.936) arc (225.07:260.03:0.38cm);
+\draw[line width=0.65pt] (-1.367,1.821) arc (349.97:406.63:0.32cm); % GF->GH small arc;
+\draw[line width=0.65pt] (1.905,1.509) arc (115.00:170.00:0.32cm); % HA->HG
+\draw[line width=0.65pt] (-0.718,2.608) arc (350.00:410.00:0.20cm); % FE->FA
+\draw[line width=0.65pt] (1.498,2.383) arc (115.00:170.00:0.20cm); % EA->EF;
+\node[inner sep=1pt] at (0.698,4.525) {$A$};
+\node[inner sep=1pt] at (-3.780,-0.28) {$B$};
+\node[inner sep=1pt] at (2.829,-0.28) {$C$};
+\fill (-3.147,0.296) circle (0.04);
+\fill (-3.083,0.091) circle (0.04);
+\node[inner sep=1pt] at (-1.167,2.840) {$F$};
+\node[inner sep=1pt] at (1.845,2.385) {$E$};
+\node[inner sep=1pt] at (-1.962,2.057) {$G$};
+\node[inner sep=1pt] at (2.320,1.169) {$H$};
 \node[inner sep=1pt] at (0.179,-0.3) {$D$};
 \node[inner sep=1pt] at (0.399,1.228) {$O$};
   \path[use as bounding box] ([xshift=-0.84mm,yshift=-5.04mm]current bounding box.south west) rectangle ([xshift=0.84mm,yshift=5.04mm]current bounding box.north east);

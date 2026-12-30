@@ -1,12 +1,16 @@
+% 图1-6 井深测量：井筒矩形（下），右壁向上延伸为立柱 CA（顶点 A），视线 A-D-P 交
+% 井口于 D；井口上方另有被原图图幅裁断的一根竖杆（x≈0.92，上端到裁切边）与从该杆
+% 到右壁的横杆（y≈0.36），按原图复现。P 标签在井底边线下外侧、正对左下角（round2 按复核 7x/10x 放大实测恢复）。
 \begin{tikzpicture}[line cap=round, line join=round, line width=0.9pt, every node/.style={font=\small}]
-% 井口 CB（水平），立木 CA 竖直向上，视线 A-D-P 交井口于 D，井身矩形向下至水岸 P
 \draw[thick] (0,0) rectangle (2.2,-3.4);
-\draw[thick] (2.2,0) -- (2.2,1.35);
+\draw[thick] (2.2,0) -- (2.2,1.77);
 \draw[thick] (0,0) -- (2.2,0);
-\draw[thick] (2.2,1.35) -- (0,-3.4);
-\node[above] at (2.2,1.35) {$A$};
+\draw[thick] (0.92,0.36) -- (2.2,0.36);
+\draw[thick] (0.92,0.38) -- (0.92,1.92);
+\draw[thick] (2.2,1.77) -- (0,-3.4);
+\node[right] at (2.25,1.72) {$A$};
 \node[above right] at (2.2,0) {$C$};
-\node[above left] at (1.576,0) {$D$};
+\node[above left] at (1.45,0) {$D$};
 \node[above left] at (0,0) {$B$};
 \node[below left] at (0,-3.4) {$P$};
   \path[use as bounding box] ([xshift=-0.00mm,yshift=-1.06mm]current bounding box.south west) rectangle ([xshift=0.00mm,yshift=1.06mm]current bounding box.north east);

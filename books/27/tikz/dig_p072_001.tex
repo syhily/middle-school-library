@@ -1,9 +1,9 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt}]
-\draw[thick] (0,0) -- (4.2,0);
-\node[left] at (0,0) {$l$};
-\fill (3.05,0.95) circle[radius=1.8pt];
-\node[right] at (3.15,0.95) {$A$};
-\fill (0.85,-0.78) circle[radius=1.8pt];
-\node[right] at (0.98,-0.78) {$B$};
+\begin{tikzpicture}[line cap=round,line join=round,every node/.style={inner sep=1.5pt}]
+\draw[line width=3pt] (0,0) -- (4.2,0);
+\node[anchor=east] at (-0.05,0.02) {$l$};
+\fill (3.36,1.07) circle[radius=2pt];
+\node[anchor=west] at (3.47,1.10) {$A$};
+\fill (0.87,-0.54) circle[radius=2pt];
+\node[anchor=west] at (0.99,-0.56) {$B$};
   \path[use as bounding box] ([xshift=-2.66mm,yshift=-2.13mm]current bounding box.south west) rectangle ([xshift=2.66mm,yshift=2.13mm]current bounding box.north east);
 \end{tikzpicture}

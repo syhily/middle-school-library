@@ -1,5 +1,5 @@
 \begin{tikzpicture}[x=1.0mm,y=1.0mm,line cap=round,line join=round,every node/.style={inner sep=0.7pt,font=\fontsize{9pt}{10.80pt}\selectfont}]
-\draw[-{latex},line width=0.75pt] (-4,0) -- (32,0);
+\draw[{latex}-{latex},line width=0.75pt] (-2,0) -- (19,0);
 \draw[line width=0.8pt] (2,0) -- (10,0) -- (10,8) -- (2,8) -- cycle;
 \draw[dashed,line width=0.75pt] (2,0) -- (10,8);
 \draw[dashed,line width=0.75pt] (10,8) arc[start angle=45,end angle=0,radius=11.313708];
@@ -9,5 +9,5 @@
 \node[anchor=north] at (2,-1.2) {$O$};
 \node[anchor=north] at (10,-1.2) {$1$};
 \node[anchor=north west] at (13.8,-1.2) {$\sqrt{2}$};
-\node[anchor=west] at (32,0.5) {$x$};
+  \path[use as bounding box] ([xshift=-1.09mm,yshift=-0.69mm]current bounding box.south west) rectangle ([xshift=1.09mm,yshift=0.69mm]current bounding box.north east);
 \end{tikzpicture}

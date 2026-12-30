@@ -1,10 +1,10 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{9bp}{11bp}\selectfont,inner sep=0.6pt}]
 \begin{pgfinterruptboundingbox}
-\coordinate (A) at (18.591,26.613);
-\coordinate (B) at (27.219,10.349);
-\coordinate (Aend) at (33.328,35.565);
-\coordinate (Bend) at (43.883,6.621);
-\path[name path=linea] ($(A)!-1.2!(Aend)$) -- (Aend);
+\coordinate (A) at (18.976,27.03);
+\coordinate (B) at (27.44,10.34);
+\coordinate (Aend) at (33.64,35.92);
+\coordinate (Bend) at (44.36,6.76);
+\path[name path=linea] ($(A)!-1.5!(Aend)$) -- (Aend);
 \path[name path=lineb] ($(B)!-2.0!(Bend)$) -- (Bend);
 \path[name intersections={of=linea and lineb,by=X}];
 \coordinate (dira) at ($(Aend)-(X)$);
@@ -13,22 +13,23 @@
 \path[name path=linebp] (B) -- ($(B)+(dira)$);
 \path[name intersections={of=lineap and linebp,by=P}];
 \coordinate (O) at ($(A)!0.5!(B)$);
-\draw[dashed] (X) -- (A);
-\draw (A) -- (Aend);
-\draw[dashed] (X) -- (B);
-\draw (B) -- (Bend);
+\draw[dashed] (X) -- (14.345,24.216);
+\draw (14.345,24.216) -- (A) -- (Aend);
+\draw[dashed] (X) -- (14.26,13.153);
+\draw (14.26,13.153) -- (B) -- (Bend);
 \draw (A) -- (B);
 \draw[dashed] (A) -- (P);
 \draw[dashed] (B) -- (P);
-\draw[dashed] (X) -- (O);
-\draw (O) -- (P);
-\node[anchor=center] at (26.054,34.001) {$a$};
-\node[anchor=center] at (39.342,5.779) {$b$};
-\node[anchor=center] at (17.185,28.245) {$A$};
-\node[anchor=center] at (27.076,8.282) {$B$};
-\node[anchor=center] at (45.654,19.239) {$P$};
-\node[anchor=center] at (21.906,16.513) {$O$};
-\node[anchor=center] at (1.115,14.059) {$X$};
+\draw[dashed] (X) -- (14.52,17.613);
+\draw (14.52,17.613) -- (O) -- (P);
+\path[fill=black] (P) circle (0.4mm);
+\node[anchor=center] at (29.70,35.34) {$a$};
+\node[anchor=center] at (39.38,5.87) {$b$};
+\node[anchor=center] at (17.25,28.89) {$A$};
+\node[anchor=center] at (27.47,8.40) {$B$};
+\node[anchor=center] at (46.41,20.45) {$P$};
+\node[anchor=center] at (22.12,16.61) {$O$};
+\node[anchor=center] at (0.97,14.14) {$X$};
 \end{pgfinterruptboundingbox}
 \path (-2.119,2.522) rectangle (48.644,38.279);
 \end{tikzpicture}

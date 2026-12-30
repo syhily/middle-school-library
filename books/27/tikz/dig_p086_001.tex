@@ -1,20 +1,22 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{15.5}{18.5}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.95pt] (2.2,4.2) -- (0,0) -- (5.2,0) -- cycle;
-\draw[line width=0.85pt] (0.969,1.85) -- (0.969,0);
-\draw[line width=0.85pt] (0.969,1.85) -- (3.879,1.85);
-\draw[line width=0.85pt] (3.879,1.85) -- (3.879,0);
-\draw[line width=0.85pt] (0.969,0) -- (3.879,1.85);
-\draw[dashed, line width=0.7pt] (2.2,4.2) -- (2.2,0);
-\node[anchor=south] at (2.2,4.3) {$A$};
-\node[anchor=north east] at (-0.05,-0.1) {$B$};
-\node[anchor=north] at (0.969,-0.1) {$D$};
-\node[anchor=north] at (2.2,-0.1) {$H$};
-\node[anchor=north] at (3.919,-0.1) {$E$};
-\node[anchor=north west] at (5.25,-0.1) {$C$};
-\node[anchor=east] at (0.849,1.85) {$N$};
-\node[anchor=west] at (3.999,1.85) {$M$};
-\node[anchor=south] at (2.32,1.93) {$K$};
-\node at (1.38,0.88) {$x$};
-\node at (3.05,0.6) {$y$};
-  \path[use as bounding box] ([xshift=-2.44mm,yshift=-3.15mm]current bounding box.south west) rectangle ([xshift=2.44mm,yshift=3.15mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% fig 4-25: triangle ABC, inscribed rectangle DEMN (DE on BC, MN parallel to BC),
+% dashed altitude AH through K = AH.MN, solid diagonal DM; ND = x, MN = y (unit = 47 px, B at scan (22,209))
+\draw[dash pattern={on 0.34cm off 0.16cm}, line width=0.7pt] (1.691,3.489) -- (1.691,0);
+\draw[line width=0.95pt] (1.691,3.489) -- (0,0) -- (5.106,0) -- cycle;
+\draw[line width=0.85pt] (0.840,1.734) -- (0.840,0);
+\draw[line width=0.85pt] (0.840,1.734) -- (3.407,1.734);
+\draw[line width=0.85pt] (3.407,1.734) -- (3.407,0);
+\draw[line width=0.85pt] (0.840,0) -- (3.407,1.734);
+\node at (1.777,3.845) {$A$};
+\node at (-0.055,-0.360) {$B$};
+\node at (0.834,-0.391) {$D$};
+\node at (1.669,-0.372) {$H$};
+\node at (3.372,-0.404) {$E$};
+\node at (4.975,-0.379) {$C$};
+\node at (0.530,1.951) {$N$};
+\node at (3.902,2.051) {$M$};
+\node at (2.104,2.156) {$K$};
+\node at (1.213,0.992) {$x$};
+\node at (2.444,0.415) {$y$};
+  \path[use as bounding box] ([xshift=-1.5mm,yshift=-1.5mm]current bounding box.south west) rectangle ([xshift=1.5mm,yshift=1.5mm]current bounding box.north east);
 \end{tikzpicture}

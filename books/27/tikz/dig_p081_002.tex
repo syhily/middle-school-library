@@ -1,14 +1,17 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{11.5}{13.5}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.9pt] (0,0) -- (4.503,2.6);
-\draw[line width=0.9pt] (0,0) -- (4.85,0);
-\draw[line width=0.85pt] (1.732,1) -- (2.6,0);
-\draw[line width=0.85pt] (2.944,1.7) -- (2.6,0);
-\draw[line width=0.65pt] (2.305,0.34) arc[start angle=130.956,end angle=78.545,radius=0.45];
-\node[anchor=east] at (-0.14,0) {$O$};
-\node[anchor=north] at (4.85,-0.14) {$B$};
-\node[anchor=south west] at (4.623,2.72) {$A$};
-\node[anchor=south east] at (1.612,1.12) {$M$};
-\node[anchor=south] at (2.864,1.86) {$N$};
-\node[anchor=north] at (2.64,-0.14) {$P$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% scan 50 px/u, origin O=(50,197.5): OA to (5.66,3.09) 28.7deg, OB to (6.12,0)
+% M=(2.31,1.29), N=(4.23,2.33) on OA, P=(3.62,0) on OB; angle arc at P r=0.478, 79..132deg
+\draw[line width=0.9pt] (0,0) -- (5.68,3.16);
+\draw[line width=0.9pt] (0,0) -- (6.08,0);
+\draw[line width=0.85pt] (2.31,1.29) -- (3.62,0);
+\draw[line width=0.85pt] (4.23,2.33) -- (3.62,0);
+\draw[line width=0.65pt] (3.711,0.469) arc[start angle=79,end angle=132,radius=0.478];
+\draw[line width=0.6pt] (2.14,1.35) -- (2.34,1.35);
+\node at (-0.36,-0.05) {$O$};
+\node at (6.01,-0.35) {$B$};
+\node at (5.53,3.44) {$A$};
+\node at (2.19,1.62) {$M$};
+\node at (4.07,2.64) {$N$};
+\node at (3.62,-0.42) {$P$};
   \path[use as bounding box] ([xshift=-1.04mm,yshift=-0.95mm]current bounding box.south west) rectangle ([xshift=1.04mm,yshift=0.95mm]current bounding box.north east);
 \end{tikzpicture}

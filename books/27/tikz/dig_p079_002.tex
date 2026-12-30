@@ -1,12 +1,13 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{9.5}{11.5}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.8pt] (0,0) circle[radius=2.05];
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{17}{20.4}\selectfont, inner sep=1.2pt}]
+% scan: circle center (147.7,148.3) R=113.1px, regular hexagon, AD diameter; 55.17 px/u
+\draw[line width=0.55pt] (0,0) circle[radius=2.05];
 \draw[line width=0.95pt] (-2.05,0) -- (-1.025,1.775) -- (1.025,1.775) -- (2.05,0) -- (1.025,-1.775) -- (-1.025,-1.775) -- cycle;
-\draw[line width=0.85pt] (-2.05,0) -- (2.05,0);
-\node[anchor=east] at (-2.19,0) {$A$};
-\node[anchor=west] at (2.19,0) {$D$};
-\node[anchor=south east] at (-1.085,1.875) {$B$};
-\node[anchor=south west] at (1.085,1.875) {$C$};
-\node[anchor=north east] at (-1.085,-1.875) {$B'$};
-\node[anchor=north west] at (1.085,-1.875) {$C'$};
+\draw[line width=0.75pt] (-2.05,0) -- (2.05,0);
+\node at (-2.37,-0.03) {$A$};
+\node at (2.36,-0.06) {$D$};
+\node at (-1.183,2.109) {$B$};
+\node at (1.475,2.009) {$C$};
+\node at (-1.445,-2.070) {$B'$};
+\node at (1.06,-2.17) {$C'$};
   \path[use as bounding box] ([xshift=-1.56mm,yshift=-5.24mm]current bounding box.south west) rectangle ([xshift=1.56mm,yshift=5.24mm]current bounding box.north east);
 \end{tikzpicture}

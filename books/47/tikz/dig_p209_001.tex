@@ -1,5 +1,6 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.6pt]
-\fill[pattern=north east lines] (14.157,3.221) -- (21.348,13.57) -- (7.852,14.739) -- cycle;
+\pgfdeclarepatternformonly{p209v}{\pgfqpoint{-0.4pt}{-0.4pt}}{\pgfqpoint{1.7pt}{1.7pt}}{\pgfqpoint{1.7pt}{1.7pt}}{\pgfsetlinewidth{0.4pt}\pgfpathmoveto{\pgfqpoint{0.85pt}{-0.4pt}}\pgfpathlineto{\pgfqpoint{0.85pt}{2.1pt}}\pgfusepath{stroke}}
+\fill[pattern=p209v] (14.157,3.221) -- (21.348,13.57) -- (7.852,14.739) -- cycle;
 \draw[line width=0.8pt] (0.54,3.511) -- (15.663,26.735) -- (25.925,2.971);
 \draw[line width=0.8pt] (0.54,3.511) -- (25.925,2.971);
 \draw[line width=0.65pt] (14.157,3.221) -- (21.348,13.57) -- (7.852,14.739) -- (14.157,3.221);
@@ -15,7 +16,7 @@
 \coordinate (D) at ($(B)!(P)!(C)$);
 \coordinate (E) at ($(A)!(P)!(C)$);
 \coordinate (F) at ($(A)!(P)!(B)$);
-\fill[pattern=north west lines] (D) -- (E) -- (F) -- cycle;
+\fill[pattern=p209v] (D) -- (E) -- (F) -- cycle;
 \draw[line width=0.8pt] (B) -- (A) -- (C);
 \draw[line width=0.8pt] (B) -- (C);
 \draw[line width=0.8pt] (A) -- ($(A)!1.26!(F)$);

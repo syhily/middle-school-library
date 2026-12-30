@@ -88,6 +88,19 @@ $PY scripts/tools/geo_ocr/cli.py extended 07 dig_p013_001 --mps --reuse
 $PY scripts/tools/geo_ocr/cli.py audit 07 --limit 10
 ```
 
+#### Measurement pitfalls observed in review
+
+Every numeric claim must state its unit scale (scan px per TikZ unit, or mm) and its reference frame. The following errors have produced wrong verdicts and wasted review rounds:
+
+- **Scale mixing.** Rendering and scan have different px/u. Convert before comparing sizes (fonts, dash patterns, radii, label offsets). A zoomed crop is for inspection, not measurement.
+- **Eyeballed estimates.** Arc radii and font sizes estimated by eye on magnified crops have been off by 25–50%. Fit the arc stroke, or measure glyph ink height in scan pixels and compare with a same-scale rendering.
+- **Crop coordinate flips.** Cropped panels with a y-axis flip invert solid/dashed arc layouts. Judge arc layout by direct side-by-side viewing of large images without coordinate mapping, and cross-check with per-segment duty cycle.
+- **Circle-center drift.** In multi-circle figures, fitted centers drift 50–80 px between runs and corrupt any window-angle classification derived from them. Lock centers from one verified fit or do not use the derived classification.
+- **Contaminated fits.** Fitting boxes that include right-angle marks, dashed construction lines, or label ink bias line and circle fits. Mask known ink before fitting and check residuals.
+- **Registration artifacts.** A globally misaligned overlay (non-rigid shift) is a tool problem. Use side-by-side comparison and direct numeric measurement, and record it as such.
+
+When a later round reverses an earlier verdict, add an erratum to `independent-review.json`; never silently overwrite the earlier record.
+
 ### 3.3 Full-image and blue-overlay comparison
 
 `visual_compare.py` is the required rendering/overlay utility for this workflow:
@@ -110,7 +123,11 @@ Each `build/geo_ocr/<id>/<stem>/visual/` directory contains:
 
 `possibly_missing_ascii_labels` is a review signal for labels that may have disappeared through clipping or bounding-box errors. It is not an automatic defect verdict; confirm it against the rendering and overlay.
 
-A registration score is for triage. A high score or visibly incorrect blue registration requires registration review before judging the TikZ itself. When residuals are nontrivial, independently check direct page-to-crop scaling, circle centers/radii, arrow endpoints, label bounding boxes, and stroke-to-ink distances; do not explain them away as generic registration error.
+A registration score is for triage. A high score or visibly incorrect blue registration requires registration review before judging the TikZ itself. Registration candidates whose rotation exceeds 15 degrees are rejected because the source and redraw are expected to have the same orientation; symmetric figures otherwise frequently produce spurious 90-degree or 180-degree alignments. If no plausible transform remains, the tool falls back to direct page scaling, which must also be reviewed.
+
+Circle-based registration evaluates directed source/target circle pairs independently rather than enumerating a full assignment of every circle. This preserves the same similarity candidates while avoiding factorial runtime on multi-panel, multi-circle figures. The resulting transform still requires the same visual and numerical review.
+
+When residuals are nontrivial, independently check direct page-to-crop scaling, circle centers/radii, arrow endpoints, label bounding boxes, and stroke-to-ink distances; do not explain them away as generic registration error.
 
 ### 3.4 Existing vectorization and comparison utilities
 
@@ -165,12 +182,12 @@ python3 scripts/tools/render_pages.py 07 --pages 7-10 --per-row 2
 
 ### 3.6 Model adapters and local inference
 
-GDP-4B, Qwen3-VL, PGDPNet, DeTikZify, DeepSeek, and other models can propose labels, relations, coordinates, or candidate TikZ. Their outputs are candidates only.
+GDP-4B, Qwen3-VL, PGDPNet, DeTikZify, GLM, DeepSeek, and other models can propose labels, relations, coordinates, or candidate TikZ. Their outputs are candidates only.
 
 - `compare` evaluates GDP-4B/Qwen-assisted and direct-model outputs.
 - `extended` evaluates PGDPNet/DeTikZify outputs.
 - `--mps` uses a supported macOS Metal GPU. CPU execution is also supported but can be slow.
-- A DeepSeek subagent must follow this document just like every other model. Model identity does not relax acceptance.
+- Every subagent, including GLM and DeepSeek subagents, must follow this document. Model identity does not relax acceptance.
 - A model that cannot inspect the original and rendered images is not allowed to certify a figure.
 
 ## 4. Required Single-Figure Workflow
@@ -266,6 +283,14 @@ Every report must include:
 
 A batch is complete only when every stem in scope has been covered and every remaining defect has been fixed or explicitly recorded. Starting a batch, finishing an audit, or passing a build is not proof of completion.
 
+### Dispatch ownership and role separation
+
+Dispatch files are shared state:
+
+- Only the agent currently assigned a stem may change its entry, and only for the stems named in that assignment. A revision round sets `candidate_ready` / `pending` / `write_back=false` only for the stems being revised.
+- A reviewer's `fixed` / `pass` / `write_back=true` verdict is never reset by an author. A rejected candidate never overwrites a passed status.
+- Reviewers do not edit candidates or book sources. A reviewer who finds a defect returns it to the author with evidence. If a reviewer does modify a candidate, the written-back figure requires a second independent review of those edits.
+
 ## 7. Current Reference Cases
 
 - `07/dig_p013_001`: overlapping `X₁/B` and `X₁/B′` labels; `M/N` missing from the rendered text and require bounding/clipping review.
@@ -276,9 +301,10 @@ These examples test whether the toolchain finds real defects. They do not author
 
 ## 8. Change Control
 
-The modification workflow remains paused until the tools and acceptance process are validated.
+The tools and acceptance process have been validated on the opening batches. Authorized batch correction may proceed only under the workflow and acceptance gates above.
 
 - Preserve current work and all negative evidence.
 - Keep candidates, comparisons, registration data, reports, and review records under `build/`.
 - Never use an audit score to conceal an incorrect drawing.
-- Do not modify, commit, push, revert, or clean book sources without explicit authorization.
+- Book-source write-back requires explicit authorization, an accepted independent review, and the required build checks.
+- Do not commit, push, revert, reset, or clean without explicit authorization.

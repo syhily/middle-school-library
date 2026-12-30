@@ -1,6 +1,6 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=0.65pt,>=latex,every node/.style={font=\fontsize{8bp}{9.6bp}\selectfont,inner sep=0.6pt}]
 \begin{pgfinterruptboundingbox}
-\draw[line cap=butt,dash pattern=on 8.73mm off 0.79mm on 0.93mm off 0.79mm] (27.93,51.82) -- (27.92,9.27);
+\draw[line cap=butt] (27.93,51.82) -- (27.92,9.27);
 \coordinate (X) at (1.0,26.11);
 \coordinate (Xp) at (55.252,25.75);
 \coordinate (M) at (28,48.563);
@@ -10,20 +10,20 @@
 \draw ($(X)!0.484!(M)$) -- (M) -- (Xp);
 \draw[dash pattern=on 2.55mm off 0.85mm] (X) -- ($(X)!0.476!(Nv)$);
 \draw ($(X)!0.476!(Nv)$) -- (Nv) -- (Xp);
-\draw[dash pattern=on 2.55mm off 0.85mm] (X) -- ($(X)!0.507!(C)$);
-\draw ($(X)!0.507!(C)$) -- (C) -- (Xp);
+\draw[dash pattern=on 2.55mm off 0.85mm] (X) -- (C);
+\draw (C) -- (Xp);
 \draw[line width=0.5pt] (Xp) ++(140.06:5.35mm) arc[start angle=140.06,end angle=171.12,radius=5.35mm];
 \draw[line width=0.5pt] (Xp) ++(171.12:5.35mm) arc[start angle=171.12,end angle=199.30,radius=5.35mm];
 \node at (28.02,54.13) {$M$};
 \node at (27.93,7.69) {$N$};
-\node[anchor=east] at (0.5,26.35) {$X$};
-\node[anchor=west] at (55.6,25.55) {$X'$};
-\node at (17.17,42.08) {$a$};
-\node at (39.89,41.90) {$a'$};
-\node at (19.68,31.15) {$t$};
-\node at (38.49,30.78) {$t'$};
-\node at (18.38,17.79) {$b$};
-\node at (40.81,17.98) {$b'$};
+\node[anchor=east] at (-0.29,26.49) {$X$};
+\node[anchor=west] at (55.93,25.73) {$X'$};
+\node at (17.35,42.24) {$a$};
+\node at (39.58,42.18) {$a'$};
+\node at (19.73,30.82) {$t$};
+\node at (38.47,31.19) {$t'$};
+\node at (18.28,17.40) {$b$};
+\node at (40.15,17.75) {$b'$};
 \end{pgfinterruptboundingbox}
 \path (-4.613,5.016) rectangle (61.467,57.843);
 \end{tikzpicture}

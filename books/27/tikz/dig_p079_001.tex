@@ -1,12 +1,13 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{9.5}{11.5}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.85pt] (0,0) -- (3.6,0);
-\draw[line width=0.9pt] (0,0) -- (0.78,1.48) -- (2.08,2.08) -- (3.6,0);
-\draw[dashed, line width=0.75pt] (0,0) -- (0.78,-1.48) -- (2.08,-2.08) -- (3.6,0);
-\node[anchor=east] at (-0.14,0) {$A$};
-\node[anchor=west] at (3.74,0) {$D$};
-\node[anchor=south east] at (0.7,1.6) {$B$};
-\node[anchor=south] at (2.1,2.2) {$C$};
-\node[anchor=north east] at (0.7,-1.6) {$B'$};
-\node[anchor=north] at (2.1,-2.2) {$C'$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{18}{21.5}\selectfont, inner sep=1.2pt}]
+% measured at 50 px/u, origin A=(42,160.5): D=(4.22,0), B=(0.72,1.35), C=(2.90,2.27); mirror dashed
+\draw[line width=1.0pt] (0,0) -- (4.22,0);
+\draw[line width=0.85pt] (0,0) -- (0.72,1.35) -- (2.90,2.27) -- (4.22,0);
+\draw[dash pattern={on 2.8mm off 0.9mm}, line width=0.7pt] (0,0) -- (0.72,-1.35) -- (2.90,-2.27) -- (4.22,0);
+\node at (-0.38,0.07) {$A$};
+\node at (4.59,-0.06) {$D$};
+\node at (0.33,1.47) {$B$};
+\node at (2.95,2.66) {$C$};
+\node at (0.22,-1.67) {$B'$};
+\node at (2.70,-2.67) {$C'$};
   \path[use as bounding box] ([xshift=-1.66mm,yshift=-2.10mm]current bounding box.south west) rectangle ([xshift=1.66mm,yshift=2.10mm]current bounding box.north east);
 \end{tikzpicture}

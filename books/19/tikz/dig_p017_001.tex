@@ -1,25 +1,29 @@
+% 原稿阴影为黑色细密斜线（间距~0.08cm），以自定义 pattern 复现
+\pgfdeclarepatternformonly{fineNE}{\pgfpoint{-0.02cm}{-0.02cm}}{\pgfpoint{0.06cm}{0.06cm}}{\pgfpoint{0.08cm}{0.08cm}}{\pgfsetlinewidth{0.5pt}\pgfpathmoveto{\pgfpoint{-0.02cm}{-0.02cm}}\pgfpathlineto{\pgfpoint{0.06cm}{0.06cm}}\pgfstroke}
 \begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{13}{15.6}\selectfont,inner sep=0.5pt}]
-\coordinate (A) at (0.000,3.520);
-\coordinate (B) at (-1.510,1.100);
-\coordinate (C) at (1.710,0.700);
-\coordinate (X) at (-0.246,-1.889);
-\coordinate (Y) at (3.297,3.591);
-\coordinate (Z) at (-2.851,3.618);
-\coordinate (O) at (-0.076,1.843);
-\draw (0.000,3.520) -- (-1.510,1.100) -- (1.710,0.700) -- cycle;
-\draw (-1.510,1.100) -- (1.710,0.700) -- (-0.246,-1.889) -- cycle;
-\draw (1.710,0.700) -- (0.000,3.520) -- (3.297,3.591) -- cycle;
-\draw (0.000,3.520) -- (-1.510,1.100) -- (-2.851,3.618) -- cycle;
-\draw (0.000,3.520) -- (-0.246,-1.889);
-\draw (-1.510,1.100) -- (3.297,3.591);
-\draw (1.710,0.700) -- (-2.851,3.618);
-\fill (-0.076,1.843) circle[radius=0.040];
-\node[lbl] at (0.020,3.840) {$A$};
-\node[lbl] at (-1.850,1.020) {$B$};
-\node[lbl] at (2.030,0.520) {$C$};
-\node[lbl] at (-0.246,-2.219) {$X$};
-\node[lbl] at (3.577,3.741) {$Y$};
-\node[lbl] at (-3.131,3.768) {$Z$};
-\node[lbl] at (-0.316,1.427) {$O$};
+\coordinate (A) at (0.000,0.000);
+\coordinate (B) at (-1.296,-1.670);
+\coordinate (C) at (1.941,-2.374);
+\coordinate (X) at (-0.287,-4.826);
+\coordinate (Y) at (3.026,0.494);
+\coordinate (Z) at (-2.095,0.287);
+\coordinate (O) at (-0.063,-1.053);
+\path[pattern=fineNE] (A) -- (B) -- (Z) -- cycle;
+\path[pattern=fineNE] (A) -- (Y) -- (B) -- cycle;
+\path[pattern=fineNE] (O) -- (Y) -- (C) -- cycle;
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (B) -- (C) -- (X) -- cycle;
+\draw (C) -- (A) -- (Y) -- cycle;
+\draw (A) -- (B) -- (Z) -- cycle;
+\draw (A) -- (X);
+\draw (B) -- (Y);
+\draw (C) -- (Z);
+\node[lbl] at (0.207,0.248) {$A$};
+\node[lbl] at (-1.556,-1.752) {$B$};
+\node[lbl] at (2.074,-2.478) {$C$};
+\node[lbl] at (-0.015,-4.900) {$X$};
+\node[lbl] at (3.037,0.433) {$Y$};
+\node[lbl] at (-2.222,0.300) {$Z$};
+\node[lbl] at (-0.289,-1.293) {$O$};
   \path[use as bounding box] ([xshift=-0.92mm,yshift=-0.58mm]current bounding box.south west) rectangle ([xshift=0.92mm,yshift=0.58mm]current bounding box.north east);
 \end{tikzpicture}

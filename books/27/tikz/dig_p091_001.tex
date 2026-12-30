@@ -1,20 +1,23 @@
-\begin{tikzpicture}[x=1cm, y=1cm, line cap=round, line join=round, line width=0.85pt]
-\draw[line width=1pt] (3.200,4.000) -- (0.000,0.000) -- (5.000,0.000) -- (3.200,4.000);
-\draw (2.650,1.550) -- (2.650,0.000);
-\draw (2.650,1.550) -- (4.024,2.168);
-\draw (2.650,1.550) -- (1.790,2.238);
-\draw[dashed] (2.650,1.550) -- (3.200,4.000);
-\draw[dashed] (2.650,1.550) -- (0.000,0.000);
-\draw[dashed] (2.650,1.550) -- (5.000,0.000);
-\draw (2.650,0.150) -- (2.500,0.150) -- (2.500,0.000);
-\draw (3.887,2.107) -- (3.949,1.970) -- (4.086,2.032);
-\draw (1.907,2.144) -- (1.814,2.027) -- (1.697,2.121);
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (3.250,4.440) {$A$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (-0.250,-0.250) {$B$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (5.250,-0.250) {$C$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (2.521,-0.354) {$D$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (4.344,2.308) {$E$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (1.450,2.378) {$F$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (2.031,1.557) {$P$};
-  \path[use as bounding box] ([xshift=-3.58mm,yshift=-3.50mm]current bounding box.south west) rectangle ([xshift=3.58mm,yshift=3.50mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{18}{22}\selectfont, inner sep=1.2pt}]
+% fig 4-29: triangle ABC, interior point P; solid perpendiculars PD, PE, PF to the sides with
+% right-angle marks; dashed PA, PB, PC (unit = 55 px of the scan, B at scan (20,238.5);
+% D/E/F are exact feet of the perpendiculars from P)
+\draw[dash pattern={on 0.22cm off 0.14cm}, line width=0.65pt] (3.118,1.355) -- (3.745,3.345);
+\draw[dash pattern={on 0.22cm off 0.14cm}, line width=0.65pt] (3.118,1.355) -- (0,0);
+\draw[dash pattern={on 0.22cm off 0.14cm}, line width=0.65pt] (3.118,1.355) -- (4.90,0.064);
+\draw[line width=0.95pt] (3.745,3.345) -- (0,0) -- (4.90,0.064) -- cycle;
+\draw[line width=0.85pt] (3.118,1.355) -- (3.136,0.041);
+\draw[line width=0.85pt] (3.118,1.355) -- (4.299,1.771);
+\draw[line width=0.85pt] (3.118,1.355) -- (2.405,2.148);
+\draw[line width=0.6pt] (3.286,0.043) -- (3.284,0.193) -- (3.134,0.191);
+\draw[line width=0.6pt] (4.349,1.630) -- (4.208,1.580) -- (4.158,1.721);
+\draw[line width=0.6pt] (2.293,2.048) -- (2.393,1.937) -- (2.505,2.037);
+\node at (3.782,3.680) {$A$};
+\node at (0.029,-0.418) {$B$};
+\node at (4.798,-0.291) {$C$};
+\node at (3.053,-0.322) {$D$};
+\node at (4.631,1.902) {$E$};
+\node at (2.101,2.425) {$F$};
+\node at (2.791,1.034) {$P$};
+  \path[use as bounding box] ([xshift=-1.5mm,yshift=-1.8mm]current bounding box.south west) rectangle ([xshift=1.5mm,yshift=1.8mm]current bounding box.north east);
 \end{tikzpicture}

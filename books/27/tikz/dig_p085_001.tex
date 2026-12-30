@@ -1,22 +1,27 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{13.5}{16}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.9pt] (0,0) -- (4.495,2.809);
-\draw[line width=0.9pt] (0,0) -- (5.8,0);
-\draw[line width=0.85pt] (4.133,1.185) circle[radius=0.78];
-\fill (4.133,1.185) circle[radius=1.4pt];
-\draw[line width=0.85pt] (0,0) -- (4.133,1.185);
-\draw[line width=0.85pt] (3.384,0.97) -- (2.634,1.646);
-\draw[line width=0.85pt] (3.384,0.97) -- (3.105,0);
-\draw[dashed, line width=0.7pt] (2.355,2.616) -- (3.384,-0.97);
-\draw[dashed, line width=0.7pt] (2.355,2.616) -- (3.384,0.97);
-\draw[dashed, line width=0.7pt] (3.384,0.97) -- (3.384,-0.97);
-\node[anchor=north east] at (-0.12,-0.12) {$A$};
-\node[anchor=south] at (4.415,2.929) {$B$};
-\node[anchor=west] at (5.92,-0.04) {$C$};
-\node[anchor=west] at (4.333,1.185) {$O$};
-\node at (3.494,1.25) {$P$};
-\node[anchor=south] at (2.295,2.756) {$P'$};
-\node at (2.314,1.786) {$Q$};
-\node[anchor=north east] at (3.045,-0.14) {$R$};
-\node[anchor=north] at (3.404,-1.11) {$P''$};
-  \path[use as bounding box] ([xshift=-1.57mm,yshift=-10.70mm]current bounding box.south west) rectangle ([xshift=1.57mm,yshift=10.70mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% fig 4-24: rays AB (34.29deg) / AC; circle O; P = AO meets circle (r = |OP| exact);
+% P', P'' exact reflections of P over AB / AC; P'Q and RP'' dashed, QR solid (third side of
+% triangle PQR), dashed PP', PP'' (unit = 62 px of the scan, A at scan (25,264.5))
+\draw[dash pattern={on 0.26cm off 0.13cm}, line width=0.7pt] (3.872,0.9225) -- (2.278,3.266);
+\draw[dash pattern={on 0.26cm off 0.13cm}, line width=0.7pt] (3.872,0.9225) -- (3.872,-0.9225);
+\draw[dash pattern={on 0.26cm off 0.13cm}, line width=0.7pt] (2.278,3.266) -- (3.872,-0.9225);
+\draw[line width=0.85pt] (2.795,1.907) -- (3.521,0);
+\draw[line width=0.9pt] (0,0) -- (5.097,3.476);
+\draw[line width=0.9pt] (0,0) -- (5.823,0);
+\draw[line width=0.85pt] (4.7048,1.1209) circle[radius=0.856];
+\fill (4.7048,1.1209) circle[radius=2pt];
+\fill (3.872,0.9225) circle[radius=2pt];
+\draw[line width=0.85pt] (0,0) -- (4.7048,1.1209);
+\draw[line width=0.85pt] (3.872,0.9225) -- (2.795,1.907);
+\draw[line width=0.85pt] (3.872,0.9225) -- (3.521,0);
+\node at (-0.002,-0.316) {$A$};
+\node at (4.863,3.711) {$B$};
+\node at (5.663,-0.308) {$C$};
+\node at (4.997,1.095) {$O$};
+\node at (4.121,1.318) {$P$};
+\node at (2.154,3.815) {$P'$};
+\node at (3.892,-1.479) {$P''$};
+\node at (2.429,2.090) {$Q$};
+\node at (3.257,-0.282) {$R$};
+  \path[use as bounding box] ([xshift=-1.2mm,yshift=-1.2mm]current bounding box.south west) rectangle ([xshift=1.2mm,yshift=1.2mm]current bounding box.north east);
 \end{tikzpicture}

@@ -1,15 +1,15 @@
 \begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
 \draw[line width=0.95pt] (0,0) circle[radius=1.55];
-\draw[line width=0.9pt] (-3.2,0) -- (-1.55,0);
-\draw[dashed, line width=0.75pt] (-1.55,0) -- (1.55,0);
-\draw[dashed, line width=0.75pt] (-3.2,0) -- (-0.751,1.356) -- (0,0);
-\fill (0,0) circle[radius=1.5pt];
-\fill (-1.55,0) circle[radius=1.0pt];
-\fill (1.55,0) circle[radius=1.0pt];
-\node[anchor=north east] at (-3.25,-0.14) {$A$};
-\node[anchor=north] at (-1.55,-0.12) {$P$};
-\node[anchor=north] at (0,-0.12) {$O$};
-\node[anchor=west] at (1.69,0) {$P'$};
-\node[anchor=south] at (-0.831,1.536) {$P''$};
+\draw[line width=0.9pt] (-4.13,0) -- (0,0);
+\draw[dashed, line width=0.75pt, dash pattern=on 3mm off 1mm] (0,0) -- (1.55,0);
+\draw[dashed, line width=0.75pt, dash pattern=on 3mm off 1mm] (-4.13,0) -- (-0.751,1.356);
+\draw[dashed, line width=0.75pt, dash pattern=on 3mm off 1mm] (-0.751,1.356) -- (0,0);
+\fill (0,0) circle[radius=1.3pt];
+\fill (-4.13,0) circle[radius=1.0pt];
+\node[anchor=north] at (-4.24,-0.20) {$A$};
+\node[anchor=north] at (-1.85,-0.22) {$P$};
+\node[anchor=north] at (0,-0.35) {$O$};
+\node[anchor=west] at (1.66,0) {$P'$};
+\node[anchor=south] at (-0.90,1.52) {$P''$};
   \path[use as bounding box] ([xshift=-1.92mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=1.92mm,yshift=0.00mm]current bounding box.north east);
 \end{tikzpicture}

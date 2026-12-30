@@ -1,8 +1,12 @@
+% 原稿阴影为黑色细线（左三角形横线、右三角形斜线），以自定义 pattern 复现（原 TikZ 仅右三角形且为灰横线）
+\pgfdeclarepatternformonly{fineH}{\pgfpoint{-0.02cm}{-0.02cm}}{\pgfpoint{0.42cm}{0.04cm}}{\pgfpoint{0.44cm}{0.15cm}}{\pgfsetlinewidth{0.5pt}\pgfpathmoveto{\pgfpoint{-0.02cm}{0.01cm}}\pgfpathlineto{\pgfpoint{0.42cm}{0.01cm}}\pgfstroke}
+\pgfdeclarepatternformonly{fineNE}{\pgfpoint{-0.02cm}{-0.02cm}}{\pgfpoint{0.06cm}{0.06cm}}{\pgfpoint{0.08cm}{0.08cm}}{\pgfsetlinewidth{0.5pt}\pgfpathmoveto{\pgfpoint{-0.02cm}{-0.02cm}}\pgfpathlineto{\pgfpoint{0.06cm}{0.06cm}}\pgfstroke}
 \begin{tikzpicture}[line cap=round,line join=round,line width=0.8pt,lbl/.style={font=\fontsize{16.5}{19.8}\selectfont,inner sep=0.5pt}]
 \coordinate (A) at (0.000,3.800);
 \coordinate (B) at (1.520,0.000);
 \coordinate (C) at (3.216,1.269);
-\path[pattern=horizontal lines,pattern color=black!55] (0.000,3.800) -- (1.520,0.000) -- (3.216,1.269) -- cycle;
+\path[pattern=fineH] (0.000,3.800) -- (0.000,0.000) -- (1.520,0.000) -- cycle;
+\path[pattern=fineNE] (0.000,3.800) -- (1.520,0.000) -- (3.216,1.269) -- cycle;
 \draw[dashed] (-2.534,0.875) -- (0.260,-0.738);
 \draw[dashed] (0.000,3.800) -- (-1.900,0.509);
 \draw (-0.260,-0.738) -- (4.775,2.169);

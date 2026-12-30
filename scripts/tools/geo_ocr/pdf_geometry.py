@@ -154,6 +154,9 @@ def align(g, pdf):
             return 1e9
         if abs(np.linalg.det(matrix[:,:2])) < 1e-12:
             return 1e9
+        angle = np.degrees(np.arctan2(matrix[1,0],matrix[0,0]))
+        if abs(angle) > 15:
+            return 1e9
         mapped = transform(target,matrix)
         forward = distances(source_dt,mapped,4*stroke)
         inverse = np.linalg.inv(np.vstack([matrix,[0,0,1]]))[:2]
@@ -161,10 +164,8 @@ def align(g, pdf):
         backward = distances(target_dt,back,4*stroke)
         return float(np.mean(forward)+np.mean(backward))
     if g['circles'] and pdf['circles']:
-        for assigned in itertools.permutations(range(len(pdf['circles'])),len(g['circles'])):
-            for i,j in itertools.combinations(range(len(g['circles'])),2):
-                src_i,src_j = g['circles'][i],g['circles'][j]
-                dst_i,dst_j = pdf['circles'][assigned[i]],pdf['circles'][assigned[j]]
+        for src_i,src_j in itertools.combinations(g['circles'],2):
+            for dst_i,dst_j in itertools.permutations(pdf['circles'],2):
                 if norm(dst_i['center']-dst_j['center']) < 1:
                     continue
                 ratio = (src_i['radius']/dst_i['radius'] + src_j['radius']/dst_j['radius'])/2
@@ -192,6 +193,8 @@ def align(g, pdf):
         raise ValueError('no matching lines or circles')
     trials.sort(key=lambda item: item[0])
     best_score,matrix = trials[0]
+    if best_score >= 1e9:
+        raise ValueError('no matching lines or circles within 15 degrees')
     inverse = np.linalg.inv(np.vstack([matrix,[0,0,1]]))[:2]
     mapped = transform(target,matrix)
     forward = distances(source_dt,mapped,4*stroke)

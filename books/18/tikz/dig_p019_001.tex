@@ -1,11 +1,12 @@
 \begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
-\coordinate (B) at (0,2.5);
-\coordinate (O) at (0.2,0);
-\coordinate (A) at (4.0,0);
+\coordinate (B) at (-1.14,5.54);
+\coordinate (O) at (0,0);
+\coordinate (A) at (3.8,0);
 \draw[->] (B) -- (O);
 \draw[->] (B) -- (A);
 \draw[->] (A) -- (O);
-\node[left=1.5mm] at (0.05,1.25) {$\boldsymbol{b}$};
-\node[above=1.2mm] at (2.05,1.28) {$\boldsymbol{a}$};
-\node[below=1.5mm] at (2.1,0) {$\boldsymbol{c}$};
+\node at (-0.89,2.11) {$\boldsymbol{b}$};
+\node at (2.24,2.76) {$\boldsymbol{a}$};
+\node at (2.02,-0.36) {$\boldsymbol{c}$};
+  \path[use as bounding box] ([xshift=-1.23mm,yshift=-4.09mm]current bounding box.south west) rectangle ([xshift=1.23mm,yshift=4.09mm]current bounding box.north east);
 \end{tikzpicture}

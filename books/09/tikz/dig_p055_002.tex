@@ -13,7 +13,8 @@
 \path[pattern=north east lines,pattern color=black!65] (A) -- (F) -- (P) -- (B) -- cycle;
 \path[pattern=north east lines,pattern color=black!65] (G) -- (P) -- (D) -- cycle;
 \draw[line width=0.85pt] (A) -- (C) -- (B) -- cycle;
-\draw[line width=0.85pt] (A) -- (B) -- (D) -- (E) -- cycle;
+\draw[line width=0.85pt] (A) -- (B) -- (D) -- (E);
+\draw[line width=0.5pt,dashed] (E) -- (A);
 \draw[line width=0.5pt,dashed] (A) -- (F);
 \draw[line width=0.5pt,dashed] (F) -- (E);
 \draw[line width=0.5pt,dashed] (F) -- (H);
@@ -28,7 +29,7 @@
 \node[inner sep=1.2pt] at (9.900,4.860) {$D$};
 \node[inner sep=1.2pt] at (5.950,9.960) {$E$};
 \node[inner sep=1.2pt] at (6.300,6.260) {$F$};
-\node[inner sep=1.2pt] at (5.720,4.820) {$G$};
+\node[inner sep=1.2pt] at (6.320,5.000) {$G$};
 \node[inner sep=1.2pt] at (5.750,0.710) {$H$};
 \node[inner sep=1.2pt] at (9.400,0.710) {$I$};
 \node[inner sep=1.2pt] at (3.200,3.710) {$c$};

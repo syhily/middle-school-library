@@ -1,10 +1,15 @@
 \begin{tikzpicture}[>=Stealth,line width=0.8pt,every node/.style={font=\small}]
-\draw[->] (0,0) -- (0.55,0.62);
-\draw[->] (0.55,0.62) -- (1.75,0.92);
-\node[below left] at (0,0) {$A$};
-\node[above left] at (0.55,0.62) {$B$};
-\node[above right] at (1.75,0.92) {$C$};
-\draw[->] (3.8,0) -- (5.5,0.92);
-\node[below left] at (3.8,0) {$A$};
-\node[above right] at (5.5,0.92) {$C$};
+\draw[->] (0,0) -- (0.46,0.86);
+\draw[->] (0.46,0.86) -- (1.37,1.37);
+\begin{scope}[rotate around={62:(0.19,0.09)}]
+  \draw[rounded corners=2pt] (0.03,0.045) rectangle (0.35,0.135);
+  \draw (0.11,0.045) -- (0.11,0.135);
+  \draw (0.27,0.045) -- (0.27,0.135);
+\end{scope}
+\node[above left] at (0,0) {$A$};
+\node[above left] at (0.46,0.86) {$B$};
+\node[above left] at (1.37,1.37) {$C$};
+\draw[->] (1.33,-0.06) -- (2.93,1.01);
+\node[above left] at (1.33,-0.06) {$A$};
+\node[above left] at (2.93,1.01) {$C$};
 \end{tikzpicture}

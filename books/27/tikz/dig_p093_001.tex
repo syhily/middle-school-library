@@ -1,16 +1,21 @@
-\begin{tikzpicture}[x=1cm, y=1cm, line cap=round, line join=round, line width=0.85pt]
-\draw[line width=0.9pt] (2.134,2.550) arc (218.00:304.00:1.544cm);
-\draw[line width=1pt] (3.350,3.500) -- (0.000,0.000) -- (5.000,0.000) -- (3.350,3.500);
-\draw[line width=0.85pt] (2.500,-1.200) -- (2.500,4.250);
-\draw (0.000,0.000) -- (2.500,2.211);
-\draw (2.500,2.211) -- (5.000,0.000);
-\draw[dashed] (0.000,0.000) -- (3.162,1.968);
-\draw[dashed] (5.000,0.000) -- (3.162,1.968);
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (2.350,4.350) {$l$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (3.450,3.800) {$A$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (-0.250,-0.250) {$B$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (5.250,-0.250) {$C$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt,anchor=west] at (2.56,2.32) {$O'$};
-\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt,anchor=west] at (3.20,2.24) {$P$};
+\begin{tikzpicture}[x=1cm, y=1cm, line cap=round, line join=round, line width=1.1pt]
+% arc: circle centred at A through O' and P (scan: r=2.462u, span -158.5deg..-37.4deg)
+\draw[line width=1.1pt] (1.377,2.720) arc[start angle=-158.46, end angle=-37.42, radius=2.4621cm];
+% triangle ABC (scan stroke 0.078u = 2.2pt at 1cm/u)
+\draw[line width=2.2pt] (3.667,3.624) -- (0.000,0.000) -- (5.000,0.000) -- (3.667,3.624);
+% perpendicular bisector l of BC (through midpoint 2.5)
+\draw[line width=1.1pt] (2.500,-1.298) -- (2.500,3.878);
+% wings B-O'-C, apex on l and on the arc
+\draw[line width=1.1pt] (0.000,0.000) -- (2.500,1.456);
+\draw[line width=1.1pt] (5.000,0.000) -- (2.500,1.456);
+% dashed BP, CP (scan dash on 0.23u off 0.11u)
+\draw[line width=1.1pt, dash pattern=on 0.233cm off 0.107cm] (0.000,0.000) -- (3.719,1.162);
+\draw[line width=1.1pt, dash pattern=on 0.233cm off 0.107cm] (5.000,0.000) -- (3.719,1.162);
+\node[font=\fontsize{14}{16.8}\selectfont, inner sep=1.2pt] at (2.335,3.890) {$l$};
+\node[font=\fontsize{19}{22.8}\selectfont, inner sep=1.2pt] at (3.781,3.948) {$A$};
+\node[font=\fontsize{19}{22.8}\selectfont, inner sep=1.2pt] at (0.035,-0.414) {$B$};
+\node[font=\fontsize{19}{22.8}\selectfont, inner sep=1.2pt] at (4.871,-0.429) {$C$};
+\node[font=\fontsize{19}{22.8}\selectfont, inner sep=1.2pt,anchor=west] at (2.641,1.750) {$O'$};
+\node[font=\fontsize{19}{22.8}\selectfont, inner sep=1.2pt] at (3.721,1.582) {$P$};
   \path[use as bounding box] ([xshift=-1.52mm,yshift=-2.08mm]current bounding box.south west) rectangle ([xshift=1.52mm,yshift=2.08mm]current bounding box.north east);
 \end{tikzpicture}

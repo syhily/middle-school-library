@@ -1,54 +1,63 @@
-\begin{tikzpicture}[x=0.56cm,y=0.56cm,line cap=round,line join=round,thick]
-\draw[dashed,thin] (0.4,0) ellipse (1.25 and 0.85);
-\draw[dashed,thin] (0.4,0) ellipse (1.75 and 1.2);
-\draw[dashed,thin] (0.4,0) ellipse (2.3 and 1.6);
-\draw[dashed,thin] (0.4,0) ellipse (2.95 and 2.05);
-\draw[dashed,thin] (0.4,0) ellipse (3.85 and 2.7);
-\draw[dashed,thin] (0.4,0) ellipse (4.85 and 3.4);
-\draw[dashed,thin] (0.4,0) ellipse (5.8 and 4.05);
-\draw[dashed,thin] (0.4,0) ellipse (6.75 and 4.65);
-\fill[white] (-0.3,0) circle (0.72);
-\draw (-0.3,0) circle (0.72);
-\draw[thin] (-0.3,0) ++(0:0.78) -- ++(0:0.28);
-\draw[thin] (-0.3,0) ++(20:0.78) -- ++(20:0.28);
-\draw[thin] (-0.3,0) ++(40:0.78) -- ++(40:0.28);
-\draw[thin] (-0.3,0) ++(60:0.78) -- ++(60:0.28);
-\draw[thin] (-0.3,0) ++(80:0.78) -- ++(80:0.28);
-\draw[thin] (-0.3,0) ++(100:0.78) -- ++(100:0.28);
-\draw[thin] (-0.3,0) ++(120:0.78) -- ++(120:0.28);
-\draw[thin] (-0.3,0) ++(140:0.78) -- ++(140:0.28);
-\draw[thin] (-0.3,0) ++(160:0.78) -- ++(160:0.28);
-\draw[thin] (-0.3,0) ++(180:0.78) -- ++(180:0.28);
-\draw[thin] (-0.3,0) ++(200:0.78) -- ++(200:0.28);
-\draw[thin] (-0.3,0) ++(220:0.78) -- ++(220:0.28);
-\draw[thin] (-0.3,0) ++(240:0.78) -- ++(240:0.28);
-\draw[thin] (-0.3,0) ++(260:0.78) -- ++(260:0.28);
-\draw[thin] (-0.3,0) ++(280:0.78) -- ++(280:0.28);
-\draw[thin] (-0.3,0) ++(300:0.78) -- ++(300:0.28);
-\draw[thin] (-0.3,0) ++(320:0.78) -- ++(320:0.28);
-\draw[thin] (-0.3,0) ++(340:0.78) -- ++(340:0.28);
-\node at (-0.3,0) {太阳};
-\draw[fill=white] (0.75,-0.45) circle (0.11);
-\node[fill=white,inner sep=0.8pt] at (0.98,-0.92) {水星};
-\draw[fill=white] (-1.15,0.78) circle (0.13);
-\node[fill=white,inner sep=0.8pt] at (-1.55,1.32) {金星};
-\draw[fill=white] (1.45,0.78) circle (0.17);
-\node[fill=white,inner sep=0.8pt] at (2.15,0.65) {地球};
-\draw[fill=white] (1.15,-1.62) circle (0.13);
-\node[fill=white,inner sep=0.8pt] at (0.6,-2.05) {火星};
-\draw[fill=white] (3,-1.85) circle (0.32);
-\node[fill=white,inner sep=0.8pt] at (2.7,-2.55) {木星};
-\draw[fill=white] (4.35,1.25) circle (0.24);
-\draw[rotate around={-20:(4.35,1.25)}] (4.35,1.25) ellipse (0.5 and 0.14);
-\node[fill=white,inner sep=0.8pt] at (4.6,1.95) {土星};
-\draw[fill=white] (5.35,-0.95) circle (0.15);
-\node[fill=white,inner sep=0.8pt] at (5.65,-1.5) {天王星};
-\draw[fill=white] (6.05,1) circle (0.16);
-\node[fill=white,inner sep=0.8pt] at (5.8,1.68) {海王星};
-\draw[fill=white] (6.8,1.55) circle (0.12);
-\node[fill=white,inner sep=0.8pt] at (7.45,2.1) {冥王星};
-\draw[dotted] (-2.2,2.5) -- (6.9,5.25);
-\draw[fill=white] (5.95,4.78) circle (0.09);
-\node[below right] at (5.95,4.72) {彗星};
-  \path[use as bounding box] ([xshift=-6.28mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=6.28mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=1cm,y=1cm,line cap=round,line join=round,>=latex]
+\clip (0,0) rectangle (10.6,6.15);
+% orbit family (9 dashed ellipses, clipped at figure edge as in the original)
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.12,2.35) ellipse [x radius=6.32,y radius=3.42,rotate=1.5];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.27,2.53) ellipse [x radius=5.25,y radius=2.60,rotate=-2.9];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.44,2.20) ellipse [x radius=4.09,y radius=2.37,rotate=-8.2];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.77,2.66) ellipse [x radius=2.87,y radius=1.45,rotate=-14.5];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.65,2.12) ellipse [x radius=3.67,y radius=1.41,rotate=-5.2];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.16,1.69) ellipse [x radius=1.90,y radius=1.18,rotate=-11.6];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (4.24,2.02) ellipse [x radius=1.02,y radius=0.36,rotate=-8];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.71,2.17) ellipse [x radius=0.87,y radius=0.30,rotate=-8];
+\draw[thin,dash pattern=on 2.6pt off 2.2pt] (3.52,1.68) ellipse [x radius=0.76,y radius=0.25,rotate=-8];
+% sun with rays
+\draw[fill=white,thick] (2.99,1.82) circle (0.52);
+\node at (2.91,1.82) {太阳};
+\foreach \ang/\len in {0/0.33,11/0.26,21/0.33,32/0.26,42/0.33,53/0.26,64/0.33,74/0.26,85/0.33,95/0.26,106/0.33,116/0.26,127/0.33,138/0.26,148/0.33,159/0.26,169/0.33,180/0.26,191/0.33,201/0.26,212/0.33,222/0.26,233/0.33,244/0.26,254/0.33,265/0.26,275/0.33,286/0.26,296/0.33,307/0.26,318/0.33,328/0.26,339/0.33,349/0.26}{
+  \draw[thick] (2.99,1.82) ++(\ang:0.52) -- ++(\ang:\len);
+}
+% planets
+\draw[fill=white] (4.15,1.64) circle (0.08);
+\draw[fill=white] (4.39,2.21) circle (0.10);
+\draw[fill=white] (4.96,1.98) circle (0.13);
+\draw[fill=white] (4.77,1.73) circle (0.08);
+\draw[fill=white] (4.19,0.56) circle (0.12);
+\draw[fill=white] (5.64,0.70) circle (0.36);
+\draw[fill=white] (6.59,1.97) circle (0.29);
+\draw[rotate around={-18:(6.59,1.97)}] (6.59,1.97) ellipse [x radius=0.39,y radius=0.13];
+\draw[fill=white] (7.43,1.38) circle (0.10);
+\draw[fill=white] (8.34,1.85) circle (0.11);
+\draw[fill=white] (9.35,2.25) circle (0.09);
+% comet trail 1 (upper): path + three comet positions with tails
+\draw[dash pattern=on 4pt off 3pt] (2.95,3.50) .. controls (4.50,4.30) and (6.50,5.00) .. (8.10,5.92);
+\draw[dotted,line width=0.9pt] (4.22,4.10) -- (4.52,4.24);
+\draw[dotted,line width=0.9pt] (4.28,4.02) -- (4.58,4.16);
+\draw[dotted,line width=0.9pt] (6.05,4.95) -- (6.35,5.09);
+\draw[dotted,line width=0.9pt] (6.11,4.87) -- (6.41,5.01);
+\draw[dotted,line width=0.9pt] (7.62,5.54) -- (7.92,5.68);
+\draw[dotted,line width=0.9pt] (7.68,5.46) -- (7.98,5.60);
+\draw[fill=white] (4.18,4.03) circle (0.07);
+\draw[fill=white] (6.00,4.88) circle (0.07);
+\draw[fill=white] (7.57,5.47) circle (0.07);
+% comet trail 2 (lower right): path + three comet positions, tails on #1/#2/#3
+\draw[dash pattern=on 4pt off 3pt] (1.89,0.66) .. controls (3.30,0.95) and (5.50,1.02) .. (6.71,1.06)
+  .. controls (8.00,1.10) and (9.00,1.28) .. (10.18,1.60);
+\draw[dotted,line width=0.9pt] (3.09,0.72) -- (3.31,0.38);
+\draw[dotted,line width=0.9pt] (6.78,0.99) -- (7.06,0.86);
+\draw[dotted,line width=0.9pt] (6.84,1.08) -- (7.12,0.95);
+\draw[dotted,line width=0.9pt] (9.60,1.41) -- (9.88,1.28);
+\draw[fill=white] (3.07,0.88) circle (0.06);
+\draw[fill=white] (6.71,1.06) circle (0.06);
+\draw[fill=white] (9.52,1.47) circle (0.06);
+% labels
+\node at (4.19,1.39) {水星};
+\node at (4.39,2.45) {金星};
+\node at (5.07,1.57) {地球};
+\node at (4.28,0.32) {火星};
+\node at (5.62,0.27) {木星};
+\node at (6.83,2.40) {土星};
+\node at (7.42,1.66) {天王星};
+\node at (8.33,2.16) {海王星};
+\node at (9.31,2.50) {冥王星};
+\node at (7.61,5.34) {彗星};
 \end{tikzpicture}

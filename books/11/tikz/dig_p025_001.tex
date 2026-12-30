@@ -12,14 +12,14 @@
 \node[anchor=center] at (24.806,44.849) {$(1)$};
 \coordinate (p2L) at (2.58,31.95);
 \coordinate (p2R) at (48.917,31.95);
-\draw[->] (p2L) -- (p2R);
 \coordinate (p2Pb) at ($(p2L)!0.49!(p2R)$);
+\draw (p2L) -- (p2Pb);
 \draw ($(p2Pb)+(0,2.58)$) -- ($(p2R)+(0,2.58)$);
 \draw (p2Pb) -- ($(p2Pb)+(0,2.58)$);
-\draw[line width=1.8pt] (p2Pb) -- (p2R);
+\draw[line width=1.8pt,->] (p2Pb) -- (p2R);
 \draw[fill=white,draw] (p2Pb) circle (0.546mm);
 \node[anchor=center] at (25.302,28.179) {$\frac{b}{a}$};
-\node[anchor=center] at (24.806,25.004) {$(2)$};
+\node[anchor=center] at (24.806,24.012) {$(2)$};
 \coordinate (p3L) at (1.984,10.815);
 \coordinate (p3R) at (49.115,10.815);
 \draw[->] (p3L) -- (p3R);
@@ -76,4 +76,10 @@
 \node[anchor=center] at (66.876,8.136) {$a$};
 \node[anchor=center] at (83.447,8.136) {$b$};
 \node[anchor=center] at (75.41,3.87) {$(6)$};
+\node[anchor=north east] at (49.215,52.037) {$x$};
+\node[anchor=north east] at (49.017,31.200) {$x$};
+\node[anchor=north east] at (49.215,10.065) {$x$};
+\node[anchor=north east] at (100.216,51.541) {$x$};
+\node[anchor=north east] at (99.422,31.001) {$x$};
+\node[anchor=north east] at (100.216,10.165) {$x$};
 \end{tikzpicture}

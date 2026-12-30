@@ -1,33 +1,32 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt,font=\small}]
-% (第8题图): 半圆圆心 O 半径 1，OA=2，△ABC 为以 AB 为边的等边三角形
-\draw[thick] (-1.2,0) arc[start angle=180,end angle=0,radius=1.2cm];
-\draw[thick] (-1.45,0) -- (2.68,0);
-\draw[thick] (0,0) -- (0.803,0.8918);
-\draw[thick] (0.803,0.8918) -- (2.4,0);
-\draw[thick] (0.803,0.8918) -- (2.3738,1.829) -- (2.4,0);
-\draw (0.55,0) arc[start angle=0,end angle=48,radius=0.55cm];
-\node at (0.7856,0.3498) {$\theta$};
-\node[anchor=north] at (-0.06,-0.08) {$O$};
-\node[anchor=north] at (2.4,-0.08) {$A$};
-\node[anchor=south east] at (0.773,0.9518) {$B$};
-\node[anchor=south] at (2.4138,1.909) {$C$};
-\node at (0.6,-0.72) {(第8题图)};
-\begin{scope}[shift={(5.3,0)}]
-% (第9题图): ∠AOB=90°, 半圆以 OA 为直径，O,P,C 共线
-\draw[thick] (-0.1,0) -- (2.4,0);
+\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.5pt,font=\fontsize{13}{15.5}\selectfont}]
+% (第8题图): 半圆 O 半径 1.1（直径 2.2），OA=2.2=2r，等边三角形 ABC 作于 AB 上
+\draw[thick] (-1.1,0) arc[start angle=180,end angle=0,radius=1.1cm];
+\draw[thick] (-1.04,0) -- (2.21,0);
+\draw[thick] (0,0) -- (0.7141,0.8367);
+\draw[thick] (0.7141,0.8367) -- (2.1816,1.7054) -- (2.2,0);
+\draw (0.52,0) arc[start angle=0,end angle=49.52,radius=0.52cm];
+\node at (0.505,0.218) {$\theta$};
+\node at (0,-0.248) {$O$};
+\node at (2.147,-0.228) {$A$};
+\node at (0.754,1.160) {$B$};
+\node at (2.129,1.922) {$C$};
+\node at (0.703,-1.071) {(第8题图)};
+\begin{scope}[shift={(5.917,0)}]
+% (第9题图): ∠AOB=90°, OA=2.2, OB=3.3, 半圆以 OA 为直径, C 在 OP 延长线上且 PC=PA
+\draw[thick] (0,0) -- (2.2,0);
 \draw[thick] (0,0) arc[start angle=180,end angle=0,radius=1.1cm];
 \draw[thick] (0,0) -- (0,3.3);
-\draw[thick] (0,0) -- (2.5392,1.5017);
-\draw[thick] (0,3.3) -- (2.5392,1.5017);
+\draw[thick] (0,3.3) -- (2.5942,1.5345);
+\draw[thick] (0,0) -- (2.5942,1.5345);
 \draw[thick] (1.6299,0.9639) -- (2.2,0);
-\draw (0.58,0) arc[start angle=0,end angle=30.6,radius=0.58cm];
-\node at (0.8295,0.2269) {$\theta$};
-\node[anchor=north] at (-0.06,-0.08) {$O$};
-\node[anchor=north] at (2.2,-0.08) {$A$};
-\node[anchor=south east] at (-0.04,3.32) {$B$};
-\node[anchor=south east] at (1.5899,1.0339) {$P$};
-\node[anchor=west] at (2.6392,1.5017) {$C$};
-\node at (1.1,-0.72) {(第9题图)};
+\draw (0.6,0) arc[start angle=0,end angle=30.63,radius=0.6cm];
+\node at (0.735,0.179) {$\theta$};
+\node at (-0.03,-0.258) {$O$};
+\node at (2.132,-0.298) {$A$};
+\node at (0.0,3.395) {$B$};
+\node at (1.587,1.241) {$P$};
+\node at (2.748,1.508) {$C$};
+\node at (1.300,-0.972) {(第9题图)};
 \end{scope}
   \path[use as bounding box] ([xshift=-8.23mm,yshift=-2.35mm]current bounding box.south west) rectangle ([xshift=8.23mm,yshift=2.35mm]current bounding box.north east);
 \end{tikzpicture}

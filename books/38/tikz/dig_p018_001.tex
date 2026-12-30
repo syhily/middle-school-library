@@ -1,66 +1,66 @@
 \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,font=\fontsize{8.5}{10.5}\selectfont]
 
-\draw[line width=0.75pt] (0,0) rectangle (38,30);
-\draw (15,19) circle (8.5);
-\draw (23,19) circle (8.5);
-\draw (19,11.5) circle (8.5);
-\node at (11.5,19.5) {$A$};
+\draw[line width=0.75pt] (0,0) rectangle (38,26.5);
+\draw (13.2,15.8) circle (8.8);
+\draw (24.3,16.9) circle (7.6);
+\draw (20.1,8.8) circle (7.6);
+\node at (10.5,17.5) {$A$};
+\node at (27.5,18) {$B$};
+\node at (20,6) {$C$};
+
+\begin{scope}[xshift=54.5mm]
+\fill[pattern=north east lines] (0,0) rectangle (38,26.5);
+\fill[white] (13.2,15.5) circle (9);
+\draw[line width=0.75pt] (0,0) rectangle (38,26.5);
+\draw (13.2,15.5) circle (9);
+\node at (13,17.5) {$A$};
+\node[font=\fontsize{8}{10}\selectfont] at (19,-4) {阴影部分为 $\overline{A}$};
+\end{scope}
+
+\begin{scope}[yshift=-35mm]
+\begin{scope}
+\clip (12.6,16.1) circle (8.7);
+\fill[pattern=north east lines] (24.1,17.7) circle (7.6);
+\end{scope}
+\draw[line width=0.75pt] (0,0) rectangle (38,26.5);
+\draw (12.6,16.1) circle (8.7);
+\draw (24.1,17.7) circle (7.6);
+\node at (11,15.5) {$A$};
+\node at (29.5,17.5) {$B$};
+\node[font=\fontsize{8}{10}\selectfont] at (19,-4) {阴影部分为 $A\cap B$};
+\end{scope}
+
+\begin{scope}[xshift=54.5mm,yshift=-35mm]
+\begin{scope}
+\clip (12.2,16.2) circle (8.7);
+\fill[pattern=north east lines] (18.9,8.4) circle (7.6);
+\end{scope}
+\draw[line width=0.75pt] (0,0) rectangle (38,26.5);
+\draw (12.2,16.2) circle (8.7);
+\draw (18.9,8.4) circle (7.6);
+\node at (10.5,19) {$A$};
+\node at (19,6) {$C$};
+\node[font=\fontsize{8}{10}\selectfont] at (19,-4) {阴影部分为 $A\cap C$};
+\end{scope}
+
+\begin{scope}[xshift=27mm,yshift=-71mm]
+\begin{scope}
+\clip (12.6,16.7) circle (8.7);
+\fill[pattern=north east lines] (23.7,17.7) circle (7.6);
+\end{scope}
+\begin{scope}
+\clip (12.6,16.7) circle (8.7);
+\fill[pattern=north east lines] (19.7,8.7) circle (7.6);
+\end{scope}
+\draw[line width=0.75pt] (0,0) rectangle (38,26.5);
+\draw (12.6,16.7) circle (8.7);
+\draw (23.7,17.7) circle (7.6);
+\draw (19.7,8.7) circle (7.6);
+\node at (10,19) {$A$};
 \node at (26.5,19.5) {$B$};
-\node at (19,7.5) {$C$};
-
-\begin{scope}[xshift=48mm]
-\fill[pattern=north east lines] (0,0) rectangle (38,30);
-\fill[white] (19,15) circle (10);
-\draw[line width=0.75pt] (0,0) rectangle (38,30);
-\draw (19,15) circle (10);
-\node at (19,15) {$A$};
-\node[font=\fontsize{8}{10}\selectfont] at (19,-5.2) {阴影部分为 $\overline{A}$};
-\end{scope}
-
-\begin{scope}[yshift=-44mm]
-\begin{scope}
-\clip (14,16) circle (10);
-\fill[pattern=north east lines] (24,16) circle (10);
-\end{scope}
-\draw[line width=0.75pt] (0,0) rectangle (38,30);
-\draw (14,16) circle (10);
-\draw (24,16) circle (10);
-\node at (10,16) {$A$};
-\node at (28,16) {$B$};
-\node[font=\fontsize{8}{10}\selectfont] at (19,-5.2) {阴影部分为 $A\cap B$};
-\end{scope}
-
-\begin{scope}[xshift=48mm,yshift=-44mm]
-\begin{scope}
-\clip (14,19) circle (9.5);
-\fill[pattern=north east lines] (22,10) circle (9.5);
-\end{scope}
-\draw[line width=0.75pt] (0,0) rectangle (38,30);
-\draw (14,19) circle (9.5);
-\draw (22,10) circle (9.5);
-\node at (10,21) {$A$};
-\node at (25,6) {$C$};
-\node[font=\fontsize{8}{10}\selectfont] at (19,-5.2) {阴影部分为 $A\cap C$};
-\end{scope}
-
-\begin{scope}[xshift=24mm,yshift=-88mm]
-\begin{scope}
-\clip (15,20) circle (9.5);
-\fill[pattern=north east lines] (23,20) circle (9.5);
-\end{scope}
-\begin{scope}
-\clip (15,20) circle (9.5);
-\fill[pattern=north east lines] (19,11.5) circle (9.5);
-\end{scope}
-\draw[line width=0.75pt] (0,0) rectangle (38,30);
-\draw (15,20) circle (9.5);
-\draw (23,20) circle (9.5);
-\draw (19,11.5) circle (9.5);
-\node at (11,21) {$A$};
-\node at (27,21) {$B$};
-\node at (19,5.5) {$C$};
+\node at (20,5) {$C$};
 \node[font=\fontsize{8}{10}\selectfont] at (19,-5.5) {阴影部分表示为如下关系：};
 \node[font=\fontsize{8.5}{10.5}\selectfont] at (19,-11) {$A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$};
 \end{scope}
-  \path[use as bounding box] ([xshift=-15.52mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=15.52mm,yshift=0.00mm]current bounding box.north east);
+  \path[use as bounding box] ([xshift=-12.27mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=12.27mm,yshift=0.00mm]current bounding box.north east);
 \end{tikzpicture}

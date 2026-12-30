@@ -1,65 +1,51 @@
-\begin{tikzpicture}[x=0.86cm,y=0.86cm,line width=0.65pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.7pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
 \begin{pgfinterruptboundingbox}
-\coordinate (C1) at (1.615,2.290);
-\coordinate (T1) at (1.320,3.525);
-\coordinate (B1) at (1.320,1.460);
-\coordinate (R1) at (2.330,1.460);
-\path[pattern=north east lines,pattern color=black!65] (1.320,3.525) arc (103.4:256.6:1.270) -- cycle;
-\path[pattern=north east lines,pattern color=black!65] (1.320,1.460) arc (180:360:0.505) -- cycle;
-\draw[line width=0.6pt] (C1) circle (1.270);
-\draw[line width=0.8pt] (T1) -- (B1) -- (R1) -- (T1);
-\draw[line width=0.5pt] (1.450,1.460) -- (1.450,1.590) -- (1.320,1.590);
-\draw[line width=0.6pt] (1.320,1.460) arc (180:360:0.505);
-% subfigure (2)
-\coordinate (L2TL) at (3.580,3.120);
-\coordinate (L2TR) at (5.480,3.120);
-\coordinate (L2BL) at (3.580,1.250);
-\coordinate (L2BR) at (5.480,1.250);
-\path[pattern=north east lines,pattern color=black!65] (4.530,2.185) circle (0.930);
-\draw[line width=0.85pt] (L2TL) rectangle (L2BR);
-\draw[line width=0.6pt] (4.530,2.185) circle (0.930);
-\coordinate (P2a) at (L2TR);
-\coordinate (P2b) at (6.500,1.250);
-\coordinate (P2d) at ($(P2a)!1!90:(P2b)$);
-\coordinate (P2c) at ($(P2b)+(P2d)-(P2a)$);
-\draw[line width=0.85pt] (P2a) -- (P2b) -- (P2c) -- (P2d) -- cycle;
-\coordinate (O2) at ($(P2a)!0.5!(P2c)$);
-\draw[line width=0.6pt] (O2) circle (1.064);
-\draw[line width=0.85pt] (L2BR) -- (P2b);
-\draw[line width=0.85pt] (L2BR) -- (L2BR |- 0,0.250) -- (P2b |- 0,0.250) -- (P2b);
-\path[pattern=north east lines,pattern color=black!65] (6.000,0.750) circle (0.500);
-\draw[line width=0.6pt] (6.000,0.750) circle (0.500);
-\draw[line width=0.5pt] (5.480,1.400) -- (5.650,1.400) -- (5.650,1.250);
-% subfigure (3)
-\coordinate (L3TL) at (8.950,3.250);
-\coordinate (L3TR) at (10.900,3.250);
-\coordinate (L3BL) at (8.950,1.300);
-\coordinate (L3BR) at (10.900,1.300);
-\path[pattern=north east lines,pattern color=black!65] (L3TR) arc (90:150:1.950) arc (210:270:1.950) -- cycle;
-\draw[line width=0.85pt] (L3TL) rectangle (L3BR);
-\draw[line width=0.6pt] (L3TL) arc (180:270:1.950);
-\draw[line width=0.6pt] (L3TR) arc (90:180:1.950);
-% triangle and rotated square
-\coordinate (P3a) at (L3TR);
-\coordinate (P3b) at (11.880,1.300);
-\coordinate (P3d) at ($(P3a)!1!90:(P3b)$);
-\coordinate (P3c) at ($(P3b)+(P3d)-(P3a)$);
-\draw[line width=0.85pt] (P3a) -- (P3b) -- (P3c) -- (P3d) -- cycle;
-\draw[line width=0.5pt] (10.900,1.450) -- (11.070,1.450) -- (11.070,1.300);
-% arcs in rotated square: centered P3b (radius side) and centered P3a
-\pgfmathsetmacro{\sTwo}{veclen(11.880-10.900,1.300-3.250)}
-\draw[line width=0.6pt] (P3a) arc (116.68:26.68:\sTwo);
-\draw[line width=0.6pt] (P3b) arc (-63.32:26.68:\sTwo);
-\path[pattern=north east lines,pattern color=black!65] (P3a) arc (116.68:56.68:\sTwo) arc (-3.32:-63.32:\sTwo) -- cycle;
-% small square and its arcs
-\coordinate (S3TL) at (10.900,1.300);
-\coordinate (S3TR) at (11.880,1.300);
-\coordinate (S3BL) at (10.900,0.320);
-\coordinate (S3BR) at (11.880,0.320);
-\path[pattern=north east lines,pattern color=black!65] (S3TL) arc (180:240:0.980) arc (-60:0:0.980) -- cycle;
-\draw[line width=0.85pt] (S3TL) rectangle (S3BR);
-\draw[line width=0.6pt] (S3TL) arc (180:270:0.980);
-\draw[line width=0.6pt] (S3TR) arc (0:-90:0.980);
+% Shared triangle: vertical leg 1.95 (up), horizontal leg 1.00 (right)
+% (1) semicircles on the three sides
+\coordinate (A1) at (0.975,3.17);
+\coordinate (C1) at (0.975,1.22);
+\coordinate (B1) at (1.975,1.22);
+\path[pattern=north east lines,pattern color=black!65] (A1) arc (90:270:0.975);
+\path[pattern=north east lines,pattern color=black!65] (C1) arc (180:360:0.5);
+\path[pattern=north east lines,pattern color=black!65] (B1) arc (-62.86:117.14:1.09573) -- cycle;
+\draw[line width=0.55pt] (1.475,2.195) circle (1.09573);
+\draw[line width=0.55pt] (A1) arc (90:270:0.975);
+\draw[line width=0.55pt] (C1) arc (180:360:0.5);
+\draw[line width=0.9pt] (A1) -- (C1) -- (B1) -- cycle;
+\draw[line width=0.5pt] (0.975,1.36) -- (1.115,1.36) -- (1.115,1.22);
+% (2) squares with inscribed circles
+\coordinate (A2) at (5.20,2.95);
+\coordinate (C2) at (5.20,1.00);
+\coordinate (B2) at (6.20,1.00);
+\path[pattern=north east lines,pattern color=black!65] (4.225,1.975) circle (0.975);
+\draw[line width=0.55pt] (4.225,1.975) circle (0.975);
+\draw[line width=0.8pt] (3.25,1.00) rectangle (5.20,2.95);
+\path[pattern=north east lines,pattern color=black!65] (6.675,2.475) circle (1.09573);
+\draw[line width=0.55pt] (6.675,2.475) circle (1.09573);
+\draw[line width=0.8pt] (6.20,1.00) -- (8.15,2.00) -- (7.15,3.95) -- (5.20,2.95);
+\path[pattern=north east lines,pattern color=black!65] (5.70,0.50) circle (0.5);
+\draw[line width=0.55pt] (5.70,0.50) circle (0.5);
+\draw[line width=0.8pt] (5.20,1.00) rectangle (6.20,0.00);
+\draw[line width=0.9pt] (A2) -- (C2) -- (B2) -- cycle;
+\draw[line width=0.5pt] (5.20,1.14) -- (5.34,1.14) -- (5.34,1.00);
+% (3) squares with two quarter arcs, shaded leaf = arc intersection
+\coordinate (A3) at (10.60,2.95);
+\coordinate (C3) at (10.60,1.00);
+\coordinate (B3) at (11.60,1.00);
+\path[pattern=north east lines,pattern color=black!65] (A3) arc (90:150:1.95) arc (210:270:1.95) -- cycle;
+\draw[line width=0.55pt] (8.65,2.95) arc (180:270:1.95);
+\draw[line width=0.55pt] (A3) arc (90:180:1.95);
+\draw[line width=0.8pt] (8.65,1.00) rectangle (10.60,2.95);
+\path[pattern=north east lines,pattern color=black!65] (A3) -- (B3) arc (-62.86:-2.85:2.19146) arc (57.15:117.14:2.19146) -- cycle;
+\draw[line width=0.55pt] (13.55,2.00) arc (27.14:117.14:2.19146);
+\draw[line width=0.55pt] (B3) arc (-62.86:27.14:2.19146);
+\draw[line width=0.8pt] (11.60,1.00) -- (13.55,2.00) -- (12.55,3.95) -- (10.60,2.95);
+\path[pattern=north east lines,pattern color=black!65] (10.60,1.00) arc (180:240:1.0) arc (-60:0:1.0) -- cycle;
+\draw[line width=0.55pt] (10.60,1.00) arc (180:270:1.0);
+\draw[line width=0.55pt] (11.60,1.00) arc (0:-90:1.0);
+\draw[line width=0.8pt] (10.60,1.00) rectangle (11.60,0.00);
+\draw[line width=0.9pt] (A3) -- (C3) -- (B3) -- cycle;
+\draw[line width=0.5pt] (10.60,1.14) -- (10.74,1.14) -- (10.74,1.00);
 \end{pgfinterruptboundingbox}
-\path (0.280,0.160) rectangle (13.900,4.360);
+\path (-0.10,-0.10) rectangle (13.70,4.10);
 \end{tikzpicture}

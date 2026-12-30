@@ -1,30 +1,25 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,x=0.78cm,y=0.78cm,every node/.style={inner sep=1.2pt,font=\fontsize{11}{13}\selectfont}]
-\coordinate (A) at (2.2,4.0);
-\coordinate (B) at (0,0);
-\coordinate (C) at (5.2,0);
-\coordinate (D) at (2.6,0);
-\coordinate (F) at (1.1,2.0);
-\coordinate (E) at (3.7,2.0);
-\coordinate (G) at (2.6,1.333);
-\coordinate (P) at (3.5,1.05);
-\draw[dashed] (A) -- (D);
-\draw[dashed] (B) -- (E);
-\draw[dashed] (C) -- (F);
-\draw[thick] (B) -- (A) -- (C) -- cycle;
-\draw[thick] (A) -- (P);
-\draw[thick] (B) -- (P);
-\draw[dashed] (C) -- (P);
-\draw[dashed] (G) -- (P);
-\draw[dashed] (P) -- (D);
-\draw[fill=white] (G) circle[radius=1.4pt];
-\fill (P) circle[radius=1.3pt];
-\node[above] at (A) {$A$};
-\node[below left] at (B) {$B$};
-\node[below right] at (C) {$C$};
-\node[below] at (D) {$D$};
-\node[left] at (F) {$F$};
-\node[right] at (E) {$E$};
-\node[above left,fill=white] at (G) {$G$};
-\node[right,fill=white] at (P) {$P$};
-  \path[use as bounding box] ([xshift=-1.08mm,yshift=-4.76mm]current bounding box.south west) rectangle ([xshift=1.08mm,yshift=4.76mm]current bounding box.north east);
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{18}{22}\selectfont, inner sep=1.2pt}]
+% fig 4-30: triangle ABC with dashed medians AD, BE, CF (D/E/F exact midpoints) meeting at
+% centroid G; interior point P with solid PA, PB and dashed PC, PG, PD
+% (unit = 59.6 px of the scan, B at scan (15,271))
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (3.398,3.784) -- (2.504,0);
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (0,0) -- (4.203,1.892);
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (5.008,0) -- (1.699,1.892);
+\draw[line width=0.95pt] (0,0) -- (3.398,3.784) -- (5.008,0) -- cycle;
+\draw[line width=0.85pt] (3.398,3.784) -- (3.833,1.003);
+\draw[line width=0.85pt] (0,0) -- (3.833,1.003);
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (3.833,1.003) -- (5.008,0);
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (2.802,1.261) -- (3.833,1.003);
+\draw[dash pattern={on 0.22cm off 0.13cm}, line width=0.65pt] (3.833,1.003) -- (2.504,0);
+\fill (2.802,1.261) circle[radius=1.6pt];
+\fill (3.833,1.003) circle[radius=1.6pt];
+\node at (3.459,4.073) {$A$};
+\node at (0.044,-0.347) {$B$};
+\node at (4.895,-0.317) {$C$};
+\node at (2.389,-0.324) {$D$};
+\node at (4.589,1.923) {$E$};
+\node at (1.323,2.037) {$F$};
+\node at (2.601,1.658) {$G$};
+\node at (4.082,1.237) {$P$};
+  \path[use as bounding box] ([xshift=-1.1mm,yshift=-1.4mm]current bounding box.south west) rectangle ([xshift=1.1mm,yshift=1.4mm]current bounding box.north east);
 \end{tikzpicture}

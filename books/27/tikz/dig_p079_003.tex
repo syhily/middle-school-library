@@ -1,40 +1,40 @@
-\begin{tikzpicture}[line cap=round,line join=round,>=latex,every node/.style={inner sep=1.2pt,font=\fontsize{10.5}{12.6}\selectfont}]
-\draw (-0.690,0.000) -- (-0.558,0.216);
-\draw (-0.522,0.000) -- (-0.390,0.216);
-\draw (-0.354,0.000) -- (-0.222,0.216);
-\draw (-0.186,0.000) -- (-0.054,0.216);
-\draw (-0.018,0.000) -- (0.114,0.216);
-\draw (0.150,0.000) -- (0.282,0.216);
-\draw (0.318,0.000) -- (0.450,0.216);
-\draw (0.486,0.000) -- (0.618,0.216);
-\draw (0.654,0.000) -- (0.786,0.216);
-\draw (0.822,0.000) -- (0.954,0.216);
-\draw (0.990,0.000) -- (1.122,0.216);
-\draw (1.158,0.000) -- (1.290,0.216);
-\draw (1.326,0.000) -- (1.458,0.216);
-\draw (1.494,0.000) -- (1.626,0.216);
-\draw (1.662,0.000) -- (1.794,0.216);
-\draw (1.830,0.000) -- (1.962,0.216);
-\draw (1.998,0.000) -- (2.130,0.216);
-\draw (2.166,0.000) -- (2.298,0.216);
-\draw (2.334,0.000) -- (2.466,0.216);
-\draw (2.502,0.000) -- (2.634,0.216);
-\draw (2.670,0.000) -- (2.802,0.216);
-\draw (2.838,0.000) -- (2.970,0.216);
-\draw (3.006,0.000) -- (3.138,0.216);
-\draw (3.174,0.000) -- (3.306,0.216);
-\draw (3.342,0.000) -- (3.474,0.216);
-\draw (3.510,0.000) -- (3.642,0.216);
-\draw[thick] (-0.720,0.000) -- (3.420,0.000);
-\draw[thick,fill=white] plot[smooth cycle,tension=0.75] coordinates {
-(0.000,0.012) (-0.108,0.450) (0.330,0.852) (0.990,0.732) (1.710,0.972) (2.490,0.888) (2.850,0.510) (2.730,0.000)
-(2.772,-0.540) (2.190,-0.972) (1.320,-0.828) (0.750,-0.732) (0.210,-0.888) (-0.150,-0.480) (0.000,0.012)
+\begin{tikzpicture}[line cap=round,line join=round,every node/.style={inner sep=1.2pt,font=\fontsize{18}{21.6}\selectfont}]
+% scan 324x190: coast (8,105.5)->(315,98.5) slight rise; 50 px/u, origin at coast left end
+% rev1 (600dpi re-inspect of original_pdfs/27.pdf p79, permille bbox 598,352,800,437):
+%  - the S-prime wall does NOT cross at u=5.40: it bends right at (273,77)px=(5.30,0.58)u,
+%    hooks back left through (266,85)/(262,89)px and crosses down at (260.5,99.5)px = u 5.05;
+%  - below the line the outline bulges right to the hook tip (271,136)px=(5.26,-0.61)u,
+%    then returns down-left into the lower wall (hairpin confirmed as ink at 600dpi);
+%  - the left pinch "finger" removed: ink left of x=66 near the line is hatch stroke,
+%    not outline;
+%  - bottom bulge kept: stroke-center depth 1.541u vs scan center 1.528u (edge 1.578u)
+%    -> matches within 1px; the quoted -1.60 vs -1.45 mixes edge/center conventions.
+% hatch "/" x 25 and labels: approved, unchanged.
+\draw[line width=0.9pt,fill=white] plot[smooth cycle,tension=0.9] coordinates {
+(1.185,0.03) (1.30,0.47) (1.44,0.74) (1.58,0.88) (1.72,0.97) (1.88,1.03) (2.04,1.055) (2.20,1.06)
+(2.36,1.05) (2.52,1.025) (2.68,1.02) (2.84,1.04) (3.00,1.09) (3.16,1.16) (3.32,1.23) (3.48,1.31)
+(3.64,1.38) (3.80,1.43) (3.96,1.465) (4.12,1.49) (4.28,1.50) (4.44,1.49) (4.58,1.44) (4.72,1.31)
+(4.86,1.22) (5.00,1.09) (5.13,0.89) (5.24,0.71) (5.30,0.58) (5.18,0.41) (5.08,0.33) (5.05,0.11)
+(4.20,0.096) (3.20,0.073) (2.20,0.050)
 };
-% re-draw hatch only outside region? shoreline visible inside region: draw dashed/no, in orig shoreline line passes straight through region boundary intersection (shoreline continuous)
-\draw[thick] (-0.720,0.000) -- (3.420,0.000);
-\node[above] at (-0.510,0.048) {海};
-\node[above] at (1.020,0.972) {$\Phi$};
-\node at (1.710,0.492) {$S'$};
-\node at (1.650,-0.468) {$S$};
+\draw[line width=0.9pt,fill=white] plot[smooth cycle,tension=0.9] coordinates {
+(5.05,0.11) (5.06,-0.01) (5.12,-0.17) (5.18,-0.37) (5.24,-0.51) (5.26,-0.61) (5.24,-0.71)
+(5.20,-0.83) (5.16,-0.91) (5.06,-1.06) (5.00,-1.09) (4.90,-1.18) (4.80,-1.23) (4.60,-1.35)
+(4.30,-1.42) (4.00,-1.45) (3.70,-1.44) (3.40,-1.33) (3.15,-1.15) (2.95,-1.00) (2.75,-0.93)
+(2.55,-0.945) (2.35,-1.00) (2.15,-1.02) (1.95,-1.00) (1.75,-0.90) (1.58,-0.78) (1.42,-0.60)
+(1.30,-0.40) (1.21,-0.18) (1.185,0.03) (2.00,0.048) (3.00,0.070) (4.00,0.092)
+};
+\draw[line width=1.0pt] (0,0) -- (6.14,0.14);
+% scan hatches: "/" strokes rising from the coast into the sea side, ~25 at 0.23u spacing,
+% each rising 0.26u with +0.18u offset (measured: bottom on line, top up-right)
+\foreach \i in {0,1,...,24} {
+  \pgfmathsetmacro{\hx}{0.19+0.23*\i}
+  \pgfmathsetmacro{\hy}{0.0228*\hx}
+  \draw[line width=0.5pt] (\hx,\hy+0.04) -- (\hx+0.18,\hy+0.30);
+}
+\node at (0.59,0.75) {海};
+\node at (2.73,1.43) {$\Phi$};
+\node at (3.99,0.88) {$S'$};
+\node at (3.66,-0.60) {$S$};
   \path[use as bounding box] ([xshift=-1.32mm,yshift=-2.12mm]current bounding box.south west) rectangle ([xshift=1.32mm,yshift=2.12mm]current bounding box.north east);
 \end{tikzpicture}

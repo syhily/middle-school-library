@@ -1,14 +1,20 @@
+% 图1-7 不等式组 (7) 500/7<z<600/7 与 (8) 300/4<z<90 的数轴表示。
+% 刻度比例：原扫描中 70→500/7 间距≈1.4 单位、500/7→75≈3.6 单位，与数值一致，
+% 全轴为统一比例。round2：500/7 刻度已归位 3.43，90 刻度按同一比例归位 22（70@2、
+% 比例 1 单位），⑧ 括线右端与标签中点随动（7→22、中点 14.5）。
+% 原图 z≈79-80 处另有一小团墨迹（源扫描仅 88DPI，约 4 原始像素宽，无法辨识内容），
+% 未臆测重绘，留待独立复核（见批次报告）。
 \begin{tikzpicture}[line cap=round, line join=round, x=0.55cm, every node/.style={font=\small}]
 \draw[thick,->] (-0.8,0) -- (23,0) node[right] {$z$};
-\foreach \x/\lab in {2/70, 5.71/\frac{500}{7}, 7/75, 17.71/\frac{600}{7}, 20/90}{
+\foreach \x/\lab in {2/70, 3.43/\frac{500}{7}, 7/75, 17.71/\frac{600}{7}, 22/90}{
   \draw (\x,0.12) -- (\x,-0.12);
   \node[below] at (\x,-0.12) {$\lab$};
 }
-\draw[thick] (5.71,0.75) -- (17.71,0.75);
-\draw (5.71,0.65)--(5.71,0.85); \draw (17.71,0.65)--(17.71,0.85);
-\node[above] at (11.71,0.75) {(7)};
-\draw[thick] (7,0.38) -- (20,0.38);
-\draw (7,0.28)--(7,0.48); \draw (20,0.28)--(20,0.48);
-\node[above] at (13.5,0.38) {(8)};
+\draw[thick] (3.43,0.75) -- (17.71,0.75);
+\draw (3.43,0.65)--(3.43,0.85); \draw (17.71,0.65)--(17.71,0.85);
+\node[above] at (10.57,0.75) {(7)};
+\draw[thick] (7,0.38) -- (22,0.38);
+\draw (7,0.28)--(7,0.48); \draw (22,0.28)--(22,0.48);
+\node[above] at (14.5,0.38) {(8)};
   \path[use as bounding box] ([xshift=-0.45mm,yshift=-4.80mm]current bounding box.south west) rectangle ([xshift=0.45mm,yshift=4.80mm]current bounding box.north east);
 \end{tikzpicture}

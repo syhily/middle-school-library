@@ -1,49 +1,49 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{11.5}{13.5}\selectfont, inner sep=1.2pt}]
-% (i)
-\draw[line width=0.85pt] (-0.3,2.4) -- (7.4,2.4);
-\draw[line width=0.85pt] (0.4,0.6) -- (7.1,0.6);
-\draw[line width=0.85pt] (0.4,0.6) -- (4.0373,-1.5);
-\draw[line width=0.85pt] (6.3467,4.5) -- (3.1713,-1);
-\draw[line width=0.85pt] (0.4,0.6) -- (1.4392,2.4);
-\draw[dashed, line width=0.65pt] (0.4,0.6) -- (3.4715,2.4);
-\draw[dashed, line width=0.65pt] (6.3467,4.5) -- (6.0165,2.4);
-\draw[dashed, line width=0.65pt] (6.0165,2.4) -- (2.945,0.6);
-\draw[dashed, line width=0.65pt] (2.945,0.6) -- (2.3088,-0.502);
-\draw[line width=0.6pt] (1.25,0.6) arc[start angle=0,end angle=-30,radius=0.85];
-\draw[line width=0.6pt] (2.9808,-0.89) -- (3.0908,-0.6995) -- (3.2813,-0.8095);
-\draw[line width=0.6pt] (2.1183,-0.392) -- (2.2283,-0.2015) -- (2.4188,-0.3115);
-\node[anchor=east] at (-0.4,2.4) {$l$};
-\node[anchor=west] at (7.2,0.6) {$E$};
-\node[anchor=west] at (4.1173,-1.56) {$F$};
-\node[anchor=east] at (0.3,0.58) {$B$};
-\node[anchor=south] at (1.4392,2.46) {$Q$};
-\node[anchor=south] at (3.4715,2.46) {$Q'$};
-\node[anchor=south] at (5.1343,2.46) {$P$};
-\node[anchor=south] at (6.0165,2.46) {$P'$};
-\node[anchor=south] at (6.4067,4.58) {$A$};
-\node[anchor=south] at (2.845,0.68) {$R'$};
-\node[anchor=north west] at (4.195,0.52) {$R$};
-\node[anchor=north east] at (2.2488,-0.582) {$D'$};
-\node[anchor=north] at (3.2213,-1.14) {$D$};
-\node at (1.5108,0.3024) {$30^\circ$};
-\node at (3.4,-2.45) {(i)};
-\begin{scope}[shift={(2.4,0)}]
-\draw[line width=0.85pt] (6.4,2.2) -- (10.8,2.2);
-\node[anchor=east] at (6.3,2.2) {$l$};
-\draw[line width=0.85pt] (7.9,0.65) -- (10.1,0.65);
-\draw[line width=0.85pt] (7.9,0.65) -- (9.502,-0.275);
-\draw[line width=0.6pt] (8.52,0.65) arc[start angle=0,end angle=-30,radius=0.62];
-\node at (8.95,0.36) {$30^\circ$};
-\node[anchor=west] at (10.2,0.65) {$E$};
-\node[anchor=west] at (9.6,-0.36) {$F$};
-\draw[line width=0.85pt] (7.9,0.65) -- (8.65,4);
-\draw[dashed, line width=0.7pt] (6.536,1.438) -- (7.9,0.65);
-\draw[dashed, line width=0.7pt] (7.012,1.163) -- (8.65,4);
-\draw[line width=0.6pt] (7.1852,1.063) -- (7.2852,1.2362) -- (7.112,1.3362);
-\node[anchor=south west] at (8.72,4.1) {$A$};
-\node[anchor=north east] at (6.86,1.1) {$D$};
-\node[anchor=north east] at (7.82,0.56) {$B$};
-\end{scope}
-\node at (11.5,-2.45) {(ii)};
-  \path[use as bounding box] ([xshift=-22.73mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=22.73mm,yshift=0.00mm]current bounding box.north east);
+\begin{tikzpicture}[x=5.8mm,y=5.8mm,line width=2.2pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
+% 图 4-10 (i)
+\draw[line width=2.4pt] (-1.51,2.14) -- (9.43,2.14);
+\node[anchor=east] at (-1.60,2.16) {$l$};
+\draw (0,0) -- (6.7,0);
+\node[anchor=west] at (6.60,0.02) {$E$};
+\draw (0,0) -- (4.52,-2.61);
+\node[anchor=west] at (4.42,-2.52) {$F$};
+\draw (0,0) -- (1.2334,2.14);
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (0,0) -- (3.25,2.14);
+\draw (6.91,4.82) -- (3.10,-1.79);
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (6.91,4.82) -- (6.49,2.14);
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (6.49,2.14) -- (3.30,0);
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (3.30,0) -- (2.47,-1.43);
+\draw[line width=1.9pt] (0.85,0) arc[start angle=0,end angle=-30,radius=0.85];
+\node at (1.37,-0.49) {$30^\circ$};
+\draw[line width=1.9pt] (2.34,-1.36) -- (2.42,-1.23) -- (2.54,-1.30);
+\draw[line width=1.9pt] (2.97,-1.71) -- (3.04,-1.58) -- (3.17,-1.66);
+\node[anchor=south] at (6.91,4.84) {$A$};
+\node at (1.37,2.75) {$Q$};
+\node at (3.24,2.73) {$Q'$};
+\node at (5.29,2.73) {$P$};
+\node at (6.56,2.67) {$P'$};
+\node[anchor=east] at (-0.15,-0.05) {$B$};
+\node at (2.96,0.57) {$R'$};
+\node at (4.37,-0.63) {$R$};
+\node at (2.40,-1.34) {$D'$};
+\node at (3.21,-1.66) {$D$};
+\node at (4.09,-4.14) {$(\mathrm{i})$};
+% (ii)
+\draw[line width=2.4pt] (13.03,2.12) -- (21.77,2.12);
+\node[anchor=east] at (12.85,2.16) {$l$};
+\draw (15.71,0) -- (19.66,0);
+\node[anchor=west] at (19.95,-0.02) {$E$};
+\draw (15.71,0) -- (18.89,-2.61);
+\node[anchor=west] at (18.92,-2.05) {$F$};
+\draw (15.71,0) -- (18.32,5.71);
+\fill (18.32,5.71) circle[radius=1.6pt];
+\node[anchor=south] at (18.18,5.78) {$A$};
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (14.24,0.85) -- (15.71,0);
+\draw[dash pattern=on 2.4mm off 1.1mm, line width=1.9pt] (15.195,0.297) -- (18.32,5.71);
+\draw[line width=1.9pt] (15.333,0.217) -- (15.413,0.356) -- (15.275,0.436);
+\draw[line width=1.9pt] (16.26,0) arc[start angle=0,end angle=-30,radius=0.55];
+\node at (17.26,-0.42) {$30^\circ$};
+\node at (14.48,-0.03) {$D$};
+\node at (15.50,-0.59) {$B$};
+\node at (17.83,-4.31) {$(\mathrm{ii})$};
+  \path[use as bounding box] ([xshift=-5mm,yshift=-5mm]current bounding box.south west) rectangle ([xshift=5mm,yshift=5mm]current bounding box.north east);
 \end{tikzpicture}

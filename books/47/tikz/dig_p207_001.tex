@@ -1,24 +1,26 @@
-\begin{tikzpicture}[line width=0.75pt, line cap=round, line join=round, every node/.style={font=\fontsize{10}{11.5}\selectfont, inner sep=1.3pt}]
-\draw (0,0) circle[radius=3];
-\draw (1.545,2.572) -- (-2.007,-2.229) -- (1.92,-2.305) -- cycle;
-\draw (-0.052,3) -- (-2.405,1.793) -- (2.817,-1.031) -- cycle;
-\draw (-2.999,-0.079) -- (2.976,0.381);
-\draw (-1.334,-2.687) -- (2.976,0.381);
-\draw (-2.999,-0.079) -- (-0.835,-4.772);
-\draw (-2.405,1.793) -- (-0.835,-4.772);
-\draw[line width=0.6pt] (1.572,0.273) -- (1.56,0.423) -- (1.71,0.434);
-\draw[line width=0.6pt] (2.081,-0.256) -- (2.168,-0.378) -- (2.29,-0.291);
-\draw[fill=black] (-1.334,-2.687) circle[radius=0.045];
-\draw[fill=black] (-0.835,-4.772) circle[radius=0.05];
-\node[] at (-2.755,2.043) {$B'$};
-\node[] at (-0.102,3.34) {$A'$};
-\node[] at (1.745,2.892) {$A$};
-\node[] at (3.326,0.431) {$P$};
-\node[] at (3.177,-1.081) {$C'$};
-\node[] at (2.2,-2.625) {$C$};
-\node[] at (-3.349,-0.029) {$K$};
-\node[] at (-2.367,-2.449) {$B$};
-\node[, fill=white] at (-0.954,-2.887) {$K'$};
-\node[] at (-0.535,-4.852) {$T$};
+\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{10}{11.5}\selectfont, inner sep=1.3pt}]
+\draw (0,0) circle[radius=2.5];
+\draw (1.256,2.162) -- (-1.934,-1.584) -- (1.621,-1.903) -- cycle;
+\draw (0.012,2.5) -- (-1.993,1.509) -- (2.397,-0.711) -- cycle;
+\draw (-2.498,-0.09) -- (2.474,0.356);
+\draw (-1.051,-2.268) -- (2.474,0.356);
+\draw[dashed] (-3.058,-0.223) -- (-2.498,-0.09);
+\draw[dashed] (-1.523,-2.491) -- (-1.051,-2.268);
+\draw (-2.498,-0.09) -- (-1.934,-1.584) -- (0.162,-7.134);
+\draw (-1.993,1.509) -- (-1.051,-2.268) -- (0.162,-7.134);
+\draw[fill=black] (-1.051,-2.268) circle[radius=0.045];
+\draw[fill=black] (0.162,-7.134) circle[radius=0.05];
+\draw[line width=0.6pt] (1.351,0.331) -- (1.426,0.423) -- (1.518,0.331);
+\draw[line width=0.6pt] (1.846,-0.128) -- (1.950,-0.072) -- (2.006,-0.176);
+\node[] at (0.137,2.777) {$A'$};
+\node[] at (1.400,2.349) {$A$};
+\node[] at (2.818,0.440) {$P$};
+\node[] at (2.506,-1.041) {$C'$};
+\node[] at (1.961,-2.054) {$C$};
+\node[] at (-1.079,-2.561) {$K'$};
+\node[] at (-2.286,-1.859) {$B$};
+\node[] at (-2.910,-0.028) {$K$};
+\node[] at (-2.364,1.686) {$B'$};
+\node[] at (0.450,-7.350) {$T$};
   \path[use as bounding box] ([xshift=-4.65mm,yshift=-4.76mm]current bounding box.south west) rectangle ([xshift=4.65mm,yshift=4.76mm]current bounding box.north east);
 \end{tikzpicture}

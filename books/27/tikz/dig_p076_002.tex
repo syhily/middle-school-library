@@ -1,19 +1,20 @@
-\begin{tikzpicture}[line width=0.8pt, line cap=round, line join=round, every node/.style={font=\fontsize{12}{14.0}\selectfont, inner sep=1.2pt}]
-\draw[line width=0.9pt] (0,0) -- (2.75,0);
-\draw[dashed, line width=0.7pt] (-2.75,0) -- (0,0);
-\draw[line width=0.9pt] (0,2.5) -- (2.75,0);
-\draw[dashed, line width=0.7pt] (0,2.5) -- (-2.75,0);
-\draw[line width=0.85pt] (0,2.5) -- (0,0);
-\draw[line width=0.85pt] (0,0) -- (1.375,1.25);
-\draw[line width=0.9pt] (-1.951,-2.146) -- (2.119,2.331);
-\draw[line width=0.9pt] (1.85,-2.035) -- (-1.984,2.183);
-\draw[line width=0.6pt] (1.137,1.25) -- (1.255,1.143) -- (1.363,1.261);
-\node[anchor=south] at (0,2.62) {$C$};
-\node[anchor=north west] at (2.81,-0.08) {$B$};
-\node[anchor=north east] at (-2.81,-0.08) {$B'$};
-\node[anchor=north] at (0.18,-0.3) {$A$};
-\node at (1.604,1.502) {$E$};
-\node[anchor=south west] at (2.219,2.451) {$l$};
-\node[anchor=south east] at (-2.084,2.303) {$l$};
+\begin{tikzpicture}[line cap=round, line join=round, every node/.style={font=\fontsize{20}{24}\selectfont, inner sep=1.2pt}]
+% measured at 50 px/u, origin A=(174,141): B=(2.96,0), B'=(-2.96,0), C=(0,1.92), E=mid(CB)
+\draw[line width=0.9pt] (0,0) -- (2.96,0);
+\draw[dash pattern={on 3.5mm off 1.0mm}, line width=0.7pt] (-2.96,0) -- (0,0);
+\draw[line width=0.9pt] (0,1.92) -- (2.96,0);
+\draw[dash pattern={on 3.5mm off 1.0mm}, line width=0.7pt] (0,1.92) -- (-2.96,0);
+\draw[line width=0.9pt] (0,1.92) -- (0,0);
+\draw[line width=0.9pt] (0,0) -- (1.48,0.96);
+\draw[line width=0.9pt] (-1.21,-1.86) -- (1.35,2.11);
+\draw[line width=0.9pt] (1.12,-1.73) -- (-1.38,2.13);
+\draw[line width=0.6pt] (0.734,1.444) -- (0.642,1.301) -- (0.784,1.208);
+\node at (0.09,2.26) {$C$};
+\node at (2.88,-0.39) {$B$};
+\node at (-3.12,-0.36) {$B'$};
+\node at (-0.10,-0.64) {$A$};
+\node at (1.83,1.27) {$E$};
+\node at (1.64,2.34) {$l$};
+\node at (-1.54,2.31) {$l$};
   \path[use as bounding box] ([xshift=-3.05mm,yshift=-0.00mm]current bounding box.south west) rectangle ([xshift=3.05mm,yshift=0.00mm]current bounding box.north east);
 \end{tikzpicture}

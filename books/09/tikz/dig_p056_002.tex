@@ -1,4 +1,4 @@
-\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.75pt,line cap=round,line join=round,every node/.style={font=\normalsize}]
+\begin{tikzpicture}[x=0.85cm,y=0.85cm,line width=0.7pt,line cap=round,line join=round]
 \begin{pgfinterruptboundingbox}
 \coordinate (TL) at (0.000,4.000);
 \coordinate (TR) at (4.000,4.000);
@@ -6,10 +6,23 @@
 \coordinate (BL) at (0.000,0.000);
 \coordinate (L) at (0.000,2.040);
 \coordinate (B2) at (1.760,-1.840);
-\draw[line width=0.85pt] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
-\draw[line width=0.85pt] (L) -- (TR) -- (BR) -- (B2) -- cycle;
+\coordinate (RV) at (5.660,0.000);
+% square on leg b: top edge thin solid then thick near TR; left edge dash-dot above L, solid below
+\draw[line width=0.5pt] (TL) -- (2.930,4.000);
+\draw[line width=0.85pt] (2.930,4.000) -- (TR);
+\draw[line width=0.5pt,dash pattern=on 5pt off 2.2pt on 1pt off 2.2pt] (TL) -- (L);
+\draw[line width=0.85pt] (L) -- (BL);
+\draw[line width=0.85pt] (BL) -- (BR);
+\draw[line width=0.85pt] (BR) -- (TR);
+% right triangle: thick hypotenuse and thick leg extension to RV
+\draw[line width=0.85pt] (TR) -- (RV);
+\draw[line width=0.85pt] (BR) -- (RV);
+% cut quadrilateral L-TR-RV-B2
+\draw[line width=0.85pt] (L) -- (TR);
+\draw[line width=0.85pt] (RV) -- (B2) -- (L);
 \draw[line width=0.5pt,dashed] (B2) -- (1.760,0.000);
-\draw[line width=0.5pt,dashed] (BR) -- (5.710,0.040) -- (5.710,1.840) -- (4.000,1.840);
+% small dashed square right of the leg extension (its bottom side is the thick extension)
+\draw[line width=0.5pt,dashed] (5.710,0.040) -- (5.710,1.840) -- (4.000,1.840);
 \end{pgfinterruptboundingbox}
 \path (-0.420,-2.220) rectangle (6.080,4.300);
 \end{tikzpicture}
